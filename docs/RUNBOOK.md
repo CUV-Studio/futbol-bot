@@ -14,3 +14,31 @@
 | Rotar Cloudinary | Generar una API key nueva en Cloudinary y actualizar `CLOUDINARY_URL`. |
 | Estado corrupto | El bot restaura solo la versión anterior desde git y avisa. Si no puede, revisar `state.json` en la rama `bot-state`. |
 | Invitaciones de collab pendientes | Que @lacuadrapy acepte desde Instagram. Si nunca llegan, revisar que la cuenta permita colaboraciones. |
+
+
+## Modo aprobación (`PUBLISH_MODE=approval`, el modo por defecto)
+
+**Cómo funciona.** El bot corre cada 15 minutos:
+1. Arma la pieza (texto e imágenes) y te la manda a Telegram: primero el carrusel y después el caption, con los
+   botones **✅ Aprobar** y **❌ Rechazar**. Cada pieza llega una sola vez.
+2. En la corrida siguiente lee qué tocaste. GitHub no puede recibir avisos de Telegram en el momento, así que el bot
+   los consulta con `getUpdates`. Por eso, desde que aprobás hasta que se publica pasan hasta 15 minutos.
+3. Lo aprobado se publica en IG y FB. Lo rechazado se descarta. Lo que no respondés vence a las 12 h, o antes si la
+   pieza caduca (una noticia de último momento dura 3 h). Lo vencido no se publica.
+
+**Límites:** hay como máximo 4 piezas esperando respuesta a la vez, y mientras tanto no se generan más. También hay
+un máximo de 14 pedidos por día. Se cambian en `config/settings.yaml` → `approval`.
+
+**Seguridad:** solo cuentan los botones tocados desde `TELEGRAM_CHAT_ID`. El último update leído se guarda en
+`bot-state` (`tg_update_offset`), así que ningún botón se procesa dos veces.
+
+**DRY_RUN:** las piezas llegan con botones "de práctica". Tocarlos no publica nada y el bot te contesta
+"simulación".
+
+**Pasar a automático:** cambiá la variable `PUBLISH_MODE` a `auto`.
+
+**Problemas frecuentes:**
+- Toqué ✅ y no se publicó: esperá la próxima corrida (≈15 min). Fuera de horario (02:00–07:00) o con el cooldown
+  activo, sale después.
+- Nunca reacciona a los botones: verificá que el bot de Telegram no tenga un webhook configurado. Con webhook,
+  `getUpdates` no funciona. Abrí `https://api.telegram.org/bot<TOKEN>/deleteWebhook` una vez.

@@ -22,6 +22,7 @@ from ..ai.validators import PiezaInvalida
 from ..clock import iso, parse_iso
 from ..context import Context
 from ..media.base import MediaError, safe_public_id
+from ..notify import approvals
 from ..pillars.base import Candidate
 from ..render.renderer import BrowserUnavailable, RenderError, TextOverflow
 from ..state.models import TERMINAL, Job, JobState
@@ -214,6 +215,24 @@ class JobRunner:
             if ctx.settings.dry_run:
                 self._dry_run_finish(job)
                 return
+            if approvals.mode(ctx) == "approval":
+                if job.approval == "":
+                    if not all(Path(p).exists() for p in job.local_files):
+                        self._set(job, JobState.WRITTEN)
+                        self._render(job, cand)
+                        return
+                    if approvals.request(ctx, job):
+                        log.info("%s: esperando aprobación por Telegram", job.dedupe_key)
+                    else:
+                        log.warning("%s: no se pudo pedir la aprobación (se reintenta)", job.dedupe_key)
+                    return
+                if job.approval == "PENDING":
+                    if approvals.expire_if_late(ctx, job):
+                        self._fail(job, "sin aprobación a tiempo")
+                    return
+                if job.approval in ("REJECTED", "EXPIRED"):
+                    self._fail(job, "rechazado por el usuario" if job.approval == "REJECTED" else "sin aprobación a tiempo")
+                    return
             if not all(Path(p).exists() for p in job.local_files):
                 log.info("archivos de %s no están en disco (run nuevo): se re-renderiza", job.dedupe_key)
                 self._set(job, JobState.WRITTEN)
@@ -286,7 +305,10 @@ class JobRunner:
         header = f"Vista previa · {job.pillar}: {job.title} ({n} {'slide' if n == 1 else 'slides'})"
         if link:
             header += f"\nFuente: {link}"
-        ctx.notifier.send_preview(job.local_files, header, job.caption_ig)
+        if approvals.mode(ctx) == "approval":
+            approvals.request(ctx, job, dry=True)   # botones de práctica: en DRY_RUN nunca se publica
+        else:
+            ctx.notifier.send_preview(job.local_files, header, job.caption_ig)
         job.ig_status = job.fb_status = "SKIPPED"
         self._set(job, JobState.DONE)
         job.counted = True   # en dry-run no suma al tope real

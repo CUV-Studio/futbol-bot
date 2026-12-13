@@ -40,6 +40,7 @@ class Daily(_M):
     apifootball_remaining: int | None = None
     discarded: list[dict[str, str]] = Field(default_factory=list)
     breaker_opens: int = 0
+    approvals_sent: int = 0
 
 
 class TaskState(_M):
@@ -99,6 +100,11 @@ class Job(_M):
     last_error: str | None = None
     render_attempts: int = 0
     counted: bool = False         # ya sumó al tope diario
+    approval: str = ""            # modo aprobación: "" | PENDING | APPROVED | REJECTED | EXPIRED
+    approval_token: str = ""
+    approval_msg_id: int | None = None
+    approval_sent_at: str | None = None
+    approval_decided_at: str | None = None
     errors: int = 0
 
 
@@ -146,6 +152,7 @@ class State(_M):
     news_pending: list[dict[str, Any]] = Field(default_factory=list)   # esperan segunda fuente (6 h)
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
+    tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
 
     def task(self, name: str) -> TaskState:

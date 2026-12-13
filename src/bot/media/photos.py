@@ -259,6 +259,7 @@ class Visuals:
                 uri = self.photos.duotone_uri(photo)
                 if uri:
                     extra["photo"] = {"uri": uri, "credit": photo.credit, "subject": photo.subject}
+                    log.info("foto libre para %s: %s", name, photo.credit)
                     break
         if self.crests is not None and not data.get("crest_logo"):
             for name in teams:
@@ -267,5 +268,6 @@ class Visuals:
                 badge = self.crests.find(name)
                 if badge:
                     extra["crest_logo"] = badge
+                    log.info("escudo para %s", name)
                     break
         return extra

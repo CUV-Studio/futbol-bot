@@ -79,12 +79,15 @@ class Notifier:
             log.warning("telegram no disponible: %s", type(exc).__name__)
             return False
 
-    def send_preview(self, files: list[str], header: str, caption: str) -> bool:
-        """Vista previa del DRY_RUN: imágenes (1 foto o álbum de hasta 10) + caption completo aparte."""
+    def send_preview(self, files: list[str], header: str, caption: str,
+                     buttons: list[list[dict[str, str]]] | None = None) -> int | None:
+        """Vista previa: imágenes (1 foto o álbum de hasta 10) + caption completo aparte (con botones si hay).
+
+        Devuelve el message_id del mensaje del caption (el que lleva los botones) o None si falló."""
         body_header = mask("[DRY_RUN] " + header)[:1000]
         self.sent.append(("INFO", body_header))
         if not self.enabled:
-            return False
+            return None
         paths = [Path(f) for f in files if Path(f).is_file()][:10]
         base = f"https://api.telegram.org/bot{self.token}"
         ok = True
@@ -112,10 +115,15 @@ class Notifier:
                 ok = r.status_code == 200
             if not ok:
                 log.warning("telegram (imágenes) respondió %s", r.status_code)
-            r2 = self.client.post(f"{base}/sendMessage", json={
+            payload: dict[str, object] = {
                 "chat_id": self.chat_id, "text": mask("📝 Caption que se publicaría:\n\n" + caption)[:4000],
-                "disable_notification": True, "disable_web_page_preview": True})
-            return ok and r2.status_code == 200
-        except httpx.HTTPError as exc:
+                "disable_notification": not buttons, "disable_web_page_preview": True}
+            if buttons:
+                payload["reply_markup"] = {"inline_keyboard": buttons}
+            r2 = self.client.post(f"{base}/sendMessage", json=payload)
+            if not ok or r2.status_code != 200:
+                return None
+            return int(((r2.json() or {}).get("result") or {}).get("message_id", 0)) or None
+        except (httpx.HTTPError, ValueError) as exc:
             log.warning("telegram no disponible: %s", type(exc).__name__)
-            return False
+            return None

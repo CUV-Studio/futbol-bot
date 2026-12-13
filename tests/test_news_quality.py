@@ -54,9 +54,9 @@ def test_vista_previa_manda_album_y_caption(tmp_path: Path) -> None:
 
     def handler(req: httpx.Request) -> httpx.Response:
         calls.append(req)
-        return httpx.Response(200, json={"ok": True})
+        return httpx.Response(200, json={"ok": True, "result": {"message_id": 77}})
 
     n = Notifier("TOK123456", "42", client=httpx.Client(transport=httpx.MockTransport(handler)), dry_run=True)
-    assert n.send_preview(files, "Vista previa · NOTICIA: x (3 slides)", "Caption completo #tags")
+    assert n.send_preview(files, "Vista previa · NOTICIA: x (3 slides)", "Caption completo #tags") == 77
     assert calls[0].url.path.endswith("/sendMediaGroup") and b'attach://f2' in calls[0].content
     assert calls[1].url.path.endswith("/sendMessage") and "Caption completo" in calls[1].content.decode()

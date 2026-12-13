@@ -151,3 +151,10 @@ breakers:
   failures_to_open: 3
   open_hours: 2
   max_opens_per_day: 3
+
+# Modo aprobación (variable PUBLISH_MODE=approval, por defecto): cada pieza llega a Telegram con
+# botones Aprobar / Rechazar y solo se publica lo aprobado. Con PUBLISH_MODE=auto publica solo.
+approval:
+  ttl_hours: 12        # si no respondés en este tiempo (o antes, si la noticia caduca), no se publica
+  max_pending: 4       # piezas esperando respuesta a la vez; mientras tanto no se generan más
+  max_per_day: 14      # pedidos de aprobación por día como máximo

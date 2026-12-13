@@ -30,6 +30,7 @@ jobs:
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.DRY_RUN || 'true' }}
       FORCE_TASK: ${{ inputs.force_task || '' }}
       PAUSED: ${{ vars.PAUSED || 'false' }}
+      PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'approval' }}
       PUBLISH_TARGETS: ${{ vars.PUBLISH_TARGETS || 'ig,fb' }}
       IG_COLLABORATOR_USERNAME: ${{ vars.IG_COLLABORATOR_USERNAME || 'lacuadrapy' }}
       COLLAB_PILLARS: ${{ vars.COLLAB_PILLARS || 'POST_PARTIDO,HISTORIA_DATO' }}

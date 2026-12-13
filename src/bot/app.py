@@ -16,7 +16,7 @@ from .config import ROOT, TEMPLATES_DIR, Settings, load_settings
 from .context import Context
 from .insights import effective_cap, weekly_report
 from .logging_setup import setup_logging
-from .notify import heartbeat
+from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
 from .pillars import historia, legionarios, news, postmatch, previa
 from .pillars.base import Candidate
@@ -311,6 +311,10 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
         return 2
     wire_clients(ctx)
     rollover(ctx)
+    if approvals.mode(ctx) == "approval":
+        n = approvals.poll(ctx)
+        if n:
+            log.info("aprobaciones recibidas por Telegram: %s", n)
     runner = JobRunner(ctx)
     exit_code = 0
     try:
@@ -352,6 +356,10 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
         else:
             for i, item in enumerate(selected):
                 if not publishing_allowed(ctx) or ctx.needs_browser:
+                    ctx.state.queue.extend(selected[i:])
+                    break
+                if approvals.mode(ctx) == "approval" and not settings.dry_run and not approvals.can_request_more(ctx):
+                    log.info("modo aprobación: ya hay piezas esperando respuesta; no se generan más por ahora")
                     ctx.state.queue.extend(selected[i:])
                     break
                 try:
