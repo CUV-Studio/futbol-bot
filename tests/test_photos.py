@@ -92,3 +92,10 @@ def test_visuals_noticia_foto_y_escudo(tmp_path: Path) -> None:
     assert extra["photo"]["credit"].startswith("Foto: Fotógrafo Ejemplo")
     assert extra["crest_logo"] == "https://x/olimpia.png"
     assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {}
+
+
+def test_escudo_desde_partidos_conocidos(tmp_path: Path) -> None:
+    cf = CrestFinder(tmp_path / "c.json", client=httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(500))))
+    cf.learn({"Club Olimpia": "https://r2.thesportsdb.com/olimpia.png", "Cerro Porteño": "https://r2/cerro.png"})
+    assert cf.find("Olimpia") == "https://r2.thesportsdb.com/olimpia.png"
+    assert cf.find("Cerro Porteño") == "https://r2/cerro.png"

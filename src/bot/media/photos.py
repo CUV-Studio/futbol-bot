@@ -197,6 +197,7 @@ class CrestFinder:
         self.country = country
         self.league_ids = league_ids if league_ids is not None else ["4687"]   # Primera División de Paraguay
         self._teams: list[dict[str, Any]] | None = None
+        self.known: dict[str, str] = {}
         self.key = key or "123"
         self.client = client or httpx.Client(timeout=15, follow_redirects=True)
         self.offline = offline
@@ -212,6 +213,8 @@ class CrestFinder:
         if self._teams is not None:
             return self._teams
         self._teams = []
+        if self.key == "123":
+            return self._teams   # la clave gratis devuelve siempre una liga de muestra: no sirve
         for lid in self.league_ids:
             try:
                 r = self.client.get(f"https://www.thesportsdb.com/api/v1/json/{self.key}/lookup_all_teams.php",
@@ -221,15 +224,23 @@ class CrestFinder:
                 self._teams += [{**t, "strSport": t.get("strSport") or "Soccer"} for t in got]
             except (httpx.HTTPError, ValueError) as exc:
                 log.info("equipos de la liga %s: %s", lid, type(exc).__name__)
-        log.info("escudos: %s equipos de las ligas configuradas (%s)", len(self._teams),
-                 ", ".join(f"{t.get('strTeam')}/{t.get('strCountry')}" for t in self._teams[:30]))
+        log.info("escudos: %s equipos de las ligas configuradas", len(self._teams))
         return self._teams
+
+    def learn(self, known: dict[str, str]) -> None:
+        """Escudos ya conocidos por los partidos cargados (nombre -> URL del escudo de la API)."""
+        for name, url in known.items():
+            if name and url and not url.startswith("data:"):
+                self.known[fold(name)] = url
 
     def find(self, name: str) -> str | None:
         key = fold(name)
         if len(key) < 3:
             return None
-        if key in self.index:
+        for k, url in self.known.items():
+            if k == key or (len(key) >= 5 and key in k.split()):
+                return url
+        if key in self.index and self.index[key]:
             return self.index[key]
         if self.offline:
             return None

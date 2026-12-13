@@ -261,6 +261,14 @@ class JobRunner:
         try:
             data = dict(job.data or {})
             if ctx.visuals is not None:
+                if ctx.visuals.crests is not None:
+                    known: dict[str, str] = {}
+                    for fx in ctx.state.fixtures.values():
+                        for side in ("home", "away"):
+                            team = (fx.data or {}).get(side) or {}
+                            if team.get("name") and team.get("logo"):
+                                known[str(team["name"])] = str(team["logo"])
+                    ctx.visuals.crests.learn(known)
                 try:
                     data.update(ctx.visuals.resolve(job.pillar, data))
                 except Exception as exc:  # noqa: BLE001 - una foto nunca frena una pieza
