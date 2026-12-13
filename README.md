@@ -53,9 +53,13 @@ Settings → Actions → General → *Workflow permissions* → **Read and write
 
 | Secreto | Obligatorio | De dónde sale |
 |---|---|---|
-| `META_SYSTEM_USER_TOKEN` | Para publicar | Business Manager → Usuarios del sistema → Generar token (ver `docs/SETUP.md`) |
-| `IG_USER_ID` | Para publicar en IG | ID de la cuenta profesional de IG (ver `docs/SETUP.md`) |
-| `FB_PAGE_ID` | Para publicar en FB | Página → Información → ID de la página |
+| `META_ACCESS_TOKEN` | Para publicar | Token de Página que te manda el workflow **meta-setup** por Telegram (ver 3b) |
+| `IG_USER_ID` | Para publicar en IG | Te lo manda **meta-setup** por Telegram |
+| `FB_PAGE_ID` | Para publicar en FB | Te lo manda **meta-setup** por Telegram |
+| `META_APP_ID` | Para meta-setup | developers.facebook.com → tu app → Configuración → Básica → *Identificador de la app* |
+| `META_APP_SECRET` | Para meta-setup | Misma pantalla → *Clave secreta de la app* |
+| `META_SHORT_TOKEN` | Solo para meta-setup | Token corto del Graph API Explorer (ver 3b). Borralo después |
+| `META_SYSTEM_USER_TOKEN` | Ya no hace falta | Reemplazado por `META_ACCESS_TOKEN`. Si algún día podés crear un usuario del sistema, sigue funcionando como alternativa |
 | `TELEGRAM_BOT_TOKEN` | Recomendado | Hablale a @BotFather → `/newbot` |
 | `TELEGRAM_CHAT_ID` | Recomendado | Escribile a tu bot y abrí `https://api.telegram.org/bot<TOKEN>/getUpdates` |
 | `GEMINI_API_KEY` | Recomendado (gratis) | aistudio.google.com → *Get API key*. Sin esto, se usan textos de plantilla y no hay noticias |
@@ -66,6 +70,39 @@ Settings → Actions → General → *Workflow permissions* → **Read and write
 | `CLOUDINARY_URL` | Opcional | Cloudinary, si usás `MEDIA_HOST=cloudinary` (`cloudinary://KEY:SECRET@CLOUD`) |
 
 `GITHUB_TOKEN` **no** se crea: lo pone GitHub solo en cada ejecución.
+
+### 3b. Token de Meta sin usuario del sistema (workflow `meta-setup`)
+
+Si el portfolio comercial no te deja crear usuarios del sistema (botón deshabilitado), usá un **token de Página**.
+Si sale de un token de usuario de larga duración, ese token **no caduca**. El workflow `meta-setup` lo saca solo,
+y te manda los valores **únicamente por Telegram**. En los logs de Actions (el repo es público) todo queda enmascarado.
+
+1. Tené cargados `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, y escribile `/start` a tu bot.
+2. En developers.facebook.com → *Mis apps*, abrí (o creá, tipo **Negocios**) la app. En Configuración → Básica copiá
+   el identificador y la clave secreta, y cargalos como secretos `META_APP_ID` y `META_APP_SECRET`.
+3. Abrí el **Graph API Explorer** (developers.facebook.com/tools/explorer):
+   - *Meta App*: tu app. *Usuario o página*: **Token de usuario**.
+   - En *Permissions* agregá exactamente:
+     `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`,
+     `instagram_content_publish`, `business_management`.
+   - **Generate Access Token**. En la ventana de Facebook elegí la Página **Cancha Sur** y su cuenta de Instagram,
+     y aceptá todo.
+   - Copiá el token. Dura ~1 hora, así que seguí con los pasos de abajo enseguida.
+4. Cargalo como secreto `META_SHORT_TOKEN`.
+5. Andá a Actions → **meta-setup** → *Run workflow*. Revisá que el nombre de la Página sea el correcto y corré el workflow.
+6. Te llega un Telegram con `FB_PAGE_ID`, `IG_USER_ID` y `META_ACCESS_TOKEN`. Creá esos tres secretos con esos valores.
+   Después **borrá el mensaje de Telegram** y el secreto `META_SHORT_TOKEN`.
+7. Si el mensaje dice "IG_USER_ID NO encontrada": en Instagram, la cuenta tiene que ser profesional y estar conectada
+   a la Página (Meta Business Suite → Configuración → Cuentas de Instagram). Después repetí desde el paso 3.
+
+**Renovación.** El token de Página no vence, pero Meta corta el *acceso a datos* si pasan unos 90 días sin que vuelvas
+a autorizar la app. El workflow **meta-token-check** corre cada lunes a las 09:00 (hora PY) y te avisa por Telegram si el
+token es inválido, si le falta un permiso o si vence en menos de 14 días. También avisa si todo está OK. El
+mantenimiento diario solo avisa cuando hay un problema. Para renovar, repetí los pasos 3 a 6.
+
+> [SUPUESTO] Con la app en *modo desarrollo*, las publicaciones pueden no ser visibles para el público.
+> Antes de pasar `DRY_RUN=false`, poné la app en modo **Activo/Live**. Para eso Meta pide una URL de política de
+> privacidad en Configuración → Básica. Para tus propias Páginas alcanza el acceso estándar, sin revisión de la app.
 
 ### 4. Crear las **Variables** (misma pantalla, pestaña *Variables*)
 

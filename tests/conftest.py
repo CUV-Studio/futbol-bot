@@ -23,7 +23,7 @@ def py(y: int, mo: int, d: int, h: int, mi: int = 0) -> datetime:
 def settings() -> Settings:
     return load_settings({"DRY_RUN": "false", "PUBLISH_TARGETS": "ig,fb", "IG_COLLABORATOR_USERNAME": "amiga",
                           "COLLAB_PILLARS": "ALL", "IG_USER_ID": "17841", "FB_PAGE_ID": "555",
-                          "META_SYSTEM_USER_TOKEN": "tok_secret_123", "CLOUDINARY_URL": "cloudinary://k:s@c",
+                          "META_ACCESS_TOKEN": "tok_secret_123", "CLOUDINARY_URL": "cloudinary://k:s@c",
                           "ANTHROPIC_API_KEY": "x", "API_FOOTBALL_KEY": "y"})
 
 

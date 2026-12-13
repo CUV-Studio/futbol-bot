@@ -106,7 +106,7 @@ def wire_clients(ctx: Context) -> None:
         return
     from .publish.graph import GraphClient
     meta = s.section("meta")
-    graph = GraphClient(s.secret("META_SYSTEM_USER_TOKEN"), str(meta.get("graph_version", "v24.0")))
+    graph = GraphClient(s.meta_token, str(meta.get("graph_version", "v24.0")))
     if ctx.media is None:
         if s.media_host == "cloudinary":
             from .media.cloudinary_host import CloudinaryHost

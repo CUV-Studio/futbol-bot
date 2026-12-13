@@ -26,10 +26,23 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("maintenance", help="token, limpieza de Cloudinary, poda del estado, collabs")
     sub.add_parser("check-workflows", help="verifica que bot.yml esté activo (keepalive)")
     sub.add_parser("probe", help="prueba las fuentes gratuitas/pagas con los partidos de hoy")
+    sub.add_parser("meta-setup", help="token corto -> token de Página + FB_PAGE_ID/IG_USER_ID (solo por Telegram)")
+    tc = sub.add_parser("token-check", help="verifica el token de Meta y avisa por Telegram")
+    tc.add_argument("--quiet", action="store_true", help="no avisar por Telegram si está todo bien")
     d = sub.add_parser("demo", help="simulación completa offline con datos falsos (genera JPEG)")
     d.add_argument("--out", default="out/demo")
     d.add_argument("--ai", action="store_true", help="usar Claude de verdad si hay ANTHROPIC_API_KEY")
     args = p.parse_args(argv)
+
+    if args.cmd in ("meta-setup", "token-check"):
+        # No cargan la configuración del bot: solo usan variables de entorno.
+        from .config import SECRET_NAMES
+        from .meta_setup import run_meta_setup, run_token_check
+        setup_logging([v for n in [*SECRET_NAMES, "META_APP_ID", "TELEGRAM_CHAT_ID"]
+                       if len(v := os.environ.get(n, "")) >= 6])
+        if args.cmd == "meta-setup":
+            return run_meta_setup()
+        return run_token_check(report_ok=not args.quiet)
 
     try:
         if args.cmd == "dry-run":

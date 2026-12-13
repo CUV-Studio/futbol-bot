@@ -21,3 +21,7 @@
     último partido del club de cada jugador (`eventslast` / `fixtures?team&last=1`) y busca su apellido en los goles.
 9. **Repo privado al crearse**: desde la herramienta que lo creó solo se pueden crear repos privados; hay que pasarlo
    a público a mano (ver README, paso 1).
+11. **Token de Página en vez de usuario del sistema** (13-dic-2026): el portfolio comercial no permite crear usuarios
+    del sistema. El workflow `meta-setup` canjea un token corto por uno largo y saca el token de Página (no caduca).
+    Los valores salen solo por Telegram y los logs se enmascaran con `::add-mask::`. El bot lee `META_ACCESS_TOKEN`,
+    y si no está usa `META_SYSTEM_USER_TOKEN`. `meta-token-check` avisa cada lunes.

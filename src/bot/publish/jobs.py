@@ -151,8 +151,8 @@ class JobRunner:
         now = ctx.now
         if exc.kind == ErrorKind.TOKEN:
             ctx.publish_blocked = True
-            ctx.notifier.send("CRITICAL", f"Token de Meta inválido o vencido ({exc.code}). Regenerá el token del "
-                              "system user y actualizá META_SYSTEM_USER_TOKEN.", state=ctx.state,
+            ctx.notifier.send("CRITICAL", f"Token de Meta inválido o vencido ({exc.code}). Volvé a correr el "
+                              "workflow meta-setup con un token corto nuevo y actualizá META_ACCESS_TOKEN.", state=ctx.state,
                               alert_key="token_invalid", now=now)
             raise PublishBlocked(str(exc))
         if exc.kind == ErrorKind.PERMISSION:

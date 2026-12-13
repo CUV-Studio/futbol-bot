@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: football-bot
+Version: 1.0.0
+Summary: Bot autónomo de noticias y resultados de fútbol para Instagram y Facebook
+Requires-Python: >=3.12
+Requires-Dist: anthropic<3,>=2.20
+Requires-Dist: httpx<1,>=0.28
+Requires-Dist: feedparser<7,>=6.0
+Requires-Dist: jinja2<4,>=3.1
+Requires-Dist: pillow<14,>=11
+Requires-Dist: playwright<2,>=1.55
+Requires-Dist: pydantic<3,>=2.9
+Requires-Dist: pyyaml<7,>=6
+Requires-Dist: tzdata>=2025.1
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: respx>=0.21; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Requires-Dist: mypy>=1.11; extra == "dev"
+Requires-Dist: types-PyYAML; extra == "dev"

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import logging
-from datetime import UTC, datetime, timedelta
+from datetime import timedelta
 
 import httpx
 
@@ -14,39 +14,22 @@ from .publish.graph import GraphClient
 
 log = logging.getLogger(__name__)
 
-IG_SCOPES = {"instagram_basic", "instagram_content_publish", "pages_read_engagement"}
-FB_SCOPES = {"pages_manage_posts", "pages_read_engagement", "pages_show_list"}
-
-
 def token_check(ctx: Context) -> None:
+    """Chequeo diario silencioso: solo avisa (con anti-spam) si hay un problema con el token."""
+    from .meta_setup import inspect_token
+
     s = ctx.settings
-    token = s.secret("META_SYSTEM_USER_TOKEN")
+    token = s.meta_token
     if not token:
         return
     g = GraphClient(token, str(s.get("meta", "graph_version", "v24.0")))
-    try:
-        data = g.get("debug_token", {"input_token": token}).get("data", {})
-    except MetaError as exc:
-        ctx.notifier.send("CRITICAL", f"No se pudo verificar el token de Meta: {exc}", state=ctx.state,
-                          alert_key="token_check", now=ctx.now)
-        return
-    problems = []
-    if not data.get("is_valid", False):
-        problems.append("el token NO es válido")
-    scopes = set(data.get("scopes", []))
-    needed = (IG_SCOPES if "ig" in s.publish_targets else set()) | (FB_SCOPES if "fb" in s.publish_targets else set())
-    if missing := sorted(needed - scopes):
-        problems.append(f"faltan permisos: {', '.join(missing)}")
-    exp = int(data.get("expires_at", 0) or 0)
-    if exp:
-        left = datetime.fromtimestamp(exp, tz=UTC) - ctx.now
-        if left < timedelta(days=10):
-            problems.append(f"vence en {left.days} días")
+    info = inspect_token(g, token, s.secret("META_APP_ID"), s.secret("META_APP_SECRET"))
+    problems = info.problems(ctx.now, s.publish_targets)
     if problems:
-        ctx.notifier.send("CRITICAL", "Token de Meta: " + "; ".join(problems), state=ctx.state,
-                          alert_key="token_check", now=ctx.now)
+        ctx.notifier.send("CRITICAL", "Token de Meta: " + "; ".join(problems) + ". Corré el workflow meta-setup "
+                          "con un token corto nuevo.", state=ctx.state, alert_key="token_check", now=ctx.now)
     else:
-        log.info("token de Meta OK (scopes: %s)", sorted(scopes))
+        log.info("token de Meta OK (%s)", info.summary())
 
 
 def collab_check(ctx: Context) -> None:

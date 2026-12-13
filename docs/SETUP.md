@@ -1,6 +1,6 @@
 # Configurar Meta (Instagram + Facebook)
 
-Camino elegido: **Facebook Login for Business con token de Usuario del sistema** (no caduca si así lo elegís).
+Camino actual: **token de Página** obtenido con el workflow `meta-setup` (README, sección 3b). No caduca, pero el acceso a datos se renueva cada ~90 días. El camino de abajo, con **usuario del sistema**, queda como alternativa si el portfolio comercial te deja crear usuarios del sistema (en ese caso cargá `META_SYSTEM_USER_TOKEN` y dejá vacío `META_ACCESS_TOKEN`).
 
 1. **Cuenta de Instagram profesional** (Empresa o Creador) **vinculada a tu Página de Facebook**
    (Instagram → Configuración → Cuenta → Cambiar a cuenta profesional; luego vincular la Página).

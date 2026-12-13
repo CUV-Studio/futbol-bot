@@ -18,7 +18,10 @@ SECRET_NAMES = [
     "GEMINI_API_KEY",
     "THESPORTSDB_KEY",
     "API_FOOTBALL_KEY",
+    "META_ACCESS_TOKEN",
     "META_SYSTEM_USER_TOKEN",
+    "META_APP_SECRET",
+    "META_SHORT_TOKEN",
     "CLOUDINARY_URL",
     "TELEGRAM_BOT_TOKEN",
     "HEARTBEAT_URL",
@@ -76,6 +79,11 @@ class Settings:
         return self.env.get(name, "")
 
     @property
+    def meta_token(self) -> str:
+        """Token para la Graph API: el de Página (META_ACCESS_TOKEN) o, si no hay, el de system user."""
+        return self.env.get("META_ACCESS_TOKEN", "") or self.env.get("META_SYSTEM_USER_TOKEN", "")
+
+    @property
     def timezone(self) -> str:
         return str(self.raw.get("timezone", "America/Asuncion"))
 
@@ -102,7 +110,8 @@ class Settings:
         if self.llm_provider == "gemini":
             needed.append("GEMINI_API_KEY")
         if not self.dry_run and not self.paused:
-            needed.append("META_SYSTEM_USER_TOKEN")
+            if not self.meta_token:
+                needed.append("META_ACCESS_TOKEN")
             needed.append("CLOUDINARY_URL" if self.media_host == "cloudinary" else "GITHUB_TOKEN")
             if "ig" in self.publish_targets:
                 needed.append("IG_USER_ID")

@@ -2,7 +2,7 @@
 
 | Situación | Qué hacer |
 |---|---|
-| 🚨 Token inválido o vencido | Business Manager → Usuarios del sistema → Generar token nuevo (mismos permisos) → actualizar `META_SYSTEM_USER_TOKEN`. El bot reintenta solo en el próximo run. |
+| 🚨 Token inválido o vencido | Graph API Explorer → token corto nuevo → secreto `META_SHORT_TOKEN` → Actions → **meta-setup** → actualizar `META_ACCESS_TOKEN` con lo que llega por Telegram (README 3b). El bot reintenta solo en el próximo run. |
 | 🚨 Falta un permiso | Regenerar el token marcando el permiso que indica el aviso. |
 | Workflow desactivado | Actions → bot → *Enable workflow*. Revisar que `keepalive.yml` esté activo. |
 | Sin datos de partidos | `python -m bot probe`. Si TheSportsDB no trae tu liga, cambiar `SPORTS_PROVIDER=apifootball` (y crear `API_FOOTBALL_KEY`). |
