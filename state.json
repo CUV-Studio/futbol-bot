@@ -818,9 +818,9 @@
   "HIST:paraguay-mundial-2010:2026-12-13": {
    "dedupe_key": "HIST:paraguay-mundial-2010:2026-12-13",
    "pillar": "HISTORIA_DATO",
-   "state": "PUBLISHED_IG",
+   "state": "DONE",
    "created_at": "2026-12-13T13:20:52Z",
-   "updated_at": "2026-12-13T13:36:10Z",
+   "updated_at": "2026-12-13T13:36:22Z",
    "title": "Paraguay en cuartos de Sudáfrica 2010",
    "priority_score": 40,
    "high": false,
@@ -918,13 +918,13 @@
    ],
    "ig_container": "18136430848651712",
    "ig_media_id": "18042862778651096",
-   "ig_permalink": null,
+   "ig_permalink": "https://www.instagram.com/p/Dg4__OYjLSF/",
    "ig_container_attempts": 1,
    "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
+   "fb_post_id": "1435915626279603_122099392371581349",
+   "fb_attempts": 1,
+   "fb_first_attempt_at": "2026-12-13T13:36:11Z",
+   "fb_status": "DONE",
    "ig_status": "DONE",
    "last_error": null,
    "render_attempts": 0,
@@ -939,10 +939,12 @@
  },
  "queue": [],
  "topics": {
-  "maracanazo-1950": "2026-12-13"
+  "maracanazo-1950": "2026-12-13",
+  "paraguay-mundial-2010": "2026-12-13"
  },
  "entities": {
-  "seleccion-uruguay": "2026-12-13"
+  "seleccion-uruguay": "2026-12-13",
+  "seleccion-paraguay-2010": "2026-12-13"
  },
  "feeds": {
   "abc_deportes": {
@@ -1023,7 +1025,26 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z"
  },
- "circuit_breakers": {},
+ "circuit_breakers": {
+  "HISTORIA_DATO": {
+   "consecutive_failures": 0,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  },
+  "ig": {
+   "consecutive_failures": 0,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  },
+  "fb": {
+   "consecutive_failures": 0,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  }
+ },
  "standings_cache": {},
  "publish_blocked_until": null,
  "recent_titles": [
