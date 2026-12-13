@@ -287,7 +287,17 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
         return False
     try:
         piece = ctx.writer.write(cand)
-    except (AIRefusal, PiezaInvalida) as exc:
+    except PiezaInvalida as exc:
+        # Si la IA no responde, los formatos con datos estructurados se arman con plantilla (sin inventar nada).
+        transient = any(k in str(exc) for k in ("sin respuesta", "HTTP 5", "HTTP 429", "no respondió"))
+        if transient and cand.pillar != "NOTICIA" and not isinstance(ctx.writer, TemplateWriter):
+            log.warning("IA sin respuesta: %s se redacta con plantilla", cand.dedupe_key)
+            piece = TemplateWriter().write(cand)
+        else:
+            ctx.discard(cand.dedupe_key, f"redacción: {exc}")
+            breakers.failure(ctx, cand.pillar, str(exc))
+            return False
+    except AIRefusal as exc:
         ctx.discard(cand.dedupe_key, f"redacción: {exc}")
         breakers.failure(ctx, cand.pillar, str(exc))
         return False

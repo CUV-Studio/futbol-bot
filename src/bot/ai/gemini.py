@@ -55,7 +55,7 @@ class GeminiAI:
         self._last_call = -1e9
         self.key = api_key
         self.model = str(cfg.get("model_gemini", "gemini-3.8-flash"))
-        self.client = client or httpx.Client(timeout=httpx.Timeout(45.0, connect=10.0))
+        self.client = client or httpx.Client(timeout=httpx.Timeout(90.0, connect=10.0))
         self.on_usage = on_usage
         self.system_writer = (PROMPTS / "system.md").read_text(encoding="utf-8")
         self.system_classifier = (PROMPTS / "classifier.md").read_text(encoding="utf-8")
