@@ -46,7 +46,7 @@ def test_solo_publica_lo_aprobado(ctx: Context, tmp_path: Path) -> None:
     assert job.state == JobState.RENDERED and job.approval == "PENDING"
     assert r["publish"].call_count == 0 and r["media"].call_count == 0
     body = json.loads(r["msg"].calls.last.request.content)
-    assert body["reply_markup"]["inline_keyboard"][0][0]["callback_data"] == f"ap:{job.approval_token}"
+    assert body["reply_markup"]["keyboard"][0][0]["text"].startswith(f"✅ #{approvals.code(job)}")
     # sigue esperando: no reenvía la vista previa
     runner.advance(job, c)
     assert r["album"].call_count == 1
@@ -104,3 +104,47 @@ def test_dry_run_botones_de_practica(ctx: Context, tmp_path: Path) -> None:
     texts = [json.loads(c.request.content).get("text", "") for c in r["msg"].calls]
     assert any("simulación" in t for t in texts)
     assert r["publish"].call_count == 0
+
+
+def _say(text: str, update_id: int = 20, reply_to: int | None = None, chat: str = "4242") -> None:
+    msg: dict[str, object] = {"message_id": 900 + update_id, "chat": {"id": int(chat)}, "text": text}
+    if reply_to:
+        msg["reply_to_message"] = {"message_id": reply_to}
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": update_id, "message": msg}]})
+
+
+@respx.mock
+def test_aprobacion_por_mensaje(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    runner = JobRunner(ctx)
+    c = cand(ctx, n=2)
+    job = runner.advance(new_job(ctx, c, PIECE), c)
+    # mensaje de otro chat: se ignora
+    _say(f"✅ #{approvals.code(job)} algo", chat="666")
+    assert approvals.poll(ctx) == 0 and job.approval == "PENDING"
+    # botón del teclado de respuesta (llega como mensaje)
+    _say(f"✅ #{approvals.code(job)} {job.title[:24]}", update_id=21)
+    assert approvals.poll(ctx) == 1 and job.approval == "APPROVED"
+    runner.advance(job, c)
+    assert job.state == JobState.DONE and r["publish"].call_count == 1
+
+
+@respx.mock
+def test_si_no_respondiendo_o_con_una_sola_pendiente(ctx: Context, tmp_path: Path) -> None:
+    _setup(ctx, tmp_path)
+    runner = JobRunner(ctx)
+    c1 = cand(ctx, n=2)
+    job1 = runner.advance(new_job(ctx, c1, PIECE), c1)
+    _say("No", update_id=30)                       # una sola pendiente: vale "no" a secas
+    assert approvals.poll(ctx) == 1 and job1.approval == "REJECTED"
+    c2 = cand(ctx, n=2)
+    c2.dedupe_key = "POST:2"
+    job2 = runner.advance(new_job(ctx, c2, PIECE), c2)
+    c3 = cand(ctx, n=2)
+    c3.dedupe_key = "POST:3"
+    job3 = runner.advance(new_job(ctx, c3, PIECE), c3)
+    job3.approval_msg_id = 777
+    _say("sí", update_id=31)                       # dos pendientes: pide aclarar
+    assert approvals.poll(ctx) == 0 and job2.approval == job3.approval == "PENDING"
+    _say("sí", update_id=32, reply_to=777)          # respondiendo a la pieza
+    assert approvals.poll(ctx) == 1 and job3.approval == "APPROVED" and job2.approval == "PENDING"

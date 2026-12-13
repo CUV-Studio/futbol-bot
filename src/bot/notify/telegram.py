@@ -80,7 +80,8 @@ class Notifier:
             return False
 
     def send_preview(self, files: list[str], header: str, caption: str,
-                     buttons: list[list[dict[str, str]]] | None = None) -> int | None:
+                     buttons: list[list[dict[str, str]]] | None = None,
+                     reply_markup: dict[str, object] | None = None) -> int | None:
         """Vista previa: imágenes (1 foto o álbum de hasta 10) + caption completo aparte (con botones si hay).
 
         Devuelve el message_id del mensaje del caption (el que lleva los botones) o None si falló."""
@@ -117,9 +118,11 @@ class Notifier:
                 log.warning("telegram (imágenes) respondió %s", r.status_code)
             payload: dict[str, object] = {
                 "chat_id": self.chat_id, "text": mask("📝 Caption que se publicaría:\n\n" + caption)[:4000],
-                "disable_notification": not buttons, "disable_web_page_preview": True}
+                "disable_notification": not (buttons or reply_markup), "disable_web_page_preview": True}
             if buttons:
                 payload["reply_markup"] = {"inline_keyboard": buttons}
+            elif reply_markup:
+                payload["reply_markup"] = reply_markup
             r2 = self.client.post(f"{base}/sendMessage", json=payload)
             if not ok or r2.status_code != 200:
                 return None

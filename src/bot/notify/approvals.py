@@ -1,8 +1,13 @@
-"""Modo aprobación (PUBLISH_MODE=approval): cada pieza llega a Telegram con botones Aprobar / Rechazar
-y solo se publica lo aprobado.
+"""Modo aprobación (PUBLISH_MODE=approval): cada pieza llega a Telegram y solo se publica lo aprobado.
 
-GitHub Actions no puede recibir webhooks, así que en cada run (cada 15 min) se leen los botones tocados
-con getUpdates (polling, gratis). El estado vive en la rama bot-state:
+GitHub Actions no puede recibir webhooks, así que en cada run se leen las respuestas con getUpdates
+(polling, gratis). Los toques de botones "inline" (callback_query) que nadie contesta en el momento
+desaparecen de la cola de Telegram en pocos minutos (comprobado el 13-dic-2026), así que la respuesta
+es un MENSAJE, que Telegram guarda 24 h:
+- Teclado de respuesta con "✅ #abcd Título" / "❌ #abcd" por cada pieza pendiente.
+- También vale responder (deslizar) al mensaje de la pieza con "sí" / "no", o escribir "sí" / "no"
+  si hay una sola pieza pendiente.
+El estado vive en la rama bot-state:
 - Job.approval: "" (sin pedir) | PENDING | APPROVED | REJECTED | EXPIRED
 - State.tg_update_offset: último update de Telegram procesado (no se procesa dos veces).
 Seguridad: solo se aceptan botones tocados desde TELEGRAM_CHAT_ID.
@@ -13,6 +18,7 @@ from __future__ import annotations
 import contextlib
 import hashlib
 import logging
+import re
 from datetime import datetime, timedelta
 from typing import TYPE_CHECKING, Any
 
@@ -33,6 +39,24 @@ STATUS_TEXT = {
     "EXPIRED": "⌛ Venció sin respuesta: no se publica.",
     "GONE": "Esta pieza ya no está disponible.",
 }
+
+
+YES = {"si", "sí", "s", "ok", "dale", "aprobar", "aprobado", "aprobada", "publicar", "publica", "✅", "👍"}
+NO = {"no", "n", "rechazar", "rechazado", "rechazada", "❌", "👎"}
+CODE_RE = re.compile(r"^\s*(✅|❌)\s*#([0-9a-f]{4})", re.I)
+
+
+def code(job: Job) -> str:
+    return (job.approval_token or approval_token(job))[:4]
+
+
+def keyboard(jobs: list[Job]) -> dict[str, object]:
+    """Teclado de respuesta con un par de botones por pieza pendiente (los toques llegan como mensajes)."""
+    if not jobs:
+        return {"remove_keyboard": True}
+    rows = [[{"text": f"✅ #{code(j)} {j.title[:24]}"}, {"text": f"❌ #{code(j)}"}] for j in jobs[-4:]]
+    return {"keyboard": rows, "resize_keyboard": True, "is_persistent": True,
+            "input_field_placeholder": "Tocá ✅ o ❌, o respondé sí / no a la pieza"}
 
 
 def approval_token(job: Job) -> str:
@@ -78,9 +102,11 @@ def request(ctx: Context, job: Job, *, dry: bool = False) -> bool:
         header += "\nSimulación: con DRY_RUN activo no se publica nada; los botones son de práctica."
     else:
         header += f"\nSi no respondés antes de las {deadline_hhmm(ctx, job)} (hora PY), no se publica."
-    buttons = [[{"text": "✅ Aprobar", "callback_data": f"ap:{tok}"}, {"text": "❌ Rechazar", "callback_data": f"rj:{tok}"}]]
-    msg_id = ctx.notifier.send_preview(job.local_files, header, job.caption_ig, buttons=buttons)
     job.approval_token = tok
+    header += f"\nCódigo #{code(job)}: tocá ✅ o ❌ en el teclado de abajo, o respondé sí / no a esta pieza."
+    others = [j for j in pending_jobs(ctx) if j.dedupe_key != job.dedupe_key]
+    markup = keyboard([*others, job]) if not dry else keyboard([job])
+    msg_id = ctx.notifier.send_preview(job.local_files, header, job.caption_ig, reply_markup=markup)
     job.approval_msg_id = msg_id
     if not dry:
         job.approval = "PENDING"
@@ -116,7 +142,7 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
     offset = int(getattr(ctx.state, "tg_update_offset", 0) or 0)
     try:
         r = http.get(f"{base}/getUpdates", params={"offset": offset + 1 if offset else 0, "timeout": 0,
-                                                   "allowed_updates": '["callback_query"]'})
+                                                   "allowed_updates": '["message","callback_query"]'})
     except httpx.HTTPError as exc:
         log.warning("telegram getUpdates: %s", type(exc).__name__)
         return 0
@@ -132,6 +158,9 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         ctx.state.tg_update_offset = max(int(getattr(ctx.state, "tg_update_offset", 0) or 0), uid)
         cq = upd.get("callback_query") or {}
         if not cq:
+            m = upd.get("message") or {}
+            if m and str((m.get("chat") or {}).get("id", "")) == chat:
+                applied += _text_decision(ctx, http, base, m)
             continue
         msg = cq.get("message") or {}
         if str((msg.get("chat") or {}).get("id", "")) != chat:
@@ -157,6 +186,53 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
     return applied
 
 
+def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any]) -> int:
+    """Aplica una respuesta escrita: '✅ #abcd …', '❌ #abcd', o sí/no (respondiendo a la pieza o si hay una sola)."""
+    text = str(m.get("text") or "").strip()
+    pending = pending_jobs(ctx)
+    action = ""
+    job: Job | None = None
+    hit = CODE_RE.match(text)
+    if hit:
+        action = "ap" if hit.group(1) == "✅" else "rj"
+        job = next((j for j in ctx.state.jobs.values() if code(j) == hit.group(2).lower() and j.approval_token), None)
+    else:
+        word = text.lower().strip(" .!¡")
+        if word in YES or word in NO:
+            action = "ap" if word in YES else "rj"
+            reply_to = (m.get("reply_to_message") or {}).get("message_id")
+            if reply_to:
+                job = next((j for j in ctx.state.jobs.values() if j.approval_msg_id == reply_to), None)
+            elif len(pending) == 1:
+                job = pending[0]
+            else:
+                _say(http, base, ctx, "Hay varias piezas esperando: tocá ✅ o ❌ en el teclado, o respondé sí / no "
+                                      "deslizando sobre la pieza.", keyboard(pending))
+                return 0
+    if not action:
+        return 0
+    if job is None:
+        _say(http, base, ctx, STATUS_TEXT["GONE"], keyboard(pending))
+        return 0
+    if job.approval != "PENDING":
+        status = job.approval if job.approval in STATUS_TEXT else "GONE"
+        if job.approval in ("", "DRY"):
+            status = "APPROVED_DRY" if action == "ap" else "REJECTED"   # práctica en DRY_RUN
+        _edit_status(ctx, job.approval_msg_id, status, http=http, markup=keyboard(pending))
+        return 0
+    job.approval = "APPROVED" if action == "ap" else "REJECTED"
+    job.approval_decided_at = iso(ctx.now)
+    log.info("pieza %s: %s por mensaje", job.dedupe_key, job.approval)
+    _edit_status(ctx, job.approval_msg_id, job.approval, http=http, markup=keyboard(pending_jobs(ctx)))
+    return 1
+
+
+def _say(http: httpx.Client, base: str, ctx: Context, text: str, markup: dict[str, object]) -> None:
+    with contextlib.suppress(httpx.HTTPError):
+        http.post(f"{base}/sendMessage", json={"chat_id": ctx.settings.secret("TELEGRAM_CHAT_ID"), "text": text,
+                                               "reply_markup": markup})
+
+
 def _answer(ctx: Context, http: httpx.Client, base: str, cq_id: str, text: str) -> None:
     with contextlib.suppress(httpx.HTTPError):
         http.post(f"{base}/answerCallbackQuery", json={"callback_query_id": cq_id, "text": text[:190]})
@@ -175,8 +251,9 @@ def notify(ctx: Context, message_id: Any, text: str) -> None:
         log.info("telegram (aviso de publicación): %s", type(exc).__name__)
 
 
-def _edit_status(ctx: Context, message_id: Any, status: str, http: httpx.Client | None = None) -> None:
-    """Quita los botones del mensaje y le agrega el resultado al final."""
+def _edit_status(ctx: Context, message_id: Any, status: str, http: httpx.Client | None = None,
+                 markup: dict[str, object] | None = None) -> None:
+    """Quita los botones del mensaje, responde con el resultado y actualiza el teclado de respuesta."""
     token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")
     chat = ctx.settings.secret("TELEGRAM_CHAT_ID")
     if not message_id or not token or not chat:
@@ -186,7 +263,8 @@ def _edit_status(ctx: Context, message_id: Any, status: str, http: httpx.Client 
     try:
         client.post(f"{base}/editMessageReplyMarkup", json={"chat_id": chat, "message_id": message_id,
                                                             "reply_markup": {"inline_keyboard": []}})
-        client.post(f"{base}/sendMessage", json={"chat_id": chat, "text": STATUS_TEXT[status],
-                                                 "reply_to_message_id": message_id, "disable_notification": True})
+        body: dict[str, Any] = {"chat_id": chat, "text": STATUS_TEXT[status], "reply_to_message_id": message_id}
+        body["reply_markup"] = markup if markup is not None else keyboard(pending_jobs(ctx))
+        client.post(f"{base}/sendMessage", json=body)
     except httpx.HTTPError as exc:
         log.info("telegram (estado de aprobación): %s", type(exc).__name__)
