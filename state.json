@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:46:59Z",
+ "updated_at": "2026-12-13T16:50:28Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
@@ -400,6 +400,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "",
    "approval_token": "",
    "approval_msg_id": null,
@@ -510,6 +513,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "",
    "approval_token": "",
    "approval_msg_id": null,
@@ -620,6 +626,9 @@
    "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "REJECTED",
    "approval_token": "c0771f710567",
    "approval_msg_id": 324,
@@ -722,6 +731,9 @@
    "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "REJECTED",
    "approval_token": "eabf886b7325",
    "approval_msg_id": 329,
@@ -825,6 +837,9 @@
    "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "REJECTED",
    "approval_token": "78aac275df16",
    "approval_msg_id": 335,
@@ -949,6 +964,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "APPROVED",
    "approval_token": "34ff3ab469ea",
    "approval_msg_id": 352,
@@ -1065,6 +1083,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "APPROVED",
    "approval_token": "20744cd63c23",
    "approval_msg_id": 415,
@@ -1267,6 +1288,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "APPROVED",
    "approval_token": "462a64ec8156",
    "approval_msg_id": 423,
@@ -1455,6 +1479,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "APPROVED",
    "approval_token": "d4294cc42c14",
    "approval_msg_id": 434,
@@ -1632,6 +1659,9 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
    "approval": "APPROVED",
    "approval_token": "c69a59e5075b",
    "approval_msg_id": 440,
@@ -1764,11 +1794,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29512-X8FsFKKiVh6m/GeBgemUjweVMIE\"",
-   "modified": "Sun, 13 Dec 2026 16:45:49 GMT",
+   "etag": "W/\"29512-1z0yDbtKnnedB8lxi7F1QgcoQB8\"",
+   "modified": "Sun, 13 Dec 2026 16:47:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "ole": {
@@ -1776,7 +1806,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "marca": {
@@ -1784,7 +1814,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "as": {
@@ -1792,7 +1822,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "espn": {
@@ -1808,7 +1838,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "as_int": {
@@ -1816,7 +1846,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1824,7 +1854,7 @@
    "modified": "Sun, 13 Dec 2026 16:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "bbc": {
@@ -1832,7 +1862,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -1840,7 +1870,7 @@
    "modified": "Sun, 13 Dec 2026 16:42:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "lanacion": {
@@ -1848,7 +1878,7 @@
    "modified": "Sun, 13 Dec 2026 16:46:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   },
   "apf_news": {
@@ -1856,7 +1886,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:46:51Z",
+   "last_try_at": "2026-12-13T16:50:23Z",
    "alerted": false
   }
  },
