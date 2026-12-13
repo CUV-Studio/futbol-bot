@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T17:00:47Z",
+ "updated_at": "2026-12-13T17:10:45Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T16:42:00Z",
-  "anthropic_cost_usd": 0.39894,
+  "anthropic_cost_usd": 0.40903,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -27,7 +27,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 8
+  "approvals_sent": 9
  },
  "tasks": {
   "maintenance": {
@@ -1676,6 +1676,97 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410": {
+   "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T17:10:39Z",
+   "updated_at": "2026-12-13T17:10:42Z",
+   "title": "Jugadores de Cerro Porteño que no funcionaron",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-14T17:10:31Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Jugadores de Cerro Porteño que no funcionaron",
+      "cuerpo": "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "voz",
+    "tema": "Jugadores de Cerro Porteño que no funcionaron",
+    "facts": [
+     "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "post",
+    "fuente": "ABC",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-jugadores-de-cerro-porteno-que-no-funcio"
+   },
+   "caption_ig": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC\n\n🔖 Guardalo para después.\n\n#cerroporteno #futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref 6F5A\n\n📷 Foto: Frank Ballesteros (Public domain, Wikimedia Commons) · editadas",
+   "caption_fb": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC\n\n🔖 Guardalo para después.\n\n#cerroporteno #futbol #futbolparaguayo\n\n📷 Foto: Frank Ballesteros (Public domain, Wikimedia Commons) · editadas",
+   "ref": "6F5A",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-porteno-que-no-funcio_202612131410/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-jugadores-de-cerro-porteno-que-no-funcio-202612131410/1-1797181842.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "6f5ac7ef348c",
+   "approval_msg_id": 459,
+   "approval_sent_at": "2026-12-13T17:10:45Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [
@@ -1839,19 +1930,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29512-Mf+znAChTM4y9WLqyfbHPaDqPTY\"",
-   "modified": "Sun, 13 Dec 2026 16:57:17 GMT",
+   "etag": "W/\"28503-Rk+XwCdCrXFST3RH0Ptk8/0gcNU\"",
+   "modified": "Sun, 13 Dec 2026 17:07:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2234-TkB2eT9Mm0xNQxVrABaObAyWJ8c\"",
+   "etag": "W/\"2234-MgRf2pCDQXbvtgz6SZTcggXPDKc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "marca": {
@@ -1859,15 +1950,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b055-CjkDXKp3Vq5kCJTwZ10lG67i1uw\"",
+   "etag": "W/\"b054-2KZk37agsPaeYD7MJr6q1kcMvv4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "espn": {
@@ -1883,7 +1974,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "as_int": {
@@ -1891,7 +1982,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1899,7 +1990,7 @@
    "modified": "Sun, 13 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "bbc": {
@@ -1907,23 +1998,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15571-RbBGMjTv7fB5jR07o8OPcuGmbyo\"",
-   "modified": "Sun, 13 Dec 2026 16:58:17 GMT",
+   "etag": "W/\"15571-p1XG5p+evm3JbtlOtEC99+bwlCM\"",
+   "modified": "Sun, 13 Dec 2026 17:04:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ac8d-L40wFrn/aqG4MUU44aN4YNdpjvA\"",
-   "modified": "Sun, 13 Dec 2026 16:59:02 GMT",
+   "etag": "W/\"8ac8b-XJVAmeI0lD5NsiT7L7ZQS1fMtmc\"",
+   "modified": "Sun, 13 Dec 2026 17:09:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -1931,7 +2022,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:00:37Z",
+   "last_try_at": "2026-12-13T17:10:31Z",
    "alerted": false
   }
  },
@@ -2111,7 +2202,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 7,
-    "redaccion": 1,
+    "redaccion": 3,
     "audio": 3
    }
   },
@@ -2675,26 +2766,72 @@
    "status": "descartada"
   }
  ],
- "auto_aprob": {},
+ "auto_aprob": {
+  "historial": {
+   "historia": [
+    {
+     "key": "HIST:olimpia-libertadores-1979:2026-12-13",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-13T12:30:37Z"
+    },
+    {
+     "key": "HIST:paraguay-sudamericano-1953:2026-12-13",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-13T12:30:38Z"
+    },
+    {
+     "key": "HIST:paraguay-mundial-2010:2026-12-13",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-13T13:30:32Z"
+    },
+    {
+     "key": "HIST:paraguay-copa-america-1979:2026-12-13",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-13T14:30:32Z"
+    }
+   ],
+   "dato_curioso": [
+    {
+     "key": "HIST:olimpia-tres-libertadores:2026-12-13",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-13T12:37:43Z"
+    }
+   ],
+   "resultado": [
+    {
+     "key": "POST:2506319",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-13T15:30:30Z"
+    },
+    {
+     "key": "POST:2494142",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-13T16:40:36Z"
+    },
+    {
+     "key": "POST:2494144",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-13T16:40:37Z"
+    }
+   ]
+  },
+  "pausado": "",
+  "hoy": {}
+ },
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {
-  "2fb2": {
-   "req": {
-    "tema": "Jugadores de Cerro Porteño que no funcionaron",
-    "texto": "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron",
-    "formato": "post",
-    "equipo": "Cerro Porteño",
-    "fuente": "ABC"
-   },
-   "at": "2026-12-13T17:00:37Z",
-   "transcripcion": "O sea, por ejemplo, si me creas un posteo de jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron. Eh fuente ABC, de 10, eh no sé qué más, que alguna fuente así confiable que puedas verificar y crear a partir de eso.",
-   "msg_id": 455
-  }
- },
+ "pedidos_voz": {},
  "fotos_pendientes": {},
- "tg_update_offset": 960378457,
+ "tg_update_offset": 960378458,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -2723,5 +2860,6 @@
    "otro": 0
   }
  },
- "first_live_date_py": "2026-12-13"
+ "first_live_date_py": "2026-12-13",
+ "weekly_followers": {}
 }
