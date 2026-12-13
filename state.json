@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T20:53:32Z",
+ "updated_at": "2026-12-13T21:00:54Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.74823,
+  "anthropic_cost_usd": 0.77579,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -52,6 +52,14 @@
    {
     "key": "PREVIA:2506324",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:53ead28beaa4a5673bdb45e20b7c8cf9f4b3dc49",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:a661d6a6d4fa0f6c4e601049582349edc1c94bad",
+    "reason": "redacción: NEWS:a661d6a6d4fa0f6c4e601049582349edc1c94bad: números que no están en los datos: 7; nombres que no están en la fuente: Podrán, Dejanos, Buscarán"
    }
   ],
   "breaker_opens": 0,
@@ -191,12 +199,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-13T20:40:31Z",
+   "last_poll_at": "2026-12-13T21:00:32Z",
    "kickoff_utc": "2026-12-13T19:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Crystal Palace",
    "away": "Manchester United",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-13T21:00:32Z",
    "previa": "EXPIRED",
    "post": "PENDING",
    "date_py": "2026-12-13",
@@ -2584,84 +2592,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:53ead28beaa4a5673bdb45e20b7c8cf9f4b3dc49",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-13T20:54:20Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:53ead28beaa4a5673bdb45e20b7c8cf9f4b3dc49",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-13T20:54:20Z",
-    "title": "A la quinta tampoco fue la vencida",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "A la quinta tampoco fue la vencida",
-     "summary": "Italia se lleva el Mundial Sub-17 con los goles de Jacopo Landi, Diego Perillo y Tommasso Casagrande.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Italia"
-     ],
-     "published": "2026-12-13T17:54:20Z",
-     "texto_fuente": "Italia se lleva el Mundial Sub-17 con los goles de Jacopo Landi, Diego Perillo y Tommasso Casagrande.\nA la quinta tampoco fue la vencida. El Mundial Sub-17 seguirá siendo la quimera del fútbol español, el único título que todavía tiene su hueco reservado en las vitrinas de la RFEF . Esta generación de la Rojita ilusionó al país con la posibilidad de completar la colección de copas, pero Italia fue mucha Italia . La pequeña Azzurra ya ganó el pasado Europeo Sub-17 y repite triunfo en la Copa del Mundo de Qatar demostrando que los problemas del fútbol italiano no residen en la ausencia de talento, sino en un problema estructural mucho más profundo. A España le queda la tranquilidad de saber que el futuro está asegurado. Este mismo año se ganó un Europeo Sub-19, un Mundial Sub-15 y se ha alcanzado una final del Mundial Sub-17. No hay motivos para llorar y sí mucho por lo que sonreír.\nLa suplencia de Emeka fue la gran sorpresa de Cubillo en el once. El del Granada siempre fue titular salvo en la goleada a Fiyi en el segundo partido y se le fue notando la fatiga a medida que avanzaba el torneo. La alternancia de Rafa Cruz e Ïu Martínez les hizo llegar más frescos y ocuparon los extremos. El resto del once fue el habitual, con Imga en el banquillo, al que no se esperaba de inicio bajo ninguna circunstancia tras recuperarse de una lesión que le apartó del equipo.\nItalia , por su parte, salió con su equipo de gala, con Pirello y Croci , su hombre estrella, formando dupla de ataque y un rombo en el medio que facilitaba su juego directo tras recuperación. Tanto que en la primera pérdida de España, Perillo buscó rápidamente a Landi a la espalda de la defensa y el mediapunta adelantó a la Azzurra con un disparo raso cruzado desde el interior del área.\nUn golpe directo a la barbilla en el primer asalto que no tumbó a la Rojita, que devolvió el derechazo de inmediato. Ni tres minutos pasaron cuando Ïu Martínez intentó deshacerse en el área de Albini con un control orientado y el defensa interceptó el balón con la mano. El árbitro no pitó nada, pero Cubillo pidió revisión y acabó entrando en razón: penalti claro. A Tunkara no le temblaron las piernas y empató desde los once metros.\nTras un inicio vertiginoso, el ritmo no frenó. Landi mandó un balón al poste al cuarto de hora y España bajó su bloque para evitar otra contra mortal, aunque ello implicara empezar cada jugada muy lejos del área rival. No fue un problema para la Selección , que no necesita galopar, si no ir al",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/a-la-quinta-tampoco-fue-la-vencida-f202612-n/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/a-la-quinta-tampoco-fue-la-vencida-f202612-n/"
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:a661d6a6d4fa0f6c4e601049582349edc1c94bad",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-13T21:46:54Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:a661d6a6d4fa0f6c4e601049582349edc1c94bad",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-13T21:46:54Z",
-    "title": "El Whitecaps de Andrés Cubas jugará segunda final seguida de MLS ante New England",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El Whitecaps de Andrés Cubas jugará segunda final seguida de MLS ante New England",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Whitecaps",
-      "Andrés Cubas",
-      "New England"
-     ],
-     "published": "2026-12-13T18:46:54Z",
-     "texto_fuente": "Con el mediocampista paraguayo Andrés Cubas jugando todo el partido, el Vancouver Whitecaps clasificó este sábado a su segunda final consecutiva de la liga norteamericana (MLS), en la que chocará con el New England Revolution.\nVancouver, derrotado el año pasado por el Inter Miami de Lionel Messi, peleará otra vez por el título tras su triunfo del sábado en la final de la Conferencia Oeste frente al St. Louis City por 2-0 .\nEn el Este, New England venció 2-0 al Charlotte FC y tendrá una nueva oportunidad de romper su maldición en finales de la MLS, tras cinco intentos fallidos.\nLea más: Mamelodi Sundowns tumba a Palmeiras en los penales y cita al PSG en la final\nDe esta forma, la MLS coronará a un campeón inédito en la final del 18 de diciembre , de la que Vancouver será anfitrión gracias a su mejor resultado en la fase regular.\nLíder en el Oeste, el Whitecaps avanza imparable en estos playoffs con un pleno de cuatro victorias , incluida la del sábado ante St. Louis City, materializada con un doblete de goles del estadounidense Brian White .\n¡De Bruno Caicedo para Brian White y se desata la locura en el BC Place! 🔥 Gran centro del ecuatoriano que remata White de cabeza para que los @WhitecapsFC tomen la delantera en la Final de Conferencia del Oeste. pic.twitter.com/ofqsuRBJlU\nEl delantero internacional abrió el marcador en el BC Place a los siete minutos de juego, en una acción originada por el ecuatoriano Bruno Caicedo. El extremo se plantó en el pico izquierdo del área de St. Louis y colocó un preciso centro que White peinó a la red. Müller estuvo cerca de ampliar la ventaja en el minuto 20, pero su remate de volea salió ligeramente desviado.\nLos 50.000 espectadores del BC Place respiraron cuando White colocó el 2-0 en el minuto 62 tras recibir un pase en el área de Müller.\nBrian White gets his BRACE and BC Place erupts! 🤯 2-0 to @WhitecapsFC in the Western Conference Final! 🤩 // Audi MLS Cup Playoffs pic.twitter.com/UlaOdNGAQy\nSt. Louis, que debutaba en una final de conferencia en sus cuatro años de historia, pagó el desacierto frente al arco de su referente ofensivo, el brasileño Rafael Navarro. Al exatacante de Palmeiras se le secó la pólvora en los playoffs tras la espectacular racha que firmó a su llegada a St. Louis en septiembre, con nueve goles en 12 partidos.\nMüller sigue siendo así la gran estrella internacional en pie en estas eliminatorias, después de las tempranas eliminaciones del Inter de Messi, el Chicago Fire de Robert Lewandowski y el s",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/el-whitecaps-de-andres-cubas-jugara-segunda-final-seguida-de-mls-ante-new-england/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/el-whitecaps-de-andres-cubas-jugara-segunda-final-seguida-de-mls-ante-new-england/"
-    }
-   }
-  },
-  {
    "dedupe_key": "POST:2514054",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -3232,19 +3162,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2e023-7QOnec5MwuwrS3YwyCn8GTBVCOA\"",
-   "modified": "Sun, 13 Dec 2026 20:52:58 GMT",
+   "etag": "W/\"2e023-95YVNWLq3tCnKtoJPlxozqxTjLk\"",
+   "modified": "Sun, 13 Dec 2026 21:00:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24d9-bScHemHf0ZLvg+uAg0Ad7QfWPVk\"",
+   "etag": "W/\"23ef-acnGoeweCFfzzR+jzbuEZ0CvAgs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "marca": {
@@ -3252,15 +3182,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8f5-0aFxNIQnSsSzYkGfCIUG0L5osd4\"",
+   "etag": "W/\"b857-G2yXl9Pb2d0yZ5PmgOV7XV64Qdw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "espn": {
@@ -3276,15 +3206,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4119-TlS1T/ggDfyM/Zgyf16KKiaLUEA\"",
+   "etag": "W/\"4117-KTbLByPDN69d0id6w3r5juWV8KY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3292,7 +3222,7 @@
    "modified": "Sun, 13 Dec 2026 20:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "bbc": {
@@ -3300,23 +3230,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebd-i9YHlZlmaankOk0Q65sIwuM68Nc\"",
-   "modified": "Sun, 13 Dec 2026 20:50:18 GMT",
+   "etag": "W/\"9ebd-exqrvdBoi7n4NOMoBV6xA2Ux4CQ\"",
+   "modified": "Sun, 13 Dec 2026 20:56:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86ea1-SpsrbjTlkl0Qww/rWMpnYBYPXU8\"",
-   "modified": "Sun, 13 Dec 2026 20:52:48 GMT",
+   "etag": "W/\"86ea1-Zqz8zBgNar28OiJrzzA3g3NqyKE\"",
+   "modified": "Sun, 13 Dec 2026 20:58:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -3324,7 +3254,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:53:28Z",
+   "last_try_at": "2026-12-13T21:00:32Z",
    "alerted": false
   }
  },
@@ -3354,6 +3284,12 @@
   },
   "POST_PARTIDO": {
    "consecutive_failures": 0,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  },
+  "NOTICIA": {
+   "consecutive_failures": 1,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
@@ -3641,8 +3577,8 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35,
-    "redaccion": 8,
+    "clasificacion": 36,
+    "redaccion": 10,
     "audio": 3
    }
   },
@@ -4885,6 +4821,16 @@
   {
    "title": "Bayern want Spurs winger Moore - Monday's gossip",
    "at": "2026-12-13T20:50:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Insólito: se le explotó el matafuegos dentro del auto de carreras",
+   "at": "2026-12-13T21:00:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bordalás: “Está claro que necesitamos jugadores”",
+   "at": "2026-12-13T21:00:32Z",
    "status": "descartada"
   }
  ],
