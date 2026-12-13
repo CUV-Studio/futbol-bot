@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:31:11Z",
+ "updated_at": "2026-12-13T16:42:26Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T16:42:00Z",
-  "anthropic_cost_usd": 0.33927,
+  "anthropic_cost_usd": 0.35595,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -1646,19 +1646,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a308-Wv8vIzt9kGkZ3JYzOWHtk9Pyde4\"",
-   "modified": "Sun, 13 Dec 2026 16:29:48 GMT",
+   "etag": "W/\"2a308-N1dueXTvDonH0vbOjZjKnUSMKt0\"",
+   "modified": "Sun, 13 Dec 2026 16:34:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2276-njq5h6cAFMASz+cx5ASj5Wcu5Dg\"",
+   "etag": "W/\"2234-1f6n+LEwPPHNIurkw95iw2YvEwI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "marca": {
@@ -1666,15 +1666,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b7a1-5aeUxX08aHWgOXKdtp/QJs1KR8E\"",
+   "etag": "W/\"b4fe-EAoHZOI2uRLNylR1Jb1WXBI6LWE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "espn": {
@@ -1690,7 +1690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "as_int": {
@@ -1698,7 +1698,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1706,7 +1706,7 @@
    "modified": "Sun, 13 Dec 2026 16:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   },
   "bbc": {
@@ -1714,7 +1714,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:30:38Z",
+   "last_try_at": "2026-12-13T16:42:11Z",
+   "alerted": false
+  },
+  "abc_futbol": {
+   "etag": "W/\"16367-A90n+zVbtlGQdRp+5kuIMqUx9/g\"",
+   "modified": "Sun, 13 Dec 2026 16:34:17 GMT",
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T16:42:11Z",
+   "alerted": false
+  },
+  "lanacion": {
+   "etag": "W/\"8ccdf-I6y0c7MOPudnvmvr/vWAWG1ofXU\"",
+   "modified": "Sun, 13 Dec 2026 16:40:16 GMT",
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T16:42:11Z",
+   "alerted": false
+  },
+  "apf_news": {
+   "etag": "W/\"20cd4-j7UCK9V5RAdK4CIsS4mRWDFpKn4\"",
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T16:42:11Z",
    "alerted": false
   }
  },
@@ -1893,7 +1917,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 2,
+    "clasificacion": 4,
     "redaccion": 1,
     "audio": 2
    }
@@ -2310,6 +2334,61 @@
   {
    "title": "La peligrosa acción de Ferrari dentro del área por la que vio la expulsión",
    "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Córdoba - Castellón, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Sociedad - Getafe, en directo: LaLiga EA Sports hoy en vivo",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal volvió al triunfo y le sacó seis de ventaja al City en la Premier",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Granada - Girona, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oblak: “Esto no puede pasar, no nos pueden meter goles así”",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carles Manso: “Si el equipo baja un poco el nivel sufre mucho”",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Liga Nacional: ganaron Olímpico, Platense e Independiente Oliva",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Qué largo parece el invierno",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Más expulsiones que ocasiones entre Eibar y Sporting",
+   "at": "2026-12-13T16:42:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paso gigante de la Lazio",
+   "at": "2026-12-13T16:42:11Z",
    "status": "descartada"
   }
  ],
