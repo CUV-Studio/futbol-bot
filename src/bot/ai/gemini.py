@@ -20,6 +20,7 @@ import httpx
 from pydantic import BaseModel, ValidationError
 
 from ..pillars.base import Candidate
+from . import usage as usage_log
 from .client import AIRefusal, CostCallback, TemplateWriter, brief_for, expected_slides
 from .heuristics import HeuristicClassifier
 from .quota import GeminiQuota, parse_429
@@ -188,9 +189,10 @@ class GeminiAI:
             self.quota.count(model, purpose)
             data = r.json()
             usage = data.get("usageMetadata", {})
-            if self.on_usage:
+            if self.on_usage:   # el "pensamiento" de Gemini se cobra como salida
                 self.on_usage(model, int(usage.get("promptTokenCount", 0)),
-                              int(usage.get("candidatesTokenCount", 0)), 0, 0)
+                              int(usage.get("candidatesTokenCount", 0)) + int(usage.get("thoughtsTokenCount", 0)),
+                              0, 0)
             cands = data.get("candidates") or []
             if not cands:
                 raise AIRefusal(f"Gemini bloqueó la respuesta: {data.get('promptFeedback')}")
@@ -247,9 +249,10 @@ class GeminiAI:
         import base64
 
         part = {"inlineData": {"mimeType": mime, "data": base64.b64encode(audio).decode()}}
-        out = self._call((PROMPTS / "pedido_voz.md").read_text(encoding="utf-8"),
-                         "Transcribí este audio y armá el pedido.", PedidoVoz, extra_parts=[part],
-                         purpose="audio")
+        with usage_log.pieza("pedido_audio"):
+            out = self._call((PROMPTS / "pedido_voz.md").read_text(encoding="utf-8"),
+                             "Transcribí este audio y armá el pedido.", PedidoVoz, extra_parts=[part],
+                             purpose="audio")
         assert isinstance(out, PedidoVoz)
         return out
 
@@ -258,7 +261,8 @@ class GeminiAI:
         user = (f"<titulares_recientes>\n{recent}\n</titulares_recientes>\n\n"
                 f"<nuevo>\nTítulo: {title}\nResumen: {summary[:800]}\n</nuevo>")
         try:
-            out = self._call(self.system_classifier, user, Clasificacion, purpose="clasificacion")
+            with usage_log.pieza("filtro_noticias"):
+                out = self._call(self.system_classifier, user, Clasificacion, purpose="clasificacion")
         except IASinCupo as exc:
             log.warning("clasificación sin IA (%s): %s", exc, title[:80])
             self.quota.event("heuristica")
@@ -279,7 +283,8 @@ class GeminiAI:
                 f"Hay {len(items)} titulares nuevos. Devolvé en items una clasificación por cada <nuevo>, con su "
                 "número en n. es_duplicado y duplicado_de se refieren SOLO a titulares_recientes.")
         try:
-            out = self._call(self.system_classifier, user, ClasificacionLote, purpose="clasificacion")
+            with usage_log.pieza("filtro_noticias"):
+                out = self._call(self.system_classifier, user, ClasificacionLote, purpose="clasificacion")
         except IASinCupo as exc:
             log.warning("clasificación en lote sin IA: %s", exc)
             self.quota.event("heuristica", len(items))
@@ -324,7 +329,8 @@ class GeminiAI:
                     f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>")
             if feedback:
                 user += f"\n\nTu intento anterior no pasó la validación. Corregí esto: {feedback}"
-            piece = self._call(self.system_writer, user, Pieza)
+            with usage_log.pieza(usage_log.pieza_de(candidate)):
+                piece = self._call(self.system_writer, user, Pieza)
             assert isinstance(piece, Pieza)
             piece.pilar = candidate.pillar
             piece.hashtags = [h.lstrip("#").replace(" ", "") for h in piece.hashtags]

@@ -37,6 +37,8 @@ class StateStore(Protocol):
     def load_seen(self) -> dict[str, str]: ...
     def save_seen(self, seen: dict[str, str]) -> None: ...
     def read_published(self) -> list[dict[str, Any]]: ...
+    def append_ai_usage(self, record: dict[str, Any]) -> None: ...
+    def read_ai_usage(self) -> list[dict[str, Any]]: ...
     def prune(self, now: datetime, archive_days: int) -> int: ...
     @property
     def root(self) -> Path: ...
@@ -125,6 +127,22 @@ class FileStateStore:
 
     def append_dry_run(self, record: dict[str, Any]) -> None:
         self._append("dry_run.jsonl", record)
+
+    # ---- gasto de IA (ia_gasto.jsonl): una línea por llamada, sin claves ni textos ------------
+    def append_ai_usage(self, record: dict[str, Any]) -> None:
+        self._append("ia_gasto.jsonl", record)
+
+    def read_ai_usage(self) -> list[dict[str, Any]]:
+        return _read_jsonl(self._root / "ia_gasto.jsonl")
+
+    def prune_ai_usage(self, now: datetime, keep_days: int) -> int:
+        path = self._root / "ia_gasto.jsonl"
+        records = _read_jsonl(path)
+        cutoff = now - timedelta(days=keep_days)
+        keep = [r for r in records if (ts := parse_iso(r.get("at"))) is None or ts >= cutoff]
+        if len(keep) < len(records):
+            atomic_write(path, "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in keep))
+        return len(records) - len(keep)
 
     def read_published(self) -> list[dict[str, Any]]:
         out: list[dict[str, Any]] = []

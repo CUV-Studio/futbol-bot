@@ -12,6 +12,7 @@ from typing import Any, Protocol
 import anthropic
 
 from ..pillars.base import Candidate
+from . import usage as usage_log
 from .schemas import Clasificacion, Pieza, Slide
 from .validators import PiezaInvalida, validate_piece
 
@@ -156,7 +157,8 @@ class ClaudeAI:
                 output_config={"effort": self.cfg.get("effort_filter", "low")},
                 output_format=Clasificacion,
             )
-            self._usage(model, resp)
+            with usage_log.pieza("filtro_noticias"):
+                self._usage(model, resp)
             if resp.stop_reason == "refusal":
                 raise AIRefusal("el clasificador rechazó el ítem")
             if resp.stop_reason == "max_tokens" and attempt == 0:
@@ -193,7 +195,8 @@ class ClaudeAI:
             )
         else:
             resp = self.client.messages.parse(**kwargs)
-        self._usage(model, resp)
+        with usage_log.pieza(usage_log.pieza_de(candidate)):
+            self._usage(model, resp)
         return resp, model
 
     def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:

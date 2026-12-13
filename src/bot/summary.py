@@ -31,7 +31,11 @@ def build_summary(ctx: Context) -> str:
     if learned:
         lines.append(learned)
     lines.append(f"API-Football restantes: {ctx.state.daily.apifootball_remaining}")
-    lines.append(f"Gasto estimado Anthropic: {ctx.state.daily.anthropic_cost_usd:.3f} USD")
+    from .ai import usage
+    try:
+        lines.append(usage.reporte(ctx.store.read_ai_usage(), today, compacto=True))
+    except Exception:  # noqa: BLE001 - el resumen sale igual
+        lines.append(f"IA: costo real {ctx.state.daily.anthropic_cost_usd:.3f} USD")
     if ctx.state.ai_quota.get("dia"):
         from .ai.quota import GeminiQuota
         lines.append(GeminiQuota(ctx.settings.section("ai"), ctx.state.ai_quota,

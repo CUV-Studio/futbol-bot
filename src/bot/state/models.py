@@ -36,7 +36,8 @@ class Daily(_M):
     published_count: int = 0
     published_high_post: int = 0
     last_published_at: str | None = None
-    anthropic_cost_usd: float = 0.0
+    anthropic_cost_usd: float = 0.0      # costo REAL de IA del día (lo que se cobra); Gemini gratis = 0
+    ia_costo_lista_usd: float = 0.0      # lo que costaría a precio de lista (para análisis)
     apifootball_remaining: int | None = None
     discarded: list[dict[str, str]] = Field(default_factory=list)
     breaker_opens: int = 0

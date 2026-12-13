@@ -91,11 +91,18 @@ ai:
   effort_writer: medium
   max_tokens_filter: 1024
   max_tokens_writer: 8000
+  # Tope diario de costo REAL de IA (lo que se cobra). Gemini en plan gratis cuenta 0 y no lo consume.
   daily_budget_usd: 1.0
-  # USD por millón de tokens (entrada, salida). Actualizar si cambian los precios.
+  gemini_pago: false   # true solo si el proyecto de Google AI Studio tiene facturación activada
+  gasto_dias: 120      # días que se guardan en ia_gasto.jsonl (rama bot-state)
+  # USD por millón de tokens (entrada, salida), precio de lista. Sirve para el costo real (Claude) y para
+  # estimar "si fuera pago" (Gemini). Gemini: aistudio.google.com/docs/pricing, consultado 13-dic-2026
+  # (3.8 Flash sube a 1.50/7.50 desde el 1-ene-2027).
   prices:
     claude-haiku-5-5: [0.10, 0.50]
     claude-sonnet-5-5: [2.0, 10.0]
+    gemini-3.8-flash: [0.75, 3.75]
+    gemini-3.5-flash-lite: [0.30, 2.50]
   max_words_per_slide: 25
   allowed_names: [Cancha, Sur, Instagram, Facebook]   # nombres que pueden aparecer aunque no estén en la fuente
   gemini_min_interval_seconds: 5   # mínimo entre pedidos; además se respeta el rpm de cada modelo
