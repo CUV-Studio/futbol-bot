@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:01:48Z",
+ "updated_at": "2026-12-13T16:13:55Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T15:31:08Z",
-  "anthropic_cost_usd": 0.27773,
+  "anthropic_cost_usd": 0.29008,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -52,10 +52,10 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "kickoff_utc": "2026-12-13T14:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Arsenal",
    "away": "Bournemouth",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-13T16:10:27Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-13",
@@ -98,10 +98,10 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "kickoff_utc": "2026-12-13T14:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Brighton and Hove Albion",
    "away": "Everton",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-13T16:10:27Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-13",
@@ -1267,19 +1267,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"313f4-Tl+lZvaaux2ROIon+ZOJqiJ1cjQ\"",
-   "modified": "Sun, 13 Dec 2026 15:57:16 GMT",
+   "etag": "W/\"2a308-HnfQCAiUl0rHbI17wqIK/ufJS7Q\"",
+   "modified": "Sun, 13 Dec 2026 16:02:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2277-6vDVRl1tbReu0S2gNEnKy38gLQA\"",
+   "etag": "W/\"21e1-JTwXqRGLD1FhXIJupNL9yF829x8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "marca": {
@@ -1287,15 +1287,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be6c-ddeqyNCFtYH9Ad9WcRYEUSsKIDA\"",
+   "etag": "W/\"be73-DH02+9GebevkhWyIo9Ibu/Fl1xc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "espn": {
@@ -1311,7 +1311,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "as_int": {
@@ -1319,7 +1319,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1327,7 +1327,7 @@
    "modified": "Sun, 13 Dec 2026 16:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   },
   "bbc": {
@@ -1335,7 +1335,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:00:39Z",
+   "last_try_at": "2026-12-13T16:10:29Z",
    "alerted": false
   }
  },
@@ -1711,6 +1711,16 @@
   {
    "title": "Volvió el suéter rojo de D'Onofrio en la final de River en La Plata",
    "at": "2026-12-13T14:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "España - Italia, en directo: final del Mundial Sub-17 y última hora, hoy en vivo",
+   "at": "2026-12-13T16:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Belgrano: el Gigante de Alberdi amaneció embanderado a una semana de otra final que jugará con River",
+   "at": "2026-12-13T16:10:29Z",
    "status": "descartada"
   }
  ],
