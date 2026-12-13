@@ -146,6 +146,9 @@ class PhotoFinder:
                     return None
                 author = " ".join(TAG_RE.sub(" ", str((meta.get("Artist") or {}).get("value", ""))).split())
                 author = re.sub(r"\s*\(talk\)|\s*\(discusión\)", "", author)
+                # firmas de wiki: "Bruno ( Bruno18 15:15, 31 August 2007 (UTC))" -> "Bruno"
+                author = re.sub(r"\s*\(?\s*\S*\s*\d{1,2}:\d{2}, \d{1,2} \w+ \d{4} \(UTC\)\)?", "", author)
+                author = re.sub(r"\s*\(\s*\)", "", author).strip(" (")
                 half = len(author) // 2
                 if author[:half].strip() and author[:half].strip() == author[half:].strip():
                     author = author[:half].strip()   # Commons a veces repite el texto
