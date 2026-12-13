@@ -24,3 +24,10 @@ feeds:
   - {name: versus, label: "Versus", url: "https://www.versus.com.py/feed", lang: es, weight: 1.0, enabled: false, trusted: false}
   - {name: tigo_sports, label: "Tigo Sports", url: "https://www.tigosports.com.py/feed/", lang: es, weight: 1.0, enabled: false, trusted: false}
   - {name: apf, label: "APF", url: "https://www.apf.org.py/feed", lang: es, weight: 1.1, enabled: false, trusted: true}
+  - {name: ultimahora_rss2, label: "Última Hora", url: "https://www.ultimahora.com/rss/deportes", lang: es, weight: 1.2, enabled: false, trusted: false}
+  - {name: ultimahora_feed, label: "Última Hora", url: "https://www.ultimahora.com/feed", lang: es, weight: 1.2, enabled: false, trusted: false}
+  - {name: lanacion_rss2, label: "La Nación", url: "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: lanacion_dep2, label: "La Nación", url: "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/deportes/?outputType=xml", lang: es, weight: 1.2, enabled: false, trusted: false}
+  - {name: hoy_dep2, label: "Hoy", url: "https://www.hoy.com.py/arc/outboundfeeds/rss/category/deportes/?outputType=xml", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: d10, label: "D10", url: "https://www.d10.com.py/feed/", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: apf_news, label: "APF", url: "https://www.apf.org.py/rss", lang: es, weight: 1.1, enabled: false, trusted: true}
