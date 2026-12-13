@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T19:40:38Z",
+ "updated_at": "2026-12-13T19:50:53Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.64905,
+  "anthropic_cost_usd": 0.66097,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -47,6 +47,10 @@
    },
    {
     "key": "PREVIA:2494145",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "PREVIA:2506324",
     "reason": "caducado en cola"
    }
   ],
@@ -284,7 +288,7 @@
    "home": "Real Madrid",
    "away": "Osasuna",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "EXPIRED",
    "post": "PENDING",
    "date_py": "2026-12-13",
    "data": {
@@ -2534,61 +2538,6 @@
    }
   },
   {
-   "dedupe_key": "PREVIA:2506324",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-13T19:45:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:2506324",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-13T19:45:00Z",
-    "title": "Real Madrid vs Osasuna",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 2506324,
-     "status": "NS",
-     "kickoff_utc": "2026-12-13T20:00:00Z",
-     "hora_py": "17:00",
-     "fecha_py": "domingo 13/12",
-     "date_py": "2026-12-13",
-     "venue": "Estadio Santiago Bernabéu",
-     "city": null,
-     "league": {
-      "id": 140,
-      "name": "Spanish La Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "Spain"
-     },
-     "home": {
-      "id": 133738,
-      "name": "Real Madrid",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
-     },
-     "away": {
-      "id": 133730,
-      "name": "Osasuna",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 2506324
-    }
-   }
-  },
-  {
    "dedupe_key": "POST:2514054",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -2998,19 +2947,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2148a-jEIo1viavDrH6y0HVUeYR2XK4wU\"",
-   "modified": "Sun, 13 Dec 2026 19:37:34 GMT",
+   "etag": "W/\"2cd1a-9L/8DwwcR5KN56H7hRkdhUqs/PY\"",
+   "modified": "Sun, 13 Dec 2026 19:49:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2365-rxXZLBcMWNAv3t+QijwfhdUC4S4\"",
+   "etag": "W/\"23a6-m51wn/+Xtk/ypbu8vU3rfhmL4+M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "marca": {
@@ -3018,15 +2967,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b6af-N73kDMgNCKaTyGqxHkP7tbRT2NY\"",
+   "etag": "W/\"b6ef-SIY0QmQoor3QXqqds8h4oBgSMQQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "espn": {
@@ -3042,15 +2991,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4462-1fMIu/OVqFm8QjGK3f0xe/pd4BQ\"",
+   "etag": "W/\"40b8-RIPGYLi6dQGTqtMQE7tdISSd/eQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3058,7 +3007,7 @@
    "modified": "Sun, 13 Dec 2026 19:30:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "bbc": {
@@ -3066,23 +3015,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebd-Qe7Fv8lFmbEAVySQgZuBjZHE87s\"",
-   "modified": "Sun, 13 Dec 2026 19:40:18 GMT",
+   "etag": "W/\"9ebd-8h1NLgd+uzle7TWAdy1YzGCOKgQ\"",
+   "modified": "Sun, 13 Dec 2026 19:46:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86836-VT2Kw7b015ntPZSMVRtz9EX9ykc\"",
-   "modified": "Sun, 13 Dec 2026 19:38:52 GMT",
+   "etag": "W/\"89c65-W778TwauV32bKbVttF5BSIJ2NDQ\"",
+   "modified": "Sun, 13 Dec 2026 19:50:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -3090,7 +3039,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:40:31Z",
+   "last_try_at": "2026-12-13T19:50:29Z",
    "alerted": false
   }
  },
@@ -3407,7 +3356,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 25,
+    "clasificacion": 27,
     "redaccion": 6,
     "audio": 3
    }
@@ -4471,6 +4420,36 @@
   {
    "title": "Aguirre 'recluta' a Obed Vargas para el Valencia",
    "at": "2026-12-13T19:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nápoles - Milan, en directo: Serie A, hoy en vivo",
+   "at": "2026-12-13T19:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lyon - Marsella, en directo: Ligue 1, hoy en vivo",
+   "at": "2026-12-13T19:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Meli Salinas, el coraje de reinventarse",
+   "at": "2026-12-13T19:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El giro de Gio González, el héroe de River de último minuto",
+   "at": "2026-12-13T19:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A 28 años de su debut en San Lorenzo, Leandro Romagnoli fue oficializado como DT de Gimnasia de Jujuy",
+   "at": "2026-12-13T19:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+   "at": "2026-12-13T19:50:29Z",
    "status": "descartada"
   }
  ],
