@@ -24,6 +24,22 @@ pedido: Olimpia, campeón del Clausura 2026 | Olimpia ganó el Clausura 2026 | L
 - El bot lo lee en la siguiente corrida (cada ~10 min), te confirma "📝 Pedido recibido" y enseguida
   te llega la pieza para aprobar. Si falta algo, te responde qué falta.
 
+## Opción 1b: por audio de Telegram
+
+Mandale al bot una **nota de voz** contando el pedido, por ejemplo: *"Haceme un post: Cerro Porteño cumple años,
+fue fundado el 1 de octubre de 1912, fuente la web del club"*.
+
+1. En la siguiente corrida (cada ~10 min) el bot lo escucha y te responde **"🎙️ Entendí: …"** con el tema,
+   los datos y el formato que entendió.
+2. Si está bien, tocá **✅ pedido #xxxx** (o respondé "sí" a ese mensaje). Si no, **❌ pedido #xxxx** y mandalo de nuevo.
+3. Con tu ✅ se arma la pieza (en la corrida siguiente) y te llega para aprobar como cualquier otra.
+   En total son unos 10 a 20 minutos desde el audio hasta la pieza.
+
+Límites: audios de hasta 3 minutos. La transcripción usa el plan gratis de Gemini (el mismo secreto
+`GEMINI_API_KEY`, sin costo), que comparte cupo con la redacción de noticias: si no hay cupo, el bot te avisa
+y te pide que lo escribas. El bot solo usa lo que dijiste; si no entiende un pedido, te dice lo que escuchó.
+Lo que no confirmes en 12 h se descarta.
+
 ## Opción 2: desde GitHub (formulario)
 
 1. En el repo: **Actions → pedido → Run workflow**.

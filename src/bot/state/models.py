@@ -152,6 +152,7 @@ class State(_M):
     news_pending: list[dict[str, Any]] = Field(default_factory=list)   # esperan segunda fuente (6 h)
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
+    pedidos_voz: dict[str, dict[str, Any]] = Field(default_factory=dict)  # código -> pedido por audio sin confirmar
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)

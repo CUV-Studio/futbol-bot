@@ -292,13 +292,19 @@ def _drop(ctx: Context, cand: Candidate, exc: Exception) -> None:
 
 
 def take_pedidos(ctx: Context) -> int:
-    """Encola los pedidos del editor: el del workflow manual (PEDIDO_*) y los mensajes 'pedido:' de Telegram."""
+    """Encola los pedidos del editor: el del workflow manual (PEDIDO_*), los mensajes 'pedido:' de Telegram y los
+    audios ya confirmados con ✅ (un audio nuevo se transcribe y primero se confirma lo entendido)."""
     added = 0
     req = pedido.from_env(ctx)
     if req is not None:
         ok, msg = pedido.add(ctx, req, "workflow")
         ctx.notifier.send("INFO" if ok else "WARN", msg)
         added += ok
+    pedido.expire_voice(ctx)
+    for ok, code in ctx.stats.pop("pedidos_conf", []) or []:
+        added += pedido.handle_confirmation(ctx, ok, code)
+    for voice in ctx.stats.pop("pedidos_voz", []) or []:
+        pedido.handle_voice(ctx, voice)
     for text in ctx.stats.pop("pedidos_tg", []) or []:
         ok, msg = pedido.add(ctx, pedido.parse_message(text), "telegram")
         ctx.notifier.send("INFO" if ok else "WARN", msg if ok else f"{msg}\n\n{pedido.AYUDA}")

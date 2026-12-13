@@ -21,7 +21,7 @@ en **Instagram** y en tu **Página de Facebook** con la Graph API de Meta, invit
 | `HISTORIA_DATO` | Historias del banco curado `config/historias.yaml` | 11:00 y 17:00 PY |
 | `LEGIONARIOS` ⭐ | “Legionarios del finde”: cómo les fue a los paraguayos en el exterior | Lunes 09:00 PY |
 
-**¿Querés una pieza puntual?** Escribile al bot de Telegram `pedido: tema | dato | dato` o usá
+**¿Querés una pieza puntual?** Escribile al bot de Telegram `pedido: tema | dato | dato`, mandale un audio o usá
 **Actions → pedido**. Llega para aprobar con ✅/❌ como cualquier otra. Guía: [docs/PEDIDOS.md](docs/PEDIDOS.md).
 
 Reglas anti-spam: 45 min entre posts, silencio de 02:00 a 07:00 salvo resultados importantes, y **tope diario con

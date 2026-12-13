@@ -41,3 +41,6 @@
     desde `TELEGRAM_CHAT_ID`). Se arma como `HISTORIA_DATO` con `data.pedido=true`: solo con los datos del editor o
     el texto de un link; la IA se valida contra esos datos (números y nombres) y, si no pasa, se usa la plantilla.
     Siempre pide aprobación, aunque `PUBLISH_MODE=auto`. Historias 9:16 de IG: pendiente.
+    Audios: la nota de voz se manda a Gemini (gratis, mismo `GEMINI_API_KEY`) que devuelve transcripción + pedido
+    estructurado; el bot responde "Entendí: …" y solo arma la pieza con "✅ pedido #código" (doble confirmación,
+    porque la transcripción puede fallar). Sin cupo o sin clave, pide que lo escriba.

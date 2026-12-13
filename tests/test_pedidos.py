@@ -109,3 +109,91 @@ def test_pedido_del_workflow_por_entorno(ctx: Context) -> None:
     q = pedido.queued(ctx)[0]
     data = json.loads(json.dumps(q.candidate))["data"]
     assert data["formato"] == "dato" and data["etiqueta"] == "Dato curioso" and data["origen"] == "workflow"
+
+
+class FakeEar:
+    def __init__(self, tema: str = "Cerro Porteño cumple 114 años") -> None:
+        self.tema = tema
+
+    def transcribe_pedido(self, audio: bytes, mime: str = "audio/ogg") -> object:
+        from bot.ai.schemas import PedidoVoz
+        assert audio == b"OGG" and mime == "audio/ogg"
+        return PedidoVoz(transcripcion="haceme un post: Cerro Porteño cumple 114 años, fue fundado en 1912",
+                         tema=self.tema, datos=["Cerro Porteño fue fundado en 1912"] if self.tema else [],
+                         formato="post", equipo="Cerro Porteño", fuente="")
+
+
+def _voice_update(update_id: int = 20) -> dict[str, object]:
+    return {"update_id": update_id, "message": {"message_id": 30, "chat": {"id": 4242},
+                                                "voice": {"file_id": "F1", "file_unique_id": "U1", "duration": 12,
+                                                          "mime_type": "audio/ogg"}}}
+
+
+@respx.mock
+def test_audio_se_confirma_antes_de_armar(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.writer = FakeEar()  # type: ignore[assignment]
+    respx.get(f"{TG}/getFile").respond(json={"ok": True, "result": {"file_path": "voice/f.oga"}})
+    respx.get("https://api.telegram.org/file/botTGTOKEN99/voice/f.oga").respond(content=b"OGG")
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [_voice_update()]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert not pedido.queued(ctx)          # todavía no: primero confirma lo entendido
+    code = next(iter(ctx.state.pedidos_voz))
+    body = json.loads(r["msg"].calls.last.request.content)
+    assert "Entendí" in body["text"] and "Cerro Porteño fue fundado en 1912" in body["text"]
+    assert body["reply_markup"]["keyboard"][-1][0]["text"] == f"✅ pedido #{code}"
+    assert ctx.state.pedidos_voz[code]["msg_id"] == 501
+    # responde "sí" deslizando sobre el mensaje de "Entendí"
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 21, "message": {"message_id": 31, "chat": {"id": 4242}, "text": "sí",
+                                      "reply_to_message": {"message_id": 501}}}]})
+    assert approvals.poll(ctx) == 0
+    assert app.take_pedidos(ctx) == 1
+    q = pedido.queued(ctx)[0]
+    assert q.candidate["data"]["origen"] == "voz" and q.candidate["n_slides"] == 1 and not ctx.state.pedidos_voz
+
+
+@respx.mock
+def test_audio_rechazado_o_sin_entender(ctx: Context, tmp_path: Path) -> None:
+    _setup(ctx, tmp_path)
+    ctx.writer = FakeEar()  # type: ignore[assignment]
+    respx.get(f"{TG}/getFile").respond(json={"ok": True, "result": {"file_path": "voice/f.oga"}})
+    respx.get("https://api.telegram.org/file/botTGTOKEN99/voice/f.oga").respond(content=b"OGG")
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [_voice_update()]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    code = next(iter(ctx.state.pedidos_voz))
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 22, "message": {"message_id": 32, "chat": {"id": 4242}, "text": f"❌ pedido #{code}"}}]})
+    approvals.poll(ctx)
+    assert app.take_pedidos(ctx) == 0 and not pedido.queued(ctx) and not ctx.state.pedidos_voz
+    # audio que no es un pedido: no queda nada pendiente
+    ctx.writer = FakeEar(tema="")  # type: ignore[assignment]
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [_voice_update(23)]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert not ctx.state.pedidos_voz
+
+
+@respx.mock
+def test_audio_sin_gemini_pide_que_lo_escriba(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [_voice_update()]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert "GEMINI_API_KEY" in json.loads(r["msg"].calls.last.request.content)["text"]
+    assert not ctx.state.pedidos_voz
+
+
+@respx.mock
+def test_gemini_recibe_el_audio_en_linea() -> None:
+    from bot.ai.gemini import BASE, GeminiAI
+    out = {"transcripcion": "hola", "tema": "Tema", "datos": ["dato"], "formato": "carrusel", "equipo": "",
+           "fuente": ""}
+    route = respx.post(f"{BASE}/m:generateContent").respond(json={"candidates": [
+        {"finishReason": "STOP", "content": {"parts": [{"text": json.dumps(out)}]}}]})
+    ai = GeminiAI({"model_gemini": "m"}, "k", sleep=lambda s: None)
+    res = ai.transcribe_pedido(b"OGG")
+    parts = json.loads(route.calls.last.request.content)["contents"][0]["parts"]
+    assert parts[0]["inlineData"] == {"mimeType": "audio/ogg", "data": "T0dH"} and res.tema == "Tema"

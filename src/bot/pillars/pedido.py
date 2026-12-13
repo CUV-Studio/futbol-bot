@@ -16,12 +16,14 @@ Reglas:
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import re
 import unicodedata
 from datetime import timedelta
 from typing import Any
 
+from ..clock import iso, parse_iso
 from ..context import Context
 from ..media.photos import OWN_DIR
 from .base import Candidate
@@ -33,6 +35,7 @@ PREFIX = "PEDIDO:"
 FORMATOS = ("post", "carrusel", "dato")
 OPTION_RE = re.compile(r"^\s*(formato|fotos?|equipo|fuente|link|etiqueta)\s*[:=]\s*(.+?)\s*$", re.I)
 URL_RE = re.compile(r"^https?://\S+$", re.I)
+CONFIRM_RE = re.compile(r"^\s*(✅|❌)\s*pedido\s*#([0-9a-f]{4})", re.I)
 TRIGGER_RE = re.compile(r"^\s*/?pedido(?:@\w+)?\b\s*[:\-–]?\s*", re.I)
 
 AYUDA = (
@@ -185,3 +188,127 @@ def add(ctx: Context, req: dict[str, str], origen: str) -> tuple[bool, str]:
 
 def queued(ctx: Context) -> list[Any]:
     return [q for q in ctx.state.queue if q.dedupe_key.startswith(PREFIX)]
+
+
+# ---- pedidos por nota de voz ----------------------------------------------------------------
+MAX_AUDIO_SECONDS = 180          # notas más largas: se pide que lo escriba o lo parta
+MAX_AUDIO_BYTES = 8 * 1024 * 1024
+VOZ_TTL_HOURS = 12
+
+
+def _tg(ctx: Context) -> tuple[str, str]:
+    token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")
+    return (f"https://api.telegram.org/bot{token}" if token else ""), ctx.settings.secret("TELEGRAM_CHAT_ID")
+
+
+def _send(ctx: Context, text: str, reply_to: Any = None, markup: dict[str, object] | None = None) -> int | None:
+    base, chat = _tg(ctx)
+    if not base or not chat:
+        ctx.notifier.send("INFO", text)
+        return None
+    body: dict[str, Any] = {"chat_id": chat, "text": text[:4000]}
+    if reply_to:
+        body["reply_to_message_id"] = reply_to
+    if markup is not None:
+        body["reply_markup"] = markup
+    try:
+        r = ctx.notifier.client.post(f"{base}/sendMessage", json=body)
+        return int(((r.json() or {}).get("result") or {}).get("message_id", 0)) or None
+    except Exception as exc:  # noqa: BLE001
+        log.info("telegram (pedido por voz): %s", type(exc).__name__)
+        return None
+
+
+def _keyboard(ctx: Context) -> dict[str, object]:
+    from ..notify import approvals
+    return approvals.keyboard(approvals.pending_jobs(ctx), list((ctx.state.pedidos_voz or {}).keys()))
+
+
+def _transcriber(ctx: Context) -> Any:
+    if hasattr(ctx.writer, "transcribe_pedido"):
+        return ctx.writer
+    key = ctx.settings.secret("GEMINI_API_KEY")
+    if not key:
+        return None
+    from ..ai.gemini import GeminiAI
+    return GeminiAI(ctx.settings.section("ai"), key)
+
+
+def _download(ctx: Context, file_id: str) -> bytes:
+    base, _ = _tg(ctx)
+    r = ctx.notifier.client.get(f"{base}/getFile", params={"file_id": file_id})
+    path = ((r.json() or {}).get("result") or {}).get("file_path") if r.status_code == 200 else None
+    if not path:
+        raise RuntimeError(f"getFile respondió {r.status_code}")
+    token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")
+    f = ctx.notifier.client.get(f"https://api.telegram.org/file/bot{token}/{path}", timeout=60)
+    if f.status_code != 200:
+        raise RuntimeError(f"descarga respondió {f.status_code}")
+    return f.content
+
+
+def entendi(req: dict[str, str], code: str) -> str:
+    facts = split_facts(req.get("texto", ""))
+    lines = [f"🎙️ Entendí este pedido (#{code}):", "", f"Tema: {req.get('tema')}"]
+    lines += ["Datos:", *[f"• {f}" for f in facts]] if facts else ["Datos: (ninguno)"]
+    lines.append(f"Formato: {req.get('formato') or 'carrusel'}")
+    if req.get("equipo"):
+        lines.append(f"Equipo: {req['equipo']}")
+    if req.get("fuente"):
+        lines.append(f"Fuente: {req['fuente']}")
+    lines += ["", f"¿Lo armo así? Tocá «✅ pedido #{code}» o «❌ pedido #{code}», o respondé sí / no a este mensaje.",
+              "Si entendí mal, tocá ❌ y mandalo de nuevo (o escribilo: pedido: tema | dato | dato)."]
+    return "\n".join(lines)
+
+
+def handle_voice(ctx: Context, voice: dict[str, Any]) -> bool:
+    """Transcribe la nota de voz y pide confirmación de lo entendido. True si quedó esperando el ✅."""
+    msg_id = voice.get("message_id")
+    escribilo = "Escribilo así: pedido: tema | dato 1 | dato 2"
+    if int(voice.get("duration") or 0) > MAX_AUDIO_SECONDS or int(voice.get("file_size") or 0) > MAX_AUDIO_BYTES:
+        _send(ctx, f"⚠️ El audio es muy largo (máx. {MAX_AUDIO_SECONDS // 60} min): partilo en dos. {escribilo}", msg_id)
+        return False
+    ai = _transcriber(ctx)
+    if ai is None:
+        _send(ctx, f"⚠️ No puedo escuchar audios: falta el secreto GEMINI_API_KEY. {escribilo}", msg_id)
+        return False
+    try:
+        audio = _download(ctx, str(voice.get("file_id", "")))
+        out = ai.transcribe_pedido(audio, str(voice.get("mime_type") or "audio/ogg"))
+    except Exception as exc:  # noqa: BLE001 - sin cupo, red o salida inválida: se avisa y listo
+        cupo = "429" in str(exc)
+        log.warning("pedido por voz: no se pudo transcribir (%s)", str(exc)[:120])
+        _send(ctx, ("⚠️ Ahora no tengo cupo gratis para escuchar audios. " if cupo else
+                    "⚠️ No pude entender el audio. ") + escribilo, msg_id)
+        return False
+    if not out.tema.strip():
+        _send(ctx, f"⚠️ No entendí un pedido en el audio. Escuché: «{out.transcripcion[:300]}». {escribilo}", msg_id)
+        return False
+    req = {"tema": out.tema.strip(), "texto": " | ".join(d.strip() for d in out.datos if d.strip()),
+           "formato": out.formato, "equipo": out.equipo.strip(), "fuente": out.fuente.strip()}
+    code = hashlib.sha1(str(voice.get("file_unique_id") or voice.get("file_id")).encode()).hexdigest()[:4]
+    ctx.state.pedidos_voz[code] = {"req": req, "at": iso(ctx.now), "transcripcion": out.transcripcion[:1000]}
+    sent = _send(ctx, entendi(req, code), msg_id, _keyboard(ctx))
+    ctx.state.pedidos_voz[code]["msg_id"] = sent
+    return True
+
+
+def handle_confirmation(ctx: Context, ok: bool, code: str) -> bool:
+    """✅/❌ a lo entendido de un audio. Con ✅ se encola el pedido (después viene la aprobación de la pieza)."""
+    p = (ctx.state.pedidos_voz or {}).pop(code, None)
+    if p is None:
+        _send(ctx, f"Ese pedido (#{code}) ya no está pendiente.", markup=_keyboard(ctx))
+        return False
+    if not ok:
+        _send(ctx, f"❌ Pedido #{code} descartado. Mandalo de nuevo cuando quieras.", p.get("msg_id"), _keyboard(ctx))
+        return False
+    added, msg = add(ctx, dict(p["req"]), "voz")
+    _send(ctx, msg if added else f"{msg}\n\n{AYUDA}", p.get("msg_id"), _keyboard(ctx))
+    return added
+
+
+def expire_voice(ctx: Context) -> None:
+    for code, p in list((ctx.state.pedidos_voz or {}).items()):
+        at = parse_iso(p.get("at"))
+        if at is None or ctx.now - at > timedelta(hours=VOZ_TTL_HOURS):
+            del ctx.state.pedidos_voz[code]

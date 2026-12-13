@@ -50,11 +50,13 @@ def code(job: Job) -> str:
     return (job.approval_token or approval_token(job))[:4]
 
 
-def keyboard(jobs: list[Job]) -> dict[str, object]:
-    """Teclado de respuesta con un par de botones por pieza pendiente (los toques llegan como mensajes)."""
-    if not jobs:
+def keyboard(jobs: list[Job], pedidos: list[str] | None = None) -> dict[str, object]:
+    """Teclado de respuesta con un par de botones por pieza pendiente (los toques llegan como mensajes).
+    `pedidos`: códigos de pedidos por audio esperando confirmación ("✅ pedido #abcd")."""
+    if not jobs and not pedidos:
         return {"remove_keyboard": True}
     rows = [[{"text": f"✅ #{code(j)} {j.title[:24]}"}, {"text": f"❌ #{code(j)}"}] for j in jobs[-4:]]
+    rows += [[{"text": f"✅ pedido #{c}"}, {"text": f"❌ pedido #{c}"}] for c in (pedidos or [])[-2:]]
     return {"keyboard": rows, "resize_keyboard": True, "is_persistent": True,
             "input_field_placeholder": "Tocá ✅ o ❌, o respondé sí / no a la pieza"}
 
@@ -160,8 +162,22 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         if not cq:
             m = upd.get("message") or {}
             if m and str((m.get("chat") or {}).get("id", "")) == chat:
-                from ..pillars.pedido import is_pedido
-                if is_pedido(str(m.get("text") or "")):
+                from ..pillars.pedido import CONFIRM_RE, is_pedido
+                voice = m.get("voice") or m.get("audio")
+                if voice:
+                    # nota de voz = pedido hablado: se transcribe y se confirma antes de armar nada
+                    ctx.stats.setdefault("pedidos_voz", []).append({**voice, "message_id": m.get("message_id")})
+                    continue
+                text = str(m.get("text") or "").strip()
+                conf = CONFIRM_RE.match(text)
+                reply_to = (m.get("reply_to_message") or {}).get("message_id")
+                by_reply = next((c for c, p in (ctx.state.pedidos_voz or {}).items()
+                                 if reply_to and p.get("msg_id") == reply_to), None)
+                if conf or (by_reply and text.lower().strip(" .!¡") in YES | NO):
+                    ok = conf.group(1) == "✅" if conf else text.lower().strip(" .!¡") in YES
+                    ctx.stats.setdefault("pedidos_conf", []).append((ok, conf.group(2).lower() if conf else by_reply))
+                    continue
+                if is_pedido(text):
                     # "pedido: tema | dato | dato" → lo arma app.run en esta misma corrida
                     ctx.stats.setdefault("pedidos_tg", []).append(str(m.get("text")))
                     continue
