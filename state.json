@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T20:20:31Z",
+ "updated_at": "2026-12-13T20:30:52Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.69379,
+  "anthropic_cost_usd": 0.70651,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -623,14 +623,14 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-13T20:20:27Z",
+   "last_poll_at": "2026-12-13T20:30:39Z",
    "kickoff_utc": "2026-12-13T18:00:00Z",
    "status": "FT",
    "home": "Vitória de Guimarães",
    "away": "Alverca",
    "finished_seen_at": "2026-12-13T20:20:27Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2514055,
@@ -2796,6 +2796,127 @@
    }
   },
   {
+   "dedupe_key": "POST:2514055",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-14T02:20:27Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:2514055",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-14T02:20:27Z",
+    "title": "Vitória de Guimarães 2-1 Alverca",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 2514055,
+     "status": "FT",
+     "kickoff_utc": "2026-12-13T18:00:00Z",
+     "hora_py": "15:00",
+     "fecha_py": "domingo 13/12",
+     "date_py": "2026-12-13",
+     "venue": "Estádio D. Afonso Henriques",
+     "city": null,
+     "league": {
+      "id": 94,
+      "name": "Portuguese Primeira Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+      "round": "Fecha 14",
+      "season": "2026-2027",
+      "country": "Portugal"
+     },
+     "home": {
+      "id": 134115,
+      "name": "Vitória de Guimarães",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
+     },
+     "away": {
+      "id": 143704,
+      "name": "Alverca",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
+     },
+     "goals": {
+      "home": 2,
+      "away": 1
+     },
+     "penalties": null,
+     "events": [
+      {
+       "minute": "10",
+       "type": "goal",
+       "player": "Gonçalo Teixeira Nogueira",
+       "team": "home"
+      },
+      {
+       "minute": "37",
+       "type": "goal",
+       "player": "Samu",
+       "team": "home",
+       "assist": "Gonçalo Teixeira Nogueira"
+      }
+     ],
+     "yellows": [],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Porto",
+       "team_id": 134114,
+       "points": 37,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Benfica",
+       "team_id": 134108,
+       "points": 34,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Sporting CP",
+       "team_id": 135708,
+       "points": 27,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Santa Clara",
+       "team_id": 136192,
+       "points": 25,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Arouca",
+       "team_id": 134387,
+       "points": 22,
+       "played": 14,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 2514055
+    }
+   }
+  },
+  {
    "dedupe_key": "HIST:chilavert-arquero-goleador:2026-12-13",
    "pillar": "HISTORIA_DATO",
    "priority_score": 40,
@@ -2992,19 +3113,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2d966-FUgw5fSmcfm0yRC2l0DEQ2OYYe4\"",
-   "modified": "Sun, 13 Dec 2026 20:16:06 GMT",
+   "etag": "W/\"2d966-QASZsoGLAi92xnI10Z4l6TqtEPQ\"",
+   "modified": "Sun, 13 Dec 2026 20:30:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23e3-mL32T5cIVyOhBh3AnfkZlwWgvk0\"",
+   "etag": "W/\"23f6-rNxMuaVHA7K+b2NeZn7ni6ZvY+4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "marca": {
@@ -3012,15 +3133,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b9a1-5PInlD5sTAfM/kM9h7BDK21Fl2A\"",
+   "etag": "W/\"b98b-eBKDlwLggh67Qsa6uY1kX2plneo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "espn": {
@@ -3036,7 +3157,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "as_int": {
@@ -3044,15 +3165,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"30981a036687b3117a4d2b1eaf036efe\"",
-   "modified": "Sun, 13 Dec 2026 20:00:09 GMT",
+   "etag": "W/\"0c44a1091c40d3bbe493fea65441948a\"",
+   "modified": "Sun, 13 Dec 2026 20:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "bbc": {
@@ -3060,23 +3181,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebd-wNwfCTbtipmpoLj73pwvvgrgCq4\"",
-   "modified": "Sun, 13 Dec 2026 20:20:18 GMT",
+   "etag": "W/\"9ebd-C647wsFVVchAfeIHoLbKDsq8qgY\"",
+   "modified": "Sun, 13 Dec 2026 20:26:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"867a3-gWljfZ31vlqvGpOtQDIHgUOAoT8\"",
-   "modified": "Sun, 13 Dec 2026 20:16:16 GMT",
+   "etag": "W/\"86324-NsesvstTGRRXow16QQzI0etN6TM\"",
+   "modified": "Sun, 13 Dec 2026 20:27:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -3084,7 +3205,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T20:20:27Z",
+   "last_try_at": "2026-12-13T20:30:46Z",
    "alerted": false
   }
  },
@@ -3401,7 +3522,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 30,
+    "clasificacion": 31,
     "redaccion": 6,
     "audio": 3
    }
@@ -4580,6 +4701,41 @@
   {
    "title": "El Bayern Munich volvió a perder y se aleja cada vez más de la cima de la Bundesliga",
    "at": "2026-12-13T20:20:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Kane wins inaugural Men's Footballer of the Year award",
+   "at": "2026-12-13T20:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Ertzaintza interviene en una pelea en los vestuarios en el Real Sociedad-Getafe",
+   "at": "2026-12-13T20:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El motivo detrás de la marcha de parte del fondo sur en el Atlético-Valencia",
+   "at": "2026-12-13T20:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El contraste de Boca en los mata-mata: del caos en 2025 al tremendo porcentaje de triunfos con el Vasco",
+   "at": "2026-12-13T20:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Es una actuación muy sólida, era especialmente importante adelantarse hoy\"",
+   "at": "2026-12-13T20:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carlos Soler recoge el guante de Matarazzo",
+   "at": "2026-12-13T20:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-4: El Castellón golea al Córdoba y refuerza su liderato",
+   "at": "2026-12-13T20:30:46Z",
    "status": "descartada"
   }
  ],
