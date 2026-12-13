@@ -105,6 +105,8 @@ def wire_clients(ctx: Context) -> None:
         elif s.llm_provider == "claude" and s.secret("ANTHROPIC_API_KEY"):
             ai = ClaudeAI(s.section("ai"), s.secret("ANTHROPIC_API_KEY"), on_usage=make_usage_cb(ctx))
         if ai is not None:
+            from . import learning
+            ai.system_writer += learning.writer_notes(ctx)   # correcciones de estilo aprendidas de tus ❌
             ctx.writer = ctx.writer or ai
             ctx.classifier = ctx.classifier or ai
         else:

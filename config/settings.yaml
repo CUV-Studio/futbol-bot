@@ -73,6 +73,15 @@ historia:
   min_slides: 4
   max_slides: 6
 
+# Aprender de tus rechazos por Telegram (learning.py). Por Telegram: "olvidar rechazos" borra lo aprendido.
+aprendizaje:
+  min_rechazos_tema: 2        # una entidad (club, jugador) con 2+ ❌ por tema y pocas ✅ deja de entrar en noticias
+  bloqueo_tema_dias: 180      # una historia rechazada por el tema no vuelve en este tiempo
+  min_decisiones_medio: 5     # un medio con 5+ decisiones y más del 60 % de ❌ por tema baja 10 puntos
+  max_rechazo_medio: 0.6
+  penalidad_medio: 10
+  max_notas_redactor: 8       # notas de estilo que se suman a las instrucciones del redactor
+
 ai:
   model_filter: claude-haiku-5-5
   model_writer: claude-sonnet-5-5

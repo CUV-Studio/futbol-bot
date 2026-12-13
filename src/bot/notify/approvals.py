@@ -47,6 +47,7 @@ YES = {"si", "sí", "s", "ok", "dale", "aprobar", "aprobado", "aprobada", "publi
 NO = {"no", "n", "rechazar", "rechazado", "rechazada", "❌", "👎"}
 CODE_RE = re.compile(r"^\s*(✅|❌)\s*#([0-9a-f]{4})(.*)$", re.I | re.S)
 # Motivo del rechazo (opcional): el bot aprende qué fuentes de imagen no gustan (media/feedback.py)
+FORGET_RE = re.compile(r"^\s*olvid(ar|á|a)\s+(los\s+)?rechazos\s*[.!]*$", re.I)
 REASON_RE = re.compile(r"^\s*(📷|🎨|✍️|✍|🗑️|🗑)\s*#([0-9a-f]{4})", re.I)
 REASON_BUTTONS = [("📷", "foto"), ("🎨", "diseño"), ("✍️", "texto"), ("🗑", "tema")]
 
@@ -244,10 +245,18 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
             _say(http, base, ctx, f"Anotado: {job.reject_reason or 'otro motivo'}. Lo tengo en cuenta para las próximas.",
                  keyboard(pending))
         return 0
+    if FORGET_RE.match(text):
+        from .. import learning
+        learning.forget(ctx)
+        _say(http, base, ctx, "🧽 Listo: borré lo aprendido de tus rechazos (temas, medios y notas de estilo).",
+             keyboard(pending))
+        return 0
+    note = ""
     hit = CODE_RE.match(text)
     if hit:
         action = "ap" if hit.group(1) == "✅" else "rj"
         reason = feedback.parse_reason(hit.group(3) or "")
+        note = (hit.group(3) or "").strip(" :,.-")
         job = next((j for j in ctx.state.jobs.values() if code(j) == hit.group(2).lower() and j.approval_token), None)
     else:
         first, _, rest = text.lower().strip(" .!¡").partition(" ")
@@ -257,6 +266,7 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
         if word in YES and whole or word in NO and (whole or feedback.parse_reason(rest)):
             action = "ap" if word in YES else "rj"
             reason = "" if whole else feedback.parse_reason(rest)
+            note = "" if whole else rest.strip(" :,.-")
             reply_to = (m.get("reply_to_message") or {}).get("message_id")
             if reply_to:
                 job = next((j for j in ctx.state.jobs.values() if j.approval_msg_id == reply_to), None)
@@ -267,7 +277,7 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
                                       "deslizando sobre la pieza.", keyboard(pending))
                 return 0
     if not action:
-        return 0
+        return _note_on_rejected(ctx, http, base, m, text)
     if job is None:
         _say(http, base, ctx, STATUS_TEXT["GONE"], keyboard(pending))
         return 0
@@ -280,6 +290,7 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
     job.approval = "APPROVED" if action == "ap" else "REJECTED"
     job.approval_decided_at = iso(ctx.now)
     job.reject_reason = reason
+    job.reject_note = note if job.approval == "REJECTED" else ""
     feedback.record(ctx.state, job)
     log.info("pieza %s: %s por mensaje%s", job.dedupe_key, job.approval, f" ({reason})" if reason else "")
     # al rechazar sin motivo, se ofrece elegir uno (opcional): así el bot aprende qué imágenes no gustan
@@ -287,6 +298,23 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
     _edit_status(ctx, job.approval_msg_id, job.approval, http=http,
                  markup=reason_keyboard(job) if ask else keyboard(pending_jobs(ctx)))
     return 1
+
+
+def _note_on_rejected(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any], text: str) -> int:
+    """Texto libre respondiendo a una pieza rechazada (o a su aviso): es el porqué, el bot lo anota y aprende."""
+    reply_to = (m.get("reply_to_message") or {}).get("message_id")
+    if not reply_to or not text:
+        return 0
+    job = next((j for j in ctx.state.jobs.values() if j.approval == "REJECTED" and j.approval_msg_id == reply_to), None)
+    if job is None:
+        return 0
+    reason = feedback.parse_reason(text)
+    if reason and reason != job.reject_reason:
+        feedback.change_reason(ctx.state, job, reason)
+    job.reject_note = text[:300]
+    _say(http, base, ctx, f"Anotado ({job.reject_reason or 'otro motivo'}): lo tengo en cuenta para las próximas.",
+         keyboard(pending_jobs(ctx)))
+    return 0
 
 
 def _say(http: httpx.Client, base: str, ctx: Context, text: str, markup: dict[str, object]) -> None:
