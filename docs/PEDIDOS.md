@@ -58,6 +58,19 @@ foto: olimpia | crédito: ABC Color
 **Actions → pedido → Run workflow** abre un formulario con los mismos campos (tema, datos separados por `|`,
 formato, carpeta de fotos, equipo, fuente, link). En 2 a 4 minutos llega la pieza a Telegram.
 
+## 6. Si rechazás y querés otra cosa
+
+- Después de tocar ❌, escribí qué querías ("armalo como carrusel", "más corto"). El bot lo toma como el motivo y,
+  si es un pedido, **lo rehace con esa indicación** (sin inventar datos) y te lo manda de nuevo para aprobar.
+- El bot lee el chat cada ~10 min: el ❌ y tu mensaje se procesan juntos en la corrida siguiente.
+
+## 7. Listas y rankings ("jugadores que…", "top 5…")
+
+Una lista necesita datos de cada ítem. Si pedís una lista sin pasarlos, el bot **no arma una pieza vacía**: te
+responde "📋 es una lista y no tengo los datos" y te ofrece **✅ investigar #xxxx**. Con ✅ queda anotada como tarea
+(issue "Investigar pedido" en el repo); pedile a Claude en el proyecto que la investigue con fuentes verificables y
+la pieza vuelve a Telegram para aprobar. Si ya tenés los datos, mandalos: `pedido: tema | ítem 1: dato | ítem 2: dato`.
+
 ## Bueno saber
 
 - Solo se usan los datos que das (texto, audio o link). Si no hay datos, el bot no arma nada y te dice qué falta.

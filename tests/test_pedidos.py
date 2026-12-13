@@ -87,7 +87,7 @@ def test_pedido_pide_aprobacion_aunque_sea_auto(ctx: Context, tmp_path: Path) ->
 
 @respx.mock
 def test_mensaje_de_telegram_se_encola(ctx: Context, tmp_path: Path) -> None:
-    _setup(ctx, tmp_path)
+    r = _setup(ctx, tmp_path)
     respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
         {"update_id": 7, "message": {"message_id": 9, "chat": {"id": 4242},
                                      "text": "pedido: Olimpia campeón | Ganó el Clausura 2026"}},
@@ -97,7 +97,7 @@ def test_mensaje_de_telegram_se_encola(ctx: Context, tmp_path: Path) -> None:
     assert approvals.poll(ctx) == 0
     assert app.take_pedidos(ctx) == 1
     assert [q.dedupe_key.split(":")[1] for q in pedido.queued(ctx)] == ["olimpia-campeon"]
-    texts = [t for _, t in ctx.notifier.sent]
+    texts = [json.loads(c.request.content)["text"] for c in r["msg"].calls]
     assert any("Pedido recibido" in t for t in texts) and any("pedido: Tema de la pieza" in t for t in texts)
     assert ctx.state.tg_update_offset == 9
 
@@ -275,3 +275,51 @@ def test_album_con_pedido_y_archivo_no_imagen(ctx: Context, tmp_path: Path) -> N
     from bot.pillars import fotos_tg
     respx.get("https://api.telegram.org/file/botTGTOKEN99/photos/f.jpg").respond(content=b"GIF89a....")
     assert fotos_tg.handle(ctx, [_photo_msg(55, "foto: olimpia")]) == 0
+
+
+def test_dato_que_repite_el_tema_no_cuenta() -> None:
+    tema = "Jugadores de Cerro Porteño que no funcionaron"
+    assert pedido.restates("Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron", tema)
+    assert not pedido.restates("Edu jugó 11 partidos en 2024", tema)
+    assert not pedido.restates("Se jugó en el Defensores del Chaco", "Final en Asunción")
+
+
+@respx.mock
+def test_lista_sin_datos_ofrece_investigar_y_abre_issue(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.settings.env.update({"GITHUB_REPOSITORY": "o/r", "GITHUB_TOKEN": "ghs_x"})
+    issue = respx.post("https://api.github.com/repos/o/r/issues").respond(
+        201, json={"html_url": "https://github.com/o/r/issues/9"})
+    req = {"tema": "Jugadores de Cerro Porteño que no funcionaron",
+           "texto": "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron", "formato": "post"}
+    ok, msg = pedido.add(ctx, req, "voz")
+    assert not ok and not pedido.queued(ctx) and "investigar #" in msg and not pedido.needs_help(msg)
+    code = next(iter(ctx.state.pedidos_investigar))
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 60, "message": {"message_id": 70, "chat": {"id": 4242}, "text": f"✅ investigar #{code}"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    body = json.loads(issue.calls.last.request.content)
+    assert body["title"].startswith("Investigar pedido: Jugadores") and "investigar" in body["labels"]
+    assert "issues/9" in json.loads(r["msg"].calls.last.request.content)["text"]
+    assert not ctx.state.pedidos_investigar
+
+
+@respx.mock
+def test_texto_despues_de_rechazo_rehace_el_pedido(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.settings.env["PUBLISH_MODE"] = "approval"
+    c = pedido.build_candidate(ctx, {**REQ, "formato": "post"}, "voz")
+    runner = JobRunner(ctx)
+    job = runner.advance(new_job(ctx, c, TemplateWriter().write(c).model_dump()), c)
+    ctx.state.queue.clear()
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 61, "message": {"message_id": 71, "chat": {"id": 4242}, "text": f"❌ #{approvals.code(job)}"}},
+        {"update_id": 62, "message": {"message_id": 72, "chat": {"id": 4242},
+                                      "text": "Ok, armalo como carrusel con un slide por dato. Esa es la idea."}}]})
+    approvals.poll(ctx)
+    assert job.approval == "REJECTED" and job.reject_note.startswith("Ok, armalo")
+    assert app.take_pedidos(ctx) == 1
+    q = pedido.queued(ctx)[0]
+    assert q.candidate["data"]["nota_editor"].startswith("Ok, armalo") and q.candidate["data"]["origen"] == "rehacer"
+    assert "Lo rehago" in json.loads(r["msg"].calls.last.request.content)["text"]
