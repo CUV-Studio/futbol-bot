@@ -51,8 +51,10 @@ def _handler(license_name: str = "CC BY-SA 4.0", calls: list[str] | None = None)
         if req.url.host == "www.thesportsdb.com":
             return httpx.Response(200, json={"teams": [
                 {"strTeam": "Olimpia", "strSport": "Basketball", "strBadge": "https://x/basket.png"},
+                {"strTeam": "CD Olimpia", "strSport": "Soccer", "strCountry": "Honduras",
+                 "strBadge": "https://x/honduras.png"},
                 {"strTeam": "Club Olimpia", "strTeamAlternate": "Olimpia", "strSport": "Soccer",
-                 "strBadge": "https://x/olimpia.png"}]})
+                 "strCountry": "Paraguay", "strBadge": "https://x/olimpia.png"}]})
         return httpx.Response(404)
     return httpx.MockTransport(handle)
 

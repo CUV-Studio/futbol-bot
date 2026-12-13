@@ -143,7 +143,13 @@ class PhotoFinder:
                     log.info("foto de %s descartada por licencia: %s", subject, lic or "?")
                     return None
                 author = " ".join(TAG_RE.sub(" ", str((meta.get("Artist") or {}).get("value", ""))).split())
-                author = re.sub(r"\s*\(talk\)|\s*\(discusión\)", "", author)[:60] or "autor desconocido"
+                author = re.sub(r"\s*\(talk\)|\s*\(discusión\)", "", author)
+                half = len(author) // 2
+                if author[:half].strip() and author[:half].strip() == author[half:].strip():
+                    author = author[:half].strip()   # Commons a veces repite el texto
+                if not author or author.lower() in ("unknown author", "unknown", "anonymous", "anónimo"):
+                    author = "autor desconocido"
+                author = author[:60]
                 url = str(info.get("thumburl") or info.get("url") or "")
                 if not url or not str(info.get("mime", "image/jpeg")).startswith("image/"):
                     return None
@@ -186,8 +192,9 @@ class CrestFinder:
     """Escudo del club por nombre (TheSportsDB searchteams, gratis). Se usa tal cual, sin modificarlo."""
 
     def __init__(self, index_path: Path, key: str = "123", client: httpx.Client | None = None,
-                 offline: bool = False) -> None:
+                 offline: bool = False, country: str = "Paraguay") -> None:
         self.index_path = index_path
+        self.country = country
         self.key = key or "123"
         self.client = client or httpx.Client(timeout=15, follow_redirects=True)
         self.offline = offline
@@ -213,14 +220,19 @@ class CrestFinder:
         except (httpx.HTTPError, ValueError) as exc:
             log.info("escudo de %s: búsqueda falló (%s)", name, type(exc).__name__)
             return None
-        badge = None
+        matches = []
         for t in teams:
             if str(t.get("strSport", "")).lower() != "soccer":
                 continue
             names = [t.get("strTeam", ""), *str(t.get("strTeamAlternate", "") or "").split(",")]
             if any(fold(n) == key or (key in fold(n).split() and len(key) >= 5) for n in names if n):
-                badge = t.get("strBadge") or None
-                break
+                matches.append(t)
+        # Homónimos (Olimpia de Paraguay y de Honduras): primero el del país preferido; si no, solo si es único.
+        local = [t for t in matches if fold(str(t.get("strCountry", ""))) == fold(self.country)]
+        pick = local[0] if local else (matches[0] if len(matches) == 1 else None)
+        badge = (pick or {}).get("strBadge") or None
+        if badge is None:
+            log.info("escudo de %s: %s coincidencias, ninguna segura", name, len(matches))
         self.index[key] = badge
         self.index_path.parent.mkdir(parents=True, exist_ok=True)
         self.index_path.write_text(json.dumps(self.index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
