@@ -15,10 +15,12 @@ from ..sources.apifootball import (
     ApiFootballError,
     extract_events,
     extract_stats,
+    extract_yellows,
     normalize_fixture,
     standings_rows,
 )
 from ..state.models import FixtureState
+from . import match_facts
 from .base import Candidate
 from .common import enqueue
 
@@ -69,10 +71,15 @@ def _build_data(ctx: Context, raw: dict[str, Any]) -> dict[str, Any]:
         except ApiFootballError as exc:
             log.warning("detalle del partido no disponible: %s", exc)
     data["events"] = extract_events(detail)
+    data["yellows"] = extract_yellows(detail)
     data["stats"] = extract_stats(detail)
     team_ids = {t for t in (data["home"].get("id"), data["away"].get("id")) if t}
     data["standings"] = _standings(ctx, int(data["league"]["id"]), data["league"].get("season"), team_ids)
     data["next"] = None
+    # Legionarios en el partido (goles, asistencias, tarjetas) y solo los slides que tienen datos reales.
+    from .legionarios import load_players
+    data["paraguayos"] = match_facts.paraguayos(data, load_players())
+    data["plan"] = match_facts.plan(data)
     return data
 
 
@@ -177,7 +184,7 @@ def _enqueue_results(ctx: Context, ready: list[tuple[str, dict[str, Any]]]) -> i
                 high=high,
                 template="post_partido",
                 data=data,
-                n_slides=4,
+                n_slides=len(data["plan"]),
                 meta={"fixture_id": int(fid)},
             )
             if enqueue(ctx, cand):

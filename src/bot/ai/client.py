@@ -38,7 +38,7 @@ PILLAR_BRIEF = {
     "PREVIA": "Previa del partido (Matchday). 1 slide: título con el cruce y cuerpo con competición, estadio y hora.",
     "POST_PARTIDO": (
         "Resultado final. 4 slides: 1) portada con el marcador, 2) goles y hechos clave, "
-        "3) estadísticas (si faltan, decí 'Datos del partido' sin inventar), 4) tabla o próximo rival."
+        "3) estadísticas, 4) tabla o próximo rival."
     ),
     "HISTORIA_DATO": (
         "Historia o dato curioso (mirá data.formato). {n} slides en orden, usando SOLO los hechos de data.facts: "
@@ -64,13 +64,29 @@ PEDIDO_BRIEF = (
 )
 
 
+POST_SLIDES = {
+    "marcador": "portada con el marcador (título corto e impactante)",
+    "goles": "goles y hechos clave (los eventos los dibuja la plantilla; el cuerpo, una frase de contexto)",
+    "stats": "estadísticas (las cifras las dibuja la plantilla; el título resume quién dominó según data.stats)",
+    "tabla": "cómo quedó la tabla o el próximo partido",
+}
+
+
 def expected_slides(candidate: Candidate) -> tuple[int, ...]:
-    if candidate.data.get("pedido"):
+    if candidate.data.get("pedido") or (candidate.pillar == "POST_PARTIDO" and candidate.data.get("plan")):
         return (candidate.n_slides,)
     return EXPECTED_SLIDES[candidate.pillar]
 
 
 def brief_for(candidate: Candidate) -> str:
+    plan = candidate.data.get("plan") if candidate.pillar == "POST_PARTIDO" else None
+    if plan:
+        steps = " ".join(f"{i}) {POST_SLIDES.get(str(n), str(n))}," for i, n in enumerate(plan, 1))
+        text = (f"Resultado final. {len(plan)} slide(s) en este orden: {steps.rstrip(',')}. "
+                "Nunca escribas que un dato falta o no está disponible: si no está en <datos>, no lo menciones. "
+                "Si data.paraguayos tiene jugadores, destacá en el caption lo que hizo cada uno (goles, asistencias, "
+                "tarjetas) tal como figura ahí.")
+        return text
     text = PEDIDO_BRIEF if candidate.data.get("pedido") else PILLAR_BRIEF[candidate.pillar]
     return text.format(n=candidate.n_slides)
 
@@ -258,15 +274,18 @@ class TemplateWriter:
             caption = (f"⚽ {home} vs {away}\n{league}\n🕒 {d.get('hora_py', '')} hs (hora PY)"
                        + (f" · 📍 {d['venue']}" if d.get("venue") else "") + "\n\n¿Cuál es tu pronóstico? 👇")
         elif p == "POST_PARTIDO":
+            from ..pillars.match_facts import plan as post_plan
             g = d.get("goals", {})
             score = f"{home} {g.get('home')}-{g.get('away')} {away}"
-            slides = [Slide(titulo=score[:60], cuerpo="Final del partido"),
-                      Slide(titulo="Goles y hechos clave", cuerpo=""),
-                      Slide(titulo="Estadísticas", cuerpo=""),
-                      Slide(titulo="Así está la tabla" if d.get("standings") else "Lo que viene",
-                            cuerpo="Seguinos para la previa del próximo partido")]
-            scorers = ", ".join(f"{e['player']} {e['minute']}'" for e in d.get("events", []) if e.get("type") != "red")
-            caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + \
+            by_name = {"marcador": Slide(titulo=score[:60], cuerpo="Final del partido"),
+                     "goles": Slide(titulo="Goles y hechos clave", cuerpo=""),
+                     "stats": Slide(titulo="Los números del partido", cuerpo=""),
+                     "tabla": Slide(titulo="Así está la tabla" if d.get("standings") else "Lo que viene", cuerpo="")}
+            slides = [by_name[n] for n in (d.get("plan") or post_plan(d))]
+            scorers = ", ".join(f"{e['player']} {e['minute']}'" + (f" (asist. {e['assist']})" if e.get("assist") else "")
+                                for e in d.get("events", []) if e.get("type") != "red")
+            pys = "".join(f"\n🇵🇾 {r['name']} ({r['team']}): {r['resumen']}" for r in d.get("paraguayos", []) or [])
+            caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
                 "\n\n¿Qué te pareció el partido? 👇"
         elif p == "HISTORIA_DATO" and d.get("pedido"):
             facts = list(d.get("facts", []))
