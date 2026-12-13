@@ -302,3 +302,22 @@ def test_escudos_en_agenda_y_resultados(tmp_path: Path, monkeypatch: Any) -> Non
     html = b.build("AGENDA", {"slides": [{"titulo": "Partidos de hoy", "cuerpo": "x", "dato_destacado": None}]},
                    {**got, "fecha_py": "sáb 14/03"}, key="a")
     assert html[0].count("<div class=\"crest-strip\">") == 1 and "https://x/cerro.png" in html[0]
+
+
+def test_portada_de_resultado_con_foto_del_partido(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+
+    monkeypatch.setattr(ph, "OWN_DIR", tmp_path / "fotos")
+    d = tmp_path / "fotos" / "atletico-madrid"
+    d.mkdir(parents=True)
+    (d / "festejo.jpg").write_bytes(_jpeg())
+    (d / "festejo.txt").write_text("Foto: Juan Pérez, con permiso", encoding="utf-8")
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", offline=True)
+    v = Visuals(pf, None)
+    data = {"home": {"name": "Atlético Madrid", "logo": None}, "away": {"name": "Valencia", "logo": None},
+            "goals": {"home": 2, "away": 2}}
+    assert v.subjects("POST_PARTIDO", data)[1] == ["Atlético Madrid", "Valencia"]
+    got = v.resolve("POST_PARTIDO", data)
+    assert got["photo"]["uri"].startswith("data:image/jpeg") and got["photo"]["credit"] == "Foto: Juan Pérez, con permiso"
+    # si la foto ya viene cargada, no se pisa
+    assert "photo" not in v.resolve("POST_PARTIDO", {**data, "photo": {"uri": "data:x"}})

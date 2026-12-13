@@ -666,6 +666,9 @@ class Visuals:
             ent = str(data.get("entity") or "")
             if not teams and ent.startswith(("club-", "seleccion-")):
                 teams = [re.sub(r"\s+\d{4}$", "", ent.split("-", 1)[1].replace("-", " ")).title()]
+        elif pillar in ("POST_PARTIDO", "PREVIA"):
+            teams = [str((data.get(side) or {}).get("name") or "") for side in ("home", "away")]
+            teams = [t for t in teams if t]
         elif pillar == "LEGIONARIOS":
             pl = sorted(data.get("players", []) or [], key=lambda r: -int(r.get("goals") or 0))
             people = [str(r.get("player", "")) for r in pl if r.get("player")]
@@ -718,10 +721,40 @@ class Visuals:
                 out["logo"] = self.team_crest(out["name"])
         return out
 
+    def match_photo(self, teams: list[str]) -> dict[str, Any] | None:
+        """Foto del partido para la portada de previa/resultado: 1) cargada a mano en assets/fotos/<equipo>/ (con su
+        .txt de crédito); 2) foto libre de Commons que nombre a los dos equipos (el partido en sí)."""
+        for t in teams:
+            d = OWN_DIR / fold(self.aliases.get(fold(t), t)).replace(" ", "-")
+            files = sorted(f for f in d.iterdir() if f.suffix.lower() in (".jpg", ".jpeg", ".png")) if d.is_dir() else []
+            if files and self.photos is not None:
+                f = files[0]
+                credit_file = f.with_suffix(".txt")
+                credit = credit_file.read_text(encoding="utf-8").strip() if credit_file.exists() else ""
+                credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I)
+                ph = Photo(subject=t, file=f"propia:{d.name}/{f.name}", url=f.as_uri(), author=credit or "archivo propio",
+                           license="")
+                uri = self.photos.duotone_uri(ph, style=self.cover_style)
+                if uri:
+                    return {"uri": uri, "credit": f"Foto: {credit}" if credit else "", "subject": t}
+        if self.photos is not None and len(teams) == 2:
+            for ph in self.photos.search_backgrounds(f"{teams[0]} {teams[1]}"):
+                if is_relevant(ph, [teams[0]]) and is_relevant(ph, [teams[1]]):
+                    uri = self.photos.duotone_uri(ph, style=self.cover_style)
+                    if uri:
+                        return {"uri": uri, "credit": ph.credit + " · editada", "subject": f"{teams[0]} {teams[1]}"}
+        return None
+
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
         extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
         people, teams = self.subjects(pillar, data)
-        if self.photos is not None:
+        has_photo = bool((data.get("photo") or {}).get("uri"))   # ya viene cargada: no se pisa
+        if pillar in ("POST_PARTIDO", "PREVIA") and not has_photo:
+            got = self.match_photo(teams)
+            if got:
+                extra["photo"] = got
+                log.info("foto del partido para la portada: %s", got["subject"])
+        if self.photos is not None and not has_photo and "photo" not in extra:
             for name in people:
                 photo = self.photos.find(name)
                 if photo is None:
@@ -762,7 +795,7 @@ class Visuals:
                     extra["crest_logo"] = uri
                     log.info("escudo libre (Wikimedia) para %s", name)
                     break
-        if self.photos is not None and "photo" not in extra:
+        if self.photos is not None and "photo" not in extra and not has_photo:
             for name, club in clubs.items():
                 image = club.get("image")
                 uri = self.photos.duotone_uri(image, style=self.cover_style) if image else None
