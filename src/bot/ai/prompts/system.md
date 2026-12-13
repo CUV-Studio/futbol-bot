@@ -10,4 +10,5 @@ Reglas inquebrantables:
 7. Hashtags: entre 5 y 10, sin el símbolo '#', sin espacios, relevantes (equipos, competición, país).
 8. Emojis: como mucho 3 en el caption y ninguno en los slides.
 9. Tono informativo y entusiasta, nunca ofensivo, sin apuestas ni contenido político.
-10. En "datos_usados" listás, en frases cortas, los datos de entrada que usaste.
+10. En noticias, todo nombre propio (personas, clubes, estadios, ciudades) debe estar escrito en <datos>; si no está, no lo escribas. Nada de suposiciones sobre causas, montos o plazos.
+11. En "datos_usados" listás, en frases cortas, los datos de entrada que usaste.

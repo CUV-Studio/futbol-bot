@@ -124,7 +124,13 @@ def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entida
     if isinstance(base, str):
         base = parse_iso(base) or now
     expires = max(base + max_age, now + timedelta(minutes=30))
-    long_body = len(it.summary) > 400
+    # Texto del artículo original: la pieza solo puede usar hechos de acá (título + resumen + texto_fuente).
+    texto = ""
+    if ctx.rss is not None and it.link and ctx.settings.get("news", "fetch_article", True):
+        texto = ctx.rss.fetch_article(it.link, int(ctx.settings.get("news", "article_max_chars", 2500)))
+    body_len = len(texto) + len(it.summary)
+    n_slides = 3 if body_len >= 900 else 2 if body_len >= 300 else 1
+    label = ctx.rss.label(sources[0]) if ctx.rss is not None and sources else ""
     cand = Candidate(
         dedupe_key=f"NEWS:{it.url_hash}",
         pillar="NOTICIA",
@@ -136,8 +142,9 @@ def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entida
             "title": it.title, "summary": it.summary, "source_label": "Último momento",
             "fuentes": sources, "categoria": categoria, "entidades": entidades,
             "published": iso(it.published) if it.published and not isinstance(it.published, str) else it.published,
+            "texto_fuente": texto, "fuente": label, "link": it.link,
         },
-        n_slides=3 if long_body else 1,
+        n_slides=n_slides,
         meta={"link": it.link},
     )
     ok = enqueue(ctx, cand)

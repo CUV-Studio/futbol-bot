@@ -2,8 +2,8 @@
 # y se reintenta cada hora (avisa por Telegram una sola vez).
 # trusted: true => una sola fuente basta para fichajes y lesiones.
 feeds:
-  - {name: abc_deportes, url: "https://www.abc.com.py/arc/outboundfeeds/rss/deportes/", lang: es, weight: 1.2, enabled: true, trusted: false}
-  - {name: ole, url: "https://www.ole.com.ar/rss/ultimas-noticias/", lang: es, weight: 1.0, enabled: true, trusted: false}
-  - {name: marca, url: "https://e00-marca.uecdn.es/rss/futbol/primera-division.xml", lang: es, weight: 1.0, enabled: true, trusted: false}
-  - {name: as, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/", lang: es, weight: 1.0, enabled: true, trusted: false}
-  - {name: espn, url: "https://www.espn.com/espn/rss/soccer/news", lang: en, weight: 0.8, enabled: true, trusted: false}
+  - {name: abc_deportes, label: "ABC Color", url: "https://www.abc.com.py/arc/outboundfeeds/rss/deportes/", lang: es, weight: 1.2, enabled: true, trusted: false}
+  - {name: ole, label: "Olé", url: "https://www.ole.com.ar/rss/ultimas-noticias/", lang: es, weight: 1.0, enabled: true, trusted: false}
+  - {name: marca, label: "Marca", url: "https://e00-marca.uecdn.es/rss/futbol/primera-division.xml", lang: es, weight: 1.0, enabled: true, trusted: false}
+  - {name: as, label: "AS", url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/", lang: es, weight: 1.0, enabled: true, trusted: false}
+  - {name: espn, label: "ESPN", url: "https://www.espn.com/espn/rss/soccer/news", lang: en, weight: 0.8, enabled: true, trusted: false}

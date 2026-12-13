@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import calendar
 import hashlib
+import html as html_lib
 import logging
 import re
 import unicodedata
@@ -72,6 +73,24 @@ class RSSReader:
             headers={"User-Agent": "Mozilla/5.0 (compatible; football-news-bot/1.0)"},
         )
 
+    def label(self, feed: str) -> str:
+        """Nombre legible del medio para citar la fuente (feeds.yaml: label)."""
+        for f in self.feeds:
+            if f.get("name") == feed:
+                return str(f.get("label") or feed)
+        return feed
+
+    def fetch_article(self, url: str, max_chars: int = 2500) -> str:
+        """Texto del artículo original (descripción + primeros párrafos) para escribir solo con hechos de la fuente."""
+        try:
+            r = self.client.get(url)
+        except httpx.HTTPError as exc:
+            log.info("no se pudo leer el artículo: %s", type(exc).__name__)
+            return ""
+        if r.status_code != 200 or "html" not in r.headers.get("content-type", "html"):
+            return ""
+        return extract_article_text(r.text, max_chars)
+
     def fetch_all(self, feed_states: dict[str, FeedState], now: datetime) -> tuple[list[NewsItem], list[str]]:
         """Devuelve (items, feeds_recién_degradados)."""
         items: list[NewsItem] = []
@@ -123,3 +142,25 @@ class RSSReader:
                     trusted=bool(f.get("trusted", False)), weight=float(f.get("weight", 1.0)),
                 ))
         return items, newly_degraded
+
+
+_SCRIPT_RE = re.compile(r"<(script|style|noscript|aside|nav|footer|figure)\b.*?</\1>", re.S | re.I)
+_P_RE = re.compile(r"<p\b[^>]*>(.*?)</p>", re.S | re.I)
+_META_RE = re.compile(
+    r"<meta[^>]+(?:property|name)=[\"'](?:og:description|description)[\"'][^>]+content=[\"']([^\"']+)", re.I)
+
+
+def extract_article_text(page: str, max_chars: int = 2500) -> str:
+    page = _SCRIPT_RE.sub(" ", page)
+    parts: list[str] = []
+    if m := _META_RE.search(page):
+        parts.append(html_lib.unescape(m.group(1)).strip())
+    for raw in _P_RE.findall(page):
+        txt = " ".join(html_lib.unescape(TAG_RE.sub(" ", raw)).split())
+        # descarta pies de foto, firmas y textos de suscripción cortos
+        if len(txt) < 60 or txt in parts:
+            continue
+        parts.append(txt)
+        if sum(len(x) for x in parts) >= max_chars:
+            break
+    return "\n".join(parts)[:max_chars]

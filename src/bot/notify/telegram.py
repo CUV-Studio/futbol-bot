@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import json
 import logging
 from datetime import datetime, timedelta
+from pathlib import Path
 from typing import Literal
 
 import httpx
@@ -73,6 +75,47 @@ class Notifier:
                 log.warning("telegram respondió %s", r.status_code)
                 return False
             return True
+        except httpx.HTTPError as exc:
+            log.warning("telegram no disponible: %s", type(exc).__name__)
+            return False
+
+    def send_preview(self, files: list[str], header: str, caption: str) -> bool:
+        """Vista previa del DRY_RUN: imágenes (1 foto o álbum de hasta 10) + caption completo aparte."""
+        body_header = mask("[DRY_RUN] " + header)[:1000]
+        self.sent.append(("INFO", body_header))
+        if not self.enabled:
+            return False
+        paths = [Path(f) for f in files if Path(f).is_file()][:10]
+        base = f"https://api.telegram.org/bot{self.token}"
+        ok = True
+        try:
+            if len(paths) == 1:
+                with paths[0].open("rb") as fh:
+                    r = self.client.post(f"{base}/sendPhoto", data={"chat_id": self.chat_id, "caption": body_header,
+                                                                    "disable_notification": "true"},
+                                         files={"photo": (paths[0].name, fh, "image/jpeg")}, timeout=60)
+                ok = r.status_code == 200
+            elif paths:
+                media = [{"type": "photo", "media": f"attach://f{i}", **({"caption": body_header} if i == 0 else {})}
+                         for i in range(len(paths))]
+                handles = [p.open("rb") for p in paths]
+                try:
+                    r = self.client.post(
+                        f"{base}/sendMediaGroup",
+                        data={"chat_id": self.chat_id, "media": json.dumps(media), "disable_notification": "true"},
+                        files={f"f{i}": (p.name, h, "image/jpeg") for i, (p, h) in enumerate(zip(paths, handles, strict=True))},
+                        timeout=90,
+                    )
+                finally:
+                    for h in handles:
+                        h.close()
+                ok = r.status_code == 200
+            if not ok:
+                log.warning("telegram (imágenes) respondió %s", r.status_code)
+            r2 = self.client.post(f"{base}/sendMessage", json={
+                "chat_id": self.chat_id, "text": mask("📝 Caption que se publicaría:\n\n" + caption)[:4000],
+                "disable_notification": True, "disable_web_page_preview": True})
+            return ok and r2.status_code == 200
         except httpx.HTTPError as exc:
             log.warning("telegram no disponible: %s", type(exc).__name__)
             return False

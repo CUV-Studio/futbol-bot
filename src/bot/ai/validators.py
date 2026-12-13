@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from typing import Any
 
 from .schemas import Pieza
@@ -47,5 +48,44 @@ def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict
     unknown = sorted({n for n in _numbers(visible) if n not in allowed})
     if unknown:
         errors.append(f"números que no están en los datos: {', '.join(unknown[:10])}")
+    # anti-invento en noticias: todo nombre propio debe estar en la fuente (título, resumen o artículo)
+    if piece.pilar == "NOTICIA":
+        unknown_names = unknown_proper_nouns(visible, data, extra_allowed=cfg.get("allowed_names", []))
+        if unknown_names:
+            errors.append(f"nombres que no están en la fuente: {', '.join(unknown_names[:10])}")
     if errors:
         raise PiezaInvalida("; ".join(errors))
+
+
+def _fold(text: str) -> str:
+    return unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+
+
+# Palabras con mayúscula que no son hechos (artículos, conectores, términos genéricos del fútbol).
+COMMON_CAPS = {
+    "el", "la", "los", "las", "un", "una", "unos", "unas", "y", "o", "de", "del", "en", "con", "por", "para",
+    "tras", "sin", "su", "sus", "al", "lo", "que", "se", "es", "no", "si", "ya", "hoy", "ayer", "mañana",
+    "este", "esta", "estos", "estas", "ese", "esa", "qué", "quién", "cómo", "cuándo", "dónde", "cuál", "así",
+    "final", "gol", "goles", "partido", "fútbol", "futbol", "último", "ultimo", "momento", "más", "mas",
+    "contexto", "fuente", "seguinos", "comentá", "comenta", "contanos", "opinás", "opinas", "atención",
+    "oficial", "confirmado", "urgente", "dt", "var", "copa", "liga", "torneo", "campeón", "campeon", "técnico",
+}
+_CAP_RE = re.compile(r"(?<![\w@#])([A-ZÁÉÍÓÚÑÜ][\wáéíóúñü'’-]+)")
+
+
+def unknown_proper_nouns(visible: list[str], data: dict[str, Any], extra_allowed: list[str] | None = None) -> list[str]:
+    corpus = _fold(json.dumps(data, ensure_ascii=False, default=str))
+    allowed = COMMON_CAPS | {_fold(a) for a in (extra_allowed or [])}
+    unknown: list[str] = []
+    for text in visible:
+        for m in _CAP_RE.finditer(text):
+            word = m.group(1).strip("'’-")
+            f = _fold(word)
+            if len(f) < 3 or f in allowed or f in corpus:
+                continue
+            # tolera plurales/terminaciones: "Paraguayos" vs "paraguayo"
+            if len(f) > 5 and f[:-2] in corpus:
+                continue
+            if word not in unknown:
+                unknown.append(word)
+    return unknown

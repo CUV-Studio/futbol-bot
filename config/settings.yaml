@@ -84,6 +84,8 @@ ai:
     claude-haiku-5-5: [0.10, 0.50]
     claude-sonnet-5-5: [2.0, 10.0]
   max_words_per_slide: 25
+  allowed_names: [Cancha, Sur, Instagram, Facebook]   # nombres que pueden aparecer aunque no estén en la fuente
+  gemini_min_interval_seconds: 5   # plan gratis: ~10-15 pedidos/min; espaciar evita el error 429
   max_title_chars: 60
   max_caption_chars: 2200
   hashtags_min: 5
@@ -94,8 +96,8 @@ render:
   height: 1350
   jpeg_quality: 90
   max_bytes: 8000000
-  brand_name: "FÚTBOL AL DÍA"     # nombre visible en las plantillas
-  brand_handle: "@tu_cuenta"
+  brand_name: "CANCHA SUR"     # nombre visible en las plantillas
+  brand_handle: "@cancha.sur"
   colors:                         # tema base (variante A)
     primary: "#0B1F3A"
     accent: "#E4002B"

@@ -62,7 +62,7 @@ def test_gemini_redacta_y_valida() -> None:
     route = respx.post(url__regex=r".*:generateContent").respond(json={
         "candidates": [{"content": {"parts": [{"text": json.dumps(good)}]}, "finishReason": "STOP"}],
         "usageMetadata": {"promptTokenCount": 10, "candidatesTokenCount": 5}})
-    ai = GeminiAI(load_settings({}).section("ai"), "g-key")
+    ai = GeminiAI(load_settings({}).section("ai"), "g-key", sleep=lambda _: None)
     c = Candidate(dedupe_key="PREVIA:1", pillar="PREVIA", priority_score=70, title="x", template="previa",
                   expires_at=datetime.now(UTC) + timedelta(hours=1), data={"hora_py": "20:00"})
     assert ai.write(c).slides[0].titulo == "Olimpia vs Cerro"

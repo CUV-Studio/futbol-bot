@@ -18,7 +18,7 @@ log = logging.getLogger(__name__)
 PROMPTS = Path(__file__).parent / "prompts"
 
 EXPECTED_SLIDES: dict[str, tuple[int, ...]] = {
-    "NOTICIA": (1, 3),
+    "NOTICIA": (1, 2, 3),
     "PREVIA": (1,),
     "POST_PARTIDO": (4,),
     "HISTORIA_DATO": (4, 5, 6),
@@ -28,7 +28,12 @@ EXPECTED_SLIDES: dict[str, tuple[int, ...]] = {
 }
 
 PILLAR_BRIEF = {
-    "NOTICIA": "Noticia de último momento. {n} slide(s). Si son 3: 1) titular, 2) desarrollo, 3) contexto o qué sigue.",
+    "NOTICIA": (
+        "Noticia de último momento. {n} slide(s): 1) portada con el titular; 2) desarrollo con los hechos "
+        "principales; 3) contexto o qué sigue. Usá SOLO hechos de title, summary y texto_fuente: si algo no está "
+        "escrito ahí, no lo pongas (ni nombres, ni cifras, ni fechas, ni causas). No cites al medio en los slides; "
+        "la fuente la agrega el sistema al caption."
+    ),
     "PREVIA": "Previa del partido (Matchday). 1 slide: título con el cruce y cuerpo con competición, estadio y hora.",
     "POST_PARTIDO": (
         "Resultado final. 4 slides: 1) portada con el marcador, 2) goles y hechos clave, "
@@ -237,9 +242,14 @@ class TemplateWriter:
                 lines.append(f"• {f['home']['name']} {mid} {f['away']['name']}")
             caption = f"📅 {title}\n\n" + "\n".join(lines) + "\n\n¿Cuál no te perdés? 👇"
         else:   # NOTICIA (en la práctica requiere clasificador, que es IA)
-            slides = [Slide(titulo=title, cuerpo=" ".join(str(d.get("summary", "")).split()[:25]))]
+            slides = [Slide(titulo=title[:60], cuerpo=" ".join(str(d.get("summary", "")).split()[:25]))]
+            import re as _re
+            sentences = [s.strip() for s in _re.split(r"(?<=[.!?])\s+", str(d.get("texto_fuente", ""))) if len(s) > 40]
+            for s in sentences[: max(0, candidate.n_slides - 1)]:
+                slides.append(Slide(titulo="Lo que se sabe" if len(slides) == 1 else "Contexto",
+                                    cuerpo=" ".join(s.split()[:25])))
             while len(slides) < candidate.n_slides:
-                slides.append(Slide(titulo=title, cuerpo="Más detalles en el caption"))
+                slides.append(Slide(titulo="Lo que se sabe", cuerpo=" ".join(str(d.get("summary", "")).split()[:25])))
             caption = f"{title}\n\n¿Qué opinás? 👇"
         return Pieza(pilar=p, slides=slides, caption=caption[:2000],
                      hashtags=[t for t in dict.fromkeys(tags) if t][:10] or ["futbol"] * 5,

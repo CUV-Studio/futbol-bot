@@ -50,9 +50,11 @@ def pick(key: str, n: int) -> int:
 
 
 def build_captions(piece: dict[str, Any], ref: str, collaborators: list[str], fb_max_hashtags: int,
-                   cta: str = "") -> tuple[str, str]:
+                   cta: str = "", source: str = "") -> tuple[str, str]:
     tags = [f"#{h.lstrip('#')}" for h in piece.get("hashtags", [])]
     caption = str(piece.get("caption", "")).strip()
+    if source and "fuente:" not in caption.lower():
+        caption = f"{caption}\n\n📰 Fuente: {source}"
     if cta and cta not in caption:
         caption = f"{caption}\n\n{cta}"
     ig = f"{caption}\n\n{' '.join(tags)} · ref {ref}"
@@ -66,7 +68,9 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     ref = ref_code(cand.dedupe_key)
     ctas = ctx.settings.get("render", "ctas", []) or []
     cta = str(ctas[pick(cand.dedupe_key + "cta", len(ctas))].get("caption", "")) if ctas else ""
-    ig_cap, fb_cap = build_captions(piece, ref, collabs, int(ctx.settings.get("meta", "fb_max_hashtags", 3)), cta)
+    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" else ""
+    ig_cap, fb_cap = build_captions(piece, ref, collabs, int(ctx.settings.get("meta", "fb_max_hashtags", 3)), cta,
+                                    source)
     return Job(
         dedupe_key=cand.dedupe_key, pillar=cand.pillar, created_at=now, updated_at=now, title=cand.title,
         priority_score=cand.priority_score, high=cand.high, expires_at=iso(cand.expires_at),
@@ -271,7 +275,12 @@ class JobRunner:
             "dedupe_key": job.dedupe_key, "pillar": job.pillar, "at": iso(ctx.now), "title": job.title,
             "slides": len(job.local_files), "collaborators": job.collaborators, "caption_ig": job.caption_ig,
         })
-        ctx.notifier.send("INFO", f"[simulado] {job.pillar}: {job.title} ({len(job.local_files)} slides)")
+        n = len(job.local_files)
+        link = str((job.data or {}).get("link", ""))
+        header = f"Vista previa · {job.pillar}: {job.title} ({n} {'slide' if n == 1 else 'slides'})"
+        if link:
+            header += f"\nFuente: {link}"
+        ctx.notifier.send_preview(job.local_files, header, job.caption_ig)
         job.ig_status = job.fb_status = "SKIPPED"
         self._set(job, JobState.DONE)
         job.counted = True   # en dry-run no suma al tope real

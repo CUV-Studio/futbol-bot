@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import json
 import logging
+import time
+from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
@@ -44,8 +46,13 @@ def inline_schema(model: type[BaseModel]) -> dict[str, Any]:
 
 class GeminiAI:
     def __init__(self, cfg: dict[str, Any], api_key: str, on_usage: CostCallback | None = None,
-                 client: httpx.Client | None = None) -> None:
+                 client: httpx.Client | None = None, sleep: Callable[[float], None] = time.sleep,
+                 monotonic: Callable[[], float] = time.monotonic) -> None:
         self.cfg = cfg
+        self.sleep = sleep
+        self.monotonic = monotonic
+        self.min_interval = float(cfg.get("gemini_min_interval_seconds", 5))
+        self._last_call = -1e9
         self.key = api_key
         self.model = str(cfg.get("model_gemini", "gemini-3.8-flash"))
         self.client = client or httpx.Client(timeout=60)
@@ -61,11 +68,21 @@ class GeminiAI:
                                                              "schema": inline_schema(model_cls)}}},
         }
         last = ""
-        for _ in range(3):
+        for attempt in range(3):
+            wait = self.min_interval - (self.monotonic() - self._last_call)
+            if wait > 0:
+                self.sleep(wait)   # el plan gratis limita pedidos por minuto
+            self._last_call = self.monotonic()
             r = self.client.post(f"{BASE}/{self.model}:generateContent", json=body,
                                  headers={"x-goog-api-key": self.key})
             if r.status_code in (429, 500, 503):
                 last = f"Gemini HTTP {r.status_code}"
+                try:
+                    retry_after = float(r.headers.get("retry-after", "") or 0)
+                except ValueError:
+                    retry_after = 0
+                if attempt < 2:
+                    self.sleep(min(30.0, retry_after or (10.0 * (attempt + 1))))
                 continue
             if r.status_code != 200:
                 raise PiezaInvalida(f"Gemini HTTP {r.status_code}: {r.text[:200]}")

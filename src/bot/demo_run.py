@@ -31,6 +31,17 @@ class FakeRSS:
     def fetch_all(self, feed_states: dict[str, FeedState], now: datetime) -> tuple[list[NewsItem], list[str]]:
         return fake_news(now), []
 
+    def label(self, feed: str) -> str:
+        return "ABC Color (demo)"
+
+    def fetch_article(self, url: str, max_chars: int = 2500) -> str:
+        return ("Olimpia anunció oficialmente la incorporación de un nuevo delantero para la temporada 2027. "
+                "El atacante firmó contrato por dos temporadas con el club franjeado. "
+                "Según el comunicado del club, el jugador se sumará a la pretemporada en enero junto al resto del "
+                "plantel. La dirigencia buscaba reforzar el ataque después de una temporada con pocos goles. "
+                "El cuerpo técnico pidió un delantero de área y el club cerró la operación esta semana. "
+                "La presentación oficial será en los próximos días, según informó Olimpia en sus redes.")[:max_chars]
+
 
 class FakeClassifier:
     def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion:
