@@ -6,7 +6,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 13
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q httpx && python scripts/tg_debug.py
