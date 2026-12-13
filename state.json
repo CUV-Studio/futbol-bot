@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:22:47Z",
+ "updated_at": "2026-12-13T16:31:11Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T15:31:08Z",
-  "anthropic_cost_usd": 0.29008,
+  "anthropic_cost_usd": 0.33355,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -27,7 +27,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 7
+  "approvals_sent": 8
  },
  "tasks": {
   "maintenance": {
@@ -1450,109 +1450,180 @@
    "visual_source": "partido",
    "reject_reason": "",
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "POST:2494144": {
    "dedupe_key": "POST:2494144",
    "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T16:30:53Z",
+   "updated_at": "2026-12-13T16:30:59Z",
+   "title": "Brighton and Hove Albion 2-1 Everton",
    "priority_score": 60,
-   "expires_at": "2026-12-13T22:10:27Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "POST:2494144",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-13T22:10:27Z",
-    "title": "Brighton and Hove Albion 2-1 Everton",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 2494144,
-     "status": "FT",
-     "kickoff_utc": "2026-12-13T14:00:00Z",
-     "hora_py": "11:00",
-     "fecha_py": "domingo 13/12",
-     "date_py": "2026-12-13",
-     "venue": "American Express Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "England"
+   "expires_at": "2026-12-13T22:10:27Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Brighton and Hove Albion 2 - 1 Everton",
+      "cuerpo": "Final del encuentro en el American Express Stadium por la Fecha 15 de la English Premier League.",
+      "dato_destacado": "2 - 1"
      },
-     "home": {
-      "id": 133619,
-      "name": "Brighton and Hove Albion",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+     {
+      "titulo": "Hechos clave del partido",
+      "cuerpo": "Pascal Groß anotó para el equipo local a los 21 minutos del encuentro.",
+      "dato_destacado": "Minuto 21"
      },
-     "away": {
-      "id": 133615,
-      "name": "Everton",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+     {
+      "titulo": "Datos del partido",
+      "cuerpo": "Estadísticas generales del enfrentamiento disputado en la English Premier League.",
+      "dato_destacado": null
      },
-     "goals": {
-      "home": 2,
-      "away": 1
-     },
-     "penalties": null,
-     "events": [
-      {
-       "minute": "21",
-       "type": "goal",
-       "player": "Pascal Groß",
-       "team": "home"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 28,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 26,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Brentford",
-       "team_id": 134355,
-       "points": 25,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 24,
-       "played": 14,
-       "highlight": true
-      }
-     ],
-     "next": null
+     {
+      "titulo": "Posiciones en la tabla",
+      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 5 con 24 puntos jugados 14 partidos.",
+      "dato_destacado": "Puesto 5"
+     }
+    ],
+    "caption": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?",
+    "hashtags": [
+     "Brighton",
+     "Everton",
+     "PremierLeague",
+     "FútbolInglés",
+     "Fecha15"
+    ],
+    "datos_usados": [
+     "Brighton and Hove Albion 2 - 1 Everton",
+     "Gol de Pascal Groß en el minuto 21",
+     "Brighton en el puesto 5 con 24 puntos",
+     "Fecha 15 de la English Premier League"
+    ]
+   },
+   "data": {
+    "fixture_id": 2494144,
+    "status": "FT",
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "hora_py": "11:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "American Express Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "England"
     },
-    "n_slides": 4,
-    "meta": {
-     "fixture_id": 2494144
-    }
-   }
+    "home": {
+     "id": 133619,
+     "name": "Brighton and Hove Albion",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+    },
+    "away": {
+     "id": 133615,
+     "name": "Everton",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 1
+    },
+    "penalties": null,
+    "events": [
+     {
+      "minute": "21",
+      "type": "goal",
+      "player": "Pascal Groß",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 28,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 26,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Brentford",
+      "team_id": 134355,
+      "points": 25,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 24,
+      "played": 14,
+      "highlight": true
+     }
+    ],
+    "next": null
+   },
+   "caption_ig": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?\n\n🔖 Guardalo para después.\n\n#Brighton #Everton #PremierLeague #FútbolInglés #Fecha15 · ref C69A\n\n📷 Foto: Austiñobobbiño (CC BY 4.0, Wikimedia Commons) · editadas",
+   "caption_fb": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?\n\n🔖 Guardalo para después.\n\n#Brighton #Everton #PremierLeague\n\n📷 Foto: Austiñobobbiño (CC BY 4.0, Wikimedia Commons) · editadas",
+   "ref": "C69A",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/1-1797179460.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/2-1797179462.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/3-1797179463.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/4-1797179465.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "c69a59e5075b",
+   "approval_msg_id": 440,
+   "approval_sent_at": "2026-12-13T16:31:11Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -1565,19 +1636,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a308-tIPhm2b6w6JSyU42m3LTtc67mIg\"",
-   "modified": "Sun, 13 Dec 2026 16:14:59 GMT",
+   "etag": "W/\"2a308-Wv8vIzt9kGkZ3JYzOWHtk9Pyde4\"",
+   "modified": "Sun, 13 Dec 2026 16:29:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f1-oO63KfsWiTSd/ro3nmrF32VjLwg\"",
+   "etag": "W/\"2276-njq5h6cAFMASz+cx5ASj5Wcu5Dg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "marca": {
@@ -1585,15 +1656,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b6d6-5xC4Oq3ALRKN29Ue15DI4fgvADg\"",
+   "etag": "W/\"b7a1-5aeUxX08aHWgOXKdtp/QJs1KR8E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "espn": {
@@ -1609,23 +1680,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40f9-ruwJT/oFY4CzlSuL3I9lrwJpIk0\"",
+   "etag": "W/\"4065-IBusGpDeXcA8IrNeINQcuKJXyv0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d1ed2f815aa5b9ae5355df1b2e97697b\"",
-   "modified": "Sun, 13 Dec 2026 16:00:09 GMT",
+   "etag": "W/\"112afaef5b7272e2b87762163b967fe4\"",
+   "modified": "Sun, 13 Dec 2026 16:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   },
   "bbc": {
@@ -1633,7 +1704,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:20:47Z",
+   "last_try_at": "2026-12-13T16:30:38Z",
    "alerted": false
   }
  },
@@ -1806,6 +1877,66 @@
      }
     }
    ]
+  }
+ },
+ "ai_quota": {
+  "dia": "2026-12-13",
+  "usado": {
+   "gemini-3.5-flash-lite": {
+    "clasificacion": 2,
+    "redaccion": 1
+   }
+  },
+  "agotado": {
+   "gemini-3.8-flash": "cupo diario"
+  },
+  "eventos": {
+   "429_dia": 1
+  }
+ },
+ "ai_usage_history": [],
+ "ai_cache": {
+  "7c1649d522a6194bc8c9af15fb62072a1c5e6e11": {
+   "at": "2026-12-13T16:30:53.339590+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Brighton and Hove Albion 2 - 1 Everton",
+      "cuerpo": "Final del encuentro en el American Express Stadium por la Fecha 15 de la English Premier League.",
+      "dato_destacado": "2 - 1"
+     },
+     {
+      "titulo": "Hechos clave del partido",
+      "cuerpo": "Pascal Groß anotó para el equipo local a los 21 minutos del encuentro.",
+      "dato_destacado": "Minuto 21"
+     },
+     {
+      "titulo": "Datos del partido",
+      "cuerpo": "Estadísticas generales del enfrentamiento disputado en la English Premier League.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Posiciones en la tabla",
+      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 5 con 24 puntos jugados 14 partidos.",
+      "dato_destacado": "Puesto 5"
+     }
+    ],
+    "caption": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?",
+    "hashtags": [
+     "Brighton",
+     "Everton",
+     "PremierLeague",
+     "FútbolInglés",
+     "Fecha15"
+    ],
+    "datos_usados": [
+     "Brighton and Hove Albion 2 - 1 Everton",
+     "Gol de Pascal Groß en el minuto 21",
+     "Brighton en el puesto 5 con 24 puntos",
+     "Fecha 15 de la English Premier League"
+    ]
+   }
   }
  },
  "publish_blocked_until": null,
@@ -2088,6 +2219,86 @@
   {
    "title": "Belgrano: el Gigante de Alberdi amaneció embanderado a una semana de otra final que jugará con River",
    "at": "2026-12-13T16:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Coventry - Aston Villa, en directo: Premier League, hoy en vivo",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Este sí es el Arsenal",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: el gol de Giovanni Simeone ante el Inter con una curiosidad",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Elecciones en Independiente, EN VIVO: los candidatos ya votaron y hay una multitud en Avellaneda",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Beltrán, inédito: lo que le dijo a Copetti antes del penal atajado y la revelación académica",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El plan del Vasco se lo creyeron",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Naufragio de Davide",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: el número de personas que ingresaron a la Bombonera en el Día del Hincha de Boca",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone deprime al Inter",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El alocado festejo de Andrada por el título de River y su emotivo \"fue lo que siempre soñé\"",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético de Madrid ya piensa en la renovación de Diego Simeone: \"Es algo más que un entrenador, es una institución acá\"",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Stade Rennes - Mónaco, en directo: Ligue 1, hoy en vivo",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cómo sigue la vida de River después de la vuelta olímpica en el Clausura",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone: “Necesitamos tener autocrítica, el primero yo”",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aprobados y suspensos del Valencia: Puntazo y botes verdes",
+   "at": "2026-12-13T16:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La peligrosa acción de Ferrari dentro del área por la que vio la expulsión",
+   "at": "2026-12-13T16:30:38Z",
    "status": "descartada"
   }
  ],
