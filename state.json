@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T15:11:30Z",
+ "updated_at": "2026-12-13T15:22:31Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 2,
@@ -27,7 +27,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5
+  "approvals_sent": 6
  },
  "tasks": {
   "maintenance": {
@@ -195,7 +195,7 @@
    "away": "Valencia",
    "finished_seen_at": "2026-12-13T15:10:22Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2506319,
@@ -1053,6 +1053,200 @@
    "approval_sent_at": "2026-12-13T14:22:31Z",
    "approval_decided_at": "2026-12-13T14:30:32Z",
    "errors": 0
+  },
+  "POST:2506319": {
+   "dedupe_key": "POST:2506319",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T15:22:20Z",
+   "updated_at": "2026-12-13T15:22:22Z",
+   "title": "Atlético Madrid 2-2 Valencia",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-13T21:10:22Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Atlético Madrid 2-2 Valencia",
+      "cuerpo": "Final del partido",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Goles y hechos clave",
+      "cuerpo": "",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Estadísticas",
+      "cuerpo": "",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así está la tabla",
+      "cuerpo": "Seguinos para la previa del próximo partido",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🔚 Final: Atlético Madrid 2-2 Valencia\nSpanish La Liga\n⚽ José Copete 18', Umar Sadiq 29', Álex Grimaldo 34'\n\n¿Qué te pareció el partido? 👇",
+    "hashtags": [
+     "atleticomadrid",
+     "valencia",
+     "spanishlaliga",
+     "futbol",
+     "paraguay"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "fixture_id": 2506319,
+    "status": "FT",
+    "kickoff_utc": "2026-12-13T13:00:00Z",
+    "hora_py": "10:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Riyadh Air Metropolitano",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133729,
+     "name": "Atlético Madrid",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+    },
+    "away": {
+     "id": 133725,
+     "name": "Valencia",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 2
+    },
+    "penalties": null,
+    "events": [
+     {
+      "minute": "18",
+      "type": "own_goal",
+      "player": "José Copete",
+      "team": "home"
+     },
+     {
+      "minute": "29",
+      "type": "goal",
+      "player": "Umar Sadiq",
+      "team": "away"
+     },
+     {
+      "minute": "34",
+      "type": "goal",
+      "player": "Álex Grimaldo",
+      "team": "home"
+     }
+    ],
+    "stats": [
+     {
+      "label": "Tiros al arco",
+      "home": "1",
+      "away": "3",
+      "home_num": 1.0,
+      "away_num": 3.0
+     }
+    ],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 48,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 37,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": true
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 26,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null
+   },
+   "caption_ig": "🔚 Final: Atlético Madrid 2-2 Valencia\nSpanish La Liga\n⚽ José Copete 18', Umar Sadiq 29', Álex Grimaldo 34'\n\n¿Qué te pareció el partido? 👇\n\n📲 Mandáselo a quien tiene que verlo.\n\n#atleticomadrid #valencia #spanishlaliga #futbol #paraguay · ref 462A",
+   "caption_fb": "🔚 Final: Atlético Madrid 2-2 Valencia\nSpanish La Liga\n⚽ José Copete 18', Umar Sadiq 29', Álex Grimaldo 34'\n\n¿Qué te pareció el partido? 👇\n\n📲 Mandáselo a quien tiene que verlo.\n\n#atleticomadrid #valencia #spanishlaliga",
+   "ref": "462A",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506319/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506319/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506319/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506319/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506319/1-1797175343.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506319/2-1797175344.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506319/3-1797175346.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506319/4-1797175347.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "462a64ec8156",
+   "approval_msg_id": 423,
+   "approval_sent_at": "2026-12-13T15:22:31Z",
+   "approval_decided_at": null,
+   "errors": 0
   }
  },
  "queue": [],
@@ -1068,19 +1262,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32fc9-qYLS4jMUHwJvnf2XO3kQAsF1tLA\"",
-   "modified": "Sun, 13 Dec 2026 15:03:06 GMT",
+   "etag": "W/\"32fc9-+naL89SBm2GSZeJLBeuzfjHNiIQ\"",
+   "modified": "Sun, 13 Dec 2026 15:19:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22eb-3tmfFbIiBUEiDxS/7nHmDUyIKZ8\"",
+   "etag": "W/\"22ef-ALjOBiECEoM90v6WK8NOJNl2DyA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "marca": {
@@ -1088,15 +1282,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be6d-GQpCg8QnGAGRo4KMeDXU8XS10rs\"",
+   "etag": "W/\"c0f9-WUopcE+uBGAcxg0r/VsxWLoB4pA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "espn": {
@@ -1112,15 +1306,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"43ca-tYSDiro7tJhFQPdxAdbLyKtLF+E\"",
+   "etag": "W/\"43ca-mCvrnayoCCh9aNo4+wpNOgweqV0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1128,7 +1322,7 @@
    "modified": "Sun, 13 Dec 2026 15:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   },
   "bbc": {
@@ -1136,7 +1330,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T15:10:22Z",
+   "last_try_at": "2026-12-13T15:20:37Z",
    "alerted": false
   }
  },
@@ -1165,7 +1359,77 @@
    "opens_date_py": null
   }
  },
- "standings_cache": {},
+ "standings_cache": {
+  "140": {
+   "date_py": "2026-12-13",
+   "raw": [
+    {
+     "league": {
+      "id": 140,
+      "standings": [
+       [
+        {
+         "rank": 1,
+         "team": {
+          "id": 133739,
+          "name": "Barcelona"
+         },
+         "points": 48,
+         "all": {
+          "played": 17
+         }
+        },
+        {
+         "rank": 2,
+         "team": {
+          "id": 133738,
+          "name": "Real Madrid"
+         },
+         "points": 37,
+         "all": {
+          "played": 16
+         }
+        },
+        {
+         "rank": 3,
+         "team": {
+          "id": 133729,
+          "name": "Atlético Madrid"
+         },
+         "points": 35,
+         "all": {
+          "played": 17
+         }
+        },
+        {
+         "rank": 4,
+         "team": {
+          "id": 133722,
+          "name": "Real Betis"
+         },
+         "points": 31,
+         "all": {
+          "played": 16
+         }
+        },
+        {
+         "rank": 5,
+         "team": {
+          "id": 133735,
+          "name": "Sevilla"
+         },
+         "points": 26,
+         "all": {
+          "played": 16
+         }
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ },
  "publish_blocked_until": null,
  "recent_titles": [
   {
