@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T12:31:50Z",
+ "updated_at": "2026-12-13T12:37:47Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
@@ -825,19 +825,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33d37-4K5XukYo00AwnEOdFMbXSmyDuiY\"",
-   "modified": "Sun, 13 Dec 2026 12:25:34 GMT",
+   "etag": "W/\"33d37-PCKhOZ4JXiYbWOWaRtmylnIWf44\"",
+   "modified": "Sun, 13 Dec 2026 12:36:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2439-0gV6hCn17XfujztO/R9u25023e4\"",
+   "etag": "W/\"2439-uDiDUfAvxKuX/8zXP8pH3+nlCcY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "marca": {
@@ -845,15 +845,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c2f7-kE8J/GQw+tbgiJf8XzY2Da5FfgI\"",
+   "etag": "W/\"c2fd-mP+2/xS4RA3ecsUUiBNv2A2s5SY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "espn": {
@@ -869,7 +869,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "as_int": {
@@ -877,7 +877,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -885,7 +885,7 @@
    "modified": "Sun, 13 Dec 2026 12:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   },
   "bbc": {
@@ -893,7 +893,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:30:43Z",
+   "last_try_at": "2026-12-13T12:37:45Z",
    "alerted": false
   }
  },
@@ -902,20 +902,7 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z"
  },
- "circuit_breakers": {
-  "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": null,
-   "opens_today": 0,
-   "opens_date_py": null
-  },
-  "HISTORIA_DATO": {
-   "consecutive_failures": 0,
-   "open_until": "2026-12-13T14:30:41Z",
-   "opens_today": 1,
-   "opens_date_py": "2026-12-13"
-  }
- },
+ "circuit_breakers": {},
  "standings_cache": {},
  "publish_blocked_until": null,
  "recent_titles": [
