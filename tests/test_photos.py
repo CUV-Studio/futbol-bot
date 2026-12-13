@@ -48,6 +48,8 @@ def _handler(license_name: str = "CC BY-SA 4.0", calls: list[str] | None = None)
                                 "Artist": {"value": '<a href="u">Fotógrafo Ejemplo</a>'}}}]}}}})
         if req.url.host == "upload.wikimedia.org":
             return httpx.Response(200, content=_jpeg(), headers={"content-type": "image/jpeg"})
+        if req.url.host == "www.thesportsdb.com" and "lookup_all_teams" in req.url.path:
+            return httpx.Response(200, json={"teams": []})
         if req.url.host == "www.thesportsdb.com":
             return httpx.Response(200, json={"teams": [
                 {"strTeam": "Olimpia", "strSport": "Basketball", "strBadge": "https://x/basket.png"},

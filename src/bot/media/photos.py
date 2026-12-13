@@ -192,9 +192,11 @@ class CrestFinder:
     """Escudo del club por nombre (TheSportsDB searchteams, gratis). Se usa tal cual, sin modificarlo."""
 
     def __init__(self, index_path: Path, key: str = "123", client: httpx.Client | None = None,
-                 offline: bool = False, country: str = "Paraguay") -> None:
+                 offline: bool = False, country: str = "Paraguay", league_ids: list[str] | None = None) -> None:
         self.index_path = index_path
         self.country = country
+        self.league_ids = league_ids if league_ids is not None else ["4687"]   # Primera División de Paraguay
+        self._teams: list[dict[str, Any]] | None = None
         self.key = key or "123"
         self.client = client or httpx.Client(timeout=15, follow_redirects=True)
         self.offline = offline
@@ -205,6 +207,23 @@ class CrestFinder:
             except (OSError, json.JSONDecodeError):
                 self.index = {}
 
+    def _league_teams(self) -> list[dict[str, Any]]:
+        """Equipos de las ligas configuradas (lookup_all_teams), una vez por run. Evita homónimos de otros países."""
+        if self._teams is not None:
+            return self._teams
+        self._teams = []
+        for lid in self.league_ids:
+            try:
+                r = self.client.get(f"https://www.thesportsdb.com/api/v1/json/{self.key}/lookup_all_teams.php",
+                                    params={"id": lid})
+                r.raise_for_status()
+                got = (r.json() or {}).get("teams") or []
+                self._teams += [{**t, "strSport": t.get("strSport") or "Soccer"} for t in got]
+            except (httpx.HTTPError, ValueError) as exc:
+                log.info("equipos de la liga %s: %s", lid, type(exc).__name__)
+        log.info("escudos: %s equipos de las ligas configuradas", len(self._teams))
+        return self._teams
+
     def find(self, name: str) -> str | None:
         key = fold(name)
         if len(key) < 3:
@@ -213,13 +232,15 @@ class CrestFinder:
             return self.index[key]
         if self.offline:
             return None
+        teams = list(self._league_teams())
         try:
             r = self.client.get(f"https://www.thesportsdb.com/api/v1/json/{self.key}/searchteams.php", params={"t": name})
             r.raise_for_status()
-            teams = (r.json() or {}).get("teams") or []
+            teams += (r.json() or {}).get("teams") or []
         except (httpx.HTTPError, ValueError) as exc:
             log.info("escudo de %s: búsqueda falló (%s)", name, type(exc).__name__)
-            return None
+            if not teams:
+                return None
         matches = []
         for t in teams:
             if str(t.get("strSport", "")).lower() != "soccer":
@@ -233,6 +254,8 @@ class CrestFinder:
         badge = (pick or {}).get("strBadge") or None
         if badge is None:
             log.info("escudo de %s: %s coincidencias, ninguna segura", name, len(matches))
+            if not teams:
+                return None   # sin datos (p. ej. límite de la API): no se guarda el "no encontrado"
         self.index[key] = badge
         self.index_path.parent.mkdir(parents=True, exist_ok=True)
         self.index_path.write_text(json.dumps(self.index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")

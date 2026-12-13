@@ -102,7 +102,8 @@ def wire_clients(ctx: Context) -> None:
         state_root = ctx.store.root
         photo_dir = Path(s.env.get("PHOTO_CACHE_DIR", str(ROOT / "out" / "cache" / "photos")))
         ctx.visuals = Visuals(PhotoFinder(state_root / "cache" / "photos.json", photo_dir),
-                              CrestFinder(state_root / "cache" / "crests.json", s.secret("THESPORTSDB_KEY") or "123"))
+                              CrestFinder(state_root / "cache" / "crests.json", s.secret("THESPORTSDB_KEY") or "123",
+                                          league_ids=[str(lg["tsdb_id"]) for lg in s.leagues if lg.get("tsdb_id")][:3]))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
     if s.dry_run:
