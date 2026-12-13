@@ -6,9 +6,10 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Simular (no publica)"
-        type: boolean
-        default: true
+        description: "Simular: 'variable' usa la variable DRY_RUN del repo (lo que usa el disparador externo)"
+        type: choice
+        options: ["variable", "true", "false"]
+        default: "variable"
       force_task:
         description: "previa:<fixture_id> | post:<fixture_id> | historia | agenda"
         type: string
@@ -27,7 +28,7 @@ jobs:
     timeout-minutes: 12
     env:
       # En ejecuciones manuales manda el input; en el cron, la variable del repo (por defecto true = seguro)
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.DRY_RUN || 'true' }}
+      DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run != '' && inputs.dry_run != 'variable') && inputs.dry_run || vars.DRY_RUN || 'true' }}
       FORCE_TASK: ${{ inputs.force_task || '' }}
       PAUSED: ${{ vars.PAUSED || 'false' }}
       PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'approval' }}
