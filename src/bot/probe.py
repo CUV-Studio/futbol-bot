@@ -22,9 +22,11 @@ def run_probe(settings: Settings) -> list[str]:
     from .sources.thesportsdb import TheSportsDB
     tsdb = TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")
     out.append("\n[TheSportsDB gratis] partidos de hoy por liga:")
+    import time
     for lg in settings.leagues:
         if not lg.get("tsdb_id"):
             continue
+        time.sleep(7)   # 3 pedidos por liga; el plan gratis permite 30 por minuto
         try:
             ev = tsdb._get("eventsday.php", {"d": today.isoformat(), "l": lg["tsdb_id"]}).get("events") or []
             past = tsdb._get("eventspastleague.php", {"id": lg["tsdb_id"]}).get("events") or []
