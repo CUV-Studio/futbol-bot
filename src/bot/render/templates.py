@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from jinja2 import ChainableUndefined, Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
 
 PILL = {
     "NOTICIA": "Último momento",
@@ -28,6 +29,7 @@ class SlideBuilder:
             autoescape=select_autoescape(["html"]),
             undefined=ChainableUndefined,  # tolera campos opcionales ausentes sin romper el render
         )
+        self.env.filters["hl"] = highlight_last
         fonts = templates_dir / "assets" / "fonts"
         self.fonts = {
             "oswald": self._font_uri(fonts / "Oswald-latin.woff2"),
@@ -61,6 +63,7 @@ class SlideBuilder:
         return {
             "name": name,
             "name_html": name_html,
+            "monogram": "".join(w[0] for w in name.split()[:2]).upper(),
             "handle": self.cfg.get("brand_handle", ""),
             "colors": self.cfg.get("colors", {}),
         }
@@ -115,3 +118,12 @@ class SlideBuilder:
             }
             html.append(self.env.get_template(tpl).render(**ctx))
         return html
+
+
+def highlight_last(text: object, words: int = 1) -> Markup:
+    """Pinta en color de acento la(s) última(s) palabra(s) de un titular (estilo portada deportiva)."""
+    parts = str(text or "").split()
+    if len(parts) < 3:
+        return Markup(escape(" ".join(parts)))
+    head, tail = parts[:-words], parts[-words:]
+    return Markup(f"{escape(' '.join(head))} <span class=\"hl\">{escape(' '.join(tail))}</span>")

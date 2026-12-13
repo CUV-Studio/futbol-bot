@@ -1,19 +1,23 @@
 {% extends "base.html" %}
+{% block art %}{{ (data.entidades[0] if data.entidades else slide.titulo.split()[0]) }}{% endblock %}
 {% block style %}
-.h-wrap { max-height: 720px; }
-.b-wrap { max-height: 300px; margin-top: 40px; }
-.t-wrap { max-height: 260px; }
-.d-wrap { max-height: 640px; }
+.h-wrap { max-height: 620px; }
+.s-wrap { max-height: 190px; }
+.b-wrap { max-height: 420px; }
+.t-wrap { max-height: 250px; }
 {% endblock %}
 {% block content %}
 {% if index == 1 %}
-  <div class="kicker">{{ data.source_label or "Último momento" }}</div>
-  <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo }}</div>
-  <div class="body fit b-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div>
+  <div class="pill">{{ data.source_label or "Último momento" }}</div>
+  <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo|hl }}</div>
+  {% if slide.cuerpo %}<div class="body fit s-wrap" style="font-size:38px;margin-top:22px;opacity:.92" data-field="cuerpo">{{ slide.cuerpo }}</div>{% endif %}
   {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
 {% else %}
-  <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
-  <div class="card"><div class="body fit d-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div></div>
-  {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
+  <div class="box">
+    <div class="tag">{{ data.entidades[0] if data.entidades else "Lo que se sabe" }}</div>
+    <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
+    <div class="body fit b-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div>
+    {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
+  </div>
 {% endif %}
 {% endblock %}

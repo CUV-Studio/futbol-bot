@@ -32,6 +32,7 @@ def main(argv: list[str] | None = None) -> int:
     d = sub.add_parser("demo", help="simulación completa offline con datos falsos (genera JPEG)")
     d.add_argument("--out", default="out/demo")
     d.add_argument("--ai", action="store_true", help="usar Claude de verdad si hay ANTHROPIC_API_KEY")
+    d.add_argument("--telegram", action="store_true", help="mandar las vistas previas a Telegram (datos de demo)")
     args = p.parse_args(argv)
 
     if args.cmd in ("meta-setup", "token-check"):
@@ -89,7 +90,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "demo":
         from .demo_run import run_demo
-        return run_demo(Path(args.out), use_ai=args.ai)
+        return run_demo(Path(args.out), use_ai=args.ai, telegram=args.telegram)
     return 1
 
 

@@ -1,21 +1,22 @@
 {% extends "base.html" %}
+{% block art %}{{ data.goals.home }}-{{ data.goals.away }}{% endblock %}
 {% block style %}
-.comp { font-family: "Oswald"; font-size: 40px; text-transform: uppercase; letter-spacing: 1px; text-align: center; opacity: .9; }
-.board { display: grid; grid-template-columns: 1fr 380px 1fr; align-items: start; margin: 60px 0 40px; }
-.side { display: flex; flex-direction: column; align-items: center; }
-.score { font-family: "Oswald"; font-weight: 700; font-size: 200px; text-align: center; line-height: 1; margin-top: 10px; }
-.score small { display: block; font-size: 40px; color: var(--highlight); letter-spacing: 2px; margin-top: 16px; }
-.team-name { max-height: 120px; width: 100%; }
-.headline { font-size: 84px; text-align: center; max-height: 280px; margin-top: 30px; }
+main { justify-content: flex-end; }
+.comp { font-family: "Oswald"; font-size: 34px; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 18px; }
+.band { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 28px; padding: 18px 28px;
+  background: color-mix(in srgb, var(--deep) 75%, transparent); border-left: 10px solid var(--accent); margin-bottom: 14px; border-radius: 0 18px 18px 0; }
+.band.lose { border-left-color: rgba(255,255,255,.35); }
+.band img { width: 120px; height: 120px; object-fit: contain; filter: drop-shadow(0 8px 16px rgba(0,0,0,.5)); }
+.band .n { font-family: "Oswald"; font-weight: 700; font-size: 60px; text-transform: uppercase; line-height: 1; max-height: 130px; overflow: hidden; }
+.band .g { font-family: "Oswald"; font-weight: 700; font-style: italic; font-size: 170px; line-height: .9; }
+.status { font-family: "Oswald"; font-weight: 700; font-size: 34px; letter-spacing: 4px; text-transform: uppercase; color: var(--highlight); margin: 10px 0 18px; }
+.headline { font-size: 92px; max-height: 300px; }
 {% endblock %}
 {% block content %}
   <div class="comp">{{ data.league.name }}{% if data.league.round %} · {{ data.league.round }}{% endif %}</div>
-  <div class="board">
-    <div class="side"><img class="crest" src="{{ data.home.logo }}"><div class="team-name fit">{{ data.home.name }}</div></div>
-    <div class="score">{{ data.goals.home }}-{{ data.goals.away }}
-      <small>{% if data.status == "PEN" and data.penalties %}PENALES {{ data.penalties.home }}-{{ data.penalties.away }}{% elif data.status == "AET" %}TRAS ALARGUE{% else %}FINAL{% endif %}</small>
-    </div>
-    <div class="side"><img class="crest" src="{{ data.away.logo }}"><div class="team-name fit">{{ data.away.name }}</div></div>
-  </div>
-  <div class="headline fit" data-field="titulo">{{ slide.titulo }}</div>
+  {% set hw = data.goals.home|int >= data.goals.away|int %}{% set aw = data.goals.away|int >= data.goals.home|int %}
+  <div class="band {{ '' if hw else 'lose' }}"><img src="{{ data.home.logo }}"><div class="n">{{ data.home.name }}</div><div class="g">{{ data.goals.home }}</div></div>
+  <div class="band {{ '' if aw else 'lose' }}"><img src="{{ data.away.logo }}"><div class="n">{{ data.away.name }}</div><div class="g">{{ data.goals.away }}</div></div>
+  <div class="status">{% if data.status == "PEN" and data.penalties %}Penales {{ data.penalties.home }}-{{ data.penalties.away }}{% elif data.status == "AET" %}Tras alargue{% else %}Final del partido{% endif %}</div>
+  <div class="headline fit" data-field="titulo">{{ slide.titulo|hl }}</div>
 {% endblock %}

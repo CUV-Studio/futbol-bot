@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <style>
+/* Cancha Sur v2: estilo "portada deportiva" (titular enorme abajo, número protagonista, caja con etiqueta)
+   sin fotos de terceros: el fondo es arte propio (cancha dibujada, palabra gigante calada, trama y brillo). */
 @font-face { font-family: "Oswald"; src: url("{{ fonts.oswald }}") format("woff2"); font-weight: 200 700; }
 @font-face { font-family: "Inter"; src: url("{{ fonts.inter }}") format("woff2"); font-weight: 100 900; }
 :root {
@@ -10,66 +12,109 @@
   --accent: {{ brand.colors.accent }};
   --highlight: {{ brand.colors.highlight }};
   --text: {{ brand.colors.text }};
+  --deep: color-mix(in srgb, var(--primary) 55%, #000);
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: {{ width }}px; height: {{ height }}px; overflow: hidden; }
-body { font-family: "Inter", sans-serif; color: var(--text); background: var(--primary); }
-.slide {
-  position: relative; width: {{ width }}px; height: {{ height }}px; overflow: hidden;
-  padding: 72px 72px 64px; display: flex; flex-direction: column;
+body { font-family: "Inter", sans-serif; color: var(--text); background: var(--deep); }
+.slide { position: relative; width: {{ width }}px; height: {{ height }}px; overflow: hidden; display: flex; flex-direction: column;
+  padding: 60px 64px 54px; }
+
+/* ---------- arte de fondo (reemplaza a la foto) ---------- */
+.art { position: absolute; inset: 0; z-index: 0; overflow: hidden;
   background:
-    radial-gradient(1200px 700px at 110% -10%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 60%),
-    radial-gradient(900px 700px at -20% 110%, color-mix(in srgb, var(--highlight) 22%, transparent), transparent 60%),
-    linear-gradient(160deg, color-mix(in srgb, var(--primary) 85%, #000) 0%, var(--primary) 55%, color-mix(in srgb, var(--primary) 70%, #000) 100%);
-}
-.slide::before {
-  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .07;
-  background: repeating-linear-gradient(115deg, #fff 0 2px, transparent 2px 46px);
-}
-.slide.p-dots::before { opacity: .10; background: radial-gradient(circle, #fff 2px, transparent 2.5px) 0 0 / 38px 38px; }
-.slide.p-grid::before { opacity: .06; background:
-  linear-gradient(#fff 1px, transparent 1px) 0 0 / 60px 60px, linear-gradient(90deg, #fff 1px, transparent 1px) 0 0 / 60px 60px; }
-.cta { background: var(--highlight); color: var(--primary); font-weight: 800; padding: 8px 20px; border-radius: 999px; font-size: 26px; }
-.stripe { position: absolute; left: 0; top: 0; width: 18px; height: 100%; background: linear-gradient(var(--accent), var(--highlight)); }
-header { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+    radial-gradient(900px 620px at 85% 8%, color-mix(in srgb, var(--accent) 45%, transparent), transparent 62%),
+    radial-gradient(700px 520px at 0% 45%, color-mix(in srgb, var(--primary) 90%, #fff 6%), transparent 70%),
+    linear-gradient(180deg, var(--primary) 0%, color-mix(in srgb, var(--primary) 80%, #000) 58%, var(--deep) 100%); }
+.art .pitch { position: absolute; left: -6%; top: -4%; width: 112%; opacity: .16; transform: perspective(1400px) rotateX(38deg); transform-origin: 50% 0; }
+.art .word { position: absolute; left: -40px; top: 120px; font-family: "Oswald"; font-weight: 700; font-style: italic;
+  font-size: 470px; line-height: .82; text-transform: uppercase; white-space: nowrap; color: transparent;
+  -webkit-text-stroke: 4px color-mix(in srgb, var(--accent) 55%, transparent); opacity: .55; transform: rotate(-6deg); letter-spacing: -8px; }
+.art .tex { position: absolute; inset: 0; opacity: .08; }
+.p-stripes .art .tex { background: repeating-linear-gradient(115deg, #fff 0 2px, transparent 2px 42px); }
+.p-dots .art .tex { opacity: .12; background: radial-gradient(circle, #fff 1.8px, transparent 2.3px) 0 0 / 30px 30px;
+  -webkit-mask-image: linear-gradient(200deg, #000 0%, transparent 70%); }
+.p-grid .art .tex { opacity: .07; background: linear-gradient(#fff 1px, transparent 1px) 0 0 / 54px 54px,
+  linear-gradient(90deg, #fff 1px, transparent 1px) 0 0 / 54px 54px; }
+.art .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 62%;
+  background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--deep) 88%, transparent) 55%, var(--deep)); }
+.art .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(90deg, var(--accent), var(--highlight)); }
+
+/* ---------- cabecera y pie ---------- */
+header { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 2; }
+.logo { display: flex; align-items: center; gap: 16px; }
+.mono { width: 64px; height: 64px; border-radius: 16px; background: var(--accent); color: var(--deep); display: grid; place-items: center;
+  font-family: "Oswald"; font-weight: 700; font-size: 34px; letter-spacing: -1px; transform: skewX(-8deg); }
 .brand { font-family: "Oswald"; font-weight: 700; font-size: 34px; letter-spacing: 3px; text-transform: uppercase; }
-.brand span { color: var(--highlight); }
-.pill {
-  font-family: "Oswald"; font-weight: 700; font-size: 30px; letter-spacing: 2px; text-transform: uppercase;
-  background: var(--accent); color: #fff; padding: 10px 26px; border-radius: 999px;
-}
-main { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; min-height: 0; }
-footer {
-  display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 1;
-  font-size: 28px; font-weight: 600; opacity: .9; border-top: 2px solid rgba(255,255,255,.18); padding-top: 26px;
-}
-.counter { font-family: "Oswald"; font-weight: 500; letter-spacing: 2px; }
-.kicker { font-family: "Oswald"; font-weight: 500; font-size: 38px; color: var(--highlight); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 18px; }
-.headline { font-family: "Oswald"; font-weight: 700; font-size: 108px; line-height: 1.08; text-transform: uppercase; }
-.title { font-family: "Oswald"; font-weight: 700; font-size: 80px; line-height: 1.05; text-transform: uppercase; margin-bottom: 36px; }
-.body { font-size: 46px; line-height: 1.32; font-weight: 400; }
-.chip { display: inline-block; margin-top: 44px; background: var(--highlight); color: var(--primary); font-weight: 800; font-size: 40px; padding: 16px 30px; border-radius: 14px; }
-.crest { width: 220px; height: 220px; object-fit: contain; filter: drop-shadow(0 12px 24px rgba(0,0,0,.45)); }
+.brand span { color: var(--accent); }
+.counter { font-family: "Oswald"; font-weight: 500; font-size: 28px; letter-spacing: 2px; background: rgba(0,0,0,.45);
+  border: 1px solid rgba(255,255,255,.18); padding: 8px 20px; border-radius: 999px; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; position: relative; z-index: 1; min-height: 0; overflow: hidden; padding-top: 30px; }
+footer { display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 2;
+  font-size: 26px; font-weight: 600; padding-top: 24px; margin-bottom: 6px; }
+footer .handle { opacity: .85; letter-spacing: .5px; }
+.cta { background: var(--accent); color: var(--deep); font-weight: 800; padding: 10px 24px; border-radius: 999px; font-size: 26px; }
+
+/* ---------- tipografía ---------- */
+.kicker { font-family: "Oswald"; font-weight: 600; font-size: 32px; color: var(--accent); text-transform: uppercase; letter-spacing: 4px; margin-bottom: 14px; }
+.pill { align-self: flex-start; font-family: "Oswald"; font-weight: 700; font-size: 28px; letter-spacing: 3px; text-transform: uppercase;
+  background: var(--accent); color: var(--deep); padding: 8px 22px; border-radius: 8px; margin-bottom: 22px; transform: skewX(-8deg); }
+.headline { font-family: "Oswald"; font-weight: 700; font-style: italic; font-size: 124px; line-height: .98; text-transform: uppercase;
+  letter-spacing: -1px; text-shadow: 0 6px 30px rgba(0,0,0,.55); }
+.headline .hl, .title .hl { color: var(--accent); }
+.sub { font-family: "Oswald"; font-weight: 500; font-size: 30px; letter-spacing: 3px; text-transform: uppercase; opacity: .85; margin-top: 18px; }
+.title { font-family: "Oswald"; font-weight: 700; font-size: 70px; line-height: 1.02; text-transform: uppercase; margin-bottom: 26px; }
+.body { font-size: 44px; line-height: 1.3; font-weight: 400; }
+.chip { display: inline-block; margin-top: 30px; background: var(--highlight); color: var(--deep); font-weight: 800; font-size: 38px; padding: 12px 26px; border-radius: 12px; }
+
+/* caja con etiqueta (titular de noticia sobre el arte) */
+.box { position: relative; border: 3px solid var(--accent); background: color-mix(in srgb, var(--deep) 82%, transparent);
+  border-radius: 24px; padding: 64px 48px 44px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+.box .tag { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); background: var(--deep); border: 3px solid var(--accent);
+  color: var(--accent); font-family: "Oswald"; font-weight: 700; font-size: 28px; letter-spacing: 3px; text-transform: uppercase;
+  padding: 6px 30px; border-radius: 10px; white-space: nowrap; }
+.box .title { margin-bottom: 18px; }
+
+/* filas de número grande + etiqueta (estadísticas) */
+.stats { display: flex; flex-direction: column; }
+.stats .s { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 28px; padding: 14px 0; border-bottom: 2px solid rgba(255,255,255,.14); }
+.stats .s:last-child { border-bottom: 0; }
+.stats .n { font-family: "Oswald"; font-weight: 700; font-size: 124px; line-height: .95; min-width: 150px; }
+.stats .s:first-child .n { color: var(--accent); }
+.stats .l { font-family: "Oswald"; font-weight: 500; font-size: 36px; line-height: 1.05; text-transform: uppercase; letter-spacing: 1px; }
+
+.crest { width: 220px; height: 220px; object-fit: contain; filter: drop-shadow(0 12px 24px rgba(0,0,0,.5)); }
 .crest.sm { width: 84px; height: 84px; }
 .team-name { font-family: "Oswald"; font-weight: 700; font-size: 52px; text-transform: uppercase; text-align: center; line-height: 1.05; margin-top: 22px; }
 .fit { overflow: hidden; flex-shrink: 0; }
-main { overflow: hidden; }
-.card { background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.14); border-radius: 28px; padding: 36px 40px; }
+.card { background: color-mix(in srgb, var(--deep) 70%, transparent); border: 2px solid rgba(255,255,255,.14); border-radius: 24px; padding: 30px 36px; }
+.stripe { display: none; }
 {% block style %}{% endblock %}
 </style>
 </head>
 <body>
 <div class="slide p-{{ pattern }}">
-  <div class="stripe"></div>
+  <div class="art">
+    <svg class="pitch" viewBox="0 0 1000 700" fill="none" stroke="#fff" stroke-width="5">
+      <rect x="20" y="20" width="960" height="660"/><line x1="500" y1="20" x2="500" y2="680"/>
+      <circle cx="500" cy="350" r="95"/><circle cx="500" cy="350" r="6" fill="#fff"/>
+      <rect x="20" y="190" width="150" height="320"/><rect x="20" y="265" width="55" height="170"/>
+      <rect x="830" y="190" width="150" height="320"/><rect x="925" y="265" width="55" height="170"/>
+      <path d="M170 290 A70 70 0 0 1 170 410"/><path d="M830 290 A70 70 0 0 0 830 410"/>
+    </svg>
+    <div class="word">{% block art %}{{ brand.name.split()[0] }}{% endblock %}</div>
+    <div class="tex"></div>
+    <div class="shade"></div>
+    <div class="bar"></div>
+  </div>
   <header>
-    <div class="brand">{{ brand.name_html|safe }}</div>
-    {% if pill %}<div class="pill">{{ pill }}</div>{% endif %}
+    <div class="logo"><div class="mono">{{ brand.monogram }}</div><div class="brand">{{ brand.name_html|safe }}</div></div>
+    {% if total > 1 %}<div class="counter">{{ index }}/{{ total }}</div>{% endif %}
   </header>
   <main>{% block content %}{% endblock %}</main>
   <footer>
-    <div>{{ brand.handle }}</div>
-    {% if cta %}<div class="cta">{{ cta }}</div>{% endif %}
-    {% if total > 1 %}<div class="counter">{{ index }}/{{ total }}{% if index < total %} ›{% endif %}</div>{% endif %}
+    <div class="handle">{{ brand.handle }}</div>
+    {% if cta %}<div class="cta">{{ cta }}</div>{% elif total > 1 and index < total %}<div class="handle">Deslizá ›</div>{% endif %}
   </footer>
 </div>
 <script>

@@ -49,7 +49,15 @@ class FakeClassifier:
                              es_oficial=True, es_duplicado=False, duplicado_de=None, motivo="demo")
 
 
-def run_demo(out: Path, use_ai: bool = False) -> int:
+class PreviewOnlyNotifier(Notifier):
+    """Para revisar el diseño: solo manda las vistas previas (imágenes + caption), no los avisos de la demo."""
+
+    def send(self, level: Any, text: str, **kw: Any) -> bool:  # type: ignore[override]
+        self.sent.append((level, text))
+        return False
+
+
+def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
     from . import app
 
     env = {"DRY_RUN": "true", "PUBLISH_TARGETS": "ig,fb", "IG_COLLABORATOR_USERNAME": "cuenta_amiga"}
@@ -67,7 +75,13 @@ def run_demo(out: Path, use_ai: bool = False) -> int:
     legionarios.load_players = lambda: DEMO_PLAYERS
     kickoff = clock.local_at(clock.today_local(), "20:00")
     api = FakeApiFootball(clock.now, kickoff)
-    notifier = Notifier("", "", dry_run=True)
+    notifier: Notifier = Notifier("", "", dry_run=True)
+    if telegram:
+        notifier = PreviewOnlyNotifier(os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", ""),
+                                       dry_run=True)
+        if not notifier.enabled:
+            print("Faltan TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID")
+            return 1
     logos = LogoCache(tmp / "logos", TEMPLATES_DIR / "assets" / "img" / "generic_crest.svg", offline=True)
     renderer = Renderer(TEMPLATES_DIR, settings.section("render"), tmp / "render", logos)
     writer: Any = TemplateWriter()

@@ -1,20 +1,24 @@
 {% extends "base.html" %}
+{% block art %}{% if index == 1 %}{{ slide.titulo.split()[0] }}{% else %}{{ "%02d"|format(index - 1) }}{% endif %}{% endblock %}
 {% block style %}
-.num { font-family: "Oswald"; font-weight: 700; font-size: 220px; line-height: .9; color: var(--highlight); opacity: .9; }
-.h-wrap { max-height: 640px; }
-.d-wrap { max-height: 560px; }
-.t-wrap { max-height: 240px; }
+.num { font-family: "Oswald"; font-weight: 700; font-style: italic; font-size: 200px; line-height: .85; color: var(--accent); margin-bottom: 10px; }
+.h-wrap { max-height: 620px; }
+.d-wrap { max-height: 470px; }
+.t-wrap { max-height: 230px; }
 {% endblock %}
 {% block content %}
 {% if index == 1 %}
-  <div class="kicker">Historias del fútbol</div>
-  <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo }}</div>
+  <div class="pill">Historias del fútbol</div>
+  <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo|hl }}</div>
   {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
-  <div class="body fit" style="margin-top:36px;max-height:220px" data-field="cuerpo">{{ slide.cuerpo }}</div>
+  <div class="sub fit" style="max-height:200px" data-field="cuerpo">{{ slide.cuerpo }}</div>
 {% else %}
   <div class="num">{{ "%02d"|format(index - 1) }}</div>
-  <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
-  <div class="body fit d-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div>
-  {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
+  <div class="box" style="text-align:left">
+    <div class="tag">Capítulo {{ index - 1 }}</div>
+    <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
+    <div class="body fit d-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div>
+    {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
+  </div>
 {% endif %}
 {% endblock %}

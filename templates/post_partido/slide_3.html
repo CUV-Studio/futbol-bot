@@ -1,26 +1,23 @@
 {% extends "base.html" %}
+{% block art %}DATOS{% endblock %}
 {% block style %}
-.heads { display: grid; grid-template-columns: 84px 1fr 84px; align-items: center; margin-bottom: 30px; }
-.heads .t { font-family: "Oswald"; font-size: 34px; text-align: center; text-transform: uppercase; opacity: .85; }
-.stat { margin: 0 0 30px; }
-.stat .row { display: flex; justify-content: space-between; font-size: 40px; font-weight: 700; }
-.stat .lbl { font-weight: 600; font-size: 32px; opacity: .85; text-transform: uppercase; letter-spacing: 1px; }
-.bar { display: flex; height: 16px; border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.15); margin-top: 10px; }
-.bar .h { background: var(--highlight); }
-.bar .a { background: var(--accent); margin-left: auto; }
+.heads { display: grid; grid-template-columns: 90px 1fr 90px; align-items: center; margin-bottom: 18px; }
+.heads .t { font-family: "Oswald"; font-size: 32px; text-align: center; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); }
+.row { display: grid; grid-template-columns: 200px 1fr 200px; align-items: center; padding: 12px 0; border-bottom: 2px solid rgba(255,255,255,.12); }
+.row:last-child { border-bottom: 0; }
+.row .v { font-family: "Oswald"; font-weight: 700; font-size: 84px; line-height: 1; }
+.row .v.a { text-align: right; }
+.row .v.win { color: var(--accent); }
+.row .lbl { text-align: center; font-family: "Oswald"; font-weight: 500; font-size: 30px; text-transform: uppercase; letter-spacing: 1px; opacity: .9; }
 .empty { font-size: 44px; opacity: .85; }
 .t-wrap { max-height: 200px; }
 {% endblock %}
 {% block content %}
-  <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
+  <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo|hl }}</div>
   <div class="card">
-    <div class="heads"><img class="crest sm" src="{{ data.home.logo }}"><div class="t">Estadísticas</div><img class="crest sm" src="{{ data.away.logo }}"></div>
+    <div class="heads"><img class="crest sm" src="{{ data.home.logo }}"><div class="t">Estadísticas</div><img class="crest sm" src="{{ data.away.logo }}" style="justify-self:end"></div>
     {% for s in data.stats[:6] %}
-      {% set total = (s.home_num + s.away_num) or 1 %}
-      <div class="stat">
-        <div class="row"><span>{{ s.home }}</span><span class="lbl">{{ s.label }}</span><span>{{ s.away }}</span></div>
-        <div class="bar"><div class="h" style="width: {{ (s.home_num / total * 100)|round(1) }}%"></div><div class="a" style="width: {{ (s.away_num / total * 100)|round(1) }}%"></div></div>
-      </div>
+      <div class="row"><div class="v {{ 'win' if s.home_num > s.away_num else '' }}">{{ s.home }}</div><div class="lbl">{{ s.label }}</div><div class="v a {{ 'win' if s.away_num > s.home_num else '' }}">{{ s.away }}</div></div>
     {% else %}
       <div class="empty">Datos del partido: estadísticas no disponibles.</div>
     {% endfor %}

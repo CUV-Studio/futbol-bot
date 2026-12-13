@@ -98,16 +98,17 @@ render:
   max_bytes: 8000000
   brand_name: "CANCHA SUR"     # nombre visible en las plantillas
   brand_handle: "@cancha.sur"
-  colors:                         # tema base (variante A)
-    primary: "#0B1F3A"
-    accent: "#E4002B"
-    highlight: "#FFD100"
+  colors:                         # tema base (variante A): verde oscuro + lima
+    primary: "#0A3A26"
+    accent: "#3DDC84"
+    highlight: "#F5C542"
     text: "#FFFFFF"
   # Variantes visuales (Meta penaliza el contenido repetido): se elige una por pieza, de forma estable.
+  # Las tres son de la familia verde oscuro de Cancha Sur; cambian el acento y la trama.
   themes:
-    - {primary: "#0B1F3A", accent: "#E4002B", highlight: "#FFD100", text: "#FFFFFF", pattern: stripes}
-    - {primary: "#0E3B2E", accent: "#1FB46A", highlight: "#F5F5F5", text: "#FFFFFF", pattern: dots}
-    - {primary: "#1A1A1A", accent: "#D52B1E", highlight: "#2F6FDE", text: "#FFFFFF", pattern: grid}
+    - {primary: "#0A3A26", accent: "#3DDC84", highlight: "#F5C542", text: "#FFFFFF", pattern: stripes}
+    - {primary: "#08281C", accent: "#A3E635", highlight: "#FFFFFF", text: "#FFFFFF", pattern: dots}
+    - {primary: "#0E4430", accent: "#F5C542", highlight: "#3DDC84", text: "#FFFFFF", pattern: grid}
   # Llamada a la acción rotativa en el último slide y en el caption (envío / guardado / comentario)
   ctas:
     - {slide: "Mandáselo a ese amigo hincha 📲", caption: "📲 Mandáselo a quien tiene que verlo."}
