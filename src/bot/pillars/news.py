@@ -64,10 +64,12 @@ def news_candidates(ctx: Context) -> int:
     fresh = fresh[: int(cfg.get("max_items_to_classify", 12))]
     n = 0
     fails = 0
+    retry_later: list[NewsItem] = []
     pending = ctx.state.news_pending
-    for it in fresh:
+    for i, it in enumerate(fresh):
         if fails >= 2:
             log.warning("la IA no responde: se deja la clasificación para la próxima vuelta")
+            retry_later += fresh[i:]
             break
         recent = [str(r["title"]) for r in ctx.state.recent_titles]
         pending_titles = [str(p["title"]) for p in pending]
@@ -77,6 +79,7 @@ def news_candidates(ctx: Context) -> int:
             log.info("clasificación descartada: %s", exc)
             if "sin respuesta" in str(exc) or "HTTP 5" in str(exc) or "HTTP 429" in str(exc):
                 fails += 1
+                retry_later.append(it)
             continue
         status = "descartada"
         reason = c.motivo
@@ -119,6 +122,11 @@ def news_candidates(ctx: Context) -> int:
         ctx.state.recent_titles.append({"title": it.title, "at": iso(now) or "", "status": status})
         if status == "descartada":
             log.info("noticia descartada: %s (%s)", it.title[:80], reason)
+    if retry_later:   # no quedan como vistas: se reintentan en la próxima vuelta
+        for it in retry_later:
+            seen.pop(f"u:{it.url_hash}", None)
+            seen.pop(f"t:{it.title_hash}", None)
+        ctx.store.save_seen(seen)
     return n
 
 
