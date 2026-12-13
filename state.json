@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T19:50:53Z",
+ "updated_at": "2026-12-13T20:00:31Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.66097,
+  "anthropic_cost_usd": 0.67148,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -82,6 +82,11 @@
    "last_done_date_py": "2026-12-13",
    "attempts": 0,
    "last_attempt_at": "2026-12-13T18:00:40Z"
+  },
+  "historia_17": {
+   "last_done_date_py": "2026-12-13",
+   "attempts": 0,
+   "last_attempt_at": null
   }
  },
  "fixtures": {
@@ -2789,6 +2794,46 @@
      "fixture_id": 2489582
     }
    }
+  },
+  {
+   "dedupe_key": "HIST:chilavert-arquero-goleador:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-13T21:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:chilavert-arquero-goleador:2026-12-13",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-13T21:30:00Z",
+    "title": "Chilavert, el arquero que hacía goles",
+    "high": false,
+    "topic_key": "chilavert-arquero-goleador",
+    "entity": "jugador-chilavert",
+    "template": "historia",
+    "data": {
+     "tema": "Chilavert, el arquero que hacía goles",
+     "facts": [
+      "José Luis Chilavert fue elegido mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998.",
+      "Era especialista en tiros libres y penales, algo muy raro para un arquero.",
+      "Con Vélez Sarsfield le hizo tres goles de penal a Ferro Carril Oeste en 1999.",
+      "Defendió el arco de Paraguay en los Mundiales de 1998 y 2002."
+     ],
+     "fuente": "IFFHS; FIFA (Mundiales 1998 y 2002)",
+     "foto": "José Luis Chilavert",
+     "equipo": null,
+     "entity": "jugador-chilavert",
+     "formato": "historia",
+     "fondos": [
+      "José Luis Chilavert",
+      "Vélez Sarsfield stadium José Amalfitani",
+      "1998 FIFA World Cup Paraguay"
+     ],
+     "topic_key": "chilavert-arquero-goleador"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -2947,19 +2992,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cd1a-9L/8DwwcR5KN56H7hRkdhUqs/PY\"",
-   "modified": "Sun, 13 Dec 2026 19:49:10 GMT",
+   "etag": "W/\"2cd1a-p0QiMTWGf+fijrvUwkwCu4uxqfs\"",
+   "modified": "Sun, 13 Dec 2026 19:56:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23a6-m51wn/+Xtk/ypbu8vU3rfhmL4+M\"",
+   "etag": "W/\"238b-UYJvHue115A5ThdhqBzafonOn1U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "marca": {
@@ -2967,15 +3012,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b6ef-SIY0QmQoor3QXqqds8h4oBgSMQQ\"",
+   "etag": "W/\"b738-a5bUa3llESXxyl6lNfa2rNM3L3o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "espn": {
@@ -2991,15 +3036,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40b8-RIPGYLi6dQGTqtMQE7tdISSd/eQ\"",
+   "etag": "W/\"4104-itr4Af0AniP1CRghO0XA25h6YnE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3007,7 +3052,7 @@
    "modified": "Sun, 13 Dec 2026 19:30:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "bbc": {
@@ -3015,23 +3060,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebd-8h1NLgd+uzle7TWAdy1YzGCOKgQ\"",
-   "modified": "Sun, 13 Dec 2026 19:46:18 GMT",
+   "etag": "W/\"9ebd-7ueYfjLsNVlDXvJALHQ0+vhKO5o\"",
+   "modified": "Sun, 13 Dec 2026 19:52:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89c65-W778TwauV32bKbVttF5BSIJ2NDQ\"",
-   "modified": "Sun, 13 Dec 2026 19:50:28 GMT",
+   "etag": "W/\"867a3-Fuad7hcaMHho3BCGooQrfbhfkhA\"",
+   "modified": "Sun, 13 Dec 2026 19:56:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   },
   "apf_news": {
@@ -3039,7 +3084,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T19:50:29Z",
+   "last_try_at": "2026-12-13T20:00:19Z",
    "alerted": false
   }
  },
@@ -3356,7 +3401,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 27,
+    "clasificacion": 28,
     "redaccion": 6,
     "audio": 3
    }
@@ -4450,6 +4495,26 @@
   {
    "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
    "at": "2026-12-13T19:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Córdoba CF vs. CD Castellón, jornada 18 de LaLiga Hypermotion",
+   "at": "2026-12-13T20:00:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "TC2000 en Córdoba: Ponce de León ganó de punta a punta en el cierre del año",
+   "at": "2026-12-13T20:00:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gago scores twice as West Ham win against Aston Villa",
+   "at": "2026-12-13T20:00:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Emery praises 'angry' Villa after thrashing of Coventry",
+   "at": "2026-12-13T20:00:19Z",
    "status": "descartada"
   }
  ],
