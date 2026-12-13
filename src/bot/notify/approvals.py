@@ -25,6 +25,7 @@ from typing import TYPE_CHECKING, Any
 import httpx
 
 from ..clock import iso, parse_iso
+from ..media import feedback
 from ..state.models import TERMINAL, Job
 
 if TYPE_CHECKING:
@@ -35,7 +36,7 @@ log = logging.getLogger(__name__)
 STATUS_TEXT = {
     "APPROVED": "✅ Aprobada: se publica en la próxima corrida (≈15 min).",
     "APPROVED_DRY": "✅ Aprobada (simulación: DRY_RUN está activo, no se publica nada).",
-    "REJECTED": "❌ Rechazada: no se publica.",
+    "REJECTED": "❌ Rechazada: no se publica. Si querés, tocá qué no te gustó (foto, diseño, texto o tema).",
     "EXPIRED": "⌛ Venció sin respuesta: no se publica.",
     "GONE": "Esta pieza ya no está disponible.",
 }
@@ -43,7 +44,17 @@ STATUS_TEXT = {
 
 YES = {"si", "sí", "s", "ok", "dale", "aprobar", "aprobado", "aprobada", "publicar", "publica", "✅", "👍"}
 NO = {"no", "n", "rechazar", "rechazado", "rechazada", "❌", "👎"}
-CODE_RE = re.compile(r"^\s*(✅|❌)\s*#([0-9a-f]{4})", re.I)
+CODE_RE = re.compile(r"^\s*(✅|❌)\s*#([0-9a-f]{4})(.*)$", re.I | re.S)
+# Motivo del rechazo (opcional): el bot aprende qué fuentes de imagen no gustan (media/feedback.py)
+REASON_RE = re.compile(r"^\s*(📷|🎨|✍️|✍|🗑️|🗑)\s*#([0-9a-f]{4})", re.I)
+REASON_BUTTONS = [("📷", "foto"), ("🎨", "diseño"), ("✍️", "texto"), ("🗑", "tema")]
+
+
+def reason_keyboard(job: Job) -> dict[str, object]:
+    c = code(job)
+    rows = [[{"text": f"{e} #{c} {w}"} for e, w in REASON_BUTTONS[:2]], [{"text": f"{e} #{c} {w}"} for e, w in REASON_BUTTONS[2:]]]
+    return {"keyboard": rows, "resize_keyboard": True, "one_time_keyboard": True,
+            "input_field_placeholder": "¿Qué no te gustó? (opcional)"}
 
 
 def code(job: Job) -> str:
@@ -207,6 +218,7 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         else:
             job.approval = "APPROVED" if action == "ap" else "REJECTED"
             job.approval_decided_at = iso(ctx.now)
+            feedback.record(ctx.state, job)
             status = job.approval
             applied += 1
         _answer(ctx, http, base, str(cq.get("id", "")), STATUS_TEXT[status].split(":")[0])
@@ -219,15 +231,29 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
     text = str(m.get("text") or "").strip()
     pending = pending_jobs(ctx)
     action = ""
+    reason = ""
     job: Job | None = None
+    why = REASON_RE.match(text)
+    if why:   # motivo de un rechazo ya hecho
+        job = next((j for j in ctx.state.jobs.values() if code(j) == why.group(2).lower() and j.approval_token), None)
+        if job is not None and job.approval == "REJECTED":
+            feedback.change_reason(ctx.state, job, feedback.parse_reason(text))
+            _say(http, base, ctx, f"Anotado: {job.reject_reason or 'otro motivo'}. Lo tengo en cuenta para las próximas.",
+                 keyboard(pending))
+        return 0
     hit = CODE_RE.match(text)
     if hit:
         action = "ap" if hit.group(1) == "✅" else "rj"
+        reason = feedback.parse_reason(hit.group(3) or "")
         job = next((j for j in ctx.state.jobs.values() if code(j) == hit.group(2).lower() and j.approval_token), None)
     else:
-        word = text.lower().strip(" .!¡")
-        if word in YES or word in NO:
+        first, _, rest = text.lower().strip(" .!¡").partition(" ")
+        word = text.lower().strip(" .!¡") if text.lower().strip(" .!¡") in YES | NO else first.strip(",.")
+        whole = text.lower().strip(" .!¡") in YES | NO
+        # "no, foto mala" vale como rechazo con motivo; "no sé" u otras frases no son una decisión
+        if word in YES and whole or word in NO and (whole or feedback.parse_reason(rest)):
             action = "ap" if word in YES else "rj"
+            reason = "" if whole else feedback.parse_reason(rest)
             reply_to = (m.get("reply_to_message") or {}).get("message_id")
             if reply_to:
                 job = next((j for j in ctx.state.jobs.values() if j.approval_msg_id == reply_to), None)
@@ -250,8 +276,13 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
         return 0
     job.approval = "APPROVED" if action == "ap" else "REJECTED"
     job.approval_decided_at = iso(ctx.now)
-    log.info("pieza %s: %s por mensaje", job.dedupe_key, job.approval)
-    _edit_status(ctx, job.approval_msg_id, job.approval, http=http, markup=keyboard(pending_jobs(ctx)))
+    job.reject_reason = reason
+    feedback.record(ctx.state, job)
+    log.info("pieza %s: %s por mensaje%s", job.dedupe_key, job.approval, f" ({reason})" if reason else "")
+    # al rechazar sin motivo, se ofrece elegir uno (opcional): así el bot aprende qué imágenes no gustan
+    ask = job.approval == "REJECTED" and not reason
+    _edit_status(ctx, job.approval_msg_id, job.approval, http=http,
+                 markup=reason_keyboard(job) if ask else keyboard(pending_jobs(ctx)))
     return 1
 
 
