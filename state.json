@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T11:46:25Z",
+ "updated_at": "2026-12-13T11:55:10Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.16608,
+  "anthropic_cost_usd": 0.17943,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -15,7 +15,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1
+  "approvals_sent": 2
  },
  "tasks": {
   "maintenance": {
@@ -603,6 +603,105 @@
    "approval_sent_at": "2026-12-13T11:10:30Z",
    "approval_decided_at": null,
    "errors": 0
+  },
+  "HIST:paraguay-sudamericano-1953:2026-12-13": {
+   "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T11:55:03Z",
+   "updated_at": "2026-12-13T11:55:07Z",
+   "title": "Paraguay campeón en Lima 1953",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-13T13:24:00Z",
+   "topic_key": "paraguay-sudamericano-1953",
+   "entity": "seleccion-paraguay",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "La gloria en Lima 1953",
+      "cuerpo": "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
+      "dato_destacado": "1953"
+     },
+     {
+      "titulo": "El duelo decisivo",
+      "cuerpo": "La definición del torneo requirió de un partido final de desempate.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Victoria ante Brasil",
+      "cuerpo": "En ese partido final de desempate, Paraguay le ganó 3-2 a Brasil.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Primer título continental",
+      "cuerpo": "Fue el primer título continental conseguido por la selección paraguaya.",
+      "dato_destacado": "Primer título"
+     }
+    ],
+    "caption": "Un momento histórico para el fútbol paraguayo. 🏆\n\nEn 1953, en Lima, Paraguay ganó el Campeonato Sudamericano tras superar 3-2 a Brasil en un partido final de desempate, alcanzando su primer título continental. 🇵🇾\n\n¿Conocías este histórico logro de la selección?",
+    "hashtags": [
+     "SeleccionParaguaya",
+     "FutbolParaguayo",
+     "CampeonatoSudamericano",
+     "CopaAmerica",
+     "Paraguay",
+     "Lima1953"
+    ],
+    "datos_usados": [
+     "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima",
+     "En el partido final de desempate le ganó 3-2 a Brasil",
+     "Fue el primer título continental de la selección paraguaya"
+    ]
+   },
+   "data": {
+    "tema": "Paraguay campeón en Lima 1953",
+    "facts": [
+     "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
+     "En el partido final de desempate le ganó 3-2 a Brasil.",
+     "Fue el primer título continental de la selección paraguaya."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa América",
+    "foto": null,
+    "equipo": null,
+    "entity": "seleccion-paraguay"
+   },
+   "caption_ig": "Un momento histórico para el fútbol paraguayo. 🏆\n\nEn 1953, en Lima, Paraguay ganó el Campeonato Sudamericano tras superar 3-2 a Brasil en un partido final de desempate, alcanzando su primer título continental. 🇵🇾\n\n¿Conocías este histórico logro de la selección?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#SeleccionParaguaya #FutbolParaguayo #CampeonatoSudamericano #CopaAmerica #Paraguay #Lima1953 · ref EABF",
+   "caption_fb": "Un momento histórico para el fútbol paraguayo. 🏆\n\nEn 1953, en Lima, Paraguay ganó el Campeonato Sudamericano tras superar 3-2 a Brasil en un partido final de desempate, alcanzando su primer título continental. 🇵🇾\n\n¿Conocías este histórico logro de la selección?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#SeleccionParaguaya #FutbolParaguayo #CampeonatoSudamericano",
+   "ref": "EABF",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_4.jpg"
+   ],
+   "media_urls": [],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "eabf886b7325",
+   "approval_msg_id": 329,
+   "approval_sent_at": "2026-12-13T11:55:10Z",
+   "approval_decided_at": null,
+   "errors": 0
   }
  },
  "queue": [],
@@ -614,19 +713,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32ef7-bfZ5QNH6vQT8+vjWoIU4TZEU6qQ\"",
-   "modified": "Sun, 13 Dec 2026 11:40:52 GMT",
+   "etag": "W/\"32ef7-oVaKXwGBrbZ0MOxmrWPrkxyS7Vw\"",
+   "modified": "Sun, 13 Dec 2026 11:50:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:44:27Z",
+   "last_try_at": "2026-12-13T11:53:13Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24cb-v6RXbTq88srAv17czhKIdpZg91M\"",
+   "etag": "W/\"24a1-NAqMo4xkciY5sXKaYdL3Rq7zDE0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:44:27Z",
+   "last_try_at": "2026-12-13T11:53:13Z",
    "alerted": false
   },
   "marca": {
@@ -634,15 +733,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:44:27Z",
+   "last_try_at": "2026-12-13T11:53:13Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c473-qPR4vFhcxmd62dDQEYSPQzwq+KE\"",
+   "etag": "W/\"c47e-yM1ZZz1l3v7iqi7rWb6sgz0DIsQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:44:27Z",
+   "last_try_at": "2026-12-13T11:53:13Z",
    "alerted": false
   },
   "espn": {
@@ -650,7 +749,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:44:27Z",
+   "last_try_at": "2026-12-13T11:53:13Z",
    "alerted": false
   }
  },
@@ -855,6 +954,11 @@
   {
    "title": "Con cuatro argentinos desde el arranque, Roma quiere dar el golpe en el clásico ante el líder Lazio",
    "at": "2026-12-13T11:44:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
+   "at": "2026-12-13T11:53:13Z",
    "status": "descartada"
   }
  ],
