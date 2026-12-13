@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T11:03:16Z",
+ "updated_at": "2026-12-13T11:07:50Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
@@ -8,7 +8,12 @@
   "last_published_at": null,
   "anthropic_cost_usd": 0.1049,
   "apifootball_remaining": null,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-13",
+    "reason": "redacción: Gemini sin respuesta (ReadTimeout)"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0
  },
@@ -502,11 +507,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32ef7-AOMEShvvdlYrDOzslaLh+Ezpzc0\"",
-   "modified": "Sun, 13 Dec 2026 10:59:15 GMT",
+   "etag": "W/\"32ef7-S95/7r/MXrcMaY5ImQNXduTXl94\"",
+   "modified": "Sun, 13 Dec 2026 11:03:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:03:15Z",
+   "last_try_at": "2026-12-13T11:05:19Z",
    "alerted": false
   },
   "ole": {
@@ -514,7 +519,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:03:15Z",
+   "last_try_at": "2026-12-13T11:05:19Z",
    "alerted": false
   },
   "marca": {
@@ -522,7 +527,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:03:15Z",
+   "last_try_at": "2026-12-13T11:05:19Z",
    "alerted": false
   },
   "as": {
@@ -530,7 +535,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:03:15Z",
+   "last_try_at": "2026-12-13T11:05:19Z",
    "alerted": false
   },
   "espn": {
@@ -538,7 +543,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:03:15Z",
+   "last_try_at": "2026-12-13T11:05:19Z",
    "alerted": false
   }
  },
@@ -546,6 +551,12 @@
  "circuit_breakers": {
   "NOTICIA": {
    "consecutive_failures": 2,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  },
+  "HISTORIA_DATO": {
+   "consecutive_failures": 1,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
