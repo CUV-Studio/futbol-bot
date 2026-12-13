@@ -96,4 +96,7 @@ def test_redactor_sin_ia_pasa_validaciones() -> None:
     c = Candidate(dedupe_key="POST:1", pillar="POST_PARTIDO", priority_score=100, title="t", template="post_partido",
                   expires_at=datetime.now(UTC) + timedelta(hours=1), data=data, n_slides=4)
     p = TemplateWriter().write(c)
-    validate_piece(p, expected_slides=(4,), data=data, cfg=load_settings({}).section("ai"))
+    from bot.pillars.match_facts import plan
+    # sin estadísticas ni tabla: la pieza queda en marcador + goles (nunca un slide "no disponible")
+    assert plan(data) == ["marcador", "goles"]
+    validate_piece(p, expected_slides=(2,), data=data, cfg=load_settings({}).section("ai"))

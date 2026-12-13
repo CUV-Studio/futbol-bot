@@ -58,6 +58,23 @@ def validate_jpeg(path: Path, width: int, height: int, max_bytes: int) -> None:
             raise RenderError(f"{path.name}: relación/ancho fuera de lo que acepta Instagram")
 
 
+def visible_text(html: str) -> str:
+    import re
+
+    body = re.sub(r"(?is)<(style|script)[^>]*>.*?</\1>", " ", html)
+    return " ".join(re.sub(r"<[^>]+>", " ", body).split())
+
+
+def check_placeholders(pages: list[str]) -> None:
+    """Ningún slide puede llevar texto de relleno ("no disponible", "sin datos"): la pieza no llega a aprobación."""
+    from ..ai.validators import placeholder_text
+
+    for i, html in enumerate(pages, 1):
+        found = placeholder_text([visible_text(html)])
+        if found:
+            raise RenderError(f"slide {i} con texto de relleno «{found}»: la pieza no se envía")
+
+
 class Renderer:
     def __init__(self, templates_dir: Path, render_cfg: dict[str, Any], out_dir: Path, logos: LogoCache) -> None:
         self.builder = SlideBuilder(templates_dir, render_cfg)
@@ -112,6 +129,7 @@ class Renderer:
 
     def render(self, key: str, pillar: str, piece: dict[str, Any], data: dict[str, Any]) -> list[Path]:
         pages = self.html_pages(pillar, piece, data, key)
+        check_placeholders(pages)
         browser = self._ensure_browser()
         safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in key)
         folder = self.out_dir / safe

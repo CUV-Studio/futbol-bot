@@ -72,7 +72,10 @@ class SlideBuilder:
         """Lista de (template, contexto extra) en el orden del carrusel."""
         slides = piece.get("slides", [])
         if pillar == "POST_PARTIDO":
-            return [(f"post_partido/slide_{i}.html", {"slide": slides[i - 1]}) for i in range(1, 5)]
+            from ..pillars.match_facts import SLIDES_ORDEN
+            names = list(data.get("plan") or SLIDES_ORDEN)[: len(slides)]
+            return [(f"post_partido/slide_{SLIDES_ORDEN.index(n) + 1}.html", {"slide": slides[i]})
+                    for i, n in enumerate(names)]
         if pillar == "PREVIA":
             return [("previa/slide_1.html", {"slide": slides[0]})]
         if pillar in ("NOTICIA", "HISTORIA_DATO"):

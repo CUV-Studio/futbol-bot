@@ -139,6 +139,8 @@ class TheSportsDB:
                     events.append(self._ev(t, "Goal", api_detail, home_id))
                 elif kind == "Card" and "Red" in detail:
                     events.append(self._ev(t, "Card", "Red Card", home_id))
+                elif kind == "Card" and "Yellow" in detail:
+                    events.append(self._ev(t, "Card", "Yellow Card", home_id))
         except ApiFootballError as exc:
             log.info("timeline no disponible: %s", exc)
         raw["events"] = events
@@ -165,9 +167,12 @@ class TheSportsDB:
     @staticmethod
     def _ev(t: dict[str, Any], etype: str, detail: str, home_id: int | None) -> dict[str, Any]:
         is_home = str(t.get("strHome", "")).lower() == "yes" or _int(t.get("idTeam")) == home_id
-        return {"time": {"elapsed": _int(t.get("intTime")), "extra": None},
-                "team": {"id": home_id if is_home else -1},
-                "player": {"name": t.get("strPlayer", "")}, "type": etype, "detail": detail}
+        ev: dict[str, Any] = {"time": {"elapsed": _int(t.get("intTime")), "extra": None},
+                              "team": {"id": home_id if is_home else -1},
+                              "player": {"name": t.get("strPlayer", "")}, "type": etype, "detail": detail}
+        if t.get("strAssist"):
+            ev["assist"] = {"name": str(t["strAssist"])}
+        return ev
 
     def standings(self, league_id: int, season: int | str | None) -> list[dict[str, Any]]:
         tsdb = next((k for k, v in self.map.items() if v == league_id), None)
