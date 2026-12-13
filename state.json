@@ -6,7 +6,7 @@
   "published_count": 7,
   "published_high_post": 1,
   "last_published_at": "2026-12-13T21:21:09Z",
-  "anthropic_cost_usd": 0.91265,
+  "anthropic_cost_usd": 0.9159,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -2789,9 +2789,9 @@
   "POST:2514054": {
    "dedupe_key": "POST:2514054",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-13T22:10:50Z",
-   "updated_at": "2026-12-13T22:10:55Z",
+   "updated_at": "2026-12-13T22:20:58Z",
    "title": "Moreirense 2-2 Famalicao",
    "priority_score": 60,
    "high": false,
@@ -2959,12 +2959,16 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18136538221651712",
+    "18136538239651712",
+    "18136538257651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-13",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2976,11 +2980,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "27dcaf676376",
    "approval_msg_id": 498,
    "approval_sent_at": "2026-12-13T22:11:03Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-13T22:20:41Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -3949,7 +3953,7 @@
    "gemini-3.5-flash-lite": {
     "clasificacion": 44,
     "redaccion": 12,
-    "audio": 3
+    "audio": 4
    }
   },
   "agotado": {
@@ -5600,9 +5604,22 @@
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {},
+ "pedidos_voz": {
+  "a670": {
+   "req": {
+    "tema": "Real Madrid ganó 5 a 0",
+    "texto": "El Real Madrid ganó 5 a 0",
+    "formato": "post",
+    "equipo": "Real Madrid",
+    "fuente": ""
+   },
+   "at": "2026-12-13T22:20:45Z",
+   "transcripcion": "Okay, preparame la gráfica del juego del Real Madrid que ha ganado 5 a 0, con toda la gráfica que ya veníamos trabajando.",
+   "msg_id": 502
+  }
+ },
  "fotos_pendientes": {},
- "tg_update_offset": 960378464,
+ "tg_update_offset": 960378466,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -5632,7 +5649,7 @@
  },
  "visual_feedback": {
   "partido": {
-   "ok": 3,
+   "ok": 4,
    "foto": 0,
    "otro": 0
   },
