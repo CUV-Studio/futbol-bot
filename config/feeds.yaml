@@ -6,10 +6,10 @@ feeds:
   - {name: ole, label: "Olé", url: "https://www.ole.com.ar/rss/ultimas-noticias/", lang: es, weight: 1.0, enabled: true, trusted: false}
   - {name: marca, label: "Marca", url: "https://e00-marca.uecdn.es/rss/futbol/primera-division.xml", lang: es, weight: 1.0, enabled: true, trusted: false}
   - {name: as, label: "AS", url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/", lang: es, weight: 1.0, enabled: true, trusted: false}
-  - {name: espn, label: "ESPN", url: "https://www.espn.com/espn/rss/soccer/news", lang: en, weight: 0.8, enabled: true, trusted: false}
+  - {name: espn, label: "ESPN", url: "https://www.espn.com/espn/rss/soccer/news", lang: en, weight: 0.8, enabled: false, trusted: false}
   # Fútbol mundial (13-dic-2026)
   - {name: marca_int, label: "Marca", url: "https://e00-marca.uecdn.es/rss/futbol/futbol-internacional.xml", lang: es, weight: 1.0, enabled: true, trusted: false}
   - {name: as_int, label: "AS", url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/internacional/", lang: es, weight: 1.0, enabled: true, trusted: false}
   - {name: mundo_deportivo, label: "Mundo Deportivo", url: "https://www.mundodeportivo.com/rss/futbol", lang: es, weight: 0.9, enabled: true, trusted: false}
-  - {name: sport, label: "Sport", url: "https://www.sport.es/es/rss/futbol/rss.xml", lang: es, weight: 0.9, enabled: true, trusted: false}
+  - {name: sport, label: "Sport", url: "https://www.sport.es/es/rss/futbol/rss.xml", lang: es, weight: 0.9, enabled: false, trusted: false}
   - {name: bbc, label: "BBC Sport", url: "https://feeds.bbci.co.uk/sport/football/rss.xml", lang: en, weight: 0.9, enabled: true, trusted: true}

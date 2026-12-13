@@ -11,7 +11,7 @@ on:
         options: ["variable", "true", "false"]
         default: "variable"
       force_task:
-        description: "previa:<fixture_id> | post:<fixture_id> | historia | agenda"
+        description: "previa:<fixture_id> | post:<fixture_id> | historia | dato | agenda"
         type: string
         default: ""
 
