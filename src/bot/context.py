@@ -62,7 +62,17 @@ class Context:
         budget = float(self.settings.get("ai", "daily_budget_usd", 1.0))
         return self.state.daily.anthropic_cost_usd < budget
 
-    def api_budget_ok(self, high: bool = False) -> bool:
+    def api_budget_ok(self, high: bool = False, paraguayo: bool = False) -> bool:
+        """Reparto de las consultas diarias de API-Football (plan Free: 100/día).
+
+        paraguayo: hasta la reserva mínima · high: mientras queden min_remaining_high · normal: min_remaining_for_all.
+        """
         rem = self.state.daily.apifootball_remaining
-        floor = int(self.settings.get("apifootball", "min_remaining_for_all", 15))
-        return high or rem is None or rem >= floor
+        if rem is None:
+            return True
+        cfg = self.settings.section("apifootball")
+        if paraguayo:
+            return rem >= int(cfg.get("reserve", 3))
+        if high:
+            return rem >= int(cfg.get("min_remaining_high", 15))
+        return rem >= int(cfg.get("min_remaining_for_all", 40))

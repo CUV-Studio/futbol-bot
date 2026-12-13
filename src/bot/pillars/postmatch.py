@@ -83,13 +83,22 @@ def _build_data(ctx: Context, raw: dict[str, Any]) -> dict[str, Any]:
     return data
 
 
+def _every(cfg: dict[str, Any], f: FixtureState) -> timedelta:
+    """Cada cuánto se sondea un partido en ventana: paraguayos más seguido, normales menos."""
+    every = cfg.get("poll_every_minutes") or {}
+    tier = "paraguayo" if f.paraguayo else f.priority
+    return timedelta(minutes=int(every.get(tier, {"paraguayo": 10, "high": 15, "normal": 30}[tier])))
+
+
 def poll(ctx: Context) -> int:
     """Consulta en bloque los partidos en ventana y encola los terminados y estables."""
     cfg = ctx.settings.section("postmatch")
     now = ctx.now
     stabilize = timedelta(minutes=int(cfg.get("stabilize_minutes", 5)))
     expire = timedelta(hours=float(cfg.get("expire_hours_after_ft", 6)))
-    to_poll: list[str] = []
+    in_window: list[str] = []
+    due: list[str] = []
+    stable: list[str] = []
     for fid, f in ctx.state.fixtures.items():
         if f.post != "PENDING":
             continue
@@ -101,14 +110,23 @@ def poll(ctx: Context) -> int:
             if now - seen > expire:
                 f.post = "EXPIRED"
                 ctx.discard(f"POST:{fid}", "caducado (FT + 6 h)")
+            elif now - seen >= stabilize:
+                stable.append(fid)        # terminado y estable: va en el mismo pedido en bloque
             continue
         if _in_window(ctx, f, now):
-            if ctx.api_budget_ok(high=f.priority == "high"):
-                to_poll.append(fid)
+            if ctx.api_budget_ok(high=f.priority == "high", paraguayo=f.paraguayo):
+                in_window.append(fid)
+                last = parse_iso(f.last_poll_at)
+                if last is None or now - last >= _every(cfg, f):
+                    due.append(fid)
         elif now > kick + timedelta(minutes=int(cfg.get("poll_until_minutes", 180))):
             f.post = "EXPIRED"
             ctx.discard(f"POST:{fid}", "sin resultado final dentro de la ventana de sondeo")
 
+    # Una consulta trae hasta 20 partidos: si alguno toca, se suman gratis los demás en ventana y los ya terminados.
+    to_poll = list(dict.fromkeys(stable + due + (in_window if due else []))) if (due or stable) else []
+    for fid in to_poll:
+        ctx.state.fixtures[fid].last_poll_at = iso(now)
     raws: dict[str, dict[str, Any]] = {}
     if to_poll and ctx.api is not None:
         per = int(cfg.get("ids_per_call", 20))
@@ -139,10 +157,10 @@ def poll(ctx: Context) -> int:
                 continue   # se publica en el próximo run (o tras 5 min) para que API-Football consolide
         ready.append((fid, raw))
 
-    # Terminados vistos en runs anteriores (sin necesidad de volver a sondear la lista)
-    for fid, fx in ctx.state.fixtures.items():
-        seen = parse_iso(fx.finished_seen_at)
-        if fx.post == "PENDING" and seen is not None and fid not in raws and now - seen >= stabilize:
+    # Terminados que el pedido en bloque no devolvió: se piden de a uno
+    for fid in stable:
+        fx = ctx.state.fixtures[fid]
+        if fx.post == "PENDING" and fid not in raws and fid not in {r[0] for r in ready}:
             if ctx.api is None:
                 continue
             try:

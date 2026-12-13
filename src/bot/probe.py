@@ -14,6 +14,72 @@ def _line(ok: bool, text: str) -> str:
     return f"{'OK ' if ok else 'XX '} {text}"
 
 
+def probe_apifootball(settings: Settings, today: Any) -> list[str]:
+    """Qué cubre la cuenta de API-Football (plan, temporada actual, eventos, asistencias, escudos, fotos).
+
+    Gasta ~8 consultas de las 100 diarias. Nunca imprime la clave ni los datos personales de la cuenta.
+    """
+    base = str(settings.get("apifootball", "base_url"))
+    key = settings.secret("API_FOOTBALL_KEY")
+    client = httpx.Client(timeout=20, headers={"x-apisports-key": key})
+    out = ["\n[API-Football]"]
+
+    def call(path: str, params: dict[str, Any]) -> tuple[list[Any], str, str]:
+        r = client.get(f"{base}/{path}", params=params)
+        rem = r.headers.get("x-ratelimit-requests-remaining", "?")
+        if r.status_code != 200:
+            return [], f"HTTP {r.status_code}", rem
+        body = r.json()
+        err = body.get("errors")
+        resp = body.get("response")
+        return (resp if isinstance(resp, list) else [resp] if resp else []), (str(err)[:220] if err else ""), rem
+
+    try:
+        st, err, _ = call("status", {})
+        acc = st[0] if st else {}
+        sub, req = acc.get("subscription") or {}, acc.get("requests") or {}
+        out.append(_line(bool(acc) and not err, f"plan: {sub.get('plan', '?')} · activo: {sub.get('active', '?')} · "
+                                                f"usadas hoy: {req.get('current', '?')}/{req.get('limit_day', '?')} {err}"))
+        fx, err, rem = call("fixtures", {"date": today.isoformat(), "timezone": settings.timezone})
+        ids = {int(lg["id"]) for lg in settings.leagues}
+        mine = [f for f in fx if int((f.get("league") or {}).get("id", 0)) in ids]
+        out.append(_line(bool(fx), f"partidos de hoy: {len(fx)} en total, {len(mine)} de tus ligas {err}"))
+        for league, season in ((39, 2026), (39, 2025), (250, 2026)):
+            got, err, rem = call("fixtures", {"league": league, "season": season, "last": 2})
+            out.append(_line(bool(got), f"liga {league} temporada {season}: {len(got)} resultados {err}"))
+        # Un partido terminado de hoy (o de la temporada que sí responde) para ver el detalle.
+        done = [f for f in (mine or fx) if (f.get("fixture") or {}).get("status", {}).get("short") in ("FT", "AET", "PEN")]
+        if not done:
+            got, _, _ = call("fixtures", {"league": 39, "season": 2024, "last": 1})
+            done = got
+        if done:
+            fid = int(done[0]["fixture"]["id"])
+            det, err, rem = call("fixtures", {"id": fid})
+            d = det[0] if det else {}
+            evs = d.get("events") or []
+            goals = [e for e in evs if e.get("type") == "Goal"]
+            assists = [e for e in goals if (e.get("assist") or {}).get("name")]
+            cards = [e for e in evs if e.get("type") == "Card"]
+            teams = d.get("teams") or {}
+            name = f"{(teams.get('home') or {}).get('name')} - {(teams.get('away') or {}).get('name')}"
+            out.append(_line(bool(d), f"detalle {name} ({(d.get('fixture') or {}).get('date', '')[:10]}): "
+                                      f"{len(goals)} goles, {len(assists)} con asistencia, {len(cards)} tarjetas, "
+                                      f"estadísticas: {len(d.get('statistics') or [])} equipos, "
+                                      f"alineaciones: {len(d.get('lineups') or [])} {err}"))
+            logo = str((teams.get("home") or {}).get("logo") or "")
+            out.append(_line(bool(logo), f"escudo: {'sí, ' + logo.split('/')[2] if logo else 'no'}"))
+            pl, err, rem = call("fixtures/players", {"fixture": fid})
+            players = [p for t in pl for p in (t.get("players") or [])]
+            photos = [p for p in players if (p.get("player") or {}).get("photo")]
+            rated = [p for p in players if ((p.get("statistics") or [{}])[0].get("games") or {}).get("rating")]
+            out.append(_line(bool(players), f"jugadores del partido: {len(players)}, con foto: {len(photos)}, "
+                                            f"con minutos/nota: {len(rated)} {err}"))
+        out.append(_line(True, f"consultas que quedan hoy: {rem}"))
+    except Exception as exc:  # noqa: BLE001
+        out.append(_line(False, f"API-Football: {type(exc).__name__}"))
+    return out
+
+
 def run_probe(settings: Settings) -> list[str]:
     clock = Clock(settings.timezone)
     today = clock.today_local()
@@ -57,27 +123,7 @@ def run_probe(settings: Settings) -> list[str]:
             out.append(_line(False, f"{lg['name']}: {exc}"))
 
     if settings.secret("API_FOOTBALL_KEY"):
-        from .sources.apifootball import ApiFootball
-        api = ApiFootball(settings.secret("API_FOOTBALL_KEY"), str(settings.get("apifootball", "base_url")))
-        try:
-            status: Any = api.get("status", {})
-            fx = api.fixtures_by_date(today, settings.timezone)
-            ids = {int(lg["id"]) for lg in settings.leagues}
-            mine = [f for f in fx if int((f.get("league") or {}).get("id", 0)) in ids]
-            out.append("\n[API-Football]")
-            out.append(_line(True, f"cuenta: {status}"[:200]))
-            out.append(_line(bool(fx), f"hoy: {len(fx)} partidos en total, {len(mine)} de tus ligas "
-                                       f"(si da 0 con el plan Free, probablemente no incluye la temporada actual)"))
-            for season in (2026, 2027):
-                try:
-                    last = api.get("fixtures", {"league": 250, "season": season, "last": 3})
-                    nxt = api.get("fixtures", {"league": 250, "season": season, "next": 3})
-                    out.append(_line(bool(last or nxt), f"Paraguay temporada {season}: últimos {len(last or [])} · "
-                                                        f"próximos {len(nxt or [])}"))
-                except Exception as exc:  # noqa: BLE001
-                    out.append(_line(False, f"Paraguay temporada {season}: {exc}"[:200]))
-        except Exception as exc:  # noqa: BLE001
-            out.append(_line(False, f"API-Football: {exc}"))
+        out += probe_apifootball(settings, today)
 
     tg = settings.secret("TELEGRAM_BOT_TOKEN")
     if tg:

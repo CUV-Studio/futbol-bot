@@ -277,7 +277,13 @@ class FallbackProvider:
         return raw
 
     def fixtures_by_date(self, day: date, tz: str) -> list[dict[str, Any]]:
-        got = self.primary.fixtures_by_date(day, tz)
+        try:
+            got = self.primary.fixtures_by_date(day, tz)
+        except Exception as exc:  # noqa: BLE001
+            if self.backup is None:
+                raise
+            log.warning("fuente principal falló (%s): se usa TheSportsDB", str(exc)[:120])
+            got = []
         if got or self.backup is None:
             return got
         log.info("ESPN sin partidos para %s: se consulta TheSportsDB", day)
@@ -297,11 +303,21 @@ class FallbackProvider:
         return self.primary.fixture(fixture_id)
 
     def standings(self, league_id: int, season: Any) -> list[dict[str, Any]]:
-        got = self.primary.standings(league_id, season)
+        # API-Football Free no da la temporada actual por liga ("try from 2022 to 2024"): tabla de TheSportsDB.
+        try:
+            got = self.primary.standings(league_id, season)
+        except Exception as exc:  # noqa: BLE001
+            log.info("tabla %s: fuente principal sin acceso (%s), se usa TheSportsDB", league_id, str(exc)[:120])
+            got = []
         return got or (self.backup.standings(league_id, season) if self.backup else [])
 
+    # Los legionarios llevan IDs de club de TheSportsDB (tsdb_team_id): se consultan ahí, que además no gasta cupo.
     def last_fixture(self, team_id: int) -> dict[str, Any] | None:
-        return self.primary.last_fixture(team_id)
+        if self.backup is None:
+            return self.primary.last_fixture(team_id)
+        return self._shift(self.backup.last_fixture(team_id))
 
     def next_fixture(self, team_id: int) -> dict[str, Any] | None:
-        return self.primary.next_fixture(team_id)
+        if self.backup is None:
+            return self.primary.next_fixture(team_id)
+        return self._shift(self.backup.next_fixture(team_id))

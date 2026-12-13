@@ -17,10 +17,25 @@ from .common import enqueue
 log = logging.getLogger(__name__)
 
 
+def has_paraguayo(ctx: Context, data: dict[str, Any]) -> bool:
+    """Juega un equipo paraguayo (liga PY, selección) o el club de un legionario de config/legionarios.yaml."""
+    from .legionarios import load_players
+    from .match_facts import _same_team
+
+    if str(data["league"].get("country", "")).lower() == "paraguay":
+        return True
+    names = [str(data["home"].get("name", "")), str(data["away"].get("name", ""))]
+    if "Paraguay" in names:
+        return True
+    clubs = {str(p.get("team", "")) for p in load_players() if p.get("team")}
+    return any(_same_team(c, n) for c in clubs for n in names)
+
+
 def _priority(ctx: Context, data: dict[str, Any]) -> Literal["high", "normal"] | None:
     league = ctx.settings.league(int(data["league"]["id"]))
     if league is None:
-        return None
+        # Liga fuera de config/leagues.yaml: entra solo si juega un paraguayo (gratis: viene en la misma consulta del día).
+        return "high" if has_paraguayo(ctx, data) else None
     from ..media.photos import fold
 
     names = {fold(str(data["home"].get("name", ""))), fold(str(data["away"].get("name", "")))}
@@ -48,11 +63,13 @@ def load_daily_fixtures(ctx: Context, refresh: bool = False) -> int:
             existing.data = data
             if prio == "high":
                 existing.priority = "high"   # p. ej. se sumó un equipo grande a la lista
+            existing.paraguayo = has_paraguayo(ctx, data)
             continue
         ctx.state.fixtures[fid] = FixtureState(
             league_id=int(data["league"]["id"]),
             league_name=str(data["league"]["name"]),
             priority=prio,
+            paraguayo=has_paraguayo(ctx, data),
             kickoff_utc=str(data["kickoff_utc"]),
             status=str(data["status"]),
             home=str(data["home"]["name"]),
