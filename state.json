@@ -20,6 +20,10 @@
    {
     "key": "HIST:paraguay-sudamericano-1953:2026-12-13",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-13",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -714,9 +718,9 @@
   "HIST:olimpia-tres-libertadores:2026-12-13": {
    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-13",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-13T12:27:14Z",
-   "updated_at": "2026-12-13T12:27:17Z",
+   "updated_at": "2026-12-13T12:37:44Z",
    "title": "Olimpia y sus tres Libertadores",
    "priority_score": 40,
    "high": false,
@@ -801,14 +805,14 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "78aac275df16",
    "approval_msg_id": 335,
    "approval_sent_at": "2026-12-13T12:27:19Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-13T12:37:43Z",
    "errors": 0
   }
  },
@@ -1144,6 +1148,6 @@
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "tg_update_offset": 960378445,
+ "tg_update_offset": 960378447,
  "first_live_date_py": null
 }
