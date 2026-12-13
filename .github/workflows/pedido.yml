@@ -1,0 +1,53 @@
+name: pedido
+
+# Pedir una pieza puntual (Actions → pedido → Run workflow).
+# Se arma con el mismo estilo que el resto y llega a Telegram para aprobar con ✅/❌: nunca se publica sola.
+# Solo usa los datos que escribís acá o el texto del link que pases. Guía: docs/PEDIDOS.md
+on:
+  workflow_dispatch:
+    inputs:
+      tema:
+        description: "Tema / título (ej.: Olimpia, campeón del Clausura 2026)"
+        type: string
+        required: true
+      texto:
+        description: "Datos, separados por | (ej.: Ganó el Clausura 2026 | Fue el 5 de diciembre). Solo se usa esto."
+        type: string
+        default: ""
+      formato:
+        description: "post = 1 imagen · carrusel = portada + 1 slide por dato · dato = estilo 'Dato curioso'"
+        type: choice
+        options: ["carrusel", "post", "dato"]
+        default: "carrusel"
+      fotos:
+        description: "Carpeta de assets/fotos/ con tus fotos (opcional, ej.: olimpia)"
+        type: string
+        default: ""
+      equipo:
+        description: "Equipo para el escudo y fondos (opcional, ej.: Olimpia)"
+        type: string
+        default: ""
+      fuente:
+        description: "Fuente para citar en el caption (opcional, ej.: ABC Color)"
+        type: string
+        default: ""
+      link:
+        description: "Link a una nota (opcional): si no pasás datos, se usa solo lo que dice esa nota"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  pedido:
+    uses: ./.github/workflows/bot.yml
+    secrets: inherit
+    with:
+      pedido_tema: ${{ inputs.tema }}
+      pedido_texto: ${{ inputs.texto }}
+      pedido_formato: ${{ inputs.formato }}
+      pedido_fotos: ${{ inputs.fotos }}
+      pedido_equipo: ${{ inputs.equipo }}
+      pedido_fuente: ${{ inputs.fuente }}
+      pedido_link: ${{ inputs.link }}

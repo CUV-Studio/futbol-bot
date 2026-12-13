@@ -69,7 +69,7 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     ref = ref_code(cand.dedupe_key)
     ctas = ctx.settings.get("render", "ctas", []) or []
     cta = str(ctas[pick(cand.dedupe_key + "cta", len(ctas))].get("caption", "")) if ctas else ""
-    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" else ""
+    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" or cand.data.get("pedido") else ""
     ig_cap, fb_cap = build_captions(piece, ref, collabs, int(ctx.settings.get("meta", "fb_max_hashtags", 3)), cta,
                                     source)
     return Job(
@@ -241,7 +241,8 @@ class JobRunner:
             if ctx.settings.dry_run:
                 self._dry_run_finish(job)
                 return
-            if approvals.mode(ctx) == "approval":
+            # Los pedidos del editor piden aprobación siempre, aunque PUBLISH_MODE=auto.
+            if approvals.mode(ctx) == "approval" or (job.data or {}).get("pedido"):
                 if job.approval == "":
                     if not all(Path(p).exists() for p in job.local_files):
                         self._set(job, JobState.WRITTEN)
@@ -306,8 +307,16 @@ class JobRunner:
                             if team.get("name") and team.get("logo"):
                                 known[str(team["name"])] = str(team["logo"])
                     ctx.visuals.crests.learn(known)
+                try:   # escudos de cada club en partidos, agenda y resultados
+                    data = ctx.visuals.fill_logos(data)
+                except Exception as exc:  # noqa: BLE001 - un escudo nunca frena una pieza
+                    log.warning("escudos de %s: %s", job.dedupe_key, type(exc).__name__)
                 try:
+                    from ..media.feedback import avoided
+
+                    ctx.visuals.avoid = avoided(ctx.state)
                     data.update(ctx.visuals.resolve(job.pillar, data))
+                    job.visual_source = str(data.get("visual_source") or "")
                     n = len((job.piece or {}).get("slides", []) or []) or 1
                     need = n - (1 if (data.get("photo") or {}).get("uri") else 0)
                     if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0:
@@ -366,7 +375,7 @@ class JobRunner:
         header = f"Vista previa · {job.pillar}: {job.title} ({n} {'slide' if n == 1 else 'slides'})"
         if link:
             header += f"\nFuente: {link}"
-        if approvals.mode(ctx) == "approval":
+        if approvals.mode(ctx) == "approval" or (job.data or {}).get("pedido"):
             approvals.request(ctx, job, dry=True)   # botones de práctica: en DRY_RUN nunca se publica
         else:
             ctx.notifier.send_preview(job.local_files, header, job.caption_ig)

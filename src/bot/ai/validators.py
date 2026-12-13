@@ -49,7 +49,7 @@ def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict
     if unknown:
         errors.append(f"números que no están en los datos: {', '.join(unknown[:10])}")
     # anti-invento en noticias: todo nombre propio debe estar en la fuente (título, resumen o artículo)
-    if piece.pilar == "NOTICIA":
+    if piece.pilar == "NOTICIA" or data.get("pedido"):
         unknown_names = unknown_proper_nouns(visible, data, extra_allowed=cfg.get("allowed_names", []))
         if unknown_names:
             errors.append(f"nombres que no están en la fuente: {', '.join(unknown_names[:10])}")

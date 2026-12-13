@@ -20,10 +20,10 @@ import httpx
 from pydantic import BaseModel, ValidationError
 
 from ..pillars.base import Candidate
-from .client import EXPECTED_SLIDES, PILLAR_BRIEF, AIRefusal, CostCallback, TemplateWriter
+from .client import AIRefusal, CostCallback, TemplateWriter, brief_for, expected_slides
 from .heuristics import HeuristicClassifier
 from .quota import GeminiQuota, parse_429
-from .schemas import Clasificacion, Pieza
+from .schemas import Clasificacion, PedidoVoz, Pieza
 from .validators import PiezaInvalida, validate_piece
 
 log = logging.getLogger(__name__)
@@ -241,6 +241,18 @@ class GeminiAI:
             self.cache.pop(old, None)
 
     # ---- clasificación ----------------------------------------------------------------------
+
+    def transcribe_pedido(self, audio: bytes, mime: str = "audio/ogg") -> PedidoVoz:
+        """Nota de voz de Telegram (OGG/Opus) → transcripción + pedido estructurado, sin agregar nada."""
+        import base64
+
+        part = {"inlineData": {"mimeType": mime, "data": base64.b64encode(audio).decode()}}
+        out = self._call((PROMPTS / "pedido_voz.md").read_text(encoding="utf-8"),
+                         "Transcribí este audio y armá el pedido.", PedidoVoz, extra_parts=[part],
+                         purpose="audio")
+        assert isinstance(out, PedidoVoz)
+        return out
+
     def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion:
         recent = "\n".join(f"{i}. {t}" for i, t in enumerate(recent_titles[-60:], 1)) or "(ninguno)"
         user = (f"<titulares_recientes>\n{recent}\n</titulares_recientes>\n\n"
@@ -305,9 +317,9 @@ class GeminiAI:
         return piece
 
     def _write_ai(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
-        expected = EXPECTED_SLIDES[candidate.pillar]
+        expected = expected_slides(candidate)
         for attempt in range(2):
-            brief = PILLAR_BRIEF[candidate.pillar].format(n=candidate.n_slides)
+            brief = brief_for(candidate)
             user = (f"Pilar: {candidate.pillar}\nInstrucciones: {brief}\nCantidad de slides: {candidate.n_slides}\n\n"
                     f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>")
             if feedback:

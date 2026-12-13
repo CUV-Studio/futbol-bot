@@ -1,6 +1,9 @@
 {% extends "base.html" %}
 {% block art %}{{ data.goals.home }}-{{ data.goals.away }}{% endblock %}
 {% block style %}
+.art .ill { opacity: .3; }   /* la ilustración queda de fondo: los escudos y el marcador mandan */
+.has-photo .comp { text-shadow: 0 2px 14px rgba(0,0,0,.9); }
+.has-photo .art .photo img { -webkit-mask-image: linear-gradient(180deg, #000 35%, transparent 92%); }
 main { justify-content: flex-end; }
 .comp { font-family: "Oswald"; font-size: 34px; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 18px; }
 .band { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 28px; padding: 18px 28px;

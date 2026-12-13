@@ -7,7 +7,7 @@ from typing import Any
 import httpx
 
 from .clock import Clock
-from .config import Settings
+from .config import Settings, load_yaml
 
 
 def _line(ok: bool, text: str) -> str:
@@ -105,10 +105,11 @@ def run_probe(settings: Settings) -> list[str]:
     out.append("\n[Feeds RSS]")
     client = httpx.Client(timeout=10, follow_redirects=True,
                           headers={"User-Agent": "Mozilla/5.0 (compatible; football-news-bot/1.0)"})
-    for f in settings.feeds:
+    # también los desactivados: así se prueban candidatos antes de activarlos
+    for f in load_yaml("feeds.yaml").get("feeds", []):
         try:
             r = client.get(f["url"])
-            out.append(_line(r.status_code == 200 and b"<item" in r.content, f"{f['name']}: HTTP {r.status_code}"))
+            out.append(_line(r.status_code == 200 and b"<item" in r.content, f"{f['name']}{'' if f.get('enabled', True) else ' (off)'}: HTTP {r.status_code}"))
         except httpx.HTTPError as exc:
             out.append(_line(False, f"{f['name']}: {type(exc).__name__}"))
 
