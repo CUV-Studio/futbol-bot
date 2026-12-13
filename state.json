@@ -1,13 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T23:40:34Z",
+ "updated_at": "2026-12-13T23:50:54Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 8,
   "published_high_post": 1,
   "last_published_at": "2026-12-13T22:21:15Z",
-  "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 1.00323,
+  "anthropic_cost_usd": 0.01586,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -68,7 +67,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 14
+  "approvals_sent": 15,
+  "ia_costo_lista_usd": 1.00323
  },
  "tasks": {
   "maintenance": {
@@ -2990,6 +2990,97 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "PEDIDO:real-madrid-gano-5-a-0:202612132040": {
+   "dedupe_key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T23:50:46Z",
+   "updated_at": "2026-12-13T23:50:49Z",
+   "title": "Real Madrid ganó 5 a 0",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-14T23:40:41Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Real Madrid ganó 5 a 0",
+      "cuerpo": "El Real Madrid ganó 5 a 0",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Real Madrid ganó 5 a 0\n\n• El Real Madrid ganó 5 a 0\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "realmadrid",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "voz",
+    "tema": "Real Madrid ganó 5 a 0",
+    "facts": [
+     "El Real Madrid ganó 5 a 0"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "post",
+    "fuente": "",
+    "link": "",
+    "equipo": "Real Madrid",
+    "carpeta_fotos": "",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-real-madrid-gano-5-a-0"
+   },
+   "caption_ig": "⚽ Real Madrid ganó 5 a 0\n\n• El Real Madrid ganó 5 a 0\n\n¿Qué opinás? Contanos 👇\n\n🔖 Guardalo para después.\n\n#realmadrid #futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref E27B\n\n📷 Foto: Zoser (CC BY 4.0, Wikimedia Commons) · editadas",
+   "caption_fb": "⚽ Real Madrid ganó 5 a 0\n\n• El Real Madrid ganó 5 a 0\n\n¿Qué opinás? Contanos 👇\n\n🔖 Guardalo para después.\n\n#realmadrid #futbol #futbolparaguayo\n\n📷 Foto: Zoser (CC BY 4.0, Wikimedia Commons) · editadas",
+   "ref": "E27B",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_real-madrid-gano-5-a-0_202612132040/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-real-madrid-gano-5-a-0-202612132040/1-1797205850.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e27bf3d0a98c",
+   "approval_msg_id": 516,
+   "approval_sent_at": "2026-12-13T23:50:54Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [
@@ -3635,42 +3726,6 @@
      "fixture_id": 2514052
     }
    }
-  },
-  {
-   "dedupe_key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 95,
-   "expires_at": "2026-12-14T23:40:41Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 95,
-    "expires_at": "2026-12-14T23:40:41.578013Z",
-    "title": "Real Madrid ganó 5 a 0",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "pedido": true,
-     "origen": "voz",
-     "tema": "Real Madrid ganó 5 a 0",
-     "facts": [
-      "El Real Madrid ganó 5 a 0"
-     ],
-     "formato": "pedido",
-     "formato_pedido": "post",
-     "fuente": "",
-     "link": "",
-     "equipo": "Real Madrid",
-     "carpeta_fotos": "",
-     "etiqueta": "Especial",
-     "topic_key": "pedido-real-madrid-gano-5-a-0"
-    },
-    "n_slides": 1,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -3853,19 +3908,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2e20c-qBnoK5ELlEP6yhxx4URJMtmQatI\"",
-   "modified": "Sun, 13 Dec 2026 23:39:50 GMT",
+   "etag": "W/\"2e20c-RAocHSg565FNez3rPPTXVbnTNHU\"",
+   "modified": "Sun, 13 Dec 2026 23:43:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d8-xyMLBPyUdBTSfB9J1uSac7a8FXo\"",
+   "etag": "W/\"22d8-NDszihe1UBofR7DhE6R9dzVtFi0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "marca": {
@@ -3873,7 +3928,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "as": {
@@ -3881,7 +3936,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "espn": {
@@ -3897,7 +3952,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "as_int": {
@@ -3905,7 +3960,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3913,7 +3968,7 @@
    "modified": "Sun, 13 Dec 2026 23:30:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "bbc": {
@@ -3921,23 +3976,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebb-8Sb74qZhmIdFcE5XCCafBJ1YXUU\"",
-   "modified": "Sun, 13 Dec 2026 23:39:18 GMT",
+   "etag": "W/\"9ebb-SXKL0e5uA+094WeWneFaQyHNGLw\"",
+   "modified": "Sun, 13 Dec 2026 23:50:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92900-JQ34HhTJKGRkibgOCyPMIqoWMbU\"",
-   "modified": "Sun, 13 Dec 2026 23:36:40 GMT",
+   "etag": "W/\"92900-s+cuJiuzaMOQsDH0EeiSY5rwsGc\"",
+   "modified": "Sun, 13 Dec 2026 23:42:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -3945,7 +4000,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T23:40:32Z",
+   "last_try_at": "2026-12-13T23:50:30Z",
    "alerted": false
   }
  },
@@ -4269,8 +4324,8 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 51,
-    "redaccion": 12,
+    "clasificacion": 52,
+    "redaccion": 14,
     "audio": 6
    }
   },
@@ -6001,6 +6056,11 @@
    "title": "Gravísimo: dos jugadores heridos tras las bombas de estruendo",
    "at": "2026-12-13T23:10:31Z",
    "status": "descartada"
+  },
+  {
+   "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+   "at": "2026-12-13T23:50:30Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -6069,6 +6129,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-13T21:20:39Z"
+    },
+    {
+     "key": "POST:2514054",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-13T22:20:41Z"
     }
    ],
    "pedido": [
@@ -6133,7 +6199,8 @@
   "Vista exterior del Estadio General Pablo Rojas del Club Cerro Porteño en el 2020.jpg": "2026-12-13",
   "Panorámica La Nueva Olla (cropped).jpg": "2026-12-13",
   "Vista exterior del Estadio General Pablo Rojas en el 2020.jpg": "2026-12-13",
-  "Copa Libertadores Deportivo Cali vs Cerro Porteño 15.JPG": "2026-12-13"
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 15.JPG": "2026-12-13",
+  "Estadio Santiago Bernabéu Madrid.jpg": "2026-12-13"
  },
  "visual_feedback": {
   "partido": {
