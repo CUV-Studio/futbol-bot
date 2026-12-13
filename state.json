@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:13:55Z",
+ "updated_at": "2026-12-13T16:22:47Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 3,
@@ -27,7 +27,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6
+  "approvals_sent": 7
  },
  "tasks": {
   "maintenance": {
@@ -57,7 +57,7 @@
    "away": "Bournemouth",
    "finished_seen_at": "2026-12-13T16:10:27Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2494142,
@@ -103,7 +103,7 @@
    "away": "Everton",
    "finished_seen_at": "2026-12-13T16:10:27Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2494144,
@@ -405,6 +405,8 @@
    "approval_msg_id": null,
    "approval_sent_at": null,
    "approval_decided_at": null,
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "HIST:maracanazo-1950:2026-12-13": {
@@ -512,6 +514,8 @@
    "approval_msg_id": null,
    "approval_sent_at": null,
    "approval_decided_at": null,
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "HIST:olimpia-libertadores-1979:2026-12-13": {
@@ -619,6 +623,8 @@
    "approval_msg_id": 324,
    "approval_sent_at": "2026-12-13T11:10:30Z",
    "approval_decided_at": "2026-12-13T12:30:37Z",
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "HIST:paraguay-sudamericano-1953:2026-12-13": {
@@ -718,6 +724,8 @@
    "approval_msg_id": 329,
    "approval_sent_at": "2026-12-13T11:55:10Z",
    "approval_decided_at": "2026-12-13T12:30:38Z",
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "HIST:olimpia-tres-libertadores:2026-12-13": {
@@ -818,6 +826,8 @@
    "approval_msg_id": 335,
    "approval_sent_at": "2026-12-13T12:27:19Z",
    "approval_decided_at": "2026-12-13T12:37:43Z",
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "HIST:paraguay-mundial-2010:2026-12-13": {
@@ -939,6 +949,8 @@
    "approval_msg_id": 352,
    "approval_sent_at": "2026-12-13T13:21:05Z",
    "approval_decided_at": "2026-12-13T13:30:32Z",
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "HIST:paraguay-copa-america-1979:2026-12-13": {
@@ -1052,6 +1064,8 @@
    "approval_msg_id": 415,
    "approval_sent_at": "2026-12-13T14:22:31Z",
    "approval_decided_at": "2026-12-13T14:30:32Z",
+   "visual_source": "",
+   "reject_reason": "",
    "errors": 0
   },
   "POST:2506319": {
@@ -1251,10 +1265,294 @@
    "approval_msg_id": 423,
    "approval_sent_at": "2026-12-13T15:22:31Z",
    "approval_decided_at": "2026-12-13T15:30:30Z",
+   "visual_source": "",
+   "reject_reason": "",
+   "errors": 0
+  },
+  "POST:2494142": {
+   "dedupe_key": "POST:2494142",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T16:22:31Z",
+   "updated_at": "2026-12-13T16:22:36Z",
+   "title": "Arsenal 4-1 Bournemouth",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-13T22:10:27Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Arsenal 4-1 Bournemouth",
+      "cuerpo": "Final del partido",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Goles y hechos clave",
+      "cuerpo": "",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Estadísticas",
+      "cuerpo": "",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así está la tabla",
+      "cuerpo": "Seguinos para la previa del próximo partido",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🔚 Final: Arsenal 4-1 Bournemouth\nEnglish Premier League\n⚽ Kai Havertz 9', James Hill 32'\n\n¿Qué te pareció el partido? 👇",
+    "hashtags": [
+     "arsenal",
+     "bournemouth",
+     "englishpremierleague",
+     "futbol",
+     "paraguay"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "fixture_id": 2494142,
+    "status": "FT",
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "hora_py": "11:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Emirates Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "away": {
+     "id": 134301,
+     "name": "Bournemouth",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
+    },
+    "goals": {
+     "home": 4,
+     "away": 1
+    },
+    "penalties": null,
+    "events": [
+     {
+      "minute": "9",
+      "type": "penalty",
+      "player": "Kai Havertz",
+      "team": "home"
+     },
+     {
+      "minute": "32",
+      "type": "goal",
+      "player": "James Hill",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 31,
+      "played": 14,
+      "highlight": true
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 28,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 26,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Brentford",
+      "team_id": 134355,
+      "points": 25,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 24,
+      "played": 14,
+      "highlight": false
+     }
+    ],
+    "next": null
+   },
+   "caption_ig": "🔚 Final: Arsenal 4-1 Bournemouth\nEnglish Premier League\n⚽ Kai Havertz 9', James Hill 32'\n\n¿Qué te pareció el partido? 👇\n\n💬 ¿Vos qué decís? Te leemos.\n\n#arsenal #bournemouth #englishpremierleague #futbol #paraguay · ref D429\n\n📷 Foto: Tomfal001 (CC0, Wikimedia Commons) · editadas",
+   "caption_fb": "🔚 Final: Arsenal 4-1 Bournemouth\nEnglish Premier League\n⚽ Kai Havertz 9', James Hill 32'\n\n¿Qué te pareció el partido? 👇\n\n💬 ¿Vos qué decís? Te leemos.\n\n#arsenal #bournemouth #englishpremierleague\n\n📷 Foto: Tomfal001 (CC0, Wikimedia Commons) · editadas",
+   "ref": "D429",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/1-1797178957.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/2-1797178959.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/3-1797178960.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/4-1797178962.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "d4294cc42c14",
+   "approval_msg_id": 434,
+   "approval_sent_at": "2026-12-13T16:22:47Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "POST:2494144",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-13T22:10:27Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:2494144",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-13T22:10:27Z",
+    "title": "Brighton and Hove Albion 2-1 Everton",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 2494144,
+     "status": "FT",
+     "kickoff_utc": "2026-12-13T14:00:00Z",
+     "hora_py": "11:00",
+     "fecha_py": "domingo 13/12",
+     "date_py": "2026-12-13",
+     "venue": "American Express Stadium",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 15",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133619,
+      "name": "Brighton and Hove Albion",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+     },
+     "away": {
+      "id": 133615,
+      "name": "Everton",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+     },
+     "goals": {
+      "home": 2,
+      "away": 1
+     },
+     "penalties": null,
+     "events": [
+      {
+       "minute": "21",
+       "type": "goal",
+       "player": "Pascal Groß",
+       "team": "home"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 2,
+       "team": "Manchester City",
+       "team_id": 133613,
+       "points": 28,
+       "played": 15,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Liverpool",
+       "team_id": 133602,
+       "points": 26,
+       "played": 15,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Brentford",
+       "team_id": 134355,
+       "points": 25,
+       "played": 15,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Brighton and Hove Albion",
+       "team_id": 133619,
+       "points": 24,
+       "played": 14,
+       "highlight": true
+      }
+     ],
+     "next": null
+    },
+    "n_slides": 4,
+    "meta": {
+     "fixture_id": 2494144
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -1267,19 +1565,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a308-HnfQCAiUl0rHbI17wqIK/ufJS7Q\"",
-   "modified": "Sun, 13 Dec 2026 16:02:55 GMT",
+   "etag": "W/\"2a308-tIPhm2b6w6JSyU42m3LTtc67mIg\"",
+   "modified": "Sun, 13 Dec 2026 16:14:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21e1-JTwXqRGLD1FhXIJupNL9yF829x8\"",
+   "etag": "W/\"21f1-oO63KfsWiTSd/ro3nmrF32VjLwg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "marca": {
@@ -1287,15 +1585,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be73-DH02+9GebevkhWyIo9Ibu/Fl1xc\"",
+   "etag": "W/\"b6d6-5xC4Oq3ALRKN29Ue15DI4fgvADg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "espn": {
@@ -1311,15 +1609,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"43ee-oDpg8XmhlsV4PPKPD4hBX5Hqi10\"",
+   "etag": "W/\"40f9-ruwJT/oFY4CzlSuL3I9lrwJpIk0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1327,7 +1625,7 @@
    "modified": "Sun, 13 Dec 2026 16:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   },
   "bbc": {
@@ -1335,7 +1633,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:10:29Z",
+   "last_try_at": "2026-12-13T16:20:47Z",
    "alerted": false
   }
  },
@@ -1432,6 +1730,75 @@
          "points": 26,
          "all": {
           "played": 16
+         }
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "39": {
+   "date_py": "2026-12-13",
+   "raw": [
+    {
+     "league": {
+      "id": 39,
+      "standings": [
+       [
+        {
+         "rank": 1,
+         "team": {
+          "id": 133604,
+          "name": "Arsenal"
+         },
+         "points": 31,
+         "all": {
+          "played": 14
+         }
+        },
+        {
+         "rank": 2,
+         "team": {
+          "id": 133613,
+          "name": "Manchester City"
+         },
+         "points": 28,
+         "all": {
+          "played": 15
+         }
+        },
+        {
+         "rank": 3,
+         "team": {
+          "id": 133602,
+          "name": "Liverpool"
+         },
+         "points": 26,
+         "all": {
+          "played": 15
+         }
+        },
+        {
+         "rank": 4,
+         "team": {
+          "id": 134355,
+          "name": "Brentford"
+         },
+         "points": 25,
+         "all": {
+          "played": 15
+         }
+        },
+        {
+         "rank": 5,
+         "team": {
+          "id": 133619,
+          "name": "Brighton and Hove Albion"
+         },
+         "points": 24,
+         "all": {
+          "played": 14
          }
         }
        ]
@@ -1727,6 +2094,8 @@
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
+ "pedidos_voz": {},
+ "fotos_pendientes": {},
  "tg_update_offset": 960378450,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
@@ -1749,5 +2118,6 @@
   "Estadio Defensores del Chaco 18-11-2022 (2).jpg": "2026-12-13",
   "Estadio Defensores del Chaco 18-11-2022 (3).jpg": "2026-12-13"
  },
+ "visual_feedback": {},
  "first_live_date_py": "2026-12-13"
 }
