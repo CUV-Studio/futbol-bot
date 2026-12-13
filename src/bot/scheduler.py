@@ -42,6 +42,10 @@ def due_tasks(state: State, clock: Clock, now: datetime, cfg: dict[str, Any]) ->
         name = f"historia_{slot.split(':')[0]}"
         if not_done(name) and _window(clock, now, slot, minutes=win):
             due.append(name)
+    for slot in cfg.get("dato_slots", ["14:00"]):
+        name = f"dato_{slot.split(':')[0]}"
+        if not_done(name) and _window(clock, now, slot, minutes=win):
+            due.append(name)
     local = clock.to_local(now)
     if local.weekday() == int(cfg.get("legionarios_weekday", 0)) and not_done("legionarios") and _window(
         clock, now, cfg.get("legionarios_at", "09:00"), cfg.get("legionarios_until", "13:00")

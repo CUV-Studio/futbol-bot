@@ -10,7 +10,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 25
     env:
       SPORTS_PROVIDER: ${{ vars.SPORTS_PROVIDER || 'auto' }}
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}

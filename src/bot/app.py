@@ -231,10 +231,16 @@ def gather(ctx: Context, due: list[str]) -> None:
             if not breakers.is_open(ctx, "HISTORIA_DATO"):
                 historia.historia_candidate(ctx, name, slot)
             mark_done(ctx.state, name, ctx.today_py)   # el slot no se acumula
+    for slot in s.get("schedule", "dato_slots", ["14:00"]):
+        name = f"dato_{slot.split(':')[0]}"
+        if name in due:
+            if not breakers.is_open(ctx, "HISTORIA_DATO"):
+                historia.historia_candidate(ctx, name, slot, formato="dato")
+            mark_done(ctx.state, name, ctx.today_py)
 
 
 def force_task(ctx: Context, spec: str) -> list[QueueItem]:
-    """FORCE_TASK=previa:<id> | post:<id> | historia | agenda — ignora cooldown y topes (pruebas)."""
+    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | agenda — ignora cooldown y topes (pruebas)."""
     kind, _, arg = spec.partition(":")
     kind = kind.lower()
     before = {q.dedupe_key for q in ctx.state.queue}
@@ -263,10 +269,9 @@ def force_task(ctx: Context, spec: str) -> list[QueueItem]:
                 if q.dedupe_key == f"POST:{arg}":
                     q.dedupe_key += ":forced"
                     q.candidate["dedupe_key"] = q.dedupe_key
-    elif kind == "historia":
-        topic = historia.pick_topic(ctx)
-        if topic:
-            historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"))
+    elif kind in ("historia", "dato"):
+        historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"),
+                                    formato="dato" if kind == "dato" else "historia")
     elif kind == "agenda":
         previa._maybe_agenda(ctx)
     return [q for q in ctx.state.queue if q.dedupe_key not in before]

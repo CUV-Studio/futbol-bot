@@ -16,5 +16,14 @@ leagues:
   - {id: 140, name: "LaLiga", priority: normal, tsdb_id: 4335, espn_slug: esp.1}
   - {id: 128, name: "Liga Profesional Argentina", priority: normal, tsdb_id: 4406, espn_slug: arg.1}
   - {id: 71,  name: "Brasileirão Serie A", priority: normal, tsdb_id: 4351, espn_slug: bra.1}
+  # Principales ligas del mundo (13-dic-2026). Prioridad normal: entran en agenda/jornada y noticias.
+  - {id: 15,  name: "Mundial de Clubes FIFA", priority: high, tsdb_id: 4503, espn_slug: fifa.cwc}
+  - {id: 3,   name: "UEFA Europa League", priority: normal, tsdb_id: 4481, espn_slug: uefa.europa}
+  - {id: 135, name: "Serie A", priority: normal, tsdb_id: 4332, espn_slug: ita.1}
+  - {id: 78,  name: "Bundesliga", priority: normal, tsdb_id: 4331, espn_slug: ger.1}
+  - {id: 61,  name: "Ligue 1", priority: normal, tsdb_id: 4334, espn_slug: fra.1}
+  - {id: 94,  name: "Primeira Liga", priority: normal, tsdb_id: 4344, espn_slug: por.1}
+  - {id: 253, name: "MLS", priority: normal, tsdb_id: 4346, espn_slug: usa.1}
+  - {id: 262, name: "Liga MX", priority: normal, tsdb_id: 4350, espn_slug: mex.1}
 # Equipos que convierten en high cualquier partido en el que jueguen (por nombre, sin importar el proveedor)
 high_priority_teams: ["Olimpia", "Cerro Porteño", "Libertad", "Paraguay"]

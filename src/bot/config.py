@@ -131,6 +131,10 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
     leagues_doc = load_yaml("leagues.yaml")
     feeds_doc = load_yaml("feeds.yaml")
     hist_doc = load_yaml("historias.yaml")
+    try:
+        cur_doc = load_yaml("curiosidades.yaml")
+    except FileNotFoundError:
+        cur_doc = {}
 
     # Overrides por entorno (variables del repo) ------------------------------------
     ai = raw.setdefault("ai", {})
@@ -174,7 +178,8 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         leagues=list(leagues_doc.get("leagues", [])),
         high_priority_teams=[str(t).lower() for t in leagues_doc.get("high_priority_teams", []) or []],
         feeds=[f for f in feeds_doc.get("feeds", []) if f.get("enabled", True)],
-        historias=list(hist_doc.get("historias", [])),
+        historias=list(hist_doc.get("historias", []))
+        + [{**c, "formato": "dato"} for c in (cur_doc or {}).get("curiosidades", [])],
         dry_run=_bool(env.get("DRY_RUN"), True),
         paused=_bool(env.get("PAUSED"), False),
         publish_targets=targets,

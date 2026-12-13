@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Any
 
 import httpx
 import pytest
@@ -88,3 +89,33 @@ def test_gemini_timeout_reintenta_y_luego_responde() -> None:
     g = GeminiAI({}, "k", client=httpx.Client(transport=httpx.MockTransport(handler)), sleep=lambda s: None)
     out = g._call("sys", "user", M)
     assert calls["n"] == 2 and isinstance(out, M)
+
+
+def test_dato_curioso_numeros_de_la_jornada(settings, clock, tmp_path) -> None:  # type: ignore[no-untyped-def]
+    from bot.pillars import historia
+    from bot.state.models import FixtureState
+
+    class Ctx:
+        pass
+
+    ctx: Any = Ctx()
+    ctx.clock = clock
+    ctx.settings = settings
+    from bot.state.models import State
+    ctx.state = State()
+    games = [("A", "B", 1, 1), ("C", "D", 5, 0), ("E", "F", 3, 3), ("G", "H", 2, 1)]
+    for i, (h, a, gh, ga) in enumerate(games):
+        ctx.state.fixtures[str(i)] = FixtureState(league_id=39, league_name="Premier League",
+                                                  kickoff_utc="2026-12-12T15:00:00Z", status="FT", home=h, away=a,
+                                                  date_py="2026-12-12",
+                                                  data={"goals": {"home": gh, "away": ga}, "home": {"name": h},
+                                                        "away": {"name": a}})
+    got = historia.jornada_numbers(ctx)
+    assert got is not None and got["formato"] == "dato"
+    text = " ".join(got["facts"])
+    assert "4 partidos" in text and "16 goles" in text and "E 3-3 F" in text and "C 5-0 D" in text
+
+
+def test_curiosidades_se_cargan_como_dato(settings) -> None:  # type: ignore[no-untyped-def]
+    datos = [h for h in settings.historias if h.get("formato") == "dato"]
+    assert len(datos) >= 8 and all(h.get("verified") and h.get("facts") and h.get("source") for h in datos)
