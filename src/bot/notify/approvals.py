@@ -94,7 +94,7 @@ def request(ctx: Context, job: Job, *, dry: bool = False) -> bool:
     """Manda la vista previa con botones. Una sola vez por pieza."""
     n = len(job.local_files)
     tok = approval_token(job)
-    header = f"{'🧪 ' if dry else '🗳️ '}¿Publicamos? · {job.pillar}: {job.title} ({n} {'slide' if n == 1 else 'slides'})"
+    header = f"{'🧪 ' if dry else '🗳️ '}¿Publicamos? · {'PEDIDO' if (job.data or {}).get('pedido') else job.pillar}: {job.title} ({n} {'slide' if n == 1 else 'slides'})"
     link = str((job.data or {}).get("link", ""))
     if link:
         header += f"\nFuente: {link}"
@@ -160,6 +160,11 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         if not cq:
             m = upd.get("message") or {}
             if m and str((m.get("chat") or {}).get("id", "")) == chat:
+                from ..pillars.pedido import is_pedido
+                if is_pedido(str(m.get("text") or "")):
+                    # "pedido: tema | dato | dato" → lo arma app.run en esta misma corrida
+                    ctx.stats.setdefault("pedidos_tg", []).append(str(m.get("text")))
+                    continue
                 applied += _text_decision(ctx, http, base, m)
             continue
         msg = cq.get("message") or {}

@@ -18,7 +18,7 @@ import httpx
 from pydantic import BaseModel, ValidationError
 
 from ..pillars.base import Candidate
-from .client import EXPECTED_SLIDES, PILLAR_BRIEF, AIRefusal, CostCallback
+from .client import AIRefusal, CostCallback, brief_for, expected_slides
 from .schemas import Clasificacion, Pieza
 from .validators import PiezaInvalida, validate_piece
 
@@ -130,9 +130,9 @@ class GeminiAI:
         return out
 
     def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
-        expected = EXPECTED_SLIDES[candidate.pillar]
+        expected = expected_slides(candidate)
         for attempt in range(2):
-            brief = PILLAR_BRIEF[candidate.pillar].format(n=candidate.n_slides)
+            brief = brief_for(candidate)
             user = (f"Pilar: {candidate.pillar}\nInstrucciones: {brief}\nCantidad de slides: {candidate.n_slides}\n\n"
                     f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>")
             if feedback:

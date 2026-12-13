@@ -35,3 +35,9 @@
     - Nunca se usan fotos de agencias o diarios (Getty, AFP, ABC, etc.).
 
 13. **Fuente de datos (13-dic-2026).** `SPORTS_PROVIDER=auto`: API-Football (cuenta Free) si existe `API_FOOTBALL_KEY`, con TheSportsDB de respaldo. ESPN quedó implementado pero responde 403 a los servidores de GitHub; no se intenta esquivar ese bloqueo.
+
+14. **Pedidos a demanda (13-dic-2026).** Workflow `pedido` (formulario, reutiliza `bot.yml` con `workflow_call`) y
+    mensaje `pedido: tema | dato` al bot de Telegram (se lee con el mismo `getUpdates` de las aprobaciones, solo
+    desde `TELEGRAM_CHAT_ID`). Se arma como `HISTORIA_DATO` con `data.pedido=true`: solo con los datos del editor o
+    el texto de un link; la IA se valida contra esos datos (números y nombres) y, si no pasa, se usa la plantilla.
+    Siempre pide aprobación, aunque `PUBLISH_MODE=auto`. Historias 9:16 de IG: pendiente.

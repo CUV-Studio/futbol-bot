@@ -489,7 +489,8 @@ class Visuals:
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
         # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
-        own_dirs = [OWN_DIR / str(data.get("topic_key") or "_")]
+        own_dirs = [OWN_DIR / str(data["carpeta_fotos"])] if data.get("carpeta_fotos") else []
+        own_dirs += [OWN_DIR / str(data.get("topic_key") or "_")]
         own_dirs += [OWN_DIR / fold(t).replace(" ", "-") for t in teams]   # assets/fotos/olimpia/, etc.
         own_files = [f for d in own_dirs if d.is_dir() for f in sorted(d.iterdir())
                      if f.suffix.lower() in (".jpg", ".jpeg", ".png")]
@@ -565,6 +566,9 @@ class Visuals:
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
         extra: dict[str, Any] = {}
         people, teams = self.subjects(pillar, data)
+        own_folder = bool(data.get("carpeta_fotos")) and (OWN_DIR / str(data["carpeta_fotos"])).is_dir()
+        if own_folder:
+            people = []   # el editor eligió sus fotos (assets/fotos/<carpeta>/): van en todos los slides
         if self.photos is not None:
             for name in people:
                 photo = self.photos.find(name)
@@ -598,7 +602,7 @@ class Visuals:
                     extra["crest_logo"] = uri
                     log.info("escudo libre (Wikimedia) para %s", name)
                     break
-        if self.photos is not None and "photo" not in extra:
+        if self.photos is not None and "photo" not in extra and not own_folder:
             for name, club in clubs.items():
                 image = club.get("image")
                 uri = self.photos.duotone_uri(image) if image else None
