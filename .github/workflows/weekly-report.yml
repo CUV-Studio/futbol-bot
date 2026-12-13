@@ -1,0 +1,44 @@
+name: weekly-report
+
+# Manual: manda YA el reporte semanal de métricas por Telegram (el automático sale los lunes 09:30 PY
+# dentro del workflow bot). Solo lee: no publica nada ni guarda estado, así no choca con la corrida del bot.
+on:
+  workflow_dispatch:
+    inputs:
+      muestra:
+        description: "Mandar un reporte de MUESTRA con datos inventados (para ver el formato)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+      PUBLISH_TARGETS: ${{ vars.PUBLISH_TARGETS || 'ig,fb' }}
+      META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      STATE_DIR: ${{ github.workspace }}/state
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout del estado (solo lectura)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/checkout_state.sh
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -q -r requirements.txt && pip install -q --no-deps -e .
+      - name: Reporte semanal a Telegram
+        run: python -m bot weekly-report ${{ inputs.muestra && '--sample' || '' }}

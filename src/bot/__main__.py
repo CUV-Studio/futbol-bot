@@ -1,4 +1,5 @@
-"""CLI: python -m bot run | dry-run | task <nombre> | check | probe | maintenance | check-workflows | demo."""
+"""CLI: python -m bot run | dry-run | task <nombre> | check | probe | maintenance | check-workflows | demo |
+weekly-report."""
 
 from __future__ import annotations
 
@@ -25,6 +26,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("check", help="valida configuración y secretos sin publicar")
     sub.add_parser("maintenance", help="token, limpieza de Cloudinary, poda del estado, collabs")
     sub.add_parser("check-workflows", help="verifica que bot.yml esté activo (keepalive)")
+    wr = sub.add_parser("weekly-report", help="manda ya el reporte semanal de métricas por Telegram")
+    wr.add_argument("--sample", action="store_true", help="reporte de muestra con datos inventados")
     sub.add_parser("probe", help="prueba las fuentes gratuitas/pagas con los partidos de hoy")
     sub.add_parser("meta-setup", help="token corto -> token de Página + FB_PAGE_ID/IG_USER_ID (solo por Telegram)")
     tc = sub.add_parser("token-check", help="verifica el token de Meta y avisa por Telegram")
@@ -83,6 +86,13 @@ def main(argv: list[str] | None = None) -> int:
         ctx = app.build_context(settings)
         check_workflows(ctx, os.environ.get("GITHUB_REPOSITORY", ""), os.environ.get("GITHUB_TOKEN", ""))
         ctx.store.checkpoint(ctx.state, "keepalive")
+        return 0
+    if args.cmd == "weekly-report":
+        from .insights import sample_report, weekly_report
+        ctx = app.build_context(settings)
+        text = sample_report(ctx.now) if args.sample else weekly_report(ctx, save=False)
+        print(text)
+        ctx.notifier.send("INFO", text)
         return 0
     if args.cmd == "probe":
         from .probe import run_probe

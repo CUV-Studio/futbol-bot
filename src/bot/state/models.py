@@ -171,6 +171,7 @@ class State(_M):
     # Aprendizaje de imágenes: por fuente de portada, cuántas se aprobaron y cuántas se rechazaron por la foto
     visual_feedback: dict[str, dict[str, int]] = Field(default_factory=dict)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
+    weekly_followers: dict[str, Any] = Field(default_factory=dict)   # foto de seguidores del último reporte
 
     def task(self, name: str) -> TaskState:
         if name not in self.tasks:

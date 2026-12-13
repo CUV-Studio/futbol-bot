@@ -87,7 +87,8 @@ y te manda los valores **únicamente por Telegram**. En los logs de Actions (el 
    - *Meta App*: tu app. *Usuario o página*: **Token de usuario**.
    - En *Permissions* agregá exactamente:
      `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `instagram_basic`,
-     `instagram_content_publish`, `business_management`.
+     `instagram_content_publish`, `business_management`, `instagram_manage_insights`, `read_insights`.
+     (Los dos últimos son solo para el reporte semanal de métricas; sin ellos el bot publica igual.)
    - **Generate Access Token**. En la ventana de Facebook elegí la Página **Cancha Sur** y su cuenta de Instagram,
      y aceptá todo.
    - Copiá el token. Dura ~1 hora, así que seguí con los pasos de abajo enseguida.
@@ -148,6 +149,21 @@ mantenimiento diario solo avisa cuando hay un problema. Para renovar, repetí lo
   (la Página “La Cuadra PY” no queda vinculada automáticamente).
 
 ---
+
+### 8. Reporte semanal de métricas (Telegram, lunes 09:30 PY)
+
+Cada lunes el bot manda por Telegram: seguidores de IG y FB (con la diferencia contra la semana anterior), alcance,
+envíos y guardados de cada pieza de los últimos 7 días, las 3 mejores y las 3 peores según **envíos por alcance**
+(la métrica nº1 de la estrategia) y una recomendación corta para la semana. Usa solo la Graph API (gratis).
+
+- Para verlo ya: Actions → **weekly-report** → *Run workflow* (tildá *muestra* para ver el formato con datos inventados).
+  Ese workflow solo lee: no publica ni toca el estado del bot.
+- Permisos: seguidores con `instagram_basic` y `pages_read_engagement` (ya los tiene el token). Alcance, envíos y
+  guardados de IG necesitan **`instagram_manage_insights`**, y el alcance de posts de FB **`read_insights`**. Si
+  faltan, el reporte lo dice. Para sumarlos (gratis): repetí los pasos 3 a 6 de la sección 3b con esos dos permisos
+  tildados y reemplazá el secreto `META_ACCESS_TOKEN`.
+- [SUPUESTO] Como sos administrador de la app y de la Página, esos permisos funcionan con acceso estándar, sin revisión
+  de la app. Meta puede tardar hasta 48 h en tener las métricas de una pieza.
 
 ## Correr en tu PC (opcional)
 
