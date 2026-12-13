@@ -6,7 +6,7 @@
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.48099,
+  "anthropic_cost_usd": 0.48679,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -2083,7 +2083,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -2270,19 +2270,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28503-QQZqTtBGx+zeOW1xE8aSg0aAoxg\"",
-   "modified": "Sun, 13 Dec 2026 17:24:56 GMT",
+   "etag": "W/\"28503-bU3h2Q02UkbQZ8fwO+2gLsOhVqs\"",
+   "modified": "Sun, 13 Dec 2026 17:37:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23a7-Ypt6itsJhCF80SgTaRYMDRcWSas\"",
+   "etag": "W/\"23a7-VpcYVZCR27RYgdxalqiqAjGURmw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "marca": {
@@ -2290,15 +2290,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b1ed-Dfnbd8gKM5nDkOa8qOSDwOUh6kQ\"",
+   "etag": "W/\"b10b-y55sS599nuzjqUBgvC55yqiJ0W4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "espn": {
@@ -2314,7 +2314,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "as_int": {
@@ -2322,7 +2322,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2330,7 +2330,7 @@
    "modified": "Sun, 13 Dec 2026 17:30:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "bbc": {
@@ -2338,23 +2338,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"14562-XmhX75+90H6hC4ucT5XiecY68ek\"",
-   "modified": "Sun, 13 Dec 2026 17:29:55 GMT",
+   "etag": "W/\"14562-KtDOa1v45KXqgLd60rvN8KlGZGQ\"",
+   "modified": "Sun, 13 Dec 2026 17:41:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a3c4-mt+lPZ3whQGamW7oyF16C/mQbJs\"",
-   "modified": "Sun, 13 Dec 2026 17:28:07 GMT",
+   "etag": "W/\"8a3c4-QS6YR3xFZBp48Yj7aN9dF2se8Uk\"",
+   "modified": "Sun, 13 Dec 2026 17:38:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   },
   "apf_news": {
@@ -2362,7 +2362,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:30:39Z",
+   "last_try_at": "2026-12-13T17:41:15Z",
    "alerted": false
   }
  },
@@ -2541,7 +2541,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12,
+    "clasificacion": 13,
     "redaccion": 6,
     "audio": 3
    }
@@ -3240,6 +3240,16 @@
   {
    "title": "Hoffenheim - Bayern Múnich, en directo | Bundesliga",
    "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Deportivo vs. Athletic, jornada 16 de LaLiga EA Sports",
+   "at": "2026-12-13T17:41:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sin goles no hay paraíso",
+   "at": "2026-12-13T17:41:15Z",
    "status": "descartada"
   }
  ],
