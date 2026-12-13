@@ -66,7 +66,7 @@ def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
     from . import app
 
     env = {"DRY_RUN": "true", "PUBLISH_TARGETS": "ig,fb", "IG_COLLABORATOR_USERNAME": "cuenta_amiga",
-           "PUBLISH_MODE": "auto"}
+           "PUBLISH_MODE": "auto", "HISTORIAS_IG": "true"}
     import os
     if use_ai and os.environ.get("ANTHROPIC_API_KEY"):
         env["ANTHROPIC_API_KEY"] = os.environ["ANTHROPIC_API_KEY"]
