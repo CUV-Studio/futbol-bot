@@ -6,7 +6,7 @@
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T15:31:08Z",
-  "anthropic_cost_usd": 0.33355,
+  "anthropic_cost_usd": 0.33927,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -1272,9 +1272,9 @@
   "POST:2494142": {
    "dedupe_key": "POST:2494142",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-13T16:22:31Z",
-   "updated_at": "2026-12-13T16:22:36Z",
+   "updated_at": "2026-12-13T16:40:58Z",
    "title": "Arsenal 4-1 Bournemouth",
    "priority_score": 60,
    "high": false,
@@ -1428,12 +1428,17 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18136473466651712",
+    "18136473493651712",
+    "18136473514651712",
+    "18136473532651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-13",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -1442,11 +1447,11 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": false,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "d4294cc42c14",
    "approval_msg_id": 434,
    "approval_sent_at": "2026-12-13T16:22:47Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-13T16:40:36Z",
    "visual_source": "partido",
    "reject_reason": "",
    "errors": 0
@@ -1613,11 +1618,11 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": false,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "c69a59e5075b",
    "approval_msg_id": 440,
    "approval_sent_at": "2026-12-13T16:31:11Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-13T16:40:37Z",
    "visual_source": "partido",
    "reject_reason": "",
    "errors": 0
@@ -1884,7 +1889,8 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 2,
-    "redaccion": 1
+    "redaccion": 1,
+    "audio": 2
    }
   },
   "agotado": {
@@ -2302,12 +2308,38 @@
    "status": "descartada"
   }
  ],
+ "auto_aprob": {},
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {},
+ "pedidos_voz": {
+  "f1bf": {
+   "req": {
+    "tema": "Cancelar pedido de Atlético Madrid vs Valencia",
+    "texto": "El partido de Atlético Madrid versus Valencia ya fue posteado",
+    "formato": "post",
+    "equipo": "Atlético Madrid",
+    "fuente": ""
+   },
+   "at": "2026-12-13T16:40:39Z",
+   "transcripcion": "Ok, cancela el último pedido. El que me está apareciendo de Atlético Madrid versus Valencia, ya fue posteado.",
+   "msg_id": 444
+  },
+  "db2b": {
+   "req": {
+    "tema": "Prueba de contenido de Cerro Porteño",
+    "texto": "",
+    "formato": "post",
+    "equipo": "Cerro Porteño",
+    "fuente": ""
+   },
+   "at": "2026-12-13T16:40:44Z",
+   "transcripcion": "Hola Bot, necesito que me crees una prueba de contenido de Cerro Porteño. Es solamente un ejemplo, esto no se va a publicar.",
+   "msg_id": 445
+  }
+ },
  "fotos_pendientes": {},
- "tg_update_offset": 960378450,
+ "tg_update_offset": 960378454,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -2329,6 +2361,12 @@
   "Estadio Defensores del Chaco 18-11-2022 (2).jpg": "2026-12-13",
   "Estadio Defensores del Chaco 18-11-2022 (3).jpg": "2026-12-13"
  },
- "visual_feedback": {},
+ "visual_feedback": {
+  "partido": {
+   "ok": 2,
+   "foto": 0,
+   "otro": 0
+  }
+ },
  "first_live_date_py": "2026-12-13"
 }
