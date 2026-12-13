@@ -588,7 +588,7 @@ class Visuals:
     def __init__(self, photos: PhotoFinder | None, crests: CrestFinder | None,
                  generic: list[str] | None = None, generic_pillars: list[str] | None = None,
                  styles: list[str] | None = None, cover_style: str = "natural",
-                 aliases: dict[str, str] | None = None) -> None:
+                 aliases: dict[str, str] | None = None, own_roots: list[Path] | None = None) -> None:
         self.photos = photos
         # Persona o apodo -> equipo (p. ej. "Gustavo Alfaro" -> "Paraguay", "Decano" -> "Olimpia"): así una noticia
         # del DT de la selección lleva el escudo de la selección aunque el texto no la nombre.
@@ -605,6 +605,11 @@ class Visuals:
         # El banco genérico (estadios, hinchadas sin contexto) solo se usa en estos pilares. En las noticias
         # una foto que no tiene que ver confunde: mejor la ilustración propia.
         self.generic_pillars = set(generic_pillars if generic_pillars is not None else ["HISTORIA_DATO"])
+        # assets/fotos/ del repo + las fotos que el editor manda por Telegram (rama bot-state, fotos/)
+        self.own_roots = own_roots or [OWN_DIR]
+
+    def own_dirs(self, name: str) -> list[Path]:
+        return [r / name for r in self.own_roots if name and (r / name).is_dir()]
 
     def backgrounds(self, pillar: str, data: dict[str, Any], n: int, used: dict[str, str],
                     today: str, block_days: int = 21) -> list[dict[str, Any]]:
@@ -635,9 +640,13 @@ class Visuals:
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
         # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
-        own_dirs = [OWN_DIR / str(data.get("topic_key") or "_")]
-        own_dirs += [OWN_DIR / fold(t).replace(" ", "-") for t in teams]   # assets/fotos/olimpia/, etc.
-        own_files = [f for d in own_dirs if d.is_dir() for f in sorted(d.iterdir())
+        own_dirs = self.own_dirs(str(data.get("carpeta_fotos") or ""))
+        own_dirs += self.own_dirs(str(data.get("topic_key") or ""))
+        for t in teams:   # assets/fotos/olimpia/, etc.
+            own_dirs += self.own_dirs(fold(t).replace(" ", "-"))
+        # las más nuevas primero (una foto recién mandada por Telegram sale en la próxima pieza)
+        own_files = [f for d in dict.fromkeys(own_dirs)
+                     for f in sorted(d.iterdir(), reverse=True)
                      if f.suffix.lower() in (".jpg", ".jpeg", ".png")]
         for f in own_files:
             if f"propia:{f.parent.name}/{f.name}" in files or recent(f"propia:{f.parent.name}/{f.name}"):
@@ -766,10 +775,13 @@ class Visuals:
         """Foto del partido para la portada de previa/resultado: 1) cargada a mano en assets/fotos/<equipo>/ (con su
         .txt de crédito); 2) foto libre de Commons que nombre a los dos equipos (el partido en sí)."""
         for t in teams:
-            d = OWN_DIR / fold(self.aliases.get(fold(t), t)).replace(" ", "-")
-            files = sorted(f for f in d.iterdir() if f.suffix.lower() in (".jpg", ".jpeg", ".png")) if d.is_dir() else []
+            dirs = self.own_dirs(fold(self.aliases.get(fold(t), t)).replace(" ", "-"))
+            # las más nuevas primero (una foto recién mandada por Telegram sale en la próxima pieza)
+            files = sorted((f for d in dirs for f in d.iterdir() if f.suffix.lower() in (".jpg", ".jpeg", ".png")),
+                           key=lambda f: f.name, reverse=True)
             if files and self.photos is not None:
                 f = files[0]
+                d = f.parent
                 credit_file = f.with_suffix(".txt")
                 credit = credit_file.read_text(encoding="utf-8").strip() if credit_file.exists() else ""
                 credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I)
@@ -791,7 +803,10 @@ class Visuals:
         extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
         people, teams = self.subjects(pillar, data)
         has_photo = bool((data.get("photo") or {}).get("uri"))   # ya viene cargada: no se pisa
-        if pillar in ("POST_PARTIDO", "PREVIA") and not has_photo:
+        own_folder = bool(self.own_dirs(str(data.get("carpeta_fotos") or "")))
+        if own_folder:
+            people = []   # el editor eligió sus fotos (assets/fotos/<carpeta>/): van en todos los slides
+        if pillar in ("POST_PARTIDO", "PREVIA") and not has_photo and not own_folder:
             got = self.match_photo(teams)
             src = got.pop("source", "partido") if got else ""
             if got and src not in self.avoid:
@@ -840,7 +855,8 @@ class Visuals:
                     extra["crest_logo"] = uri
                     log.info("escudo libre (Wikimedia) para %s", name)
                     break
-        if self.photos is not None and "photo" not in extra and not has_photo and "club" not in self.avoid:
+        if (self.photos is not None and "photo" not in extra and not has_photo and not own_folder
+                and "club" not in self.avoid):
             for name, club in clubs.items():
                 image = club.get("image")
                 uri = self.photos.duotone_uri(image, style=self.cover_style) if image else None

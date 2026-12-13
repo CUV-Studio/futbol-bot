@@ -154,6 +154,8 @@ class State(_M):
     news_pending: list[dict[str, Any]] = Field(default_factory=list)   # esperan segunda fuente (6 h)
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
+    pedidos_voz: dict[str, dict[str, Any]] = Field(default_factory=dict)  # código -> pedido por audio sin confirmar
+    fotos_pendientes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # foto sin pie -> esperando carpeta
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
     # Aprendizaje de imágenes: por fuente de portada, cuántas se aprobaron y cuántas se rechazaron por la foto

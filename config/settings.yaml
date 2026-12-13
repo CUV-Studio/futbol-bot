@@ -195,3 +195,9 @@ approval:
   ttl_hours: 12        # si no respondés en este tiempo (o antes, si la noticia caduca), no se publica
   max_pending: 4       # piezas esperando respuesta a la vez; mientras tanto no se generan más
   max_per_day: 14      # pedidos de aprobación por día como máximo
+
+# Pedidos a demanda (workflow "pedido" o mensaje "pedido: tema | dato" al bot de Telegram).
+# Se arman en la corrida en que llegan, sin esperar turno, y SIEMPRE piden aprobación (✅/❌).
+pedidos:
+  expire_hours: 24     # si en este tiempo no se pudo armar, se descarta
+  priority: 95

@@ -18,7 +18,7 @@ from .insights import effective_cap, weekly_report
 from .logging_setup import setup_logging
 from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
-from .pillars import historia, legionarios, news, postmatch, previa
+from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa
 from .pillars.base import Candidate
 from .planner import plan
 from .publish.jobs import JobRunner, NeedBrowser, PublishBlocked, cleanup_jobs, new_job
@@ -63,6 +63,12 @@ def build_context(settings: Settings, clock: Clock | None = None, store: StateSt
     if warning:
         notifier.send("CRITICAL", warning, state=state, alert_key="state_restored", now=ctx.now)
     return ctx
+
+
+def photo_roots(ctx: Context) -> list[Path]:
+    """Fotos propias: assets/fotos/ del repo y las que manda el editor por Telegram (rama bot-state, fotos/)."""
+    from .media.photos import OWN_DIR
+    return [OWN_DIR, ctx.store.root / "fotos"]
 
 
 def wire_clients(ctx: Context) -> None:
@@ -110,7 +116,8 @@ def wire_clients(ctx: Context) -> None:
                                                                       ["HISTORIA_DATO"]) or []],
                               styles=[str(x) for x in s.get("render", "estilos_foto", []) or []],
                               cover_style=str(s.get("render", "estilo_portada", "natural") or "natural"),
-                              aliases={str(k): str(v) for k, v in (s.get("render", "alias_equipos", {}) or {}).items()})
+                              aliases={str(k): str(v) for k, v in (s.get("render", "alias_equipos", {}) or {}).items()},
+                              own_roots=photo_roots(ctx))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
     if s.dry_run:
@@ -287,6 +294,41 @@ def force_task(ctx: Context, spec: str) -> list[QueueItem]:
     return [q for q in ctx.state.queue if q.dedupe_key not in before]
 
 
+def _drop(ctx: Context, cand: Candidate, exc: Exception) -> None:
+    ctx.discard(cand.dedupe_key, f"redacción: {exc}")
+    if cand.data.get("pedido"):
+        # un pedido que no se pudo redactar no es una falla del pilar: se avisa al editor y listo
+        ctx.notifier.send("WARN", f"No pude redactar el pedido «{cand.title}» con los datos que pasaste: "
+                          f"{str(exc)[:300]}. Revisá los datos y pedilo de nuevo.")
+        return
+    breakers.failure(ctx, cand.pillar, str(exc))
+
+
+def take_pedidos(ctx: Context) -> int:
+    """Encola los pedidos del editor: el del workflow manual (PEDIDO_*), los mensajes 'pedido:' de Telegram y los
+    audios ya confirmados con ✅ (un audio nuevo se transcribe y primero se confirma lo entendido)."""
+    added = 0
+    req = pedido.from_env(ctx)
+    if req is not None:
+        ok, msg = pedido.add(ctx, req, "workflow")
+        ctx.notifier.send("INFO" if ok else "WARN", msg)
+        added += ok
+    pedido.expire_voice(ctx)
+    fotos_tg.expire(ctx)
+    fotos_tg.handle(ctx, ctx.stats.pop("fotos_tg", []) or [])   # antes que los pedidos: así ya las usan
+    for m in ctx.stats.pop("fotos_reply", []) or []:
+        fotos_tg.handle_reply(ctx, (m.get("reply_to_message") or {}).get("message_id"), str(m.get("text") or ""))
+    for ok, code in ctx.stats.pop("pedidos_conf", []) or []:
+        added += pedido.handle_confirmation(ctx, ok, code)
+    for voice in ctx.stats.pop("pedidos_voz", []) or []:
+        pedido.handle_voice(ctx, voice)
+    for text in ctx.stats.pop("pedidos_tg", []) or []:
+        ok, msg = pedido.add(ctx, pedido.parse_message(text), "telegram")
+        ctx.notifier.send("INFO" if ok else "WARN", msg if ok else f"{msg}\n\n{pedido.AYUDA}")
+        added += ok
+    return added
+
+
 def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
     """Redacta y publica un ítem de la cola. True si avanzó."""
     cand = Candidate.model_validate(item.candidate)
@@ -305,16 +347,16 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
     except PiezaInvalida as exc:
         # Si la IA no responde, los formatos con datos estructurados se arman con plantilla (sin inventar nada).
         transient = any(k in str(exc) for k in ("sin respuesta", "HTTP 5", "HTTP 429", "no respondió"))
-        if transient and cand.pillar != "NOTICIA" and not isinstance(ctx.writer, TemplateWriter):
-            log.warning("IA sin respuesta: %s se redacta con plantilla", cand.dedupe_key)
+        # un pedido usa solo los datos del editor: si la IA no pasa la validación, va con plantilla
+        if (transient or cand.data.get("pedido")) and cand.pillar != "NOTICIA" \
+                and not isinstance(ctx.writer, TemplateWriter):
+            log.warning("IA sin respuesta o inválida: %s se redacta con plantilla", cand.dedupe_key)
             piece = TemplateWriter().write(cand)
         else:
-            ctx.discard(cand.dedupe_key, f"redacción: {exc}")
-            breakers.failure(ctx, cand.pillar, str(exc))
+            _drop(ctx, cand, exc)
             return False
     except AIRefusal as exc:
-        ctx.discard(cand.dedupe_key, f"redacción: {exc}")
-        breakers.failure(ctx, cand.pillar, str(exc))
+        _drop(ctx, cand, exc)
         return False
     job: Job = new_job(ctx, cand, piece.model_dump())
     ctx.state.jobs[job.dedupe_key] = job
@@ -337,10 +379,11 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
         return 2
     wire_clients(ctx)
     rollover(ctx)
-    if approvals.mode(ctx) == "approval":
-        n = approvals.poll(ctx)
-        if n:
-            log.info("aprobaciones recibidas por Telegram: %s", n)
+    # Telegram se lee siempre: trae las aprobaciones (✅/❌) y los pedidos ("pedido: tema | dato").
+    n = approvals.poll(ctx)
+    if n:
+        log.info("aprobaciones recibidas por Telegram: %s", n)
+    take_pedidos(ctx)
     runner = JobRunner(ctx)
     exit_code = 0
     try:
@@ -352,6 +395,11 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
         due = due_tasks(ctx.state, ctx.clock, ctx.now, settings.section("schedule"))
         gather(ctx, due)
         forced = force_task(ctx, settings.force_task) if settings.force_task else []
+        # Los pedidos del editor no esperan turno: se arman en esta corrida (y siempre piden aprobación).
+        for q in pedido.queued(ctx):
+            exp = parse_iso(q.expires_at)
+            if q not in forced and exp is not None and exp > ctx.now and q.dedupe_key not in ctx.state.jobs:
+                forced.append(q)
 
         blocked = blocked_keys(ctx)
         blocked_pillars = {p for p in ("NOTICIA", "PREVIA", "POST_PARTIDO", "HISTORIA_DATO", "AGENDA", "JORNADA",
@@ -384,7 +432,8 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
                 if not publishing_allowed(ctx) or ctx.needs_browser:
                     ctx.state.queue.extend(selected[i:])
                     break
-                if approvals.mode(ctx) == "approval" and not settings.dry_run and not approvals.can_request_more(ctx):
+                if approvals.mode(ctx) == "approval" and not settings.dry_run and not approvals.can_request_more(ctx) \
+                        and not item.dedupe_key.startswith(pedido.PREFIX):
                     log.info("modo aprobación: ya hay piezas esperando respuesta; no se generan más por ahora")
                     ctx.state.queue.extend(selected[i:])
                     break

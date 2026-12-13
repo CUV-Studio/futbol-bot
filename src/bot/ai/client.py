@@ -54,6 +54,26 @@ PILLAR_BRIEF = {
 }
 
 
+PEDIDO_BRIEF = (
+    "Pieza pedida por el editor de la cuenta sobre el tema data.tema. {n} slide(s) en orden, usando SOLO los hechos "
+    "de data.facts y, si existe, de data.texto_fuente: ni una cifra, nombre, fecha o cita que no esté escrita ahí. "
+    "Si es 1 slide, título con el tema y cuerpo con el hecho principal. Si son más: 1) portada con el tema; "
+    "después un hecho por slide, cada uno con un título distinto (sin muletillas repetidas). "
+    "No cites al medio en los slides; la fuente la agrega el sistema al caption."
+)
+
+
+def expected_slides(candidate: Candidate) -> tuple[int, ...]:
+    if candidate.data.get("pedido"):
+        return (candidate.n_slides,)
+    return EXPECTED_SLIDES[candidate.pillar]
+
+
+def brief_for(candidate: Candidate) -> str:
+    text = PEDIDO_BRIEF if candidate.data.get("pedido") else PILLAR_BRIEF[candidate.pillar]
+    return text.format(n=candidate.n_slides)
+
+
 class AIRefusal(RuntimeError):
     pass
 
@@ -133,7 +153,7 @@ class ClaudeAI:
     # ---- redactor (Sonnet) ------------------------------------------------------------
     def _write_once(self, candidate: Candidate, feedback: str | None, max_tokens: int) -> tuple[Any, str]:
         model = str(self.cfg.get("model_writer", "claude-sonnet-5-5"))
-        brief = PILLAR_BRIEF[candidate.pillar].format(n=candidate.n_slides)
+        brief = brief_for(candidate)
         user = (
             f"Pilar: {candidate.pillar}\nInstrucciones: {brief}\nCantidad de slides: {candidate.n_slides}\n\n"
             f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>"
@@ -160,7 +180,7 @@ class ClaudeAI:
         return resp, model
 
     def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
-        expected = EXPECTED_SLIDES[candidate.pillar]
+        expected = expected_slides(candidate)
         max_tokens = int(self.cfg.get("max_tokens_writer", 8000))
         for attempt in range(2):     # 1 intento + 1 reintento con el error concreto
             resp, _ = self._write_once(candidate, feedback, max_tokens)
@@ -192,11 +212,15 @@ HEADS_DATO = ["El dato", "Mirá esto", "La cifra", "Otro detalle", "Para tener e
               "Un dato más", "Para la charla", "Lo que pocos saben", "El récord de la época"]
 
 
-def _rotating_heads(key: str, dato: bool, n: int) -> list[str]:
+HEADS_PEDIDO = ["Lo principal", "El detalle", "Para tener en cuenta", "Lo que hay que saber", "Otro punto",
+                "Para la charla", "El contexto", "Un dato más"]
+
+
+def _rotating_heads(key: str, dato: bool, n: int, bank: list[str] | None = None) -> list[str]:
     """Títulos de slide variados: sin repetir dentro de la pieza y con otro orden en cada pieza."""
     import hashlib as _h
 
-    bank = HEADS_DATO if dato else HEADS_HISTORIA
+    bank = bank or (HEADS_DATO if dato else HEADS_HISTORIA)
     start = int(_h.sha1(key.encode()).hexdigest(), 16) % len(bank)
     rot = bank[start:] + bank[:start]
     if dato:   # la primera siempre presenta el dato
@@ -237,6 +261,20 @@ class TemplateWriter:
             scorers = ", ".join(f"{e['player']} {e['minute']}'" for e in d.get("events", []) if e.get("type") != "red")
             caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + \
                 "\n\n¿Qué te pareció el partido? 👇"
+        elif p == "HISTORIA_DATO" and d.get("pedido"):
+            facts = list(d.get("facts", []))
+            dato = d.get("formato") == "dato"
+            if candidate.n_slides == 1:
+                slides = [Slide(titulo=title, cuerpo=" ".join(str(facts[0] if facts else "").split()[:25]))]
+            else:
+                slides = [Slide(titulo=title, cuerpo="¿Lo sabías?" if dato else "Lo que tenés que saber")]
+                heads = _rotating_heads(candidate.dedupe_key, dato, len(facts), None if dato else HEADS_PEDIDO)
+                slides += [Slide(titulo=heads[i], cuerpo=" ".join(f.split()[:25]))
+                           for i, f in enumerate(facts[: candidate.n_slides - 1])]
+            caption = f"{'🤓' if dato else '⚽'} {title}\n\n" + "\n".join(f"• {f}" for f in facts[:5]) + \
+                "\n\n¿Qué opinás? Contanos 👇"
+            if d.get("equipo"):
+                tags = [_tag(str(d["equipo"])), *tags]
         elif p == "HISTORIA_DATO":
             facts = list(d.get("facts", []))
             dato = d.get("formato") == "dato"
