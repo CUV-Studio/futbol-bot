@@ -76,10 +76,36 @@ class Photo:
     url: str           # miniatura (~1200 px)
     author: str
     license: str
+    tags: str = ""     # título + categorías de Commons, normalizados (para la prueba de pertinencia)
 
     @property
     def credit(self) -> str:
         return f"Foto: {self.author} / {self.license} · Wikimedia Commons"
+
+
+def sketch_effect(img: Any, style: str) -> Any:
+    """Convierte una foto (escala de grises, PIL "L") en ilustración de marca:
+    - lapiz: bosquejo a lápiz (trazos lima sobre verde oscuro), parece dibujado a mano.
+    - comic: historieta (colores planos de la paleta + contorno de tinta).
+    La foto sigue siendo de licencia libre: el crédito se mantiene y aclara que fue editada."""
+    from PIL import Image, ImageChops, ImageFilter, ImageOps
+
+    if style == "lapiz":
+        blur = ImageOps.invert(img).filter(ImageFilter.GaussianBlur(max(4, img.width // 140)))
+        # "color dodge": divide la foto por el negativo desenfocado -> papel blanco con trazos oscuros
+        dodge = Image.eval(ImageChops.subtract(Image.new("L", img.size, 255), blur), lambda v: max(v, 1))
+        sketch = Image.merge("L", [Image.frombytes("L", img.size, bytes(
+            min(255, a * 255 // b) for a, b in zip(img.tobytes(), dodge.tobytes(), strict=True)))])
+        lines = ImageOps.invert(sketch).filter(ImageFilter.SMOOTH)
+        lines = lines.point(lambda v: 0 if v < 28 else min(255, (v - 28) * 3))   # papel limpio, trazo marcado
+        return ImageOps.colorize(lines, black="#04140D", mid="#2E7A3A", white="#D4F76A")
+    # comic: colores planos (4 tonos) + contorno grueso
+    base = img.filter(ImageFilter.MedianFilter(9))
+    flat = base.point(lambda v: (v // 64) * 85)
+    tone = ImageOps.colorize(flat, black="#06200F", mid="#1F7A45", white="#C6F135")
+    edges = base.filter(ImageFilter.FIND_EDGES).point(lambda v: 255 if v > 30 else 0).filter(ImageFilter.MaxFilter(3))
+    ink = Image.new("RGB", img.size, "#020805")
+    return Image.composite(ink, tone, edges)
 
 
 class PhotoFinder:
@@ -271,7 +297,8 @@ class PhotoFinder:
         try:
             data = self._get(COMMONS, {
                 "action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
-                "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo",
+                "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo|categories",
+                "clshow": "!hidden", "cllimit": "max",
                 "iiprop": "url|extmetadata|mime|size", "iiurlwidth": 1200})
         except (httpx.HTTPError, ValueError) as exc:
             log.info("fondos '%s': búsqueda falló (%s)", query, type(exc).__name__)
@@ -288,6 +315,9 @@ class PhotoFinder:
                     continue
                 photo = self._from_info(query, title, info)
                 if photo:
+                    cats = " ".join(str(c.get("title", "")).removeprefix("Category:")
+                                    for c in page.get("categories", []) or [])
+                    photo.tags = fold(f"{title} {cats}")
                     out.append(photo)
             if len(out) >= limit:
                 break
@@ -344,7 +374,9 @@ class PhotoFinder:
             img = ImageOps.autocontrast(img, cutoff=1)
             img = ImageEnhance.Contrast(img).enhance(1.15)
             black, mid, white = self.colors
-            if style == "gold":
+            if style in ("lapiz", "comic"):
+                tone = sketch_effect(img, style)
+            elif style == "gold":
                 tone = ImageOps.colorize(img, black="#04140D", mid="#2E5E3A", white="#F5C542")
             elif style == "mono":
                 img = ImageEnhance.Contrast(img).enhance(1.35)
@@ -459,14 +491,57 @@ class CrestFinder:
         return badge
 
 
+# Palabras que no identifican a un club o jugador (no cuentan para la prueba de pertinencia)
+NOT_SPECIFIC = {"club", "futbol", "football", "soccer", "sport", "sports", "sportivo", "deportivo", "atletico",
+                "estadio", "stadium", "hinchada", "fans", "team", "united", "city", "real", "national", "seleccion",
+                "de", "del", "la", "el", "los", "las", "fc", "cf", "sc", "ac"}
+
+# Tema visual de cada pieza: decide la ilustración propia (templates/arte.html) cuando no hay foto pertinente
+TEMA_POR_CATEGORIA = {"fichaje_oficial": "fichaje", "lesion": "lesion", "resultado": "gol",
+                      "declaracion": "declaracion"}
+TEMA_POR_PILAR = {"PREVIA": "pizarra", "POST_PARTIDO": "gol", "AGENDA": "pizarra", "JORNADA": "pizarra",
+                  "LEGIONARIOS": "legionarios", "HISTORIA_DATO": "estadio"}
+
+
+def is_relevant(photo: Photo, terms: list[str]) -> bool:
+    """True si el título o las categorías de la foto nombran alguno de los términos (club, jugador, selección).
+    Evita, por ejemplo, ilustrar una noticia de Olimpia con la hinchada de otro club."""
+    words = {w for t in terms for w in fold(t).split() if len(w) >= 4 and w not in NOT_SPECIFIC}
+    if not words:
+        return False
+    hay = f" {photo.tags or fold(photo.file)} "
+    return any(f" {w} " in hay for w in words)
+
+
+def visual_theme(pillar: str, data: dict[str, Any]) -> str:
+    if data.get("tema_visual"):
+        return str(data["tema_visual"])
+    if pillar == "NOTICIA":
+        tema = TEMA_POR_CATEGORIA.get(str(data.get("categoria") or ""))
+        if tema:
+            return tema
+        ents = " ".join(fold(str(e)) for e in data.get("entidades", []) or [])
+        return "hinchada" if ("paraguay" in ents or "albirroja" in ents) else "estadio"
+    return TEMA_POR_PILAR.get(pillar, "estadio")
+
+
 class Visuals:
-    """Decide la foto y el escudo de cada pieza. Sin resultado, la plantilla usa el fondo propio."""
+    """Decide la foto y el escudo de cada pieza. Sin foto pertinente, la plantilla usa una ilustración propia
+    según el tema de la pieza (templates/arte.html)."""
 
     def __init__(self, photos: PhotoFinder | None, crests: CrestFinder | None,
-                 generic: list[str] | None = None) -> None:
+                 generic: list[str] | None = None, generic_pillars: list[str] | None = None,
+                 styles: list[str] | None = None) -> None:
         self.photos = photos
+        # Tratamiento de las fotos libres (se alternan por slide). "lapiz" y "comic" las pasan a bosquejo o
+        # historieta (sketch_effect); se activan con render.estilos_foto en settings.yaml.
+        valid = set(PhotoFinder.STYLES) | {"lapiz", "comic"}
+        self.styles = [st for st in (styles or []) if st in valid] or list(PhotoFinder.STYLES)
         self.crests = crests
         self.generic = generic or []
+        # El banco genérico (estadios, hinchadas sin contexto) solo se usa en estos pilares. En las noticias
+        # una foto que no tiene que ver confunde: mejor la ilustración propia.
+        self.generic_pillars = set(generic_pillars if generic_pillars is not None else ["HISTORIA_DATO"])
 
     def backgrounds(self, pillar: str, data: dict[str, Any], n: int, used: dict[str, str],
                     today: str, block_days: int = 21) -> list[dict[str, Any]]:
@@ -484,8 +559,10 @@ class Visuals:
 
         _, teams = self.subjects(pillar, data)
         queries = [str(q) for q in data.get("fondos", []) or [] if q]
-        queries += [f"{t} {w}" for t in teams[:2] for w in ("estadio", "hinchada")]
-        queries += self.generic
+        team_q = {f"{t} {w}": t for t in teams[:2] for w in ("estadio", "hinchada")}
+        queries += list(team_q)
+        if pillar in self.generic_pillars:
+            queries += self.generic
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
         # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
@@ -515,7 +592,9 @@ class Visuals:
             for ph in self.photos.search_backgrounds(q):
                 if ph.file in files or recent(ph.file):
                     continue
-                style = PhotoFinder.STYLES[(len(picked) + len(used)) % len(PhotoFinder.STYLES)]
+                if q in team_q and not is_relevant(ph, [team_q[q]]):
+                    continue   # la búsqueda trajo una foto que no nombra al club: no se usa
+                style = self.styles[(len(picked) + len(used)) % len(self.styles)]
                 uri = self.photos.duotone_uri(ph, style=style)
                 if not uri:
                     continue
@@ -534,7 +613,9 @@ class Visuals:
                         break
                     if ph.file in files or recent(ph.file):
                         continue
-                    style = PhotoFinder.STYLES[(len(picked) + len(used)) % len(PhotoFinder.STYLES)]
+                    if q in team_q and not is_relevant(ph, [team_q[q]]):
+                        continue
+                    style = self.styles[(len(picked) + len(used)) % len(self.styles)]
                     uri = self.photos.duotone_uri(ph, style=style)
                     if uri:
                         picked.append({"uri": uri, "credit": ph.credit + " · editada", "subject": q,
@@ -563,14 +644,14 @@ class Visuals:
         return people[:4], teams[:4]
 
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
-        extra: dict[str, Any] = {}
+        extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
         people, teams = self.subjects(pillar, data)
         if self.photos is not None:
             for name in people:
                 photo = self.photos.find(name)
                 if photo is None:
                     continue
-                uri = self.photos.duotone_uri(photo)
+                uri = self.photos.duotone_uri(photo, style=self.styles[0])
                 if uri:
                     extra["photo"] = {"uri": uri, "credit": photo.credit + " · editada", "subject": photo.subject}
                     log.info("foto libre para %s: %s", name, photo.credit)
@@ -601,11 +682,11 @@ class Visuals:
         if self.photos is not None and "photo" not in extra:
             for name, club in clubs.items():
                 image = club.get("image")
-                uri = self.photos.duotone_uri(image) if image else None
+                uri = self.photos.duotone_uri(image, style=self.styles[0]) if image else None
                 if image and uri:
                     extra["photo"] = {"uri": uri, "credit": image.credit + " · editada", "subject": name}
                     log.info("foto libre del club/estadio de %s: %s", name, image.credit)
                     break
-        if not extra:
-            log.info("sin foto ni escudo libres para %s: se usa el arte de marca", pillar)
+        if set(extra) == {"tema_visual"}:
+            log.info("sin foto ni escudo libres para %s: ilustración propia '%s'", pillar, extra["tema_visual"])
         return extra

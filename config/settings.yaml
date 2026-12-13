@@ -104,6 +104,12 @@ render:
     - "Paraguay national football team"
     - "football stadium aerial view"
     - "football fans flares"
+  # Pilares que pueden usar el banco genérico. En el resto (noticias, previas, legionarios), si no hay una foto
+  # libre que nombre al club o jugador, va una ilustración propia según el tema (templates/arte.html).
+  fondos_genericos_en: [HISTORIA_DATO]
+  # Tratamiento de las fotos libres, alternado por slide: duo, gold, mono, soft (duotonos de marca) y
+  # lapiz / comic (la foto pasa a bosquejo o historieta). Ej.: [lapiz, comic] para que todo parezca dibujado.
+  estilos_foto: [duo, gold, mono, soft]
   width: 1080
   height: 1350
   jpeg_quality: 90

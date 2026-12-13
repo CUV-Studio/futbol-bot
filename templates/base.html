@@ -48,6 +48,24 @@ body { font-family: "Inter", sans-serif; color: var(--text); background: var(--d
 .crest-hero { position: absolute; z-index: 1; right: 70px; top: 150px; width: 330px; height: 330px; object-fit: contain;
   filter: drop-shadow(0 20px 40px rgba(0,0,0,.6)); }
 .crest-badge { width: 86px; height: 86px; object-fit: contain; filter: drop-shadow(0 6px 12px rgba(0,0,0,.6)); }
+/* ilustración propia estilo bosquejo (cuando no hay foto pertinente): templates/arte.html */
+.art .ill { position: absolute; left: 0; top: 96px; width: 100%; height: 820px; opacity: .95;
+  -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent 100%); }
+.art .ill.inner { opacity: .34; }
+.ill .ink { fill: none; stroke: var(--accent); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.ill .thin { stroke-width: 3.5; }
+.ill .gold { stroke: var(--highlight); }
+.ill .dash { stroke-dasharray: 18 14; }
+.ill .net { fill: none; stroke: #fff; stroke-width: 2; opacity: .3; }
+.ill .fill-h { fill: url(#hatch); stroke: none; }
+.ill .fill-h2 { fill: url(#hatch2); stroke: none; }
+.ill .fill-w { fill: color-mix(in srgb, var(--deep) 75%, #fff 8%); stroke: none; }
+.ill .num { font-family: "Oswald"; font-weight: 700; font-size: 230px; fill: none; stroke: var(--highlight); stroke-width: 5; }
+.ill .pase2 { opacity: .45; }
+.ill .pase2 .fill-h, .ill .pase2 .fill-h2, .ill .pase2 .fill-w { display: none; }
+.has-ill .art .word { opacity: .22; }
+.has-ill .art .pitch { display: none; }
+.has-ill .crest-hero { width: 230px; height: 230px; top: 120px; right: 56px; }
 .art .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(90deg, var(--accent), var(--highlight)); }
 
 /* ---------- cabecera y pie ---------- */
@@ -103,7 +121,8 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
 </style>
 </head>
 <body>
-<div class="slide p-{{ pattern }}{% if data.photo and data.photo.uri %} has-photo{% endif %}">
+{% set con_foto = data.photo and data.photo.uri %}
+<div class="slide p-{{ pattern }}{% if con_foto %} has-photo{% else %} has-ill{% endif %}">
   <div class="art">
     <svg class="pitch" viewBox="0 0 1000 700" fill="none" stroke="#fff" stroke-width="5">
       <rect x="20" y="20" width="960" height="660"/><line x1="500" y1="20" x2="500" y2="680"/>
@@ -112,7 +131,8 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
       <rect x="830" y="190" width="150" height="320"/><rect x="925" y="265" width="55" height="170"/>
       <path d="M170 290 A70 70 0 0 1 170 410"/><path d="M830 290 A70 70 0 0 0 830 410"/>
     </svg>
-    {% if data.photo and data.photo.uri %}<div class="photo {{ 'cover' if index == 1 else 'inner' }}"><img src="{{ data.photo.uri }}"></div>{% endif %}
+    {% if not con_foto %}{% from "arte.html" import ilustracion %}{{ ilustracion(data.tema_visual or "estadio", index, data) }}{% endif %}
+    {% if con_foto %}<div class="photo {{ 'cover' if index == 1 else 'inner' }}"><img src="{{ data.photo.uri }}"></div>{% endif %}
     <div class="word">{% block art %}{{ brand.name.split()[0] }}{% endblock %}</div>
     <div class="tex"></div>
     <div class="shade"></div>

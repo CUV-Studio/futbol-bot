@@ -91,7 +91,7 @@ def test_visuals_noticia_foto_y_escudo(tmp_path: Path) -> None:
     extra = v.resolve("NOTICIA", {"entidades": ["Miguel Almirón", "Olimpia"]})
     assert extra["photo"]["credit"].startswith("Foto: Fotógrafo Ejemplo")
     assert extra["crest_logo"] == "https://x/olimpia.png"
-    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {}
+    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {"tema_visual": "estadio"}   # sin foto: ilustración propia
 
 
 def test_escudo_desde_partidos_conocidos(tmp_path: Path) -> None:
@@ -179,3 +179,74 @@ def test_creditos_en_el_caption() -> None:
     assert photo_credits(data) == ("Fotos: Ana (CC BY-SA 4.0, Wikimedia Commons), Luis (CC BY 2.0, Wikimedia Commons), "
                                    "ABC Color · editadas")
     assert photo_credits({}) == ""
+
+
+def test_pertinencia_y_tema_visual() -> None:
+    from bot.media.photos import Photo, is_relevant, visual_theme
+
+    ph = Photo("q", "Hinchada Olimpia 27-3-2011.jpg", "u", "a", "CC BY-SA 4.0", tags="hinchada olimpia 27 3 2011 jpg club olimpia")
+    assert is_relevant(ph, ["Olimpia"]) and not is_relevant(ph, ["Cerro Porteño"])
+    assert not is_relevant(ph, ["Club Estadio"])   # palabras genéricas no cuentan
+    viejo = Photo("q", "Estadio Defensores del Chaco.jpg", "u", "a", "CC0")   # caché sin tags: usa el nombre
+    assert is_relevant(viejo, ["Defensores del Chaco"])
+    assert visual_theme("NOTICIA", {"categoria": "fichaje_oficial"}) == "fichaje"
+    assert visual_theme("NOTICIA", {"categoria": "otro", "entidades": ["Paraguay"]}) == "hinchada"
+    assert visual_theme("NOTICIA", {"categoria": "rumor", "entidades": ["Boca"]}) == "estadio"
+    assert visual_theme("LEGIONARIOS", {}) == "legionarios"
+    assert visual_theme("NOTICIA", {"tema_visual": "gol"}) == "gol"
+
+
+def test_noticia_sin_banco_generico_y_solo_fotos_que_nombran_al_club(tmp_path: Path) -> None:
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "commons.wikimedia.org" and p.get("generator") == "search":
+            q = p.get("gsrsearch", "").split(" filetype")[0]
+            title = "File:Tribuna llena 2019.jpg" if "Olimpia" in q else f"File:{q} 1.jpg"
+            pages = {"1": {"index": 1, "title": title, "categories": [{"title": "Category:Stadiums"}],
+                           "imageinfo": [{"thumburl": f"https://upload.wikimedia.org/{abs(hash(q))}.jpg",
+                                          "mime": "image/jpeg", "width": 1600, "height": 1000,
+                                          "extmetadata": {"LicenseShortName": {"value": "CC BY 2.0"},
+                                                          "Artist": {"value": "Autor"}}}]}}
+            return httpx.Response(200, json={"query": {"pages": pages}})
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    v = Visuals(pf, None, generic=["estadio lleno"])
+    # la búsqueda "Olimpia estadio" trae una tribuna que no nombra a Olimpia: no se usa; y no hay banco genérico
+    assert v.backgrounds("NOTICIA", {"entidades": ["Olimpia"]}, 2, {}, "2026-12-13") == []
+    # en historias el banco genérico sigue disponible
+    got = v.backgrounds("HISTORIA_DATO", {"equipo": "Olimpia"}, 1, {}, "2026-12-13")
+    assert [g["subject"] for g in got] == ["estadio lleno"]
+
+
+def test_slides_sin_foto_llevan_ilustracion_y_no_repiten_foto() -> None:
+    from bot.config import load_settings
+    from bot.render.templates import SlideBuilder
+
+    root = Path(__file__).resolve().parents[1]
+    b = SlideBuilder(root / "templates", load_settings({}).section("render"))
+    slides = [{"titulo": f"Título número {i}", "cuerpo": "Texto", "dato_destacado": None} for i in range(3)]
+    data = {"categoria": "fichaje_oficial", "entidades": ["Olimpia"], "tema_visual": "fichaje",
+            "photo": {"uri": "data:image/jpeg;base64,FOTOUNICA", "credit": "Foto: Ana"}}
+    html = b.build("NOTICIA", {"slides": slides}, data, key="k")
+    assert "has-photo" in html[0] and "ill-fichaje" not in html[0]
+    assert "has-ill" in html[1] and "ill-estadio" in html[1] and "FOTOUNICA" not in html[1]
+    assert "ill-pizarra" in html[2]
+    for tema in ("fichaje", "lesion", "gol", "declaracion", "hinchada", "estadio", "pizarra", "legionarios", "otro"):
+        out = b.build("NOTICIA", {"slides": slides[:1]}, {"tema_visual": tema}, key=tema)
+        assert "<svg class=\"ill" in out[0]
+
+
+def test_filtros_bosquejo_y_historieta() -> None:
+    import io
+
+    from PIL import Image
+
+    from bot.media.photos import sketch_effect
+
+    img = Image.open(io.BytesIO(_jpeg())).convert("L").resize((120, 80))
+    for style in ("lapiz", "comic"):
+        out = sketch_effect(img, style)
+        assert out.mode == "RGB" and out.size == img.size
+    assert Visuals(None, None, styles=["lapiz", "nada"]).styles == ["lapiz"]
+    assert Visuals(None, None, styles=[]).styles == list(PhotoFinder.STYLES)

@@ -104,7 +104,10 @@ def wire_clients(ctx: Context) -> None:
         ctx.visuals = Visuals(PhotoFinder(state_root / "cache" / "photos.json", photo_dir),
                               CrestFinder(state_root / "cache" / "crests.json", s.secret("THESPORTSDB_KEY") or "123",
                                           league_ids=[str(lg["tsdb_id"]) for lg in s.leagues if lg.get("tsdb_id")][:3]),
-                              generic=[str(q) for q in s.get("render", "fondos_genericos", []) or []])
+                              generic=[str(q) for q in s.get("render", "fondos_genericos", []) or []],
+                              generic_pillars=[str(x) for x in s.get("render", "fondos_genericos_en",
+                                                                      ["HISTORIA_DATO"]) or []],
+                              styles=[str(x) for x in s.get("render", "estilos_foto", []) or []])
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
     if s.dry_run:
