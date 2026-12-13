@@ -29,7 +29,11 @@ def run_probe(settings: Settings) -> list[str]:
             ev = tsdb._get("eventsday.php", {"d": today.isoformat(), "l": lg["tsdb_id"]}).get("events") or []
             past = tsdb._get("eventspastleague.php", {"id": lg["tsdb_id"]}).get("events") or []
             last = max((e.get("dateEvent") or "" for e in past), default="-")
-            out.append(_line(True, f"{lg['name']}: {len(ev)} hoy · último resultado cargado: {last}"))
+            nxt_ev = tsdb._get("eventsnextleague.php", {"id": lg["tsdb_id"]}).get("events") or []
+            nxt = min((e.get("dateEvent") or "9999" for e in nxt_ev), default="-")
+            with_score = sum(1 for e in past if e.get("intHomeScore") not in (None, ""))
+            out.append(_line(True, f"{lg['name']}: {len(ev)} hoy · último resultado: {last} "
+                                   f"({with_score}/{len(past)} con marcador) · próximo cargado: {nxt}"))
         except Exception as exc:  # noqa: BLE001
             out.append(_line(False, f"{lg['name']}: {exc}"))
 
