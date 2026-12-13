@@ -1,30 +1,30 @@
 # Legionarios paraguayos: jugadores en el exterior para el carrusel "Legionarios del finde" (lunes).
 # El bot busca el último partido del CLUB de cada jugador (gratis con TheSportsDB) y si el jugador
 # figura en los goles/tarjetas de ese partido. Minutos y calificación requieren API-Football (pago).
-# Clubes verificados con la convocatoria de Paraguay del 7-nov-2026 (ABC Color, 365Scores, Lance!)
-# salvo Sosa (gol en la final de la Libertadores, 28-nov-2026) y Sanabria (fichaje de ago-2026).
+# Clubes verificados con la convocatoria de Paraguay del 7-nov-2026 (365Scores, Lance!) y confirmados
+# por el usuario el 13-dic-2026 (correcciones: Cuenca en Genoa, Sanabria en Internacional, que bajó a Serie B).
 # Revisar después del mercado de enero. tsdb_team_id: ID del club en TheSportsDB (verificado dic-2026).
 # apifootball_team_id: solo si usás API-Football (pago), por ahora vacío.
 legionarios:
-  - {name: "Miguel Almirón", short: "Almirón", team: "Atlanta United", tsdb_team_id: 135851, enabled: false}
-  - {name: "Julio Enciso", short: "Enciso", team: "Ipswich Town", tsdb_team_id: 133622, enabled: false}
-  - {name: "Diego Gómez", short: "D. Gómez", team: "Brighton", tsdb_team_id: 133619, enabled: false}
-  - {name: "Omar Alderete", short: "Alderete", team: "Sunderland", tsdb_team_id: 133603, enabled: false}
-  - {name: "Gustavo Gómez", short: "G. Gómez", team: "Palmeiras", tsdb_team_id: 134465, enabled: false}
-  - {name: "Ramón Sosa", short: "Sosa", team: "Palmeiras", tsdb_team_id: 134465, enabled: false}
-  - {name: "Maurício", short: "Maurício", team: "Palmeiras", tsdb_team_id: 134465, enabled: false}
-  - {name: "Orlando Gill", short: "Gill", team: "Lille", tsdb_team_id: 133711, enabled: false}
-  - {name: "Junior Alonso", short: "J. Alonso", team: "Atlanta United", tsdb_team_id: 135851, enabled: false}
-  - {name: "Matías Galarza", short: "Galarza", team: "Inter Miami", tsdb_team_id: 137699, enabled: false}
-  - {name: "Braian Ojeda", short: "Ojeda", team: "Orlando City", tsdb_team_id: 135292, enabled: false}
-  - {name: "Damián Bobadilla", short: "Bobadilla", team: "São Paulo", tsdb_team_id: 134291, enabled: false}
-  - {name: "Mathías Villasanti", short: "Villasanti", team: "Grêmio", tsdb_team_id: 134288, enabled: false}
-  - {name: "Gustavo Caballero", short: "Caballero", team: "Santos", tsdb_team_id: 134286, enabled: false}
-  - {name: "Antonio Sanabria", short: "Sanabria", team: "Internacional", tsdb_team_id: 134281, enabled: false}
-  - {name: "Juan José Cáceres", short: "Cáceres", team: "Dinamo Moscú", tsdb_team_id: 133985, enabled: false}
-  - {name: "Robert Morales", short: "Morales", team: "Pumas UNAM", tsdb_team_id: 134201, enabled: false}
-  - {name: "Facundo Insfrán", short: "Insfrán", team: "Al Wahda", tsdb_team_id: 137836, enabled: false}
-  - {name: "Alexandro Maidana", short: "Maidana", team: "Talleres", tsdb_team_id: 136674, enabled: false}
-  - {name: "Allan Wlk", short: "Wlk", team: "Lanús", tsdb_team_id: 135165, enabled: false}
-  - {name: "Clever Ferreira", short: "C. Ferreira", team: "Atlético Tucumán", tsdb_team_id: 135681, enabled: false}
-  - {name: "Hugo Cuenca", short: "Cuenca", team: "Celta Fortuna", tsdb_team_id: 137826, enabled: false}
+  - {name: "Miguel Almirón", short: "Almirón", team: "Atlanta United", tsdb_team_id: 135851, enabled: true}
+  - {name: "Julio Enciso", short: "Enciso", team: "Ipswich Town", tsdb_team_id: 133622, enabled: true}
+  - {name: "Diego Gómez", short: "D. Gómez", team: "Brighton", tsdb_team_id: 133619, enabled: true}
+  - {name: "Omar Alderete", short: "Alderete", team: "Sunderland", tsdb_team_id: 133603, enabled: true}
+  - {name: "Gustavo Gómez", short: "G. Gómez", team: "Palmeiras", tsdb_team_id: 134465, enabled: true}
+  - {name: "Ramón Sosa", short: "Sosa", team: "Palmeiras", tsdb_team_id: 134465, enabled: true}
+  - {name: "Maurício", short: "Maurício", team: "Palmeiras", tsdb_team_id: 134465, enabled: true}
+  - {name: "Orlando Gill", short: "Gill", team: "Lille", tsdb_team_id: 133711, enabled: true}
+  - {name: "Junior Alonso", short: "J. Alonso", team: "Atlanta United", tsdb_team_id: 135851, enabled: true}
+  - {name: "Matías Galarza", short: "Galarza", team: "Inter Miami", tsdb_team_id: 137699, enabled: true}
+  - {name: "Braian Ojeda", short: "Ojeda", team: "Orlando City", tsdb_team_id: 135292, enabled: true}
+  - {name: "Damián Bobadilla", short: "Bobadilla", team: "São Paulo", tsdb_team_id: 134291, enabled: true}
+  - {name: "Mathías Villasanti", short: "Villasanti", team: "Grêmio", tsdb_team_id: 134288, enabled: true}
+  - {name: "Gustavo Caballero", short: "Caballero", team: "Santos", tsdb_team_id: 134286, enabled: true}
+  - {name: "Antonio Sanabria", short: "Sanabria", team: "Internacional", tsdb_team_id: 134281, enabled: true}
+  - {name: "Juan José Cáceres", short: "Cáceres", team: "Dinamo Moscú", tsdb_team_id: 133985, enabled: true}
+  - {name: "Robert Morales", short: "Morales", team: "Pumas UNAM", tsdb_team_id: 134201, enabled: true}
+  - {name: "Facundo Insfrán", short: "Insfrán", team: "Al Wahda", tsdb_team_id: 137836, enabled: true}
+  - {name: "Alexandro Maidana", short: "Maidana", team: "Talleres", tsdb_team_id: 136674, enabled: true}
+  - {name: "Allan Wlk", short: "Wlk", team: "Lanús", tsdb_team_id: 135165, enabled: true}
+  - {name: "Clever Ferreira", short: "C. Ferreira", team: "Atlético Tucumán", tsdb_team_id: 135681, enabled: true}
+  - {name: "Hugo Cuenca", short: "Cuenca", team: "Genoa", tsdb_team_id: 133675, enabled: true}
