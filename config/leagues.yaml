@@ -26,4 +26,8 @@ leagues:
   - {id: 253, name: "MLS", priority: normal, tsdb_id: 4346, espn_slug: usa.1}
   - {id: 262, name: "Liga MX", priority: normal, tsdb_id: 4350, espn_slug: mex.1}
 # Equipos que convierten en high cualquier partido en el que jueguen (por nombre, sin importar el proveedor)
-high_priority_teams: ["Olimpia", "Cerro Porteño", "Libertad", "Paraguay"]
+high_priority_teams: ["Olimpia", "Cerro Porteño", "Libertad", "Paraguay",
+                      # grandes del mundo: previa y resultado individuales (13-dic-2026, pedido del usuario)
+                      "Real Madrid", "Barcelona", "Atlético Madrid", "Manchester City", "Manchester United",
+                      "Liverpool", "Arsenal", "Chelsea", "Bayern Munich", "Paris Saint-Germain", "Paris SG", "Juventus",
+                      "Inter", "Milan", "Boca Juniors", "River Plate", "Flamengo", "Palmeiras", "Inter Miami"]

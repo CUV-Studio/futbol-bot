@@ -21,8 +21,10 @@ def _priority(ctx: Context, data: dict[str, Any]) -> Literal["high", "normal"] |
     league = ctx.settings.league(int(data["league"]["id"]))
     if league is None:
         return None
-    names = {str(data["home"].get("name", "")).lower(), str(data["away"].get("name", "")).lower()}
-    if any(t in n for t in ctx.settings.high_priority_teams for n in names):
+    from ..media.photos import fold
+
+    names = {fold(str(data["home"].get("name", ""))), fold(str(data["away"].get("name", "")))}
+    if any(fold(t) in n for t in ctx.settings.high_priority_teams for n in names):
         return "high"
     return "high" if league.get("priority") == "high" else "normal"
 
@@ -44,6 +46,8 @@ def load_daily_fixtures(ctx: Context, refresh: bool = False) -> int:
             existing.kickoff_utc = str(data["kickoff_utc"])
             existing.status = str(data["status"])
             existing.data = data
+            if prio == "high":
+                existing.priority = "high"   # p. ej. se sumó un equipo grande a la lista
             continue
         ctx.state.fixtures[fid] = FixtureState(
             league_id=int(data["league"]["id"]),
@@ -68,11 +72,14 @@ def _maybe_agenda(ctx: Context) -> None:
     today = ctx.today_py
     todays = [
         (fid, f) for fid, f in ctx.state.fixtures.items()
-        if f.date_py == today and f.priority == "high" and f.previa == "PENDING" and f.status == "NS"
+        if f.date_py == today and f.previa == "PENDING" and f.status == "NS"
+        and (f.priority == "high" or cfg.get("agenda_includes_normal", True))
     ]
     if len(todays) <= int(cfg.get("agenda_threshold", 3)):
         return
-    todays.sort(key=lambda x: x[1].kickoff_utc)
+    # primero los de prioridad alta, después por horario; la cartelera muestra hasta 12
+    todays.sort(key=lambda x: (x[1].priority != "high", x[1].kickoff_utc))
+    todays = sorted(todays[:12], key=lambda x: x[1].kickoff_utc)
     first_kick = parse_iso(todays[0][1].kickoff_utc)
     assert first_kick is not None
     expires = first_kick - timedelta(minutes=int(cfg.get("expires_minutes_before", 15)))

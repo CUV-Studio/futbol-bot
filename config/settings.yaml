@@ -63,7 +63,7 @@ news:
   feed_timeout_seconds: 10
   feed_degraded_after: 5
   degraded_retry_minutes: 60
-  max_items_to_classify: 12       # por run, para acotar gasto
+  max_items_to_classify: 5        # por run: el cupo gratis de Gemini es chico (el resto queda para la próxima vuelta)
 
 historia:
   topic_block_days: 60

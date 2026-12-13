@@ -61,10 +61,11 @@ def news_candidates(ctx: Context) -> int:
         log.info("presupuesto de IA agotado: se omite la clasificación de noticias")
         return 0
     fresh.sort(key=lambda i: (-(i.weight), -(i.published.timestamp() if i.published else now.timestamp())))
-    fresh = fresh[: int(cfg.get("max_items_to_classify", 12))]
+    limit = int(cfg.get("max_items_to_classify", 5))
+    retry_later: list[NewsItem] = list(fresh[limit:])   # no entran en esta vuelta: quedan para la próxima
+    fresh = fresh[:limit]
     n = 0
     fails = 0
-    retry_later: list[NewsItem] = []
     pending = ctx.state.news_pending
     for i, it in enumerate(fresh):
         if fails >= 2:
