@@ -13,3 +13,14 @@ feeds:
   - {name: mundo_deportivo, label: "Mundo Deportivo", url: "https://www.mundodeportivo.com/rss/futbol", lang: es, weight: 0.9, enabled: true, trusted: false}
   - {name: sport, label: "Sport", url: "https://www.sport.es/es/rss/futbol/rss.xml", lang: es, weight: 0.9, enabled: false, trusted: false}
   - {name: bbc, label: "BBC Sport", url: "https://feeds.bbci.co.uk/sport/football/rss.xml", lang: en, weight: 0.9, enabled: true, trusted: true}
+  # Paraguay: candidatos (13-dic-2026). Se prueban con el workflow probe; se activan los que respondan con <item>.
+  - {name: abc_futbol, label: "ABC Color", url: "https://www.abc.com.py/arc/outboundfeeds/rss/deportes/futbol/", lang: es, weight: 1.2, enabled: false, trusted: false}
+  - {name: ultimahora_dep, label: "Última Hora", url: "https://www.ultimahora.com/arc/outboundfeeds/rss/category/deportes/", lang: es, weight: 1.2, enabled: false, trusted: false}
+  - {name: ultimahora_all, label: "Última Hora", url: "https://www.ultimahora.com/arc/outboundfeeds/rss/", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: lanacion_dep, label: "La Nación", url: "https://www.lanacion.com.py/arc/outboundfeeds/rss/category/deportes/", lang: es, weight: 1.2, enabled: false, trusted: false}
+  - {name: lanacion_all, label: "La Nación", url: "https://www.lanacion.com.py/arc/outboundfeeds/rss/", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: hoy_dep, label: "Hoy", url: "https://www.hoy.com.py/arc/outboundfeeds/rss/category/deportes/", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: hoy_all, label: "Hoy", url: "https://www.hoy.com.py/arc/outboundfeeds/rss/", lang: es, weight: 0.9, enabled: false, trusted: false}
+  - {name: versus, label: "Versus", url: "https://www.versus.com.py/feed", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: tigo_sports, label: "Tigo Sports", url: "https://www.tigosports.com.py/feed/", lang: es, weight: 1.0, enabled: false, trusted: false}
+  - {name: apf, label: "APF", url: "https://www.apf.org.py/feed", lang: es, weight: 1.1, enabled: false, trusted: true}
