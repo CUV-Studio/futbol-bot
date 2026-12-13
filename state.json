@@ -6,7 +6,8 @@
   "published_count": 8,
   "published_high_post": 1,
   "last_published_at": "2026-12-13T22:21:15Z",
-  "anthropic_cost_usd": 1.00323,
+  "anthropic_cost_usd": 0.0,
+  "ia_costo_lista_usd": 1.00323,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -3633,6 +3634,42 @@
     "meta": {
      "fixture_id": 2514052
     }
+   }
+  },
+  {
+   "dedupe_key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 95,
+   "expires_at": "2026-12-14T23:40:41Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 95,
+    "expires_at": "2026-12-14T23:40:41.578013Z",
+    "title": "Real Madrid ganó 5 a 0",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "pedido": true,
+     "origen": "voz",
+     "tema": "Real Madrid ganó 5 a 0",
+     "facts": [
+      "El Real Madrid ganó 5 a 0"
+     ],
+     "formato": "pedido",
+     "formato_pedido": "post",
+     "fuente": "",
+     "link": "",
+     "equipo": "Real Madrid",
+     "carpeta_fotos": "",
+     "etiqueta": "Especial",
+     "topic_key": "pedido-real-madrid-gano-5-a-0"
+    },
+    "n_slides": 1,
+    "meta": {}
    }
   }
  ],
