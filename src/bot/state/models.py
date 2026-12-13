@@ -53,6 +53,8 @@ class FixtureState(_M):
     league_id: int
     league_name: str = ""
     priority: Literal["high", "normal"] = "normal"
+    paraguayo: bool = False       # juega un club de un legionario o un equipo paraguayo: primero en el cupo
+    last_poll_at: str | None = None
     kickoff_utc: str
     status: str = "NS"
     home: str = ""

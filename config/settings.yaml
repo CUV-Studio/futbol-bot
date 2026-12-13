@@ -49,6 +49,7 @@ previa:
 postmatch:
   poll_from_minutes: 100
   poll_until_minutes: 180
+  poll_every_minutes: {paraguayo: 10, high: 15, normal: 30}   # el bot corre cada 10 min: no sondear en todos
   stabilize_minutes: 5
   expire_hours_after_ft: 6
   ids_per_call: 20                # [SUPUESTO] máximo de ids por llamada en API-Football
@@ -199,9 +200,15 @@ meta:
   usage_skip_threshold: 80
   max_collaborators: 3
 
+# API-Football plan Free (probado 13-dic-2026): 100 consultas/día. Da los partidos por FECHA y por ID con
+# eventos, asistencias, tarjetas, estadísticas, alineaciones, escudos y fotos. NO da consultas por liga+temporada
+# actual (tablas, "últimos de la liga"): eso sale de TheSportsDB. Ver docs/API-FOOTBALL.md.
+# Reparto del cupo: 1-2 consultas para los partidos del día; el resto para resultados, en bloques de hasta 20.
 apifootball:
   base_url: https://v3.football.api-sports.io
-  min_remaining_for_all: 15       # por debajo, solo POST_PARTIDO high
+  reserve: 3                      # partidos con paraguayos: se sondean hasta que queden 3
+  min_remaining_high: 15          # clubes grandes y ligas high: hasta que queden 15
+  min_remaining_for_all: 40       # el resto: solo mientras queden 40 o más
 
 state:
   push_retries: [2, 5, 10]
