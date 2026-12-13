@@ -221,7 +221,8 @@ class CrestFinder:
                 self._teams += [{**t, "strSport": t.get("strSport") or "Soccer"} for t in got]
             except (httpx.HTTPError, ValueError) as exc:
                 log.info("equipos de la liga %s: %s", lid, type(exc).__name__)
-        log.info("escudos: %s equipos de las ligas configuradas", len(self._teams))
+        log.info("escudos: %s equipos de las ligas configuradas (%s)", len(self._teams),
+                 ", ".join(f"{t.get('strTeam')}/{t.get('strCountry')}" for t in self._teams[:30]))
         return self._teams
 
     def find(self, name: str) -> str | None:
