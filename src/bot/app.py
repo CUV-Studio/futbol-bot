@@ -272,6 +272,9 @@ def force_task(ctx: Context, spec: str) -> list[QueueItem]:
     elif kind in ("historia", "dato"):
         historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"),
                                     formato="dato" if kind == "dato" else "historia")
+    elif kind == "reset-breakers":
+        ctx.state.circuit_breakers.clear()
+        log.info("breakers reiniciados a mano")
     elif kind == "agenda":
         previa._maybe_agenda(ctx)
     return [q for q in ctx.state.queue if q.dedupe_key not in before]

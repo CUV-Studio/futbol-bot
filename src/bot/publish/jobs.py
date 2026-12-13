@@ -107,11 +107,13 @@ class JobRunner:
                                    alert_key="state_push", now=self.ctx.now)
             raise PublishBlocked(str(exc)) from exc
 
-    def _fail(self, job: Job, reason: str, alert: bool = True) -> None:
+    def _fail(self, job: Job, reason: str, alert: bool = True, by_user: bool = False) -> None:
         job.last_error = reason[:500]
         self._set(job, JobState.FAILED)
         self.ctx.discard(job.dedupe_key, reason)
         self._release_sources(job, failed=True)
+        if by_user:
+            return   # rechazo o vencimiento de la aprobación: no es un error del bot (sin aviso ni breaker)
         if alert:
             self.ctx.notifier.send("WARN", f"Descartado {job.dedupe_key}: {reason[:300]}",
                                    state=self.ctx.state, alert_key=f"fail:{job.dedupe_key}", now=self.ctx.now)
@@ -232,10 +234,11 @@ class JobRunner:
                     return
                 if job.approval == "PENDING":
                     if approvals.expire_if_late(ctx, job):
-                        self._fail(job, "sin aprobación a tiempo")
+                        self._fail(job, "sin aprobación a tiempo", by_user=True)
                     return
                 if job.approval in ("REJECTED", "EXPIRED"):
-                    self._fail(job, "rechazado por el usuario" if job.approval == "REJECTED" else "sin aprobación a tiempo")
+                    self._fail(job, "rechazado por el usuario" if job.approval == "REJECTED" else "sin aprobación a tiempo",
+                               by_user=True)
                     return
             if not all(Path(p).exists() for p in job.local_files):
                 log.info("archivos de %s no están en disco (run nuevo): se re-renderiza", job.dedupe_key)
