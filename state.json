@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T17:21:54Z",
+ "updated_at": "2026-12-13T17:22:51Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T16:42:00Z",
-  "anthropic_cost_usd": 0.41788,
+  "anthropic_cost_usd": 0.44447,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -31,7 +31,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 9
+  "approvals_sent": 10
  },
  "tasks": {
   "maintenance": {
@@ -1780,6 +1780,120 @@
    "approval_sent_at": "2026-12-13T17:10:45Z",
    "approval_decided_at": "2026-12-13T17:20:34Z",
    "visual_source": "club",
+   "reject_reason": "texto",
+   "reject_note": "",
+   "errors": 0
+  },
+  "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131422": {
+   "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131422",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T17:22:37Z",
+   "updated_at": "2026-12-13T17:22:43Z",
+   "title": "Jugadores de Cerro Porteño que no funcionaron",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-14T17:22:22Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Jugadores de Cerro Porteño que no funcionaron",
+      "cuerpo": "Lo que tenés que saber",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El detalle",
+      "cuerpo": "Edu Nascimento (Brasil) llegó en febrero de 2024 desde Coritiba. Jugó 11 partidos, hizo 1 gol y rescindió en junio de 2024.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Para tener en cuenta",
+      "cuerpo": "Abel Luciatti (Argentina) llegó en 2025. Jugó 2 partidos en el primer semestre y se lesionó. En octubre de 2026 quedó separado del plantel.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Lo que hay que saber",
+      "cuerpo": "Santiago Mosquera (Colombia) llegó en enero de 2026. Hasta junio sumó 7 partidos y 275 minutos, sin goles. Una lesión lo frenó casi siete meses.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Edu Nascimento (Brasil) llegó en febrero de 2024 desde Coritiba. Jugó 11 partidos, hizo 1 gol y rescindió en junio de 2024.\n• Abel Luciatti (Argentina) llegó en 2025. Jugó 2 partidos en el primer semestre y se lesionó. En octubre de 2026 quedó separado del plantel.\n• Santiago Mosquera (Colombia) llegó en enero de 2026. Hasta junio sumó 7 partidos y 275 minutos, sin goles. Una lesión lo frenó casi siete meses.\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "workflow",
+    "tema": "Jugadores de Cerro Porteño que no funcionaron",
+    "facts": [
+     "Edu Nascimento (Brasil) llegó en febrero de 2024 desde Coritiba. Jugó 11 partidos, hizo 1 gol y rescindió en junio de 2024.",
+     "Abel Luciatti (Argentina) llegó en 2025. Jugó 2 partidos en el primer semestre y se lesionó. En octubre de 2026 quedó separado del plantel.",
+     "Santiago Mosquera (Colombia) llegó en enero de 2026. Hasta junio sumó 7 partidos y 275 minutos, sin goles. Una lesión lo frenó casi siete meses."
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "ABC Color, Última Hora (D10), La Nación, Noticias RCN",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-jugadores-de-cerro-porteno-que-no-funcio"
+   },
+   "caption_ig": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Edu Nascimento (Brasil) llegó en febrero de 2024 desde Coritiba. Jugó 11 partidos, hizo 1 gol y rescindió en junio de 2024.\n• Abel Luciatti (Argentina) llegó en 2025. Jugó 2 partidos en el primer semestre y se lesionó. En octubre de 2026 quedó separado del plantel.\n• Santiago Mosquera (Colombia) llegó en enero de 2026. Hasta junio sumó 7 partidos y 275 minutos, sin goles. Una lesión lo frenó casi siete meses.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, Última Hora (D10), La Nación, Noticias RCN\n\n💬 ¿Vos qué decís? Te leemos.\n\n#cerroporteno #futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref 3267\n\n📷 Fotos: Frank Ballesteros (Public domain, Wikimedia Commons), Alexandre M. B. Berwanger (CC0, Wikimedia Commons), Jessica Almiron (CC BY-SA 4.0, Wikimedia Commons), Ovetense39 (CC BY-SA 4.0, Wikimedia Commons) · editadas",
+   "caption_fb": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Edu Nascimento (Brasil) llegó en febrero de 2024 desde Coritiba. Jugó 11 partidos, hizo 1 gol y rescindió en junio de 2024.\n• Abel Luciatti (Argentina) llegó en 2025. Jugó 2 partidos en el primer semestre y se lesionó. En octubre de 2026 quedó separado del plantel.\n• Santiago Mosquera (Colombia) llegó en enero de 2026. Hasta junio sumó 7 partidos y 275 minutos, sin goles. Una lesión lo frenó casi siete meses.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, Última Hora (D10), La Nación, Noticias RCN\n\n💬 ¿Vos qué decís? Te leemos.\n\n#cerroporteno #futbol #futbolparaguayo\n\n📷 Fotos: Frank Ballesteros (Public domain, Wikimedia Commons), Alexandre M. B. Berwanger (CC0, Wikimedia Commons), Jessica Almiron (CC BY-SA 4.0, Wikimedia Commons), Ovetense39 (CC BY-SA 4.0, Wikimedia Commons) · editadas",
+   "ref": "3267",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-porteno-que-no-funcio_202612131422/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-porteno-que-no-funcio_202612131422/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-porteno-que-no-funcio_202612131422/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-porteno-que-no-funcio_202612131422/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-jugadores-de-cerro-porteno-que-no-funcio-202612131422/1-1797182563.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-jugadores-de-cerro-porteno-que-no-funcio-202612131422/2-1797182565.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-jugadores-de-cerro-porteno-que-no-funcio-202612131422/3-1797182566.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-jugadores-de-cerro-porteno-que-no-funcio-202612131422/4-1797182568.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "32675bb23c72",
+   "approval_msg_id": 470,
+   "approval_sent_at": "2026-12-13T17:22:51Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
@@ -1941,24 +2055,36 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Jugadores de Cerro Porteño que no funcionaron",
+    "r": "no",
+    "at": "2026-12-13T17:20:34Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "pedido-jugadores-de-cerro-porteno-que-no-funcio",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28503-OgiI3GOFori6v8o9E+tffnE0g04\"",
-   "modified": "Sun, 13 Dec 2026 17:13:31 GMT",
+   "etag": "W/\"28503-Ug7dZtiNvSoxJIAY0RO7syTEKEM\"",
+   "modified": "Sun, 13 Dec 2026 17:21:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2359-/B/lkIcvhdUzQ2alMeHJHDeZgts\"",
+   "etag": "W/\"23a7-Ypt6itsJhCF80SgTaRYMDRcWSas\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "marca": {
@@ -1966,15 +2092,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b041-gPofKMlUTIM2Z7HlIPRahW6yffs\"",
+   "etag": "W/\"b041-2Pg8FxO1btPls7njNRCkBg4uhwo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "espn": {
@@ -1990,7 +2116,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "as_int": {
@@ -1998,7 +2124,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2006,7 +2132,7 @@
    "modified": "Sun, 13 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "bbc": {
@@ -2014,23 +2140,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"14562-FqXLQUNxj0CMLQW0SCdvfkHqpJQ\"",
-   "modified": "Sun, 13 Dec 2026 17:18:18 GMT",
+   "etag": "W/\"14562-8oKrGi8lt9E10bDLYHc+DnKBq+Y\"",
+   "modified": "Sun, 13 Dec 2026 17:22:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a3c4-PZPzOM12HRA7wmfHrO9e92Tqvig\"",
-   "modified": "Sun, 13 Dec 2026 17:16:59 GMT",
+   "etag": "W/\"8a3c4-Fg7QvRNP93WtxSffSjzFNT3sB1o\"",
+   "modified": "Sun, 13 Dec 2026 17:22:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   },
   "apf_news": {
@@ -2038,7 +2164,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:20:37Z",
+   "last_try_at": "2026-12-13T17:22:22Z",
    "alerted": false
   }
  },
@@ -2217,8 +2343,8 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 8,
-    "redaccion": 3,
+    "clasificacion": 9,
+    "redaccion": 5,
     "audio": 3
    }
   },
@@ -2795,6 +2921,11 @@
    "title": "El posteo de Di Carlo tras su primer título en River y la \"nueva etapa\" que comienza",
    "at": "2026-12-13T17:20:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Lucas Silva: la foto con su ídolo Enzo Pérez y el final de un semestre especial",
+   "at": "2026-12-13T17:22:22Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -2852,6 +2983,14 @@
      "motivo": "",
      "at": "2026-12-13T16:40:37Z"
     }
+   ],
+   "pedido": [
+    {
+     "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410",
+     "r": "no",
+     "motivo": "texto",
+     "at": "2026-12-13T17:20:34Z"
+    }
    ]
   },
   "pausado": "",
@@ -2862,7 +3001,7 @@
  "collab_pending": 0,
  "pedidos_voz": {},
  "fotos_pendientes": {},
- "tg_update_offset": 960378460,
+ "tg_update_offset": 960378461,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -2882,7 +3021,10 @@
   "Equipos participantes Copa Libertadores de América - países Conmebol.png": "2026-12-13",
   "Jugadores saludan vs brasil en river 1979.jpg": "2026-12-13",
   "Estadio Defensores del Chaco 18-11-2022 (2).jpg": "2026-12-13",
-  "Estadio Defensores del Chaco 18-11-2022 (3).jpg": "2026-12-13"
+  "Estadio Defensores del Chaco 18-11-2022 (3).jpg": "2026-12-13",
+  "FFCxCCP16052024.jpg": "2026-12-13",
+  "Luis pettengill.png": "2026-12-13",
+  "Vista exterior del Estadio General Pablo Rojas del Club Cerro Porteño en el 2020.jpg": "2026-12-13"
  },
  "visual_feedback": {
   "partido": {
