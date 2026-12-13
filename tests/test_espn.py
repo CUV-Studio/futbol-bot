@@ -83,3 +83,14 @@ def test_respaldo_cuando_espn_no_responde() -> None:
     got = fb.fixtures_by_date(date(2026, 12, 13), "America/Asuncion")
     assert got[0]["fixture"]["id"] == 555 + FallbackProvider.OFFSET
     assert fb.fixture(555 + FallbackProvider.OFFSET) == {"fixture": {"id": 555 + FallbackProvider.OFFSET}}
+
+
+def test_auto_elige_api_football_si_hay_clave() -> None:
+    from bot.config import load_settings
+    from bot.sources.provider import make_provider
+    from bot.sources.thesportsdb import TheSportsDB
+
+    sin = make_provider(load_settings({"SPORTS_PROVIDER": "auto"}))
+    assert isinstance(sin, TheSportsDB)
+    con = make_provider(load_settings({"SPORTS_PROVIDER": "auto", "API_FOOTBALL_KEY": "k"}))
+    assert isinstance(con, FallbackProvider) and type(con.primary).__name__ == "ApiFootball"

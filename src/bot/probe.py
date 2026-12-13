@@ -70,6 +70,14 @@ def run_probe(settings: Settings) -> list[str]:
             out.append(_line(True, f"cuenta: {status}"[:200]))
             out.append(_line(bool(fx), f"hoy: {len(fx)} partidos en total, {len(mine)} de tus ligas "
                                        f"(si da 0 con el plan Free, probablemente no incluye la temporada actual)"))
+            for season in (2026, 2027):
+                try:
+                    last = api.get("fixtures", {"league": 250, "season": season, "last": 3})
+                    nxt = api.get("fixtures", {"league": 250, "season": season, "next": 3})
+                    out.append(_line(bool(last or nxt), f"Paraguay temporada {season}: últimos {len(last or [])} · "
+                                                        f"próximos {len(nxt or [])}"))
+                except Exception as exc:  # noqa: BLE001
+                    out.append(_line(False, f"Paraguay temporada {season}: {exc}"[:200]))
         except Exception as exc:  # noqa: BLE001
             out.append(_line(False, f"API-Football: {exc}"))
 

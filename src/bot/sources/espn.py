@@ -8,6 +8,11 @@ Adapta las respuestas al mismo formato que API-Football para que los pilares no 
 
 from __future__ import annotations
 
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from .provider import SportsProvider
+
 import logging
 from datetime import UTC, date, datetime
 from typing import Any
@@ -253,18 +258,18 @@ class ESPN:
 
 
 class FallbackProvider:
-    """ESPN primero; si ESPN no responde, TheSportsDB. Los IDs de TheSportsDB se desplazan para no chocar."""
+    """Fuente principal primero (API-Football o ESPN); si no responde, TheSportsDB. Los IDs de TheSportsDB se desplazan para no chocar."""
 
     OFFSET = 10_000_000_000
 
-    def __init__(self, primary: ESPN, backup: Any) -> None:
+    def __init__(self, primary: SportsProvider, backup: Any) -> None:
         self.primary = primary
         self.backup = backup
         self.remaining: int | None = None
 
     @property
     def calls(self) -> int:
-        return int(self.primary.calls) + int(getattr(self.backup, "calls", 0))
+        return int(getattr(self.primary, "calls", 0)) + int(getattr(self.backup, "calls", 0))
 
     def _shift(self, raw: dict[str, Any] | None) -> dict[str, Any] | None:
         if raw is not None:

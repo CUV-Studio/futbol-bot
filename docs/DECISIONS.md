@@ -33,3 +33,5 @@
       una licencia.
     - Si no hay foto ni escudo, se usa el fondo propio. Para apagarlo: variable `PHOTOS=false`.
     - Nunca se usan fotos de agencias o diarios (Getty, AFP, ABC, etc.).
+
+13. **Fuente de datos (13-dic-2026).** `SPORTS_PROVIDER=auto`: API-Football (cuenta Free) si existe `API_FOOTBALL_KEY`, con TheSportsDB de respaldo. ESPN quedó implementado pero responde 403 a los servidores de GitHub; no se intenta esquivar ese bloqueo.

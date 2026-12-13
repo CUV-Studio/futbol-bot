@@ -63,7 +63,7 @@ class Settings:
     collaborators: list[str] = field(default_factory=list)
     collab_pillars: set[str] = field(default_factory=set)
     env: dict[str, str] = field(default_factory=dict)
-    sports_provider: str = "auto"          # auto (ESPN gratis + TheSportsDB de respaldo) | espn | thesportsdb | apifootball | none
+    sports_provider: str = "auto"          # auto (API-Football Free si hay clave + TheSportsDB de respaldo) | espn | thesportsdb | apifootball | none
     llm_provider: str = "template"         # gemini (gratis) | claude | template (sin IA)
     media_host: str = "github"             # github (gratis, rama bot-media) | cloudinary
 

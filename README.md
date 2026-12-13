@@ -65,7 +65,7 @@ Settings → Actions → General → *Workflow permissions* → **Read and write
 | `GEMINI_API_KEY` | Recomendado (gratis) | aistudio.google.com → *Get API key*. Sin esto, se usan textos de plantilla y no hay noticias |
 | `HEARTBEAT_URL` | Opcional (gratis) | healthchecks.io → nuevo check de 45 min → URL de ping |
 | `THESPORTSDB_KEY` | Opcional | Solo si pagás TheSportsDB Premium (por defecto usa la clave pública `123`) |
-| `API_FOOTBALL_KEY` | Opcional (pago) | dashboard.api-football.com, si usás `SPORTS_PROVIDER=apifootball` |
+| `API_FOOTBALL_KEY` | Recomendado (cuenta Free gratis, sin tarjeta) | dashboard.api-football.com. Con `SPORTS_PROVIDER=auto` pasa a ser la fuente principal |
 | `ANTHROPIC_API_KEY` | Opcional (pago) | platform.claude.com, si usás `LLM_PROVIDER=claude` |
 | `CLOUDINARY_URL` | Opcional | Cloudinary, si usás `MEDIA_HOST=cloudinary` (`cloudinary://KEY:SECRET@CLOUD`) |
 
@@ -113,7 +113,7 @@ mantenimiento diario solo avisa cuando hay un problema. Para renovar, repetí lo
 | `PUBLISH_TARGETS` | `ig,fb` | `ig`, `fb` o `ig,fb` |
 | `IG_COLLABORATOR_USERNAME` | `lacuadrapy` | Cuenta invitada como colaboradora (sin @; hasta 3 separadas por coma) |
 | `COLLAB_PILLARS` | `POST_PARTIDO,HISTORIA_DATO` | En qué posts invitar (o `ALL`) |
-| `SPORTS_PROVIDER` | `thesportsdb` | `thesportsdb` (gratis) · `apifootball` (Free 100/día o Pro) · `none` |
+| `SPORTS_PROVIDER` | `auto` | `auto` (API-Football si hay clave + TheSportsDB de respaldo) · `thesportsdb` · `apifootball` · `espn` (bloqueado desde GitHub) · `none` |
 | `LLM_PROVIDER` | *(vacío = automático)* | `gemini` (gratis) · `claude` (pago) · `template` (sin IA). Automático: Gemini si hay clave, si no Claude, si no plantillas |
 | `MEDIA_HOST` | `github` | `github` (gratis, rama `bot-media`) · `cloudinary` |
 | `GEMINI_MODEL` | *(vacío)* | Por defecto `gemini-3.8-flash` |

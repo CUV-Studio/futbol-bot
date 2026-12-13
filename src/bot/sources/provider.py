@@ -29,14 +29,21 @@ def make_provider(settings: Settings, on_remaining: Callable[[int], None] | None
         from .apifootball import ApiFootball
         return ApiFootball(settings.secret("API_FOOTBALL_KEY"), str(settings.get("apifootball", "base_url")),
                            on_remaining=on_remaining)
-    if name in ("espn", "auto"):
-        from .espn import ESPN, FallbackProvider
-        espn = ESPN(settings.leagues)
-        if name == "espn":
-            return espn
+    if name == "espn":
+        # ESPN responde 403 desde los servidores de GitHub (probe 13-dic-2026): solo si se pide explícitamente.
+        from .espn import ESPN
+        return cast(SportsProvider, ESPN(settings.leagues))
+    if name == "auto":
+        # Gratis: API-Football (cuenta Free, 100/día) si hay clave, con TheSportsDB de respaldo; si no, solo TheSportsDB.
         from .thesportsdb import TheSportsDB
-        return cast(SportsProvider, FallbackProvider(
-            espn, TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")))
+        tsdb = TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")
+        if not settings.secret("API_FOOTBALL_KEY"):
+            return tsdb
+        from .apifootball import ApiFootball
+        from .espn import FallbackProvider
+        api = ApiFootball(settings.secret("API_FOOTBALL_KEY"), str(settings.get("apifootball", "base_url")),
+                          on_remaining=on_remaining)
+        return cast(SportsProvider, FallbackProvider(api, tsdb))
     if name == "thesportsdb":
         from .thesportsdb import TheSportsDB
         return TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")
