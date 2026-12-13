@@ -3,9 +3,9 @@
  "updated_at": "2026-12-13T13:33:31Z",
  "daily": {
   "date_py": "2026-12-13",
-  "published_count": 0,
+  "published_count": 1,
   "published_high_post": 0,
-  "last_published_at": null,
+  "last_published_at": "2026-12-13T13:36:10Z",
   "anthropic_cost_usd": 0.2537,
   "apifootball_remaining": null,
   "discarded": [
@@ -818,9 +818,9 @@
   "HIST:paraguay-mundial-2010:2026-12-13": {
    "dedupe_key": "HIST:paraguay-mundial-2010:2026-12-13",
    "pillar": "HISTORIA_DATO",
-   "state": "READY",
+   "state": "PUBLISHED_IG",
    "created_at": "2026-12-13T13:20:52Z",
-   "updated_at": "2026-12-13T13:36:02Z",
+   "updated_at": "2026-12-13T13:36:10Z",
    "title": "Paraguay en cuartos de Sudáfrica 2010",
    "priority_score": 40,
    "high": false,
@@ -917,7 +917,7 @@
     "18136430824651712"
    ],
    "ig_container": "18136430848651712",
-   "ig_media_id": null,
+   "ig_media_id": "18042862778651096",
    "ig_permalink": null,
    "ig_container_attempts": 1,
    "ig_attempts_date_py": "2026-12-13",
@@ -925,10 +925,10 @@
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
-   "ig_status": "PENDING",
+   "ig_status": "DONE",
    "last_error": null,
    "render_attempts": 0,
-   "counted": false,
+   "counted": true,
    "approval": "APPROVED",
    "approval_token": "34ff3ab469ea",
    "approval_msg_id": 352,
@@ -1299,5 +1299,5 @@
   "Barra de Resistencia SC, hinchada local, Barrio Ricardo Brugada (La Chacarita), Asunción, Paraguay.jpg": "2026-12-13",
   "Estadio Defensores del Chaco (5579874031).jpg": "2026-12-13"
  },
- "first_live_date_py": null
+ "first_live_date_py": "2026-12-13"
 }
