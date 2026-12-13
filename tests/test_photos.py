@@ -167,3 +167,13 @@ def test_fondos_distintos_por_slide_y_rotacion(tmp_path: Path) -> None:
     # al día siguiente no repite los mismos archivos: no quedan libres (solo había 1 válido por búsqueda)
     again = v.backgrounds("HISTORIA_DATO", {"fondos": ["Maracaná 1950"]}, 3, used, "2026-12-14")
     assert again == []
+
+
+def test_creditos_en_el_caption() -> None:
+    from bot.publish.jobs import photo_credits
+
+    data = {"photo": {"credit": "Foto: Ana / CC BY-SA 4.0 · Wikimedia Commons · editada"},
+            "backgrounds": [{"credit": "Foto: Luis / CC BY 2.0 · Wikimedia Commons · editada"},
+                            {"credit": "Foto: Ana / CC BY-SA 4.0 · Wikimedia Commons · editada"}]}
+    assert photo_credits(data) == "Fotos: Ana (CC BY-SA 4.0), Luis (CC BY 2.0) · Wikimedia Commons · editadas"
+    assert photo_credits({}) == ""

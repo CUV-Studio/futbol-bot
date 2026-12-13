@@ -82,6 +82,23 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     )
 
 
+def photo_credits(data: dict[str, Any]) -> str:
+    """'Fotos: autor (licencia), … · Wikimedia Commons · editadas', sin repetir (atribución CC BY / BY-SA)."""
+    items = []
+    for ph in [data.get("photo") or {}, *(data.get("backgrounds") or [])]:
+        credit = str(ph.get("credit") or "")
+        if not credit.startswith("Foto: "):
+            continue
+        body = credit.removeprefix("Foto: ").replace(" · editada", "").replace(" · Wikimedia Commons", "")
+        author, _, lic = body.partition(" / ")
+        item = f"{author} ({lic})" if lic else author
+        if item not in items:
+            items.append(item)
+    if not items:
+        return ""
+    return ("Foto: " if len(items) == 1 else "Fotos: ") + ", ".join(items) + " · Wikimedia Commons · editadas"
+
+
 class JobRunner:
     def __init__(self, ctx: Context) -> None:
         self.ctx = ctx
@@ -309,6 +326,13 @@ class JobRunner:
             self._fail(job, f"render inválido: {exc}")
             return
         job.local_files = [str(p) for p in files]
+        credits = photo_credits(data)
+        if credits:
+            line = "\n\n📷 " + credits
+            if line.strip() not in job.caption_ig:
+                job.caption_ig = (job.caption_ig + line)[:2200]
+            if job.caption_fb and line.strip() not in job.caption_fb:
+                job.caption_fb = job.caption_fb + line
         self._set(job, JobState.RENDERED)
 
     def _dry_run_finish(self, job: Job) -> None:
