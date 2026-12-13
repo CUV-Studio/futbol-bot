@@ -944,9 +944,9 @@
   "HIST:paraguay-copa-america-1979:2026-12-13": {
    "dedupe_key": "HIST:paraguay-copa-america-1979:2026-12-13",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-13T14:22:16Z",
-   "updated_at": "2026-12-13T14:22:21Z",
+   "updated_at": "2026-12-13T14:30:48Z",
    "title": "Paraguay campeón de América 1979",
    "priority_score": 40,
    "high": false,
@@ -1028,12 +1028,17 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18136446517651712",
+    "18136446538651712",
+    "18136446559651712",
+    "18136446598651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-13",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -1042,11 +1047,11 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": false,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "20744cd63c23",
    "approval_msg_id": 415,
    "approval_sent_at": "2026-12-13T14:22:31Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-13T14:30:32Z",
    "errors": 0
   }
  },
@@ -1425,7 +1430,7 @@
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "tg_update_offset": 960378448,
+ "tg_update_offset": 960378449,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
