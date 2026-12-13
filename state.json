@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T13:16:21Z",
+ "updated_at": "2026-12-13T13:21:05Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
@@ -27,7 +27,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3
+  "approvals_sent": 4
  },
  "tasks": {
   "maintenance": {
@@ -814,6 +814,115 @@
    "approval_sent_at": "2026-12-13T12:27:19Z",
    "approval_decided_at": "2026-12-13T12:37:43Z",
    "errors": 0
+  },
+  "HIST:paraguay-mundial-2010:2026-12-13": {
+   "dedupe_key": "HIST:paraguay-mundial-2010:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T13:20:52Z",
+   "updated_at": "2026-12-13T13:21:02Z",
+   "title": "Paraguay en cuartos de Sudáfrica 2010",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-13T14:50:00Z",
+   "topic_key": "paraguay-mundial-2010",
+   "entity": "seleccion-paraguay-2010",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Paraguay en cuartos de Sudáfrica 2010",
+      "cuerpo": "Una historia para recordar",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Paraguay en cuartos de Sudáfrica 2010",
+      "cuerpo": "En el Mundial de Sudáfrica 2010 Paraguay llegó por primera vez a cuartos de final.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Y además…",
+      "cuerpo": "En octavos eliminó a Japón por penales (5-3) tras empatar 0-0.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Y además…",
+      "cuerpo": "En cuartos cayó 1-0 ante España, que luego sería campeona.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Y además…",
+      "cuerpo": "El gol español lo marcó David Villa.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📜 Paraguay en cuartos de Sudáfrica 2010\n\n• En el Mundial de Sudáfrica 2010 Paraguay llegó por primera vez a cuartos de final.\n• En octavos eliminó a Japón por penales (5-3) tras empatar 0-0.\n• En cuartos cayó 1-0 ante España, que luego sería campeona.\n• El gol español lo marcó David Villa.\n\n¿Lo recordabas? Contanos 👇\nFuente: FIFA - Copa Mundial 2010",
+    "hashtags": [
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "tema": "Paraguay en cuartos de Sudáfrica 2010",
+    "facts": [
+     "En el Mundial de Sudáfrica 2010 Paraguay llegó por primera vez a cuartos de final.",
+     "En octavos eliminó a Japón por penales (5-3) tras empatar 0-0.",
+     "En cuartos cayó 1-0 ante España, que luego sería campeona.",
+     "El gol español lo marcó David Villa."
+    ],
+    "fuente": "FIFA - Copa Mundial 2010",
+    "foto": null,
+    "equipo": null,
+    "entity": "seleccion-paraguay-2010",
+    "formato": "historia",
+    "fondos": [
+     "2010 FIFA World Cup Paraguay",
+     "Ellis Park Stadium 2010",
+     "Paraguay Japan 2010 FIFA World Cup"
+    ]
+   },
+   "caption_ig": "📜 Paraguay en cuartos de Sudáfrica 2010\n\n• En el Mundial de Sudáfrica 2010 Paraguay llegó por primera vez a cuartos de final.\n• En octavos eliminó a Japón por penales (5-3) tras empatar 0-0.\n• En cuartos cayó 1-0 ante España, que luego sería campeona.\n• El gol español lo marcó David Villa.\n\n¿Lo recordabas? Contanos 👇\nFuente: FIFA - Copa Mundial 2010\n\n📲 Mandáselo a quien tiene que verlo.\n\n#futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref 34FF",
+   "caption_fb": "📜 Paraguay en cuartos de Sudáfrica 2010\n\n• En el Mundial de Sudáfrica 2010 Paraguay llegó por primera vez a cuartos de final.\n• En octavos eliminó a Japón por penales (5-3) tras empatar 0-0.\n• En cuartos cayó 1-0 ante España, que luego sería campeona.\n• El gol español lo marcó David Villa.\n\n¿Lo recordabas? Contanos 👇\nFuente: FIFA - Copa Mundial 2010\n\n📲 Mandáselo a quien tiene que verlo.\n\n#futbol #futbolparaguayo #paraguay",
+   "ref": "34FF",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-mundial-2010_2026-12-13/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-mundial-2010_2026-12-13/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-mundial-2010_2026-12-13/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-mundial-2010_2026-12-13/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-mundial-2010_2026-12-13/slide_5.jpg"
+   ],
+   "media_urls": [],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "34ff3ab469ea",
+   "approval_msg_id": 352,
+   "approval_sent_at": "2026-12-13T13:21:05Z",
+   "approval_decided_at": null,
+   "errors": 0
   }
  },
  "queue": [],
@@ -825,19 +934,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33d37-s6Xp73k11QjUSNSJBj2QVwf7ghI\"",
-   "modified": "Sun, 13 Dec 2026 13:16:05 GMT",
+   "etag": "W/\"33d37-W+FYMbJNma1Q4CqermWBIO9D6oI\"",
+   "modified": "Sun, 13 Dec 2026 13:18:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24f2-28DQdXPoIl917ygw/M/dHBFQTuk\"",
+   "etag": "W/\"24e3-K7V9ZBB7Ofclal5hjRWAZebTsFk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "marca": {
@@ -845,15 +954,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c305-uvxbT4VJH9GmTEzKTbaTzGQaJ/s\"",
+   "etag": "W/\"c2f4-90MpyFCHAgBnqwmDPmAcrocPuPE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "espn": {
@@ -869,7 +978,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "as_int": {
@@ -877,7 +986,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -885,7 +994,7 @@
    "modified": "Sun, 13 Dec 2026 13:00:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   },
   "bbc": {
@@ -893,7 +1002,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:16:18Z",
+   "last_try_at": "2026-12-13T13:19:43Z",
    "alerted": false
   }
  },
@@ -1146,5 +1255,12 @@
  "rate_limit_hits": [],
  "collab_pending": 0,
  "tg_update_offset": 960378447,
+ "media_used": {
+  "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
+  "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
+  "World cup appearances 2014.png": "2026-12-13",
+  "Fans Paraguay vs Italy - World Cup 2010.jpg": "2026-12-13",
+  "Estadio Defensores del Chaco en 2019.jpg": "2026-12-13"
+ },
  "first_live_date_py": null
 }
