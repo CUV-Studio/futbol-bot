@@ -63,7 +63,9 @@ news:
   feed_timeout_seconds: 10
   feed_degraded_after: 5
   degraded_retry_minutes: 60
-  max_items_to_classify: 5        # por run: el cupo gratis de Gemini es chico (el resto queda para la próxima vuelta)
+  max_items_to_classify: 16       # por run (el resto queda para la próxima vuelta)
+  classify_batch_size: 8          # noticias por pedido a la IA: 16 noticias = 2 pedidos en vez de 16
+  similar_titles_threshold: 0.6   # titulares así de parecidos a uno ya visto se descartan sin gastar IA
 
 historia:
   topic_block_days: 60
@@ -86,7 +88,16 @@ ai:
     claude-sonnet-5-5: [2.0, 10.0]
   max_words_per_slide: 25
   allowed_names: [Cancha, Sur, Instagram, Facebook]   # nombres que pueden aparecer aunque no estén en la fuente
-  gemini_min_interval_seconds: 5   # plan gratis: ~10-15 pedidos/min; espaciar evita el error 429
+  gemini_min_interval_seconds: 5   # mínimo entre pedidos; además se respeta el rpm de cada modelo
+  gemini_max_wait_seconds: 60      # ante un 429 "por minuto" se espera lo que pide Google, hasta esto
+  # Cupo gratis de Gemini [SUPUESTO dic-2026, verificalo en aistudio.google.com → Rate limits]. Cada modelo tiene
+  # su propio cupo diario (se reinicia 05:00 hora PY). Se prueban en este orden; "reparto" divide el cupo diario
+  # de cada modelo entre redacción, clasificación de noticias y audio (pedidos por voz).
+  gemini_modelos:
+    gemini-3.8-flash: {rpd: 20, rpm: 5, reparto: {redaccion: 0.7, audio: 0.3}}
+    gemini-3.5-flash-lite: {rpd: 500, rpm: 15, reparto: {clasificacion: 0.5, redaccion: 0.4, audio: 0.1}}
+  plantilla_si_no_hay_cupo: true   # sin cupo en ningún modelo: plantilla (redacción) y palabras clave (noticias)
+  cache_redaccion_horas: 24        # la misma pieza no se vuelve a pedir a la IA en este tiempo
   max_title_chars: 60
   max_caption_chars: 2200
   hashtags_min: 5

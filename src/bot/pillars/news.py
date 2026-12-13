@@ -4,8 +4,11 @@ from __future__ import annotations
 
 import logging
 from datetime import timedelta
+from typing import Any
 
 from ..ai.client import AIRefusal
+from ..ai.heuristics import find_similar
+from ..ai.schemas import Clasificacion
 from ..ai.validators import PiezaInvalida
 from ..clock import iso, parse_iso
 from ..context import Context
@@ -61,26 +64,40 @@ def news_candidates(ctx: Context) -> int:
         log.info("presupuesto de IA agotado: se omite la clasificación de noticias")
         return 0
     fresh.sort(key=lambda i: (-(i.weight), -(i.published.timestamp() if i.published else now.timestamp())))
-    limit = int(cfg.get("max_items_to_classify", 5))
+    limit = int(cfg.get("max_items_to_classify", 16))
     retry_later: list[NewsItem] = list(fresh[limit:])   # no entran en esta vuelta: quedan para la próxima
     fresh = fresh[:limit]
     n = 0
-    fails = 0
     pending = ctx.state.news_pending
-    for i, it in enumerate(fresh):
-        if fails >= 2:
-            log.warning("la IA no responde: se deja la clasificación para la próxima vuelta")
-            retry_later += fresh[i:]
-            break
-        recent = [str(r["title"]) for r in ctx.state.recent_titles]
-        pending_titles = [str(p["title"]) for p in pending]
-        try:
-            c = ctx.classifier.classify(it.title, it.summary, recent + pending_titles)
-        except (AIRefusal, PiezaInvalida) as exc:
-            log.info("clasificación descartada: %s", exc)
-            if "sin respuesta" in str(exc) or "HTTP 5" in str(exc) or "HTTP 429" in str(exc):
-                fails += 1
-                retry_later.append(it)
+    threshold = float(cfg.get("similar_titles_threshold", 0.6))
+
+    # 1) Sin gastar IA: los titulares casi iguales a uno ya visto (o entre sí) no se mandan a clasificar.
+    to_classify: list[NewsItem] = []
+    for it in fresh:
+        pend = find_similar(it.title, [str(p["title"]) for p in pending], threshold)
+        if pend is not None:   # misma noticia que una que espera segunda fuente: se confirma sin IA
+            n += _match_pending(ctx, it, pending[pend - 1])
+            continue
+        seen_titles = [str(r["title"]) for r in ctx.state.recent_titles] + [t.title for t in to_classify]
+        dup = find_similar(it.title, seen_titles, threshold)
+        if dup is not None:
+            log.info("noticia descartada sin IA (parecida a «%s»): %s", seen_titles[dup - 1][:60], it.title[:80])
+            ctx.state.recent_titles.append({"title": it.title, "at": iso(now) or "", "status": "descartada"})
+            continue
+        to_classify.append(it)
+
+    # 2) Clasificación en lotes (un pedido para varias noticias) con respaldo sin IA dentro del clasificador.
+    recent = [str(r["title"]) for r in ctx.state.recent_titles]
+    pending_titles = [str(p["title"]) for p in pending]
+    results = _classify_all(ctx, to_classify, recent + pending_titles, int(cfg.get("classify_batch_size", 8)))
+    for it, c in zip(to_classify, results, strict=True):
+        if c is None:   # la IA no respondió: se reintenta en la próxima vuelta
+            retry_later.append(it)
+            continue
+        # dentro de la misma vuelta: si otra noticia del lote ya se encoló con un titular parecido, es duplicada
+        added = [str(r["title"]) for r in ctx.state.recent_titles[len(recent):] if r.get("status") != "descartada"]
+        if find_similar(it.title, added, threshold) is not None:
+            ctx.state.recent_titles.append({"title": it.title, "at": iso(now) or "", "status": "descartada"})
             continue
         status = "descartada"
         reason = c.motivo
@@ -91,16 +108,7 @@ def news_candidates(ctx: Context) -> int:
             if 0 <= idx < len(pending):
                 match_pending = pending[idx]
         if match_pending is not None:
-            feeds = set(match_pending.get("feeds", []))
-            if it.feed not in feeds:
-                feeds.add(it.feed)
-                match_pending["feeds"] = sorted(feeds)
-                if len(feeds) >= 2:
-                    orig = NewsItem(**match_pending["item"])
-                    if _enqueue_item(ctx, orig, int(match_pending["score"]), str(match_pending["categoria"]),
-                                     list(match_pending["entidades"]), sources=sorted(feeds)):
-                        n += 1
-                    pending.remove(match_pending)
+            n += _match_pending(ctx, it, match_pending)
             continue
         if c.es_duplicado:
             reason = "duplicada (semántica)"
@@ -129,6 +137,56 @@ def news_candidates(ctx: Context) -> int:
             seen.pop(f"t:{it.title_hash}", None)
         ctx.store.save_seen(seen)
     return n
+
+
+def _match_pending(ctx: Context, it: NewsItem, match_pending: dict[str, Any]) -> int:
+    """Otra fuente cuenta una noticia que esperaba confirmación: con 2 fuentes distintas se encola."""
+    feeds = set(match_pending.get("feeds", []) or [])
+    if it.feed in feeds:
+        return 0
+    feeds.add(it.feed)
+    match_pending["feeds"] = sorted(feeds)
+    if len(feeds) < 2:
+        return 0
+    n = 0
+    orig = NewsItem(**match_pending["item"])
+    if _enqueue_item(ctx, orig, int(match_pending["score"]), str(match_pending["categoria"]),
+                     list(match_pending["entidades"]), sources=sorted(feeds)):
+        n = 1
+    ctx.state.news_pending.remove(match_pending)
+    return n
+
+
+def _classify_all(ctx: Context, items: list[NewsItem], recent: list[str],
+                  batch_size: int) -> list[Clasificacion | None]:
+    """Clasifica en lotes si el clasificador lo permite (Gemini); si no, de a una. None = reintentar después."""
+    out: list[Clasificacion | None] = []
+    batch_fn = getattr(ctx.classifier, "classify_batch", None)
+    fails = 0
+    step = max(1, batch_size) if batch_fn else 1
+    for start in range(0, len(items), step):
+        chunk = items[start:start + step]
+        if fails >= 2:
+            log.warning("la IA no responde: se deja la clasificación para la próxima vuelta")
+            out += [None] * len(chunk)
+            continue
+        try:
+            if batch_fn is not None:
+                out += list(batch_fn([(it.title, it.summary) for it in chunk], recent))
+            else:
+                assert ctx.classifier is not None
+                out.append(ctx.classifier.classify(chunk[0].title, chunk[0].summary, recent))
+        except (AIRefusal, PiezaInvalida) as exc:
+            log.info("clasificación descartada: %s", exc)
+            transient = any(k in str(exc) for k in ("sin respuesta", "HTTP 5", "HTTP 429", "no respondió"))
+            fails += int(transient)
+            # una noticia rechazada por la IA se descarta; un corte de la API se reintenta en la próxima vuelta
+            out += [None if transient else _DESCARTE] * len(chunk)
+    return out
+
+
+_DESCARTE = Clasificacion(relevante=False, score=0, categoria="otro", entidades=[], es_oficial=False,
+                          es_duplicado=False, duplicado_de=None, motivo="la IA no la clasificó")
 
 
 def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entidades: list[str],

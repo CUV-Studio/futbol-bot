@@ -149,6 +149,10 @@ class State(_M):
     alerts: dict[str, str] = Field(default_factory=dict)         # alert_key -> último envío UTC
     circuit_breakers: dict[str, Breaker] = Field(default_factory=dict)
     standings_cache: dict[str, dict[str, Any]] = Field(default_factory=dict)
+    # Cupo gratis de Gemini: uso del día de Google (por modelo y tarea), historial de 30 días y cache de redacción
+    ai_quota: dict[str, Any] = Field(default_factory=dict)
+    ai_usage_history: list[dict[str, Any]] = Field(default_factory=list)
+    ai_cache: dict[str, Any] = Field(default_factory=dict)
     publish_blocked_until: str | None = None                     # p. ej. token inválido / rate limit
     recent_titles: list[dict[str, str]] = Field(default_factory=list)  # para dedupe semántico (48 h)
     news_pending: list[dict[str, Any]] = Field(default_factory=list)   # esperan segunda fuente (6 h)

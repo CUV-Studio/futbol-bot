@@ -28,6 +28,10 @@ def build_summary(ctx: Context) -> str:
     lines += [f"  · {r}: {n}" for r, n in reasons.most_common(5)]
     lines.append(f"API-Football restantes: {ctx.state.daily.apifootball_remaining}")
     lines.append(f"Gasto estimado Anthropic: {ctx.state.daily.anthropic_cost_usd:.3f} USD")
+    if ctx.state.ai_quota.get("dia"):
+        from .ai.quota import GeminiQuota
+        lines.append(GeminiQuota(ctx.settings.section("ai"), ctx.state.ai_quota,
+                                 history=ctx.state.ai_usage_history).summary_line())
     if ctx.stats.get("ig_quota"):
         lines.append(f"Cupo IG usado: {ctx.stats['ig_quota']}")
     if degraded:

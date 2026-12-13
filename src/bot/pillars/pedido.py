@@ -284,7 +284,7 @@ def handle_voice(ctx: Context, voice: dict[str, Any]) -> bool:
         audio = _download(ctx, str(voice.get("file_id", "")))
         out = ai.transcribe_pedido(audio, str(voice.get("mime_type") or "audio/ogg"))
     except Exception as exc:  # noqa: BLE001 - sin cupo, red o salida inválida: se avisa y listo
-        cupo = "429" in str(exc)
+        cupo = "429" in str(exc) or "sin cupo" in str(exc)
         log.warning("pedido por voz: no se pudo transcribir (%s)", str(exc)[:120])
         _send(ctx, ("⚠️ Ahora no tengo cupo gratis para escuchar audios. " if cupo else
                     "⚠️ No pude entender el audio. ") + escribilo, msg_id)
