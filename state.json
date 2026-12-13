@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T12:25:52Z",
+ "updated_at": "2026-12-13T12:27:19Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.21602,
+  "anthropic_cost_usd": 0.2253,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -15,7 +15,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2
+  "approvals_sent": 3
  },
  "tasks": {
   "maintenance": {
@@ -702,6 +702,106 @@
    "approval_sent_at": "2026-12-13T11:55:10Z",
    "approval_decided_at": null,
    "errors": 0
+  },
+  "HIST:olimpia-tres-libertadores:2026-12-13": {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T12:27:14Z",
+   "updated_at": "2026-12-13T12:27:17Z",
+   "title": "Olimpia y sus tres Libertadores",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-13T13:56:00Z",
+   "topic_key": "olimpia-tres-libertadores",
+   "entity": "club-olimpia",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "¿Conocés la historia de Olimpia en América?",
+      "cuerpo": "Un repaso por las conquistas de Olimpia en la Copa Libertadores.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Tres títulos continentales",
+      "cuerpo": "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "dato_destacado": "1979, 1990 y 2002"
+     },
+     {
+      "titulo": "La consagración de 2002",
+      "cuerpo": "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "dato_destacado": "Por penales"
+     },
+     {
+      "titulo": "Orgullo paraguayo",
+      "cuerpo": "Es el club paraguayo con más Copas Libertadores.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Olimpia y su historia grande en la Copa Libertadores 🏆\n\nEl club ganó el certamen en 1979, 1990 y 2002, año en que venció por penales a São Caetano de Brasil. Con estos logros, se posiciona como el club paraguayo con más Copas Libertadores.\n\n¿Cuál de estas tres consagraciones recordás más?",
+    "hashtags": [
+     "Olimpia",
+     "ClubOlimpia",
+     "CopaLibertadores",
+     "Libertadores",
+     "FutbolParaguayo",
+     "Paraguay"
+    ],
+    "datos_usados": [
+     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002",
+     "En 2002 se consagró por penales ante São Caetano de Brasil",
+     "Es el club paraguayo con más Copas Libertadores"
+    ]
+   },
+   "data": {
+    "tema": "Olimpia y sus tres Libertadores",
+    "facts": [
+     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+     "En 2002 se consagró por penales ante São Caetano de Brasil.",
+     "Es el club paraguayo con más Copas Libertadores."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa Libertadores",
+    "foto": null,
+    "equipo": "Olimpia",
+    "entity": "club-olimpia",
+    "formato": "dato"
+   },
+   "caption_ig": "Olimpia y su historia grande en la Copa Libertadores 🏆\n\nEl club ganó el certamen en 1979, 1990 y 2002, año en que venció por penales a São Caetano de Brasil. Con estos logros, se posiciona como el club paraguayo con más Copas Libertadores.\n\n¿Cuál de estas tres consagraciones recordás más?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Olimpia #ClubOlimpia #CopaLibertadores #Libertadores #FutbolParaguayo #Paraguay · ref 78AA",
+   "caption_fb": "Olimpia y su historia grande en la Copa Libertadores 🏆\n\nEl club ganó el certamen en 1979, 1990 y 2002, año en que venció por penales a São Caetano de Brasil. Con estos logros, se posiciona como el club paraguayo con más Copas Libertadores.\n\n¿Cuál de estas tres consagraciones recordás más?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Olimpia #ClubOlimpia #CopaLibertadores",
+   "ref": "78AA",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_4.jpg"
+   ],
+   "media_urls": [],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "78aac275df16",
+   "approval_msg_id": 335,
+   "approval_sent_at": "2026-12-13T12:27:19Z",
+   "approval_decided_at": null,
+   "errors": 0
   }
  },
  "queue": [],
@@ -713,11 +813,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33d37-YnV485lH/q/wCzIIdpzZD43eG/s\"",
-   "modified": "Sun, 13 Dec 2026 12:23:54 GMT",
+   "etag": "W/\"33d37-4K5XukYo00AwnEOdFMbXSmyDuiY\"",
+   "modified": "Sun, 13 Dec 2026 12:25:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "ole": {
@@ -725,7 +825,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "marca": {
@@ -733,7 +833,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "as": {
@@ -741,7 +841,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "espn": {
@@ -757,7 +857,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "as_int": {
@@ -765,7 +865,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -773,7 +873,7 @@
    "modified": "Sun, 13 Dec 2026 12:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   },
   "bbc": {
@@ -781,7 +881,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:25:50Z",
+   "last_try_at": "2026-12-13T12:26:48Z",
    "alerted": false
   }
  },
