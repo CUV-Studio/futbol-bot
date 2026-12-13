@@ -40,6 +40,21 @@ def run_probe(settings: Settings) -> list[str]:
 
     from .sources.thesportsdb import TheSportsDB
     tsdb = TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")
+    out.append("\n[TheSportsDB] verificación de IDs de liga (nombre que devuelve la API):")
+    import time as _t
+    for lg in settings.leagues:
+        if not lg.get("tsdb_id"):
+            continue
+        try:
+            r = httpx.get(f"https://www.thesportsdb.com/api/v1/json/{settings.secret('THESPORTSDB_KEY') or '123'}"
+                          f"/lookupleague.php", params={"id": lg["tsdb_id"]}, timeout=20)
+            got = ((r.json() or {}).get("leagues") or [{}])[0] if r.status_code == 200 else {}
+            out.append(_line(bool(got), f"{lg['name']} ({lg['tsdb_id']}) → {got.get('strLeague', 'HTTP ' + str(r.status_code))}"
+                                        f" · {got.get('strCountry', '')}"))
+        except Exception as exc:  # noqa: BLE001
+            out.append(_line(False, f"{lg['name']}: {type(exc).__name__}"))
+        _t.sleep(2.5)
+
     out.append("\n[TheSportsDB gratis] partidos de hoy por liga:")
     import time
     for lg in settings.leagues:

@@ -39,7 +39,7 @@ def test_thesportsdb_adapta_al_formato_interno() -> None:
     ]})
     respx.get(f"{T}/lookupeventstats.php").respond(json={"eventstats": [
         {"strStat": "Ball Possession", "intHome": "55", "intAway": "45"}]})
-    tsdb = TheSportsDB(s.leagues)
+    tsdb = TheSportsDB(s.leagues, min_interval=0)
     fx = tsdb.fixtures_by_date(date(2026, 12, 13), "America/Asuncion")
     assert fx and fx[0]["league"]["id"] == 250          # mapeado al ID interno de leagues.yaml
     d = normalize_fixture(fx[0], PY)

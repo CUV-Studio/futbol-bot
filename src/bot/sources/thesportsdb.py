@@ -43,8 +43,16 @@ class TheSportsDB:
 
     def __init__(self, leagues: list[dict[str, Any]], key: str = "123",
                  base_url: str = "https://www.thesportsdb.com/api/v1/json",
-                 client: httpx.Client | None = None) -> None:
+                 client: httpx.Client | None = None, min_interval: float | None = None,
+                 sleep: Any = None) -> None:
+        import time as _time
+
         self.base = f"{base_url.rstrip('/')}/{key or '123'}"
+        # clave pública compartida: 30 pedidos/min como mucho → espaciado entre pedidos
+        self.min_interval = (2.2 if (key or "123") == "123" else 0.0) if min_interval is None else min_interval
+        self._sleep = sleep or _time.sleep
+        self._mono = _time.monotonic
+        self._last = -1e9
         self.client = client or httpx.Client(timeout=20)
         # tsdb_id -> id interno (el de leagues.yaml, que es el de API-Football)
         self.map = {str(lg["tsdb_id"]): int(lg["id"]) for lg in leagues if lg.get("tsdb_id")}
@@ -52,8 +60,16 @@ class TheSportsDB:
         self.calls = 0
 
     def _get(self, endpoint: str, params: dict[str, Any]) -> dict[str, Any]:
-        r = self.client.get(f"{self.base}/{endpoint}", params=params)
-        self.calls += 1
+        for attempt in range(2):
+            wait = self.min_interval - (self._mono() - self._last)
+            if wait > 0:
+                self._sleep(wait)
+            self._last = self._mono()
+            r = self.client.get(f"{self.base}/{endpoint}", params=params)
+            self.calls += 1
+            if r.status_code != 429 or attempt == 1 or not self.min_interval:
+                break
+            self._sleep(30.0)   # límite por minuto: una espera y un reintento
         if r.status_code == 429:
             raise ApiFootballError("TheSportsDB 429: límite de 30 peticiones por minuto")
         if r.status_code != 200:

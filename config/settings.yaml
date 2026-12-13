@@ -32,6 +32,7 @@ schedule:
   fixtures_refresh_at: "15:00"
   fixtures_refresh_until: "20:00"
   historia_slots: ["11:00", "17:00"]
+  dato_slots: ["14:00"]            # datos curiosos: números de la jornada o config/curiosidades.yaml
   historia_window_minutes: 90
   legionarios_weekday: 0          # 0 = lunes
   legionarios_at: "09:00"

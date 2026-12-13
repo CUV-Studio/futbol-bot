@@ -21,7 +21,7 @@ EXPECTED_SLIDES: dict[str, tuple[int, ...]] = {
     "NOTICIA": (1, 2, 3),
     "PREVIA": (1,),
     "POST_PARTIDO": (4,),
-    "HISTORIA_DATO": (4, 5, 6),
+    "HISTORIA_DATO": (2, 3, 4, 5, 6),
     "AGENDA": (1,),
     "JORNADA": (1,),
     "LEGIONARIOS": (1,),
@@ -39,7 +39,11 @@ PILLAR_BRIEF = {
         "Resultado final. 4 slides: 1) portada con el marcador, 2) goles y hechos clave, "
         "3) estadísticas (si faltan, decí 'Datos del partido' sin inventar), 4) tabla o próximo rival."
     ),
-    "HISTORIA_DATO": "Historia o curiosidad. {n} slides que cuentan la historia en orden, usando SOLO los hechos dados.",
+    "HISTORIA_DATO": (
+        "Historia o dato curioso (mirá data.formato). {n} slides en orden, usando SOLO los hechos de data.facts: "
+        "ni una cifra, nombre o fecha que no esté ahí. Si es un dato, la portada es una pregunta o una cifra "
+        "llamativa tomada de los hechos, y cada slide siguiente explica un hecho."
+    ),
     "AGENDA": "Agenda del día: 1 slide de portada (título y bajada). La lista de partidos la agrega la plantilla.",
     "JORNADA": "Resultados de la jornada: 1 slide de portada. La lista de resultados la agrega la plantilla.",
     "LEGIONARIOS": (
@@ -215,14 +219,15 @@ class TemplateWriter:
                 "\n\n¿Qué te pareció el partido? 👇"
         elif p == "HISTORIA_DATO":
             facts = list(d.get("facts", []))
-            slides = [Slide(titulo=title, cuerpo="Una historia para recordar")]
-            slides += [Slide(titulo=title if i == 1 else "Y además…", cuerpo=" ".join(f.split()[:25]))
-                       for i, f in enumerate(facts, 1)]
-            while len(slides) < 4:
+            dato = d.get("formato") == "dato"
+            slides = [Slide(titulo=title, cuerpo="¿Lo sabías?" if dato else "Una historia para recordar")]
+            slides += [Slide(titulo=(("El dato" if dato else title) if i == 1 else "Y además…"),
+                             cuerpo=" ".join(f.split()[:25])) for i, f in enumerate(facts, 1)]
+            while len(slides) < candidate.n_slides:
                 slides.append(Slide(titulo=title, cuerpo="Seguinos para más historias del fútbol"))
             slides = slides[:6]
-            caption = f"📜 {title}\n\n" + "\n".join(f"• {f}" for f in facts[:4]) + \
-                "\n\n¿Lo recordabas? Contanos 👇"
+            caption = f"{'🤓' if dato else '📜'} {title}\n\n" + "\n".join(f"• {f}" for f in facts[:4]) + \
+                ("\n\n¿Lo sabías? Contanos 👇" if dato else "\n\n¿Lo recordabas? Contanos 👇")
             if d.get("fuente"):
                 caption += f"\nFuente: {d['fuente']}"
         elif p == "LEGIONARIOS":
