@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T12:15:27Z",
+ "updated_at": "2026-12-13T12:24:05Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.20519,
+  "anthropic_cost_usd": 0.21602,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -713,19 +713,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33d37-XSW8IlmOqju/wrYVQIwJfOMYFW0\"",
-   "modified": "Sun, 13 Dec 2026 12:11:59 GMT",
+   "etag": "W/\"33d37-NLgmfxeL5r+v1ECURw8ALxQTF3M\"",
+   "modified": "Sun, 13 Dec 2026 12:20:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:13:59Z",
+   "last_try_at": "2026-12-13T12:22:15Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2466-JddIxBRda/QZljZxYCJhpByfJag\"",
+   "etag": "W/\"2439-0gV6hCn17XfujztO/R9u25023e4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:13:59Z",
+   "last_try_at": "2026-12-13T12:22:15Z",
    "alerted": false
   },
   "marca": {
@@ -733,15 +733,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:13:59Z",
+   "last_try_at": "2026-12-13T12:22:15Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c267-sKoYXI/P8BJEMWrhNQgei/Soj2M\"",
+   "etag": "W/\"c2f1-pm7DrBAHCcCnuzdmNoKaRFvCg/A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T12:13:59Z",
+   "last_try_at": "2026-12-13T12:22:15Z",
    "alerted": false
   },
   "espn": {
@@ -750,6 +750,38 @@
    "fail_count": 0,
    "status": "ok",
    "last_try_at": "2026-12-13T12:13:59Z",
+   "alerted": false
+  },
+  "marca_int": {
+   "etag": null,
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T12:22:15Z",
+   "alerted": false
+  },
+  "as_int": {
+   "etag": "W/\"439a-z+3Mnae9sY2eK2+KGKUWYUB/I/g\"",
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T12:22:15Z",
+   "alerted": false
+  },
+  "mundo_deportivo": {
+   "etag": "W/\"4cf9199cda0e1b9e6d0ef183a6dc2e05\"",
+   "modified": "Sun, 13 Dec 2026 12:00:16 GMT",
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T12:22:15Z",
+   "alerted": false
+  },
+  "bbc": {
+   "etag": null,
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T12:22:15Z",
    "alerted": false
   }
  },
@@ -985,11 +1017,21 @@
    "title": "Marcas en el derbi de Roma y te plantas delante de 18.000 romanistas: hay que tener agallas para hacer esto",
    "at": "2026-12-13T12:13:59Z",
    "status": "descartada"
+  },
+  {
+   "title": "Estiró la mala racha: Central nunca le pudo ganar una final a River ni a Boca",
+   "at": "2026-12-13T12:22:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ‘disparate’ del fútbol argentino",
+   "at": "2026-12-13T12:22:15Z",
+   "status": "descartada"
   }
  ],
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "tg_update_offset": 0,
+ "tg_update_offset": 960378442,
  "first_live_date_py": null
 }
