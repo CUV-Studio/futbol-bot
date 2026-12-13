@@ -17,6 +17,23 @@ class PiezaInvalida(ValueError):
     pass
 
 
+# Textos de relleno que nunca pueden salir en una pieza ("datos aún no disponibles", "sin información", etc.)
+PLACEHOLDER_RE = re.compile(
+    r"no\s+(est[aá]n?\s+)?disponibles?|a[uú]n\s+no\s+(hay|tenemos|est[aá])|sin\s+(datos|informaci[oó]n|estad[ií]sticas)"
+    r"|datos\s+pendientes|a\s+confirmar|not\s+available|\bn/?d\b|\bpendiente[s]?\s+de\s+carga",
+    re.I,
+)
+
+
+def placeholder_text(texts: list[str]) -> str:
+    """Devuelve el primer texto de relleno encontrado ('' si no hay)."""
+    for t in texts:
+        m = PLACEHOLDER_RE.search(t or "")
+        if m:
+            return m.group(0)
+    return ""
+
+
 def _numbers(value: Any) -> set[str]:
     text = json.dumps(value, ensure_ascii=False, default=str)
     return {n.lstrip("0") or "0" for n in NUM_RE.findall(text)}
@@ -45,11 +62,14 @@ def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict
     # anti-alucinación: todo número del texto visible debe existir en los datos de entrada
     allowed = _numbers(data)
     visible = [piece.caption] + [s.titulo + " " + s.cuerpo + " " + (s.dato_destacado or "") for s in piece.slides]
+    filler = placeholder_text(visible)
+    if filler:
+        errors.append(f"texto de relleno prohibido: «{filler}» (si falta un dato, no se menciona)")
     unknown = sorted({n for n in _numbers(visible) if n not in allowed})
     if unknown:
         errors.append(f"números que no están en los datos: {', '.join(unknown[:10])}")
     # anti-invento en noticias: todo nombre propio debe estar en la fuente (título, resumen o artículo)
-    if piece.pilar == "NOTICIA":
+    if piece.pilar == "NOTICIA" or data.get("pedido"):
         unknown_names = unknown_proper_nouns(visible, data, extra_allowed=cfg.get("allowed_names", []))
         if unknown_names:
             errors.append(f"nombres que no están en la fuente: {', '.join(unknown_names[:10])}")

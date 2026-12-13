@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 from collections.abc import Callable
@@ -37,12 +38,13 @@ PILLAR_BRIEF = {
     "PREVIA": "Previa del partido (Matchday). 1 slide: título con el cruce y cuerpo con competición, estadio y hora.",
     "POST_PARTIDO": (
         "Resultado final. 4 slides: 1) portada con el marcador, 2) goles y hechos clave, "
-        "3) estadísticas (si faltan, decí 'Datos del partido' sin inventar), 4) tabla o próximo rival."
+        "3) estadísticas, 4) tabla o próximo rival."
     ),
     "HISTORIA_DATO": (
         "Historia o dato curioso (mirá data.formato). {n} slides en orden, usando SOLO los hechos de data.facts: "
         "ni una cifra, nombre o fecha que no esté ahí. Si es un dato, la portada es una pregunta o una cifra "
-        "llamativa tomada de los hechos, y cada slide siguiente explica un hecho."
+        "llamativa tomada de los hechos, y cada slide siguiente explica un hecho. Cada slide con un título "
+        "distinto: no repitas títulos ni muletillas como 'Y además'."
     ),
     "AGENDA": "Agenda del día: 1 slide de portada (título y bajada). La lista de partidos la agrega la plantilla.",
     "JORNADA": "Resultados de la jornada: 1 slide de portada. La lista de resultados la agrega la plantilla.",
@@ -51,6 +53,42 @@ PILLAR_BRIEF = {
         "la agrega la plantilla. En el caption destacá a los que hicieron goles, sin inventar minutos ni notas."
     ),
 }
+
+
+PEDIDO_BRIEF = (
+    "Pieza pedida por el editor de la cuenta sobre el tema data.tema. {n} slide(s) en orden, usando SOLO los hechos "
+    "de data.facts y, si existe, de data.texto_fuente: ni una cifra, nombre, fecha o cita que no esté escrita ahí. "
+    "Si es 1 slide, título con el tema y cuerpo con el hecho principal. Si son más: 1) portada con el tema; "
+    "después un hecho por slide, cada uno con un título distinto (sin muletillas repetidas). "
+    "No cites al medio en los slides; la fuente la agrega el sistema al caption."
+)
+
+
+POST_SLIDES = {
+    "marcador": "portada con el marcador (título corto e impactante)",
+    "goles": "goles y hechos clave (los eventos los dibuja la plantilla; el cuerpo, una frase de contexto)",
+    "stats": "estadísticas (las cifras las dibuja la plantilla; el título resume quién dominó según data.stats)",
+    "tabla": "cómo quedó la tabla o el próximo partido",
+}
+
+
+def expected_slides(candidate: Candidate) -> tuple[int, ...]:
+    if candidate.data.get("pedido") or (candidate.pillar == "POST_PARTIDO" and candidate.data.get("plan")):
+        return (candidate.n_slides,)
+    return EXPECTED_SLIDES[candidate.pillar]
+
+
+def brief_for(candidate: Candidate) -> str:
+    plan = candidate.data.get("plan") if candidate.pillar == "POST_PARTIDO" else None
+    if plan:
+        steps = " ".join(f"{i}) {POST_SLIDES.get(str(n), str(n))}," for i, n in enumerate(plan, 1))
+        text = (f"Resultado final. {len(plan)} slide(s) en este orden: {steps.rstrip(',')}. "
+                "Nunca escribas que un dato falta o no está disponible: si no está en <datos>, no lo menciones. "
+                "Si data.paraguayos tiene jugadores, destacá en el caption lo que hizo cada uno (goles, asistencias, "
+                "tarjetas) tal como figura ahí.")
+        return text
+    text = PEDIDO_BRIEF if candidate.data.get("pedido") else PILLAR_BRIEF[candidate.pillar]
+    return text.format(n=candidate.n_slides)
 
 
 class AIRefusal(RuntimeError):
@@ -132,7 +170,7 @@ class ClaudeAI:
     # ---- redactor (Sonnet) ------------------------------------------------------------
     def _write_once(self, candidate: Candidate, feedback: str | None, max_tokens: int) -> tuple[Any, str]:
         model = str(self.cfg.get("model_writer", "claude-sonnet-5-5"))
-        brief = PILLAR_BRIEF[candidate.pillar].format(n=candidate.n_slides)
+        brief = brief_for(candidate)
         user = (
             f"Pilar: {candidate.pillar}\nInstrucciones: {brief}\nCantidad de slides: {candidate.n_slides}\n\n"
             f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>"
@@ -159,7 +197,7 @@ class ClaudeAI:
         return resp, model
 
     def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
-        expected = EXPECTED_SLIDES[candidate.pillar]
+        expected = expected_slides(candidate)
         max_tokens = int(self.cfg.get("max_tokens_writer", 8000))
         for attempt in range(2):     # 1 intento + 1 reintento con el error concreto
             resp, _ = self._write_once(candidate, feedback, max_tokens)
@@ -182,6 +220,35 @@ class ClaudeAI:
                 log.warning("pieza inválida (intento %s): %s", attempt + 1, exc)
                 feedback = str(exc)
         raise PiezaInvalida(f"{candidate.dedupe_key}: {feedback}")
+
+
+HEADS_HISTORIA = ["Cómo empezó", "El momento clave", "La clave del partido", "Lo que pasó después", "Para la historia",
+                  "El detalle", "Así se dio", "El legado", "Un capítulo único", "La cifra", "El protagonista",
+                  "Lo que pocos recuerdan"]
+HEADS_DATO = ["El dato", "Mirá esto", "La cifra", "Otro detalle", "Para tener en cuenta", "Lo curioso",
+              "Un dato más", "Para la charla", "Lo que pocos saben", "El récord de la época"]
+
+
+HEADS_NOTICIA = ["Lo que se sabe", "El contexto", "Qué pasó", "Lo que viene", "El detalle", "Para tener en cuenta"]
+CAPTION_NOTICIA = ["🚨", "📰", "⚽", "🔴"]
+CIERRE_NOTICIA = ["¿Qué opinás? 👇", "¿Cómo lo ves? Contanos 👇", "¿Te sorprende? 👇", "Dejá tu opinión 👇",
+                  "¿Qué pensás que pasa ahora? 👇"]
+
+
+HEADS_PEDIDO = ["Lo principal", "El detalle", "Para tener en cuenta", "Lo que hay que saber", "Otro punto",
+                "Para la charla", "El contexto", "Un dato más"]
+
+
+def _rotating_heads(key: str, dato: bool, n: int, bank: list[str] | None = None) -> list[str]:
+    """Títulos de slide variados: sin repetir dentro de la pieza y con otro orden en cada pieza."""
+    import hashlib as _h
+
+    bank = bank or (HEADS_DATO if dato else HEADS_HISTORIA)
+    start = int(_h.sha1(key.encode()).hexdigest(), 16) % len(bank)
+    rot = bank[start:] + bank[:start]
+    if dato:   # la primera siempre presenta el dato
+        rot = ["El dato", *[h for h in rot if h != "El dato"]]
+    return [rot[i % len(rot)] for i in range(n)]
 
 
 def _tag(name: str) -> str:
@@ -207,22 +274,39 @@ class TemplateWriter:
             caption = (f"⚽ {home} vs {away}\n{league}\n🕒 {d.get('hora_py', '')} hs (hora PY)"
                        + (f" · 📍 {d['venue']}" if d.get("venue") else "") + "\n\n¿Cuál es tu pronóstico? 👇")
         elif p == "POST_PARTIDO":
+            from ..pillars.match_facts import plan as post_plan
             g = d.get("goals", {})
             score = f"{home} {g.get('home')}-{g.get('away')} {away}"
-            slides = [Slide(titulo=score[:60], cuerpo="Final del partido"),
-                      Slide(titulo="Goles y hechos clave", cuerpo=""),
-                      Slide(titulo="Estadísticas", cuerpo=""),
-                      Slide(titulo="Así está la tabla" if d.get("standings") else "Lo que viene",
-                            cuerpo="Seguinos para la previa del próximo partido")]
-            scorers = ", ".join(f"{e['player']} {e['minute']}'" for e in d.get("events", []) if e.get("type") != "red")
-            caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + \
+            by_name = {"marcador": Slide(titulo=score[:60], cuerpo="Final del partido"),
+                     "goles": Slide(titulo="Goles y hechos clave", cuerpo=""),
+                     "stats": Slide(titulo="Los números del partido", cuerpo=""),
+                     "tabla": Slide(titulo="Así está la tabla" if d.get("standings") else "Lo que viene", cuerpo="")}
+            slides = [by_name[n] for n in (d.get("plan") or post_plan(d))]
+            scorers = ", ".join(f"{e['player']} {e['minute']}'" + (f" (asist. {e['assist']})" if e.get("assist") else "")
+                                for e in d.get("events", []) if e.get("type") != "red")
+            pys = "".join(f"\n🇵🇾 {r['name']} ({r['team']}): {r['resumen']}" for r in d.get("paraguayos", []) or [])
+            caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
                 "\n\n¿Qué te pareció el partido? 👇"
+        elif p == "HISTORIA_DATO" and d.get("pedido"):
+            facts = list(d.get("facts", []))
+            dato = d.get("formato") == "dato"
+            if candidate.n_slides == 1:
+                slides = [Slide(titulo=title, cuerpo=" ".join(str(facts[0] if facts else "").split()[:25]))]
+            else:
+                slides = [Slide(titulo=title, cuerpo="¿Lo sabías?" if dato else "Lo que tenés que saber")]
+                heads = _rotating_heads(candidate.dedupe_key, dato, len(facts), None if dato else HEADS_PEDIDO)
+                slides += [Slide(titulo=heads[i], cuerpo=" ".join(f.split()[:25]))
+                           for i, f in enumerate(facts[: candidate.n_slides - 1])]
+            caption = f"{'🤓' if dato else '⚽'} {title}\n\n" + "\n".join(f"• {f}" for f in facts[:5]) + \
+                "\n\n¿Qué opinás? Contanos 👇"
+            if d.get("equipo"):
+                tags = [_tag(str(d["equipo"])), *tags]
         elif p == "HISTORIA_DATO":
             facts = list(d.get("facts", []))
             dato = d.get("formato") == "dato"
             slides = [Slide(titulo=title, cuerpo="¿Lo sabías?" if dato else "Una historia para recordar")]
-            slides += [Slide(titulo=(("El dato" if dato else title) if i == 1 else "Y además…"),
-                             cuerpo=" ".join(f.split()[:25])) for i, f in enumerate(facts, 1)]
+            heads = _rotating_heads(candidate.dedupe_key, dato, len(facts))
+            slides += [Slide(titulo=heads[i], cuerpo=" ".join(f.split()[:25])) for i, f in enumerate(facts)]
             while len(slides) < candidate.n_slides:
                 slides.append(Slide(titulo=title, cuerpo="Seguinos para más historias del fútbol"))
             slides = slides[:6]
@@ -246,16 +330,24 @@ class TemplateWriter:
                 mid = f"{g.get('home')}-{g.get('away')}" if g.get("home") is not None else f"{f.get('hora_py', '')} hs"
                 lines.append(f"• {f['home']['name']} {mid} {f['away']['name']}")
             caption = f"📅 {title}\n\n" + "\n".join(lines) + "\n\n¿Cuál no te perdés? 👇"
-        else:   # NOTICIA (en la práctica requiere clasificador, que es IA)
-            slides = [Slide(titulo=title[:60], cuerpo=" ".join(str(d.get("summary", "")).split()[:25]))]
+        else:   # NOTICIA: respaldo cuando no hay cupo de IA. Solo frases del texto de la fuente, sin inventar.
             import re as _re
-            sentences = [s.strip() for s in _re.split(r"(?<=[.!?])\s+", str(d.get("texto_fuente", ""))) if len(s) > 40]
-            for s in sentences[: max(0, candidate.n_slides - 1)]:
-                slides.append(Slide(titulo="Lo que se sabe" if len(slides) == 1 else "Contexto",
-                                    cuerpo=" ".join(s.split()[:25])))
+            pick = int(hashlib.sha1(candidate.dedupe_key.encode()).hexdigest(), 16)
+            heads = HEADS_NOTICIA[pick % len(HEADS_NOTICIA):] + HEADS_NOTICIA[:pick % len(HEADS_NOTICIA)]
+            summary = " ".join(str(d.get("summary", "")).split())
+            slides = [Slide(titulo=title[:60], cuerpo=" ".join(summary.split()[:25]))]
+            sentences = [s.strip() for s in _re.split(r"(?<=[.!?])\s+", str(d.get("texto_fuente", "")))
+                         if len(s) > 40 and s.strip()[:60] not in summary]
+            for i, s in enumerate(sentences[: max(0, candidate.n_slides - 1)]):
+                slides.append(Slide(titulo=heads[i], cuerpo=" ".join(s.split()[:25])))
             while len(slides) < candidate.n_slides:
-                slides.append(Slide(titulo="Lo que se sabe", cuerpo=" ".join(str(d.get("summary", "")).split()[:25])))
-            caption = f"{title}\n\n¿Qué opinás? 👇"
+                slides.append(Slide(titulo=heads[len(slides) - 1], cuerpo=" ".join(summary.split()[25:50]) or
+                                    "Seguinos para más novedades"))
+            lead = " ".join(summary.split()[:45])
+            caption = f"{CAPTION_NOTICIA[pick % len(CAPTION_NOTICIA)]} {title}\n\n{lead}\n\n" \
+                f"{CIERRE_NOTICIA[(pick // 7) % len(CIERRE_NOTICIA)]}"
+            ents = [_tag(str(e))[:30] for e in d.get("entidades", []) or []]
+            tags = [*[e for e in ents if e][:4], "futbol", "noticias", "ultimomomento", "deportes", "futbolpy"]
         return Pieza(pilar=p, slides=slides, caption=caption[:2000],
                      hashtags=[t for t in dict.fromkeys(tags) if t][:10] or ["futbol"] * 5,
                      datos_usados=["plantilla sin IA"])

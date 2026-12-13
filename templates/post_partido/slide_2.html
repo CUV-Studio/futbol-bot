@@ -7,6 +7,11 @@
 .ev.away { opacity: .92; }
 .ev small { opacity: .75; font-size: 30px; display: block; }
 .empty { font-size: 44px; opacity: .85; }
+.ev .ast { opacity: .8; font-size: 28px; display: block; }
+.py { margin-top: 22px; padding: 16px 24px; border-left: 8px solid var(--highlight); border-radius: 0 14px 14px 0;
+  background: color-mix(in srgb, var(--deep) 70%, transparent); font-size: 34px; }
+.py b { color: var(--highlight); }
+.yel { margin-top: 14px; font-size: 28px; opacity: .8; }
 .t-wrap { max-height: 200px; }
 {% endblock %}
 {% block content %}
@@ -16,11 +21,13 @@
       <div class="ev {{ e.team }}">
         <div class="min">{{ e.minute }}'</div>
         <div class="icon">{% if e.type == "red" %}🟥{% else %}⚽{% endif %}</div>
-        <div>{{ e.player }}{% if e.type == "penalty" %} (p){% elif e.type == "own_goal" %} (e/c){% endif %}<small>{{ data.home.name if e.team == "home" else data.away.name }}</small></div>
+        <div>{{ e.player }}{% if e.type == "penalty" %} (p){% elif e.type == "own_goal" %} (e/c){% endif %}{% if e.assist %}<span class="ast">asist. {{ e.assist }}</span>{% endif %}<small>{{ data.home.name if e.team == "home" else data.away.name }}</small></div>
       </div>
     {% else %}
       <div class="empty">Sin goles en el partido.</div>
     {% endfor %}
   </div>
+  {% for p in data.paraguayos[:3] %}<div class="py">🇵🇾 <b>{{ p.name }}</b> ({{ p.team }}): {{ p.resumen }}</div>{% endfor %}
+  {% if data.yellows %}<div class="yel">🟨 {{ data.yellows|length }} amarilla{{ 's' if data.yellows|length != 1 else '' }}: {{ data.yellows[:6]|map(attribute='player')|join(', ') }}</div>{% endif %}
   {% if slide.cuerpo %}<div class="body fit" style="margin-top:30px;max-height:130px;font-size:38px" data-field="cuerpo">{{ slide.cuerpo }}</div>{% endif %}
 {% endblock %}

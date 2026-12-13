@@ -1,0 +1,114 @@
+{#- Ilustraciones propias de Cancha Sur, estilo bosquejo (trazo a mano alzada con tinta lima y sombreado).
+    Se usan cuando la pieza no tiene una foto libre que nombre al club o jugador. Arte 100 % propio:
+    sin caras reales, escudos ni marcas. El tema sale de Visuals (data.tema_visual) y cada slide del
+    carrusel rota a otra escena del mismo tema para no repetir. -#}
+{% set SECUENCIAS = {
+  "fichaje": ["fichaje", "estadio", "pizarra", "hinchada"],
+  "lesion": ["lesion", "pizarra", "estadio"],
+  "gol": ["gol", "hinchada", "pizarra", "estadio"],
+  "declaracion": ["declaracion", "estadio", "pizarra"],
+  "hinchada": ["hinchada", "estadio", "gol", "pizarra"],
+  "estadio": ["estadio", "hinchada", "pizarra", "gol"],
+  "pizarra": ["pizarra", "estadio", "hinchada", "gol"],
+  "legionarios": ["legionarios", "gol", "estadio", "hinchada"],
+} %}
+
+{% macro ilustracion(tema, index, data) -%}
+{%- set seq = SECUENCIAS.get(tema) or SECUENCIAS["estadio"] -%}
+{%- set escena = seq[(index - 1) % (seq|length)] -%}
+<svg class="ill ill-{{ escena }}{{ ' inner' if index > 1 else '' }}" viewBox="0 0 1080 820" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <defs>
+    <filter id="sk1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="{{ 3 + index }}"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+    <filter id="sk2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="{{ 11 + index }}"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+    <pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="16" style="stroke: var(--accent)" stroke-width="3" opacity=".55"/></pattern>
+    <pattern id="hatch2" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><line x1="0" y1="0" x2="0" y2="22" style="stroke: var(--highlight)" stroke-width="2.5" opacity=".5"/></pattern>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  {#- cada escena se dibuja dos veces con distinto temblor: da el doble trazo de lápiz -#}
+  {% for pase in [1, 2] %}
+  <g filter="url(#sk{{ pase }})" class="pase{{ pase }}">
+  {% if escena == "fichaje" %}
+    {#- camiseta colgada, sin escudo, con dorsal; contrato y firma -#}
+    <path class="fill-h" d="M330 170 L450 120 Q540 185 630 120 L750 170 L860 330 L770 390 L725 330 L725 720 L355 720 L355 330 L310 390 L220 330 Z"/>
+    <path class="ink" d="M330 170 L450 120 Q540 185 630 120 L750 170 L860 330 L770 390 L725 330 L725 720 L355 720 L355 330 L310 390 L220 330 Z"/>
+    <path class="ink thin" d="M450 120 Q540 215 630 120"/>
+    <path class="ink thin" d="M355 330 L355 300 M725 330 L725 300"/>
+    <text x="540" y="560" text-anchor="middle" class="num">{{ data.dorsal or "10" }}</text>
+    <path class="ink thin" d="M540 60 L540 105 M505 60 Q540 30 575 60"/>
+    <rect class="ink thin" x="760" y="560" width="230" height="200" rx="6" transform="rotate(-8 875 660)"/>
+    <path class="ink thin" d="M790 610 L960 588 M792 640 L950 620 M795 670 L930 652"/>
+    <path class="ink gold" d="M800 720 q20 -30 40 0 t40 0 t35 -10"/>
+  {% elif escena == "lesion" %}
+    {#- cruz médica, pulso y bolsa de hielo -#}
+    <circle class="fill-h" cx="540" cy="360" r="230"/>
+    <circle class="ink" cx="540" cy="360" r="230"/>
+    <path class="ink" d="M490 230 h100 v80 h80 v100 h-80 v80 h-100 v-80 h-80 v-100 h80 Z"/>
+    <path class="ink gold" d="M60 700 H330 L370 620 L410 770 L455 560 L500 700 H1020"/>
+    <path class="ink thin" d="M800 170 q70 -40 130 10 q30 60 -20 110 q-70 40 -120 -20 q-30 -50 10 -100 Z"/>
+    <path class="ink thin" d="M830 200 l20 30 M870 190 l15 35 M900 215 l10 30"/>
+  {% elif escena == "gol" %}
+    {#- arco en perspectiva con la red y la pelota entrando -#}
+    <path class="ink" d="M150 640 L150 210 L930 210 L930 640"/>
+    <path class="ink thin" d="M150 210 L260 120 L820 120 L930 210 M260 120 L260 520 M820 120 L820 520 M150 640 L260 520 L820 520 L930 640"/>
+    {% for i in range(1, 12) %}<path class="net" d="M{{ 260 + i * 51 }} 120 L{{ 260 + i * 51 }} 520"/>{% endfor %}
+    {% for i in range(1, 8) %}<path class="net" d="M260 {{ 120 + i * 50 }} L820 {{ 120 + i * 50 }}"/>{% endfor %}
+    <circle class="fill-w" cx="640" cy="330" r="92"/>
+    <circle class="ink" cx="640" cy="330" r="92"/>
+    <path class="ink thin" d="M640 292 l36 26 -14 42 h-44 l-14 -42 Z M640 292 v-54 M676 318 l50 -16 M662 360 l30 44 M618 360 l-30 44 M604 318 l-50 -16"/>
+    <path class="ink gold" d="M120 420 L470 360 M160 480 L480 400 M200 540 L500 445"/>
+  {% elif escena == "declaracion" %}
+    {#- micrófonos de conferencia de prensa -#}
+    <path class="ink" d="M300 760 L420 520 M540 780 L540 500 M780 760 L660 520"/>
+    {% for m in [(420, 430, -14), (540, 400, 0), (660, 430, 14)] %}
+    <g transform="rotate({{ m[2] }} {{ m[0] }} {{ m[1] }})">
+      <rect class="fill-h" x="{{ m[0] - 55 }}" y="{{ m[1] - 170 }}" width="110" height="190" rx="55"/>
+      <rect class="ink" x="{{ m[0] - 55 }}" y="{{ m[1] - 170 }}" width="110" height="190" rx="55"/>
+      <path class="ink thin" d="M{{ m[0] - 55 }} {{ m[1] - 110 }} h110 M{{ m[0] - 55 }} {{ m[1] - 70 }} h110"/>
+      <rect class="ink gold" x="{{ m[0] - 42 }}" y="{{ m[1] + 20 }}" width="84" height="60" rx="8"/>
+    </g>
+    {% endfor %}
+    <path class="ink thin" d="M120 220 q40 -40 80 0 M90 180 q70 -80 140 0 M880 220 q40 -40 80 0 M850 180 q70 -80 140 0"/>
+  {% elif escena == "hinchada" %}
+    {#- tribuna con banderas y humo -#}
+    <path class="fill-h" d="M0 330 Q540 250 1080 330 L1080 820 L0 820 Z"/>
+    {% for r in range(5) %}{% for c in range(15) %}
+      {% set x = c * 76 + (38 if r % 2 else 0) - 10 %}{% set y = 420 + r * 82 %}
+      <circle class="ink thin" cx="{{ x }}" cy="{{ y }}" r="24"/><path class="ink thin" d="M{{ x - 34 }} {{ y + 62 }} q34 -44 68 0"/>
+    {% endfor %}{% endfor %}
+    <path class="ink" d="M230 420 L230 150"/><path class="fill-h2" d="M230 150 q90 -40 180 0 t180 0 v130 q-90 -40 -180 0 t-180 0 Z"/><path class="ink gold" d="M230 150 q90 -40 180 0 t180 0 v130 q-90 -40 -180 0 t-180 0 Z"/>
+    <path class="ink" d="M820 430 L820 200"/><path class="ink" d="M820 200 q70 -30 140 0 v100 q-70 -30 -140 0 Z"/><path class="ink thin" d="M820 233 q70 -30 140 0 M820 266 q70 -30 140 0"/>
+    <path class="ink thin" d="M60 300 q30 -60 80 -30 q40 -50 90 0 q50 -20 50 40 M640 120 q30 -60 80 -30 q40 -50 90 0"/>
+  {% elif escena == "pizarra" %}
+    {#- pizarra táctica: cancha vista de arriba, X y O, flechas -#}
+    <rect class="ink" x="90" y="90" width="900" height="640" rx="10"/>
+    <path class="ink thin" d="M540 90 V730 M90 270 h140 v280 h-140 M990 270 h-140 v280 h140"/>
+    <circle class="ink thin" cx="540" cy="410" r="85"/>
+    {% for p in [(300, 220), (300, 600), (420, 410), (470, 250), (470, 570)] %}<circle class="ink gold" cx="{{ p[0] }}" cy="{{ p[1] }}" r="26"/>{% endfor %}
+    {% for p in [(700, 230), (760, 410), (700, 590), (860, 330), (860, 500)] %}<path class="ink" d="M{{ p[0] - 22 }} {{ p[1] - 22 }} l44 44 M{{ p[0] + 22 }} {{ p[1] - 22 }} l-44 44"/>{% endfor %}
+    <path class="ink gold dash" d="M470 250 Q600 170 700 300 M420 410 Q560 470 650 420 M470 570 Q620 680 760 560"/>
+    <path class="ink gold" d="M688 284 l14 18 l-22 4 M640 410 l12 10 l-14 8 M748 552 l14 8 l-12 12"/>
+  {% elif escena == "legionarios" %}
+    {#- globo con meridianos y ruta de avión -#}
+    <circle class="fill-h" cx="540" cy="400" r="300"/>
+    <circle class="ink" cx="540" cy="400" r="300"/>
+    <ellipse class="ink thin" cx="540" cy="400" rx="130" ry="300"/><ellipse class="ink thin" cx="540" cy="400" rx="230" ry="300"/>
+    <path class="ink thin" d="M240 400 H840 M275 260 H805 M275 540 H805"/>
+    <path class="ink gold dash" d="M430 600 Q300 300 700 220"/>
+    <circle class="ink gold" cx="430" cy="600" r="16"/>
+    <path class="ink gold" d="M700 220 l-60 -10 l20 25 l-25 25 l30 -5 l20 25 l5 -40 Z"/>
+  {% else %}
+    {#- estadio de noche: tribunas, torres de luz y cancha en perspectiva -#}
+    <ellipse cx="160" cy="120" rx="200" ry="160" fill="url(#glow)" opacity=".5"/><ellipse cx="920" cy="120" rx="200" ry="160" fill="url(#glow)" opacity=".5"/>
+    <path class="ink" d="M160 380 V60 M920 380 V60"/>
+    <rect class="ink thin" x="100" y="40" width="120" height="70"/><rect class="ink thin" x="860" y="40" width="120" height="70"/>
+    <path class="ink thin" d="M130 40 v70 M160 40 v70 M190 40 v70 M890 40 v70 M920 40 v70 M950 40 v70"/>
+    <path class="fill-h" d="M0 420 Q540 300 1080 420 L1080 520 Q540 420 0 520 Z"/>
+    <path class="ink" d="M0 420 Q540 300 1080 420 M0 520 Q540 420 1080 520 M0 340 Q540 230 1080 340"/>
+    <path class="ink thin" d="M0 380 Q540 265 1080 380 M0 470 Q540 360 1080 470"/>
+    <path class="ink" d="M120 800 L330 540 L750 540 L960 800"/>
+    <path class="ink thin" d="M540 540 V800 M445 620 a95 40 0 1 0 190 0 a95 40 0 1 0 -190 0"/>
+  {% endif %}
+  </g>
+  {% endfor %}
+</svg>
+{%- endmacro %}

@@ -72,7 +72,10 @@ class SlideBuilder:
         """Lista de (template, contexto extra) en el orden del carrusel."""
         slides = piece.get("slides", [])
         if pillar == "POST_PARTIDO":
-            return [(f"post_partido/slide_{i}.html", {"slide": slides[i - 1]}) for i in range(1, 5)]
+            from ..pillars.match_facts import SLIDES_ORDEN
+            names = list(data.get("plan") or SLIDES_ORDEN)[: len(slides)]
+            return [(f"post_partido/slide_{SLIDES_ORDEN.index(n) + 1}.html", {"slide": slides[i]})
+                    for i, n in enumerate(names)]
         if pillar == "PREVIA":
             return [("previa/slide_1.html", {"slide": slides[0]})]
         if pillar in ("NOTICIA", "HISTORIA_DATO"):
@@ -101,10 +104,11 @@ class SlideBuilder:
         brand["colors"] = {k: theme.get(k, v) for k, v in brand["colors"].items()} if brand["colors"] else theme
         cta = self._cta(key)
         html = []
-        # una foto distinta por slide: la principal (persona o club) en la portada y los fondos en el resto
+        # una foto distinta por slide: la principal (persona o club) en la portada y los fondos en el resto.
+        # Sin repetir: los slides que se quedan sin foto llevan la ilustración propia del tema (arte.html).
         photos = ([data["photo"]] if (data.get("photo") or {}).get("uri") else []) + list(data.get("backgrounds") or [])
         for idx, (tpl, extra) in enumerate(pages, 1):
-            page_data = {**data, "photo": photos[(idx - 1) % len(photos)]} if photos else data
+            page_data = {**data, "photo": photos[idx - 1] if idx - 1 < len(photos) else {}}
             ctx = {
                 "data": page_data,
                 "piece": piece,

@@ -1,0 +1,322 @@
+"""Pedidos a demanda: una pieza puntual que pide el editor.
+
+Dos caminos, gratis y sin servidor:
+1. Workflow manual "pedido" (Actions → pedido → Run workflow): llena tema, texto, formato y fotos.
+   Llega acá por las variables PEDIDO_* de entorno.
+2. Mensaje al bot de Telegram: "pedido: <tema> | <dato 1> | <dato 2>". Se lee en la siguiente corrida
+   (el disparador externo corre cada 10 min) junto con las aprobaciones.
+
+Reglas:
+- Solo se usan los datos que da el editor (texto) o el texto de un link que él pase (fuente verificable).
+  Sin datos ni link no se arma nada: no hay nada que inventar.
+- La pieza SIEMPRE pasa por la aprobación de Telegram (✅/❌), aunque PUBLISH_MODE=auto.
+- Mismo estilo que el resto: plantilla "historia", escudo del equipo, fotos de assets/fotos/<carpeta>/
+  (con su crédito) o fondos libres de Wikimedia, y créditos al final del caption.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import logging
+import re
+import unicodedata
+from datetime import timedelta
+from typing import Any
+
+from ..clock import iso, parse_iso
+from ..context import Context
+from ..media.photos import OWN_DIR
+from .base import Candidate
+from .common import enqueue
+
+log = logging.getLogger(__name__)
+
+PREFIX = "PEDIDO:"
+FORMATOS = ("post", "carrusel", "dato")
+OPTION_RE = re.compile(r"^\s*(formato|fotos?|equipo|fuente|link|etiqueta)\s*[:=]\s*(.+?)\s*$", re.I)
+URL_RE = re.compile(r"^https?://\S+$", re.I)
+CONFIRM_RE = re.compile(r"^\s*(✅|❌)\s*pedido\s*#([0-9a-f]{4})", re.I)
+TRIGGER_RE = re.compile(r"^\s*/?pedido(?:@\w+)?\b\s*[:\-–]?\s*", re.I)
+
+AYUDA = (
+    "Para pedir una pieza escribime así (una sola línea o varias):\n\n"
+    "pedido: Tema de la pieza | dato 1 | dato 2 | dato 3\n"
+    "formato: carrusel   (post, carrusel o dato)\n"
+    "fotos: nombre-de-carpeta   (opcional, de assets/fotos/)\n"
+    "equipo: Olimpia   (opcional, para el escudo)\n"
+    "fuente: ABC Color   (opcional)\n"
+    "link: https://…   (opcional: uso solo lo que dice esa nota)\n\n"
+    "Uso solo los datos que me pasás o los del link. Te llega para aprobar con ✅/❌ como siempre."
+)
+
+
+class PedidoInvalido(ValueError):
+    pass
+
+
+def slug(text: str, max_len: int = 40) -> str:
+    t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:max_len].strip("-") or "pedido"
+
+
+def is_pedido(text: str) -> bool:
+    return bool(TRIGGER_RE.match(text or ""))
+
+
+def parse_message(text: str) -> dict[str, str]:
+    """'pedido: tema | dato | dato\\nformato: carrusel' → {tema, texto, formato, fotos, equipo, fuente, link}."""
+    body = TRIGGER_RE.sub("", text or "", count=1)
+    out: dict[str, str] = {}
+    facts: list[str] = []
+    tema = ""
+    for raw in re.split(r"[\n|]", body):
+        part = raw.strip(" •-\t")
+        if not part:
+            continue
+        opt = OPTION_RE.match(part)
+        if opt:
+            key = opt.group(1).lower()
+            out["fotos" if key.startswith("foto") else key] = opt.group(2)
+        elif URL_RE.match(part):
+            out["link"] = part
+        elif not tema:
+            tema = part
+        else:
+            facts.append(part)
+    out["tema"] = tema
+    out["texto"] = " | ".join(facts)
+    return out
+
+
+def split_facts(texto: str) -> list[str]:
+    """Datos del editor: separados por '|' o por renglón; si viene un solo bloque, por oraciones."""
+    parts = [p.strip(" •-\t") for p in re.split(r"[\n|]", texto or "")]
+    parts = [p for p in parts if p]
+    if len(parts) == 1 and len(parts[0].split()) > 30:
+        parts = [s.strip() for s in re.split(r"(?<=[.!?])\s+", parts[0]) if s.strip()]
+    return parts[:8]
+
+
+def _sentences(text: str, n: int) -> list[str]:
+    out = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text or "") if len(s.strip()) > 40]
+    return out[:n]
+
+
+def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate:
+    """Arma el candidato o explica qué falta (PedidoInvalido). No inventa nada."""
+    tema = " ".join((req.get("tema") or "").split())[:90]
+    if not tema:
+        raise PedidoInvalido("Falta el tema. Ejemplo: pedido: Olimpia campeón | dato 1 | dato 2")
+    formato = (req.get("formato") or "carrusel").strip().lower()
+    if formato not in FORMATOS:
+        formato = "carrusel"
+    facts = split_facts(req.get("texto", ""))
+    link = (req.get("link") or "").strip()
+    texto_fuente = ""
+    if link:
+        if not URL_RE.match(link):
+            raise PedidoInvalido(f"El link no parece válido: {link[:80]}")
+        texto_fuente = _fetch(ctx, link)
+        if not texto_fuente and not facts:
+            raise PedidoInvalido("No pude leer el texto de ese link y no pasaste datos. Pasame los datos "
+                                 "separados por | o probá con otro link.")
+    if not facts and not texto_fuente:
+        raise PedidoInvalido("Necesito al menos un dato (separados por |) o un link a una nota: "
+                             "solo uso lo que me pasás, no invento.")
+    if not facts:   # solo link: los hechos salen del texto de la nota
+        facts = _sentences(texto_fuente, 5) or [texto_fuente[:240]]
+    fotos = slug(req.get("fotos", ""), 60) if req.get("fotos") else ""
+    equipo = (req.get("equipo") or "").strip()[:60]
+    if not fotos and equipo and has_photos(ctx, slug(equipo, 60)):
+        fotos = slug(equipo, 60)   # fotos que mandaste por Telegram (o subiste) para ese equipo
+    if fotos and not has_photos(ctx, fotos):
+        log.warning("pedido: la carpeta assets/fotos/%s no existe; se usan fondos libres", fotos)
+        ctx.notifier.send("WARN", f"Pedido «{tema}»: no encontré la carpeta assets/fotos/{fotos}/. "
+                          "Uso fondos libres (Wikimedia). Podés mandarme la foto por acá con el pie «foto: carpeta».")
+        fotos = ""
+    n = 1 if formato == "post" else max(2, min(6, len(facts) + 1))
+    stamp = ctx.clock.to_local(ctx.now).strftime("%Y%m%d%H%M")
+    key = f"{PREFIX}{slug(tema)}:{stamp}"
+    fuente = (req.get("fuente") or "").strip()[:120] or link
+    data: dict[str, Any] = {
+        "pedido": True, "origen": origen, "tema": tema, "facts": facts, "formato": "dato" if formato == "dato"
+        else "pedido", "formato_pedido": formato, "fuente": fuente, "link": link,
+        "equipo": equipo or None, "carpeta_fotos": fotos,
+        "etiqueta": (req.get("etiqueta") or "").strip()[:28] or ("Dato curioso" if formato == "dato" else "Especial"),
+        "topic_key": f"pedido-{slug(tema)}",
+    }
+    if texto_fuente:
+        data["texto_fuente"] = texto_fuente
+    hours = float(ctx.settings.get("pedidos", "expire_hours", 24))
+    return Candidate(
+        dedupe_key=key, pillar="HISTORIA_DATO", priority_score=int(ctx.settings.get("pedidos", "priority", 95)),
+        expires_at=ctx.now + timedelta(hours=hours), title=tema[:60], topic_key=None, template="historia",
+        data=data, n_slides=n,
+    )
+
+
+def has_photos(ctx: Context, folder: str) -> bool:
+    roots = [OWN_DIR, ctx.store.root / "fotos"]
+    return any((r / folder).is_dir() and any((r / folder).iterdir()) for r in roots)
+
+
+def _fetch(ctx: Context, url: str) -> str:
+    try:
+        if ctx.rss is not None:
+            return str(ctx.rss.fetch_article(url, 2500) or "")
+        from ..sources.rss import RSSReader
+        return RSSReader([], ctx.settings.section("news")).fetch_article(url, 2500)
+    except Exception as exc:  # noqa: BLE001 - un link roto no tumba el run
+        log.info("pedido: no se pudo leer el link (%s)", type(exc).__name__)
+        return ""
+
+
+def from_env(ctx: Context) -> dict[str, str] | None:
+    env = ctx.settings.env
+    tema = str(env.get("PEDIDO_TEMA", "") or "").strip()
+    if not tema:
+        return None
+    return {k: str(env.get(f"PEDIDO_{k.upper()}", "") or "").strip()
+            for k in ("tema", "texto", "formato", "fotos", "equipo", "fuente", "link", "etiqueta")}
+
+
+def add(ctx: Context, req: dict[str, str], origen: str) -> tuple[bool, str]:
+    """Encola el pedido. Devuelve (ok, mensaje para el editor)."""
+    try:
+        cand = build_candidate(ctx, req, origen)
+    except PedidoInvalido as exc:
+        return False, f"⚠️ No pude armar el pedido: {exc}"
+    enqueue(ctx, cand)
+    fmt = cand.data["formato_pedido"]
+    n = cand.n_slides
+    log.info("pedido encolado: %s (%s, %s slides)", cand.dedupe_key, fmt, n)
+    return True, (f"📝 Pedido recibido: «{cand.title}» ({fmt}, {n} {'slide' if n == 1 else 'slides'}). "
+                  "Lo armo ahora y te llega acá para aprobar con ✅/❌.")
+
+
+def queued(ctx: Context) -> list[Any]:
+    return [q for q in ctx.state.queue if q.dedupe_key.startswith(PREFIX)]
+
+
+# ---- pedidos por nota de voz ----------------------------------------------------------------
+MAX_AUDIO_SECONDS = 180          # notas más largas: se pide que lo escriba o lo parta
+MAX_AUDIO_BYTES = 8 * 1024 * 1024
+VOZ_TTL_HOURS = 12
+
+
+def _tg(ctx: Context) -> tuple[str, str]:
+    token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")
+    return (f"https://api.telegram.org/bot{token}" if token else ""), ctx.settings.secret("TELEGRAM_CHAT_ID")
+
+
+def _send(ctx: Context, text: str, reply_to: Any = None, markup: dict[str, object] | None = None) -> int | None:
+    base, chat = _tg(ctx)
+    if not base or not chat:
+        ctx.notifier.send("INFO", text)
+        return None
+    body: dict[str, Any] = {"chat_id": chat, "text": text[:4000]}
+    if reply_to:
+        body["reply_to_message_id"] = reply_to
+    if markup is not None:
+        body["reply_markup"] = markup
+    try:
+        r = ctx.notifier.client.post(f"{base}/sendMessage", json=body)
+        return int(((r.json() or {}).get("result") or {}).get("message_id", 0)) or None
+    except Exception as exc:  # noqa: BLE001
+        log.info("telegram (pedido por voz): %s", type(exc).__name__)
+        return None
+
+
+def _keyboard(ctx: Context) -> dict[str, object]:
+    from ..notify import approvals
+    return approvals.keyboard(approvals.pending_jobs(ctx), list((ctx.state.pedidos_voz or {}).keys()))
+
+
+def _transcriber(ctx: Context) -> Any:
+    if hasattr(ctx.writer, "transcribe_pedido"):
+        return ctx.writer
+    key = ctx.settings.secret("GEMINI_API_KEY")
+    if not key:
+        return None
+    from ..ai.gemini import GeminiAI
+    return GeminiAI(ctx.settings.section("ai"), key)
+
+
+def _download(ctx: Context, file_id: str) -> bytes:
+    base, _ = _tg(ctx)
+    r = ctx.notifier.client.get(f"{base}/getFile", params={"file_id": file_id})
+    path = ((r.json() or {}).get("result") or {}).get("file_path") if r.status_code == 200 else None
+    if not path:
+        raise RuntimeError(f"getFile respondió {r.status_code}")
+    token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")
+    f = ctx.notifier.client.get(f"https://api.telegram.org/file/bot{token}/{path}", timeout=60)
+    if f.status_code != 200:
+        raise RuntimeError(f"descarga respondió {f.status_code}")
+    return f.content
+
+
+def entendi(req: dict[str, str], code: str) -> str:
+    facts = split_facts(req.get("texto", ""))
+    lines = [f"🎙️ Entendí este pedido (#{code}):", "", f"Tema: {req.get('tema')}"]
+    lines += ["Datos:", *[f"• {f}" for f in facts]] if facts else ["Datos: (ninguno)"]
+    lines.append(f"Formato: {req.get('formato') or 'carrusel'}")
+    if req.get("equipo"):
+        lines.append(f"Equipo: {req['equipo']}")
+    if req.get("fuente"):
+        lines.append(f"Fuente: {req['fuente']}")
+    lines += ["", f"¿Lo armo así? Tocá «✅ pedido #{code}» o «❌ pedido #{code}», o respondé sí / no a este mensaje.",
+              "Si entendí mal, tocá ❌ y mandalo de nuevo (o escribilo: pedido: tema | dato | dato)."]
+    return "\n".join(lines)
+
+
+def handle_voice(ctx: Context, voice: dict[str, Any]) -> bool:
+    """Transcribe la nota de voz y pide confirmación de lo entendido. True si quedó esperando el ✅."""
+    msg_id = voice.get("message_id")
+    escribilo = "Escribilo así: pedido: tema | dato 1 | dato 2"
+    if int(voice.get("duration") or 0) > MAX_AUDIO_SECONDS or int(voice.get("file_size") or 0) > MAX_AUDIO_BYTES:
+        _send(ctx, f"⚠️ El audio es muy largo (máx. {MAX_AUDIO_SECONDS // 60} min): partilo en dos. {escribilo}", msg_id)
+        return False
+    ai = _transcriber(ctx)
+    if ai is None:
+        _send(ctx, f"⚠️ No puedo escuchar audios: falta el secreto GEMINI_API_KEY. {escribilo}", msg_id)
+        return False
+    try:
+        audio = _download(ctx, str(voice.get("file_id", "")))
+        out = ai.transcribe_pedido(audio, str(voice.get("mime_type") or "audio/ogg"))
+    except Exception as exc:  # noqa: BLE001 - sin cupo, red o salida inválida: se avisa y listo
+        cupo = "429" in str(exc) or "sin cupo" in str(exc)
+        log.warning("pedido por voz: no se pudo transcribir (%s)", str(exc)[:120])
+        _send(ctx, ("⚠️ Ahora no tengo cupo gratis para escuchar audios. " if cupo else
+                    "⚠️ No pude entender el audio. ") + escribilo, msg_id)
+        return False
+    if not out.tema.strip():
+        _send(ctx, f"⚠️ No entendí un pedido en el audio. Escuché: «{out.transcripcion[:300]}». {escribilo}", msg_id)
+        return False
+    req = {"tema": out.tema.strip(), "texto": " | ".join(d.strip() for d in out.datos if d.strip()),
+           "formato": out.formato, "equipo": out.equipo.strip(), "fuente": out.fuente.strip()}
+    code = hashlib.sha1(str(voice.get("file_unique_id") or voice.get("file_id")).encode()).hexdigest()[:4]
+    ctx.state.pedidos_voz[code] = {"req": req, "at": iso(ctx.now), "transcripcion": out.transcripcion[:1000]}
+    sent = _send(ctx, entendi(req, code), msg_id, _keyboard(ctx))
+    ctx.state.pedidos_voz[code]["msg_id"] = sent
+    return True
+
+
+def handle_confirmation(ctx: Context, ok: bool, code: str) -> bool:
+    """✅/❌ a lo entendido de un audio. Con ✅ se encola el pedido (después viene la aprobación de la pieza)."""
+    p = (ctx.state.pedidos_voz or {}).pop(code, None)
+    if p is None:
+        _send(ctx, f"Ese pedido (#{code}) ya no está pendiente.", markup=_keyboard(ctx))
+        return False
+    if not ok:
+        _send(ctx, f"❌ Pedido #{code} descartado. Mandalo de nuevo cuando quieras.", p.get("msg_id"), _keyboard(ctx))
+        return False
+    added, msg = add(ctx, dict(p["req"]), "voz")
+    _send(ctx, msg if added else f"{msg}\n\n{AYUDA}", p.get("msg_id"), _keyboard(ctx))
+    return added
+
+
+def expire_voice(ctx: Context) -> None:
+    for code, p in list((ctx.state.pedidos_voz or {}).items()):
+        at = parse_iso(p.get("at"))
+        if at is None or ctx.now - at > timedelta(hours=VOZ_TTL_HOURS):
+            del ctx.state.pedidos_voz[code]

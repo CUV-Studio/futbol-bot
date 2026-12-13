@@ -159,12 +159,28 @@ def extract_events(raw: dict[str, Any]) -> list[dict[str, Any]]:
         minute = str(t.get("elapsed", ""))
         if t.get("extra"):
             minute += f"+{t['extra']}"
-        out.append({
+        ev = {
             "minute": minute,
             "type": kind,
             "player": (e.get("player") or {}).get("name", ""),
             "team": "home" if (e.get("team") or {}).get("id") == home_id else "away",
-        })
+        }
+        assist = str((e.get("assist") or {}).get("name") or "").strip()
+        if kind in ("goal", "penalty") and assist:
+            ev["assist"] = assist
+        out.append(ev)
+    return out
+
+
+def extract_yellows(raw: dict[str, Any]) -> list[dict[str, Any]]:
+    """Amarillas del partido (las rojas ya van en extract_events)."""
+    home_id = ((raw.get("teams") or {}).get("home") or {}).get("id")
+    out = []
+    for e in raw.get("events", []) or []:
+        if e.get("type") == "Card" and e.get("detail") == "Yellow Card":
+            t = e.get("time") or {}
+            out.append({"minute": str(t.get("elapsed", "")), "player": (e.get("player") or {}).get("name", ""),
+                        "team": "home" if (e.get("team") or {}).get("id") == home_id else "away"})
     return out
 
 

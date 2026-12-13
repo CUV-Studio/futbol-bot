@@ -58,6 +58,23 @@ def validate_jpeg(path: Path, width: int, height: int, max_bytes: int) -> None:
             raise RenderError(f"{path.name}: relación/ancho fuera de lo que acepta Instagram")
 
 
+def visible_text(html: str) -> str:
+    import re
+
+    body = re.sub(r"(?is)<(style|script)[^>]*>.*?</\1>", " ", html)
+    return " ".join(re.sub(r"<[^>]+>", " ", body).split())
+
+
+def check_placeholders(pages: list[str]) -> None:
+    """Ningún slide puede llevar texto de relleno ("no disponible", "sin datos"): la pieza no llega a aprobación."""
+    from ..ai.validators import placeholder_text
+
+    for i, html in enumerate(pages, 1):
+        found = placeholder_text([visible_text(html)])
+        if found:
+            raise RenderError(f"slide {i} con texto de relleno «{found}»: la pieza no se envía")
+
+
 class Renderer:
     def __init__(self, templates_dir: Path, render_cfg: dict[str, Any], out_dir: Path, logos: LogoCache) -> None:
         self.builder = SlideBuilder(templates_dir, render_cfg)
@@ -112,6 +129,7 @@ class Renderer:
 
     def render(self, key: str, pillar: str, piece: dict[str, Any], data: dict[str, Any]) -> list[Path]:
         pages = self.html_pages(pillar, piece, data, key)
+        check_placeholders(pages)
         browser = self._ensure_browser()
         safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in key)
         folder = self.out_dir / safe
@@ -140,3 +158,35 @@ class Renderer:
             ctx.close()
         log.info("render %s: %s slides", key, len(paths))
         return paths
+
+    # ---- historia vertical (Instagram Stories) --------------------------------------------
+    def render_story(self, key: str, cover: Path, label: str, cta: str = "Mirá el post completo en el perfil") -> Path:
+        """Historia 1080x1920 a partir de la portada ya renderizada (lo aprobado es lo que se muestra)."""
+        import base64
+
+        from markupsafe import Markup, escape
+
+        b = self.builder
+        cover_uri = "data:image/jpeg;base64," + base64.b64encode(cover.read_bytes()).decode()
+        words = cta.split()
+        cta_html = Markup(" ".join(str(escape(w)) for w in words[:-2]) + " <span>"
+                          + " ".join(str(escape(w)) for w in words[-2:]) + "</span>")
+        html = b.env.get_template("story.html").render(
+            fonts=b.fonts, theme=b._theme(key), cover=cover_uri, label=label, cta_html=cta_html,
+            handle=str(self.cfg.get("brand_handle", "")))
+        browser = self._ensure_browser()
+        safe = "".join(c if c.isalnum() or c in "-_" else "_" for c in key)
+        folder = self.out_dir / safe
+        folder.mkdir(parents=True, exist_ok=True)
+        ctx = browser.new_context(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
+        try:
+            page = ctx.new_page()
+            page.set_content(html, wait_until="load")
+            page.evaluate("document.fonts.ready.then(() => true)")
+            png = page.screenshot(type="png", full_page=False)
+        finally:
+            ctx.close()
+        path = folder / "story.jpg"
+        path.write_bytes(to_jpeg(png, int(self.cfg.get("jpeg_quality", 90)), 1080, 1920,
+                                 int(self.cfg.get("max_bytes", 8_000_000))))
+        return path

@@ -13,3 +13,7 @@ feeds:
   - {name: mundo_deportivo, label: "Mundo Deportivo", url: "https://www.mundodeportivo.com/rss/futbol", lang: es, weight: 0.9, enabled: true, trusted: false}
   - {name: sport, label: "Sport", url: "https://www.sport.es/es/rss/futbol/rss.xml", lang: es, weight: 0.9, enabled: false, trusted: false}
   - {name: bbc, label: "BBC Sport", url: "https://feeds.bbci.co.uk/sport/football/rss.xml", lang: en, weight: 0.9, enabled: true, trusted: true}
+  # Paraguay (13-dic-2026, probados desde Actions). Última Hora, Hoy, Versus, Tigo Sports y D10 no publican RSS.
+  - {name: abc_futbol, label: "ABC Color", url: "https://www.abc.com.py/arc/outboundfeeds/rss/deportes/futbol/", lang: es, weight: 1.2, enabled: true, trusted: false}
+  - {name: lanacion, label: "La Nación", url: "https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml", lang: es, weight: 1.1, enabled: true, trusted: false, link_contains: ["/deportes", "/futbol"]}
+  - {name: apf_news, label: "APF", url: "https://www.apf.org.py/rss", lang: es, weight: 1.1, enabled: true, trusted: true}

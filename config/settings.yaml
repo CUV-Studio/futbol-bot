@@ -63,13 +63,24 @@ news:
   feed_timeout_seconds: 10
   feed_degraded_after: 5
   degraded_retry_minutes: 60
-  max_items_to_classify: 12       # por run, para acotar gasto
+  max_items_to_classify: 16       # por run (el resto queda para la próxima vuelta)
+  classify_batch_size: 8          # noticias por pedido a la IA: 16 noticias = 2 pedidos en vez de 16
+  similar_titles_threshold: 0.6   # titulares así de parecidos a uno ya visto se descartan sin gastar IA
 
 historia:
   topic_block_days: 60
   entity_block_days: 14
   min_slides: 4
   max_slides: 6
+
+# Aprender de tus rechazos por Telegram (learning.py). Por Telegram: "olvidar rechazos" borra lo aprendido.
+aprendizaje:
+  min_rechazos_tema: 2        # una entidad (club, jugador) con 2+ ❌ por tema y pocas ✅ deja de entrar en noticias
+  bloqueo_tema_dias: 180      # una historia rechazada por el tema no vuelve en este tiempo
+  min_decisiones_medio: 5     # un medio con 5+ decisiones y más del 60 % de ❌ por tema baja 10 puntos
+  max_rechazo_medio: 0.6
+  penalidad_medio: 10
+  max_notas_redactor: 8       # notas de estilo que se suman a las instrucciones del redactor
 
 ai:
   model_filter: claude-haiku-5-5
@@ -86,7 +97,16 @@ ai:
     claude-sonnet-5-5: [2.0, 10.0]
   max_words_per_slide: 25
   allowed_names: [Cancha, Sur, Instagram, Facebook]   # nombres que pueden aparecer aunque no estén en la fuente
-  gemini_min_interval_seconds: 5   # plan gratis: ~10-15 pedidos/min; espaciar evita el error 429
+  gemini_min_interval_seconds: 5   # mínimo entre pedidos; además se respeta el rpm de cada modelo
+  gemini_max_wait_seconds: 60      # ante un 429 "por minuto" se espera lo que pide Google, hasta esto
+  # Cupo gratis de Gemini [SUPUESTO dic-2026, verificalo en aistudio.google.com → Rate limits]. Cada modelo tiene
+  # su propio cupo diario (se reinicia 05:00 hora PY). Se prueban en este orden; "reparto" divide el cupo diario
+  # de cada modelo entre redacción, clasificación de noticias y audio (pedidos por voz).
+  gemini_modelos:
+    gemini-3.8-flash: {rpd: 20, rpm: 5, reparto: {redaccion: 0.7, audio: 0.3}}
+    gemini-3.5-flash-lite: {rpd: 500, rpm: 15, reparto: {clasificacion: 0.5, redaccion: 0.4, audio: 0.1}}
+  plantilla_si_no_hay_cupo: true   # sin cupo en ningún modelo: plantilla (redacción) y palabras clave (noticias)
+  cache_redaccion_horas: 24        # la misma pieza no se vuelve a pedir a la IA en este tiempo
   max_title_chars: 60
   max_caption_chars: 2200
   hashtags_min: 5
@@ -104,7 +124,31 @@ render:
     - "Paraguay national football team"
     - "football stadium aerial view"
     - "football fans flares"
-    - "soccer ball net goal"
+  # Pilares que pueden usar el banco genérico. En el resto (noticias, previas, legionarios), si no hay una foto
+  # libre que nombre al club o jugador, va una ilustración propia según el tema (templates/arte.html).
+  fondos_genericos_en: [HISTORIA_DATO]
+  # Tratamiento de las fotos libres, alternado por slide: duo, gold, mono, soft (duotonos de marca) y
+  # lapiz / comic (la foto pasa a bosquejo o historieta). Ej.: [lapiz, comic] para que todo parezca dibujado.
+  estilos_foto: [duo, gold, mono, soft]
+  # Foto principal (persona o club) de la portada: "natural" = a color con el grade de la cuenta (como un medio
+  # deportivo). También acepta duo, gold, mono, soft, lapiz o comic.
+  estilo_portada: natural
+  # Persona o apodo -> equipo, para poner el escudo correcto aunque la noticia no nombre al club.
+  # Los escudos que no estén en las fuentes libres se cargan a mano en assets/escudos/<club>.png.
+  alias_equipos:
+    Gustavo Alfaro: Paraguay
+    Albirroja: Paraguay
+    Selección paraguaya: Paraguay
+    Selección de Paraguay: Paraguay
+    Selección Paraguaya de Fútbol: Paraguay
+    Club Olimpia: Olimpia
+    Decano: Olimpia
+    Club Cerro Porteño: Cerro Porteño
+    Ciclón: Cerro Porteño
+    Club Libertad: Libertad
+    Gumarelo: Libertad
+    Club Guaraní: Guaraní
+    Club Nacional: Nacional
   width: 1080
   height: 1350
   jpeg_quality: 90
@@ -127,6 +171,15 @@ render:
     - {slide: "Mandáselo a ese amigo hincha 📲", caption: "📲 Mandáselo a quien tiene que verlo."}
     - {slide: "Guardalo para tenerlo a mano 🔖", caption: "🔖 Guardalo para después."}
     - {slide: "Dejanos tu opinión en comentarios 💬", caption: "💬 ¿Vos qué decís? Te leemos."}
+
+# Historias verticales de Instagram (APAGADAS por defecto; variable HISTORIAS_IG=true o activa: true).
+# Después de cada post publicado sale una historia 1080x1920 con su portada y la invitación a verlo en el perfil.
+historias:
+  activa: false
+  pilares: [NOTICIA, POST_PARTIDO, PREVIA, HISTORIA_DATO]
+  max_por_dia: 6
+  max_horas: 6              # solo posts publicados hace menos de esto
+  tambien_facebook: false   # además, como historia de la Página de Facebook
 
 media:
   folder: football-bot
@@ -165,9 +218,26 @@ breakers:
   open_hours: 2
   max_opens_per_day: 3
 
+# Aprobación mixta (APAGADA por defecto; se prende con la variable APROBACION_MIXTA=true o con activa: true).
+# Solo actúa en modo aprobación. Los tipos de tipos_auto se publican solos si venís aprobando casi todo de ese tipo.
+# Noticias, resultados y pedidos SIEMPRE piden ✅. Por Telegram: "pausa auto", "reanudar auto", "estado auto".
+aprobacion_mixta:
+  activa: false
+  tipos_auto: [dato_curioso, historia]
+  ventana: 10                    # se miran las últimas 10 decisiones de ese tipo
+  min_aprobadas_pct: 80          # al menos 8 de 10 aprobadas
+  sin_rechazo_texto_ultimas: 5   # y ningún rechazo por el texto en las últimas 5
+  max_auto_por_dia: 3            # tope de piezas automáticas por día
+
 # Modo aprobación (variable PUBLISH_MODE=approval, por defecto): cada pieza llega a Telegram con
 # botones Aprobar / Rechazar y solo se publica lo aprobado. Con PUBLISH_MODE=auto publica solo.
 approval:
   ttl_hours: 12        # si no respondés en este tiempo (o antes, si la noticia caduca), no se publica
   max_pending: 4       # piezas esperando respuesta a la vez; mientras tanto no se generan más
   max_per_day: 14      # pedidos de aprobación por día como máximo
+
+# Pedidos a demanda (workflow "pedido" o mensaje "pedido: tema | dato" al bot de Telegram).
+# Se arman en la corrida en que llegan, sin esperar turno, y SIEMPRE piden aprobación (✅/❌).
+pedidos:
+  expire_hours: 24     # si en este tiempo no se pudo armar, se descarta
+  priority: 95

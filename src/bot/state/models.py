@@ -100,11 +100,17 @@ class Job(_M):
     last_error: str | None = None
     render_attempts: int = 0
     counted: bool = False         # ya sumó al tope diario
+    story_status: str = ""        # historia vertical: "" | PUBLISHING | DONE | DRY | SKIPPED | FAILED
+    story_ig_id: str | None = None
+    story_at: str | None = None
     approval: str = ""            # modo aprobación: "" | PENDING | APPROVED | REJECTED | EXPIRED
     approval_token: str = ""
     approval_msg_id: int | None = None
     approval_sent_at: str | None = None
     approval_decided_at: str | None = None
+    visual_source: str = ""       # de dónde salió la imagen de portada: propia | partido | persona | club | bosquejo
+    reject_reason: str = ""       # motivo al rechazar en Telegram: foto | diseno | texto | tema
+    reject_note: str = ""         # lo que escribiste al rechazar ("muy largo", "no me interesa"): lo aprende el bot
     errors: int = 0
 
 
@@ -143,17 +149,27 @@ class State(_M):
     queue: list[QueueItem] = Field(default_factory=list)
     topics: dict[str, str] = Field(default_factory=dict)         # topic_key -> fecha PY
     entities: dict[str, str] = Field(default_factory=dict)       # entidad -> fecha PY
+    aprendizaje: dict[str, Any] = Field(default_factory=dict)    # decisiones de Telegram (learning.py)
     feeds: dict[str, FeedState] = Field(default_factory=dict)
     alerts: dict[str, str] = Field(default_factory=dict)         # alert_key -> último envío UTC
     circuit_breakers: dict[str, Breaker] = Field(default_factory=dict)
     standings_cache: dict[str, dict[str, Any]] = Field(default_factory=dict)
+    # Cupo gratis de Gemini: uso del día de Google (por modelo y tarea), historial de 30 días y cache de redacción
+    ai_quota: dict[str, Any] = Field(default_factory=dict)
+    ai_usage_history: list[dict[str, Any]] = Field(default_factory=list)
+    ai_cache: dict[str, Any] = Field(default_factory=dict)
     publish_blocked_until: str | None = None                     # p. ej. token inválido / rate limit
     recent_titles: list[dict[str, str]] = Field(default_factory=list)  # para dedupe semántico (48 h)
+    auto_aprob: dict[str, Any] = Field(default_factory=dict)   # aprobación mixta: historial por tipo y pausa
     news_pending: list[dict[str, Any]] = Field(default_factory=list)   # esperan segunda fuente (6 h)
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
+    pedidos_voz: dict[str, dict[str, Any]] = Field(default_factory=dict)  # código -> pedido por audio sin confirmar
+    fotos_pendientes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # foto sin pie -> esperando carpeta
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
+    # Aprendizaje de imágenes: por fuente de portada, cuántas se aprobaron y cuántas se rechazaron por la foto
+    visual_feedback: dict[str, dict[str, int]] = Field(default_factory=dict)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
     weekly_followers: dict[str, Any] = Field(default_factory=dict)   # foto de seguidores del último reporte
 

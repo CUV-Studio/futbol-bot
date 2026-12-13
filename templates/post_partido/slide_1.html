@@ -1,6 +1,9 @@
 {% extends "base.html" %}
 {% block art %}{{ data.goals.home }}-{{ data.goals.away }}{% endblock %}
 {% block style %}
+.art .ill { opacity: .3; }   /* la ilustración queda de fondo: los escudos y el marcador mandan */
+.has-photo .comp { text-shadow: 0 2px 14px rgba(0,0,0,.9); }
+.has-photo .art .photo img { -webkit-mask-image: linear-gradient(180deg, #000 35%, transparent 92%); }
 main { justify-content: flex-end; }
 .comp { font-family: "Oswald"; font-size: 34px; text-transform: uppercase; letter-spacing: 3px; color: var(--accent); margin-bottom: 18px; }
 .band { display: grid; grid-template-columns: 130px 1fr auto; align-items: center; gap: 28px; padding: 18px 28px;
@@ -18,5 +21,6 @@ main { justify-content: flex-end; }
   <div class="band {{ '' if hw else 'lose' }}"><img src="{{ data.home.logo }}"><div class="n">{{ data.home.name }}</div><div class="g">{{ data.goals.home }}</div></div>
   <div class="band {{ '' if aw else 'lose' }}"><img src="{{ data.away.logo }}"><div class="n">{{ data.away.name }}</div><div class="g">{{ data.goals.away }}</div></div>
   <div class="status">{% if data.status == "PEN" and data.penalties %}Penales {{ data.penalties.home }}-{{ data.penalties.away }}{% elif data.status == "AET" %}Tras alargue{% else %}Final del partido{% endif %}</div>
+  {% if data.paraguayos and "goles" not in (data.plan or []) %}<div class="status" style="color:#fff;letter-spacing:1px">🇵🇾 {{ data.paraguayos[0].name }}: {{ data.paraguayos[0].resumen }}</div>{% endif %}
   <div class="headline fit" data-field="titulo">{{ slide.titulo|hl }}</div>
 {% endblock %}

@@ -14,6 +14,18 @@ on:
         description: "previa:<fixture_id> | post:<fixture_id> | historia | dato | agenda | reset-breakers"
         type: string
         default: ""
+  # Lo llama el workflow "pedido" (pieza a demanda) con los datos del editor.
+  workflow_call:
+    inputs:
+      dry_run: {type: string, default: "variable"}
+      force_task: {type: string, default: ""}
+      pedido_tema: {type: string, default: ""}
+      pedido_texto: {type: string, default: ""}
+      pedido_formato: {type: string, default: "carrusel"}
+      pedido_fotos: {type: string, default: ""}
+      pedido_equipo: {type: string, default: ""}
+      pedido_fuente: {type: string, default: ""}
+      pedido_link: {type: string, default: ""}
 
 concurrency:
   group: football-bot
@@ -30,6 +42,13 @@ jobs:
       # En ejecuciones manuales manda el input; en el cron, la variable del repo (por defecto true = seguro)
       DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run != '' && inputs.dry_run != 'variable') && inputs.dry_run || vars.DRY_RUN || 'true' }}
       FORCE_TASK: ${{ inputs.force_task || '' }}
+      PEDIDO_TEMA: ${{ inputs.pedido_tema || '' }}
+      PEDIDO_TEXTO: ${{ inputs.pedido_texto || '' }}
+      PEDIDO_FORMATO: ${{ inputs.pedido_formato || '' }}
+      PEDIDO_FOTOS: ${{ inputs.pedido_fotos || '' }}
+      PEDIDO_EQUIPO: ${{ inputs.pedido_equipo || '' }}
+      PEDIDO_FUENTE: ${{ inputs.pedido_fuente || '' }}
+      PEDIDO_LINK: ${{ inputs.pedido_link || '' }}
       PAUSED: ${{ vars.PAUSED || 'false' }}
       PUBLISH_MODE: ${{ vars.PUBLISH_MODE || 'approval' }}
       PUBLISH_TARGETS: ${{ vars.PUBLISH_TARGETS || 'ig,fb' }}
@@ -41,10 +60,12 @@ jobs:
       ANTHROPIC_DAILY_BUDGET_USD: ${{ vars.ANTHROPIC_DAILY_BUDGET_USD }}
       DAILY_CAP: ${{ vars.DAILY_CAP }}
       LAUNCH_DATE: ${{ vars.LAUNCH_DATE }}
+      HISTORIAS_IG: ${{ vars.HISTORIAS_IG || 'false' }}
       SPORTS_PROVIDER: ${{ vars.SPORTS_PROVIDER || 'auto' }}
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
       MEDIA_HOST: ${{ vars.MEDIA_HOST || 'github' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      APROBACION_MIXTA: ${{ vars.APROBACION_MIXTA || 'false' }}
       GITHUB_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}

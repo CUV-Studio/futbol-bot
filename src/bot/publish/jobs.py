@@ -22,7 +22,7 @@ from ..ai.validators import PiezaInvalida
 from ..clock import iso, parse_iso
 from ..context import Context
 from ..media.base import MediaError, safe_public_id
-from ..notify import approvals
+from ..notify import approvals, auto_approval
 from ..pillars.base import Candidate
 from ..render.renderer import BrowserUnavailable, RenderError, TextOverflow
 from ..state.models import TERMINAL, Job, JobState
@@ -69,7 +69,7 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     ref = ref_code(cand.dedupe_key)
     ctas = ctx.settings.get("render", "ctas", []) or []
     cta = str(ctas[pick(cand.dedupe_key + "cta", len(ctas))].get("caption", "")) if ctas else ""
-    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" else ""
+    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" or cand.data.get("pedido") else ""
     ig_cap, fb_cap = build_captions(piece, ref, collabs, int(ctx.settings.get("meta", "fb_max_hashtags", 3)), cta,
                                     source)
     return Job(
@@ -83,20 +83,23 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
 
 
 def photo_credits(data: dict[str, Any]) -> str:
-    """'Fotos: autor (licencia), … · Wikimedia Commons · editadas', sin repetir (atribución CC BY / BY-SA)."""
+    """'Fotos: autor (licencia, Wikimedia Commons), crédito propio … · editadas', sin repetir."""
     items = []
     for ph in [data.get("photo") or {}, *(data.get("backgrounds") or [])]:
         credit = str(ph.get("credit") or "")
         if not credit.startswith("Foto: "):
             continue
-        body = credit.removeprefix("Foto: ").replace(" · editada", "").replace(" · Wikimedia Commons", "")
-        author, _, lic = body.partition(" / ")
-        item = f"{author} ({lic})" if lic else author
+        body = credit.removeprefix("Foto: ").replace(" · editada", "")
+        if " · Wikimedia Commons" in body:
+            author, _, lic = body.replace(" · Wikimedia Commons", "").partition(" / ")
+            item = f"{author} ({lic}, Wikimedia Commons)" if lic else f"{author} (Wikimedia Commons)"
+        else:
+            item = body   # foto cargada por el usuario: su crédito tal cual
         if item not in items:
             items.append(item)
     if not items:
         return ""
-    return ("Foto: " if len(items) == 1 else "Fotos: ") + ", ".join(items) + " · Wikimedia Commons · editadas"
+    return ("Foto: " if len(items) == 1 else "Fotos: ") + ", ".join(items) + " · editadas"
 
 
 class JobRunner:
@@ -112,6 +115,8 @@ class JobRunner:
                 and job.approval_msg_id:
             approvals.notify(self.ctx, job.approval_msg_id,
                              f"📣 Publicada · Instagram: {job.ig_status or '-'} · Facebook: {job.fb_status or '-'}")
+        elif state == JobState.DONE and job.approval == "AUTO" and not self.ctx.settings.dry_run:
+            auto_approval.announce(self.ctx, job)
 
     def _checkpoint(self, job: Job, msg: str) -> None:
         self.ctx.state.jobs[job.dedupe_key] = job
@@ -238,7 +243,8 @@ class JobRunner:
             if ctx.settings.dry_run:
                 self._dry_run_finish(job)
                 return
-            if approvals.mode(ctx) == "approval":
+            # Los pedidos del editor piden aprobación siempre, aunque PUBLISH_MODE=auto.
+            if approvals.mode(ctx) == "approval" or (job.data or {}).get("pedido"):
                 if job.approval == "":
                     if not all(Path(p).exists() for p in job.local_files):
                         self._set(job, JobState.WRITTEN)
@@ -250,11 +256,14 @@ class JobRunner:
                         self._upload(job, keep_state=True)
                         if not job.media_urls:
                             return
-                    if approvals.request(ctx, job):
-                        log.info("%s: esperando aprobación por Telegram", job.dedupe_key)
+                    if auto_approval.allows(ctx, job):
+                        auto_approval.mark(ctx, job)   # tipo con muy buena aprobación reciente: sale sin esperar
                     else:
-                        log.warning("%s: no se pudo pedir la aprobación (se reintenta)", job.dedupe_key)
-                    return
+                        if approvals.request(ctx, job):
+                            log.info("%s: esperando aprobación por Telegram", job.dedupe_key)
+                        else:
+                            log.warning("%s: no se pudo pedir la aprobación (se reintenta)", job.dedupe_key)
+                        return
                 if job.approval == "PENDING":
                     if approvals.expire_if_late(ctx, job):
                         self._fail(job, "sin aprobación a tiempo", by_user=True)
@@ -303,8 +312,16 @@ class JobRunner:
                             if team.get("name") and team.get("logo"):
                                 known[str(team["name"])] = str(team["logo"])
                     ctx.visuals.crests.learn(known)
+                try:   # escudos de cada club en partidos, agenda y resultados
+                    data = ctx.visuals.fill_logos(data)
+                except Exception as exc:  # noqa: BLE001 - un escudo nunca frena una pieza
+                    log.warning("escudos de %s: %s", job.dedupe_key, type(exc).__name__)
                 try:
+                    from ..media.feedback import avoided
+
+                    ctx.visuals.avoid = avoided(ctx.state)
                     data.update(ctx.visuals.resolve(job.pillar, data))
+                    job.visual_source = str(data.get("visual_source") or "")
                     n = len((job.piece or {}).get("slides", []) or []) or 1
                     need = n - (1 if (data.get("photo") or {}).get("uri") else 0)
                     if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0:
@@ -363,7 +380,7 @@ class JobRunner:
         header = f"Vista previa · {job.pillar}: {job.title} ({n} {'slide' if n == 1 else 'slides'})"
         if link:
             header += f"\nFuente: {link}"
-        if approvals.mode(ctx) == "approval":
+        if approvals.mode(ctx) == "approval" or (job.data or {}).get("pedido"):
             approvals.request(ctx, job, dry=True)   # botones de práctica: en DRY_RUN nunca se publica
         else:
             ctx.notifier.send_preview(job.local_files, header, job.caption_ig)

@@ -148,3 +148,40 @@ def test_si_no_respondiendo_o_con_una_sola_pendiente(ctx: Context, tmp_path: Pat
     assert approvals.poll(ctx) == 0 and job2.approval == job3.approval == "PENDING"
     _say("sí", update_id=32, reply_to=777)          # respondiendo a la pieza
     assert approvals.poll(ctx) == 1 and job3.approval == "APPROVED" and job2.approval == "PENDING"
+
+
+def _text(text: str, update_id: int) -> None:
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{
+        "update_id": update_id, "message": {"message_id": 900 + update_id, "chat": {"id": 4242}, "text": text}}]})
+
+
+@respx.mock
+def test_motivo_del_rechazo_y_aprendizaje(ctx: Context, tmp_path: Path) -> None:
+    from bot.media import feedback
+
+    r = _setup(ctx, tmp_path)
+    runner = JobRunner(ctx)
+    c = cand(ctx, n=2)
+    job = runner.advance(new_job(ctx, c, PIECE), c)
+    job.visual_source = "club"
+    cd = approvals.code(job)
+    _text(f"❌ #{cd}", 20)   # sin motivo: ofrece los motivos
+    assert approvals.poll(ctx) == 1 and job.approval == "REJECTED" and job.reject_reason == ""
+    body = json.loads(r["msg"].calls.last.request.content)
+    assert "📷" in body["reply_markup"]["keyboard"][0][0]["text"]
+    assert ctx.state.visual_feedback["club"] == {"ok": 0, "foto": 0, "otro": 1}
+    _text(f"📷 #{cd} foto", 21)
+    approvals.poll(ctx)
+    assert job.reject_reason == "foto" and ctx.state.visual_feedback["club"] == {"ok": 0, "foto": 1, "otro": 0}
+    # tras varias portadas de club rechazadas por la foto, el bot deja de usar esa fuente
+    ctx.state.visual_feedback["club"] = {"ok": 1, "foto": 4, "otro": 0}
+    assert feedback.avoided(ctx.state) == {"club"}
+    ctx.state.visual_feedback["bosquejo"] = {"ok": 0, "foto": 9, "otro": 0}
+    assert "bosquejo" not in feedback.avoided(ctx.state)   # el respaldo nunca se saltea
+
+
+def test_respuestas_escritas_con_motivo() -> None:
+    from bot.media.feedback import parse_reason
+
+    assert parse_reason("foto mala") == "foto" and parse_reason("el título está mal") == "texto"
+    assert parse_reason("no me gusta el diseño") == "diseno" and parse_reason("ok") == ""

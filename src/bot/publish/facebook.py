@@ -22,6 +22,15 @@ class FacebookPublisher:
             self._page_token = str(data["access_token"])
         return self._page_token
 
+    def publish_story(self, image_url: str) -> str:
+        """Historia de la Página: foto sin publicar + /photo_stories (Page Stories API)."""
+        tok = self.page_token()
+        d = self.g.post(f"{self.page_id}/photos", {"url": image_url, "published": "false"}, token=tok,
+                        context="fb.story_photo")
+        data = self.g.post(f"{self.page_id}/photo_stories", {"photo_id": str(d["id"])}, token=tok,
+                           context="fb.photo_story")
+        return str(data.get("post_id") or data.get("id") or "")
+
     def publish(self, media_urls: list[str], message: str) -> str:
         tok = self.page_token()
         if len(media_urls) == 1:
