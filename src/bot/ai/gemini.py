@@ -53,6 +53,7 @@ class GeminiAI:
         self.monotonic = monotonic
         self.min_interval = float(cfg.get("gemini_min_interval_seconds", 5))
         self._last_call = -1e9
+        self._no_thinking_cfg = False
         self.key = api_key
         self.model = str(cfg.get("model_gemini", "gemini-3.8-flash"))
         self.client = client or httpx.Client(timeout=httpx.Timeout(90.0, connect=10.0))
@@ -67,6 +68,10 @@ class GeminiAI:
             "generationConfig": {"responseFormat": {"text": {"mimeType": "APPLICATION_JSON",
                                                              "schema": inline_schema(model_cls)}}},
         }
+        # Gemini 3 piensa en nivel "high" por defecto: lento (timeouts de 90 s). Para esto alcanza "low".
+        level = str(self.cfg.get("gemini_thinking_level", "low") or "")
+        if level and not self._no_thinking_cfg:
+            body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": level}  # type: ignore[index]
         last = ""
         for attempt in range(3):
             wait = self.min_interval - (self.monotonic() - self._last_call)
@@ -89,6 +94,11 @@ class GeminiAI:
                     retry_after = 0
                 if attempt < 2:
                     self.sleep(min(30.0, retry_after or (10.0 * (attempt + 1))))
+                continue
+            if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in body["generationConfig"]:
+                log.warning("Gemini no acepta thinkingLevel: se reintenta sin él")
+                self._no_thinking_cfg = True
+                body["generationConfig"].pop("thinkingConfig", None)  # type: ignore[attr-defined]
                 continue
             if r.status_code != 200:
                 raise PiezaInvalida(f"Gemini HTTP {r.status_code}: {r.text[:200]}")
