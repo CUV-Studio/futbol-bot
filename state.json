@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T17:22:51Z",
+ "updated_at": "2026-12-13T17:31:16Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T16:42:00Z",
-  "anthropic_cost_usd": 0.44447,
+  "anthropic_cost_usd": 0.48099,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -31,7 +31,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 10
+  "approvals_sent": 11
  },
  "tasks": {
   "maintenance": {
@@ -301,14 +301,14 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-13T17:20:37Z",
+   "last_poll_at": "2026-12-13T17:30:32Z",
    "kickoff_utc": "2026-12-13T15:15:00Z",
    "status": "FT",
    "home": "Deportivo de A Coruña",
    "away": "Athletic Bilbao",
    "finished_seen_at": "2026-12-13T17:20:37Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2506326,
@@ -1897,6 +1897,196 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "POST:2506326": {
+   "dedupe_key": "POST:2506326",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T17:31:06Z",
+   "updated_at": "2026-12-13T17:31:09Z",
+   "title": "Deportivo de A Coruña 1-1 Athletic Bilbao",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-13T23:20:37Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate en Riazor",
+      "cuerpo": "Deportivo de A Coruña y Athletic Bilbao igualaron 1 a 1 en la Fecha 16 de la Spanish La Liga.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Acciones del partido",
+      "cuerpo": "Bil Nsongo anotó para el local a los 19 minutos con asistencia de Miguel Loureiro.",
+      "dato_destacado": "19'"
+     },
+     {
+      "titulo": "Asi marcha la tabla",
+      "cuerpo": "Barcelona lidera la Spanish La Liga con 48 puntos tras 17 partidos jugados.",
+      "dato_destacado": "1°"
+     }
+    ],
+    "caption": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.",
+    "hashtags": [
+     "LaLiga",
+     "DeportivoDeLaCoruna",
+     "AthleticBilbao",
+     "FutbolEspanol",
+     "Fecha16"
+    ],
+    "datos_usados": [
+     "Deportivo de A Coruña 1 - 1 Athletic Bilbao",
+     "Gol de Bil Nsongo a los 19 minutos",
+     "Asistencia de Miguel Loureiro",
+     "Tabla de posiciones liderada por Barcelona con 48 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 2506326,
+    "status": "FT",
+    "kickoff_utc": "2026-12-13T15:15:00Z",
+    "hora_py": "12:15",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Estadio Abanca-Riazor",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133816,
+     "name": "Deportivo de A Coruña",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
+    },
+    "away": {
+     "id": 133727,
+     "name": "Athletic Bilbao",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 1
+    },
+    "penalties": null,
+    "events": [
+     {
+      "minute": "19",
+      "type": "goal",
+      "player": "Bil Nsongo",
+      "team": "home",
+      "assist": "Miguel Loureiro"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "56",
+      "player": "Aitor Paredes",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 48,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 37,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 26,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#LaLiga #DeportivoDeLaCoruna #AthleticBilbao #FutbolEspanol #Fecha16 · ref 1868",
+   "caption_fb": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#LaLiga #DeportivoDeLaCoruna #AthleticBilbao",
+   "ref": "1868",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506326/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506326/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506326/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506326/1-1797183069.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506326/2-1797183071.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506326/3-1797183073.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "1868c9328b3c",
+   "approval_msg_id": 474,
+   "approval_sent_at": "2026-12-13T17:31:16Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [
@@ -2065,18 +2255,18 @@
     "ents": [],
     "feeds": [],
     "topic": "pedido-jugadores-de-cerro-porteno-que-no-funcio",
-    "motivo": "",
+    "motivo": "texto",
     "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28503-Ug7dZtiNvSoxJIAY0RO7syTEKEM\"",
-   "modified": "Sun, 13 Dec 2026 17:21:34 GMT",
+   "etag": "W/\"28503-QQZqTtBGx+zeOW1xE8aSg0aAoxg\"",
+   "modified": "Sun, 13 Dec 2026 17:24:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "ole": {
@@ -2084,7 +2274,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -2092,15 +2282,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b041-2Pg8FxO1btPls7njNRCkBg4uhwo\"",
+   "etag": "W/\"b1ed-Dfnbd8gKM5nDkOa8qOSDwOUh6kQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -2116,7 +2306,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "as_int": {
@@ -2124,15 +2314,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"444fe991d97d266c1421dc4b5bcf4bcd\"",
-   "modified": "Sun, 13 Dec 2026 17:00:11 GMT",
+   "etag": "W/\"fea6336eaa66b849e32e97e73e5cd997\"",
+   "modified": "Sun, 13 Dec 2026 17:30:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -2140,23 +2330,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"14562-8oKrGi8lt9E10bDLYHc+DnKBq+Y\"",
-   "modified": "Sun, 13 Dec 2026 17:22:18 GMT",
+   "etag": "W/\"14562-XmhX75+90H6hC4ucT5XiecY68ek\"",
+   "modified": "Sun, 13 Dec 2026 17:29:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a3c4-Fg7QvRNP93WtxSffSjzFNT3sB1o\"",
-   "modified": "Sun, 13 Dec 2026 17:22:19 GMT",
+   "etag": "W/\"8a3c4-mt+lPZ3whQGamW7oyF16C/mQbJs\"",
+   "modified": "Sun, 13 Dec 2026 17:28:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -2164,7 +2354,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T17:22:22Z",
+   "last_try_at": "2026-12-13T17:30:39Z",
    "alerted": false
   }
  },
@@ -2343,8 +2533,8 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 9,
-    "redaccion": 5,
+    "clasificacion": 12,
+    "redaccion": 6,
     "audio": 3
    }
   },
@@ -2396,6 +2586,43 @@
      "Gol de Pascal Groß en el minuto 21",
      "Brighton en el puesto 5 con 24 puntos",
      "Fecha 15 de la English Premier League"
+    ]
+   }
+  },
+  "be2bf9c388d43f9a8d5863f9c4d5365f1eefb501": {
+   "at": "2026-12-13T17:31:06.384942+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate en Riazor",
+      "cuerpo": "Deportivo de A Coruña y Athletic Bilbao igualaron 1 a 1 en la Fecha 16 de la Spanish La Liga.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Acciones del partido",
+      "cuerpo": "Bil Nsongo anotó para el local a los 19 minutos con asistencia de Miguel Loureiro.",
+      "dato_destacado": "19'"
+     },
+     {
+      "titulo": "Asi marcha la tabla",
+      "cuerpo": "Barcelona lidera la Spanish La Liga con 48 puntos tras 17 partidos jugados.",
+      "dato_destacado": "1°"
+     }
+    ],
+    "caption": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.",
+    "hashtags": [
+     "LaLiga",
+     "DeportivoDeLaCoruna",
+     "AthleticBilbao",
+     "FutbolEspanol",
+     "Fecha16"
+    ],
+    "datos_usados": [
+     "Deportivo de A Coruña 1 - 1 Athletic Bilbao",
+     "Gol de Bil Nsongo a los 19 minutos",
+     "Asistencia de Miguel Loureiro",
+     "Tabla de posiciones liderada por Barcelona con 48 puntos"
     ]
    }
   }
@@ -2925,6 +3152,86 @@
   {
    "title": "Lucas Silva: la foto con su ídolo Enzo Pérez y el final de un semestre especial",
    "at": "2026-12-13T17:22:22Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mallorca - Burgos, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Sociedad - Getafe, en directo",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Atlético de Madrid ante el Valencia",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "4-1: Respuesta de campeón del Arsenal, ahora con seis puntos más que el City",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atlético de Madrid - Valencia CF: Así se vivió el partido, foto a foto",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Coventry City - Aston Villa, en directo | Premier League",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rennes - AS Mónaco, en directo | Ligue 1",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La estrategia del Athletic deja a Nsongo sin el premio gordo",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Drama en el Castilla: Hugo de Llanos, rotura de cruzado",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Werder Bremen - B. Leverkusen, en directo | Bundesliga",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Granada y Girona empatan sin goles en un partido de claras ocasiones",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aguirre: \"Vamos despacio, pero en ascenso\"",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pablo Ornaque, una vida dedicada al Espanyol y al coleccionismo",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-1: El Brighton arrebata al tercer puesto al Liverpool",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El inesperado mensaje de Neymar a Olise",
+   "at": "2026-12-13T17:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hoffenheim - Bayern Múnich, en directo | Bundesliga",
+   "at": "2026-12-13T17:30:39Z",
    "status": "descartada"
   }
  ],
