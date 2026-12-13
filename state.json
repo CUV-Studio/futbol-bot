@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T09:48:22Z",
+ "updated_at": "2026-12-13T11:01:17Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.1003,
+  "anthropic_cost_usd": 0.1049,
   "apifootball_remaining": null,
   "discarded": [],
   "breaker_opens": 0,
@@ -17,9 +17,291 @@
    "last_done_date_py": "2026-12-13",
    "attempts": 0,
    "last_attempt_at": null
+  },
+  "daily_fixtures": {
+   "last_done_date_py": "2026-12-13",
+   "attempts": 0,
+   "last_attempt_at": "2026-12-13T10:59:19Z"
   }
  },
- "fixtures": {},
+ "fixtures": {
+  "2494142": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "normal",
+   "kickoff_utc": "2026-12-13T14:00:00Z",
+   "status": "NS",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-13",
+   "data": {
+    "fixture_id": 2494142,
+    "status": "NS",
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "hora_py": "11:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Emirates Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "away": {
+     "id": 134301,
+     "name": "Bournemouth",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null
+   }
+  },
+  "2494144": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "normal",
+   "kickoff_utc": "2026-12-13T14:00:00Z",
+   "status": "NS",
+   "home": "Brighton and Hove Albion",
+   "away": "Everton",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-13",
+   "data": {
+    "fixture_id": 2494144,
+    "status": "NS",
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "hora_py": "11:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "American Express Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133619,
+     "name": "Brighton and Hove Albion",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+    },
+    "away": {
+     "id": 133615,
+     "name": "Everton",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null
+   }
+  },
+  "2494145": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "normal",
+   "kickoff_utc": "2026-12-13T19:00:00Z",
+   "status": "NS",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-13",
+   "data": {
+    "fixture_id": 2494145,
+    "status": "NS",
+    "kickoff_utc": "2026-12-13T19:00:00Z",
+    "hora_py": "16:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Selhurst Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133632,
+     "name": "Crystal Palace",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
+    },
+    "away": {
+     "id": 133612,
+     "name": "Manchester United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null
+   }
+  },
+  "2506319": {
+   "league_id": 140,
+   "league_name": "Spanish La Liga",
+   "priority": "normal",
+   "kickoff_utc": "2026-12-13T13:00:00Z",
+   "status": "NS",
+   "home": "Atlético Madrid",
+   "away": "Valencia",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-13",
+   "data": {
+    "fixture_id": 2506319,
+    "status": "NS",
+    "kickoff_utc": "2026-12-13T13:00:00Z",
+    "hora_py": "10:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Riyadh Air Metropolitano",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133729,
+     "name": "Atlético Madrid",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+    },
+    "away": {
+     "id": 133725,
+     "name": "Valencia",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null
+   }
+  },
+  "2506324": {
+   "league_id": 140,
+   "league_name": "Spanish La Liga",
+   "priority": "normal",
+   "kickoff_utc": "2026-12-13T20:00:00Z",
+   "status": "NS",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-13",
+   "data": {
+    "fixture_id": 2506324,
+    "status": "NS",
+    "kickoff_utc": "2026-12-13T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Estadio Santiago Bernabéu",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133738,
+     "name": "Real Madrid",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
+    },
+    "away": {
+     "id": 133730,
+     "name": "Osasuna",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null
+   }
+  },
+  "2506326": {
+   "league_id": 140,
+   "league_name": "Spanish La Liga",
+   "priority": "normal",
+   "kickoff_utc": "2026-12-13T15:15:00Z",
+   "status": "NS",
+   "home": "Deportivo de A Coruña",
+   "away": "Athletic Bilbao",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-13",
+   "data": {
+    "fixture_id": 2506326,
+    "status": "NS",
+    "kickoff_utc": "2026-12-13T15:15:00Z",
+    "hora_py": "12:15",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Estadio Abanca-Riazor",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133816,
+     "name": "Deportivo de A Coruña",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
+    },
+    "away": {
+     "id": 133727,
+     "name": "Athletic Bilbao",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null
+   }
+  }
+ },
  "jobs": {
   "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a": {
    "dedupe_key": "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a",
@@ -220,19 +502,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32ef7-PUXsTdlUwSoyfq8OG0nbdyyKiJE\"",
-   "modified": "Sun, 13 Dec 2026 09:43:24 GMT",
+   "etag": "W/\"32ef7-AOMEShvvdlYrDOzslaLh+Ezpzc0\"",
+   "modified": "Sun, 13 Dec 2026 10:59:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T09:44:33Z",
+   "last_try_at": "2026-12-13T10:59:20Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2410-ploUxU9yEHAAnvw+vBfRbbcfOBs\"",
+   "etag": "W/\"2416-U87qZZ2yz+PXDVM6tvEnJlQD23o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T09:44:33Z",
+   "last_try_at": "2026-12-13T10:59:20Z",
    "alerted": false
   },
   "marca": {
@@ -240,15 +522,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T09:44:33Z",
+   "last_try_at": "2026-12-13T10:59:20Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be8a-0dk43+EJBs1/F2xhxUXMaN25pr4\"",
+   "etag": "W/\"c1e6-1hf1VicvgsqYvUdj6ngLKlHNvzM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T09:44:33Z",
+   "last_try_at": "2026-12-13T10:59:20Z",
    "alerted": false
   },
   "espn": {
@@ -256,14 +538,14 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T09:44:33Z",
+   "last_try_at": "2026-12-13T10:59:20Z",
    "alerted": false
   }
  },
  "alerts": {},
  "circuit_breakers": {
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
@@ -395,6 +677,11 @@
   {
    "title": "Real Madrid - Osasuna hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
    "at": "2026-12-13T09:44:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Kang-in Lee, la gran pifia de la era Lim",
+   "at": "2026-12-13T10:59:20Z",
    "status": "descartada"
   }
  ],
