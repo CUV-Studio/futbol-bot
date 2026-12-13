@@ -523,7 +523,7 @@ class Visuals:
             teams = [str(data["equipo"])] if data.get("equipo") else []
             ent = str(data.get("entity") or "")
             if not teams and ent.startswith(("club-", "seleccion-")):
-                teams = [ent.split("-", 1)[1].replace("-", " ").title()]
+                teams = [re.sub(r"\s+\d{4}$", "", ent.split("-", 1)[1].replace("-", " ")).title()]
         elif pillar == "LEGIONARIOS":
             pl = sorted(data.get("players", []) or [], key=lambda r: -int(r.get("goals") or 0))
             people = [str(r.get("player", "")) for r in pl if r.get("player")]
