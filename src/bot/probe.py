@@ -109,7 +109,9 @@ def run_probe(settings: Settings) -> list[str]:
     for f in load_yaml("feeds.yaml").get("feeds", []):
         try:
             r = client.get(f["url"])
-            out.append(_line(r.status_code == 200 and b"<item" in r.content, f"{f['name']}{'' if f.get('enabled', True) else ' (off)'}: HTTP {r.status_code}"))
+            ok = r.status_code == 200 and (b"<item" in r.content or b"<entry" in r.content)
+            extra = "" if ok else f" · {r.headers.get('content-type', '?')[:40]} · {str(r.url)[:90]}"
+            out.append(_line(ok, f"{f['name']}{'' if f.get('enabled', True) else ' (off)'}: HTTP {r.status_code}{extra}"))
         except httpx.HTTPError as exc:
             out.append(_line(False, f"{f['name']}: {type(exc).__name__}"))
 
