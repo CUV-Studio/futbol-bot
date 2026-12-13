@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 from collections.abc import Callable
@@ -192,6 +193,12 @@ HEADS_DATO = ["El dato", "Mirá esto", "La cifra", "Otro detalle", "Para tener e
               "Un dato más", "Para la charla", "Lo que pocos saben", "El récord de la época"]
 
 
+HEADS_NOTICIA = ["Lo que se sabe", "El contexto", "Qué pasó", "Lo que viene", "El detalle", "Para tener en cuenta"]
+CAPTION_NOTICIA = ["🚨", "📰", "⚽", "🔴"]
+CIERRE_NOTICIA = ["¿Qué opinás? 👇", "¿Cómo lo ves? Contanos 👇", "¿Te sorprende? 👇", "Dejá tu opinión 👇",
+                  "¿Qué pensás que pasa ahora? 👇"]
+
+
 def _rotating_heads(key: str, dato: bool, n: int) -> list[str]:
     """Títulos de slide variados: sin repetir dentro de la pieza y con otro orden en cada pieza."""
     import hashlib as _h
@@ -266,16 +273,24 @@ class TemplateWriter:
                 mid = f"{g.get('home')}-{g.get('away')}" if g.get("home") is not None else f"{f.get('hora_py', '')} hs"
                 lines.append(f"• {f['home']['name']} {mid} {f['away']['name']}")
             caption = f"📅 {title}\n\n" + "\n".join(lines) + "\n\n¿Cuál no te perdés? 👇"
-        else:   # NOTICIA (en la práctica requiere clasificador, que es IA)
-            slides = [Slide(titulo=title[:60], cuerpo=" ".join(str(d.get("summary", "")).split()[:25]))]
+        else:   # NOTICIA: respaldo cuando no hay cupo de IA. Solo frases del texto de la fuente, sin inventar.
             import re as _re
-            sentences = [s.strip() for s in _re.split(r"(?<=[.!?])\s+", str(d.get("texto_fuente", ""))) if len(s) > 40]
-            for s in sentences[: max(0, candidate.n_slides - 1)]:
-                slides.append(Slide(titulo="Lo que se sabe" if len(slides) == 1 else "Contexto",
-                                    cuerpo=" ".join(s.split()[:25])))
+            pick = int(hashlib.sha1(candidate.dedupe_key.encode()).hexdigest(), 16)
+            heads = HEADS_NOTICIA[pick % len(HEADS_NOTICIA):] + HEADS_NOTICIA[:pick % len(HEADS_NOTICIA)]
+            summary = " ".join(str(d.get("summary", "")).split())
+            slides = [Slide(titulo=title[:60], cuerpo=" ".join(summary.split()[:25]))]
+            sentences = [s.strip() for s in _re.split(r"(?<=[.!?])\s+", str(d.get("texto_fuente", "")))
+                         if len(s) > 40 and s.strip()[:60] not in summary]
+            for i, s in enumerate(sentences[: max(0, candidate.n_slides - 1)]):
+                slides.append(Slide(titulo=heads[i], cuerpo=" ".join(s.split()[:25])))
             while len(slides) < candidate.n_slides:
-                slides.append(Slide(titulo="Lo que se sabe", cuerpo=" ".join(str(d.get("summary", "")).split()[:25])))
-            caption = f"{title}\n\n¿Qué opinás? 👇"
+                slides.append(Slide(titulo=heads[len(slides) - 1], cuerpo=" ".join(summary.split()[25:50]) or
+                                    "Seguinos para más novedades"))
+            lead = " ".join(summary.split()[:45])
+            caption = f"{CAPTION_NOTICIA[pick % len(CAPTION_NOTICIA)]} {title}\n\n{lead}\n\n" \
+                f"{CIERRE_NOTICIA[(pick // 7) % len(CIERRE_NOTICIA)]}"
+            ents = [_tag(str(e))[:30] for e in d.get("entidades", []) or []]
+            tags = [*[e for e in ents if e][:4], "futbol", "noticias", "ultimomomento", "deportes", "futbolpy"]
         return Pieza(pilar=p, slides=slides, caption=caption[:2000],
                      hashtags=[t for t in dict.fromkeys(tags) if t][:10] or ["futbol"] * 5,
                      datos_usados=["plantilla sin IA"])

@@ -44,6 +44,26 @@ def make_usage_cb(ctx: Context) -> Any:
     return cb
 
 
+def make_gemini(ctx: Context) -> Any:
+    """Gemini con cupo repartido por tarea, cadena de modelos gratis y respaldo sin IA (plantillas y heurística)."""
+    from .ai.gemini import GeminiAI
+    from .ai.heuristics import HeuristicClassifier
+    from .ai.quota import GeminiQuota
+
+    s = ctx.settings
+    cfg = s.section("ai")
+
+    def alert(level: str, text: str, key: str) -> None:
+        ctx.notifier.send(level, text, state=ctx.state, alert_key=key, now=ctx.now)  # type: ignore[arg-type]
+
+    legion = [str(p.get("name", "")) for p in legionarios.load_players()]
+    heur = HeuristicClassifier(extra_paraguay=legion, extra_grandes=list(s.high_priority_teams),
+                               dup_threshold=float(s.get("news", "similar_titles_threshold", 0.6)))
+    return GeminiAI(cfg, s.secret("GEMINI_API_KEY"), on_usage=make_usage_cb(ctx),
+                    quota=GeminiQuota(cfg, ctx.state.ai_quota, history=ctx.state.ai_usage_history),
+                    alert=alert, cache=ctx.state.ai_cache, fallback_classifier=heur)
+
+
 def build_context(settings: Settings, clock: Clock | None = None, store: StateStore | None = None,
                   **overrides: Any) -> Context:
     clock = clock or Clock(settings.timezone)
@@ -75,8 +95,7 @@ def wire_clients(ctx: Context) -> None:
     if ctx.writer is None or ctx.classifier is None:
         ai: Any = None
         if s.llm_provider == "gemini" and s.secret("GEMINI_API_KEY"):
-            from .ai.gemini import GeminiAI
-            ai = GeminiAI(s.section("ai"), s.secret("GEMINI_API_KEY"), on_usage=make_usage_cb(ctx))
+            ai = make_gemini(ctx)
         elif s.llm_provider == "claude" and s.secret("ANTHROPIC_API_KEY"):
             ai = ClaudeAI(s.section("ai"), s.secret("ANTHROPIC_API_KEY"), on_usage=make_usage_cb(ctx))
         if ai is not None:
