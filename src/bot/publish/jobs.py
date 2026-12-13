@@ -244,6 +244,12 @@ class JobRunner:
                         self._set(job, JobState.WRITTEN)
                         self._render(job, cand)
                         return
+                    # Se suben YA las imágenes: lo que se aprueba es exactamente lo que se publica
+                    # (los archivos locales no sobreviven entre corridas de GitHub Actions).
+                    if not job.media_urls:
+                        self._upload(job, keep_state=True)
+                        if not job.media_urls:
+                            return
                     if approvals.request(ctx, job):
                         log.info("%s: esperando aprobación por Telegram", job.dedupe_key)
                     else:
@@ -257,11 +263,15 @@ class JobRunner:
                     self._fail(job, "rechazado por el usuario" if job.approval == "REJECTED" else "sin aprobación a tiempo",
                                by_user=True)
                     return
+            if job.media_urls:
+                self._set(job, JobState.UPLOADED)   # ya subidas antes de pedir la aprobación
+                return
             if not all(Path(p).exists() for p in job.local_files):
-                log.info("archivos de %s no están en disco (run nuevo): se re-renderiza", job.dedupe_key)
+                log.info("archivos de %s no están en disco (run nuevo): se re-renderiza y se sube", job.dedupe_key)
                 self._set(job, JobState.WRITTEN)
                 self._render(job, cand)
-                return
+                if job.state != JobState.RENDERED:
+                    return
             self._upload(job)
         elif s == JobState.UPLOADED:
             if job.ig_status != "PENDING":
@@ -361,7 +371,7 @@ class JobRunner:
         self._set(job, JobState.DONE)
         job.counted = True   # en dry-run no suma al tope real
 
-    def _upload(self, job: Job) -> None:
+    def _upload(self, job: Job, keep_state: bool = False) -> None:
         ctx = self.ctx
         assert ctx.media is not None
         folder = str(ctx.settings.get("media", "folder", "football-bot"))
@@ -379,7 +389,8 @@ class JobRunner:
                 self._fail(job, f"subida de medios falló: {exc}")
             return
         job.media_urls = urls
-        self._set(job, JobState.UPLOADED)
+        if not keep_state:
+            self._set(job, JobState.UPLOADED)
 
     def _ig_attempt_allowed(self, job: Job) -> bool:
         today = self.ctx.today_py
