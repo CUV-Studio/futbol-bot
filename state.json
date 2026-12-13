@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T11:07:50Z",
+ "updated_at": "2026-12-13T11:10:30Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.1049,
+  "anthropic_cost_usd": 0.12399,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -15,7 +15,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0
+  "approvals_sent": 1
  },
  "tasks": {
   "maintenance": {
@@ -496,6 +496,113 @@
    "approval_sent_at": null,
    "approval_decided_at": null,
    "errors": 0
+  },
+  "HIST:olimpia-libertadores-1979:2026-12-13": {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T11:10:25Z",
+   "updated_at": "2026-12-13T11:10:27Z",
+   "title": "Olimpia, primer campeón paraguayo de América",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-13T12:39:00Z",
+   "topic_key": "olimpia-libertadores-1979",
+   "entity": "club-olimpia",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Gloria continental en 1979",
+      "cuerpo": "Olimpia ganó la Copa Libertadores de 1979 y alcanzó la cima del continente.",
+      "dato_destacado": "1979"
+     },
+     {
+      "titulo": "El primer club paraguayo",
+      "cuerpo": "Con esta consagración, fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "dato_destacado": "Primer club paraguayo"
+     },
+     {
+      "titulo": "La final ante Boca Juniors",
+      "cuerpo": "En la serie decisiva, el equipo sacó ventaja con un 2-0 en Asunción.",
+      "dato_destacado": "2-0 en Asunción"
+     },
+     {
+      "titulo": "Consagración en Buenos Aires",
+      "cuerpo": "Con un empate 0-0 en Buenos Aires, Olimpia aseguró el título continental.",
+      "dato_destacado": "0-0 en Buenos Aires"
+     },
+     {
+      "titulo": "La Copa Intercontinental",
+      "cuerpo": "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia.",
+      "dato_destacado": "Copa Intercontinental"
+     }
+    ],
+    "caption": "Olimpia y una hazaña inolvidable para el fútbol continental. 🏆 En 1979 superó a Boca Juniors para convertirse en el primer club paraguayo en levantar la Copa Libertadores. En ese mismo ciclo, también ganó la Copa Intercontinental ante el Malmö de Suecia. ⭐ ¿Qué momento de esta gran campaña recordás más? Contanos en los comentarios. 🇵🇾",
+    "hashtags": [
+     "Olimpia",
+     "ClubOlimpia",
+     "CopaLibertadores",
+     "FutbolParaguayo",
+     "BocaJuniors",
+     "Malmo",
+     "CopaIntercontinental"
+    ],
+    "datos_usados": [
+     "Olimpia ganó la Copa Libertadores de 1979",
+     "Primer club paraguayo en ganar la Copa Libertadores",
+     "Venció a Boca Juniors en la final: 2-0 en Asunción y 0-0 en Buenos Aires",
+     "Ganó la Copa Intercontinental ante el Malmö de Suecia en ese mismo ciclo"
+    ]
+   },
+   "data": {
+    "tema": "Olimpia, primer campeón paraguayo de América",
+    "facts": [
+     "Olimpia ganó la Copa Libertadores de 1979.",
+     "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+     "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+     "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa Libertadores",
+    "foto": null,
+    "equipo": "Olimpia"
+   },
+   "caption_ig": "Olimpia y una hazaña inolvidable para el fútbol continental. 🏆 En 1979 superó a Boca Juniors para convertirse en el primer club paraguayo en levantar la Copa Libertadores. En ese mismo ciclo, también ganó la Copa Intercontinental ante el Malmö de Suecia. ⭐ ¿Qué momento de esta gran campaña recordás más? Contanos en los comentarios. 🇵🇾\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Olimpia #ClubOlimpia #CopaLibertadores #FutbolParaguayo #BocaJuniors #Malmo #CopaIntercontinental · ref C077",
+   "caption_fb": "Olimpia y una hazaña inolvidable para el fútbol continental. 🏆 En 1979 superó a Boca Juniors para convertirse en el primer club paraguayo en levantar la Copa Libertadores. En ese mismo ciclo, también ganó la Copa Intercontinental ante el Malmö de Suecia. ⭐ ¿Qué momento de esta gran campaña recordás más? Contanos en los comentarios. 🇵🇾\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Olimpia #ClubOlimpia #CopaLibertadores",
+   "ref": "C077",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_5.jpg"
+   ],
+   "media_urls": [],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "c0771f710567",
+   "approval_msg_id": 324,
+   "approval_sent_at": "2026-12-13T11:10:30Z",
+   "approval_decided_at": null,
+   "errors": 0
   }
  },
  "queue": [],
@@ -507,19 +614,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32ef7-S95/7r/MXrcMaY5ImQNXduTXl94\"",
-   "modified": "Sun, 13 Dec 2026 11:03:15 GMT",
+   "etag": "W/\"32ef7-aLlhtmYdWoYnGEac0XUWlIOnVas\"",
+   "modified": "Sun, 13 Dec 2026 11:06:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:05:19Z",
+   "last_try_at": "2026-12-13T11:09:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2416-531F48T+Nfjyy1UnVe1wBI4ltCk\"",
+   "etag": "W/\"2416-vD1gXFSXz4+GqE/KJf6n5vnwQV0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:05:19Z",
+   "last_try_at": "2026-12-13T11:09:38Z",
    "alerted": false
   },
   "marca": {
@@ -527,15 +634,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:05:19Z",
+   "last_try_at": "2026-12-13T11:09:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c1e4-e4g/Hs8GGIn9MHuJbNYFaMz9mhs\"",
+   "etag": "W/\"c456-vfolrK7ukeejr4kGfq+motQRpAM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:05:19Z",
+   "last_try_at": "2026-12-13T11:09:38Z",
    "alerted": false
   },
   "espn": {
@@ -543,7 +650,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T11:05:19Z",
+   "last_try_at": "2026-12-13T11:09:38Z",
    "alerted": false
   }
  },
@@ -693,6 +800,16 @@
   {
    "title": "Kang-in Lee, la gran pifia de la era Lim",
    "at": "2026-12-13T10:59:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Funambulismo con Vinicius",
+   "at": "2026-12-13T11:09:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Ceuta, rebelde en el precipicio",
+   "at": "2026-12-13T11:09:38Z",
    "status": "descartada"
   }
  ],
