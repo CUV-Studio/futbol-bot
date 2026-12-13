@@ -3,6 +3,7 @@
 # entity: entidad principal (club, selección o jugador) para el bloqueo de 14 días.
 historias:
   - topic_key: maracanazo-1950
+    fondos: ["1950 FIFA World Cup final Maracanã", "Maracanã stadium 1950", "Uruguay national football team 1950"]   # búsquedas en Commons (época/tema)
     title: "El Maracanazo"
     entity: seleccion-uruguay
     on_this_day: "07-16"
@@ -15,6 +16,7 @@ historias:
       - "Juan Alberto Schiaffino empató y Alcides Ghiggia marcó el gol del triunfo."
       - "Con ese resultado Uruguay se consagró campeón de la Copa del Mundo 1950."
   - topic_key: olimpia-libertadores-1979
+    fondos: ["Club Olimpia 1979", "Estadio Manuel Ferreira", "Estadio Defensores del Chaco", "Club Olimpia supporters"]   # búsquedas en Commons (época/tema)
     title: "Olimpia, primer campeón paraguayo de América"
     entity: club-olimpia
     equipo: "Olimpia"               # escudo del club (opcional)
@@ -27,6 +29,7 @@ historias:
       - "Fue el primer club paraguayo en ganar la Copa Libertadores."
       - "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
   - topic_key: paraguay-sudamericano-1953
+    fondos: ["1953 South American Championship", "Estadio Nacional Lima 1950s", "Paraguay national football team 1953"]   # búsquedas en Commons (época/tema)
     title: "Paraguay campeón en Lima 1953"
     entity: seleccion-paraguay
     on_this_day: null
@@ -37,6 +40,7 @@ historias:
       - "En el partido final de desempate le ganó 3-2 a Brasil."
       - "Fue el primer título continental de la selección paraguaya."
   - topic_key: paraguay-mundial-2010
+    fondos: ["2010 FIFA World Cup Paraguay", "Ellis Park Stadium 2010", "Paraguay Japan 2010 FIFA World Cup"]   # búsquedas en Commons (época/tema)
     title: "Paraguay en cuartos de Sudáfrica 2010"
     entity: seleccion-paraguay-2010
     on_this_day: "07-03"
@@ -48,6 +52,7 @@ historias:
       - "En cuartos cayó 1-0 ante España, que luego sería campeona."
       - "El gol español lo marcó David Villa."
   - topic_key: paraguay-copa-america-1979
+    fondos: ["1979 Copa América", "Estadio Defensores del Chaco", "Paraguay national football team 1979"]   # búsquedas en Commons (época/tema)
     title: "Paraguay campeón de América 1979"
     entity: seleccion-paraguay-1979
     on_this_day: null
@@ -58,6 +63,7 @@ historias:
       - "En la final se enfrentó a Chile."
       - "Fue el segundo título continental de la selección paraguaya, después del de 1953."
   - topic_key: chilavert-arquero-goleador
+    fondos: ["José Luis Chilavert", "Vélez Sarsfield stadium José Amalfitani", "1998 FIFA World Cup Paraguay"]   # búsquedas en Commons (época/tema)
     title: "Chilavert, el arquero que hacía goles"
     entity: jugador-chilavert
     foto: "José Luis Chilavert"

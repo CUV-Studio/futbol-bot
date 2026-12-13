@@ -278,6 +278,15 @@ class JobRunner:
                     ctx.visuals.crests.learn(known)
                 try:
                     data.update(ctx.visuals.resolve(job.pillar, data))
+                    n = len((job.piece or {}).get("slides", []) or []) or 1
+                    need = n - (1 if (data.get("photo") or {}).get("uri") else 0)
+                    if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0:
+                        used = ctx.state.media_used
+                        data["backgrounds"] = ctx.visuals.backgrounds(job.pillar, data, need, used, ctx.today_py)
+                        cutoff = sorted(used.values())[-300:] if len(used) > 300 else None
+                        if cutoff:   # el estado no crece sin límite
+                            keep = set(cutoff)
+                            ctx.state.media_used = {k: v for k, v in used.items() if v in keep}
                 except Exception as exc:  # noqa: BLE001 - una foto nunca frena una pieza
                     log.warning("visuales de %s: %s", job.dedupe_key, type(exc).__name__)
             files = ctx.renderer.render(job.dedupe_key, job.pillar, job.piece, data)

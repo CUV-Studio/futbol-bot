@@ -36,6 +36,24 @@ LICENSE_OK = re.compile(r"^(cc0|public domain|pd\b|dominio público|cc[ -]by(-sa
 TAG_RE = re.compile(r"<[^>]+>")
 
 
+BG_SKIP = re.compile(r"logo|escudo|crest|badge|map|mapa|flag|bandera|diagram|signature|firma|kit|camiseta|"
+                     r"jersey|ticket|entrada|stamp|sello|coin|moneda|poster|cartel|\.svg|\.pdf|\.tif", re.I)
+
+
+def clean_author(raw: str) -> str:
+    author = " ".join(TAG_RE.sub(" ", raw).split())
+    author = re.sub(r"\s*\(talk\)|\s*\(discusión\)", "", author)
+    # firmas de wiki: "Bruno ( Bruno18 15:15, 31 August 2007 (UTC))" -> "Bruno"
+    author = re.sub(r"\s*\(?\s*\S*\s*\d{1,2}:\d{2}, \d{1,2} \w+ \d{4} \(UTC\)\)?", "", author)
+    author = re.sub(r"\s*\(\s*\)", "", author).strip(" (")
+    half = len(author) // 2
+    if author[:half].strip() and author[:half].strip() == author[half:].strip():
+        author = author[:half].strip()   # Commons a veces repite el texto
+    if not author or author.lower() in ("unknown author", "unknown", "anonymous", "anónimo"):
+        author = "autor desconocido"
+    return author[:60]
+
+
 def fold(text: str) -> str:
     text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     return " ".join(re.sub(r"[^a-z0-9 ]", " ", text).split())
@@ -144,17 +162,7 @@ class PhotoFinder:
                 if not LICENSE_OK.match(lic) or "nc" in lic.lower() or "nd" in lic.lower().replace("and", ""):
                     log.info("foto de %s descartada por licencia: %s", subject, lic or "?")
                     return None
-                author = " ".join(TAG_RE.sub(" ", str((meta.get("Artist") or {}).get("value", ""))).split())
-                author = re.sub(r"\s*\(talk\)|\s*\(discusión\)", "", author)
-                # firmas de wiki: "Bruno ( Bruno18 15:15, 31 August 2007 (UTC))" -> "Bruno"
-                author = re.sub(r"\s*\(?\s*\S*\s*\d{1,2}:\d{2}, \d{1,2} \w+ \d{4} \(UTC\)\)?", "", author)
-                author = re.sub(r"\s*\(\s*\)", "", author).strip(" (")
-                half = len(author) // 2
-                if author[:half].strip() and author[:half].strip() == author[half:].strip():
-                    author = author[:half].strip()   # Commons a veces repite el texto
-                if not author or author.lower() in ("unknown author", "unknown", "anonymous", "anónimo"):
-                    author = "autor desconocido"
-                author = author[:60]
+                author = clean_author(str((meta.get("Artist") or {}).get("value", "")))
                 url = str(info.get("thumburl") or info.get("url") or "")
                 if not url or not str(info.get("mime", "image/jpeg")).startswith("image/"):
                     return None
@@ -251,13 +259,64 @@ class PhotoFinder:
             img.save(out, "PNG", optimize=True)
         return "data:image/png;base64," + base64.b64encode(out.read_bytes()).decode()
 
+    # ---- fondos variados (Commons) --------------------------------------------------------
+    def search_backgrounds(self, query: str, limit: int = 12) -> list[Photo]:
+        """Fotos libres de Commons para usar de fondo (partidos, estadios, hinchadas, época). Con caché."""
+        key = "bg:" + fold(query)
+        if key in self.index:
+            return [Photo(**p) for p in self.index[key] or []]
+        if self.offline:
+            return []
+        try:
+            data = self._get(COMMONS, {
+                "action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
+                "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo",
+                "iiprop": "url|extmetadata|mime|size", "iiurlwidth": 1200})
+        except (httpx.HTTPError, ValueError) as exc:
+            log.info("fondos '%s': búsqueda falló (%s)", query, type(exc).__name__)
+            return []
+        pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: int(p.get("index", 99)))
+        out: list[Photo] = []
+        for page in pages:
+            title = str(page.get("title", "")).removeprefix("File:")
+            if BG_SKIP.search(title):
+                continue
+            for info in page.get("imageinfo", []) or []:
+                w, h = int(info.get("width", 0) or 0), int(info.get("height", 0) or 0)
+                if w < 900 or h < 500 or not str(info.get("mime", "")).startswith(("image/jpeg", "image/png")):
+                    continue
+                photo = self._from_info(query, title, info)
+                if photo:
+                    out.append(photo)
+            if len(out) >= limit:
+                break
+        self.index[key] = [asdict(p) for p in out]
+        self._save()
+        return out
+
+    def _from_info(self, subject: str, file: str, info: dict[str, Any]) -> Photo | None:
+        meta = info.get("extmetadata") or {}
+        lic = str((meta.get("LicenseShortName") or {}).get("value", "")).strip()
+        if not LICENSE_OK.match(lic) or "nc" in lic.lower() or "nd" in lic.lower().replace("and", ""):
+            return None
+        author = clean_author(str((meta.get("Artist") or {}).get("value", "")))
+        url = str(info.get("thumburl") or info.get("url") or "")
+        return Photo(subject=subject, file=file, url=url, author=author, license=lic) if url else None
+
     # ---- imagen procesada -------------------------------------------------------------
-    def duotone_uri(self, photo: Photo, width: int = 1080) -> str | None:
-        """Baja la foto (con caché en disco) y devuelve un data URI JPEG con el duotono de la marca."""
-        from PIL import Image, ImageEnhance, ImageOps
+    STYLES = ("duo", "gold", "mono", "soft")
+
+    def duotone_uri(self, photo: Photo, width: int = 1080, style: str = "duo") -> str | None:
+        """Baja la foto (con caché) y devuelve un data URI JPEG con un tratamiento de marca.
+
+        Estilos (se alternan entre slides para que no se vean repetidas):
+        - duo: duotono verde de la marca.   - gold: duotono verde oscuro → dorado.
+        - mono: blanco y negro con contraste y grano.   - soft: duotono + desenfoque suave y viñeta.
+        Solo se aplica a fotos con licencia libre; el crédito indica que la imagen fue editada."""
+        from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
         self.image_dir.mkdir(parents=True, exist_ok=True)
-        tag = hashlib.sha1((photo.url + "|".join(self.colors)).encode()).hexdigest()[:16]
+        tag = hashlib.sha1((photo.url + "|".join(self.colors) + style).encode()).hexdigest()[:16]
         out = self.image_dir / f"{tag}.jpg"
         if not out.exists():
             if self.offline:
@@ -273,12 +332,36 @@ class PhotoFinder:
                 img: Image.Image = ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("L")
             except (OSError, ValueError):
                 return None
+            if img.width > width:
+                img = img.resize((width, int(img.height * width / img.width)), Image.Resampling.LANCZOS)
             img = ImageOps.autocontrast(img, cutoff=1)
             img = ImageEnhance.Contrast(img).enhance(1.15)
             black, mid, white = self.colors
-            tone = ImageOps.colorize(img, black=black, mid=mid, white=white)
-            if tone.width > width:
-                tone = tone.resize((width, int(tone.height * width / tone.width)), Image.Resampling.LANCZOS)
+            if style == "gold":
+                tone = ImageOps.colorize(img, black="#04140D", mid="#2E5E3A", white="#F5C542")
+            elif style == "mono":
+                img = ImageEnhance.Contrast(img).enhance(1.35)
+                import random as _r
+
+                rnd = _r.Random(tag)
+                noise = Image.effect_noise(img.size, 28)
+                img = Image.blend(img, noise.convert("L"), 0.08 + rnd.random() * 0.04)
+                tone = ImageOps.colorize(img, black="#050A07", mid="#5A6B60", white="#EDEDE6")
+            elif style == "soft":
+                img = img.filter(ImageFilter.GaussianBlur(2.2))
+                tone = ImageOps.colorize(img, black=black, mid=mid, white=white)
+            else:
+                tone = ImageOps.colorize(img, black=black, mid=mid, white=white)
+            if style in ("soft", "mono"):   # viñeta
+                mask = Image.new("L", tone.size, 0)
+                from PIL import ImageDraw
+
+                d = ImageDraw.Draw(mask)
+                w, h = tone.size
+                d.ellipse((-w * 0.15, -h * 0.1, w * 1.15, h * 1.1), fill=255)
+                mask = mask.filter(ImageFilter.GaussianBlur(min(w, h) // 6))
+                dark = Image.new("RGB", tone.size, "#020805")
+                tone = Image.composite(tone, dark, mask)
             tone.save(out, "JPEG", quality=86, optimize=True)
         return "data:image/jpeg;base64," + base64.b64encode(out.read_bytes()).decode()
 
@@ -372,9 +455,62 @@ class CrestFinder:
 class Visuals:
     """Decide la foto y el escudo de cada pieza. Sin resultado, la plantilla usa el fondo propio."""
 
-    def __init__(self, photos: PhotoFinder | None, crests: CrestFinder | None) -> None:
+    def __init__(self, photos: PhotoFinder | None, crests: CrestFinder | None,
+                 generic: list[str] | None = None) -> None:
         self.photos = photos
         self.crests = crests
+        self.generic = generic or []
+
+    def backgrounds(self, pillar: str, data: dict[str, Any], n: int, used: dict[str, str],
+                    today: str, block_days: int = 21) -> list[dict[str, Any]]:
+        """Fondos distintos para cada slide: primero los de la época/tema (data.fondos), después los del club
+        y al final el banco genérico. Salta los usados en los últimos `block_days` días (rotación)."""
+        if self.photos is None or n <= 0:
+            return []
+        from datetime import date as _date
+
+        def recent(file: str) -> bool:
+            try:
+                return (_date.fromisoformat(today) - _date.fromisoformat(used.get(file, "1900-01-01"))).days < block_days
+            except ValueError:
+                return False
+
+        _, teams = self.subjects(pillar, data)
+        queries = [str(q) for q in data.get("fondos", []) or [] if q]
+        queries += [f"{t} {w}" for t in teams[:2] for w in ("estadio", "hinchada")]
+        queries += self.generic
+        picked: list[dict[str, Any]] = []
+        files: set[str] = set()
+        for q in queries:
+            for ph in self.photos.search_backgrounds(q):
+                if ph.file in files or recent(ph.file):
+                    continue
+                style = PhotoFinder.STYLES[(len(picked) + len(used)) % len(PhotoFinder.STYLES)]
+                uri = self.photos.duotone_uri(ph, style=style)
+                if not uri:
+                    continue
+                picked.append({"uri": uri, "credit": ph.credit + " · editada", "subject": q, "file": ph.file})
+                files.add(ph.file)
+                break   # una por búsqueda: así cada slide es de un tema distinto
+            if len(picked) >= n:
+                break
+        if len(picked) < n:   # faltan: segunda pasada tomando más de cada búsqueda
+            for q in queries:
+                for ph in self.photos.search_backgrounds(q):
+                    if len(picked) >= n:
+                        break
+                    if ph.file in files or recent(ph.file):
+                        continue
+                    style = PhotoFinder.STYLES[(len(picked) + len(used)) % len(PhotoFinder.STYLES)]
+                    uri = self.photos.duotone_uri(ph, style=style)
+                    if uri:
+                        picked.append({"uri": uri, "credit": ph.credit + " · editada", "subject": q,
+                                       "file": ph.file})
+                        files.add(ph.file)
+        for p in picked:
+            used[p["file"]] = today
+        log.info("fondos para %s: %s", pillar, ", ".join(p["subject"] for p in picked) or "ninguno")
+        return picked
 
     def subjects(self, pillar: str, data: dict[str, Any]) -> tuple[list[str], list[str]]:
         people: list[str] = []
@@ -403,7 +539,7 @@ class Visuals:
                     continue
                 uri = self.photos.duotone_uri(photo)
                 if uri:
-                    extra["photo"] = {"uri": uri, "credit": photo.credit, "subject": photo.subject}
+                    extra["photo"] = {"uri": uri, "credit": photo.credit + " · editada", "subject": photo.subject}
                     log.info("foto libre para %s: %s", name, photo.credit)
                     break
         clubs: dict[str, dict[str, Photo | None]] = {}
@@ -434,7 +570,7 @@ class Visuals:
                 image = club.get("image")
                 uri = self.photos.duotone_uri(image) if image else None
                 if image and uri:
-                    extra["photo"] = {"uri": uri, "credit": image.credit, "subject": name}
+                    extra["photo"] = {"uri": uri, "credit": image.credit + " · editada", "subject": name}
                     log.info("foto libre del club/estadio de %s: %s", name, image.credit)
                     break
         if not extra:

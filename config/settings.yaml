@@ -93,6 +93,18 @@ ai:
   hashtags_max: 10
 
 render:
+  # Banco genérico de fondos (Wikimedia Commons, solo licencias libres; se rotan y no se repiten en 21 días).
+  fondos_genericos:
+    - "Estadio Defensores del Chaco"
+    - "Estadio Manuel Ferreira Asunción"
+    - "General Pablo Rojas stadium Cerro Porteño"
+    - "football supporters stadium crowd"
+    - "football match stadium night"
+    - "Copa Libertadores match"
+    - "Paraguay national football team"
+    - "football stadium aerial view"
+    - "football fans flares"
+    - "soccer ball net goal"
   width: 1080
   height: 1350
   jpeg_quality: 90

@@ -137,3 +137,33 @@ def test_club_escudo_y_foto_libres_de_wikidata(tmp_path: Path) -> None:
     assert got["photo"]["uri"].startswith("data:image/jpeg") and "Public domain" in got["photo"]["credit"]
     # entidad sin "equipo": se deduce del entity
     assert Visuals(pf, None).subjects("HISTORIA_DATO", {"entity": "seleccion-paraguay"})[1] == ["Paraguay"]
+
+
+def test_fondos_distintos_por_slide_y_rotacion(tmp_path: Path) -> None:
+    from bot.render.templates import SlideBuilder  # noqa: F401  (la rotación por slide se prueba abajo)
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "commons.wikimedia.org" and p.get("generator") == "search":
+            q = p.get("gsrsearch", "").split(" filetype")[0]
+            pages = {}
+            for i in range(3):
+                title = f"File:{q} {i}.jpg" if i else f"File:{q} logo.png"   # el logo se descarta
+                pages[str(i)] = {"index": i, "title": title, "imageinfo": [{
+                    "thumburl": f"https://upload.wikimedia.org/{q.replace(' ', '_')}_{i}.jpg", "mime": "image/jpeg",
+                    "width": 1600, "height": 1000,
+                    "extmetadata": {"LicenseShortName": {"value": "CC BY 2.0" if i != 2 else "CC BY-NC 2.0"},
+                                    "Artist": {"value": "Autor"}}}]}
+            return httpx.Response(200, json={"query": {"pages": pages}})
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    v = Visuals(pf, None, generic=["estadio lleno", "hinchada"])
+    used: dict[str, str] = {}
+    got = v.backgrounds("HISTORIA_DATO", {"fondos": ["Maracaná 1950"]}, 3, used, "2026-12-13")
+    assert [g["subject"] for g in got] == ["Maracaná 1950", "estadio lleno", "hinchada"]
+    assert all("NC" not in g["credit"] and g["credit"].endswith("editada") for g in got)
+    assert len({g["file"] for g in got}) == 3 and len(used) == 3
+    # al día siguiente no repite los mismos archivos: no quedan libres (solo había 1 válido por búsqueda)
+    again = v.backgrounds("HISTORIA_DATO", {"fondos": ["Maracaná 1950"]}, 3, used, "2026-12-14")
+    assert again == []

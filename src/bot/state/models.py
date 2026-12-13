@@ -153,6 +153,7 @@ class State(_M):
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
+    media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
 
     def task(self, name: str) -> TaskState:
