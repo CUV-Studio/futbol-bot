@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:42:26Z",
+ "updated_at": "2026-12-13T16:46:59Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T16:42:00Z",
-  "anthropic_cost_usd": 0.35595,
+  "anthropic_cost_usd": 0.36226,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -407,6 +407,7 @@
    "approval_decided_at": null,
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "HIST:maracanazo-1950:2026-12-13": {
@@ -516,6 +517,7 @@
    "approval_decided_at": null,
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "HIST:olimpia-libertadores-1979:2026-12-13": {
@@ -625,6 +627,7 @@
    "approval_decided_at": "2026-12-13T12:30:37Z",
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "HIST:paraguay-sudamericano-1953:2026-12-13": {
@@ -726,6 +729,7 @@
    "approval_decided_at": "2026-12-13T12:30:38Z",
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "HIST:olimpia-tres-libertadores:2026-12-13": {
@@ -828,6 +832,7 @@
    "approval_decided_at": "2026-12-13T12:37:43Z",
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "HIST:paraguay-mundial-2010:2026-12-13": {
@@ -951,6 +956,7 @@
    "approval_decided_at": "2026-12-13T13:30:32Z",
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "HIST:paraguay-copa-america-1979:2026-12-13": {
@@ -1066,6 +1072,7 @@
    "approval_decided_at": "2026-12-13T14:30:32Z",
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "POST:2506319": {
@@ -1267,6 +1274,7 @@
    "approval_decided_at": "2026-12-13T15:30:30Z",
    "visual_source": "",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "POST:2494142": {
@@ -1454,6 +1462,7 @@
    "approval_decided_at": "2026-12-13T16:40:36Z",
    "visual_source": "partido",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   },
   "POST:2494144": {
@@ -1630,6 +1639,7 @@
    "approval_decided_at": "2026-12-13T16:40:37Z",
    "visual_source": "partido",
    "reject_reason": "",
+   "reject_note": "",
    "errors": 0
   }
  },
@@ -1644,21 +1654,129 @@
   "seleccion-paraguay-2010": "2026-12-13",
   "seleccion-paraguay-1979": "2026-12-13"
  },
+ "aprendizaje": {
+  "decisiones": [
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-13",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Olimpia, primer campeón paraguayo de América",
+    "r": "no",
+    "at": "2026-12-13T12:30:37Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "olimpia-libertadores-1979",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:paraguay-sudamericano-1953:2026-12-13",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Paraguay campeón en Lima 1953",
+    "r": "no",
+    "at": "2026-12-13T12:30:38Z",
+    "ents": [
+     "seleccion-paraguay"
+    ],
+    "feeds": [],
+    "topic": "paraguay-sudamericano-1953",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-13",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Olimpia y sus tres Libertadores",
+    "r": "no",
+    "at": "2026-12-13T12:37:43Z",
+    "ents": [
+     "club-olimpia"
+    ],
+    "feeds": [],
+    "topic": "olimpia-tres-libertadores",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:paraguay-mundial-2010:2026-12-13",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Paraguay en cuartos de Sudáfrica 2010",
+    "r": "ok",
+    "at": "2026-12-13T13:30:32Z",
+    "ents": [
+     "seleccion-paraguay-2010"
+    ],
+    "feeds": [],
+    "topic": "paraguay-mundial-2010",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:paraguay-copa-america-1979:2026-12-13",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Paraguay campeón de América 1979",
+    "r": "ok",
+    "at": "2026-12-13T14:30:32Z",
+    "ents": [
+     "seleccion-paraguay-1979"
+    ],
+    "feeds": [],
+    "topic": "paraguay-copa-america-1979",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "POST:2506319",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Atlético Madrid 2-2 Valencia",
+    "r": "ok",
+    "at": "2026-12-13T15:30:30Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "POST:2494142",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Arsenal 4-1 Bournemouth",
+    "r": "ok",
+    "at": "2026-12-13T16:40:36Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "POST:2494144",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Brighton and Hove Albion 2-1 Everton",
+    "r": "ok",
+    "at": "2026-12-13T16:40:37Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   }
+  ]
+ },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a308-N1dueXTvDonH0vbOjZjKnUSMKt0\"",
-   "modified": "Sun, 13 Dec 2026 16:34:10 GMT",
+   "etag": "W/\"29512-X8FsFKKiVh6m/GeBgemUjweVMIE\"",
+   "modified": "Sun, 13 Dec 2026 16:45:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2234-1f6n+LEwPPHNIurkw95iw2YvEwI\"",
+   "etag": "W/\"2234-ira1HMd2yy/LStSMfyITfe+kZVI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "marca": {
@@ -1666,15 +1784,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b4fe-EAoHZOI2uRLNylR1Jb1WXBI6LWE\"",
+   "etag": "W/\"b2dd-kt75sI8UJkmAZNTbHszUT+CKm0w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "espn": {
@@ -1690,15 +1808,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4065-IBusGpDeXcA8IrNeINQcuKJXyv0\"",
+   "etag": "W/\"3f6e-AB/RfqSrcizLsVwEgYIGQMJhHBE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1706,7 +1824,7 @@
    "modified": "Sun, 13 Dec 2026 16:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "bbc": {
@@ -1714,23 +1832,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"16367-A90n+zVbtlGQdRp+5kuIMqUx9/g\"",
-   "modified": "Sun, 13 Dec 2026 16:34:17 GMT",
+   "etag": "W/\"15571-7KD4mQSf9i2cbb+S/Mf67ZyPFe8\"",
+   "modified": "Sun, 13 Dec 2026 16:42:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ccdf-I6y0c7MOPudnvmvr/vWAWG1ofXU\"",
-   "modified": "Sun, 13 Dec 2026 16:40:16 GMT",
+   "etag": "W/\"8ccdf-oAH5GkWYSjmoZLQooOjBSyzmNSg\"",
+   "modified": "Sun, 13 Dec 2026 16:46:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   },
   "apf_news": {
@@ -1738,7 +1856,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:42:11Z",
+   "last_try_at": "2026-12-13T16:46:51Z",
    "alerted": false
   }
  },
@@ -1917,7 +2035,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 4,
+    "clasificacion": 5,
     "redaccion": 1,
     "audio": 2
    }
@@ -2390,40 +2508,25 @@
    "title": "Paso gigante de la Lazio",
    "at": "2026-12-13T16:42:11Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Arsenal vs Bournemouth, jornada 15 de Premier League",
+   "at": "2026-12-13T16:46:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Brighton vs Everton, jornada 15 de Premier League",
+   "at": "2026-12-13T16:46:51Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {},
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {
-  "f1bf": {
-   "req": {
-    "tema": "Cancelar pedido de Atlético Madrid vs Valencia",
-    "texto": "El partido de Atlético Madrid versus Valencia ya fue posteado",
-    "formato": "post",
-    "equipo": "Atlético Madrid",
-    "fuente": ""
-   },
-   "at": "2026-12-13T16:40:39Z",
-   "transcripcion": "Ok, cancela el último pedido. El que me está apareciendo de Atlético Madrid versus Valencia, ya fue posteado.",
-   "msg_id": 444
-  },
-  "db2b": {
-   "req": {
-    "tema": "Prueba de contenido de Cerro Porteño",
-    "texto": "",
-    "formato": "post",
-    "equipo": "Cerro Porteño",
-    "fuente": ""
-   },
-   "at": "2026-12-13T16:40:44Z",
-   "transcripcion": "Hola Bot, necesito que me crees una prueba de contenido de Cerro Porteño. Es solamente un ejemplo, esto no se va a publicar.",
-   "msg_id": 445
-  }
- },
+ "pedidos_voz": {},
  "fotos_pendientes": {},
- "tg_update_offset": 960378454,
+ "tg_update_offset": 960378456,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
