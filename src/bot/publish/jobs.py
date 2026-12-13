@@ -83,20 +83,23 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
 
 
 def photo_credits(data: dict[str, Any]) -> str:
-    """'Fotos: autor (licencia), … · Wikimedia Commons · editadas', sin repetir (atribución CC BY / BY-SA)."""
+    """'Fotos: autor (licencia, Wikimedia Commons), crédito propio … · editadas', sin repetir."""
     items = []
     for ph in [data.get("photo") or {}, *(data.get("backgrounds") or [])]:
         credit = str(ph.get("credit") or "")
         if not credit.startswith("Foto: "):
             continue
-        body = credit.removeprefix("Foto: ").replace(" · editada", "").replace(" · Wikimedia Commons", "")
-        author, _, lic = body.partition(" / ")
-        item = f"{author} ({lic})" if lic else author
+        body = credit.removeprefix("Foto: ").replace(" · editada", "")
+        if " · Wikimedia Commons" in body:
+            author, _, lic = body.replace(" · Wikimedia Commons", "").partition(" / ")
+            item = f"{author} ({lic}, Wikimedia Commons)" if lic else f"{author} (Wikimedia Commons)"
+        else:
+            item = body   # foto cargada por el usuario: su crédito tal cual
         if item not in items:
             items.append(item)
     if not items:
         return ""
-    return ("Foto: " if len(items) == 1 else "Fotos: ") + ", ".join(items) + " · Wikimedia Commons · editadas"
+    return ("Foto: " if len(items) == 1 else "Fotos: ") + ", ".join(items) + " · editadas"
 
 
 class JobRunner:

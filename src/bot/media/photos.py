@@ -489,13 +489,20 @@ class Visuals:
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
         # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
-        own_dir = OWN_DIR / str(data.get("topic_key") or "_")
-        for f in sorted(own_dir.glob("*.jp*g")) + sorted(own_dir.glob("*.png")) if own_dir.is_dir() else []:
+        own_dirs = [OWN_DIR / str(data.get("topic_key") or "_")]
+        own_dirs += [OWN_DIR / fold(t).replace(" ", "-") for t in teams]   # assets/fotos/olimpia/, etc.
+        own_files = [f for d in own_dirs if d.is_dir() for f in sorted(d.iterdir())
+                     if f.suffix.lower() in (".jpg", ".jpeg", ".png")]
+        for f in own_files:
+            if f"propia:{f.parent.name}/{f.name}" in files or recent(f"propia:{f.parent.name}/{f.name}"):
+                continue
             if len(picked) >= n:
                 break
             credit_file = f.with_suffix(".txt")
             credit = credit_file.read_text(encoding="utf-8").strip() if credit_file.exists() else ""
-            ph = Photo(subject=f.stem, file=f"propia:{f.name}", url=f.as_uri(), author=credit or "archivo propio",
+            credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I)
+            ph = Photo(subject=f.stem, file=f"propia:{f.parent.name}/{f.name}", url=f.as_uri(),
+                       author=credit or "archivo propio",
                        license="")
             uri = self.photos.duotone_uri(ph, style=PhotoFinder.STYLES[len(picked) % len(PhotoFinder.STYLES)])
             if uri:
