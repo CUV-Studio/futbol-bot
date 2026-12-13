@@ -159,6 +159,19 @@ def _answer(ctx: Context, http: httpx.Client, base: str, cq_id: str, text: str) 
         http.post(f"{base}/answerCallbackQuery", json={"callback_query_id": cq_id, "text": text[:190]})
 
 
+def notify(ctx: Context, message_id: Any, text: str) -> None:
+    """Respuesta al mensaje de la pieza (sin tocar botones): por ejemplo, cuando ya se publicó."""
+    token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")
+    chat = ctx.settings.secret("TELEGRAM_CHAT_ID")
+    if not message_id or not token or not chat:
+        return
+    try:
+        ctx.notifier.client.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                                 json={"chat_id": chat, "text": text, "reply_to_message_id": message_id})
+    except httpx.HTTPError as exc:
+        log.info("telegram (aviso de publicación): %s", type(exc).__name__)
+
+
 def _edit_status(ctx: Context, message_id: Any, status: str, http: httpx.Client | None = None) -> None:
     """Quita los botones del mensaje y le agrega el resultado al final."""
     token = ctx.settings.secret("TELEGRAM_BOT_TOKEN")

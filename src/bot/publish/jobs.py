@@ -91,6 +91,10 @@ class JobRunner:
     def _set(self, job: Job, state: JobState) -> None:
         job.state = state
         job.updated_at = iso(self.ctx.now) or ""
+        if state == JobState.DONE and job.approval == "APPROVED" and not self.ctx.settings.dry_run \
+                and job.approval_msg_id:
+            approvals.notify(self.ctx, job.approval_msg_id,
+                             f"📣 Publicada · Instagram: {job.ig_status or '-'} · Facebook: {job.fb_status or '-'}")
 
     def _checkpoint(self, job: Job, msg: str) -> None:
         self.ctx.state.jobs[job.dedupe_key] = job

@@ -30,6 +30,8 @@ COMMONS = "https://commons.wikimedia.org/w/api.php"
 UA = "football-news-bot/1.0 (open-source; contacto en el repositorio)"
 FOOTBALL_OCCUPATIONS = {"Q937857", "Q628099"}   # futbolista, entrenador de fútbol
 HUMAN = "Q5"
+# club de fútbol, club deportivo, selección nacional de fútbol
+CLUB_TYPES = {"Q476028", "Q847017", "Q6979593", "Q15944511", "Q103229495"}
 LICENSE_OK = re.compile(r"^(cc0|public domain|pd\b|dominio público|cc[ -]by(-sa)?([ -]\d(\.\d)?)?)", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 
@@ -155,6 +157,96 @@ class PhotoFinder:
                     return None
                 return Photo(subject=subject, file=file, url=url, author=author, license=lic)
         return None
+
+    # ---- clubes y selecciones -----------------------------------------------------------
+    def find_club(self, name: str, country: str = "Q733") -> dict[str, Photo | None]:
+        """Escudo (P154) y foto (P18 del club o de su estadio) libres de un club o selección en Wikidata/Commons."""
+        key = "club:" + fold(name)
+        if len(key) < 8:
+            return {"logo": None, "image": None}
+        if key in self.index:
+            hit = self.index[key] or {}
+            return {k: (Photo(**v) if v else None) for k, v in (("logo", hit.get("logo")), ("image", hit.get("image")))}
+        if self.offline:
+            return {"logo": None, "image": None}
+        try:
+            got = self._lookup_club(name, country)
+        except (httpx.HTTPError, ValueError, KeyError) as exc:
+            log.info("club %s: búsqueda falló (%s)", name, type(exc).__name__)
+            return {"logo": None, "image": None}
+        self.index[key] = {k: (asdict(v) if v else None) for k, v in got.items()}
+        self._save()
+        return got
+
+    def _lookup_club(self, name: str, country: str) -> dict[str, Photo | None]:
+        ids: list[str] = []
+        for q in (name, f"Club {name}", f"selección de fútbol de {name}"):
+            for e in self._get(WIKIDATA, {"action": "wbsearchentities", "search": q, "language": "es", "uselang": "es",
+                                          "type": "item", "limit": 8}).get("search", []):
+                if e.get("id") and e["id"] not in ids:
+                    ids.append(str(e["id"]))
+        none: dict[str, Photo | None] = {"logo": None, "image": None}
+        if not ids:
+            return none
+        ents = self._get(WIKIDATA, {"action": "wbgetentities", "ids": "|".join(ids[:50]),
+                                    "props": "claims|labels|aliases", "languages": "es|en"}).get("entities", {})
+        want = set(fold(name).split())
+        matches = []
+        for qid in ids:
+            ent = ents.get(qid) or {}
+            claims = ent.get("claims") or {}
+            if not (_ids(claims, "P31") & CLUB_TYPES) or "Q2736" not in _ids(claims, "P641") and \
+                    "Q6979593" not in _ids(claims, "P31"):
+                continue   # solo fútbol (P641 = fútbol) o selecciones
+            names = [v.get("value", "") for v in (ent.get("labels") or {}).values()]
+            names += [a.get("value", "") for al in (ent.get("aliases") or {}).values() for a in al]
+            if any(want <= set(fold(n).split()) for n in names if n):
+                matches.append((qid, claims))
+        local = [m for m in matches if country in _ids(m[1], "P17")]
+        pick = local[0] if local else (matches[0] if len(matches) == 1 else None)
+        if pick is None:
+            log.info("club %s: %s coincidencias, ninguna segura", name, len(matches))
+            return none
+
+        def files(claims: dict[str, Any], prop: str) -> list[str]:
+            vals = [((c.get("mainsnak") or {}).get("datavalue") or {}).get("value") for c in claims.get(prop, [])]
+            return [v for v in vals if isinstance(v, str)]
+
+        claims = pick[1]
+        logo = next((p for f in files(claims, "P154") if (p := self._commons(name, f))), None)
+        image = next((p for f in files(claims, "P18") if (p := self._commons(name, f))), None)
+        if image is None:
+            venues = sorted(_ids(claims, "P115"))[:2]
+            if venues:
+                vents = self._get(WIKIDATA, {"action": "wbgetentities", "ids": "|".join(venues),
+                                             "props": "claims"}).get("entities", {})
+                for v in venues:
+                    image = next((p for f in files((vents.get(v) or {}).get("claims") or {}, "P18")
+                                  if (p := self._commons(name, f))), None)
+                    if image:
+                        break
+        return {"logo": logo, "image": image}
+
+    def logo_uri(self, photo: Photo, width: int = 360) -> str | None:
+        """Escudo tal cual (PNG con transparencia), como data URI. Sin duotono: no se modifica."""
+        from PIL import Image
+
+        self.image_dir.mkdir(parents=True, exist_ok=True)
+        out = self.image_dir / f"logo-{hashlib.sha1(photo.url.encode()).hexdigest()[:16]}.png"
+        if not out.exists():
+            if self.offline:
+                return None
+            try:
+                r = self.client.get(photo.url)
+                img = Image.open(io.BytesIO(r.content)).convert("RGBA") if r.status_code == 200 else None
+            except (httpx.HTTPError, OSError, ValueError):
+                img = None
+            if img is None:
+                return None
+            if img.width > width:
+                img = img.resize((width, int(img.height * width / img.width)), Image.Resampling.LANCZOS)
+            img.save(out, "PNG", optimize=True)
+        return "data:image/png;base64," + base64.b64encode(out.read_bytes()).decode()
 
     # ---- imagen procesada -------------------------------------------------------------
     def duotone_uri(self, photo: Photo, width: int = 1080) -> str | None:
@@ -290,6 +382,9 @@ class Visuals:
         elif pillar == "HISTORIA_DATO":
             people = [str(data["foto"])] if data.get("foto") else []
             teams = [str(data["equipo"])] if data.get("equipo") else []
+            ent = str(data.get("entity") or "")
+            if not teams and ent.startswith(("club-", "seleccion-")):
+                teams = [ent.split("-", 1)[1].replace("-", " ").title()]
         elif pillar == "LEGIONARIOS":
             pl = sorted(data.get("players", []) or [], key=lambda r: -int(r.get("goals") or 0))
             people = [str(r.get("player", "")) for r in pl if r.get("player")]
@@ -308,6 +403,12 @@ class Visuals:
                     extra["photo"] = {"uri": uri, "credit": photo.credit, "subject": photo.subject}
                     log.info("foto libre para %s: %s", name, photo.credit)
                     break
+        clubs: dict[str, dict[str, Photo | None]] = {}
+        if self.photos is not None:
+            for name in teams:
+                if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
+                    continue
+                clubs[name] = self.photos.find_club(name)
         if self.crests is not None and not data.get("crest_logo"):
             for name in teams:
                 if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
@@ -317,4 +418,22 @@ class Visuals:
                     extra["crest_logo"] = badge
                     log.info("escudo para %s", name)
                     break
+        if self.photos is not None and "crest_logo" not in extra and not data.get("crest_logo"):
+            for name, club in clubs.items():
+                logo = club.get("logo")
+                uri = self.photos.logo_uri(logo) if logo else None
+                if uri:
+                    extra["crest_logo"] = uri
+                    log.info("escudo libre (Wikimedia) para %s", name)
+                    break
+        if self.photos is not None and "photo" not in extra:
+            for name, club in clubs.items():
+                image = club.get("image")
+                uri = self.photos.duotone_uri(image) if image else None
+                if image and uri:
+                    extra["photo"] = {"uri": uri, "credit": image.credit, "subject": name}
+                    log.info("foto libre del club/estadio de %s: %s", name, image.credit)
+                    break
+        if not extra:
+            log.info("sin foto ni escudo libres para %s: se usa el arte de marca", pillar)
         return extra

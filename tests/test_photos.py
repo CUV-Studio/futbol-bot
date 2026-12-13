@@ -99,3 +99,41 @@ def test_escudo_desde_partidos_conocidos(tmp_path: Path) -> None:
     cf.learn({"Club Olimpia": "https://r2.thesportsdb.com/olimpia.png", "Cerro Porteño": "https://r2/cerro.png"})
     assert cf.find("Olimpia") == "https://r2.thesportsdb.com/olimpia.png"
     assert cf.find("Cerro Porteño") == "https://r2/cerro.png"
+
+
+def _png() -> bytes:
+    buf = io.BytesIO()
+    Image.new("RGBA", (500, 500), (0, 0, 0, 0)).save(buf, "PNG")
+    return buf.getvalue()
+
+
+def test_club_escudo_y_foto_libres_de_wikidata(tmp_path: Path) -> None:
+    def club(label: str, country: str) -> dict[str, Any]:
+        v = lambda x: [{"mainsnak": {"datavalue": {"value": x}}}]  # noqa: E731
+        return {"labels": {"es": {"value": label}}, "aliases": {}, "claims": {
+            "P31": v({"id": "Q476028"}), "P641": v({"id": "Q2736"}), "P17": v({"id": country}),
+            "P154": v(f"Escudo {label}.svg"), "P18": v(f"Foto {label}.jpg")}}
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if p.get("action") == "wbsearchentities":
+            return httpx.Response(200, json={"search": [{"id": "Q10"}, {"id": "Q11"}]})
+        if req.url.host == "www.wikidata.org":
+            return httpx.Response(200, json={"entities": {"Q10": club("Club Olimpia", "Q790"),     # Honduras
+                                                          "Q11": club("Club Olimpia", "Q733")}})   # Paraguay
+        if req.url.host == "commons.wikimedia.org":
+            title = p.get("titles", "")
+            return httpx.Response(200, json={"query": {"pages": {"1": {"imageinfo": [{
+                "thumburl": f"https://upload.wikimedia.org/{'logo.png' if 'Escudo' in title else 'foto.jpg'}",
+                "mime": "image/png", "extmetadata": {"LicenseShortName": {"value": "Public domain"},
+                                                     "Artist": {"value": "Autor"}}}]}}}})
+        if req.url.path.endswith("logo.png"):
+            return httpx.Response(200, content=_png())
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    got = Visuals(pf, None).resolve("HISTORIA_DATO", {"equipo": "Olimpia"})
+    assert got["crest_logo"].startswith("data:image/png;base64,")
+    assert got["photo"]["uri"].startswith("data:image/jpeg") and "Public domain" in got["photo"]["credit"]
+    # entidad sin "equipo": se deduce del entity
+    assert Visuals(pf, None).subjects("HISTORIA_DATO", {"entity": "seleccion-paraguay"})[1] == ["Paraguay"]
