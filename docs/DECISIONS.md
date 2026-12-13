@@ -44,3 +44,5 @@
     Audios: la nota de voz se manda a Gemini (gratis, mismo `GEMINI_API_KEY`) que devuelve transcripción + pedido
     estructurado; el bot responde "Entendí: …" y solo arma la pieza con "✅ pedido #código" (doble confirmación,
     porque la transcripción puede fallar). Sin cupo o sin clave, pide que lo escriba.
+    Fotos por Telegram: se guardan en la rama `bot-state` (`fotos/<carpeta>/` + `.txt` de crédito), nunca en `main`;
+    `Visuals` las lee junto con `assets/fotos/`. Solo JPEG/PNG (se verifica la firma del archivo), hasta 10 MB.

@@ -463,10 +463,15 @@ class Visuals:
     """Decide la foto y el escudo de cada pieza. Sin resultado, la plantilla usa el fondo propio."""
 
     def __init__(self, photos: PhotoFinder | None, crests: CrestFinder | None,
-                 generic: list[str] | None = None) -> None:
+                 generic: list[str] | None = None, own_roots: list[Path] | None = None) -> None:
         self.photos = photos
         self.crests = crests
         self.generic = generic or []
+        # assets/fotos/ del repo + las fotos que el editor manda por Telegram (rama bot-state, fotos/)
+        self.own_roots = own_roots or [OWN_DIR]
+
+    def own_dirs(self, name: str) -> list[Path]:
+        return [r / name for r in self.own_roots if name and (r / name).is_dir()]
 
     def backgrounds(self, pillar: str, data: dict[str, Any], n: int, used: dict[str, str],
                     today: str, block_days: int = 21) -> list[dict[str, Any]]:
@@ -489,10 +494,13 @@ class Visuals:
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
         # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
-        own_dirs = [OWN_DIR / str(data["carpeta_fotos"])] if data.get("carpeta_fotos") else []
-        own_dirs += [OWN_DIR / str(data.get("topic_key") or "_")]
-        own_dirs += [OWN_DIR / fold(t).replace(" ", "-") for t in teams]   # assets/fotos/olimpia/, etc.
-        own_files = [f for d in own_dirs if d.is_dir() for f in sorted(d.iterdir())
+        own_dirs = self.own_dirs(str(data.get("carpeta_fotos") or ""))
+        own_dirs += self.own_dirs(str(data.get("topic_key") or ""))
+        for t in teams:   # assets/fotos/olimpia/, etc.
+            own_dirs += self.own_dirs(fold(t).replace(" ", "-"))
+        # las más nuevas primero (una foto recién mandada por Telegram sale en la próxima pieza)
+        own_files = [f for d in dict.fromkeys(own_dirs)
+                     for f in sorted(d.iterdir(), reverse=True)
                      if f.suffix.lower() in (".jpg", ".jpeg", ".png")]
         for f in own_files:
             if f"propia:{f.parent.name}/{f.name}" in files or recent(f"propia:{f.parent.name}/{f.name}"):
@@ -566,7 +574,7 @@ class Visuals:
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
         extra: dict[str, Any] = {}
         people, teams = self.subjects(pillar, data)
-        own_folder = bool(data.get("carpeta_fotos")) and (OWN_DIR / str(data["carpeta_fotos"])).is_dir()
+        own_folder = bool(self.own_dirs(str(data.get("carpeta_fotos") or "")))
         if own_folder:
             people = []   # el editor eligió sus fotos (assets/fotos/<carpeta>/): van en todos los slides
         if self.photos is not None:

@@ -18,7 +18,7 @@ from .insights import effective_cap, weekly_report
 from .logging_setup import setup_logging
 from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
-from .pillars import historia, legionarios, news, pedido, postmatch, previa
+from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa
 from .pillars.base import Candidate
 from .planner import plan
 from .publish.jobs import JobRunner, NeedBrowser, PublishBlocked, cleanup_jobs, new_job
@@ -65,6 +65,12 @@ def build_context(settings: Settings, clock: Clock | None = None, store: StateSt
     return ctx
 
 
+def photo_roots(ctx: Context) -> list[Path]:
+    """Fotos propias: assets/fotos/ del repo y las que manda el editor por Telegram (rama bot-state, fotos/)."""
+    from .media.photos import OWN_DIR
+    return [OWN_DIR, ctx.store.root / "fotos"]
+
+
 def wire_clients(ctx: Context) -> None:
     """Crea los clientes reales que falten (los tests inyectan dobles)."""
     s = ctx.settings
@@ -104,7 +110,8 @@ def wire_clients(ctx: Context) -> None:
         ctx.visuals = Visuals(PhotoFinder(state_root / "cache" / "photos.json", photo_dir),
                               CrestFinder(state_root / "cache" / "crests.json", s.secret("THESPORTSDB_KEY") or "123",
                                           league_ids=[str(lg["tsdb_id"]) for lg in s.leagues if lg.get("tsdb_id")][:3]),
-                              generic=[str(q) for q in s.get("render", "fondos_genericos", []) or []])
+                              generic=[str(q) for q in s.get("render", "fondos_genericos", []) or []],
+                              own_roots=photo_roots(ctx))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
     if s.dry_run:
@@ -301,6 +308,10 @@ def take_pedidos(ctx: Context) -> int:
         ctx.notifier.send("INFO" if ok else "WARN", msg)
         added += ok
     pedido.expire_voice(ctx)
+    fotos_tg.expire(ctx)
+    fotos_tg.handle(ctx, ctx.stats.pop("fotos_tg", []) or [])   # antes que los pedidos: así ya las usan
+    for m in ctx.stats.pop("fotos_reply", []) or []:
+        fotos_tg.handle_reply(ctx, (m.get("reply_to_message") or {}).get("message_id"), str(m.get("text") or ""))
     for ok, code in ctx.stats.pop("pedidos_conf", []) or []:
         added += pedido.handle_confirmation(ctx, ok, code)
     for voice in ctx.stats.pop("pedidos_voz", []) or []:

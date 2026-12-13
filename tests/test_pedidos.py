@@ -197,3 +197,81 @@ def test_gemini_recibe_el_audio_en_linea() -> None:
     res = ai.transcribe_pedido(b"OGG")
     parts = json.loads(route.calls.last.request.content)["contents"][0]["parts"]
     assert parts[0]["inlineData"] == {"mimeType": "audio/ogg", "data": "T0dH"} and res.tema == "Tema"
+
+
+JPEG = b"\xff\xd8\xff\xe0" + b"0" * 100
+
+
+def _photo_msg(mid: int, caption: str = "", group: str = "") -> dict[str, object]:
+    m: dict[str, object] = {"message_id": mid, "chat": {"id": 4242},
+                            "photo": [{"file_id": "small", "file_unique_id": "s"},
+                                      {"file_id": "F1", "file_unique_id": f"U{mid}", "file_size": 2000}]}
+    if caption:
+        m["caption"] = caption
+    if group:
+        m["media_group_id"] = group
+    return m
+
+
+def _mock_file(content: bytes = JPEG) -> None:
+    respx.get(f"{TG}/getFile").respond(json={"ok": True, "result": {"file_path": "photos/f.jpg"}})
+    respx.get("https://api.telegram.org/file/botTGTOKEN99/photos/f.jpg").respond(content=content)
+
+
+def test_parse_caption() -> None:
+    from bot.pillars.fotos_tg import parse_caption
+    assert parse_caption("foto: Cerro Porteño | crédito: Foto: ABC Color") == ("cerro-porteno", "ABC Color")
+    assert parse_caption("olimpia | Archivo del club") == ("olimpia", "Archivo del club")
+    assert parse_caption("") == ("", "")
+
+
+@respx.mock
+def test_foto_con_pie_se_guarda_y_se_usa(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    _mock_file()
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 40, "message": _photo_msg(50, "foto: olimpia | crédito: ABC Color")}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    saved = list((ctx.store.root / "fotos" / "olimpia").glob("*.jpg"))
+    assert len(saved) == 1 and saved[0].with_suffix(".txt").read_text() == "ABC Color"
+    assert "Guardada para olimpia" in json.loads(r["msg"].calls.last.request.content)["text"]
+    # un pedido de ese equipo usa esas fotos en todos los slides
+    c = pedido.build_candidate(ctx, {**REQ, "equipo": "Olimpia"}, "telegram")
+    assert c.data["carpeta_fotos"] == "olimpia"
+
+
+@respx.mock
+def test_foto_sin_pie_pregunta_y_se_guarda_con_la_respuesta(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    _mock_file()
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 41, "message": _photo_msg(51)}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert "51" in ctx.state.fotos_pendientes
+    assert "¿De qué equipo" in json.loads(r["msg"].calls.last.request.content)["text"]
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 42, "message": {"message_id": 52, "chat": {"id": 4242}, "text": "foto: libertad",
+                                      "reply_to_message": {"message_id": 51}}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert not ctx.state.fotos_pendientes and list((ctx.store.root / "fotos" / "libertad").glob("*.jpg"))
+
+
+@respx.mock
+def test_album_con_pedido_y_archivo_no_imagen(ctx: Context, tmp_path: Path) -> None:
+    _setup(ctx, tmp_path)
+    _mock_file()
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 43, "message": _photo_msg(53, "pedido: Final en Asunción | Se jugó en el Defensores del Chaco",
+                                                group="g1")},
+        {"update_id": 44, "message": _photo_msg(54, group="g1")}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    q = pedido.queued(ctx)
+    assert len(q) == 1 and q[0].candidate["data"]["carpeta_fotos"] == "final-en-asuncion"
+    assert len(list((ctx.store.root / "fotos" / "final-en-asuncion").glob("*.jpg"))) == 2
+    # un archivo que no es JPEG/PNG no se guarda
+    from bot.pillars import fotos_tg
+    respx.get("https://api.telegram.org/file/botTGTOKEN99/photos/f.jpg").respond(content=b"GIF89a....")
+    assert fotos_tg.handle(ctx, [_photo_msg(55, "foto: olimpia")]) == 0

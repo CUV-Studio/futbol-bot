@@ -126,10 +126,13 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     if not facts:   # solo link: los hechos salen del texto de la nota
         facts = _sentences(texto_fuente, 5) or [texto_fuente[:240]]
     fotos = slug(req.get("fotos", ""), 60) if req.get("fotos") else ""
-    if fotos and not (OWN_DIR / fotos).is_dir():
+    equipo = (req.get("equipo") or "").strip()[:60]
+    if not fotos and equipo and has_photos(ctx, slug(equipo, 60)):
+        fotos = slug(equipo, 60)   # fotos que mandaste por Telegram (o subiste) para ese equipo
+    if fotos and not has_photos(ctx, fotos):
         log.warning("pedido: la carpeta assets/fotos/%s no existe; se usan fondos libres", fotos)
         ctx.notifier.send("WARN", f"Pedido «{tema}»: no encontré la carpeta assets/fotos/{fotos}/. "
-                          "Uso fondos libres (Wikimedia) en su lugar.")
+                          "Uso fondos libres (Wikimedia). Podés mandarme la foto por acá con el pie «foto: carpeta».")
         fotos = ""
     n = 1 if formato == "post" else max(2, min(6, len(facts) + 1))
     stamp = ctx.clock.to_local(ctx.now).strftime("%Y%m%d%H%M")
@@ -138,7 +141,7 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     data: dict[str, Any] = {
         "pedido": True, "origen": origen, "tema": tema, "facts": facts, "formato": "dato" if formato == "dato"
         else "pedido", "formato_pedido": formato, "fuente": fuente, "link": link,
-        "equipo": (req.get("equipo") or "").strip()[:60] or None, "carpeta_fotos": fotos,
+        "equipo": equipo or None, "carpeta_fotos": fotos,
         "etiqueta": (req.get("etiqueta") or "").strip()[:28] or ("Dato curioso" if formato == "dato" else "Especial"),
         "topic_key": f"pedido-{slug(tema)}",
     }
@@ -150,6 +153,11 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         expires_at=ctx.now + timedelta(hours=hours), title=tema[:60], topic_key=None, template="historia",
         data=data, n_slides=n,
     )
+
+
+def has_photos(ctx: Context, folder: str) -> bool:
+    roots = [OWN_DIR, ctx.store.root / "fotos"]
+    return any((r / folder).is_dir() and any((r / folder).iterdir()) for r in roots)
 
 
 def _fetch(ctx: Context, url: str) -> str:

@@ -162,7 +162,14 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         if not cq:
             m = upd.get("message") or {}
             if m and str((m.get("chat") or {}).get("id", "")) == chat:
+                from ..pillars import fotos_tg
                 from ..pillars.pedido import CONFIRM_RE, is_pedido
+                if fotos_tg.is_photo(m):
+                    ctx.stats.setdefault("fotos_tg", []).append(m)
+                    continue
+                if fotos_tg.is_pending_reply(ctx, m):
+                    ctx.stats.setdefault("fotos_reply", []).append(m)
+                    continue
                 voice = m.get("voice") or m.get("audio")
                 if voice:
                     # nota de voz = pedido hablado: se transcribe y se confirma antes de armar nada
