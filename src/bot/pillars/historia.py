@@ -69,7 +69,8 @@ def historia_candidate(ctx: Context, slot_task: str, slot_hhmm: str) -> int:
         topic_key=str(topic["topic_key"]),
         entity=topic.get("entity"),
         template="historia",
-        data={"tema": topic.get("title"), "facts": facts, "fuente": topic.get("source")},
+        data={"tema": topic.get("title"), "facts": facts, "fuente": topic.get("source"),
+              "foto": topic.get("foto"), "equipo": topic.get("equipo")},
         n_slides=n_slides,
     )
     return 1 if enqueue(ctx, cand) else 0

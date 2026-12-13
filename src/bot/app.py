@@ -97,6 +97,12 @@ def wire_clients(ctx: Context) -> None:
         logos = LogoCache(state_root / "cache" / "logos", TEMPLATES_DIR / "assets" / "img" / "generic_crest.svg")
         out = Path(s.env.get("RENDER_OUT_DIR", str(ROOT / "out" / "render")))
         ctx.renderer = Renderer(TEMPLATES_DIR, s.section("render"), out, logos)
+    if ctx.visuals is None and s.get("render", "photos", True) and s.env.get("PHOTOS", "true").lower() != "false":
+        from .media.photos import CrestFinder, PhotoFinder, Visuals
+        state_root = ctx.store.root
+        photo_dir = Path(s.env.get("PHOTO_CACHE_DIR", str(ROOT / "out" / "cache" / "photos")))
+        ctx.visuals = Visuals(PhotoFinder(state_root / "cache" / "photos.json", photo_dir),
+                              CrestFinder(state_root / "cache" / "crests.json", s.secret("THESPORTSDB_KEY") or "123"))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
     if s.dry_run:

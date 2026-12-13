@@ -38,6 +38,16 @@ body { font-family: "Inter", sans-serif; color: var(--text); background: var(--d
   linear-gradient(90deg, #fff 1px, transparent 1px) 0 0 / 54px 54px; }
 .art .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 62%;
   background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--deep) 88%, transparent) 55%, var(--deep)); }
+.art .photo { position: absolute; left: 0; right: 0; top: 0; height: 78%; }
+.art .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block;
+  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
+.art .photo.inner { opacity: .32; height: 70%; }
+.has-photo .art .word { opacity: .22; }
+.credit { position: absolute; z-index: 3; right: 22px; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl;
+  font-size: 17px; letter-spacing: .5px; color: rgba(255,255,255,.75); text-shadow: 0 1px 3px rgba(0,0,0,.7); max-height: 900px; overflow: hidden; white-space: nowrap; }
+.crest-hero { position: absolute; z-index: 1; right: 70px; top: 150px; width: 330px; height: 330px; object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,.6)); }
+.crest-badge { width: 86px; height: 86px; object-fit: contain; filter: drop-shadow(0 6px 12px rgba(0,0,0,.6)); }
 .art .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(90deg, var(--accent), var(--highlight)); }
 
 /* ---------- cabecera y pie ---------- */
@@ -93,7 +103,7 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
 </style>
 </head>
 <body>
-<div class="slide p-{{ pattern }}">
+<div class="slide p-{{ pattern }}{% if data.photo and data.photo.uri %} has-photo{% endif %}">
   <div class="art">
     <svg class="pitch" viewBox="0 0 1000 700" fill="none" stroke="#fff" stroke-width="5">
       <rect x="20" y="20" width="960" height="660"/><line x1="500" y1="20" x2="500" y2="680"/>
@@ -102,11 +112,13 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
       <rect x="830" y="190" width="150" height="320"/><rect x="925" y="265" width="55" height="170"/>
       <path d="M170 290 A70 70 0 0 1 170 410"/><path d="M830 290 A70 70 0 0 0 830 410"/>
     </svg>
+    {% if data.photo and data.photo.uri %}<div class="photo {{ 'cover' if index == 1 else 'inner' }}"><img src="{{ data.photo.uri }}"></div>{% endif %}
     <div class="word">{% block art %}{{ brand.name.split()[0] }}{% endblock %}</div>
     <div class="tex"></div>
     <div class="shade"></div>
     <div class="bar"></div>
   </div>
+  {% if data.photo and data.photo.credit %}<div class="credit">{{ data.photo.credit }}</div>{% endif %}
   <header>
     <div class="logo"><div class="mono">{{ brand.monogram }}</div><div class="brand">{{ brand.name_html|safe }}</div></div>
     {% if total > 1 %}<div class="counter">{{ index }}/{{ total }}</div>{% endif %}

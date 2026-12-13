@@ -240,7 +240,13 @@ class JobRunner:
         if ctx.renderer is None:
             raise NeedBrowser("sin renderer")
         try:
-            files = ctx.renderer.render(job.dedupe_key, job.pillar, job.piece, job.data)
+            data = dict(job.data or {})
+            if ctx.visuals is not None:
+                try:
+                    data.update(ctx.visuals.resolve(job.pillar, data))
+                except Exception as exc:  # noqa: BLE001 - una foto nunca frena una pieza
+                    log.warning("visuales de %s: %s", job.dedupe_key, type(exc).__name__)
+            files = ctx.renderer.render(job.dedupe_key, job.pillar, job.piece, data)
         except BrowserUnavailable as exc:
             ctx.needs_browser = True
             raise NeedBrowser(str(exc)) from exc

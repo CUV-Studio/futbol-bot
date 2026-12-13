@@ -119,6 +119,7 @@ mantenimiento diario solo avisa cuando hay un problema. Para renovar, repetí lo
 | `GEMINI_MODEL` | *(vacío)* | Por defecto `gemini-3.8-flash` |
 | `DAILY_CAP` | *(vacío = 8)* | Tope de los días de partido, después del calentamiento (6 a 10) |
 | `LAUNCH_DATE` | *(vacío)* | Fecha de arranque para el calentamiento 3 → 5 → 8 (si no, el primer post real) |
+| `PHOTOS` | *(vacío = true)* | `false` apaga las fotos libres (Wikimedia) y los escudos; queda el fondo propio |
 | `META_GRAPH_VERSION` | *(vacío = v24.0)* | Versión de la Graph API |
 | `ANTHROPIC_MODEL_FILTER` / `ANTHROPIC_MODEL_WRITER` / `ANTHROPIC_DAILY_BUDGET_USD` | *(vacío)* | Solo con `LLM_PROVIDER=claude` |
 

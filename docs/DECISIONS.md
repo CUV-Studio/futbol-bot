@@ -25,3 +25,11 @@
     del sistema. El workflow `meta-setup` canjea un token corto por uno largo y saca el token de Página (no caduca).
     Los valores salen solo por Telegram y los logs se enmascaran con `::add-mask::`. El bot lee `META_ACCESS_TOKEN`,
     y si no está usa `META_SYSTEM_USER_TOKEN`. `meta-token-check` avisa cada lunes.
+12. **Fotos y escudos** (13-dic-2026):
+    - **Fotos:** solo con licencia libre de Wikimedia Commons (CC0, dominio público, CC BY o CC BY-SA, nunca NC ni ND).
+      La persona se busca en Wikidata, tiene que ser futbolista o entrenador y su nombre tiene que coincidir. Se les
+      aplica un duotono verde propio y siempre llevan el crédito "Foto: autor / licencia · Wikimedia Commons" en el slide.
+    - **Escudos:** salen de TheSportsDB y se usan sin modificar, solo para identificar al club. Es un uso tolerado, no
+      una licencia.
+    - Si no hay foto ni escudo, se usa el fondo propio. Para apagarlo: variable `PHOTOS=false`.
+    - Nunca se usan fotos de agencias o diarios (Getty, AFP, ABC, etc.).

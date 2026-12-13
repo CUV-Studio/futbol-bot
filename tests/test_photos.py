@@ -1,0 +1,90 @@
+"""Fotos libres (Wikidata + Commons) y escudos: sin red real."""
+
+from __future__ import annotations
+
+import io
+from pathlib import Path
+from typing import Any
+
+import httpx
+from PIL import Image
+
+from bot.media.photos import CrestFinder, PhotoFinder, Visuals
+
+
+def _jpeg() -> bytes:
+    buf = io.BytesIO()
+    Image.new("RGB", (60, 80), (200, 120, 40)).save(buf, "JPEG")
+    return buf.getvalue()
+
+
+def _human(qid: str, label: str, occupation: str = "Q937857", image: str | None = "Foto.jpg") -> dict[str, Any]:
+    claims: dict[str, Any] = {
+        "P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q5"}}}}],
+        "P106": [{"mainsnak": {"datavalue": {"value": {"id": occupation}}}}],
+    }
+    if image:
+        claims["P18"] = [{"mainsnak": {"datavalue": {"value": image}}}]
+    return {"labels": {"es": {"value": label}}, "aliases": {}, "claims": claims}
+
+
+def _handler(license_name: str = "CC BY-SA 4.0", calls: list[str] | None = None) -> httpx.MockTransport:
+    def handle(req: httpx.Request) -> httpx.Response:
+        if calls is not None:
+            calls.append(str(req.url))
+        p = req.url.params
+        if req.url.host == "www.wikidata.org" and p.get("action") == "wbsearchentities":
+            return httpx.Response(200, json={"search": [{"id": "Q1"}, {"id": "Q2"}, {"id": "Q3"}]})
+        if req.url.host == "www.wikidata.org":
+            return httpx.Response(200, json={"entities": {
+                "Q1": _human("Q1", "Miguel Almirón", occupation="Q33999"),         # actor homónimo: no
+                "Q2": _human("Q2", "Pablo Almirón"),                               # otro nombre: no
+                "Q3": _human("Q3", "Miguel Almirón"),
+            }})
+        if req.url.host == "commons.wikimedia.org":
+            return httpx.Response(200, json={"query": {"pages": {"1": {"imageinfo": [{
+                "thumburl": "https://upload.wikimedia.org/x/Foto.jpg", "mime": "image/jpeg",
+                "extmetadata": {"LicenseShortName": {"value": license_name},
+                                "Artist": {"value": '<a href="u">Fotógrafo Ejemplo</a>'}}}]}}}})
+        if req.url.host == "upload.wikimedia.org":
+            return httpx.Response(200, content=_jpeg(), headers={"content-type": "image/jpeg"})
+        if req.url.host == "www.thesportsdb.com":
+            return httpx.Response(200, json={"teams": [
+                {"strTeam": "Olimpia", "strSport": "Basketball", "strBadge": "https://x/basket.png"},
+                {"strTeam": "Club Olimpia", "strTeamAlternate": "Olimpia", "strSport": "Soccer",
+                 "strBadge": "https://x/olimpia.png"}]})
+        return httpx.Response(404)
+    return httpx.MockTransport(handle)
+
+
+def test_busca_futbolista_con_licencia_libre_y_aplica_duotono(tmp_path: Path) -> None:
+    calls: list[str] = []
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=_handler(calls=calls)))
+    photo = pf.find("Miguel Almirón")
+    assert photo is not None and photo.file == "Foto.jpg"
+    assert photo.credit == "Foto: Fotógrafo Ejemplo / CC BY-SA 4.0 · Wikimedia Commons"
+    uri = pf.duotone_uri(photo)
+    assert uri and uri.startswith("data:image/jpeg;base64,")
+    n = len(calls)
+    assert pf.find("Miguel Almirón") is not None and len(calls) == n   # caché
+
+
+def test_rechaza_licencias_no_libres(tmp_path: Path) -> None:
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img",
+                     client=httpx.Client(transport=_handler("CC BY-NC-SA 4.0")))
+    assert pf.find("Miguel Almirón") is None
+
+
+def test_escudo_solo_de_futbol(tmp_path: Path) -> None:
+    cf = CrestFinder(tmp_path / "c.json", client=httpx.Client(transport=_handler()))
+    assert cf.find("Olimpia") == "https://x/olimpia.png"
+
+
+def test_visuals_noticia_foto_y_escudo(tmp_path: Path) -> None:
+    client = httpx.Client(transport=_handler())
+    v = Visuals(PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=client),
+                CrestFinder(tmp_path / "c.json", client=client))
+    extra = v.resolve("NOTICIA", {"entidades": ["Miguel Almirón", "Olimpia"]})
+    assert extra["photo"]["credit"].startswith("Foto: Fotógrafo Ejemplo")
+    assert extra["crest_logo"] == "https://x/olimpia.png"
+    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {}

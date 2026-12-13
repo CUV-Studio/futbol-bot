@@ -15,6 +15,7 @@ from .state.store import StateStore
 if TYPE_CHECKING:
     from .ai.client import Classifier, Writer
     from .media.base import MediaHost
+    from .media.photos import Visuals
     from .publish.facebook import FacebookPublisher
     from .publish.instagram import InstagramPublisher
     from .render.renderer import Renderer
@@ -35,6 +36,7 @@ class Context:
     writer: Writer | None = None
     classifier: Classifier | None = None
     renderer: Renderer | None = None
+    visuals: Visuals | None = None
     media: MediaHost | None = None
     ig: InstagramPublisher | None = None
     fb: FacebookPublisher | None = None

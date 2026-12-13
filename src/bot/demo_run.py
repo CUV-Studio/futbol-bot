@@ -84,6 +84,10 @@ def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
             return 1
     logos = LogoCache(tmp / "logos", TEMPLATES_DIR / "assets" / "img" / "generic_crest.svg", offline=True)
     renderer = Renderer(TEMPLATES_DIR, settings.section("render"), tmp / "render", logos)
+    from .media.photos import CrestFinder, PhotoFinder, Visuals
+    # Con --telegram se buscan fotos libres y escudos de verdad (Wikimedia / TheSportsDB) para ver el diseño final.
+    visuals = Visuals(PhotoFinder(tmp / "photos.json", tmp / "photos"), CrestFinder(tmp / "crests.json")) \
+        if telegram else Visuals(None, None)
     writer: Any = TemplateWriter()
     classifier: Any = FakeClassifier()
     if use_ai and settings.secret("ANTHROPIC_API_KEY"):
@@ -96,9 +100,11 @@ def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
             clock.set(clock.local_at(clock.today_local(), hhmm))
             ctx = app.build_context(settings, clock=clock, store=store, notifier=notifier, api=api,
                                     rss=FakeRSS(clock.now), writer=writer, classifier=classifier,
-                                    renderer=renderer, artifacts_dir=out)
+                                    renderer=renderer, artifacts_dir=out, visuals=visuals)
             code = app.run(settings, ctx=ctx)
             log.info("run simulado %s PY -> código %s, cola=%s", hhmm, code, len(ctx.state.queue))
+        if telegram:
+            _showcase_historias(settings, renderer, visuals, notifier, out)
     finally:
         renderer.close()
     print(f"\nDemo terminada. Piezas en: {out.resolve()}")
@@ -115,3 +121,31 @@ def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
 def settings_tz(settings: Any) -> Any:
     from zoneinfo import ZoneInfo
     return ZoneInfo(settings.timezone)
+
+
+def _showcase_historias(settings: Any, renderer: Renderer, visuals: Any, notifier: Notifier, out: Path) -> None:
+    """Muestra extra para revisar el diseño: cada historia del banco que tenga foto o escudo."""
+    from .config import load_yaml
+    from .pillars.base import Candidate
+    from .publish.jobs import build_captions
+
+    writer = TemplateWriter()
+    for h in load_yaml("historias.yaml").get("historias", []) or []:
+        if not h.get("verified") or not (h.get("foto") or h.get("equipo")):
+            continue
+        data = {"tema": h.get("title"), "facts": list(h.get("facts", [])), "fuente": h.get("source"),
+                "foto": h.get("foto"), "equipo": h.get("equipo")}
+        cand = Candidate(dedupe_key=f"SHOW:{h['topic_key']}", pillar="HISTORIA_DATO", priority_score=50,
+                         expires_at=datetime.now().astimezone(), title=str(h.get("title")), template="historia", data=data,
+                         n_slides=min(6, 1 + len(data["facts"])))
+        piece = writer.write(cand).model_dump()
+        full = {**data, **visuals.resolve("HISTORIA_DATO", data)}
+        files = renderer.render(cand.dedupe_key, cand.pillar, piece, full)
+        dest = out / cand.dedupe_key.replace(":", "_")
+        dest.mkdir(parents=True, exist_ok=True)
+        for f in files:
+            shutil.copy2(f, dest / f.name)
+        caption, _ = build_captions(piece, "demo", [], 3)
+        photo = full.get("photo", {}).get("credit", "sin foto libre: fondo propio")
+        notifier.send_preview([str(f) for f in files], f"Vista previa · HISTORIA: {cand.title} ({len(files)} slides)\n{photo}",
+                              caption)
