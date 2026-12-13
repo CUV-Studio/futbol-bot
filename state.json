@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T18:41:24Z",
+ "updated_at": "2026-12-13T18:51:01Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.56029,
+  "anthropic_cost_usd": 0.57281,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -43,6 +43,10 @@
    },
    {
     "key": "HIST:pele-tres-mundiales:2026-12-13",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "PREVIA:2494145",
     "reason": "caducado en cola"
    }
   ],
@@ -184,7 +188,7 @@
    "home": "Crystal Palace",
    "away": "Manchester United",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "EXPIRED",
    "post": "PENDING",
    "date_py": "2026-12-13",
    "data": {
@@ -370,14 +374,14 @@
    "league_name": "French Ligue 1",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-13T18:40:41Z",
+   "last_poll_at": "2026-12-13T18:50:45Z",
    "kickoff_utc": "2026-12-13T16:15:00Z",
    "status": "FT",
    "home": "Rennes",
    "away": "Monaco",
    "finished_seen_at": "2026-12-13T18:40:41Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2489582,
@@ -2490,61 +2494,6 @@
    }
   },
   {
-   "dedupe_key": "PREVIA:2494145",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-13T18:45:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:2494145",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-13T18:45:00Z",
-    "title": "Crystal Palace vs Manchester United",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 2494145,
-     "status": "NS",
-     "kickoff_utc": "2026-12-13T19:00:00Z",
-     "hora_py": "16:00",
-     "fecha_py": "domingo 13/12",
-     "date_py": "2026-12-13",
-     "venue": "Selhurst Park",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133632,
-      "name": "Crystal Palace",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
-     },
-     "away": {
-      "id": 133612,
-      "name": "Manchester United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 2494145
-    }
-   }
-  },
-  {
    "dedupe_key": "PREVIA:2506324",
    "pillar": "PREVIA",
    "priority_score": 70,
@@ -2730,6 +2679,127 @@
      "fixture_id": 2514054
     }
    }
+  },
+  {
+   "dedupe_key": "POST:2489582",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-14T00:40:41Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:2489582",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-14T00:40:41Z",
+    "title": "Rennes 4-2 Monaco",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 2489582,
+     "status": "FT",
+     "kickoff_utc": "2026-12-13T16:15:00Z",
+     "hora_py": "13:15",
+     "fecha_py": "domingo 13/12",
+     "date_py": "2026-12-13",
+     "venue": "Roazhon Park",
+     "city": null,
+     "league": {
+      "id": 61,
+      "name": "French Ligue 1",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
+      "round": "Fecha 14",
+      "season": "2026-2027",
+      "country": "France"
+     },
+     "home": {
+      "id": 133719,
+      "name": "Rennes",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png"
+     },
+     "away": {
+      "id": 133823,
+      "name": "Monaco",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png"
+     },
+     "goals": {
+      "home": 4,
+      "away": 2
+     },
+     "penalties": null,
+     "events": [
+      {
+       "minute": "25",
+       "type": "goal",
+       "player": "Eliezer Mayenda",
+       "team": "home",
+       "assist": "Mahamadou Nagida"
+      },
+      {
+       "minute": "29",
+       "type": "goal",
+       "player": "Folarin Balogun",
+       "team": "away",
+       "assist": "Matthis Abline"
+      },
+      {
+       "minute": "45",
+       "type": "goal",
+       "player": "Esteban Lepaul",
+       "team": "home",
+       "assist": "Mahamadou Nagida"
+      }
+     ],
+     "yellows": [],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 2,
+       "team": "Marseille",
+       "team_id": 133707,
+       "points": 24,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Paris FC",
+       "team_id": 135465,
+       "points": 24,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Lyon",
+       "team_id": 133713,
+       "points": 23,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Monaco",
+       "team_id": 133823,
+       "points": 23,
+       "played": 13,
+       "highlight": true
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 2489582
+    }
+   }
   }
  ],
  "topics": {
@@ -2888,19 +2958,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1e7c0-dby2SIFM9fXMpkh9w2Ry2mdxfes\"",
-   "modified": "Sun, 13 Dec 2026 18:34:07 GMT",
+   "etag": "W/\"1e7c0-4CdWAPFPpRj9fgzEQWPceeMFtCw\"",
+   "modified": "Sun, 13 Dec 2026 18:50:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2311-iNUd+QCR01nR+CpxCWYyfV+c4TQ\"",
+   "etag": "W/\"238b-G5sE/WA46r2jEWiK1YdyUgnJPR0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "marca": {
@@ -2908,15 +2978,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b4b4-IpbGjPPSOwtbg+Ly6tza0ybxTk8\"",
+   "etag": "W/\"b78e-UEX/iws8ZMCxw59dXiORfJarNU8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "espn": {
@@ -2932,7 +3002,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "as_int": {
@@ -2940,7 +3010,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2948,7 +3018,7 @@
    "modified": "Sun, 13 Dec 2026 18:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "bbc": {
@@ -2956,23 +3026,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebd-RmdvDHaYuSmqtIBI3TIryIfuQnM\"",
-   "modified": "Sun, 13 Dec 2026 18:39:18 GMT",
+   "etag": "W/\"9ebd-iO1iPncNL8A+p1H6zom8HGgp+Js\"",
+   "modified": "Sun, 13 Dec 2026 18:49:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"886d5-yqPNMHHZAAXX+UMZwxkZB8VJs4M\"",
-   "modified": "Sun, 13 Dec 2026 18:38:18 GMT",
+   "etag": "W/\"8336b-+8aMP0gdIVlNIU9ZsH9zvTRsC2Y\"",
+   "modified": "Sun, 13 Dec 2026 18:45:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   },
   "apf_news": {
@@ -2980,7 +3050,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:41:20Z",
+   "last_try_at": "2026-12-13T18:50:54Z",
    "alerted": false
   }
  },
@@ -3222,13 +3292,82 @@
      }
     }
    ]
+  },
+  "61": {
+   "date_py": "2026-12-13",
+   "raw": [
+    {
+     "league": {
+      "id": 61,
+      "standings": [
+       [
+        {
+         "rank": 1,
+         "team": {
+          "id": 133714,
+          "name": "Paris Saint-Germain"
+         },
+         "points": 35,
+         "all": {
+          "played": 14
+         }
+        },
+        {
+         "rank": 2,
+         "team": {
+          "id": 133707,
+          "name": "Marseille"
+         },
+         "points": 24,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 3,
+         "team": {
+          "id": 135465,
+          "name": "Paris FC"
+         },
+         "points": 24,
+         "all": {
+          "played": 14
+         }
+        },
+        {
+         "rank": 4,
+         "team": {
+          "id": 133713,
+          "name": "Lyon"
+         },
+         "points": 23,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 5,
+         "team": {
+          "id": 133823,
+          "name": "Monaco"
+         },
+         "points": 23,
+         "all": {
+          "played": 13
+         }
+        }
+       ]
+      ]
+     }
+    }
+   ]
   }
  },
  "ai_quota": {
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18,
+    "clasificacion": 19,
     "redaccion": 6,
     "audio": 3
    }
@@ -4097,6 +4236,26 @@
   {
    "title": "La rabiosa celebración de Bruno Guimaraes",
    "at": "2026-12-13T18:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Set del Aston Villa para celebrar la renovación de Emery",
+   "at": "2026-12-13T18:50:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Bayern es un drama",
+   "at": "2026-12-13T18:50:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Sub 17 de Racing jugará una final en Chile ante la selección argentina, y contra una de sus joyas de Inferiores",
+   "at": "2026-12-13T18:50:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Special moment' - Lincoln and Norwich unite for Clement",
+   "at": "2026-12-13T18:50:54Z",
    "status": "descartada"
   }
  ],
