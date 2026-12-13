@@ -684,6 +684,40 @@ class Visuals:
                 return f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode()
         return None
 
+    def team_crest(self, name: str) -> str | None:
+        """Escudo de un club por nombre: cargado a mano > TheSportsDB > Wikimedia (P154)."""
+        if not name:
+            return None
+        team = self.aliases.get(fold(name), name)
+        own = self.own_crest(team)
+        if own:
+            return own
+        if self.crests is not None:
+            badge = self.crests.find(team)
+            if badge:
+                return badge
+        if self.photos is not None:
+            logo = self.photos.find_club(team).get("logo")
+            if logo:
+                return self.photos.logo_uri(logo)
+        return None
+
+    def fill_logos(self, value: Any) -> Any:
+        """Completa el escudo de cada equipo ({"name", "logo"}) en partidos, agenda y resultados. El escudo cargado a
+        mano en assets/escudos/ siempre gana; si la API no trajo logo, se busca en las otras fuentes."""
+        if isinstance(value, list):
+            return [self.fill_logos(v) for v in value]
+        if not isinstance(value, dict):
+            return value
+        out = {k: self.fill_logos(v) for k, v in value.items()}
+        if "name" in out and "logo" in out and isinstance(out.get("name"), str):
+            own = self.own_crest(self.aliases.get(fold(out["name"]), out["name"]))
+            if own:
+                out["logo"] = own
+            elif not out.get("logo"):
+                out["logo"] = self.team_crest(out["name"])
+        return out
+
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
         extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
         people, teams = self.subjects(pillar, data)

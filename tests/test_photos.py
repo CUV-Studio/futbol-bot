@@ -274,3 +274,31 @@ def test_grade_natural_mantiene_el_color() -> None:
     assert out.size == (1080, 607) and out.mode == "RGB"
     r, g, b = out.resize((1, 1)).getpixel((0, 0))
     assert r > g + 40 and r > b + 40   # sigue siendo rojo: no es un duotono
+
+
+def test_escudos_en_agenda_y_resultados(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+    from bot.config import load_settings
+    from bot.render.templates import SlideBuilder
+
+    monkeypatch.setattr(ph, "CREST_DIR", tmp_path)
+    (tmp_path / "olimpia.png").write_bytes(_jpeg())
+
+    class Crests:
+        def find(self, name: str) -> str | None:
+            return "https://x/cerro.png" if name == "Cerro Porteño" else None
+
+    v = Visuals(None, Crests(), aliases={"Decano": "Olimpia"})  # type: ignore[arg-type]
+    data = {"fixtures": [{"home": {"name": "Decano", "logo": "https://api/olimpia-viejo.png"},
+                          "away": {"name": "Cerro Porteño", "logo": None}},
+                         {"home": {"name": "Ameliano", "logo": None}, "away": {"name": "Trinidense", "logo": "u"}}]}
+    got = v.fill_logos(data)
+    f0, f1 = got["fixtures"]
+    assert f0["home"]["logo"].startswith("data:image/png;base64,")   # el cargado a mano gana
+    assert f0["away"]["logo"] == "https://x/cerro.png"
+    assert f1["home"]["logo"] is None and f1["away"]["logo"] == "u"
+    root = Path(__file__).resolve().parents[1]
+    b = SlideBuilder(root / "templates", load_settings({}).section("render"))
+    html = b.build("AGENDA", {"slides": [{"titulo": "Partidos de hoy", "cuerpo": "x", "dato_destacado": None}]},
+                   {**got, "fecha_py": "sáb 14/03"}, key="a")
+    assert html[0].count("<div class=\"crest-strip\">") == 1 and "https://x/cerro.png" in html[0]

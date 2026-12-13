@@ -306,6 +306,10 @@ class JobRunner:
                             if team.get("name") and team.get("logo"):
                                 known[str(team["name"])] = str(team["logo"])
                     ctx.visuals.crests.learn(known)
+                try:   # escudos de cada club en partidos, agenda y resultados
+                    data = ctx.visuals.fill_logos(data)
+                except Exception as exc:  # noqa: BLE001 - un escudo nunca frena una pieza
+                    log.warning("escudos de %s: %s", job.dedupe_key, type(exc).__name__)
                 try:
                     data.update(ctx.visuals.resolve(job.pillar, data))
                     n = len((job.piece or {}).get("slides", []) or []) or 1
