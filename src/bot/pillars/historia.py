@@ -30,6 +30,8 @@ def pick_topic(ctx: Context) -> dict[str, Any] | None:
     for h in ctx.settings.historias:
         if not h.get("verified") or not h.get("facts"):
             continue
+        if f"HIST:{h['topic_key']}:{ctx.today_py}" in ctx.state.jobs:
+            continue   # ya se armó hoy (pendiente, rechazada o publicada)
         if _blocked(ctx.state.topics.get(h["topic_key"]), today, int(cfg.get("topic_block_days", 60))):
             continue
         if h.get("entity") and _blocked(ctx.state.entities.get(h["entity"]), today, int(cfg.get("entity_block_days", 14))):

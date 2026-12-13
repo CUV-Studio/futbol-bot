@@ -81,6 +81,29 @@ def run_probe(settings: Settings) -> list[str]:
         except Exception as exc:  # noqa: BLE001
             out.append(_line(False, f"API-Football: {exc}"))
 
+    tg = settings.secret("TELEGRAM_BOT_TOKEN")
+    if tg:
+        out.append("\n[Telegram]")
+        try:
+            base = f"https://api.telegram.org/bot{tg}"
+            me = httpx.get(f"{base}/getMe", timeout=15).json().get("result", {})
+            out.append(_line(bool(me), f"bot: @{me.get('username', '?')}"))
+            wh = httpx.get(f"{base}/getWebhookInfo", timeout=15).json().get("result", {})
+            from urllib.parse import urlparse
+            host = urlparse(str(wh.get("url") or "")).hostname
+            out.append(_line(not host, f"webhook: {'configurado en ' + host if host else 'ninguno (bien para el polling)'}"))
+            if wh.get("last_error_message"):
+                out.append(_line(False, f"último error del webhook: {str(wh['last_error_message'])[:120]}"))
+            # sin offset: no confirma nada, solo mira cuántos eventos están esperando
+            ups = httpx.get(f"{base}/getUpdates", params={"timeout": 0}, timeout=15)
+            body = ups.json()
+            res = body.get("result", []) if ups.status_code == 200 else []
+            kinds = sorted({k for u in res for k in u if k != "update_id"})
+            out.append(_line(ups.status_code == 200, f"getUpdates HTTP {ups.status_code}: {len(res)} en espera {kinds}"
+                                                     + ("" if ups.status_code == 200 else f" · {body.get('description', '')}")))
+        except Exception as exc:  # noqa: BLE001
+            out.append(_line(False, f"Telegram: {type(exc).__name__}"))
+
     out.append("\n[Feeds RSS]")
     client = httpx.Client(timeout=10, follow_redirects=True,
                           headers={"User-Agent": "Mozilla/5.0 (compatible; football-news-bot/1.0)"})
