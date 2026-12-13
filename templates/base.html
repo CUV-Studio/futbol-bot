@@ -38,7 +38,7 @@ body { font-family: "Inter", sans-serif; color: var(--text); background: var(--d
   linear-gradient(90deg, #fff 1px, transparent 1px) 0 0 / 54px 54px; }
 .art .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 62%;
   background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--deep) 88%, transparent) 55%, var(--deep)); }
-.art .photo { position: absolute; left: 0; right: 0; top: 0; height: 78%; }
+.art .photo { position: absolute; left: 0; right: 0; top: 0; height: 86%; }
 .art .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block;
   -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
 .art .photo.inner { opacity: .32; height: 70%; }
@@ -47,7 +47,7 @@ body { font-family: "Inter", sans-serif; color: var(--text); background: var(--d
   font-size: 11px; letter-spacing: .3px; color: rgba(255,255,255,.38); max-height: 520px; overflow: hidden; white-space: nowrap; }
 .crest-hero { position: absolute; z-index: 1; right: 70px; top: 150px; width: 330px; height: 330px; object-fit: contain;
   filter: drop-shadow(0 20px 40px rgba(0,0,0,.6)); }
-.crest-badge { width: 86px; height: 86px; object-fit: contain; filter: drop-shadow(0 6px 12px rgba(0,0,0,.6)); }
+.crest-badge { width: 118px; height: 118px; object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,.7)); }
 /* ilustración propia estilo bosquejo (cuando no hay foto pertinente): templates/arte.html */
 .art .ill { position: absolute; left: 0; top: 96px; width: 100%; height: 820px; opacity: .95;
   -webkit-mask-image: linear-gradient(180deg, #000 58%, transparent 100%); }
@@ -68,6 +68,30 @@ body { font-family: "Inter", sans-serif; color: var(--text); background: var(--d
 .has-ill .crest-hero { width: 230px; height: 230px; top: 120px; right: 56px; }
 .art .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(90deg, var(--accent), var(--highlight)); }
 
+/* ---------- textura y capas (que no se vea plano ni "hecho por IA") ---------- */
+.grain { position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: .16; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.art .halftone { position: absolute; right: -60px; top: 40px; width: 620px; height: 620px; opacity: .22;
+  background: radial-gradient(circle, var(--accent) 2.6px, transparent 3.2px) 0 0 / 22px 22px;
+  -webkit-mask-image: radial-gradient(closest-side, #000 20%, transparent 100%); }
+.has-photo .art .halftone { opacity: .12; mix-blend-mode: screen; }
+.art .slash { position: absolute; left: -80px; right: -80px; top: 57%; height: 46px; transform: rotate(-4deg);
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--accent) 85%, transparent) 18%, var(--accent) 50%, transparent 92%);
+  opacity: .16; }
+.art .slash.b { top: calc(57% + 58px); height: 12px; opacity: .3; background: var(--highlight); }
+.art .torn { position: absolute; left: 0; right: 0; width: 100%; height: 70px; top: calc(86% - 66px); fill: var(--deep); opacity: .92; }
+.portrait { position: absolute; z-index: 2; right: 54px; top: 138px; width: 290px; height: 290px; border-radius: 50%; overflow: hidden;
+  border: 7px solid var(--accent); box-shadow: 0 0 0 7px color-mix(in srgb, var(--deep) 80%, transparent), 0 24px 50px rgba(0,0,0,.6); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
+.crest-corner { position: absolute; z-index: 3; width: 128px; height: 128px; object-fit: contain; right: 64px; top: 132px;
+  filter: drop-shadow(0 8px 18px rgba(0,0,0,.7)); }
+.portrait + .crest-corner { right: 36px; top: 360px; width: 112px; height: 112px; }
+.stamp { position: absolute; z-index: 1; left: 50px; top: 150px; transform: rotate(-9deg); border: 4px solid var(--highlight);
+  color: var(--highlight); font-family: "Oswald"; font-weight: 700; font-size: 26px; letter-spacing: 4px; text-transform: uppercase;
+  padding: 6px 16px; border-radius: 6px; opacity: .55; }
+.has-ill .crest-hero { width: 300px; height: 300px; top: 150px; right: 60px; }
+/* con escudo en la portada, el dibujo se corre a la izquierda y el escudo manda */
+.has-ill.has-crest .art .ill { transform: translateX(-210px) scale(.92); transform-origin: 50% 0; opacity: .7; }
 /* ---------- cabecera y pie ---------- */
 header { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 2; }
 .logo { display: flex; align-items: center; gap: 16px; }
@@ -122,7 +146,7 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
 </head>
 <body>
 {% set con_foto = data.photo and data.photo.uri %}
-<div class="slide p-{{ pattern }}{% if con_foto %} has-photo{% else %} has-ill{% endif %}">
+<div class="slide p-{{ pattern }}{% if con_foto %} has-photo{% else %} has-ill{% endif %}{% if data.crest_logo and index == 1 %} has-crest{% endif %}">
   <div class="art">
     <svg class="pitch" viewBox="0 0 1000 700" fill="none" stroke="#fff" stroke-width="5">
       <rect x="20" y="20" width="960" height="660"/><line x1="500" y1="20" x2="500" y2="680"/>
@@ -133,11 +157,17 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
     </svg>
     {% if not con_foto %}{% from "arte.html" import ilustracion %}{{ ilustracion(data.tema_visual or "estadio", index, data) }}{% endif %}
     {% if con_foto %}<div class="photo {{ 'cover' if index == 1 else 'inner' }}"><img src="{{ data.photo.uri }}"></div>{% endif %}
+    <div class="halftone"></div>
+    {% if con_foto and index == 1 %}<svg class="torn" viewBox="0 0 1080 70" preserveAspectRatio="none"><path d="M0 40 L40 28 L70 44 L120 22 L160 38 L210 18 L250 36 L300 26 L345 46 L390 20 L440 34 L480 16 L530 40 L575 24 L620 44 L660 20 L710 36 L750 18 L800 42 L845 26 L890 40 L930 14 L980 34 L1030 22 L1080 38 L1080 70 L0 70 Z"/></svg>{% endif %}
+    <div class="slash"></div><div class="slash b"></div>
     <div class="word">{% block art %}{{ brand.name.split()[0] }}{% endblock %}</div>
     <div class="tex"></div>
     <div class="shade"></div>
     <div class="bar"></div>
   </div>
+  <div class="grain"></div>
+  {% if index > 1 and data.portrait and data.portrait.uri and not con_foto %}<div class="portrait"><img src="{{ data.portrait.uri }}"></div>{% endif %}
+  {% if index > 1 and data.crest_logo and pill in ("Último momento", "Historia", "Legionarios") %}<img class="crest-corner" src="{{ data.crest_logo }}">{% endif %}
   {% if data.photo and data.photo.credit %}<div class="credit">{{ data.photo.credit }}</div>{% endif %}
   <header>
     <div class="logo"><div class="mono">{{ brand.monogram }}</div><div class="brand">{{ brand.name_html|safe }}</div></div>

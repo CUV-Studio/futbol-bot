@@ -250,3 +250,27 @@ def test_filtros_bosquejo_y_historieta() -> None:
         assert out.mode == "RGB" and out.size == img.size
     assert Visuals(None, None, styles=["lapiz", "nada"]).styles == ["lapiz"]
     assert Visuals(None, None, styles=[]).styles == list(PhotoFinder.STYLES)
+
+
+def test_alias_lleva_al_escudo_de_la_seleccion(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+
+    monkeypatch.setattr(ph, "CREST_DIR", tmp_path)
+    (tmp_path / "paraguay.png").write_bytes(_jpeg())   # escudo cargado a mano
+    v = Visuals(None, None, aliases={"Gustavo Alfaro": "Paraguay", "Decano": "Olimpia"})
+    people, teams = v.subjects("NOTICIA", {"entidades": ["Gustavo Alfaro"]})
+    assert people == ["Gustavo Alfaro"] and teams == ["Paraguay"]
+    assert v.subjects("NOTICIA", {"entidades": ["Decano", "Cerro Porteño"]})[1] == ["Olimpia", "Cerro Porteño"]
+    got = v.resolve("NOTICIA", {"categoria": "declaracion", "entidades": ["Gustavo Alfaro"]})
+    assert got["crest_logo"].startswith("data:image/png;base64,") and got["crest_team"] == "Paraguay"
+    assert got["tema_visual"] == "declaracion"
+
+
+def test_grade_natural_mantiene_el_color() -> None:
+    from bot.media.photos import natural_grade
+
+    img = Image.new("RGB", (1600, 900), "#C83C28")
+    out = natural_grade(img, 1080)
+    assert out.size == (1080, 607) and out.mode == "RGB"
+    r, g, b = out.resize((1, 1)).getpixel((0, 0))
+    assert r > g + 40 and r > b + 40   # sigue siendo rojo: no es un duotono

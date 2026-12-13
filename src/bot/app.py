@@ -107,7 +107,9 @@ def wire_clients(ctx: Context) -> None:
                               generic=[str(q) for q in s.get("render", "fondos_genericos", []) or []],
                               generic_pillars=[str(x) for x in s.get("render", "fondos_genericos_en",
                                                                       ["HISTORIA_DATO"]) or []],
-                              styles=[str(x) for x in s.get("render", "estilos_foto", []) or []])
+                              styles=[str(x) for x in s.get("render", "estilos_foto", []) or []],
+                              cover_style=str(s.get("render", "estilo_portada", "natural") or "natural"),
+                              aliases={str(k): str(v) for k, v in (s.get("render", "alias_equipos", {}) or {}).items()})
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
     if s.dry_run:

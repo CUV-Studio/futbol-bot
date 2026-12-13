@@ -37,6 +37,7 @@ TAG_RE = re.compile(r"<[^>]+>")
 
 
 OWN_DIR = Path(__file__).resolve().parents[3] / "assets" / "fotos"
+CREST_DIR = Path(__file__).resolve().parents[3] / "assets" / "escudos"   # escudos cargados a mano: <club-slug>.png
 BG_SKIP = re.compile(r"logo|escudo|crest|badge|map|mapa|flag|bandera|diagram|signature|firma|kit|camiseta|"
                      r"jersey|ticket|entrada|stamp|sello|coin|moneda|poster|cartel|\.svg|\.pdf|\.tif", re.I)
 
@@ -81,6 +82,24 @@ class Photo:
     @property
     def credit(self) -> str:
         return f"Foto: {self.author} / {self.license} · Wikimedia Commons"
+
+
+def natural_grade(img: Any, width: int = 1080) -> Any:
+    """Foto a color con el "grade" de la cuenta (como un medio deportivo): más contraste, color apenas más vivo,
+    sombras hacia el verde de la marca y grano fino. Se ve natural, no filtrada."""
+    import random as _r
+
+    from PIL import Image, ImageEnhance, ImageOps
+
+    if img.width > width:
+        img = img.resize((width, int(img.height * width / img.width)), Image.Resampling.LANCZOS)
+    img = ImageOps.autocontrast(img, cutoff=0.5)
+    img = ImageEnhance.Contrast(img).enhance(1.12)
+    img = ImageEnhance.Color(img).enhance(1.08)
+    shadows = ImageOps.colorize(img.convert("L"), black="#03160D", white="#FFFFFF")
+    img = Image.blend(img, shadows, 0.18)            # sombras verdosas, luces casi intactas
+    noise = Image.effect_noise(img.size, 22 + _r.Random(img.size[0]).random() * 6).convert("RGB")
+    return Image.blend(img, noise, 0.05)
 
 
 def sketch_effect(img: Any, style: str) -> Any:
@@ -366,9 +385,13 @@ class PhotoFinder:
                     return None
                 content = r.content
             try:
-                img: Image.Image = ImageOps.exif_transpose(Image.open(io.BytesIO(content))).convert("L")
+                color: Image.Image = ImageOps.exif_transpose(Image.open(io.BytesIO(content))).convert("RGB")
             except (OSError, ValueError):
                 return None
+            if style == "natural":
+                natural_grade(color, width).save(out, "JPEG", quality=88, optimize=True)
+                return "data:image/jpeg;base64," + base64.b64encode(out.read_bytes()).decode()
+            img: Image.Image = color.convert("L")
             if img.width > width:
                 img = img.resize((width, int(img.height * width / img.width)), Image.Resampling.LANCZOS)
             img = ImageOps.autocontrast(img, cutoff=1)
@@ -531,11 +554,16 @@ class Visuals:
 
     def __init__(self, photos: PhotoFinder | None, crests: CrestFinder | None,
                  generic: list[str] | None = None, generic_pillars: list[str] | None = None,
-                 styles: list[str] | None = None) -> None:
+                 styles: list[str] | None = None, cover_style: str = "natural",
+                 aliases: dict[str, str] | None = None) -> None:
         self.photos = photos
+        # Persona o apodo -> equipo (p. ej. "Gustavo Alfaro" -> "Paraguay", "Decano" -> "Olimpia"): así una noticia
+        # del DT de la selección lleva el escudo de la selección aunque el texto no la nombre.
+        self.aliases = {fold(k): str(v) for k, v in (aliases or {}).items()}
+        self.cover_style = cover_style
         # Tratamiento de las fotos libres (se alternan por slide). "lapiz" y "comic" las pasan a bosquejo o
         # historieta (sketch_effect); se activan con render.estilos_foto en settings.yaml.
-        valid = set(PhotoFinder.STYLES) | {"lapiz", "comic"}
+        valid = set(PhotoFinder.STYLES) | {"lapiz", "comic", "natural"}
         self.styles = [st for st in (styles or []) if st in valid] or list(PhotoFinder.STYLES)
         self.crests = crests
         self.generic = generic or []
@@ -641,7 +669,20 @@ class Visuals:
         elif pillar == "LEGIONARIOS":
             pl = sorted(data.get("players", []) or [], key=lambda r: -int(r.get("goals") or 0))
             people = [str(r.get("player", "")) for r in pl if r.get("player")]
+        mapped = [self.aliases[fold(t)] for t in [*people, *teams] if fold(t) in self.aliases]
+        teams = list(dict.fromkeys(mapped + [t for t in teams if fold(t) not in self.aliases]))
         return people[:4], teams[:4]
+
+    @staticmethod
+    def own_crest(name: str) -> str | None:
+        """Escudo cargado a mano en assets/escudos/<club-slug>.png (o .svg / .webp): tiene prioridad."""
+        slug = fold(name).replace(" ", "-")
+        for ext in ("png", "svg", "webp"):
+            f = CREST_DIR / f"{slug}.{ext}"
+            if f.is_file():
+                mime = {"png": "image/png", "svg": "image/svg+xml", "webp": "image/webp"}[ext]
+                return f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode()
+        return None
 
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
         extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
@@ -651,9 +692,10 @@ class Visuals:
                 photo = self.photos.find(name)
                 if photo is None:
                     continue
-                uri = self.photos.duotone_uri(photo, style=self.styles[0])
+                uri = self.photos.duotone_uri(photo, style=self.cover_style)
                 if uri:
                     extra["photo"] = {"uri": uri, "credit": photo.credit + " · editada", "subject": photo.subject}
+                    extra["portrait"] = extra["photo"]   # retrato en círculo en los slides interiores
                     log.info("foto libre para %s: %s", name, photo.credit)
                     break
         clubs: dict[str, dict[str, Photo | None]] = {}
@@ -662,7 +704,14 @@ class Visuals:
                 if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
                     continue
                 clubs[name] = self.photos.find_club(name)
-        if self.crests is not None and not data.get("crest_logo"):
+        if not data.get("crest_logo"):
+            for name in teams:
+                own = self.own_crest(name)
+                if own:
+                    extra["crest_logo"] = own
+                    extra["crest_team"] = name
+                    break
+        if self.crests is not None and not data.get("crest_logo") and "crest_logo" not in extra:
             for name in teams:
                 if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
                     continue
@@ -682,7 +731,7 @@ class Visuals:
         if self.photos is not None and "photo" not in extra:
             for name, club in clubs.items():
                 image = club.get("image")
-                uri = self.photos.duotone_uri(image, style=self.styles[0]) if image else None
+                uri = self.photos.duotone_uri(image, style=self.cover_style) if image else None
                 if image and uri:
                     extra["photo"] = {"uri": uri, "credit": image.credit + " · editada", "subject": name}
                     log.info("foto libre del club/estadio de %s: %s", name, image.credit)

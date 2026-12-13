@@ -87,8 +87,10 @@ def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
     renderer = Renderer(TEMPLATES_DIR, settings.section("render"), tmp / "render", logos)
     from .media.photos import CrestFinder, PhotoFinder, Visuals
     # Con --telegram se buscan fotos libres y escudos de verdad (Wikimedia / TheSportsDB) para ver el diseño final.
-    visuals = Visuals(PhotoFinder(tmp / "photos.json", tmp / "photos"), CrestFinder(tmp / "crests.json")) \
-        if telegram else Visuals(None, None)
+    aliases = {str(k): str(v) for k, v in (settings.get("render", "alias_equipos", {}) or {}).items()}
+    cover = str(settings.get("render", "estilo_portada", "natural") or "natural")
+    visuals = Visuals(PhotoFinder(tmp / "photos.json", tmp / "photos"), CrestFinder(tmp / "crests.json"),
+                      cover_style=cover, aliases=aliases) if telegram else Visuals(None, None, aliases=aliases)
     writer: Any = TemplateWriter()
     classifier: Any = FakeClassifier()
     if use_ai and settings.secret("ANTHROPIC_API_KEY"):

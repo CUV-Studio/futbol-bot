@@ -110,6 +110,25 @@ render:
   # Tratamiento de las fotos libres, alternado por slide: duo, gold, mono, soft (duotonos de marca) y
   # lapiz / comic (la foto pasa a bosquejo o historieta). Ej.: [lapiz, comic] para que todo parezca dibujado.
   estilos_foto: [duo, gold, mono, soft]
+  # Foto principal (persona o club) de la portada: "natural" = a color con el grade de la cuenta (como un medio
+  # deportivo). También acepta duo, gold, mono, soft, lapiz o comic.
+  estilo_portada: natural
+  # Persona o apodo -> equipo, para poner el escudo correcto aunque la noticia no nombre al club.
+  # Los escudos que no estén en las fuentes libres se cargan a mano en assets/escudos/<club>.png.
+  alias_equipos:
+    Gustavo Alfaro: Paraguay
+    Albirroja: Paraguay
+    Selección paraguaya: Paraguay
+    Selección de Paraguay: Paraguay
+    Selección Paraguaya de Fútbol: Paraguay
+    Club Olimpia: Olimpia
+    Decano: Olimpia
+    Club Cerro Porteño: Cerro Porteño
+    Ciclón: Cerro Porteño
+    Club Libertad: Libertad
+    Gumarelo: Libertad
+    Club Guaraní: Guaraní
+    Club Nacional: Nacional
   width: 1080
   height: 1350
   jpeg_quality: 90
