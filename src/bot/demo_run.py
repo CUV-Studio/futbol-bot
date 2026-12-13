@@ -52,7 +52,7 @@ class FakeClassifier:
 class PreviewOnlyNotifier(Notifier):
     """Para revisar el diseño: solo manda las vistas previas (imágenes + caption), no los avisos de la demo."""
 
-    def send(self, level: Any, text: str, **kw: Any) -> bool:  # type: ignore[override]
+    def send(self, level: Any, text: str, **kw: Any) -> bool:
         self.sent.append((level, text))
         return False
 
