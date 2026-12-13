@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T14:36:35Z",
+ "updated_at": "2026-12-13T14:43:13Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T14:31:04Z",
-  "anthropic_cost_usd": 0.26545,
+  "anthropic_cost_usd": 0.27773,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -190,7 +190,7 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "kickoff_utc": "2026-12-13T13:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Atlético Madrid",
    "away": "Valencia",
    "finished_seen_at": null,
@@ -1068,19 +1068,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32fc9-95XkXL+OKtPNoYJrEuoTKXbvHhg\"",
-   "modified": "Sun, 13 Dec 2026 14:30:59 GMT",
+   "etag": "W/\"32fc9-ys9BX+VhI8WCGA0vRm/j1C8DMvA\"",
+   "modified": "Sun, 13 Dec 2026 14:39:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2359-Q96lcbLHGxCMe/i6Wqh+UdZWLu4\"",
+   "etag": "W/\"2343-WezoMvL/DpKV/nlPsvhEPxx7Kek\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "marca": {
@@ -1088,15 +1088,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bef0-WBgCwGbPxTyfvtQEZ+XVZanPtSk\"",
+   "etag": "W/\"bef3-QXjRPvCD2dAiqkaFtER1O5my1tY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "espn": {
@@ -1112,7 +1112,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "as_int": {
@@ -1120,7 +1120,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1128,7 +1128,7 @@
    "modified": "Sun, 13 Dec 2026 14:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   },
   "bbc": {
@@ -1136,7 +1136,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:35:27Z",
+   "last_try_at": "2026-12-13T14:40:30Z",
    "alerted": false
   }
  },
@@ -1426,6 +1426,16 @@
   {
    "title": "A qué hora juegan Colón vs. Deporivo Madryn y cómo ver EN VIVO la ida de la final del reducido de la Primera Nacional",
    "at": "2026-12-13T13:50:26Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deportivo - Athletic en directo: LaLiga EA Sports hoy, en vivo",
+   "at": "2026-12-13T14:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Volvió el suéter rojo de D'Onofrio en la final de River en La Plata",
+   "at": "2026-12-13T14:40:30Z",
    "status": "descartada"
   }
  ],
