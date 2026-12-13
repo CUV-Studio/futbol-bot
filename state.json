@@ -16,6 +16,10 @@
    {
     "key": "HIST:olimpia-libertadores-1979:2026-12-13",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:paraguay-sudamericano-1953:2026-12-13",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -611,9 +615,9 @@
   "HIST:paraguay-sudamericano-1953:2026-12-13": {
    "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-13",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-13T11:55:03Z",
-   "updated_at": "2026-12-13T11:55:07Z",
+   "updated_at": "2026-12-13T12:30:41Z",
    "title": "Paraguay campeón en Lima 1953",
    "priority_score": 40,
    "high": false,
@@ -697,7 +701,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "approval": "REJECTED",
@@ -890,7 +894,9 @@
   }
  },
  "alerts": {
-  "fail:HIST:olimpia-libertadores-1979:2026-12-13": "2026-12-13T12:30:39Z"
+  "fail:HIST:olimpia-libertadores-1979:2026-12-13": "2026-12-13T12:30:39Z",
+  "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
+  "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z"
  },
  "circuit_breakers": {
   "NOTICIA": {
@@ -900,10 +906,10 @@
    "opens_date_py": null
   },
   "HISTORIA_DATO": {
-   "consecutive_failures": 2,
-   "open_until": null,
-   "opens_today": 0,
-   "opens_date_py": null
+   "consecutive_failures": 0,
+   "open_until": "2026-12-13T14:30:41Z",
+   "opens_today": 1,
+   "opens_date_py": "2026-12-13"
   }
  },
  "standings_cache": {},
