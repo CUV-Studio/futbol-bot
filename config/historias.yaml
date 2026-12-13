@@ -1,0 +1,57 @@
+# Banco curado de historias. El redactor SOLO puede usar los datos de "facts".
+# Revisá cada entrada antes de activarla: solo se publican las que tienen verified: true.
+# entity: entidad principal (club, selección o jugador) para el bloqueo de 14 días.
+historias:
+  - topic_key: maracanazo-1950
+    title: "El Maracanazo"
+    entity: seleccion-uruguay
+    on_this_day: "07-16"
+    source: "FIFA - Copa Mundial 1950"
+    verified: true
+    facts:
+      - "El 16 de julio de 1950 Uruguay le ganó 2-1 a Brasil en el estadio Maracaná."
+      - "Brasil se había adelantado con gol de Friaça."
+      - "Juan Alberto Schiaffino empató y Alcides Ghiggia marcó el gol del triunfo."
+      - "Con ese resultado Uruguay se consagró campeón de la Copa del Mundo 1950."
+  - topic_key: olimpia-libertadores-1979
+    title: "Olimpia, primer campeón paraguayo de América"
+    entity: club-olimpia
+    on_this_day: null
+    source: "CONMEBOL - historial de la Copa Libertadores"
+    verified: true
+    facts:
+      - "Olimpia ganó la Copa Libertadores de 1979."
+      - "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires."
+      - "Fue el primer club paraguayo en ganar la Copa Libertadores."
+      - "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+  - topic_key: paraguay-sudamericano-1953
+    title: "Paraguay campeón en Lima 1953"
+    entity: seleccion-paraguay
+    on_this_day: null
+    source: "CONMEBOL - historial de la Copa América"
+    verified: true
+    facts:
+      - "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima."
+      - "En el partido final de desempate le ganó 3-2 a Brasil."
+      - "Fue el primer título continental de la selección paraguaya."
+  - topic_key: paraguay-mundial-2010
+    title: "Paraguay en cuartos de Sudáfrica 2010"
+    entity: seleccion-paraguay-2010
+    on_this_day: "07-03"
+    source: "FIFA - Copa Mundial 2010"
+    verified: true
+    facts:
+      - "En el Mundial de Sudáfrica 2010 Paraguay llegó por primera vez a cuartos de final."
+      - "En octavos eliminó a Japón por penales (5-3) tras empatar 0-0."
+      - "En cuartos cayó 1-0 ante España, que luego sería campeona."
+      - "El gol español lo marcó David Villa."
+  - topic_key: paraguay-copa-america-1979
+    title: "Paraguay campeón de América 1979"
+    entity: seleccion-paraguay-1979
+    on_this_day: null
+    source: "CONMEBOL - historial de la Copa América"
+    verified: true
+    facts:
+      - "Paraguay ganó la Copa América de 1979."
+      - "En la final se enfrentó a Chile."
+      - "Fue el segundo título continental de la selección paraguaya, después del de 1953."

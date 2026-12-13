@@ -1,0 +1,43 @@
+name: keepalive
+
+on:
+  schedule:
+    - cron: "41 6 * * 1"   # lunes 03:41 PY
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GITHUB_TOKEN: ${{ github.token }}
+      STATE_DIR: ${{ github.workspace }}/state
+      DRY_RUN: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout del estado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/checkout_state.sh
+      - name: Commit de actividad si no hubo commits en 30 días
+        working-directory: state
+        run: |
+          last=$(git log -1 --format=%ct 2>/dev/null || echo 0)
+          now=$(date +%s)
+          if [ $(( (now - last) / 86400 )) -ge 30 ]; then
+            git commit --allow-empty -m "keepalive $(date -u +%F)"
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt && pip install --no-deps -e .
+      - name: Verificar que bot.yml siga activo
+        run: python -m bot check-workflows
+      - if: always()
+        run: bash scripts/push_state.sh "keepalive ${{ github.run_id }}"

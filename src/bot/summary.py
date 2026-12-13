@@ -1,0 +1,38 @@
+"""Resumen diario por Telegram (23:30 PY)."""
+
+from __future__ import annotations
+
+from collections import Counter
+
+from .clock import parse_iso
+from .context import Context
+
+
+def build_summary(ctx: Context) -> str:
+    today = ctx.clock.today_local()
+    pubs = [
+        r for r in ctx.store.read_published()
+        if (t := parse_iso(r.get("published_at"))) is not None and ctx.clock.to_local(t).date() == today
+    ]
+    by_pillar = Counter(r.get("pillar") for r in pubs)
+    ig_ok = sum(1 for r in pubs if r.get("ig_status") == "DONE")
+    fb_ok = sum(1 for r in pubs if r.get("fb_status") == "DONE")
+    reasons = Counter(d.get("reason", "")[:60] for d in ctx.state.daily.discarded)
+    degraded = [n for n, f in ctx.state.feeds.items() if f.status == "degraded"]
+    lines = [
+        f"📊 Resumen {today.isoformat()}" + (" (DRY_RUN)" if ctx.settings.dry_run else ""),
+        f"Publicaciones: {len(pubs)} (IG {ig_ok} · FB {fb_ok})",
+    ]
+    lines += [f"  · {p}: {n}" for p, n in by_pillar.most_common()]
+    lines.append(f"Descartes: {len(ctx.state.daily.discarded)}")
+    lines += [f"  · {r}: {n}" for r, n in reasons.most_common(5)]
+    lines.append(f"API-Football restantes: {ctx.state.daily.apifootball_remaining}")
+    lines.append(f"Gasto estimado Anthropic: {ctx.state.daily.anthropic_cost_usd:.3f} USD")
+    if ctx.stats.get("ig_quota"):
+        lines.append(f"Cupo IG usado: {ctx.stats['ig_quota']}")
+    if degraded:
+        lines.append(f"Feeds degradados: {', '.join(degraded)}")
+    if ctx.state.collab_pending:
+        lines.append(f"Invitaciones de collab pendientes: {ctx.state.collab_pending}")
+    lines.append(f"En cola: {len(ctx.state.queue)}")
+    return "\n".join(lines)

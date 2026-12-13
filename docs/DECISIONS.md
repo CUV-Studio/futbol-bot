@@ -1,0 +1,23 @@
+# Decisiones y desvíos respecto del SPEC v2.0
+
+1. **Modo gratis por defecto (pedido del usuario, 13/12/2026).** Se agregaron interfaces intercambiables por variable:
+   - Datos: `SPORTS_PROVIDER` = `thesportsdb` (por defecto, gratis) | `apifootball`. TheSportsDB se adapta al formato
+     de API-Football, así los pilares no cambian.
+   - IA: `LLM_PROVIDER` = `gemini` (gratis) | `claude` | `template` (sin IA). Las noticias necesitan IA (filtro de relevancia).
+   - Imágenes: `MEDIA_HOST` = `github` (rama `bot-media` + raw.githubusercontent.com) | `cloudinary`. La limpieza
+     diaria reescribe la rama `bot-media` como huérfana para que el repo no crezca.
+2. **Claves de historia** `HIST:{topic_key}:{fecha}` (el SPEC decía `HIST:{topic_key}`): con la clave fija, un tema
+   nunca podría volver a salir aunque pasen los 60 días de bloqueo.
+3. **Jornada** `JORNADA:{liga}:{fecha}:{id del primer partido}` en vez de un contador `{n}`, para que sea estable entre runs.
+4. **Clasificación y dedupe semántico de noticias en una sola llamada** al modelo barato (ahorra la mitad de llamadas).
+5. **Previas individuales solo para partidos `high`** (configurable con `previa.include_normal`), para no gastar el tope diario.
+6. **Equipos prioritarios por nombre** (`high_priority_teams`), para no depender de los IDs de un proveedor.
+7. **Claude**: `claude-haiku-5-5` (filtro, effort `low`) y `claude-sonnet-5-5` (redactor, effort `medium`, con
+   fallback del servidor ante rechazos), salida estructurada con `messages.parse` y prompt caching del system prompt.
+8. **Propuestas de historias por IA** cuando el banco se agota: en la v1 solo se avisa por Telegram para que agregues
+   temas verificados (no se generan borradores automáticos).
+10. **Estrategia 100k:** se incorporaron los cambios 1 a 5 (legionarios, tope con calentamiento, 3 temas visuales,
+    CTA rotativa, reporte semanal). El 6 (Reels automáticos) queda para la fase 2. El pilar de legionarios usa el
+    último partido del club de cada jugador (`eventslast` / `fixtures?team&last=1`) y busca su apellido en los goles.
+9. **Repo privado al crearse**: desde la herramienta que lo creó solo se pueden crear repos privados; hay que pasarlo
+   a público a mano (ver README, paso 1).

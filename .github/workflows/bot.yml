@@ -1,0 +1,107 @@
+name: bot
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # UTC, minutos "raros" para esquivar el pico de cada hora
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simular (no publica)"
+        type: boolean
+        default: true
+      force_task:
+        description: "previa:<fixture_id> | post:<fixture_id> | historia | agenda"
+        type: string
+        default: ""
+
+concurrency:
+  group: football-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      # En ejecuciones manuales manda el input; en el cron, la variable del repo (por defecto true = seguro)
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.DRY_RUN || 'true' }}
+      FORCE_TASK: ${{ inputs.force_task || '' }}
+      PAUSED: ${{ vars.PAUSED || 'false' }}
+      PUBLISH_TARGETS: ${{ vars.PUBLISH_TARGETS || 'ig,fb' }}
+      IG_COLLABORATOR_USERNAME: ${{ vars.IG_COLLABORATOR_USERNAME || 'lacuadrapy' }}
+      COLLAB_PILLARS: ${{ vars.COLLAB_PILLARS || 'POST_PARTIDO,HISTORIA_DATO' }}
+      META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+      ANTHROPIC_MODEL_FILTER: ${{ vars.ANTHROPIC_MODEL_FILTER }}
+      ANTHROPIC_MODEL_WRITER: ${{ vars.ANTHROPIC_MODEL_WRITER }}
+      ANTHROPIC_DAILY_BUDGET_USD: ${{ vars.ANTHROPIC_DAILY_BUDGET_USD }}
+      DAILY_CAP: ${{ vars.DAILY_CAP }}
+      LAUNCH_DATE: ${{ vars.LAUNCH_DATE }}
+      SPORTS_PROVIDER: ${{ vars.SPORTS_PROVIDER || 'thesportsdb' }}
+      LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+      MEDIA_HOST: ${{ vars.MEDIA_HOST || 'github' }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      HEARTBEAT_URL: ${{ secrets.HEARTBEAT_URL }}
+      STATE_DIR: ${{ github.workspace }}/state
+      ARTIFACTS_DIR: ${{ github.workspace }}/out/artifacts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout del estado (rama bot-state)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/checkout_state.sh
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt && pip install --no-deps -e .
+
+      - name: Restaurar Chromium de Playwright
+        id: pwcache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Fase ligera (decide y, si el navegador está en cache, también publica)
+        id: light
+        run: python -m bot run
+
+      - name: Instalar Chromium (solo si hace falta renderizar)
+        if: steps.light.outputs.needs_browser == 'true'
+        run: python -m playwright install --with-deps chromium
+
+      - name: Fase pesada (render y publicación de lo pendiente)
+        if: steps.light.outputs.needs_browser == 'true'
+        run: python -m bot run --resume-only
+
+      - name: Guardar el estado aunque el job falle
+        if: always()
+        run: bash scripts/push_state.sh "fin de workflow ${{ github.run_id }}"
+
+      - name: Subir JPEG simulados (DRY_RUN)
+        if: always() && env.DRY_RUN == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: piezas-${{ github.run_id }}
+          path: out/artifacts
+          if-no-files-found: ignore
+          retention-days: 7

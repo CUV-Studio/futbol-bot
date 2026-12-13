@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="kicker">{{ data.fecha_py }}</div>
+  <div class="headline fit" style="max-height:560px" data-field="titulo">{{ slide.titulo }}</div>
+  <div class="body fit" style="margin-top:40px;max-height:260px" data-field="cuerpo">{{ slide.cuerpo }}</div>
+  <div><span class="chip">{{ data.fixtures|length }} partidos · hora PY</span></div>
+{% endblock %}

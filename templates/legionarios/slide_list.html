@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block style %}
+.rows { display: flex; flex-direction: column; gap: 24px; }
+.row { display: grid; grid-template-columns: 96px 1fr 150px; align-items: center; gap: 24px; }
+.who { font-family: "Oswald"; font-weight: 700; font-size: 44px; text-transform: uppercase; line-height: 1.05; max-height: 100px; overflow: hidden; }
+.meta { font-size: 28px; opacity: .85; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.res { text-align: center; font-family: "Oswald"; font-weight: 700; font-size: 52px; }
+.res small { display: block; font-size: 26px; color: var(--highlight); }
+.badge { display: inline-block; background: var(--highlight); color: var(--primary); border-radius: 10px; padding: 2px 12px; font-size: 26px; font-weight: 800; margin-left: 8px; }
+{% endblock %}
+{% block content %}
+  <div class="rows">
+  {% for r in page_items %}
+    <div class="row card">
+      <img class="crest sm" style="width:96px;height:96px" src="{{ r.logo }}">
+      <div>
+        <div class="who">{{ r.player }}{% if r.goals %}<span class="badge">⚽ x{{ r.goals }}</span>{% endif %}{% if r.red %}<span class="badge">🟥</span>{% endif %}</div>
+        <div class="meta">{{ r.team }} vs {{ r.rival }} · {{ r.league }}</div>
+      </div>
+      <div class="res">{{ r.score }}<small>{{ {"G": "GANÓ", "E": "EMPATÓ", "P": "PERDIÓ"}[r.result] }}</small></div>
+    </div>
+  {% endfor %}
+  </div>
+{% endblock %}

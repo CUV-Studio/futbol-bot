@@ -1,0 +1,125 @@
+"""Lectura de feeds RSS con ETag/If-Modified-Since, tolerancia a fallos y URL canónica."""
+
+from __future__ import annotations
+
+import calendar
+import hashlib
+import logging
+import re
+import unicodedata
+from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
+from typing import Any
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
+
+import feedparser
+import httpx
+
+from ..clock import iso, parse_iso
+from ..state.models import FeedState
+
+log = logging.getLogger(__name__)
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+@dataclass
+class NewsItem:
+    feed: str
+    title: str
+    link: str
+    canonical: str
+    summary: str
+    published: datetime | None
+    trusted: bool
+    weight: float
+
+    @property
+    def url_hash(self) -> str:
+        return hashlib.sha1(self.canonical.encode()).hexdigest()
+
+    @property
+    def title_hash(self) -> str:
+        return hashlib.sha1(normalize_title(self.title).encode()).hexdigest()
+
+
+def canonical_url(url: str) -> str:
+    u = urlparse(url.strip())
+    q = [(k, v) for k, v in parse_qsl(u.query) if not k.lower().startswith(("utm_", "fbclid", "gclid", "ref"))]
+    return urlunparse((u.scheme.lower(), u.netloc.lower(), u.path.rstrip("/"), "", urlencode(q), ""))
+
+
+def normalize_title(title: str) -> str:
+    t = unicodedata.normalize("NFKD", title.lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return " ".join(re.sub(r"[^a-z0-9 ]+", " ", t).split())
+
+
+def _published(entry: Any) -> datetime | None:
+    for key in ("published_parsed", "updated_parsed"):
+        st = entry.get(key)
+        if st:
+            return datetime.fromtimestamp(calendar.timegm(st), tz=UTC)
+    return None
+
+
+class RSSReader:
+    def __init__(self, feeds: list[dict[str, Any]], cfg: dict[str, Any], client: httpx.Client | None = None) -> None:
+        self.feeds = feeds
+        self.cfg = cfg
+        self.client = client or httpx.Client(
+            timeout=float(cfg.get("feed_timeout_seconds", 10)),
+            follow_redirects=True,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; football-news-bot/1.0)"},
+        )
+
+    def fetch_all(self, feed_states: dict[str, FeedState], now: datetime) -> tuple[list[NewsItem], list[str]]:
+        """Devuelve (items, feeds_recién_degradados)."""
+        items: list[NewsItem] = []
+        newly_degraded: list[str] = []
+        degraded_after = int(self.cfg.get("feed_degraded_after", 5))
+        retry = timedelta(minutes=int(self.cfg.get("degraded_retry_minutes", 60)))
+        for f in self.feeds:
+            name = f["name"]
+            st = feed_states.setdefault(name, FeedState())
+            last = parse_iso(st.last_try_at)
+            if st.status == "degraded" and last is not None and now - last < retry:
+                continue
+            st.last_try_at = iso(now)
+            headers = {}
+            if st.etag:
+                headers["If-None-Match"] = st.etag
+            if st.modified:
+                headers["If-Modified-Since"] = st.modified
+            try:
+                r = self.client.get(f["url"], headers=headers)
+                if r.status_code == 304:
+                    st.fail_count, st.status = 0, "ok"
+                    continue
+                r.raise_for_status()
+                parsed = feedparser.parse(r.content)
+                if parsed.bozo and not parsed.entries:
+                    raise ValueError("feed ilegible")
+            except (httpx.HTTPError, ValueError) as exc:
+                st.fail_count += 1
+                log.warning("feed %s falló (%s): %s", name, st.fail_count, type(exc).__name__)
+                if st.fail_count >= degraded_after and st.status != "degraded":
+                    st.status = "degraded"
+                    newly_degraded.append(name)
+                continue
+            st.fail_count = 0
+            if st.status == "degraded":
+                st.status, st.alerted = "ok", False
+            st.etag = r.headers.get("etag")
+            st.modified = r.headers.get("last-modified")
+            for e in parsed.entries[:30]:
+                link = e.get("link") or ""
+                title = (e.get("title") or "").strip()
+                if not link or not title:
+                    continue
+                summary = TAG_RE.sub(" ", e.get("summary") or e.get("description") or "")
+                items.append(NewsItem(
+                    feed=name, title=title, link=link, canonical=canonical_url(link),
+                    summary=" ".join(summary.split())[:1500], published=_published(e),
+                    trusted=bool(f.get("trusted", False)), weight=float(f.get("weight", 1.0)),
+                ))
+        return items, newly_degraded

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Oswald"; src: url("{{ fonts.oswald }}") format("woff2"); font-weight: 200 700; }
+@font-face { font-family: "Inter"; src: url("{{ fonts.inter }}") format("woff2"); font-weight: 100 900; }
+:root {
+  --primary: {{ brand.colors.primary }};
+  --accent: {{ brand.colors.accent }};
+  --highlight: {{ brand.colors.highlight }};
+  --text: {{ brand.colors.text }};
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: {{ width }}px; height: {{ height }}px; overflow: hidden; }
+body { font-family: "Inter", sans-serif; color: var(--text); background: var(--primary); }
+.slide {
+  position: relative; width: {{ width }}px; height: {{ height }}px; overflow: hidden;
+  padding: 72px 72px 64px; display: flex; flex-direction: column;
+  background:
+    radial-gradient(1200px 700px at 110% -10%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 60%),
+    radial-gradient(900px 700px at -20% 110%, color-mix(in srgb, var(--highlight) 22%, transparent), transparent 60%),
+    linear-gradient(160deg, color-mix(in srgb, var(--primary) 85%, #000) 0%, var(--primary) 55%, color-mix(in srgb, var(--primary) 70%, #000) 100%);
+}
+.slide::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .07;
+  background: repeating-linear-gradient(115deg, #fff 0 2px, transparent 2px 46px);
+}
+.slide.p-dots::before { opacity: .10; background: radial-gradient(circle, #fff 2px, transparent 2.5px) 0 0 / 38px 38px; }
+.slide.p-grid::before { opacity: .06; background:
+  linear-gradient(#fff 1px, transparent 1px) 0 0 / 60px 60px, linear-gradient(90deg, #fff 1px, transparent 1px) 0 0 / 60px 60px; }
+.cta { background: var(--highlight); color: var(--primary); font-weight: 800; padding: 8px 20px; border-radius: 999px; font-size: 26px; }
+.stripe { position: absolute; left: 0; top: 0; width: 18px; height: 100%; background: linear-gradient(var(--accent), var(--highlight)); }
+header { display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+.brand { font-family: "Oswald"; font-weight: 700; font-size: 34px; letter-spacing: 3px; text-transform: uppercase; }
+.brand span { color: var(--highlight); }
+.pill {
+  font-family: "Oswald"; font-weight: 700; font-size: 30px; letter-spacing: 2px; text-transform: uppercase;
+  background: var(--accent); color: #fff; padding: 10px 26px; border-radius: 999px;
+}
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; position: relative; z-index: 1; min-height: 0; }
+footer {
+  display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 1;
+  font-size: 28px; font-weight: 600; opacity: .9; border-top: 2px solid rgba(255,255,255,.18); padding-top: 26px;
+}
+.counter { font-family: "Oswald"; font-weight: 500; letter-spacing: 2px; }
+.kicker { font-family: "Oswald"; font-weight: 500; font-size: 38px; color: var(--highlight); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 18px; }
+.headline { font-family: "Oswald"; font-weight: 700; font-size: 108px; line-height: 1.08; text-transform: uppercase; }
+.title { font-family: "Oswald"; font-weight: 700; font-size: 80px; line-height: 1.05; text-transform: uppercase; margin-bottom: 36px; }
+.body { font-size: 46px; line-height: 1.32; font-weight: 400; }
+.chip { display: inline-block; margin-top: 44px; background: var(--highlight); color: var(--primary); font-weight: 800; font-size: 40px; padding: 16px 30px; border-radius: 14px; }
+.crest { width: 220px; height: 220px; object-fit: contain; filter: drop-shadow(0 12px 24px rgba(0,0,0,.45)); }
+.crest.sm { width: 84px; height: 84px; }
+.team-name { font-family: "Oswald"; font-weight: 700; font-size: 52px; text-transform: uppercase; text-align: center; line-height: 1.05; margin-top: 22px; }
+.fit { overflow: hidden; flex-shrink: 0; }
+main { overflow: hidden; }
+.card { background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.14); border-radius: 28px; padding: 36px 40px; }
+{% block style %}{% endblock %}
+</style>
+</head>
+<body>
+<div class="slide p-{{ pattern }}">
+  <div class="stripe"></div>
+  <header>
+    <div class="brand">{{ brand.name_html|safe }}</div>
+    {% if pill %}<div class="pill">{{ pill }}</div>{% endif %}
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>
+    <div>{{ brand.handle }}</div>
+    {% if cta %}<div class="cta">{{ cta }}</div>{% endif %}
+    {% if total > 1 %}<div class="counter">{{ index }}/{{ total }}{% if index < total %} ›{% endif %}</div>{% endif %}
+  </footer>
+</div>
+<script>
+// Ajusta el texto: reduce la fuente de los .fit hasta que entren en su caja y en el área principal
+// (mínimo 55 % del tamaño original). Devuelve la lista de campos que siguen sin entrar.
+window.__fit = function () {
+  const els = Array.from(document.querySelectorAll('.fit'));
+  const base = new Map(els.map((el) => [el, parseFloat(getComputedStyle(el).fontSize)]));
+  const tol = (el) => parseFloat(getComputedStyle(el).fontSize) * 0.3;  // acentos/descendentes
+  const over = (el) => el.scrollHeight > el.clientHeight + tol(el) || el.scrollWidth > el.clientWidth + 2;
+  const shrink = (el) => {
+    const size = parseFloat(getComputedStyle(el).fontSize);
+    if (size <= base.get(el) * 0.55) return false;
+    el.style.fontSize = (size - 2) + 'px'; return true;
+  };
+  els.forEach((el) => { while (over(el) && shrink(el)) {} });
+  const main = document.querySelector('main');
+  let guard = 0;
+  while (main.scrollHeight > main.clientHeight + 2 && guard++ < 200) {
+    if (!els.map(shrink).some(Boolean)) break;
+  }
+  const bad = els.filter(over).map((el) => el.dataset.field || el.className);
+  if (main.scrollHeight > main.clientHeight + 2) bad.push('layout');
+  return bad;
+};
+</script>
+</body>
+</html>

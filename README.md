@@ -1,0 +1,158 @@
+# Bot de fútbol para Instagram y Facebook ⚽🤖
+
+Bot en Python que corre solo en **GitHub Actions** (cada 15 min, aunque tu PC esté apagada): junta partidos,
+resultados y noticias, redacta los textos, genera posts y carruseles (HTML → JPEG con Playwright) y los publica
+en **Instagram** y en tu **Página de Facebook** con la Graph API de Meta, invitando como colaboradora a
+**@lacuadrapy** en Instagram.
+
+> **Modo gratis por defecto.** Datos de TheSportsDB (clave pública), textos con Gemini (plan gratuito) o con
+> plantillas sin IA, imágenes alojadas en el propio repo. Todo lo pago (API-Football Pro, Claude, Cloudinary)
+> queda listo para activarse cambiando **una variable**, sin tocar código.
+
+## Qué publica
+
+| Pilar | Qué es | Cuándo |
+|---|---|---|
+| `POST_PARTIDO` | Carrusel de 4: marcador, goles, estadísticas, tabla | 10–35 min después del final |
+| `PREVIA` | Imagen Matchday (equipos, hora PY, estadio) | Entre 2 h y 15 min antes del partido |
+| `AGENDA` | Cartelera del día si hay más de 3 partidos importantes | A primera hora |
+| `JORNADA` | Carrusel con varios resultados de la misma liga | Noches con muchos partidos |
+| `NOTICIA` | Última hora desde RSS, filtrada por IA (necesita IA) | Cuando aparece |
+| `HISTORIA_DATO` | Historias del banco curado `config/historias.yaml` | 11:00 y 17:00 PY |
+| `LEGIONARIOS` ⭐ | “Legionarios del finde”: cómo les fue a los paraguayos en el exterior | Lunes 09:00 PY |
+
+Reglas anti-spam: 45 min entre posts, silencio de 02:00 a 07:00 salvo resultados importantes, y **tope diario con
+calentamiento de cuenta nueva**: 3 por día las primeras 2 semanas, después 5, y 8 solo en días con partidos
+importantes (2 cupos reservados para resultados hasta las 18:00). Todo se ajusta en `config/settings.yaml`.
+
+### Cambios tomados de la estrategia 100k (`estrategia/ESTRATEGIA-100K.md`)
+| # | Propuesta | Qué se hizo |
+|---|---|---|
+| 1 | Pilar `LEGIONARIOS` | ✅ Hecho. Lunes 09:00 PY, carrusel con resultado del club y goles de cada jugador. **Completá `config/legionarios.yaml`** (club actual de cada jugador). Gratis: resultado y goles; minutos y calificación necesitan API-Football. |
+| 2 | Tope 3 → 5 → 8 | ✅ Hecho (`planner.cap_ramp`). Cuenta desde el primer post real o desde la variable `LAUNCH_DATE` (AAAA-MM-DD). |
+| 3 | 3 variantes de plantilla por pilar | ✅ Hecho: 3 temas de color y fondo (`render.themes`), se elige uno por pieza de forma estable. |
+| 4 | CTA rotativa (envío / guardado / comentario) | ✅ Hecho: en el último slide y al final del caption (`render.ctas`). |
+| 5 | Reporte semanal de Insights por Telegram | ✅ Hecho: lunes 09:30 PY, envíos/alcance y guardados/alcance por pilar, el post más y menos enviado. |
+| 6 | Reels automáticos y Trial Reels | ⏳ Fase 2 (no incluido): requiere video (ffmpeg) y audio con licencia. Mientras tanto, Reels a mano. |
+
+---
+
+## Puesta en marcha (paso a paso)
+
+### 1. El repositorio debe ser **público**
+Settings → General → Danger Zone → *Change visibility* → **Public**. Hace falta por dos motivos:
+- Los minutos de Actions son **gratis e ilimitados** solo en repos públicos (en privado no alcanzan).
+- Las imágenes se sirven desde `raw.githubusercontent.com`, y Meta tiene que poder descargarlas.
+
+No hay ningún secreto en el código: todo va en *Settings → Secrets*. El estado (`bot-state`) no tiene datos sensibles.
+
+### 2. Habilitar Actions con permiso de escritura
+Settings → Actions → General → *Workflow permissions* → **Read and write permissions** → Save.
+
+### 3. Crear los **Secrets** (Settings → Secrets and variables → Actions → *New repository secret*)
+
+| Secreto | Obligatorio | De dónde sale |
+|---|---|---|
+| `META_SYSTEM_USER_TOKEN` | Para publicar | Business Manager → Usuarios del sistema → Generar token (ver `docs/SETUP.md`) |
+| `IG_USER_ID` | Para publicar en IG | ID de la cuenta profesional de IG (ver `docs/SETUP.md`) |
+| `FB_PAGE_ID` | Para publicar en FB | Página → Información → ID de la página |
+| `TELEGRAM_BOT_TOKEN` | Recomendado | Hablale a @BotFather → `/newbot` |
+| `TELEGRAM_CHAT_ID` | Recomendado | Escribile a tu bot y abrí `https://api.telegram.org/bot<TOKEN>/getUpdates` |
+| `GEMINI_API_KEY` | Recomendado (gratis) | aistudio.google.com → *Get API key*. Sin esto, se usan textos de plantilla y no hay noticias |
+| `HEARTBEAT_URL` | Opcional (gratis) | healthchecks.io → nuevo check de 45 min → URL de ping |
+| `THESPORTSDB_KEY` | Opcional | Solo si pagás TheSportsDB Premium (por defecto usa la clave pública `123`) |
+| `API_FOOTBALL_KEY` | Opcional (pago) | dashboard.api-football.com, si usás `SPORTS_PROVIDER=apifootball` |
+| `ANTHROPIC_API_KEY` | Opcional (pago) | platform.claude.com, si usás `LLM_PROVIDER=claude` |
+| `CLOUDINARY_URL` | Opcional | Cloudinary, si usás `MEDIA_HOST=cloudinary` (`cloudinary://KEY:SECRET@CLOUD`) |
+
+`GITHUB_TOKEN` **no** se crea: lo pone GitHub solo en cada ejecución.
+
+### 4. Crear las **Variables** (misma pantalla, pestaña *Variables*)
+
+| Variable | Valor recomendado al empezar | Para qué |
+|---|---|---|
+| `DRY_RUN` | `true` | Simula todo y sube los JPEG como *artifact* sin publicar. Pasalo a `false` para salir en vivo |
+| `PAUSED` | `false` | Interruptor de emergencia: `true` = no publica nada |
+| `PUBLISH_TARGETS` | `ig,fb` | `ig`, `fb` o `ig,fb` |
+| `IG_COLLABORATOR_USERNAME` | `lacuadrapy` | Cuenta invitada como colaboradora (sin @; hasta 3 separadas por coma) |
+| `COLLAB_PILLARS` | `POST_PARTIDO,HISTORIA_DATO` | En qué posts invitar (o `ALL`) |
+| `SPORTS_PROVIDER` | `thesportsdb` | `thesportsdb` (gratis) · `apifootball` (Free 100/día o Pro) · `none` |
+| `LLM_PROVIDER` | *(vacío = automático)* | `gemini` (gratis) · `claude` (pago) · `template` (sin IA). Automático: Gemini si hay clave, si no Claude, si no plantillas |
+| `MEDIA_HOST` | `github` | `github` (gratis, rama `bot-media`) · `cloudinary` |
+| `GEMINI_MODEL` | *(vacío)* | Por defecto `gemini-3.8-flash` |
+| `DAILY_CAP` | *(vacío = 8)* | Tope de los días de partido, después del calentamiento (6 a 10) |
+| `LAUNCH_DATE` | *(vacío)* | Fecha de arranque para el calentamiento 3 → 5 → 8 (si no, el primer post real) |
+| `META_GRAPH_VERSION` | *(vacío = v24.0)* | Versión de la Graph API |
+| `ANTHROPIC_MODEL_FILTER` / `ANTHROPIC_MODEL_WRITER` / `ANTHROPIC_DAILY_BUDGET_USD` | *(vacío)* | Solo con `LLM_PROVIDER=claude` |
+
+### 5. Primera prueba
+1. Actions → **bot** → *Run workflow* con `dry_run` tildado. Al terminar, bajá el artifact `piezas-…` y mirá los JPEG y captions.
+2. Actions → **ci** corre los tests y genera un artifact `demo` con piezas de ejemplo.
+3. Para ver qué fuentes gratis funcionan hoy, en tu PC: `python -m bot probe` (ver “Correr en tu PC”).
+
+### 6. Plan de arranque sugerido
+- **Días 1–3:** `DRY_RUN=true`. Revisá los artifacts y los avisos de Telegram.
+- **Días 4–6:** `DRY_RUN=false` y `PUBLISH_TARGETS=ig`.
+- **Después:** `PUBLISH_TARGETS=ig,fb`.
+
+### 7. La colaboración con @lacuadrapy
+- La invitación sale con cada post de los pilares de `COLLAB_PILLARS`. **@lacuadrapy tiene que aceptarla** desde
+  Instagram (Notificaciones o en el post → *Invitación de colaboración*). Por API a veces no llega aviso push:
+  conviene que revise las invitaciones a mano.
+- Si la invitación falla (cuenta que no acepta colaboraciones, usuario mal escrito), el post **sale igual sin
+  colaboración** y llega un aviso a Telegram.
+- Si después de 48 h más del 80 % siguen pendientes, el mantenimiento diario avisa.
+- **Facebook no tiene colaboraciones por API** para Páginas: en FB el post sale solo en tu Página
+  (la Página “La Cuadra PY” no queda vinculada automáticamente).
+
+---
+
+## Correr en tu PC (opcional)
+
+```bash
+python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements-dev.txt && pip install -e .
+python -m playwright install chromium
+python -m bot demo            # simula un día completo con datos falsos → out/demo/*.jpg
+python -m bot probe           # prueba TheSportsDB, API-Football, feeds y Gemini con los partidos de hoy
+python -m bot check           # valida configuración y secretos
+DRY_RUN=true python -m bot run
+pytest -q
+```
+
+Comandos: `run` (normal), `run --resume-only`, `dry-run`, `task previa:<id> | post:<id> | historia | agenda`,
+`check`, `probe`, `maintenance`, `check-workflows`, `demo`.
+
+## Cómo funciona (resumen)
+
+- **Workflows:** `bot.yml` (cron `7,22,37,52 * * * *`), `maintenance.yml` (diario 01:17 PY: token, limpieza de
+  imágenes, poda del estado, colaboraciones), `keepalive.yml` (semanal: evita que GitHub desactive el cron) y `ci.yml`.
+- **Dos fases:** primero se decide sin navegador; solo si hay que renderizar y Chromium no está en caché, se
+  instala y se ejecuta `run --resume-only`.
+- **Estado:** rama huérfana `bot-state` (`state.json`, `published.jsonl`, `seen_news.json`). Se guarda antes y
+  después de cada paso irreversible, así una caída nunca produce un post duplicado.
+- **Publicación idempotente:** `WRITTEN → RENDERED → UPLOADED → CHILDREN_CREATED → PARENT_CREATED → READY →
+  PUBLISHED_IG → DONE`. Si un run muere a mitad, el siguiente retoma (y si el post ya salió, lo detecta por el
+  código `ref XXXX` al final del caption).
+- **Facebook es independiente:** si IG salió y FB falla, FB se reintenta hasta 3 veces en 6 h. IG nunca se repite.
+- **Avisos por Telegram:** publicación (silenciosa), advertencias y críticos, con anti-spam (misma alerta máx. 1 cada 6 h) y resumen diario a las 23:30 PY.
+
+Más detalle: `docs/SETUP.md` (configurar Meta), `docs/RUNBOOK.md` (qué hacer si algo falla),
+`docs/DECISIONS.md` (decisiones y supuestos).
+
+## Supuestos a validar (marcados `[SUPUESTO]` en el código)
+
+1. **Cobertura gratuita de TheSportsDB:** el plan gratis devuelve pocos partidos por llamada y la liga paraguaya
+   puede estar atrasada (al 13/12/2026 su último resultado cargado era de mayo de 2026). Corré `python -m bot probe`.
+   Si no alcanza, la alternativa es `SPORTS_PROVIDER=apifootball` (Free 100 pedidos/día, que quizá no incluya la
+   temporada actual, o Pro 16 USD/mes).
+2. **IDs de ligas** en `config/leagues.yaml` (API-Football y TheSportsDB): verificalos con `probe`.
+3. **Modelo de Gemini** `gemini-3.8-flash` en el plan gratis: confirmá el nombre en AI Studio. En el plan gratuito Google puede usar los datos enviados (solo mandamos datos públicos de partidos y titulares).
+4. **Imágenes en `raw.githubusercontent.com`:** responde `image/jpeg` (verificado), pero que Meta las acepte se confirma en la primera publicación real. Si falla, `MEDIA_HOST=cloudinary`.
+5. **Colaboraciones:** el requisito de que la cuenta invitada sea pública/profesional no está documentado por Meta.
+6. **Acceso estándar sin App Review** para cuentas propias del mismo Business Manager.
+7. **Feeds RSS** de `config/feeds.yaml`: URLs a verificar (un feed caído se degrada solo y avisa una vez).
+8. **Banco de historias:** revisá los datos de `config/historias.yaml`; solo se publican entradas con `verified: true`.
+9. Paraguay en UTC−3 todo el año (se instala `tzdata` actualizado).
+10. **Legionarios:** la lista `config/legionarios.yaml` viene vacía a propósito (no inventamos en qué club juega cada uno). Hasta completarla, el pilar avisa una vez por Telegram y no publica.
+11. **Métricas de Insights** (`reach`, `saved`, `shares`, `likes`, `comments`): si Meta cambia algún nombre, el reporte lo omite.

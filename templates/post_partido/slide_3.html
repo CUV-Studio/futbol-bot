@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block style %}
+.heads { display: grid; grid-template-columns: 84px 1fr 84px; align-items: center; margin-bottom: 30px; }
+.heads .t { font-family: "Oswald"; font-size: 34px; text-align: center; text-transform: uppercase; opacity: .85; }
+.stat { margin: 0 0 30px; }
+.stat .row { display: flex; justify-content: space-between; font-size: 40px; font-weight: 700; }
+.stat .lbl { font-weight: 600; font-size: 32px; opacity: .85; text-transform: uppercase; letter-spacing: 1px; }
+.bar { display: flex; height: 16px; border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.15); margin-top: 10px; }
+.bar .h { background: var(--highlight); }
+.bar .a { background: var(--accent); margin-left: auto; }
+.empty { font-size: 44px; opacity: .85; }
+.t-wrap { max-height: 200px; }
+{% endblock %}
+{% block content %}
+  <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
+  <div class="card">
+    <div class="heads"><img class="crest sm" src="{{ data.home.logo }}"><div class="t">Estadísticas</div><img class="crest sm" src="{{ data.away.logo }}"></div>
+    {% for s in data.stats[:6] %}
+      {% set total = (s.home_num + s.away_num) or 1 %}
+      <div class="stat">
+        <div class="row"><span>{{ s.home }}</span><span class="lbl">{{ s.label }}</span><span>{{ s.away }}</span></div>
+        <div class="bar"><div class="h" style="width: {{ (s.home_num / total * 100)|round(1) }}%"></div><div class="a" style="width: {{ (s.away_num / total * 100)|round(1) }}%"></div></div>
+      </div>
+    {% else %}
+      <div class="empty">Datos del partido: estadísticas no disponibles.</div>
+    {% endfor %}
+  </div>
+{% endblock %}

@@ -1,0 +1,117 @@
+"""Plantillas Jinja2 por pilar: arma el HTML de cada slide (sin navegador, testeable)."""
+
+from __future__ import annotations
+
+import base64
+from pathlib import Path
+from typing import Any
+
+from jinja2 import ChainableUndefined, Environment, FileSystemLoader, select_autoescape
+
+PILL = {
+    "NOTICIA": "Último momento",
+    "PREVIA": "Matchday",
+    "POST_PARTIDO": "Final",
+    "HISTORIA_DATO": "Historia",
+    "AGENDA": "Agenda",
+    "JORNADA": "Resultados",
+    "LEGIONARIOS": "Legionarios",
+}
+
+
+class SlideBuilder:
+    def __init__(self, templates_dir: Path, render_cfg: dict[str, Any]) -> None:
+        self.dir = templates_dir
+        self.cfg = render_cfg
+        self.env = Environment(
+            loader=FileSystemLoader(str(templates_dir)),
+            autoescape=select_autoescape(["html"]),
+            undefined=ChainableUndefined,  # tolera campos opcionales ausentes sin romper el render
+        )
+        fonts = templates_dir / "assets" / "fonts"
+        self.fonts = {
+            "oswald": self._font_uri(fonts / "Oswald-latin.woff2"),
+            "inter": self._font_uri(fonts / "Inter-latin.woff2"),
+        }
+
+    @staticmethod
+    def _font_uri(path: Path) -> str:
+        if not path.exists():
+            return ""
+        return "data:font/woff2;base64," + base64.b64encode(path.read_bytes()).decode()
+
+    def _theme(self, key: str) -> dict[str, Any]:
+        themes = self.cfg.get("themes") or []
+        if not themes or not key:
+            return dict(self.cfg.get("colors", {}), pattern="stripes")
+        import hashlib
+        return dict(themes[int(hashlib.sha1(key.encode()).hexdigest(), 16) % len(themes)])
+
+    def _cta(self, key: str) -> str:
+        ctas = self.cfg.get("ctas") or []
+        if not ctas:
+            return ""
+        import hashlib
+        return str(ctas[int(hashlib.sha1((key + "cta").encode()).hexdigest(), 16) % len(ctas)].get("slide", ""))
+
+    def _brand(self) -> dict[str, Any]:
+        name = str(self.cfg.get("brand_name", "FÚTBOL AL DÍA"))
+        parts = name.split(" ", 1)
+        name_html = parts[0] + (f" <span>{parts[1]}</span>" if len(parts) > 1 else "")
+        return {
+            "name": name,
+            "name_html": name_html,
+            "handle": self.cfg.get("brand_handle", ""),
+            "colors": self.cfg.get("colors", {}),
+        }
+
+    def pages(self, pillar: str, piece: dict[str, Any], data: dict[str, Any]) -> list[tuple[str, dict[str, Any]]]:
+        """Lista de (template, contexto extra) en el orden del carrusel."""
+        slides = piece.get("slides", [])
+        if pillar == "POST_PARTIDO":
+            return [(f"post_partido/slide_{i}.html", {"slide": slides[i - 1]}) for i in range(1, 5)]
+        if pillar == "PREVIA":
+            return [("previa/slide_1.html", {"slide": slides[0]})]
+        if pillar in ("NOTICIA", "HISTORIA_DATO"):
+            folder = "noticia" if pillar == "NOTICIA" else "historia"
+            return [(f"{folder}/slide.html", {"slide": s}) for s in slides]
+        if pillar in ("AGENDA", "JORNADA"):
+            folder = pillar.lower()
+            items = list(data.get("fixtures", []))
+            out: list[tuple[str, dict[str, Any]]] = [(f"{folder}/slide_1.html", {"slide": slides[0]})]
+            for i in range(0, len(items), 4):
+                out.append((f"{folder}/slide_list.html", {"slide": slides[0], "page_items": items[i : i + 4]}))
+            return out[:20]  # IG: máximo 20 ítems por carrusel
+        if pillar == "LEGIONARIOS":
+            items = list(data.get("players", []))
+            out = [("legionarios/slide_1.html", {"slide": slides[0]})]
+            for i in range(0, len(items), 4):
+                out.append(("legionarios/slide_list.html", {"slide": slides[0], "page_items": items[i : i + 4]}))
+            return out[:20]
+        raise ValueError(f"pilar sin plantilla: {pillar}")
+
+    def build(self, pillar: str, piece: dict[str, Any], data: dict[str, Any], key: str = "") -> list[str]:
+        pages = self.pages(pillar, piece, data)
+        total = len(pages)
+        brand = self._brand()
+        theme = self._theme(key)
+        brand["colors"] = {k: theme.get(k, v) for k, v in brand["colors"].items()} if brand["colors"] else theme
+        cta = self._cta(key)
+        html = []
+        for idx, (tpl, extra) in enumerate(pages, 1):
+            ctx = {
+                "data": data,
+                "piece": piece,
+                "index": idx,
+                "total": total,
+                "pill": PILL.get(pillar, ""),
+                "brand": brand,
+                "pattern": theme.get("pattern", "stripes"),
+                "cta": cta if idx == total else "",
+                "fonts": self.fonts,
+                "width": int(self.cfg.get("width", 1080)),
+                "height": int(self.cfg.get("height", 1350)),
+                **extra,
+            }
+            html.append(self.env.get_template(tpl).render(**ctx))
+        return html

@@ -1,0 +1,67 @@
+"""`python -m bot probe`: prueba las fuentes gratuitas (y las pagas si hay clave) contra los datos de hoy."""
+
+from __future__ import annotations
+
+from typing import Any
+
+import httpx
+
+from .clock import Clock
+from .config import Settings
+
+
+def _line(ok: bool, text: str) -> str:
+    return f"{'OK ' if ok else 'XX '} {text}"
+
+
+def run_probe(settings: Settings) -> list[str]:
+    clock = Clock(settings.timezone)
+    today = clock.today_local()
+    out = [f"Prueba de fuentes — {today.isoformat()} (hora PY)"]
+
+    from .sources.thesportsdb import TheSportsDB
+    tsdb = TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")
+    out.append("\n[TheSportsDB gratis] partidos de hoy por liga:")
+    for lg in settings.leagues:
+        if not lg.get("tsdb_id"):
+            continue
+        try:
+            ev = tsdb._get("eventsday.php", {"d": today.isoformat(), "l": lg["tsdb_id"]}).get("events") or []
+            past = tsdb._get("eventspastleague.php", {"id": lg["tsdb_id"]}).get("events") or []
+            last = max((e.get("dateEvent") or "" for e in past), default="-")
+            out.append(_line(True, f"{lg['name']}: {len(ev)} hoy · último resultado cargado: {last}"))
+        except Exception as exc:  # noqa: BLE001
+            out.append(_line(False, f"{lg['name']}: {exc}"))
+
+    if settings.secret("API_FOOTBALL_KEY"):
+        from .sources.apifootball import ApiFootball
+        api = ApiFootball(settings.secret("API_FOOTBALL_KEY"), str(settings.get("apifootball", "base_url")))
+        try:
+            status: Any = api.get("status", {})
+            fx = api.fixtures_by_date(today, settings.timezone)
+            ids = {int(lg["id"]) for lg in settings.leagues}
+            mine = [f for f in fx if int((f.get("league") or {}).get("id", 0)) in ids]
+            out.append("\n[API-Football]")
+            out.append(_line(True, f"cuenta: {status}"[:200]))
+            out.append(_line(bool(fx), f"hoy: {len(fx)} partidos en total, {len(mine)} de tus ligas "
+                                       f"(si da 0 con el plan Free, probablemente no incluye la temporada actual)"))
+        except Exception as exc:  # noqa: BLE001
+            out.append(_line(False, f"API-Football: {exc}"))
+
+    out.append("\n[Feeds RSS]")
+    client = httpx.Client(timeout=10, follow_redirects=True,
+                          headers={"User-Agent": "Mozilla/5.0 (compatible; football-news-bot/1.0)"})
+    for f in settings.feeds:
+        try:
+            r = client.get(f["url"])
+            out.append(_line(r.status_code == 200 and b"<item" in r.content, f"{f['name']}: HTTP {r.status_code}"))
+        except httpx.HTTPError as exc:
+            out.append(_line(False, f"{f['name']}: {type(exc).__name__}"))
+
+    out.append(f"\n[IA] proveedor: {settings.llm_provider}")
+    if settings.llm_provider == "gemini" and settings.secret("GEMINI_API_KEY"):
+        model = settings.get("ai", "model_gemini", "gemini-3.8-flash")
+        r = client.get(f"https://generativelanguage.googleapis.com/v1beta/models/{model}",
+                       headers={"x-goog-api-key": settings.secret("GEMINI_API_KEY")})
+        out.append(_line(r.status_code == 200, f"Gemini {model}: HTTP {r.status_code}"))
+    return out

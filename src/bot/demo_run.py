@@ -1,0 +1,92 @@
+"""Simulación de un día completo en DRY_RUN con datos falsos: `python -m bot demo`."""
+
+from __future__ import annotations
+
+import logging
+import shutil
+import tempfile
+from datetime import datetime
+from pathlib import Path
+from typing import Any
+
+from .ai.client import TemplateWriter
+from .ai.schemas import Clasificacion
+from .clock import FixedClock
+from .config import TEMPLATES_DIR, load_settings
+from .demo import FakeApiFootball, fake_news
+from .notify.telegram import Notifier
+from .render.images import LogoCache
+from .render.renderer import Renderer
+from .sources.rss import NewsItem
+from .state.models import FeedState
+from .state.store import FileStateStore
+
+log = logging.getLogger(__name__)
+
+
+class FakeRSS:
+    def __init__(self, now: Any) -> None:
+        self.now = now
+
+    def fetch_all(self, feed_states: dict[str, FeedState], now: datetime) -> tuple[list[NewsItem], list[str]]:
+        return fake_news(now), []
+
+
+class FakeClassifier:
+    def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion:
+        return Clasificacion(relevante=True, score=88, categoria="fichaje_oficial", entidades=["Olimpia"],
+                             es_oficial=True, es_duplicado=False, duplicado_de=None, motivo="demo")
+
+
+def run_demo(out: Path, use_ai: bool = False) -> int:
+    from . import app
+
+    env = {"DRY_RUN": "true", "PUBLISH_TARGETS": "ig,fb", "IG_COLLABORATOR_USERNAME": "cuenta_amiga"}
+    import os
+    if use_ai and os.environ.get("ANTHROPIC_API_KEY"):
+        env["ANTHROPIC_API_KEY"] = os.environ["ANTHROPIC_API_KEY"]
+    settings = load_settings(env)
+    out.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp(prefix="bot-demo-"))
+    store = FileStateStore(tmp / "state")
+    # Lunes: así también sale "Legionarios del finde" (con jugadores de demostración)
+    clock = FixedClock(datetime(2026, 12, 14, 7, 40, tzinfo=settings_tz(settings)))
+    from .demo import DEMO_PLAYERS
+    from .pillars import legionarios
+    legionarios.load_players = lambda: DEMO_PLAYERS
+    kickoff = clock.local_at(clock.today_local(), "20:00")
+    api = FakeApiFootball(clock.now, kickoff)
+    notifier = Notifier("", "", dry_run=True)
+    logos = LogoCache(tmp / "logos", TEMPLATES_DIR / "assets" / "img" / "generic_crest.svg", offline=True)
+    renderer = Renderer(TEMPLATES_DIR, settings.section("render"), tmp / "render", logos)
+    writer: Any = TemplateWriter()
+    classifier: Any = FakeClassifier()
+    if use_ai and settings.secret("ANTHROPIC_API_KEY"):
+        writer = classifier = None   # wire_clients crea ClaudeAI
+
+    # Horas PY de cada ejecución simulada
+    times = ["07:40", "08:30", "09:20", "11:05", "18:05", "19:00", "21:55", "22:05", "22:50", "23:35"]
+    try:
+        for hhmm in times:
+            clock.set(clock.local_at(clock.today_local(), hhmm))
+            ctx = app.build_context(settings, clock=clock, store=store, notifier=notifier, api=api,
+                                    rss=FakeRSS(clock.now), writer=writer, classifier=classifier,
+                                    renderer=renderer, artifacts_dir=out)
+            code = app.run(settings, ctx=ctx)
+            log.info("run simulado %s PY -> código %s, cola=%s", hhmm, code, len(ctx.state.queue))
+    finally:
+        renderer.close()
+    print(f"\nDemo terminada. Piezas en: {out.resolve()}")
+    for d in sorted(out.iterdir()):
+        if d.is_dir():
+            print(f"  - {d.name}: {len(list(d.glob('*.jpg')))} slides")
+    print("\nAvisos de Telegram simulados:")
+    for level, text in notifier.sent:
+        print(f"  [{level}] {text.splitlines()[0][:120]}")
+    shutil.rmtree(tmp, ignore_errors=True)
+    return 0
+
+
+def settings_tz(settings: Any) -> Any:
+    from zoneinfo import ZoneInfo
+    return ZoneInfo(settings.timezone)

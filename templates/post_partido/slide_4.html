@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block style %}
+table { width: 100%; border-collapse: collapse; font-size: 36px; }
+th { text-align: left; font-family: "Oswald"; font-weight: 500; font-size: 28px; opacity: .75; text-transform: uppercase; padding-bottom: 14px; }
+td { padding: 12px 6px; border-top: 1px solid rgba(255,255,255,.12); }
+td.n { text-align: center; width: 90px; }
+tr.hl td { color: var(--highlight); font-weight: 800; }
+.next { text-align: center; }
+.next .vs { display: flex; align-items: center; justify-content: center; gap: 50px; margin: 40px 0; }
+.next .when { font-family: "Oswald"; font-size: 60px; }
+.t-wrap { max-height: 200px; }
+{% endblock %}
+{% block content %}
+  <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
+  {% if data.standings %}
+  <div class="card">
+    <table>
+      <tr><th>#</th><th>Equipo</th><th class="n">PJ</th><th class="n">PTS</th></tr>
+      {% for r in data.standings[:8] %}
+      <tr class="{{ 'hl' if r.highlight else '' }}"><td class="n">{{ r.rank }}</td><td>{{ r.team }}</td><td class="n">{{ r.played }}</td><td class="n">{{ r.points }}</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+  {% elif data.next %}
+  <div class="card next">
+    <div class="body">Próximo partido de {{ data.next.team }}</div>
+    <div class="vs"><img class="crest" src="{{ data.next.home_logo }}"><span class="headline" style="font-size:80px">VS</span><img class="crest" src="{{ data.next.away_logo }}"></div>
+    <div class="when">{{ data.next.home }} - {{ data.next.away }}</div>
+    <div class="body">{{ data.next.fecha_py }}</div>
+  </div>
+  {% else %}
+  <div class="card"><div class="body fit" style="max-height:600px" data-field="cuerpo">{{ slide.cuerpo }}</div></div>
+  {% endif %}
+{% endblock %}

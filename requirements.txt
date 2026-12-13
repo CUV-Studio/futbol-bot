@@ -1,0 +1,10 @@
+# Dependencias de producción. Para fijar con hashes: pip-compile --generate-hashes pyproject.toml
+anthropic>=2.20,<3
+httpx>=0.28,<1
+feedparser>=6.0,<7
+jinja2>=3.1,<4
+pillow>=11,<14
+playwright==1.66.0
+pydantic>=2.9,<3
+pyyaml>=6,<7
+tzdata>=2025.1

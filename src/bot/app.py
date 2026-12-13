@@ -1,0 +1,391 @@
+"""Orquestador de una ejecución: `python -m bot run`."""
+
+from __future__ import annotations
+
+import logging
+import os
+from datetime import timedelta
+from pathlib import Path
+from typing import Any
+
+from . import breakers
+from .ai.client import AIRefusal, ClaudeAI, TemplateWriter
+from .ai.validators import PiezaInvalida
+from .clock import Clock, iso, parse_iso
+from .config import ROOT, TEMPLATES_DIR, Settings, load_settings
+from .context import Context
+from .insights import effective_cap, weekly_report
+from .logging_setup import setup_logging
+from .notify import heartbeat
+from .notify.telegram import Notifier
+from .pillars import historia, legionarios, news, postmatch, previa
+from .pillars.base import Candidate
+from .planner import plan
+from .publish.jobs import JobRunner, NeedBrowser, PublishBlocked, cleanup_jobs, new_job
+from .scheduler import due_tasks, mark_done
+from .sources.apifootball import ApiFootballError
+from .sources.provider import make_provider
+from .state.git_store import GitStateStore
+from .state.models import TERMINAL, Daily, Job, QueueItem
+from .state.store import StateStore
+from .summary import build_summary
+
+log = logging.getLogger(__name__)
+
+
+# ---- construcción ----------------------------------------------------------------------
+def make_usage_cb(ctx: Context) -> Any:
+    prices = ctx.settings.get("ai", "prices", {})
+
+    def cb(model: str, inp: int, out: int, cache_read: int, cache_write: int) -> None:
+        pin, pout = prices.get(model, [3.0, 15.0])
+        cost = (inp * pin + cache_write * pin * 1.25 + cache_read * pin * 0.1 + out * pout) / 1_000_000
+        ctx.state.daily.anthropic_cost_usd = round(ctx.state.daily.anthropic_cost_usd + cost, 5)
+    return cb
+
+
+def build_context(settings: Settings, clock: Clock | None = None, store: StateStore | None = None,
+                  **overrides: Any) -> Context:
+    clock = clock or Clock(settings.timezone)
+    if store is None:
+        state_dir = Path(settings.env.get("STATE_DIR", str(ROOT / "state")))
+        store = GitStateStore(state_dir, retries=settings.get("state", "push_retries", [2, 5, 10]))
+    state = store.load()
+    notifier = overrides.pop("notifier", None) or Notifier(
+        settings.secret("TELEGRAM_BOT_TOKEN"), settings.secret("TELEGRAM_CHAT_ID"),
+        dedupe_hours=float(settings.get("alerts", "dedupe_hours", 6)), dry_run=settings.dry_run,
+    )
+    ctx = Context(settings=settings, clock=clock, store=store, state=state, notifier=notifier,
+                  run_started=clock.now())
+    for k, v in overrides.items():
+        setattr(ctx, k, v)
+    warning = getattr(store, "restore_warning", None)
+    if warning:
+        notifier.send("CRITICAL", warning, state=state, alert_key="state_restored", now=ctx.now)
+    return ctx
+
+
+def wire_clients(ctx: Context) -> None:
+    """Crea los clientes reales que falten (los tests inyectan dobles)."""
+    s = ctx.settings
+    if ctx.api is None:
+        def on_rem(n: int) -> None:
+            ctx.state.daily.apifootball_remaining = n
+        ctx.api = make_provider(s, on_remaining=on_rem)
+    if ctx.writer is None or ctx.classifier is None:
+        ai: Any = None
+        if s.llm_provider == "gemini" and s.secret("GEMINI_API_KEY"):
+            from .ai.gemini import GeminiAI
+            ai = GeminiAI(s.section("ai"), s.secret("GEMINI_API_KEY"), on_usage=make_usage_cb(ctx))
+        elif s.llm_provider == "claude" and s.secret("ANTHROPIC_API_KEY"):
+            ai = ClaudeAI(s.section("ai"), s.secret("ANTHROPIC_API_KEY"), on_usage=make_usage_cb(ctx))
+        if ai is not None:
+            ctx.writer = ctx.writer or ai
+            ctx.classifier = ctx.classifier or ai
+        else:
+            # Sin IA: resultados, previas, agenda e historias salen con textos de plantilla;
+            # las noticias se omiten porque necesitan el filtro de relevancia.
+            log.warning("sin proveedor de IA: se usa el redactor de plantillas y se omiten noticias")
+            ctx.writer = ctx.writer or TemplateWriter()
+    if ctx.rss is None and s.feeds:
+        from .sources.rss import RSSReader
+        ctx.rss = RSSReader(s.feeds, s.section("news"))
+    if ctx.renderer is None:
+        from .render.images import LogoCache
+        from .render.renderer import Renderer
+        state_root = ctx.store.root
+        logos = LogoCache(state_root / "cache" / "logos", TEMPLATES_DIR / "assets" / "img" / "generic_crest.svg")
+        out = Path(s.env.get("RENDER_OUT_DIR", str(ROOT / "out" / "render")))
+        ctx.renderer = Renderer(TEMPLATES_DIR, s.section("render"), out, logos)
+    if ctx.artifacts_dir is None:
+        ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
+    if s.dry_run:
+        if ctx.media is None:
+            from .media.cloudinary_host import LocalMediaHost
+            ctx.media = LocalMediaHost()
+        return
+    from .publish.graph import GraphClient
+    meta = s.section("meta")
+    graph = GraphClient(s.secret("META_SYSTEM_USER_TOKEN"), str(meta.get("graph_version", "v24.0")))
+    if ctx.media is None:
+        if s.media_host == "cloudinary":
+            from .media.cloudinary_host import CloudinaryHost
+            ctx.media = CloudinaryHost(s.secret("CLOUDINARY_URL"), str(s.get("media", "folder", "football-bot")))
+        else:
+            from .media.github_host import GitHubMediaHost
+            ctx.media = GitHubMediaHost(s.env.get("GITHUB_REPOSITORY", ""), s.secret("GITHUB_TOKEN"),
+                                        str(s.get("media", "github_branch", "bot-media")))
+    if ctx.ig is None and "ig" in s.publish_targets:
+        from .publish.instagram import InstagramPublisher
+        ctx.ig = InstagramPublisher(graph, s.secret("IG_USER_ID"),
+                                    first_wait=float(meta.get("status_first_wait_seconds", 3)),
+                                    poll=float(meta.get("status_poll_seconds", 10)),
+                                    max_wait=float(meta.get("status_max_seconds", 120)))
+    if ctx.fb is None and "fb" in s.publish_targets:
+        from .publish.facebook import FacebookPublisher
+        ctx.fb = FacebookPublisher(graph, s.secret("FB_PAGE_ID"))
+
+
+# ---- utilidades -------------------------------------------------------------------------
+def rollover(ctx: Context) -> None:
+    if ctx.state.daily.date_py != ctx.today_py:
+        prev_rem = ctx.state.daily.apifootball_remaining
+        ctx.state.daily = Daily(date_py=ctx.today_py, apifootball_remaining=prev_rem)
+        # fixtures de días anteriores ya resueltos
+        cutoff = ctx.clock.today_local() - timedelta(days=2)
+        for fid in list(ctx.state.fixtures):
+            f = ctx.state.fixtures[fid]
+            if f.date_py and f.date_py < cutoff.isoformat():
+                del ctx.state.fixtures[fid]
+
+
+def blocked_keys(ctx: Context) -> set[str]:
+    keys = set(ctx.store.published_keys()) | set(ctx.state.jobs)
+    if ctx.settings.dry_run:
+        keys |= ctx.store.dry_run_keys()
+    return keys
+
+
+def publishing_allowed(ctx: Context) -> bool:
+    until = parse_iso(ctx.state.publish_blocked_until)
+    if until is not None and ctx.now < until:
+        log.info("publicaciones en pausa hasta %s", ctx.state.publish_blocked_until)
+        return False
+    return not ctx.publish_blocked
+
+
+def write_output(name: str, value: str) -> None:
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(f"{name}={value}\n")
+
+
+def resume_jobs(ctx: Context, runner: JobRunner) -> None:
+    for job in list(ctx.state.jobs.values()):
+        if job.state in TERMINAL:
+            continue
+        if not publishing_allowed(ctx) and job.state not in ("WRITTEN",):
+            continue
+        log.info("reanudando job %s en %s", job.dedupe_key, job.state)
+        cand = Candidate(dedupe_key=job.dedupe_key, pillar=job.pillar, priority_score=job.priority_score,
+                         expires_at=parse_iso(job.expires_at) or ctx.now, title=job.title, high=job.high,
+                         topic_key=job.topic_key, template=job.template, data=job.data,
+                         n_slides=len(job.piece.get("slides", [])) or 1)
+        try:
+            runner.advance(job, cand)
+        except NeedBrowser:
+            ctx.needs_browser = True
+            return
+        except PublishBlocked as exc:
+            log.warning("publicación bloqueada: %s", exc)
+            return
+
+
+def gather(ctx: Context, due: list[str]) -> None:
+    s = ctx.settings
+    if ctx.api is not None:
+        for task in ("daily_fixtures", "fixtures_refresh"):
+            if task in due:
+                t = ctx.state.task(task)
+                t.attempts += 1
+                t.last_attempt_at = iso(ctx.now)
+                try:
+                    previa.load_daily_fixtures(ctx, refresh=task == "fixtures_refresh")
+                    mark_done(ctx.state, task, ctx.today_py)
+                except ApiFootballError as exc:
+                    log.warning("%s falló (se reintenta en el próximo run): %s", task, exc)
+                    if t.attempts >= 3:
+                        ctx.notifier.send("WARN", f"{task} falló {t.attempts} veces: {exc}",
+                                          state=ctx.state, alert_key=f"task:{task}", now=ctx.now)
+        if not breakers.is_open(ctx, "PREVIA"):
+            previa.previa_candidates(ctx)
+        if not breakers.is_open(ctx, "POST_PARTIDO"):
+            try:
+                postmatch.poll(ctx)
+            except ApiFootballError as exc:
+                log.warning("post-partido falló: %s", exc)
+    if not breakers.is_open(ctx, "NOTICIA"):
+        try:
+            news.news_candidates(ctx)
+        except Exception as exc:  # noqa: BLE001 - un pilar no debe tumbar el run
+            log.exception("pilar NOTICIA falló")
+            breakers.failure(ctx, "NOTICIA", str(exc))
+    if "legionarios" in due:
+        if not breakers.is_open(ctx, "LEGIONARIOS"):
+            try:
+                legionarios.legionarios_candidate(ctx)
+            except ApiFootballError as exc:
+                log.warning("legionarios falló: %s", exc)
+        mark_done(ctx.state, "legionarios", ctx.today_py)
+    for slot in s.get("schedule", "historia_slots", ["11:00", "17:00"]):
+        name = f"historia_{slot.split(':')[0]}"
+        if name in due:
+            if not breakers.is_open(ctx, "HISTORIA_DATO"):
+                historia.historia_candidate(ctx, name, slot)
+            mark_done(ctx.state, name, ctx.today_py)   # el slot no se acumula
+
+
+def force_task(ctx: Context, spec: str) -> list[QueueItem]:
+    """FORCE_TASK=previa:<id> | post:<id> | historia | agenda — ignora cooldown y topes (pruebas)."""
+    kind, _, arg = spec.partition(":")
+    kind = kind.lower()
+    before = {q.dedupe_key for q in ctx.state.queue}
+    if kind in ("previa", "post") and arg and ctx.api is not None:
+        from zoneinfo import ZoneInfo
+
+        from .sources.apifootball import normalize_fixture
+        raw = ctx.api.fixture(int(arg))
+        if raw is None:
+            raise SystemExit(f"fixture {arg} no encontrado")
+        data = normalize_fixture(raw, ZoneInfo(ctx.settings.timezone))
+        from .state.models import FixtureState
+        ctx.state.fixtures[arg] = FixtureState(
+            league_id=int(data["league"]["id"]), league_name=str(data["league"]["name"]), priority="high",
+            kickoff_utc=str(data["kickoff_utc"]), status=str(data["status"]), home=str(data["home"]["name"]),
+            away=str(data["away"]["name"]), date_py=str(data["date_py"]), data=data,
+        )
+        if kind == "previa":
+            from .pillars.common import enqueue
+            enqueue(ctx, Candidate(dedupe_key=f"PREVIA:{arg}:forced", pillar="PREVIA", priority_score=999,
+                                   expires_at=ctx.now + timedelta(hours=1), title=f"{data['home']['name']} vs "
+                                   f"{data['away']['name']}", high=True, template="previa", data=data))
+        else:
+            postmatch._enqueue_results(ctx, [(arg, raw)])
+            for q in ctx.state.queue:
+                if q.dedupe_key == f"POST:{arg}":
+                    q.dedupe_key += ":forced"
+                    q.candidate["dedupe_key"] = q.dedupe_key
+    elif kind == "historia":
+        topic = historia.pick_topic(ctx)
+        if topic:
+            historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"))
+    elif kind == "agenda":
+        previa._maybe_agenda(ctx)
+    return [q for q in ctx.state.queue if q.dedupe_key not in before]
+
+
+def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
+    """Redacta y publica un ítem de la cola. True si avanzó."""
+    cand = Candidate.model_validate(item.candidate)
+    if cand.pillar == "PREVIA" and cand.meta.get("fixture_id") and not item.dedupe_key.endswith(":forced") \
+            and not previa.confirm_previa(ctx, int(cand.meta["fixture_id"])):
+        return False
+    if ctx.writer is None:
+        log.warning("sin redactor disponible")
+        return False
+    if cand.pillar in ("NOTICIA", "HISTORIA_DATO") and not ctx.ai_budget_ok():
+        ctx.notifier.send("WARN", "Presupuesto diario de Anthropic agotado: se pausan NOTICIA e HISTORIA.",
+                          state=ctx.state, alert_key="ai_budget", now=ctx.now)
+        return False
+    try:
+        piece = ctx.writer.write(cand)
+    except (AIRefusal, PiezaInvalida) as exc:
+        ctx.discard(cand.dedupe_key, f"redacción: {exc}")
+        breakers.failure(ctx, cand.pillar, str(exc))
+        return False
+    job: Job = new_job(ctx, cand, piece.model_dump())
+    ctx.state.jobs[job.dedupe_key] = job
+    runner.advance(job, cand)
+    return True
+
+
+# ---- run ------------------------------------------------------------------------------------
+def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Context | None = None) -> int:
+    settings = settings or load_settings()
+    setup_logging(settings.secret_values())
+    if ctx is None:
+        ctx = build_context(settings)
+    missing = settings.missing_secrets()
+    if missing:
+        ctx.notifier.send("CRITICAL", f"Faltan secretos: {', '.join(missing)}", state=ctx.state,
+                          alert_key="missing_secrets", now=ctx.now)
+        log.error("faltan secretos: %s", missing)
+        ctx.store.save(ctx.state)
+        return 2
+    wire_clients(ctx)
+    rollover(ctx)
+    runner = JobRunner(ctx)
+    exit_code = 0
+    try:
+        cleanup_jobs(ctx, float(settings.get("state", "terminal_jobs_keep_hours", 48)))
+        if not settings.paused:
+            resume_jobs(ctx, runner)
+        if resume_only:
+            return 0
+        due = due_tasks(ctx.state, ctx.clock, ctx.now, settings.section("schedule"))
+        gather(ctx, due)
+        forced = force_task(ctx, settings.force_task) if settings.force_task else []
+
+        blocked = blocked_keys(ctx)
+        blocked_pillars = {p for p in ("NOTICIA", "PREVIA", "POST_PARTIDO", "HISTORIA_DATO", "AGENDA", "JORNADA",
+                                       "LEGIONARIOS")
+                           if breakers.is_open(ctx, p)}
+        if not ctx.ai_budget_ok():
+            blocked_pillars |= {"NOTICIA", "HISTORIA_DATO"}
+        planner_cfg = dict(settings.section("planner"))
+        planner_cfg["daily_cap"] = effective_cap(ctx, planner_cfg)
+        result = plan(ctx.state.queue, ctx.state, ctx.now, ctx.clock, planner_cfg, blocked, blocked_pillars)
+        selected = forced or result.selected
+        for item in result.expired:
+            ctx.discard(item.dedupe_key, "caducado en cola")
+            _mark_expired(ctx, item)
+        keep = [q for q in result.keep if q not in selected]
+        if forced:
+            keep = [q for q in ctx.state.queue if q not in forced and q not in result.expired
+                    and q not in result.duplicates]
+        ctx.state.queue = keep
+        log.info("plan: %s seleccionados, %s en cola, %s caducados", len(selected), len(keep), len(result.expired))
+
+        if settings.paused:
+            if selected:
+                ctx.notifier.send("WARN", f"Bot en PAUSA: se omiten {len(selected)} publicaciones "
+                                  f"({', '.join(s.dedupe_key for s in selected)}).", state=ctx.state,
+                                  alert_key="paused", now=ctx.now)
+            ctx.state.queue = keep + selected
+        else:
+            for i, item in enumerate(selected):
+                if not publishing_allowed(ctx) or ctx.needs_browser:
+                    ctx.state.queue.extend(selected[i:])
+                    break
+                try:
+                    produce(ctx, runner, item)
+                except NeedBrowser:
+                    ctx.needs_browser = True
+                    ctx.state.queue.extend(selected[i + 1 :])
+                except PublishBlocked as exc:
+                    log.warning("publicación bloqueada: %s", exc)
+                    ctx.state.queue.extend(selected[i + 1 :])
+                    break
+
+        if "weekly_report" in due:
+            ctx.notifier.send("INFO", weekly_report(ctx))
+            mark_done(ctx.state, "weekly_report", ctx.today_py)
+        if "daily_summary" in due:
+            ctx.notifier.send("INFO", build_summary(ctx))
+            mark_done(ctx.state, "daily_summary", ctx.today_py)
+    except Exception:
+        log.exception("error no controlado en el run")
+        ctx.notifier.send("CRITICAL", "Error no controlado en el run (ver logs de Actions).",
+                          state=ctx.state, alert_key="unhandled", now=ctx.now)
+        exit_code = 1
+    finally:
+        ctx.state.updated_at = iso(ctx.now)
+        try:
+            ctx.store.checkpoint(ctx.state, "fin de run")
+        except Exception:  # noqa: BLE001
+            log.exception("no se pudo guardar el estado al final")
+            exit_code = exit_code or 1
+        if ctx.renderer is not None:
+            ctx.renderer.close()
+        write_output("needs_browser", "true" if ctx.needs_browser else "false")
+        heartbeat.ping(settings.secret("HEARTBEAT_URL"), fail=exit_code != 0)
+    return exit_code
+
+
+def _mark_expired(ctx: Context, item: QueueItem) -> None:
+    if item.dedupe_key.startswith(("PREVIA:", "POST:")):
+        fid = item.dedupe_key.split(":")[1]
+        f = ctx.state.fixtures.get(fid)
+        if f is not None:
+            setattr(f, "previa" if item.pillar == "PREVIA" else "post", "EXPIRED")

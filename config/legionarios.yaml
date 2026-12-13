@@ -1,0 +1,7 @@
+# Legionarios paraguayos: jugadores en el exterior para el carrusel "Legionarios del finde" (lunes).
+# El bot busca el último partido del CLUB de cada jugador (gratis con TheSportsDB) y si el jugador
+# figura en los goles/tarjetas de ese partido. Minutos y calificación requieren API-Football (pago).
+# [SUPUESTO] Completá y verificá el club ACTUAL de cada jugador antes de activar (enabled: true).
+# tsdb_team_id: ID del club en TheSportsDB (buscalo en thesportsdb.com) · apifootball_team_id: si usás API-Football.
+legionarios:
+  # - {name: "Nombre Apellido", short: "Apellido", team: "Club", tsdb_team_id: 133604, apifootball_team_id: 42, enabled: false}

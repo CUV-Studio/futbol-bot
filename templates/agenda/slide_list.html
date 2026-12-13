@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block style %}
+.rows { display: flex; flex-direction: column; gap: 26px; }
+.row { display: grid; grid-template-columns: 84px 1fr 200px 1fr 84px; align-items: center; gap: 16px; }
+.row .n { font-family: "Oswald"; font-weight: 700; font-size: 36px; text-transform: uppercase; line-height: 1.05; max-height: 80px; overflow: hidden; }
+.row .n.r { text-align: right; }
+.mid { text-align: center; font-family: "Oswald"; font-weight: 700; font-size: 54px; color: var(--highlight); }
+.mid small { display: block; font-size: 20px; color: var(--text); opacity: .75; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px; }
+{% endblock %}
+{% block content %}
+  <div class="rows">
+  {% for f in page_items %}
+    <div class="row card">
+      <img class="crest sm" src="{{ f.home.logo }}"><div class="n r">{{ f.home.name }}</div>
+      <div class="mid">{% if f.goals and f.goals.home is not none %}{{ f.goals.home }}-{{ f.goals.away }}{% else %}{{ f.hora_py }}{% endif %}<small>{{ f.league.name }}</small></div>
+      <div class="n">{{ f.away.name }}</div><img class="crest sm" src="{{ f.away.logo }}">
+    </div>
+  {% endfor %}
+  </div>
+{% endblock %}

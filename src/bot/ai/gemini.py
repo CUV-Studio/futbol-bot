@@ -1,0 +1,117 @@
+"""Proveedor de IA gratuito: Gemini API (plan gratuito de Google AI Studio) vía REST.
+
+[VERIFICADO — ai.google.dev, Structured outputs: POST .../v1beta/models/{model}:generateContent,
+header x-goog-api-key, generationConfig.responseFormat.text {mimeType, schema}]
+Nota: en el plan gratuito Google puede usar los datos para mejorar sus productos (no mandamos nada privado).
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+from pathlib import Path
+from typing import Any
+
+import httpx
+from pydantic import BaseModel, ValidationError
+
+from ..pillars.base import Candidate
+from .client import EXPECTED_SLIDES, PILLAR_BRIEF, AIRefusal, CostCallback
+from .schemas import Clasificacion, Pieza
+from .validators import PiezaInvalida, validate_piece
+
+log = logging.getLogger(__name__)
+PROMPTS = Path(__file__).parent / "prompts"
+BASE = "https://generativelanguage.googleapis.com/v1beta/models"
+
+
+def inline_schema(model: type[BaseModel]) -> dict[str, Any]:
+    """JSON Schema de Pydantic sin $defs/$ref (más compatible)."""
+    schema = model.model_json_schema()
+    defs = schema.pop("$defs", {})
+
+    def resolve(node: Any) -> Any:
+        if isinstance(node, dict):
+            if "$ref" in node:
+                return resolve(defs[node["$ref"].split("/")[-1]])
+            return {k: resolve(v) for k, v in node.items() if k != "title"}
+        if isinstance(node, list):
+            return [resolve(v) for v in node]
+        return node
+
+    return dict(resolve(schema))
+
+
+class GeminiAI:
+    def __init__(self, cfg: dict[str, Any], api_key: str, on_usage: CostCallback | None = None,
+                 client: httpx.Client | None = None) -> None:
+        self.cfg = cfg
+        self.key = api_key
+        self.model = str(cfg.get("model_gemini", "gemini-3.8-flash"))
+        self.client = client or httpx.Client(timeout=60)
+        self.on_usage = on_usage
+        self.system_writer = (PROMPTS / "system.md").read_text(encoding="utf-8")
+        self.system_classifier = (PROMPTS / "classifier.md").read_text(encoding="utf-8")
+
+    def _call(self, system: str, user: str, model_cls: type[BaseModel]) -> BaseModel:
+        body = {
+            "systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": user}]}],
+            "generationConfig": {"responseFormat": {"text": {"mimeType": "APPLICATION_JSON",
+                                                             "schema": inline_schema(model_cls)}}},
+        }
+        last = ""
+        for _ in range(3):
+            r = self.client.post(f"{BASE}/{self.model}:generateContent", json=body,
+                                 headers={"x-goog-api-key": self.key})
+            if r.status_code in (429, 500, 503):
+                last = f"Gemini HTTP {r.status_code}"
+                continue
+            if r.status_code != 200:
+                raise PiezaInvalida(f"Gemini HTTP {r.status_code}: {r.text[:200]}")
+            data = r.json()
+            usage = data.get("usageMetadata", {})
+            if self.on_usage:
+                self.on_usage(self.model, int(usage.get("promptTokenCount", 0)),
+                              int(usage.get("candidatesTokenCount", 0)), 0, 0)
+            cands = data.get("candidates") or []
+            if not cands:
+                raise AIRefusal(f"Gemini bloqueó la respuesta: {data.get('promptFeedback')}")
+            finish = cands[0].get("finishReason", "")
+            if finish in ("SAFETY", "PROHIBITED_CONTENT", "BLOCKLIST", "RECITATION"):
+                raise AIRefusal(f"Gemini: {finish}")
+            text = "".join(p.get("text", "") for p in (cands[0].get("content") or {}).get("parts", []))
+            try:
+                return model_cls.model_validate(json.loads(text))
+            except (json.JSONDecodeError, ValidationError) as exc:
+                last = f"salida inválida ({finish}): {exc}"[:300]
+                continue
+        raise PiezaInvalida(last or "Gemini no respondió")
+
+    def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion:
+        recent = "\n".join(f"{i}. {t}" for i, t in enumerate(recent_titles[-60:], 1)) or "(ninguno)"
+        user = (f"<titulares_recientes>\n{recent}\n</titulares_recientes>\n\n"
+                f"<nuevo>\nTítulo: {title}\nResumen: {summary[:800]}\n</nuevo>")
+        out = self._call(self.system_classifier, user, Clasificacion)
+        assert isinstance(out, Clasificacion)
+        return out
+
+    def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
+        expected = EXPECTED_SLIDES[candidate.pillar]
+        for attempt in range(2):
+            brief = PILLAR_BRIEF[candidate.pillar].format(n=candidate.n_slides)
+            user = (f"Pilar: {candidate.pillar}\nInstrucciones: {brief}\nCantidad de slides: {candidate.n_slides}\n\n"
+                    f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>")
+            if feedback:
+                user += f"\n\nTu intento anterior no pasó la validación. Corregí esto: {feedback}"
+            piece = self._call(self.system_writer, user, Pieza)
+            assert isinstance(piece, Pieza)
+            piece.pilar = candidate.pillar
+            piece.hashtags = [h.lstrip("#").replace(" ", "") for h in piece.hashtags]
+            try:
+                validate_piece(piece, expected_slides=expected, data=candidate.data, cfg=self.cfg)
+                return piece
+            except PiezaInvalida as exc:
+                log.warning("pieza inválida (intento %s): %s", attempt + 1, exc)
+                feedback = str(exc)
+        raise PiezaInvalida(f"{candidate.dedupe_key}: {feedback}")

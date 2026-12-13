@@ -1,0 +1,19 @@
+# id: ID de API-Football v3 (identificador interno del bot). tsdb_id: ID en TheSportsDB (proveedor gratis).
+# [SUPUESTO] Verificá los IDs con `python -m bot probe` antes de activar.
+# TheSportsDB tiene una sola liga paraguaya (4687) para Apertura y Clausura: va solo en una entrada.
+# priority: high => previa individual, POST_PARTIDO prioritario (salta cooldown). normal => solo si hay cupo.
+leagues:
+  - {id: 250, name: "Primera División Paraguay - Apertura", priority: high, tsdb_id: 4687}
+  - {id: 252, name: "Primera División Paraguay - Clausura", priority: high}
+  - {id: 13,  name: "Copa Libertadores", priority: high, tsdb_id: 4501}
+  - {id: 11,  name: "Copa Sudamericana", priority: high, tsdb_id: 4724}
+  - {id: 34,  name: "Eliminatorias Sudamericanas", priority: high}
+  - {id: 9,   name: "Copa América", priority: high, tsdb_id: 4499}
+  - {id: 1,   name: "Copa del Mundo", priority: high, tsdb_id: 4429}
+  - {id: 2,   name: "UEFA Champions League", priority: normal, tsdb_id: 4480}
+  - {id: 39,  name: "Premier League", priority: normal, tsdb_id: 4328}
+  - {id: 140, name: "LaLiga", priority: normal, tsdb_id: 4335}
+  - {id: 128, name: "Liga Profesional Argentina", priority: normal, tsdb_id: 4406}
+  - {id: 71,  name: "Brasileirão Serie A", priority: normal, tsdb_id: 4351}
+# Equipos que convierten en high cualquier partido en el que jueguen (por nombre, sin importar el proveedor)
+high_priority_teams: ["Olimpia", "Cerro Porteño", "Libertad", "Paraguay"]

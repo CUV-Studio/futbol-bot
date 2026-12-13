@@ -1,0 +1,246 @@
+"""Clientes de IA: clasificador (Haiku) y redactor (Sonnet) con salida estructurada."""
+
+from __future__ import annotations
+
+import json
+import logging
+from collections.abc import Callable
+from pathlib import Path
+from typing import Any, Protocol
+
+import anthropic
+
+from ..pillars.base import Candidate
+from .schemas import Clasificacion, Pieza, Slide
+from .validators import PiezaInvalida, validate_piece
+
+log = logging.getLogger(__name__)
+PROMPTS = Path(__file__).parent / "prompts"
+
+EXPECTED_SLIDES: dict[str, tuple[int, ...]] = {
+    "NOTICIA": (1, 3),
+    "PREVIA": (1,),
+    "POST_PARTIDO": (4,),
+    "HISTORIA_DATO": (4, 5, 6),
+    "AGENDA": (1,),
+    "JORNADA": (1,),
+    "LEGIONARIOS": (1,),
+}
+
+PILLAR_BRIEF = {
+    "NOTICIA": "Noticia de último momento. {n} slide(s). Si son 3: 1) titular, 2) desarrollo, 3) contexto o qué sigue.",
+    "PREVIA": "Previa del partido (Matchday). 1 slide: título con el cruce y cuerpo con competición, estadio y hora.",
+    "POST_PARTIDO": (
+        "Resultado final. 4 slides: 1) portada con el marcador, 2) goles y hechos clave, "
+        "3) estadísticas (si faltan, decí 'Datos del partido' sin inventar), 4) tabla o próximo rival."
+    ),
+    "HISTORIA_DATO": "Historia o curiosidad. {n} slides que cuentan la historia en orden, usando SOLO los hechos dados.",
+    "AGENDA": "Agenda del día: 1 slide de portada (título y bajada). La lista de partidos la agrega la plantilla.",
+    "JORNADA": "Resultados de la jornada: 1 slide de portada. La lista de resultados la agrega la plantilla.",
+    "LEGIONARIOS": (
+        "Legionarios paraguayos del fin de semana: 1 slide de portada (título y bajada). La lista de jugadores "
+        "la agrega la plantilla. En el caption destacá a los que hicieron goles, sin inventar minutos ni notas."
+    ),
+}
+
+
+class AIRefusal(RuntimeError):
+    pass
+
+
+class AIBudgetExceeded(RuntimeError):
+    pass
+
+
+class Writer(Protocol):
+    def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza: ...
+
+
+class Classifier(Protocol):
+    def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion: ...
+
+
+CostCallback = Callable[[str, int, int, int, int], None]
+
+
+class ClaudeAI:
+    """Implementa Writer y Classifier con el SDK oficial de Anthropic."""
+
+    def __init__(self, cfg: dict[str, Any], api_key: str, on_usage: CostCallback | None = None,
+                 client: anthropic.Anthropic | None = None) -> None:
+        self.cfg = cfg
+        self.client = client or anthropic.Anthropic(api_key=api_key, max_retries=3, timeout=60)
+        self.on_usage = on_usage
+        self.system_writer = (PROMPTS / "system.md").read_text(encoding="utf-8")
+        self.system_classifier = (PROMPTS / "classifier.md").read_text(encoding="utf-8")
+
+    # ---- utilidades -------------------------------------------------------------
+    def _usage(self, model: str, response: Any) -> None:
+        u = getattr(response, "usage", None)
+        if u is None or self.on_usage is None:
+            return
+        self.on_usage(
+            model,
+            int(getattr(u, "input_tokens", 0) or 0),
+            int(getattr(u, "output_tokens", 0) or 0),
+            int(getattr(u, "cache_read_input_tokens", 0) or 0),
+            int(getattr(u, "cache_creation_input_tokens", 0) or 0),
+        )
+
+    @staticmethod
+    def _system(text: str) -> list[dict[str, Any]]:
+        return [{"type": "text", "text": text, "cache_control": {"type": "ephemeral"}}]
+
+    # ---- clasificador (Haiku) -----------------------------------------------------
+    def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion:
+        model = str(self.cfg.get("model_filter", "claude-haiku-5-5"))
+        recent = "\n".join(f"{i}. {t}" for i, t in enumerate(recent_titles[-60:], 1)) or "(ninguno)"
+        user = (
+            f"<titulares_recientes>\n{recent}\n</titulares_recientes>\n\n"
+            f"<nuevo>\nTítulo: {title}\nResumen: {summary[:800]}\n</nuevo>"
+        )
+        max_tokens = int(self.cfg.get("max_tokens_filter", 1024))
+        for attempt in range(2):
+            resp = self.client.messages.parse(
+                model=model,
+                max_tokens=max_tokens,
+                system=self._system(self.system_classifier),  # type: ignore[arg-type]
+                messages=[{"role": "user", "content": user}],
+                output_config={"effort": self.cfg.get("effort_filter", "low")},
+                output_format=Clasificacion,
+            )
+            self._usage(model, resp)
+            if resp.stop_reason == "refusal":
+                raise AIRefusal("el clasificador rechazó el ítem")
+            if resp.stop_reason == "max_tokens" and attempt == 0:
+                max_tokens *= 2
+                continue
+            if resp.parsed_output is None:
+                raise PiezaInvalida("el clasificador no devolvió salida válida")
+            return resp.parsed_output
+        raise PiezaInvalida("el clasificador se quedó sin tokens")
+
+    # ---- redactor (Sonnet) ------------------------------------------------------------
+    def _write_once(self, candidate: Candidate, feedback: str | None, max_tokens: int) -> tuple[Any, str]:
+        model = str(self.cfg.get("model_writer", "claude-sonnet-5-5"))
+        brief = PILLAR_BRIEF[candidate.pillar].format(n=candidate.n_slides)
+        user = (
+            f"Pilar: {candidate.pillar}\nInstrucciones: {brief}\nCantidad de slides: {candidate.n_slides}\n\n"
+            f"<datos>\n{json.dumps(candidate.data, ensure_ascii=False, default=str, indent=1)}\n</datos>"
+        )
+        if feedback:
+            user += f"\n\nTu intento anterior no pasó la validación. Corregí esto: {feedback}"
+        kwargs: dict[str, Any] = dict(
+            model=model,
+            max_tokens=max_tokens,
+            system=self._system(self.system_writer),
+            messages=[{"role": "user", "content": user}],
+            output_config={"effort": str(self.cfg.get("effort_writer", "medium"))},
+            output_format=Pieza,
+        )
+        resp: Any
+        if model.startswith("claude-sonnet-5-5"):
+            # Fallback del lado del servidor ante rechazos (Haiku 5.5 no lo tiene).
+            resp = self.client.beta.messages.parse(
+                betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kwargs
+            )
+        else:
+            resp = self.client.messages.parse(**kwargs)
+        self._usage(model, resp)
+        return resp, model
+
+    def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
+        expected = EXPECTED_SLIDES[candidate.pillar]
+        max_tokens = int(self.cfg.get("max_tokens_writer", 8000))
+        for attempt in range(2):     # 1 intento + 1 reintento con el error concreto
+            resp, _ = self._write_once(candidate, feedback, max_tokens)
+            if resp.stop_reason == "refusal":
+                raise AIRefusal(f"el redactor rechazó {candidate.dedupe_key}")
+            if resp.stop_reason == "max_tokens":
+                max_tokens *= 2
+                feedback = "la respuesta anterior se cortó: sé más breve"
+                continue
+            piece: Pieza | None = resp.parsed_output
+            if piece is None:
+                feedback = "la salida no respetó el esquema"
+                continue
+            piece.pilar = candidate.pillar
+            piece.hashtags = [h.lstrip("#").replace(" ", "") for h in piece.hashtags]
+            try:
+                validate_piece(piece, expected_slides=expected, data=candidate.data, cfg=self.cfg)
+                return piece
+            except PiezaInvalida as exc:
+                log.warning("pieza inválida (intento %s): %s", attempt + 1, exc)
+                feedback = str(exc)
+        raise PiezaInvalida(f"{candidate.dedupe_key}: {feedback}")
+
+
+def _tag(name: str) -> str:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", name)
+    return "".join(c for c in t if c.isalnum() and not unicodedata.combining(c)).lower()
+
+
+class TemplateWriter:
+    """Redactor sin IA (gratis): textos armados con los datos estructurados. También sirve para tests."""
+
+    def write(self, candidate: Candidate, feedback: str | None = None) -> Pieza:
+        d = candidate.data
+        p = candidate.pillar
+        title = candidate.title[:60]
+        tags = ["futbol", "futbolparaguayo", "paraguay", "deportes", "futbolpy"]
+        if p in ("PREVIA", "POST_PARTIDO"):
+            home, away = d.get("home", {}).get("name", ""), d.get("away", {}).get("name", "")
+            league = d.get("league", {}).get("name", "")
+            tags = [_tag(home), _tag(away), _tag(league)[:30], "futbol", "paraguay"]
+        if p == "PREVIA":
+            slides = [Slide(titulo=f"{home} vs {away}"[:60], cuerpo="¡Se viene el partido! ¿Quién gana?")]
+            caption = (f"⚽ {home} vs {away}\n{league}\n🕒 {d.get('hora_py', '')} hs (hora PY)"
+                       + (f" · 📍 {d['venue']}" if d.get("venue") else "") + "\n\n¿Cuál es tu pronóstico? 👇")
+        elif p == "POST_PARTIDO":
+            g = d.get("goals", {})
+            score = f"{home} {g.get('home')}-{g.get('away')} {away}"
+            slides = [Slide(titulo=score[:60], cuerpo="Final del partido"),
+                      Slide(titulo="Goles y hechos clave", cuerpo=""),
+                      Slide(titulo="Estadísticas", cuerpo=""),
+                      Slide(titulo="Así está la tabla" if d.get("standings") else "Lo que viene",
+                            cuerpo="Seguinos para la previa del próximo partido")]
+            scorers = ", ".join(f"{e['player']} {e['minute']}'" for e in d.get("events", []) if e.get("type") != "red")
+            caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + \
+                "\n\n¿Qué te pareció el partido? 👇"
+        elif p == "HISTORIA_DATO":
+            facts = list(d.get("facts", []))
+            slides = [Slide(titulo=title, cuerpo="Una historia para recordar")]
+            slides += [Slide(titulo=title if i == 1 else "Y además…", cuerpo=" ".join(f.split()[:25]))
+                       for i, f in enumerate(facts, 1)]
+            while len(slides) < 4:
+                slides.append(Slide(titulo=title, cuerpo="Seguinos para más historias del fútbol"))
+            slides = slides[:6]
+            caption = f"📜 {title}\n\n" + "\n".join(f"• {f}" for f in facts[:4]) + \
+                "\n\n¿Lo recordabas? Contanos 👇"
+            if d.get("fuente"):
+                caption += f"\nFuente: {d['fuente']}"
+        elif p == "LEGIONARIOS":
+            pl = d.get("players", [])
+            slides = [Slide(titulo=title, cuerpo=str(d.get("bajada", "")))]
+            lines = [f"• {r['player']} ({r['team']}): {r['score']} vs {r['rival']}"
+                     + (f" ⚽x{r['goals']}" if r.get("goals") else "") for r in pl[:12]]
+            caption = f"🇵🇾 {title}\n\n" + "\n".join(lines) + "\n\n¿Quién fue el mejor? 👇"
+            tags = ["legionarios", "paraguayos", "albirroja", "futbolparaguayo", "paraguay"]
+        elif p in ("AGENDA", "JORNADA"):
+            n = len(d.get("fixtures", []))
+            slides = [Slide(titulo=title, cuerpo=str(d.get("bajada", f"{n} partidos")))]
+            lines = []
+            for f in d.get("fixtures", [])[:12]:
+                g = f.get("goals") or {}
+                mid = f"{g.get('home')}-{g.get('away')}" if g.get("home") is not None else f"{f.get('hora_py', '')} hs"
+                lines.append(f"• {f['home']['name']} {mid} {f['away']['name']}")
+            caption = f"📅 {title}\n\n" + "\n".join(lines) + "\n\n¿Cuál no te perdés? 👇"
+        else:   # NOTICIA (en la práctica requiere clasificador, que es IA)
+            slides = [Slide(titulo=title, cuerpo=" ".join(str(d.get("summary", "")).split()[:25]))]
+            while len(slides) < candidate.n_slides:
+                slides.append(Slide(titulo=title, cuerpo="Más detalles en el caption"))
+            caption = f"{title}\n\n¿Qué opinás? 👇"
+        return Pieza(pilar=p, slides=slides, caption=caption[:2000],
+                     hashtags=[t for t in dict.fromkeys(tags) if t][:10] or ["futbol"] * 5,
+                     datos_usados=["plantilla sin IA"])

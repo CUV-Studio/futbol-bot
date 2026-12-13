@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block style %}
+.comp { font-family: "Oswald"; font-size: 40px; text-transform: uppercase; letter-spacing: 1px; text-align: center; opacity: .9; }
+.board { display: grid; grid-template-columns: 1fr 380px 1fr; align-items: start; margin: 60px 0 40px; }
+.side { display: flex; flex-direction: column; align-items: center; }
+.score { font-family: "Oswald"; font-weight: 700; font-size: 200px; text-align: center; line-height: 1; margin-top: 10px; }
+.score small { display: block; font-size: 40px; color: var(--highlight); letter-spacing: 2px; margin-top: 16px; }
+.team-name { max-height: 120px; width: 100%; }
+.headline { font-size: 84px; text-align: center; max-height: 280px; margin-top: 30px; }
+{% endblock %}
+{% block content %}
+  <div class="comp">{{ data.league.name }}{% if data.league.round %} · {{ data.league.round }}{% endif %}</div>
+  <div class="board">
+    <div class="side"><img class="crest" src="{{ data.home.logo }}"><div class="team-name fit">{{ data.home.name }}</div></div>
+    <div class="score">{{ data.goals.home }}-{{ data.goals.away }}
+      <small>{% if data.status == "PEN" and data.penalties %}PENALES {{ data.penalties.home }}-{{ data.penalties.away }}{% elif data.status == "AET" %}TRAS ALARGUE{% else %}FINAL{% endif %}</small>
+    </div>
+    <div class="side"><img class="crest" src="{{ data.away.logo }}"><div class="team-name fit">{{ data.away.name }}</div></div>
+  </div>
+  <div class="headline fit" data-field="titulo">{{ slide.titulo }}</div>
+{% endblock %}

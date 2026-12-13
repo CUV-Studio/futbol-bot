@@ -1,0 +1,150 @@
+# Todos los límites y umbrales del bot. Los valores por defecto salen del SPEC v2.0.
+timezone: America/Asuncion
+
+planner:
+  cooldown_minutes: 45
+  cooldown_minutes_post_high: 10
+  daily_cap: 8                    # tope "maduro" (días de partido). Ver cap_ramp
+  # Calentamiento de cuenta nueva (estrategia 100k): días 0-13 => 3/día, desde el día 14 => 5/día,
+  # y `daily_cap` (8) solo en días con partidos importantes una vez pasado el calentamiento.
+  cap_ramp:
+    - {from_day: 0, cap: 3}
+    - {from_day: 14, cap: 5}
+  match_day_cap_after_day: 14
+  reserve_post_high: 2            # cupos reservados para POST_PARTIDO high...
+  reserve_until_hour_py: 18       # ...hasta esta hora PY
+  max_per_run: 1
+  max_per_run_post_high: 2
+  quiet_hours_py: [2, 7]          # [inicio, fin) solo POST_PARTIDO high. null para desactivar
+  priority:
+    POST_PARTIDO_high: 100
+    NOTICIA_min: 75
+    PREVIA: 70
+    AGENDA: 72
+    POST_PARTIDO_normal: 60
+    JORNADA: 65
+    HISTORIA_DATO: 40
+    LEGIONARIOS: 90
+
+schedule:
+  daily_fixtures_at: "07:30"
+  daily_fixtures_until: "12:00"
+  fixtures_refresh_at: "15:00"
+  fixtures_refresh_until: "20:00"
+  historia_slots: ["11:00", "17:00"]
+  historia_window_minutes: 90
+  legionarios_weekday: 0          # 0 = lunes
+  legionarios_at: "09:00"
+  legionarios_until: "13:00"
+  weekly_report_weekday: 0
+  weekly_report_at: "09:30"
+  daily_summary_at: "23:30"
+
+previa:
+  due_minutes_before: 120
+  expires_minutes_before: 15
+  agenda_threshold: 3             # > N partidos high en el día => cartelera
+
+postmatch:
+  poll_from_minutes: 100
+  poll_until_minutes: 180
+  stabilize_minutes: 5
+  expire_hours_after_ft: 6
+  ids_per_call: 20                # [SUPUESTO] máximo de ids por llamada en API-Football
+  jornada_threshold: 2            # > N partidos de la misma liga terminando juntos => carrusel
+  jornada_window_minutes: 30
+
+news:
+  max_age_hours: 3
+  min_score: 75
+  cross_source_hours: 6
+  semantic_dedupe_hours: 48
+  feed_timeout_seconds: 10
+  feed_degraded_after: 5
+  degraded_retry_minutes: 60
+  max_items_to_classify: 12       # por run, para acotar gasto
+
+historia:
+  topic_block_days: 60
+  entity_block_days: 14
+  min_slides: 4
+  max_slides: 6
+
+ai:
+  model_filter: claude-haiku-5-5
+  model_writer: claude-sonnet-5-5
+  model_gemini: gemini-3.8-flash   # [SUPUESTO] modelo del plan gratuito; verificalo en aistudio.google.com
+  effort_filter: low
+  effort_writer: medium
+  max_tokens_filter: 1024
+  max_tokens_writer: 8000
+  daily_budget_usd: 1.0
+  # USD por millón de tokens (entrada, salida). Actualizar si cambian los precios.
+  prices:
+    claude-haiku-5-5: [0.10, 0.50]
+    claude-sonnet-5-5: [2.0, 10.0]
+  max_words_per_slide: 25
+  max_title_chars: 60
+  max_caption_chars: 2200
+  hashtags_min: 5
+  hashtags_max: 10
+
+render:
+  width: 1080
+  height: 1350
+  jpeg_quality: 90
+  max_bytes: 8000000
+  brand_name: "FÚTBOL AL DÍA"     # nombre visible en las plantillas
+  brand_handle: "@tu_cuenta"
+  colors:                         # tema base (variante A)
+    primary: "#0B1F3A"
+    accent: "#E4002B"
+    highlight: "#FFD100"
+    text: "#FFFFFF"
+  # Variantes visuales (Meta penaliza el contenido repetido): se elige una por pieza, de forma estable.
+  themes:
+    - {primary: "#0B1F3A", accent: "#E4002B", highlight: "#FFD100", text: "#FFFFFF", pattern: stripes}
+    - {primary: "#0E3B2E", accent: "#1FB46A", highlight: "#F5F5F5", text: "#FFFFFF", pattern: dots}
+    - {primary: "#1A1A1A", accent: "#D52B1E", highlight: "#2F6FDE", text: "#FFFFFF", pattern: grid}
+  # Llamada a la acción rotativa en el último slide y en el caption (envío / guardado / comentario)
+  ctas:
+    - {slide: "Mandáselo a ese amigo hincha 📲", caption: "📲 Mandáselo a quien tiene que verlo."}
+    - {slide: "Guardalo para tenerlo a mano 🔖", caption: "🔖 Guardalo para después."}
+    - {slide: "Dejanos tu opinión en comentarios 💬", caption: "💬 ¿Vos qué decís? Te leemos."}
+
+media:
+  folder: football-bot
+  github_branch: bot-media        # rama del propio repo donde se alojan los JPEG (modo gratis)
+  retention_days: 7
+
+meta:
+  graph_version: v24.0            # [SUPUESTO] usar la última estable
+  status_first_wait_seconds: 3
+  status_poll_seconds: 10
+  status_max_seconds: 120
+  max_container_attempts_per_day: 2
+  quota_safety_margin: 2
+  fb_max_retries: 3
+  fb_retry_window_hours: 6
+  fb_max_hashtags: 3
+  usage_skip_threshold: 80
+  max_collaborators: 3
+
+apifootball:
+  base_url: https://v3.football.api-sports.io
+  min_remaining_for_all: 15       # por debajo, solo POST_PARTIDO high
+
+state:
+  push_retries: [2, 5, 10]
+  published_archive_days: 90
+  topics_keep_days: 365
+  seen_news_ttl_days: 7
+  terminal_jobs_keep_hours: 48
+
+alerts:
+  dedupe_hours: 6
+
+breakers:
+  failures_to_open: 3
+  open_hours: 2
+  max_opens_per_day: 3
