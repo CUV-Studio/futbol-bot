@@ -1,15 +1,16 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T04:04:49Z",
+ "updated_at": "2026-12-13T06:05:04Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.04403,
+  "anthropic_cost_usd": 0.08345,
   "apifootball_remaining": null,
   "discarded": [],
-  "breaker_opens": 0
+  "breaker_opens": 0,
+  "approvals_sent": 0
  },
  "tasks": {},
  "fixtures": {},
@@ -89,6 +90,11 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "approval": "",
+   "approval_token": "",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": null,
    "errors": 0
   },
   "HIST:maracanazo-1950:2026-12-13": {
@@ -191,6 +197,11 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
+   "approval": "",
+   "approval_token": "",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": null,
    "errors": 0
   }
  },
@@ -203,19 +214,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32ef7-b2tEPZZeXNBOVIbZw5LiHblK9qc\"",
-   "modified": "Sun, 13 Dec 2026 03:56:50 GMT",
+   "etag": "W/\"32ef7-erxHHEdz45KrdN6u3E0kk7JyDiU\"",
+   "modified": "Sun, 13 Dec 2026 05:54:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:04:19Z",
+   "last_try_at": "2026-12-13T05:59:19Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"229b-rs8OdAA0DDezyvt+hIAQ7p4yy38\"",
+   "etag": "W/\"229b-BC9RJ1db9+j6JyCNiiOI5LOIDbQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:04:19Z",
+   "last_try_at": "2026-12-13T05:59:19Z",
    "alerted": false
   },
   "marca": {
@@ -223,7 +234,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:04:19Z",
+   "last_try_at": "2026-12-13T05:59:19Z",
    "alerted": false
   },
   "as": {
@@ -231,7 +242,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:04:19Z",
+   "last_try_at": "2026-12-13T05:59:19Z",
    "alerted": false
   },
   "espn": {
@@ -239,7 +250,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:04:19Z",
+   "last_try_at": "2026-12-13T05:59:19Z",
    "alerted": false
   }
  },
@@ -297,10 +308,66 @@
    "title": "La confesión de Gonzalo Montiel luego de ganar el título: \"Jugué desgarrado\"",
    "at": "2026-12-13T03:54:07Z",
    "status": "descartada"
+  },
+  {
+   "title": "ESPN ScoutCenter: Who is the left winger Arsenal need instead of Vinícius Júnior?",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "USWNT gets Women's World Cup 'Group of Destiny,' but it can't take it lightly",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "How the USWNT stacks up against group stage opponents",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "World Cup predictions: Breaking down every group, must-see games",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "One thing to know about the 29 qualified World Cup teams' tactics",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "White fires Vancouver back to MLS Cup final, sets up clash with New England",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "New England beats Charlotte to reach 6th MLS Cup final, seeks 1st title",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "VAR drama, bizarre own goal as City and Chelsea play out thrilling 3-3 draw",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
+   "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
   }
  ],
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
+ "tg_update_offset": 0,
  "first_live_date_py": null
 }
