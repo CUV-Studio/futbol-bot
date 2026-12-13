@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T06:05:04Z",
+ "updated_at": "2026-12-13T06:16:57Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
@@ -12,7 +12,13 @@
   "breaker_opens": 0,
   "approvals_sent": 0
  },
- "tasks": {},
+ "tasks": {
+  "maintenance": {
+   "last_done_date_py": "2026-12-13",
+   "attempts": 0,
+   "last_attempt_at": null
+  }
+ },
  "fixtures": {},
  "jobs": {
   "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a": {
