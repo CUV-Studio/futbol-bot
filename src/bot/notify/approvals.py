@@ -27,6 +27,7 @@ import httpx
 from ..clock import iso, parse_iso
 from ..media import feedback
 from ..state.models import TERMINAL, Job
+from . import auto_approval
 
 if TYPE_CHECKING:
     from ..context import Context
@@ -228,6 +229,8 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
 
 def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any]) -> int:
     """Aplica una respuesta escrita: '✅ #abcd …', '❌ #abcd', o sí/no (respondiendo a la pieza o si hay una sola)."""
+    if auto_approval.handle_text(ctx, m):   # "pausa auto", "estado auto" o ❌ a una pieza publicada en automático
+        return 0
     text = str(m.get("text") or "").strip()
     pending = pending_jobs(ctx)
     action = ""

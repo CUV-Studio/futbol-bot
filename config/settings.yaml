@@ -200,6 +200,17 @@ breakers:
   open_hours: 2
   max_opens_per_day: 3
 
+# Aprobación mixta (APAGADA por defecto; se prende con la variable APROBACION_MIXTA=true o con activa: true).
+# Solo actúa en modo aprobación. Los tipos de tipos_auto se publican solos si venís aprobando casi todo de ese tipo.
+# Noticias, resultados y pedidos SIEMPRE piden ✅. Por Telegram: "pausa auto", "reanudar auto", "estado auto".
+aprobacion_mixta:
+  activa: false
+  tipos_auto: [dato_curioso, historia]
+  ventana: 10                    # se miran las últimas 10 decisiones de ese tipo
+  min_aprobadas_pct: 80          # al menos 8 de 10 aprobadas
+  sin_rechazo_texto_ultimas: 5   # y ningún rechazo por el texto en las últimas 5
+  max_auto_por_dia: 3            # tope de piezas automáticas por día
+
 # Modo aprobación (variable PUBLISH_MODE=approval, por defecto): cada pieza llega a Telegram con
 # botones Aprobar / Rechazar y solo se publica lo aprobado. Con PUBLISH_MODE=auto publica solo.
 approval:
