@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T07:54:57Z",
+ "updated_at": "2026-12-13T09:48:22Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.08345,
+  "anthropic_cost_usd": 0.1003,
   "apifootball_remaining": null,
   "discarded": [],
   "breaker_opens": 0,
@@ -220,19 +220,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32ef7-QK0UczrW+VkM3n1eakKKT0TFi1E\"",
-   "modified": "Sun, 13 Dec 2026 07:54:22 GMT",
+   "etag": "W/\"32ef7-PUXsTdlUwSoyfq8OG0nbdyyKiJE\"",
+   "modified": "Sun, 13 Dec 2026 09:43:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T07:54:26Z",
+   "last_try_at": "2026-12-13T09:44:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"229b-wZ+pMqA0IcN3+AqCiaYgZQoPdy0\"",
+   "etag": "W/\"2410-ploUxU9yEHAAnvw+vBfRbbcfOBs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T07:54:26Z",
+   "last_try_at": "2026-12-13T09:44:33Z",
    "alerted": false
   },
   "marca": {
@@ -240,15 +240,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T07:54:26Z",
+   "last_try_at": "2026-12-13T09:44:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8f1-yPn1GYNVS8djjMo1GigOkReyYXY\"",
+   "etag": "W/\"be8a-0dk43+EJBs1/F2xhxUXMaN25pr4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T07:54:26Z",
+   "last_try_at": "2026-12-13T09:44:33Z",
    "alerted": false
   },
   "espn": {
@@ -256,12 +256,19 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T07:54:26Z",
+   "last_try_at": "2026-12-13T09:44:33Z",
    "alerted": false
   }
  },
  "alerts": {},
- "circuit_breakers": {},
+ "circuit_breakers": {
+  "NOTICIA": {
+   "consecutive_failures": 1,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  }
+ },
  "standings_cache": {},
  "publish_blocked_until": null,
  "recent_titles": [
@@ -368,6 +375,26 @@
   {
    "title": "Chelsea 'couldn't believe' Haaland missed late chance but Maresca backs striker",
    "at": "2026-12-13T05:59:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Montiel, con Olé tras el River campeón: \"Con Leo mantuvimos una idea\"",
+   "at": "2026-12-13T09:44:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atlético-Valencia hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+   "at": "2026-12-13T09:44:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho acecha el récord de Guardiola",
+   "at": "2026-12-13T09:44:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Madrid - Osasuna hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+   "at": "2026-12-13T09:44:33Z",
    "status": "descartada"
   }
  ],
