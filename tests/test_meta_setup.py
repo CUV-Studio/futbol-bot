@@ -84,7 +84,7 @@ def test_token_check_avisa_si_el_acceso_a_datos_vence_pronto() -> None:
         "data_access_expires_at": int((NOW + timedelta(days=5)).timestamp()), "scopes": SCOPES}}))
     tg = respx.post(TG).mock(return_value=httpx.Response(200, json={"ok": True}))
     env = {"META_ACCESS_TOKEN": "PAGE_tok_secret", "TELEGRAM_BOT_TOKEN": "TG_TOKEN_123", "TELEGRAM_CHAT_ID": "987654",
-           "META_APP_ID": "111222333", "META_APP_SECRET": "app_secret_xyz"}
+           "META_APP_ID": "111222333", "META_APP_SECRET": "app_secret_xyz", "PUBLISH_TARGETS": ""}
     out: list[str] = []
     assert run_token_check(env, http=httpx.Client(), emit=out.append, now=NOW) == 1
     text = json.loads(tg.calls.last.request.content)["text"]
@@ -98,10 +98,19 @@ def test_token_check_invalido_y_ok() -> None:
     route = respx.get(f"{G}/debug_token")
     route.mock(return_value=httpx.Response(200, json={"data": {"is_valid": False, "scopes": []}}))
     tg = respx.post(TG).mock(return_value=httpx.Response(200, json={"ok": True}))
-    env = {"META_ACCESS_TOKEN": "PAGE_tok_secret", "TELEGRAM_BOT_TOKEN": "TG_TOKEN_123", "TELEGRAM_CHAT_ID": "987654"}
+    env = {"META_ACCESS_TOKEN": "PAGE_tok_secret", "TELEGRAM_BOT_TOKEN": "TG_TOKEN_123", "TELEGRAM_CHAT_ID": "987654",
+           "FB_PAGE_ID": "777", "IG_USER_ID": "1784000"}
+    respx.get(f"{G}/777").mock(return_value=httpx.Response(200, json={
+        "name": "Cancha Sur", "instagram_business_account": {"id": "1784000"}}))
+    respx.get(f"{G}/1784000").mock(return_value=httpx.Response(200, json={"username": "cancha.sur"}))
+    respx.get(f"{G}/1784000/content_publishing_limit").mock(return_value=httpx.Response(200, json={
+        "data": [{"quota_usage": 0, "config": {"quota_total": 100}}]}))
+    out: list[str] = []
     assert run_token_check(env, http=httpx.Client(), emit=lambda _: None, now=NOW) == 1
     assert "NO es válido" in json.loads(tg.calls.last.request.content)["text"]
     route.mock(return_value=httpx.Response(200, json={"data": {
         "is_valid": True, "type": "PAGE", "expires_at": 0, "scopes": SCOPES}}))
-    assert run_token_check(env, http=httpx.Client(), emit=lambda _: None, now=NOW) == 0
+    assert run_token_check(env, http=httpx.Client(), emit=out.append, now=NOW) == 0
+    assert "Instagram OK: @cancha.sur" in out and "Página OK: Cancha Sur" in out
+    assert not any("777" in o or "1784000" in o for o in out)
     assert json.loads(tg.calls.last.request.content)["text"].startswith("✅")

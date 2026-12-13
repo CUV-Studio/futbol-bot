@@ -19,6 +19,8 @@ jobs:
       META_SYSTEM_USER_TOKEN: ${{ secrets.META_SYSTEM_USER_TOKEN }}
       META_APP_ID: ${{ secrets.META_APP_ID }}
       META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
       META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
       PUBLISH_TARGETS: ${{ vars.PUBLISH_TARGETS || 'ig,fb' }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

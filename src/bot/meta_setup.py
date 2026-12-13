@@ -261,6 +261,45 @@ def run_meta_setup(
     return 0 if res.ig_user_id or "ig" not in targets else 2
 
 
+def check_assets(
+    graph: GraphClient, env: dict[str, str], targets: set[str], emit: Callable[[str], None]
+) -> list[str]:
+    """Comprueba que la Página y la cuenta de IG respondan con el token (sin imprimir IDs ni tokens)."""
+    problems: list[str] = []
+    page_id, ig_id = env.get("FB_PAGE_ID", "").strip(), env.get("IG_USER_ID", "").strip()
+    if "fb" in targets or page_id:
+        if not page_id:
+            problems.append("falta FB_PAGE_ID")
+        else:
+            try:
+                page = graph.get(page_id, {"fields": "name,instagram_business_account"}, context="page")
+                emit(f"Página OK: {page.get('name', '?')}")
+                linked = str((page.get("instagram_business_account") or {}).get("id", ""))
+                if ig_id and linked and linked != ig_id:
+                    problems.append("IG_USER_ID no coincide con la cuenta de Instagram conectada a la Página")
+            except MetaError as exc:
+                problems.append(f"la Página no responde (código {exc.code}: {exc.message[:120]})")
+    if "ig" in targets or ig_id:
+        if not ig_id:
+            problems.append("falta IG_USER_ID")
+        else:
+            try:
+                ig = graph.get(ig_id, {"fields": "username"}, context="ig")
+                emit(f"Instagram OK: @{ig.get('username', '?')}")
+            except MetaError as exc:
+                problems.append(f"la cuenta de Instagram no responde (código {exc.code}: {exc.message[:120]})")
+            try:
+                lim = graph.get(f"{ig_id}/content_publishing_limit", {"fields": "quota_usage,config"},
+                                context="ig limit")
+                data = (lim.get("data") or [{}])[0]
+                emit(f"Cupo de publicación IG: usado {data.get('quota_usage', '?')} de "
+                     f"{(data.get('config') or {}).get('quota_total', '?')} en 24 h")
+            except MetaError as exc:
+                problems.append(f"no se puede consultar el cupo de publicación de IG (código {exc.code}: "
+                                f"{exc.message[:120]})")
+    return problems
+
+
 def run_token_check(
     env: dict[str, str] | None = None,
     *,
@@ -281,6 +320,7 @@ def run_token_check(
     info = inspect_token(graph, token, env.get("META_APP_ID", ""), env.get("META_APP_SECRET", ""))
     targets = {t.strip() for t in env.get("PUBLISH_TARGETS", "ig,fb").split(",") if t.strip()}
     problems = info.problems(now or datetime.now(UTC), targets)
+    problems += check_assets(graph, env, targets, emit)
     if problems:
         text = ("🚨 Token de Meta: " + "; ".join(problems) +
                 ".\nSolución: sacá un token corto nuevo en el Graph API Explorer, actualizá META_SHORT_TOKEN y "
@@ -289,6 +329,7 @@ def run_token_check(
         emit("PROBLEMA: " + "; ".join(problems))
         return 1
     if report_ok:
-        telegram_send(tg_token, tg_chat, "✅ Token de Meta OK · " + info.summary(), client)
+        telegram_send(tg_token, tg_chat, "✅ Conexión con Meta OK (Página e Instagram responden) · "
+                      + info.summary(), client)
     emit("Token OK · " + info.summary())
     return 0
