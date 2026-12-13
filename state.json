@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T16:50:28Z",
+ "updated_at": "2026-12-13T17:00:47Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T16:42:00Z",
-  "anthropic_cost_usd": 0.36226,
+  "anthropic_cost_usd": 0.39894,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -41,6 +41,11 @@
    "last_attempt_at": "2026-12-13T10:59:19Z"
   },
   "historia_11": {
+   "last_done_date_py": "2026-12-13",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "dato_14": {
    "last_done_date_py": "2026-12-13",
    "attempts": 0,
    "last_attempt_at": null
@@ -282,7 +287,7 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "kickoff_utc": "2026-12-13T15:15:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Deportivo de A Coruña",
    "away": "Athletic Bilbao",
    "finished_seen_at": null,
@@ -1673,7 +1678,47 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:pele-tres-mundiales:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-13T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:pele-tres-mundiales:2026-12-13",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-13T18:30:00Z",
+    "title": "Pelé, campeón del mundo tres veces",
+    "high": false,
+    "topic_key": "pele-tres-mundiales",
+    "entity": "pele",
+    "template": "historia",
+    "data": {
+     "tema": "Pelé, campeón del mundo tres veces",
+     "facts": [
+      "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+      "Es el único futbolista que ganó tres Mundiales como jugador.",
+      "En 1958 fue campeón con 17 años."
+     ],
+     "fuente": "FIFA - historial de la Copa Mundial",
+     "foto": "Pelé",
+     "equipo": null,
+     "entity": "pele",
+     "formato": "dato",
+     "fondos": [
+      "Pelé 1970 FIFA World Cup",
+      "1958 FIFA World Cup Brazil",
+      "Estadio Azteca 1970"
+     ],
+     "topic_key": "pele-tres-mundiales"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -1794,19 +1839,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29512-1z0yDbtKnnedB8lxi7F1QgcoQB8\"",
-   "modified": "Sun, 13 Dec 2026 16:47:31 GMT",
+   "etag": "W/\"29512-Mf+znAChTM4y9WLqyfbHPaDqPTY\"",
+   "modified": "Sun, 13 Dec 2026 16:57:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2234-ira1HMd2yy/LStSMfyITfe+kZVI\"",
+   "etag": "W/\"2234-TkB2eT9Mm0xNQxVrABaObAyWJ8c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "marca": {
@@ -1814,15 +1859,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b2dd-kt75sI8UJkmAZNTbHszUT+CKm0w\"",
+   "etag": "W/\"b055-CjkDXKp3Vq5kCJTwZ10lG67i1uw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "espn": {
@@ -1838,23 +1883,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3f6e-AB/RfqSrcizLsVwEgYIGQMJhHBE\"",
+   "etag": "W/\"3f0f-LFba92+Jz1ZaPZhd+q5W2Yd5kAs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"112afaef5b7272e2b87762163b967fe4\"",
-   "modified": "Sun, 13 Dec 2026 16:30:10 GMT",
+   "etag": "W/\"444fe991d97d266c1421dc4b5bcf4bcd\"",
+   "modified": "Sun, 13 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "bbc": {
@@ -1862,23 +1907,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15571-7KD4mQSf9i2cbb+S/Mf67ZyPFe8\"",
-   "modified": "Sun, 13 Dec 2026 16:42:18 GMT",
+   "etag": "W/\"15571-RbBGMjTv7fB5jR07o8OPcuGmbyo\"",
+   "modified": "Sun, 13 Dec 2026 16:58:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ccdf-oAH5GkWYSjmoZLQooOjBSyzmNSg\"",
-   "modified": "Sun, 13 Dec 2026 16:46:05 GMT",
+   "etag": "W/\"8ac8d-L40wFrn/aqG4MUU44aN4YNdpjvA\"",
+   "modified": "Sun, 13 Dec 2026 16:59:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -1886,7 +1931,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T16:50:23Z",
+   "last_try_at": "2026-12-13T17:00:37Z",
    "alerted": false
   }
  },
@@ -2065,9 +2110,9 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5,
+    "clasificacion": 7,
     "redaccion": 1,
-    "audio": 2
+    "audio": 3
    }
   },
   "agotado": {
@@ -2548,15 +2593,108 @@
    "title": "Resumen y goles del Brighton vs Everton, jornada 15 de Premier League",
    "at": "2026-12-13T16:46:51Z",
    "status": "descartada"
+  },
+  {
+   "title": "Parma - Fiorentina, en directo: Serie A, hoy en vivo",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Córdoba - Castellón, en directo | LaLiga Hypermotion: Segunda división",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "3-3: Lautaro acude a su cita con el gol, pero Simeone amarga al Inter",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Parma - Fiorentina, en directo | Serie A",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mallorca - Burgos, en directo | LaLiga Hypermotion: Segunda división",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Lille de Davide Ancelotti no levanta cabeza en la Ligue 1",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-0: Barça Atlètic - Reus FC Reddis, en directo",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "España cae al descanso",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arturo Vidal resuelve la incógnita de su retirada",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Estoy preocupado igual que la gente, el club y el ambiente”",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Eibar y Sporting firman unas tablas con sabor a derrota",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Siete novedades en el once de la Real Sociedad ante el Getafe con una sorpresa en ataque",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sunderland y Forest se tienen que conformar con un insuficiente empate",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-2: Un Atlético hasta el gorro dimite de LaLiga",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Una iniciativa insólita de 100 aficionados salva el partido del Union Berlin",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Giráldez destaca que Eder Sarabia ya le ha dado su \"identidad\" al Espanyol",
+   "at": "2026-12-13T17:00:37Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {},
  "news_pending": [],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {},
+ "pedidos_voz": {
+  "2fb2": {
+   "req": {
+    "tema": "Jugadores de Cerro Porteño que no funcionaron",
+    "texto": "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron",
+    "formato": "post",
+    "equipo": "Cerro Porteño",
+    "fuente": "ABC"
+   },
+   "at": "2026-12-13T17:00:37Z",
+   "transcripcion": "O sea, por ejemplo, si me creas un posteo de jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron. Eh fuente ABC, de 10, eh no sé qué más, que alguna fuente así confiable que puedas verificar y crear a partir de eso.",
+   "msg_id": 455
+  }
+ },
  "fotos_pendientes": {},
- "tg_update_offset": 960378456,
+ "tg_update_offset": 960378457,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
