@@ -101,10 +101,11 @@ class SlideBuilder:
         brand["colors"] = {k: theme.get(k, v) for k, v in brand["colors"].items()} if brand["colors"] else theme
         cta = self._cta(key)
         html = []
-        # una foto distinta por slide: la principal (persona o club) en la portada y los fondos en el resto
+        # una foto distinta por slide: la principal (persona o club) en la portada y los fondos en el resto.
+        # Sin repetir: los slides que se quedan sin foto llevan la ilustración propia del tema (arte.html).
         photos = ([data["photo"]] if (data.get("photo") or {}).get("uri") else []) + list(data.get("backgrounds") or [])
         for idx, (tpl, extra) in enumerate(pages, 1):
-            page_data = {**data, "photo": photos[(idx - 1) % len(photos)]} if photos else data
+            page_data = {**data, "photo": photos[idx - 1] if idx - 1 < len(photos) else {}}
             ctx = {
                 "data": page_data,
                 "piece": piece,

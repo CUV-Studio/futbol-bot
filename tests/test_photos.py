@@ -91,7 +91,7 @@ def test_visuals_noticia_foto_y_escudo(tmp_path: Path) -> None:
     extra = v.resolve("NOTICIA", {"entidades": ["Miguel Almirón", "Olimpia"]})
     assert extra["photo"]["credit"].startswith("Foto: Fotógrafo Ejemplo")
     assert extra["crest_logo"] == "https://x/olimpia.png"
-    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {}
+    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {"tema_visual": "estadio", "visual_source": "bosquejo"}   # sin foto: ilustración propia
 
 
 def test_escudo_desde_partidos_conocidos(tmp_path: Path) -> None:
@@ -179,3 +179,176 @@ def test_creditos_en_el_caption() -> None:
     assert photo_credits(data) == ("Fotos: Ana (CC BY-SA 4.0, Wikimedia Commons), Luis (CC BY 2.0, Wikimedia Commons), "
                                    "ABC Color · editadas")
     assert photo_credits({}) == ""
+
+
+def test_pertinencia_y_tema_visual() -> None:
+    from bot.media.photos import Photo, is_relevant, visual_theme
+
+    ph = Photo("q", "Hinchada Olimpia 27-3-2011.jpg", "u", "a", "CC BY-SA 4.0", tags="hinchada olimpia 27 3 2011 jpg club olimpia")
+    assert is_relevant(ph, ["Olimpia"]) and not is_relevant(ph, ["Cerro Porteño"])
+    assert not is_relevant(ph, ["Club Estadio"])   # palabras genéricas no cuentan
+    viejo = Photo("q", "Estadio Defensores del Chaco.jpg", "u", "a", "CC0")   # caché sin tags: usa el nombre
+    assert is_relevant(viejo, ["Defensores del Chaco"])
+    assert visual_theme("NOTICIA", {"categoria": "fichaje_oficial"}) == "fichaje"
+    assert visual_theme("NOTICIA", {"categoria": "otro", "entidades": ["Paraguay"]}) == "hinchada"
+    assert visual_theme("NOTICIA", {"categoria": "rumor", "entidades": ["Boca"]}) == "estadio"
+    assert visual_theme("LEGIONARIOS", {}) == "legionarios"
+    assert visual_theme("NOTICIA", {"tema_visual": "gol"}) == "gol"
+
+
+def test_noticia_sin_banco_generico_y_solo_fotos_que_nombran_al_club(tmp_path: Path) -> None:
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "commons.wikimedia.org" and p.get("generator") == "search":
+            q = p.get("gsrsearch", "").split(" filetype")[0]
+            title = "File:Tribuna llena 2019.jpg" if "Olimpia" in q else f"File:{q} 1.jpg"
+            pages = {"1": {"index": 1, "title": title, "categories": [{"title": "Category:Stadiums"}],
+                           "imageinfo": [{"thumburl": f"https://upload.wikimedia.org/{abs(hash(q))}.jpg",
+                                          "mime": "image/jpeg", "width": 1600, "height": 1000,
+                                          "extmetadata": {"LicenseShortName": {"value": "CC BY 2.0"},
+                                                          "Artist": {"value": "Autor"}}}]}}
+            return httpx.Response(200, json={"query": {"pages": pages}})
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    v = Visuals(pf, None, generic=["estadio lleno"])
+    # la búsqueda "Olimpia estadio" trae una tribuna que no nombra a Olimpia: no se usa; y no hay banco genérico
+    assert v.backgrounds("NOTICIA", {"entidades": ["Olimpia"]}, 2, {}, "2026-12-13") == []
+    # en historias el banco genérico sigue disponible
+    got = v.backgrounds("HISTORIA_DATO", {"equipo": "Olimpia"}, 1, {}, "2026-12-13")
+    assert [g["subject"] for g in got] == ["estadio lleno"]
+
+
+def test_slides_sin_foto_llevan_ilustracion_y_no_repiten_foto() -> None:
+    from bot.config import load_settings
+    from bot.render.templates import SlideBuilder
+
+    root = Path(__file__).resolve().parents[1]
+    b = SlideBuilder(root / "templates", load_settings({}).section("render"))
+    slides = [{"titulo": f"Título número {i}", "cuerpo": "Texto", "dato_destacado": None} for i in range(3)]
+    data = {"categoria": "fichaje_oficial", "entidades": ["Olimpia"], "tema_visual": "fichaje",
+            "photo": {"uri": "data:image/jpeg;base64,FOTOUNICA", "credit": "Foto: Ana"}}
+    html = b.build("NOTICIA", {"slides": slides}, data, key="k")
+    assert "has-photo" in html[0] and "ill-fichaje" not in html[0]
+    assert "has-ill" in html[1] and "ill-estadio" in html[1] and "FOTOUNICA" not in html[1]
+    assert "ill-pizarra" in html[2]
+    for tema in ("fichaje", "lesion", "gol", "declaracion", "hinchada", "estadio", "pizarra", "legionarios", "otro"):
+        out = b.build("NOTICIA", {"slides": slides[:1]}, {"tema_visual": tema}, key=tema)
+        assert "<svg class=\"ill" in out[0]
+
+
+def test_filtros_bosquejo_y_historieta() -> None:
+    import io
+
+    from PIL import Image
+
+    from bot.media.photos import sketch_effect
+
+    img = Image.open(io.BytesIO(_jpeg())).convert("L").resize((120, 80))
+    for style in ("lapiz", "comic"):
+        out = sketch_effect(img, style)
+        assert out.mode == "RGB" and out.size == img.size
+    assert Visuals(None, None, styles=["lapiz", "nada"]).styles == ["lapiz"]
+    assert Visuals(None, None, styles=[]).styles == list(PhotoFinder.STYLES)
+
+
+def test_alias_lleva_al_escudo_de_la_seleccion(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+
+    monkeypatch.setattr(ph, "CREST_DIR", tmp_path)
+    (tmp_path / "paraguay.png").write_bytes(_jpeg())   # escudo cargado a mano
+    v = Visuals(None, None, aliases={"Gustavo Alfaro": "Paraguay", "Decano": "Olimpia"})
+    people, teams = v.subjects("NOTICIA", {"entidades": ["Gustavo Alfaro"]})
+    assert people == ["Gustavo Alfaro"] and teams == ["Paraguay"]
+    assert v.subjects("NOTICIA", {"entidades": ["Decano", "Cerro Porteño"]})[1] == ["Olimpia", "Cerro Porteño"]
+    got = v.resolve("NOTICIA", {"categoria": "declaracion", "entidades": ["Gustavo Alfaro"]})
+    assert got["crest_logo"].startswith("data:image/png;base64,") and got["crest_team"] == "Paraguay"
+    assert got["tema_visual"] == "declaracion"
+
+
+def test_grade_natural_mantiene_el_color() -> None:
+    from bot.media.photos import natural_grade
+
+    img = Image.new("RGB", (1600, 900), "#C83C28")
+    out = natural_grade(img, 1080)
+    assert out.size == (1080, 607) and out.mode == "RGB"
+    r, g, b = out.resize((1, 1)).getpixel((0, 0))
+    assert r > g + 40 and r > b + 40   # sigue siendo rojo: no es un duotono
+
+
+def test_escudos_en_agenda_y_resultados(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+    from bot.config import load_settings
+    from bot.render.templates import SlideBuilder
+
+    monkeypatch.setattr(ph, "CREST_DIR", tmp_path)
+    (tmp_path / "olimpia.png").write_bytes(_jpeg())
+
+    class Crests:
+        def find(self, name: str) -> str | None:
+            return "https://x/cerro.png" if name == "Cerro Porteño" else None
+
+    v = Visuals(None, Crests(), aliases={"Decano": "Olimpia"})  # type: ignore[arg-type]
+    data = {"fixtures": [{"home": {"name": "Decano", "logo": "https://api/olimpia-viejo.png"},
+                          "away": {"name": "Cerro Porteño", "logo": None}},
+                         {"home": {"name": "Ameliano", "logo": None}, "away": {"name": "Trinidense", "logo": "u"}}]}
+    got = v.fill_logos(data)
+    f0, f1 = got["fixtures"]
+    assert f0["home"]["logo"].startswith("data:image/png;base64,")   # el cargado a mano gana
+    assert f0["away"]["logo"] == "https://x/cerro.png"
+    assert f1["home"]["logo"] is None and f1["away"]["logo"] == "u"
+    root = Path(__file__).resolve().parents[1]
+    b = SlideBuilder(root / "templates", load_settings({}).section("render"))
+    html = b.build("AGENDA", {"slides": [{"titulo": "Partidos de hoy", "cuerpo": "x", "dato_destacado": None}]},
+                   {**got, "fecha_py": "sáb 14/03"}, key="a")
+    assert html[0].count("<div class=\"crest-strip\">") == 1 and "https://x/cerro.png" in html[0]
+
+
+def test_portada_de_resultado_con_foto_del_partido(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+
+    monkeypatch.setattr(ph, "OWN_DIR", tmp_path / "fotos")
+    d = tmp_path / "fotos" / "atletico-madrid"
+    d.mkdir(parents=True)
+    (d / "festejo.jpg").write_bytes(_jpeg())
+    (d / "festejo.txt").write_text("Foto: Juan Pérez, con permiso", encoding="utf-8")
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", offline=True)
+    v = Visuals(pf, None)
+    data = {"home": {"name": "Atlético Madrid", "logo": None}, "away": {"name": "Valencia", "logo": None},
+            "goals": {"home": 2, "away": 2}}
+    assert v.subjects("POST_PARTIDO", data)[1] == ["Atlético Madrid", "Valencia"]
+    got = v.resolve("POST_PARTIDO", data)
+    assert got["photo"]["uri"].startswith("data:image/jpeg") and got["photo"]["credit"] == "Foto: Juan Pérez, con permiso"
+    # si la foto ya viene cargada, no se pisa
+    assert "photo" not in v.resolve("POST_PARTIDO", {**data, "photo": {"uri": "data:x"}})
+
+
+def test_fotos_por_categoria_de_commons_y_escudo_de_api_football(tmp_path: Path) -> None:
+    seen: list[str] = []
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "commons.wikimedia.org" and p.get("generator") == "categorymembers":
+            seen.append(p.get("gcmtitle", ""))
+            pages = {"1": {"title": "File:Albirroja festejo 2026.jpg", "imageinfo": [{
+                "thumburl": "https://upload.wikimedia.org/a.jpg", "mime": "image/jpeg", "width": 1600, "height": 1000,
+                "extmetadata": {"LicenseShortName": {"value": "CC BY-SA 4.0"}, "Artist": {"value": "Ana"}}}]}}
+            return httpx.Response(200, json={"query": {"pages": pages}})
+        if req.url.host == "commons.wikimedia.org":
+            return httpx.Response(200, json={"query": {"pages": {}}})
+        if req.url.host == "v3.football.api-sports.io":
+            return httpx.Response(200, json={"response": [
+                {"team": {"name": "Olimpia", "country": "Honduras", "logo": "https://h/olimpia-hn.png"}},
+                {"team": {"name": "Olimpia", "country": "Paraguay", "logo": "https://h/olimpia-py.png"}}]})
+        if "thesportsdb" in req.url.host:
+            return httpx.Response(200, json={"teams": None})
+        return httpx.Response(200, content=_jpeg())
+
+    client = httpx.Client(transport=httpx.MockTransport(handle))
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=client)
+    pf.index["club:paraguay"] = {"logo": None, "image": None, "category": "Paraguay national football team"}
+    v = Visuals(pf, None)
+    got = v.backgrounds("NOTICIA", {"entidades": ["Paraguay"]}, 1, {}, "2026-12-13")
+    assert seen == ["Category:Paraguay national football team"] and got[0]["subject"].startswith("cat:")
+    cf = CrestFinder(tmp_path / "c.json", client=client, apifootball_key="k")
+    assert cf.find("Olimpia") == "https://h/olimpia-py.png"
