@@ -60,3 +60,31 @@ def test_vista_previa_manda_album_y_caption(tmp_path: Path) -> None:
     assert n.send_preview(files, "Vista previa · NOTICIA: x (3 slides)", "Caption completo #tags") == 77
     assert calls[0].url.path.endswith("/sendMediaGroup") and b'attach://f2' in calls[0].content
     assert calls[1].url.path.endswith("/sendMessage") and "Caption completo" in calls[1].content.decode()
+
+
+
+def test_gemini_timeout_reintenta_y_luego_responde() -> None:
+    import json as _json
+
+    import httpx
+
+    from bot.ai.gemini import GeminiAI
+
+    calls = {"n": 0}
+    ok = {"es_relevante": True}
+
+    def handler(req: httpx.Request) -> httpx.Response:
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise httpx.ReadTimeout("lento", request=req)
+        return httpx.Response(200, json={"candidates": [{"finishReason": "STOP",
+                                                          "content": {"parts": [{"text": _json.dumps(ok)}]}}]})
+
+    from pydantic import BaseModel
+
+    class M(BaseModel):
+        es_relevante: bool
+
+    g = GeminiAI({}, "k", client=httpx.Client(transport=httpx.MockTransport(handler)), sleep=lambda s: None)
+    out = g._call("sys", "user", M)
+    assert calls["n"] == 2 and isinstance(out, M)

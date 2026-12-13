@@ -63,14 +63,20 @@ def news_candidates(ctx: Context) -> int:
     fresh.sort(key=lambda i: (-(i.weight), -(i.published.timestamp() if i.published else now.timestamp())))
     fresh = fresh[: int(cfg.get("max_items_to_classify", 12))]
     n = 0
+    fails = 0
     pending = ctx.state.news_pending
     for it in fresh:
+        if fails >= 2:
+            log.warning("la IA no responde: se deja la clasificación para la próxima vuelta")
+            break
         recent = [str(r["title"]) for r in ctx.state.recent_titles]
         pending_titles = [str(p["title"]) for p in pending]
         try:
             c = ctx.classifier.classify(it.title, it.summary, recent + pending_titles)
         except (AIRefusal, PiezaInvalida) as exc:
             log.info("clasificación descartada: %s", exc)
+            if "sin respuesta" in str(exc) or "HTTP 5" in str(exc) or "HTTP 429" in str(exc):
+                fails += 1
             continue
         status = "descartada"
         reason = c.motivo

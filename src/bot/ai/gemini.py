@@ -55,7 +55,7 @@ class GeminiAI:
         self._last_call = -1e9
         self.key = api_key
         self.model = str(cfg.get("model_gemini", "gemini-3.8-flash"))
-        self.client = client or httpx.Client(timeout=60)
+        self.client = client or httpx.Client(timeout=httpx.Timeout(45.0, connect=10.0))
         self.on_usage = on_usage
         self.system_writer = (PROMPTS / "system.md").read_text(encoding="utf-8")
         self.system_classifier = (PROMPTS / "classifier.md").read_text(encoding="utf-8")
@@ -73,8 +73,14 @@ class GeminiAI:
             if wait > 0:
                 self.sleep(wait)   # el plan gratis limita pedidos por minuto
             self._last_call = self.monotonic()
-            r = self.client.post(f"{BASE}/{self.model}:generateContent", json=body,
-                                 headers={"x-goog-api-key": self.key})
+            try:
+                r = self.client.post(f"{BASE}/{self.model}:generateContent", json=body,
+                                     headers={"x-goog-api-key": self.key})
+            except httpx.TransportError as exc:   # timeout o corte de red: reintentar, no tumbar el pilar
+                last = f"Gemini sin respuesta ({type(exc).__name__})"
+                if attempt < 2:
+                    self.sleep(5.0 * (attempt + 1))
+                continue
             if r.status_code in (429, 500, 503):
                 last = f"Gemini HTTP {r.status_code}"
                 try:
