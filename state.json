@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T14:13:20Z",
+ "updated_at": "2026-12-13T14:22:31Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 1,
@@ -27,7 +27,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4
+  "approvals_sent": 5
  },
  "tasks": {
   "maintenance": {
@@ -940,49 +940,117 @@
    "approval_sent_at": "2026-12-13T13:21:05Z",
    "approval_decided_at": "2026-12-13T13:30:32Z",
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:paraguay-copa-america-1979:2026-12-13": {
    "dedupe_key": "HIST:paraguay-copa-america-1979:2026-12-13",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-13T14:22:16Z",
+   "updated_at": "2026-12-13T14:22:21Z",
+   "title": "Paraguay campeón de América 1979",
    "priority_score": 40,
-   "expires_at": "2026-12-13T15:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:paraguay-copa-america-1979:2026-12-13",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-13T15:30:00Z",
-    "title": "Paraguay campeón de América 1979",
-    "high": false,
-    "topic_key": "paraguay-copa-america-1979",
+   "expires_at": "2026-12-13T15:30:00Z",
+   "topic_key": "paraguay-copa-america-1979",
+   "entity": "seleccion-paraguay-1979",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Paraguay campeón de América 1979",
+      "cuerpo": "Una historia para recordar",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así se dio",
+      "cuerpo": "Paraguay ganó la Copa América de 1979.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El legado",
+      "cuerpo": "En la final se enfrentó a Chile.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Un capítulo único",
+      "cuerpo": "Fue el segundo título continental de la selección paraguaya, después del de 1953.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📜 Paraguay campeón de América 1979\n\n• Paraguay ganó la Copa América de 1979.\n• En la final se enfrentó a Chile.\n• Fue el segundo título continental de la selección paraguaya, después del de 1953.\n\n¿Lo recordabas? Contanos 👇\nFuente: CONMEBOL - historial de la Copa América",
+    "hashtags": [
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "tema": "Paraguay campeón de América 1979",
+    "facts": [
+     "Paraguay ganó la Copa América de 1979.",
+     "En la final se enfrentó a Chile.",
+     "Fue el segundo título continental de la selección paraguaya, después del de 1953."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa América",
+    "foto": null,
+    "equipo": null,
     "entity": "seleccion-paraguay-1979",
-    "template": "historia",
-    "data": {
-     "tema": "Paraguay campeón de América 1979",
-     "facts": [
-      "Paraguay ganó la Copa América de 1979.",
-      "En la final se enfrentó a Chile.",
-      "Fue el segundo título continental de la selección paraguaya, después del de 1953."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa América",
-     "foto": null,
-     "equipo": null,
-     "entity": "seleccion-paraguay-1979",
-     "formato": "historia",
-     "fondos": [
-      "1979 Copa América",
-      "Estadio Defensores del Chaco",
-      "Paraguay national football team 1979"
-     ],
-     "topic_key": "paraguay-copa-america-1979"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
+    "formato": "historia",
+    "fondos": [
+     "1979 Copa América",
+     "Estadio Defensores del Chaco",
+     "Paraguay national football team 1979"
+    ],
+    "topic_key": "paraguay-copa-america-1979"
+   },
+   "caption_ig": "📜 Paraguay campeón de América 1979\n\n• Paraguay ganó la Copa América de 1979.\n• En la final se enfrentó a Chile.\n• Fue el segundo título continental de la selección paraguaya, después del de 1953.\n\n¿Lo recordabas? Contanos 👇\nFuente: CONMEBOL - historial de la Copa América\n\n📲 Mandáselo a quien tiene que verlo.\n\n#futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref 2074\n\n📷 Fotos: Juanchocarbonero (CC BY-SA 4.0, Wikimedia Commons), autor desconocido (Public domain, Wikimedia Commons), Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons) · editadas",
+   "caption_fb": "📜 Paraguay campeón de América 1979\n\n• Paraguay ganó la Copa América de 1979.\n• En la final se enfrentó a Chile.\n• Fue el segundo título continental de la selección paraguaya, después del de 1953.\n\n¿Lo recordabas? Contanos 👇\nFuente: CONMEBOL - historial de la Copa América\n\n📲 Mandáselo a quien tiene que verlo.\n\n#futbol #futbolparaguayo #paraguay\n\n📷 Fotos: Juanchocarbonero (CC BY-SA 4.0, Wikimedia Commons), autor desconocido (Public domain, Wikimedia Commons), Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons) · editadas",
+   "ref": "2074",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/1-1797171742.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/2-1797171743.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/3-1797171745.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/4-1797171747.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "approval": "PENDING",
+   "approval_token": "20744cd63c23",
+   "approval_msg_id": 415,
+   "approval_sent_at": "2026-12-13T14:22:31Z",
+   "approval_decided_at": null,
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13"
@@ -993,11 +1061,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33d37-hI+89oRsdzq3hFfMXG+tk3uyHto\"",
-   "modified": "Sun, 13 Dec 2026 14:09:44 GMT",
+   "etag": "W/\"33d37-h41ETJhoPTeyEbGC1N5OESBfhmI\"",
+   "modified": "Sun, 13 Dec 2026 14:15:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "ole": {
@@ -1005,7 +1073,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "marca": {
@@ -1013,15 +1081,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bfa2-mdvOx6f5lMeDoe6OjIw7K9drrpQ\"",
+   "etag": "W/\"bf9e-p4kX1BWFnh2sCV82mi+dLO0dCOM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "espn": {
@@ -1037,15 +1105,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"43ab-n7v0h4JPUVvXxO4N+VKA3v6ac4I\"",
+   "etag": "W/\"43e0-XAbdWi1qdNGFQ7BNtaeLKcAjRAo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1053,7 +1121,7 @@
    "modified": "Sun, 13 Dec 2026 14:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   },
   "bbc": {
@@ -1061,7 +1129,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T14:12:11Z",
+   "last_try_at": "2026-12-13T14:20:32Z",
    "alerted": false
   }
  },
@@ -1373,7 +1441,11 @@
   "Ellis Park Stadium before start of World Cup 2010-06-03 2.jpg": "2026-12-13",
   "Paraguay, Estadio, 1954-02-20 (562).jpg": "2026-12-13",
   "Barra de Resistencia SC, hinchada local, Barrio Ricardo Brugada (La Chacarita), Asunción, Paraguay.jpg": "2026-12-13",
-  "Estadio Defensores del Chaco (5579874031).jpg": "2026-12-13"
+  "Estadio Defensores del Chaco (5579874031).jpg": "2026-12-13",
+  "Equipos participantes Copa Libertadores de América - países Conmebol.png": "2026-12-13",
+  "Jugadores saludan vs brasil en river 1979.jpg": "2026-12-13",
+  "Estadio Defensores del Chaco 18-11-2022 (2).jpg": "2026-12-13",
+  "Estadio Defensores del Chaco 18-11-2022 (3).jpg": "2026-12-13"
  },
  "first_live_date_py": "2026-12-13"
 }
