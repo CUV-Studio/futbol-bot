@@ -56,6 +56,11 @@ class PreviewOnlyNotifier(Notifier):
         self.sent.append((level, text))
         return False
 
+    def send_preview(self, files: list[str], header: str, caption: str, *args: Any, **kw: Any) -> Any:
+        # Que nunca se confunda con una pieza real: datos de demostración, no espera aprobación ni se publica.
+        return super().send_preview(files, "🧪 PRUEBA DE DISEÑO (datos de demo, no se publica ni pide ✅/❌) · " + header,
+                                    caption, *args, **kw)
+
 
 def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
     from . import app
