@@ -1,0 +1,200 @@
+{
+ "schema_version": 1,
+ "updated_at": null,
+ "daily": {
+  "date_py": "2026-12-13",
+  "published_count": 0,
+  "published_high_post": 0,
+  "last_published_at": null,
+  "anthropic_cost_usd": 0.03251,
+  "apifootball_remaining": null,
+  "discarded": [],
+  "breaker_opens": 0
+ },
+ "tasks": {},
+ "fixtures": {},
+ "jobs": {
+  "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a": {
+   "dedupe_key": "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a",
+   "pillar": "NOTICIA",
+   "state": "DONE",
+   "created_at": "2026-12-13T03:56:40Z",
+   "updated_at": "2026-12-13T03:56:42Z",
+   "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-13T04:32:47Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "River Plate se consagró campeón",
+      "cuerpo": "River Plate se quedó con el torneo Clausura tras vencer a Rosario Central en la tanda de penales.",
+      "dato_destacado": "Definición por penales"
+     }
+    ],
+    "caption": "¡River Plate grita campeón del Clausura! 🏆\n\nEl equipo se impuso ante Rosario Central en la definición por penales y se quedó con el título.\n\n¿Qué te pareció este desenlace? Dejanos tu opinión en los comentarios. 👇",
+    "hashtags": [
+     "RiverPlate",
+     "RosarioCentral",
+     "TorneoClausura",
+     "Futbol",
+     "Campeon",
+     "UltimoMomento"
+    ],
+    "datos_usados": [
+     "River Plate es campeón del Clausura",
+     "Venció a Rosario Central",
+     "La victoria fue en los penales",
+     "Reporte de último momento"
+    ]
+   },
+   "data": {
+    "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "River Plate",
+     "Rosario Central"
+    ],
+    "published": "2026-12-13T01:32:47Z"
+   },
+   "caption_ig": "¡River Plate grita campeón del Clausura! 🏆\n\nEl equipo se impuso ante Rosario Central en la definición por penales y se quedó con el título.\n\n¿Qué te pareció este desenlace? Dejanos tu opinión en los comentarios. 👇\n\n🔖 Guardalo para después.\n\n#RiverPlate #RosarioCentral #TorneoClausura #Futbol #Campeon #UltimoMomento · ref 1ACA",
+   "caption_fb": "¡River Plate grita campeón del Clausura! 🏆\n\nEl equipo se impuso ante Rosario Central en la definición por penales y se quedó con el título.\n\n¿Qué te pareció este desenlace? Dejanos tu opinión en los comentarios. 👇\n\n🔖 Guardalo para después.\n\n#RiverPlate #RosarioCentral #TorneoClausura",
+   "ref": "1ACA",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_bf541ead6ce4da8cba3dd9d0ff483e174011ca9a/slide_1.jpg"
+   ],
+   "media_urls": [],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "SKIPPED",
+   "ig_status": "SKIPPED",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": true,
+   "errors": 0
+  }
+ },
+ "queue": [],
+ "topics": {},
+ "entities": {},
+ "feeds": {
+  "abc_deportes": {
+   "etag": "W/\"32ef7-bnOgJsqNA7BsJZ4wmf4WG8q2Emo\"",
+   "modified": "Sun, 13 Dec 2026 03:51:17 GMT",
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T03:54:07Z",
+   "alerted": false
+  },
+  "ole": {
+   "etag": "W/\"229b-LBJcoAv/wsOZ+B/u1bVh2Gm7oWM\"",
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T03:54:07Z",
+   "alerted": false
+  },
+  "marca": {
+   "etag": null,
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T03:54:07Z",
+   "alerted": false
+  },
+  "as": {
+   "etag": "W/\"b858-/3w33aMXT6KRKwt50uUHzc61StI\"",
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T03:54:07Z",
+   "alerted": false
+  },
+  "espn": {
+   "etag": null,
+   "modified": null,
+   "fail_count": 0,
+   "status": "ok",
+   "last_try_at": "2026-12-13T03:54:07Z",
+   "alerted": false
+  }
+ },
+ "alerts": {},
+ "circuit_breakers": {},
+ "standings_cache": {},
+ "publish_blocked_until": null,
+ "recent_titles": [
+  {
+   "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
+   "at": "2026-12-13T03:54:37Z",
+   "status": "encolada"
+  },
+  {
+   "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cómo recordó River a Coudet luego de ganar el Clausura",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Longoria habló por primera vez: qué dijo de Ponzio, los refuerzos y los marginados",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Correa y su final aparte: festejo medido y saludo a los jugadores de Rosario Central",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ponzio: los saludos a Arruabarrena y Gallardo y las frases más fuertes",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rivero y el emotivo respaldo para Martínez Quarta: \"Pasamos casi lo mismo...\"",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Espíndola, la figura de 18 años: los elogios de Ponzio y Almada y \"hace un año miraba los partidos desde casa\"",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El picante posteo de River con una chicana para Boca tras el título: \"Feliz día...\"",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La confesión de Gonzalo Montiel luego de ganar el título: \"Jugué desgarrado\"",
+   "at": "2026-12-13T03:54:07Z",
+   "status": "descartada"
+  }
+ ],
+ "news_pending": [],
+ "rate_limit_hits": [],
+ "collab_pending": 0,
+ "first_live_date_py": null
+}
