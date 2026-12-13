@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T13:52:10Z",
+ "updated_at": "2026-12-13T14:01:40Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 1,
@@ -39,6 +39,11 @@
    "last_done_date_py": "2026-12-13",
    "attempts": 0,
    "last_attempt_at": "2026-12-13T10:59:19Z"
+  },
+  "historia_11": {
+   "last_done_date_py": "2026-12-13",
+   "attempts": 0,
+   "last_attempt_at": null
   }
  },
  "fixtures": {
@@ -937,7 +942,47 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:paraguay-copa-america-1979:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-13T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:paraguay-copa-america-1979:2026-12-13",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-13T15:30:00Z",
+    "title": "Paraguay campeón de América 1979",
+    "high": false,
+    "topic_key": "paraguay-copa-america-1979",
+    "entity": "seleccion-paraguay-1979",
+    "template": "historia",
+    "data": {
+     "tema": "Paraguay campeón de América 1979",
+     "facts": [
+      "Paraguay ganó la Copa América de 1979.",
+      "En la final se enfrentó a Chile.",
+      "Fue el segundo título continental de la selección paraguaya, después del de 1953."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa América",
+     "foto": null,
+     "equipo": null,
+     "entity": "seleccion-paraguay-1979",
+     "formato": "historia",
+     "fondos": [
+      "1979 Copa América",
+      "Estadio Defensores del Chaco",
+      "Paraguay national football team 1979"
+     ],
+     "topic_key": "paraguay-copa-america-1979"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13"
@@ -948,19 +993,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33d37-wIsYROnH59P2+5t5R9MTDzY8usI\"",
-   "modified": "Sun, 13 Dec 2026 13:49:27 GMT",
+   "etag": "W/\"33d37-Tl/2tzxwLYG+r1YRh1PT5Y4AWfI\"",
+   "modified": "Sun, 13 Dec 2026 13:56:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c4-2rtSyB+O510frVtleD8dgJdAfTE\"",
+   "etag": "W/\"2308-a6aM8MzbwEft4t5VebrAUk1saB0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "marca": {
@@ -968,15 +1013,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c2bd-h78J/9yJE2HrqueSZRvtQwuJVAI\"",
+   "etag": "W/\"bed9-G52LZaZL1PSFKuBxYf21tWaOvDg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "espn": {
@@ -992,15 +1037,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42dc-0nBZASmJxL7uSPisUR1VEylTu04\"",
+   "etag": "W/\"43ab-n7v0h4JPUVvXxO4N+VKA3v6ac4I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -1008,7 +1053,7 @@
    "modified": "Sun, 13 Dec 2026 13:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   },
   "bbc": {
@@ -1016,7 +1061,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T13:50:26Z",
+   "last_try_at": "2026-12-13T14:00:31Z",
    "alerted": false
   }
  },
