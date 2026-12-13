@@ -393,7 +393,10 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
                     break
 
         if "weekly_report" in due:
-            ctx.notifier.send("INFO", weekly_report(ctx))
+            try:
+                ctx.notifier.send("INFO", weekly_report(ctx))
+            except Exception:  # noqa: BLE001 - el reporte nunca debe frenar el run
+                log.exception("reporte semanal falló")
             mark_done(ctx.state, "weekly_report", ctx.today_py)
         if "daily_summary" in due:
             ctx.notifier.send("INFO", build_summary(ctx))

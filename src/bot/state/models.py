@@ -155,6 +155,7 @@ class State(_M):
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
+    weekly_followers: dict[str, Any] = Field(default_factory=dict)   # foto de seguidores del último reporte
 
     def task(self, name: str) -> TaskState:
         if name not in self.tasks:
