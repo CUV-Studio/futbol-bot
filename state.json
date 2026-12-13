@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T21:30:36Z",
+ "updated_at": "2026-12-13T21:40:38Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 7,
   "published_high_post": 1,
   "last_published_at": "2026-12-13T21:21:09Z",
-  "anthropic_cost_usd": 0.82022,
+  "anthropic_cost_usd": 0.85388,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -299,9 +299,9 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-13T21:40:23Z",
    "kickoff_utc": "2026-12-13T20:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Real Madrid",
    "away": "Osasuna",
    "finished_seen_at": null,
@@ -491,7 +491,7 @@
    "league_name": "French Ligue 1",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-13T21:30:31Z",
+   "last_poll_at": "2026-12-13T21:40:23Z",
    "kickoff_utc": "2026-12-13T19:45:00Z",
    "status": "2H",
    "home": "Lyon",
@@ -3331,19 +3331,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2e023-++krEZicj5kv5S/hBb3jTAQPXwg\"",
-   "modified": "Sun, 13 Dec 2026 21:29:03 GMT",
+   "etag": "W/\"2fce1-3s3+3dG4XDEPnohvA+iKWazIpGI\"",
+   "modified": "Sun, 13 Dec 2026 21:38:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24a6-cV2c61+YdgPtSA0zIY/PEAp74rc\"",
+   "etag": "W/\"23e1-UGDKZqvC4RYftskCTSFblWQ8Ojk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "marca": {
@@ -3351,15 +3351,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ba44-Folbv7lu0caXdPDbO6cBq3WSepg\"",
+   "etag": "W/\"b916-Xu0up6cAlnkA8Ygkstp4yzm8Jng\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "espn": {
@@ -3375,7 +3375,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "as_int": {
@@ -3383,15 +3383,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1034d504ee3a5bae93ff0bb2bb14df24\"",
-   "modified": "Sun, 13 Dec 2026 21:00:14 GMT",
+   "etag": "W/\"6bce70f00811c99fc9994280edfa60bd\"",
+   "modified": "Sun, 13 Dec 2026 21:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "bbc": {
@@ -3399,23 +3399,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebd-yaD4b2qTq0q4+uYdHS2hACFjIu4\"",
-   "modified": "Sun, 13 Dec 2026 21:22:18 GMT",
+   "etag": "W/\"bb7b-kicxlI4uiRBbjuGLfdShBEwhyww\"",
+   "modified": "Sun, 13 Dec 2026 21:36:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87df4-ixcUuSsz/0KB1LujprDWCGIByRo\"",
-   "modified": "Sun, 13 Dec 2026 21:22:47 GMT",
+   "etag": "W/\"8669b-o2wO+bqT0dOawTVe/3uIQZvNwNg\"",
+   "modified": "Sun, 13 Dec 2026 21:38:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   },
   "apf_news": {
@@ -3423,7 +3423,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T21:30:31Z",
+   "last_try_at": "2026-12-13T21:40:25Z",
    "alerted": false
   }
  },
@@ -3746,7 +3746,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 38,
+    "clasificacion": 40,
     "redaccion": 11,
     "audio": 3
    }
@@ -5106,6 +5106,76 @@
   {
    "title": "Resumen y goles del Crystal Palace vs Manchester United, jornada 15 de Premier League",
    "at": "2026-12-13T21:30:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Recoleta arma su plan 2027: Bruno Valdez en el radar, “dos planteles” y un mercado movido",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El hijo de un campeón del mundo firmó en Ferro",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Encuesta Olé: ¿quién ganará el Trofeo de Campeones?",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Man Utd stay in relegation zone after defeat to bottom side Palace",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Brighton end winless run with victory against Everton",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así acaba la jornada 15 en Tercera Federación. Todos los partidos",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gordon desvela lo que más le cuesta asimilar en la Liga",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Acaba la jornada en la máxima categoría juvenil. Triunfo del Barça en Girona y derrota del Sabadell",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bernardo Silva pone tierra de por medio",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pochettino y el United se la pegan contra el colista",
+   "at": "2026-12-13T21:40:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Sabemos los penaltis que le pitan al Madrid\"",
+   "at": "2026-12-13T21:40:25Z",
    "status": "descartada"
   }
  ],
