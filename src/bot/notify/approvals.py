@@ -123,9 +123,11 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
     if r.status_code != 200:
         log.warning("telegram getUpdates respondió %s (¿hay un webhook configurado?)", r.status_code)
         return 0
+    updates = (r.json() or {}).get("result", []) or []
+    log.info("telegram: %s actualizaciones nuevas (offset %s)", len(updates), offset)
     applied = 0
     by_token = {j.approval_token: j for j in ctx.state.jobs.values() if getattr(j, "approval_token", "")}
-    for upd in (r.json() or {}).get("result", []) or []:
+    for upd in updates:
         uid = int(upd.get("update_id", 0))
         ctx.state.tg_update_offset = max(int(getattr(ctx.state, "tg_update_offset", 0) or 0), uid)
         cq = upd.get("callback_query") or {}
@@ -140,6 +142,7 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         job = by_token.get(tok)
         if job is None:
             status = "GONE"
+            log.info("botón de una pieza que ya no está en el estado (%s)", action)
         elif job.state in TERMINAL and job.approval in ("", "DRY"):
             status = "APPROVED_DRY" if action == "ap" else "REJECTED"
         elif job.approval != "PENDING":
