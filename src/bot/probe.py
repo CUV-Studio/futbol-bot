@@ -19,6 +19,25 @@ def run_probe(settings: Settings) -> list[str]:
     today = clock.today_local()
     out = [f"Prueba de fuentes — {today.isoformat()} (hora PY)"]
 
+    from .sources.espn import ESPN
+    espn = ESPN(settings.leagues)
+    out.append("\n[ESPN gratis] partidos por liga (hoy y próximos 7 días · tabla):")
+    from datetime import timedelta
+    for slug, lid in espn.map.items():
+        name = next((lg["name"] for lg in settings.leagues if int(lg["id"]) == lid), slug)
+        try:
+            today_n = len(espn.fixtures_by_date_slug(slug, today))
+            week = [f for d in range(1, 8) for f in espn.fixtures_by_date_slug(slug, today + timedelta(days=d))]
+            past = [f for d in range(1, 15) for f in espn.fixtures_by_date_slug(slug, today - timedelta(days=d))]
+            last = max((f["fixture"]["date"][:10] for f in past if f["goals"]["home"] is not None), default="-")
+            nxt = min((f["fixture"]["date"][:10] for f in week), default="-")
+            table = espn.standings(lid, None)
+            rows = sum(len(g) for t in table for g in t["league"]["standings"])
+            out.append(_line(True, f"{name}: {today_n} hoy · próximos 7 días: {len(week)} (primero {nxt}) · "
+                                   f"últimos 14 días: {len(past)} (último resultado {last}) · tabla: {rows} equipos"))
+        except Exception as exc:  # noqa: BLE001
+            out.append(_line(False, f"{name}: {exc}"))
+
     from .sources.thesportsdb import TheSportsDB
     tsdb = TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")
     out.append("\n[TheSportsDB gratis] partidos de hoy por liga:")

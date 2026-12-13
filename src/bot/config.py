@@ -63,7 +63,7 @@ class Settings:
     collaborators: list[str] = field(default_factory=list)
     collab_pillars: set[str] = field(default_factory=set)
     env: dict[str, str] = field(default_factory=dict)
-    sports_provider: str = "thesportsdb"   # thesportsdb (gratis) | apifootball | none
+    sports_provider: str = "auto"          # auto (ESPN gratis + TheSportsDB de respaldo) | espn | thesportsdb | apifootball | none
     llm_provider: str = "template"         # gemini (gratis) | claude | template (sin IA)
     media_host: str = "github"             # github (gratis, rama bot-media) | cloudinary
 
@@ -155,9 +155,9 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         p.strip().upper() for p in env.get("COLLAB_PILLARS", "POST_PARTIDO,HISTORIA_DATO").split(",") if p.strip()
     }
 
-    sports = env.get("SPORTS_PROVIDER", "").strip().lower() or "thesportsdb"
-    if sports not in {"thesportsdb", "apifootball", "none"}:
-        raise ConfigError(f"SPORTS_PROVIDER inválido: {sports} (thesportsdb | apifootball | none)")
+    sports = env.get("SPORTS_PROVIDER", "").strip().lower() or "auto"
+    if sports not in {"auto", "espn", "thesportsdb", "apifootball", "none"}:
+        raise ConfigError(f"SPORTS_PROVIDER inválido: {sports} (auto | espn | thesportsdb | apifootball | none)")
     llm = env.get("LLM_PROVIDER", "").strip().lower()
     if not llm:   # automático: el gratuito si hay clave, si no Claude, si no plantillas
         llm = "gemini" if env.get("GEMINI_API_KEY") else "claude" if env.get("ANTHROPIC_API_KEY") else "template"

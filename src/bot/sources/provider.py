@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 from datetime import date
-from typing import Any, Protocol
+from typing import Any, Protocol, cast
 
 from ..config import Settings
 
@@ -29,6 +29,14 @@ def make_provider(settings: Settings, on_remaining: Callable[[int], None] | None
         from .apifootball import ApiFootball
         return ApiFootball(settings.secret("API_FOOTBALL_KEY"), str(settings.get("apifootball", "base_url")),
                            on_remaining=on_remaining)
+    if name in ("espn", "auto"):
+        from .espn import ESPN, FallbackProvider
+        espn = ESPN(settings.leagues)
+        if name == "espn":
+            return espn
+        from .thesportsdb import TheSportsDB
+        return cast(SportsProvider, FallbackProvider(
+            espn, TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")))
     if name == "thesportsdb":
         from .thesportsdb import TheSportsDB
         return TheSportsDB(settings.leagues, settings.secret("THESPORTSDB_KEY") or "123")

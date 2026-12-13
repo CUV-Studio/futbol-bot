@@ -40,7 +40,7 @@ jobs:
       ANTHROPIC_DAILY_BUDGET_USD: ${{ vars.ANTHROPIC_DAILY_BUDGET_USD }}
       DAILY_CAP: ${{ vars.DAILY_CAP }}
       LAUNCH_DATE: ${{ vars.LAUNCH_DATE }}
-      SPORTS_PROVIDER: ${{ vars.SPORTS_PROVIDER || 'thesportsdb' }}
+      SPORTS_PROVIDER: ${{ vars.SPORTS_PROVIDER || 'auto' }}
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
       MEDIA_HOST: ${{ vars.MEDIA_HOST || 'github' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
