@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+/* Historia vertical de Instagram (1080x1920): la portada del post, grande, con fondo desenfocado de la misma imagen,
+   etiqueta del tipo de pieza arriba y la invitación a ver el post abajo. Zonas seguras: 250 px arriba y abajo. */
+@font-face { font-family: "Oswald"; src: url("{{ fonts.oswald }}") format("woff2"); font-weight: 200 700; }
+@font-face { font-family: "Inter"; src: url("{{ fonts.inter }}") format("woff2"); font-weight: 100 900; }
+:root { --primary: {{ theme.primary }}; --accent: {{ theme.accent }}; --highlight: {{ theme.highlight }};
+  --deep: color-mix(in srgb, var(--primary) 55%, #000); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--deep); font-family: "Inter", sans-serif; color: #fff; }
+.bg { position: absolute; inset: -60px; background: url("{{ cover }}") center / cover; filter: blur(42px) saturate(1.2) brightness(.45); }
+.tint { position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--primary) 70%, transparent),
+  transparent 35%, transparent 65%, color-mix(in srgb, var(--deep) 92%, transparent)); }
+.top { position: absolute; top: 250px; left: 0; right: 0; text-align: center; }
+.pill { display: inline-block; background: var(--accent); color: var(--deep); font-family: "Oswald"; font-weight: 700;
+  font-size: 46px; letter-spacing: 3px; text-transform: uppercase; padding: 10px 34px; border-radius: 999px; }
+.card { position: absolute; left: 90px; top: 360px; width: 900px; height: 1125px; border-radius: 28px; overflow: hidden;
+  box-shadow: 0 40px 90px rgba(0,0,0,.65), 0 0 0 4px color-mix(in srgb, var(--accent) 70%, transparent); }
+.card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bottom { position: absolute; left: 0; right: 0; top: 1540px; text-align: center; padding: 0 80px; }
+.cta { font-family: "Oswald"; font-weight: 600; font-size: 58px; line-height: 1.05; text-transform: uppercase; }
+.cta span { color: var(--highlight); }
+.handle { margin-top: 18px; font-size: 34px; font-weight: 600; opacity: .85; letter-spacing: .5px; }
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="tint"></div>
+<div class="top"><span class="pill">{{ label }}</span></div>
+<div class="card"><img src="{{ cover }}" alt=""></div>
+<div class="bottom"><div class="cta">{{ cta_html }}</div><div class="handle">{{ handle }}</div></div>
+</body>
+</html>

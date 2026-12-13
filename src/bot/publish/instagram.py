@@ -42,6 +42,11 @@ class InstagramPublisher:
             data["collaborators"] = json.dumps(collaborators)
         return str(self.g.post(f"{self.uid}/media", data, context="ig.create_image")["id"])
 
+    def create_story(self, image_url: str) -> str:
+        """Contenedor de historia (media_type=STORIES). Las historias no llevan caption ni collaborators."""
+        data = {"image_url": image_url, "media_type": "STORIES"}
+        return str(self.g.post(f"{self.uid}/media", data, context="ig.create_story")["id"])
+
     def create_carousel_item(self, image_url: str) -> str:
         data = {"image_url": image_url, "is_carousel_item": "true"}
         return str(self.g.post(f"{self.uid}/media", data, context="ig.create_child")["id"])

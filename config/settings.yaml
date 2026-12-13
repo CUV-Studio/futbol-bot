@@ -172,6 +172,15 @@ render:
     - {slide: "Guardalo para tenerlo a mano 🔖", caption: "🔖 Guardalo para después."}
     - {slide: "Dejanos tu opinión en comentarios 💬", caption: "💬 ¿Vos qué decís? Te leemos."}
 
+# Historias verticales de Instagram (APAGADAS por defecto; variable HISTORIAS_IG=true o activa: true).
+# Después de cada post publicado sale una historia 1080x1920 con su portada y la invitación a verlo en el perfil.
+historias:
+  activa: false
+  pilares: [NOTICIA, POST_PARTIDO, PREVIA, HISTORIA_DATO]
+  max_por_dia: 6
+  max_horas: 6              # solo posts publicados hace menos de esto
+  tambien_facebook: false   # además, como historia de la Página de Facebook
+
 media:
   folder: football-bot
   github_branch: bot-media        # rama del propio repo donde se alojan los JPEG (modo gratis)

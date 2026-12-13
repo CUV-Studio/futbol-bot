@@ -468,6 +468,10 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
                     ctx.state.queue.extend(selected[i + 1 :])
                     break
 
+        if not settings.paused and publishing_allowed(ctx) and not ctx.needs_browser:
+            from .publish import stories
+            stories.publish_pending(ctx)   # historias verticales de lo recién publicado (si están prendidas)
+
         if "weekly_report" in due:
             ctx.notifier.send("INFO", weekly_report(ctx))
             mark_done(ctx.state, "weekly_report", ctx.today_py)

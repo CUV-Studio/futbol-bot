@@ -100,6 +100,9 @@ class Job(_M):
     last_error: str | None = None
     render_attempts: int = 0
     counted: bool = False         # ya sumó al tope diario
+    story_status: str = ""        # historia vertical: "" | PUBLISHING | DONE | DRY | SKIPPED | FAILED
+    story_ig_id: str | None = None
+    story_at: str | None = None
     approval: str = ""            # modo aprobación: "" | PENDING | APPROVED | REJECTED | EXPIRED
     approval_token: str = ""
     approval_msg_id: int | None = None
