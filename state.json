@@ -6,7 +6,7 @@
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
-  "anthropic_cost_usd": 0.03251,
+  "anthropic_cost_usd": 0.04403,
   "apifootball_remaining": null,
   "discarded": [],
   "breaker_opens": 0
@@ -90,18 +90,124 @@
    "render_attempts": 0,
    "counted": true,
    "errors": 0
+  },
+  "HIST:maracanazo-1950:2026-12-13": {
+   "dedupe_key": "HIST:maracanazo-1950:2026-12-13",
+   "pillar": "HISTORIA_DATO",
+   "state": "DONE",
+   "created_at": "2026-12-13T04:04:42Z",
+   "updated_at": "2026-12-13T04:04:47Z",
+   "title": "El Maracanazo",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-13T05:34:00Z",
+   "topic_key": "maracanazo-1950",
+   "entity": "seleccion-uruguay",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Una cita histórica en el Maracaná",
+      "cuerpo": "El 16 de julio de 1950 se disputó el encuentro entre Uruguay y Brasil en el estadio Maracaná.",
+      "dato_destacado": "16 de julio de 1950"
+     },
+     {
+      "titulo": "La ventaja inicial de Brasil",
+      "cuerpo": "El conjunto de Brasil se había adelantado en el marcador con gol de Friaça.",
+      "dato_destacado": "Gol de Friaça"
+     },
+     {
+      "titulo": "El empate de Schiaffino",
+      "cuerpo": "Uruguay no se quedó atrás y Juan Alberto Schiaffino marcó el gol del empate.",
+      "dato_destacado": "Juan Alberto Schiaffino"
+     },
+     {
+      "titulo": "El gol del triunfo",
+      "cuerpo": "Alcides Ghiggia marcó el tanto de la victoria que selló el 2-1 para Uruguay frente a Brasil.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Uruguay campeón del mundo",
+      "cuerpo": "Con ese resultado definitivo, Uruguay se consagró campeón de la Copa del Mundo 1950.",
+      "dato_destacado": "Copa del Mundo 1950"
+     }
+    ],
+    "caption": "Una de las mayores hazañas en la historia del fútbol: el Maracanazo. ⚽\n\nEl 16 de julio de 1950, Uruguay superó 2-1 a Brasil en el mítico estadio Maracaná. Tras el gol inicial de Friaça, los tantos de Juan Alberto Schiaffino y Alcides Ghiggia consagraron a Uruguay como campeón de la Copa del Mundo 1950. 🏆\n\n¿Qué te parece este recordado hito de los mundiales? Contanos en los comentarios.",
+    "hashtags": [
+     "Maracanazo",
+     "CopaDelMundo1950",
+     "Uruguay",
+     "Brasil",
+     "Maracana",
+     "HistoriaDelFutbol",
+     "FIFA"
+    ],
+    "datos_usados": [
+     "Fecha y lugar: 16 de julio de 1950 en el estadio Maracaná",
+     "Resultado final: Uruguay le ganó 2-1 a Brasil",
+     "Gol inicial de Brasil: Friaça",
+     "Gol del empate: Juan Alberto Schiaffino",
+     "Gol del triunfo: Alcides Ghiggia",
+     "Consagración: Uruguay campeón de la Copa del Mundo 1950"
+    ]
+   },
+   "data": {
+    "tema": "El Maracanazo",
+    "facts": [
+     "El 16 de julio de 1950 Uruguay le ganó 2-1 a Brasil en el estadio Maracaná.",
+     "Brasil se había adelantado con gol de Friaça.",
+     "Juan Alberto Schiaffino empató y Alcides Ghiggia marcó el gol del triunfo.",
+     "Con ese resultado Uruguay se consagró campeón de la Copa del Mundo 1950."
+    ],
+    "fuente": "FIFA - Copa Mundial 1950"
+   },
+   "caption_ig": "Una de las mayores hazañas en la historia del fútbol: el Maracanazo. ⚽\n\nEl 16 de julio de 1950, Uruguay superó 2-1 a Brasil en el mítico estadio Maracaná. Tras el gol inicial de Friaça, los tantos de Juan Alberto Schiaffino y Alcides Ghiggia consagraron a Uruguay como campeón de la Copa del Mundo 1950. 🏆\n\n¿Qué te parece este recordado hito de los mundiales? Contanos en los comentarios.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Maracanazo #CopaDelMundo1950 #Uruguay #Brasil #Maracana #HistoriaDelFutbol #FIFA · ref 88AB",
+   "caption_fb": "Una de las mayores hazañas en la historia del fútbol: el Maracanazo. ⚽\n\nEl 16 de julio de 1950, Uruguay superó 2-1 a Brasil en el mítico estadio Maracaná. Tras el gol inicial de Friaça, los tantos de Juan Alberto Schiaffino y Alcides Ghiggia consagraron a Uruguay como campeón de la Copa del Mundo 1950. 🏆\n\n¿Qué te parece este recordado hito de los mundiales? Contanos en los comentarios.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Maracanazo #CopaDelMundo1950 #Uruguay",
+   "ref": "88AB",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maracanazo-1950_2026-12-13/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maracanazo-1950_2026-12-13/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maracanazo-1950_2026-12-13/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maracanazo-1950_2026-12-13/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maracanazo-1950_2026-12-13/slide_5.jpg"
+   ],
+   "media_urls": [],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "SKIPPED",
+   "ig_status": "SKIPPED",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": true,
+   "errors": 0
   }
  },
  "queue": [],
- "topics": {},
- "entities": {},
+ "topics": {
+  "maracanazo-1950": "2026-12-13"
+ },
+ "entities": {
+  "seleccion-uruguay": "2026-12-13"
+ },
  "feeds": {
   "abc_deportes": {
    "etag": "W/\"32ef7-b2tEPZZeXNBOVIbZw5LiHblK9qc\"",
    "modified": "Sun, 13 Dec 2026 03:56:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:03:45Z",
+   "last_try_at": "2026-12-13T04:04:19Z",
    "alerted": false
   },
   "ole": {
@@ -109,7 +215,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:03:45Z",
+   "last_try_at": "2026-12-13T04:04:19Z",
    "alerted": false
   },
   "marca": {
@@ -117,7 +223,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:03:45Z",
+   "last_try_at": "2026-12-13T04:04:19Z",
    "alerted": false
   },
   "as": {
@@ -125,7 +231,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:03:45Z",
+   "last_try_at": "2026-12-13T04:04:19Z",
    "alerted": false
   },
   "espn": {
@@ -133,7 +239,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T04:03:45Z",
+   "last_try_at": "2026-12-13T04:04:19Z",
    "alerted": false
   }
  },
