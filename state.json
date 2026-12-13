@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-13T18:03:29Z",
+ "updated_at": "2026-12-13T18:10:55Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-13T17:41:03Z",
-  "anthropic_cost_usd": 0.50415,
+  "anthropic_cost_usd": 0.51745,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -558,14 +558,14 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-13T18:03:18Z",
+   "last_poll_at": "2026-12-13T18:10:40Z",
    "kickoff_utc": "2026-12-13T15:30:00Z",
    "status": "FT",
    "home": "Moreirense",
    "away": "Famalicao",
    "finished_seen_at": "2026-12-13T18:03:18Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2514054,
@@ -2448,6 +2448,44 @@
  },
  "queue": [
   {
+   "dedupe_key": "NEWS:53ead28beaa4a5673bdb45e20b7c8cf9f4b3dc49",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-13T20:54:20Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:53ead28beaa4a5673bdb45e20b7c8cf9f4b3dc49",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-13T20:54:20Z",
+    "title": "A la quinta tampoco fue la vencida",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "A la quinta tampoco fue la vencida",
+     "summary": "Italia se lleva el Mundial Sub-17 con los goles de Jacopo Landi, Diego Perillo y Tommasso Casagrande.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Italia"
+     ],
+     "published": "2026-12-13T17:54:20Z",
+     "texto_fuente": "Italia se lleva el Mundial Sub-17 con los goles de Jacopo Landi, Diego Perillo y Tommasso Casagrande.\nA la quinta tampoco fue la vencida. El Mundial Sub-17 seguirá siendo la quimera del fútbol español, el único título que todavía tiene su hueco reservado en las vitrinas de la RFEF . Esta generación de la Rojita ilusionó al país con la posibilidad de completar la colección de copas, pero Italia fue mucha Italia . La pequeña Azzurra ya ganó el pasado Europeo Sub-17 y repite triunfo en la Copa del Mundo de Qatar demostrando que los problemas del fútbol italiano no residen en la ausencia de talento, sino en un problema estructural mucho más profundo. A España le queda la tranquilidad de saber que el futuro está asegurado. Este mismo año se ganó un Europeo Sub-19, un Mundial Sub-15 y se ha alcanzado una final del Mundial Sub-17. No hay motivos para llorar y sí mucho por lo que sonreír.\nLa suplencia de Emeka fue la gran sorpresa de Cubillo en el once. El del Granada siempre fue titular salvo en la goleada a Fiyi en el segundo partido y se le fue notando la fatiga a medida que avanzaba el torneo. La alternancia de Rafa Cruz e Ïu Martínez les hizo llegar más frescos y ocuparon los extremos. El resto del once fue el habitual, con Imga en el banquillo, al que no se esperaba de inicio bajo ninguna circunstancia tras recuperarse de una lesión que le apartó del equipo.\nItalia , por su parte, salió con su equipo de gala, con Pirello y Croci , su hombre estrella, formando dupla de ataque y un rombo en el medio que facilitaba su juego directo tras recuperación. Tanto que en la primera pérdida de España, Perillo buscó rápidamente a Landi a la espalda de la defensa y el mediapunta adelantó a la Azzurra con un disparo raso cruzado desde el interior del área.\nUn golpe directo a la barbilla en el primer asalto que no tumbó a la Rojita, que devolvió el derechazo de inmediato. Ni tres minutos pasaron cuando Ïu Martínez intentó deshacerse en el área de Albini con un control orientado y el defensa interceptó el balón con la mano. El árbitro no pitó nada, pero Cubillo pidió revisión y acabó entrando en razón: penalti claro. A Tunkara no le temblaron las piernas y empató desde los once metros.\nTras un inicio vertiginoso, el ritmo no frenó. Landi mandó un balón al poste al cuarto de hora y España bajó su bloque para evitar otra contra mortal, aunque ello implicara empezar cada jugada muy lejos del área rival. No fue un problema para la Selección , que no necesita galopar, si no ir al",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/a-la-quinta-tampoco-fue-la-vencida-f202612-n/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/a-la-quinta-tampoco-fue-la-vencida-f202612-n/"
+    }
+   }
+  },
+  {
    "dedupe_key": "PREVIA:2494145",
    "pillar": "PREVIA",
    "priority_score": 70,
@@ -2554,6 +2592,138 @@
     "n_slides": 1,
     "meta": {
      "fixture_id": 2506324
+    }
+   }
+  },
+  {
+   "dedupe_key": "POST:2514054",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-14T00:03:18Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:2514054",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-14T00:03:18Z",
+    "title": "Moreirense 2-2 Famalicao",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 2514054,
+     "status": "FT",
+     "kickoff_utc": "2026-12-13T15:30:00Z",
+     "hora_py": "12:30",
+     "fecha_py": "domingo 13/12",
+     "date_py": "2026-12-13",
+     "venue": "Estádio Comendador Joaquim de Almeida Freitas",
+     "city": null,
+     "league": {
+      "id": 94,
+      "name": "Portuguese Primeira Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+      "round": "Fecha 14",
+      "season": "2026-2027",
+      "country": "Portugal"
+     },
+     "home": {
+      "id": 134112,
+      "name": "Moreirense",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
+     },
+     "away": {
+      "id": 136854,
+      "name": "Famalicao",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
+     },
+     "goals": {
+      "home": 2,
+      "away": 2
+     },
+     "penalties": null,
+     "events": [
+      {
+       "minute": "11",
+       "type": "goal",
+       "player": "Georgios Koutsias",
+       "team": "away",
+       "assist": "Pedro Bondo Francisco"
+      },
+      {
+       "minute": "45",
+       "type": "goal",
+       "player": "Leonardo Vonic",
+       "team": "home"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "19",
+       "player": "Guilherme Liberato Tomás de Aquino",
+       "team": "home"
+      },
+      {
+       "minute": "42",
+       "player": "Dinis Casals Namura Borges Pinto",
+       "team": "home"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Porto",
+       "team_id": 134114,
+       "points": 37,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Benfica",
+       "team_id": 134108,
+       "points": 34,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Sporting CP",
+       "team_id": 135708,
+       "points": 27,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Santa Clara",
+       "team_id": 136192,
+       "points": 25,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Arouca",
+       "team_id": 134387,
+       "points": 22,
+       "played": 14,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 2514054
     }
    }
   },
@@ -2757,15 +2927,15 @@
    "modified": "Sun, 13 Dec 2026 18:02:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bf-nm0dSOKl4SP3jJtIVcWQ1Wp8G0w\"",
+   "etag": "W/\"23bf-MZQp3DEtgrCMX1RZ85K98S5L40g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "marca": {
@@ -2773,15 +2943,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b246-904dqcLhKufomRAsfLbZmySOwIY\"",
+   "etag": "W/\"b4c6-2d9TKbUMvN6jHse9kw/LHtmBt+s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "espn": {
@@ -2797,7 +2967,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "as_int": {
@@ -2805,7 +2975,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2813,7 +2983,7 @@
    "modified": "Sun, 13 Dec 2026 18:00:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "bbc": {
@@ -2821,23 +2991,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"127df-DgpL+2Bnm2iR7uHk7/7cSgWr+4E\"",
-   "modified": "Sun, 13 Dec 2026 18:00:16 GMT",
+   "etag": "W/\"10759-bu5Ugf5nbFRN1PDKiX6+lXHjC+0\"",
+   "modified": "Sun, 13 Dec 2026 18:08:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88a20-InWL1citokntx6lEjh9UZJ1gKwg\"",
-   "modified": "Sun, 13 Dec 2026 18:00:32 GMT",
+   "etag": "W/\"88a20-Fc2WPmjPCYIGFFl4OGZiZn7Jmd0\"",
+   "modified": "Sun, 13 Dec 2026 18:08:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -2845,7 +3015,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-13T18:03:22Z",
+   "last_try_at": "2026-12-13T18:10:49Z",
    "alerted": false
   }
  },
@@ -3018,13 +3188,82 @@
      }
     }
    ]
+  },
+  "94": {
+   "date_py": "2026-12-13",
+   "raw": [
+    {
+     "league": {
+      "id": 94,
+      "standings": [
+       [
+        {
+         "rank": 1,
+         "team": {
+          "id": 134114,
+          "name": "Porto"
+         },
+         "points": 37,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 2,
+         "team": {
+          "id": 134108,
+          "name": "Benfica"
+         },
+         "points": 34,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 3,
+         "team": {
+          "id": 135708,
+          "name": "Sporting CP"
+         },
+         "points": 27,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 4,
+         "team": {
+          "id": 136192,
+          "name": "Santa Clara"
+         },
+         "points": 25,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 5,
+         "team": {
+          "id": 134387,
+          "name": "Arouca"
+         },
+         "points": 22,
+         "all": {
+          "played": 14
+         }
+        }
+       ]
+      ]
+     }
+    }
+   ]
   }
  },
  "ai_quota": {
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14,
+    "clasificacion": 15,
     "redaccion": 6,
     "audio": 3
    }
@@ -3768,6 +4007,36 @@
   {
    "title": "1-1: Empate final en Riazor con error clamoroso de Unai Simón y autogol del Dépor",
    "at": "2026-12-13T18:03:22Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El error decisivo de Tunkara en el 1-2 de Italia que dejó esta espectacular reacción: honor al equipo",
+   "at": "2026-12-13T18:10:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A la quinta tampoco fue la vencida",
+   "at": "2026-12-13T18:10:55Z",
+   "status": "encolada"
+  },
+  {
+   "title": "A la quinta tampoco fue la vencida",
+   "at": "2026-12-13T18:10:49Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Un jugador del Recre insulta al árbitro y el delegado no lo identifica",
+   "at": "2026-12-13T18:10:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Le Tissier scores at both ends as Man Utd are held by Brighton",
+   "at": "2026-12-13T18:10:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Crystal Palace hold defending champions Man City in entertaining draw",
+   "at": "2026-12-13T18:10:49Z",
    "status": "descartada"
   }
  ],
