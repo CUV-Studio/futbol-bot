@@ -323,3 +323,10 @@ def test_texto_despues_de_rechazo_rehace_el_pedido(ctx: Context, tmp_path: Path)
     q = pedido.queued(ctx)[0]
     assert q.candidate["data"]["nota_editor"].startswith("Ok, armalo") and q.candidate["data"]["origen"] == "rehacer"
     assert "Lo rehago" in json.loads(r["msg"].calls.last.request.content)["text"]
+
+
+def test_protagonista_sale_del_comienzo_del_dato() -> None:
+    assert pedido.protagonist("Edu Nascimento (Brasil) llegó en febrero de 2024 desde Coritiba.") == "Edu Nascimento"
+    assert pedido.protagonist("Harold Santiago Mosquera: 7 partidos y 275 minutos") == "Harold Santiago Mosquera"
+    assert pedido.protagonist("Se jugó en el Defensores del Chaco") == ""
+    assert pedido.protagonist("Llegó en 2025 y jugó 2 partidos") == ""

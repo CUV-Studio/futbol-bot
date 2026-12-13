@@ -78,6 +78,25 @@ def restates(fact: str, tema: str) -> bool:
     return len(fw & tw) / len(fw) >= 0.5 and len(fw - tw) <= 3
 
 
+NAME_RE = re.compile(r"^\s*((?:[A-ZÁÉÍÓÚÑ][\wáéíóúñü'’.-]+\s+){1,3}[A-ZÁÉÍÓÚÑ][\wáéíóúñü'’-]+)")
+NOT_NAMES = {"el", "la", "los", "las", "en", "un", "una", "con", "su", "del", "de", "para", "por", "tras", "hasta"}
+
+
+def protagonist(fact: str) -> str:
+    """'Edu Nascimento (Brasil) llegó…' o 'Edu Nascimento: llegó…' → 'Edu Nascimento' (o "" si no empieza por
+    un nombre de al menos dos palabras con mayúscula)."""
+    head = fact.split(":", 1)[0] if ":" in fact[:60] else fact
+    m = NAME_RE.match(head)
+    if not m:
+        return ""
+    words = m.group(1).split()
+    while words and words[-1].lower().strip(".") in NOT_NAMES:
+        words.pop()
+    if len(words) < 2 or words[0].lower() in NOT_NAMES:
+        return ""
+    return " ".join(words)
+
+
 def is_list_request(tema: str) -> bool:
     return bool(LIST_RE.search(tema or ""))
 
@@ -181,6 +200,9 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     }
     if texto_fuente:
         data["texto_fuente"] = texto_fuente
+    if is_list_request(tema) and formato != "post":
+        # lista: cada dato es de un protagonista → su foto va en su slide (o ninguna cara, nunca otra)
+        data["protagonistas"] = [protagonist(f) for f in facts[: n - 1]]
     if req.get("nota"):
         data["nota_editor"] = str(req["nota"])[:300]   # cómo lo quiere (no agrega datos)
     hours = float(ctx.settings.get("pedidos", "expire_hours", 24))
