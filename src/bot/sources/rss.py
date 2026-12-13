@@ -130,10 +130,14 @@ class RSSReader:
                 st.status, st.alerted = "ok", False
             st.etag = r.headers.get("etag")
             st.modified = r.headers.get("last-modified")
+            # feeds generales: link_contains deja solo las notas de deportes (no gasta cupo de IA en el resto)
+            must = [str(x).lower() for x in f.get("link_contains") or []]
             for e in parsed.entries[:30]:
                 link = e.get("link") or ""
                 title = (e.get("title") or "").strip()
                 if not link or not title:
+                    continue
+                if must and not any(m in link.lower() for m in must):
                     continue
                 summary = TAG_RE.sub(" ", e.get("summary") or e.get("description") or "")
                 items.append(NewsItem(
