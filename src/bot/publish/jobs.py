@@ -311,7 +311,11 @@ class JobRunner:
                 except Exception as exc:  # noqa: BLE001 - un escudo nunca frena una pieza
                     log.warning("escudos de %s: %s", job.dedupe_key, type(exc).__name__)
                 try:
+                    from ..media.feedback import avoided
+
+                    ctx.visuals.avoid = avoided(ctx.state)
                     data.update(ctx.visuals.resolve(job.pillar, data))
+                    job.visual_source = str(data.get("visual_source") or "")
                     n = len((job.piece or {}).get("slides", []) or []) or 1
                     need = n - (1 if (data.get("photo") or {}).get("uri") else 0)
                     if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0:

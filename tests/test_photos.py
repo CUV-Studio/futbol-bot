@@ -91,7 +91,7 @@ def test_visuals_noticia_foto_y_escudo(tmp_path: Path) -> None:
     extra = v.resolve("NOTICIA", {"entidades": ["Miguel Almirón", "Olimpia"]})
     assert extra["photo"]["credit"].startswith("Foto: Fotógrafo Ejemplo")
     assert extra["crest_logo"] == "https://x/olimpia.png"
-    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {"tema_visual": "estadio"}   # sin foto: ilustración propia
+    assert Visuals(None, None).resolve("NOTICIA", {"entidades": ["X"]}) == {"tema_visual": "estadio", "visual_source": "bosquejo"}   # sin foto: ilustración propia
 
 
 def test_escudo_desde_partidos_conocidos(tmp_path: Path) -> None:
@@ -321,3 +321,34 @@ def test_portada_de_resultado_con_foto_del_partido(tmp_path: Path, monkeypatch: 
     assert got["photo"]["uri"].startswith("data:image/jpeg") and got["photo"]["credit"] == "Foto: Juan Pérez, con permiso"
     # si la foto ya viene cargada, no se pisa
     assert "photo" not in v.resolve("POST_PARTIDO", {**data, "photo": {"uri": "data:x"}})
+
+
+def test_fotos_por_categoria_de_commons_y_escudo_de_api_football(tmp_path: Path) -> None:
+    seen: list[str] = []
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "commons.wikimedia.org" and p.get("generator") == "categorymembers":
+            seen.append(p.get("gcmtitle", ""))
+            pages = {"1": {"title": "File:Albirroja festejo 2026.jpg", "imageinfo": [{
+                "thumburl": "https://upload.wikimedia.org/a.jpg", "mime": "image/jpeg", "width": 1600, "height": 1000,
+                "extmetadata": {"LicenseShortName": {"value": "CC BY-SA 4.0"}, "Artist": {"value": "Ana"}}}]}}
+            return httpx.Response(200, json={"query": {"pages": pages}})
+        if req.url.host == "commons.wikimedia.org":
+            return httpx.Response(200, json={"query": {"pages": {}}})
+        if req.url.host == "v3.football.api-sports.io":
+            return httpx.Response(200, json={"response": [
+                {"team": {"name": "Olimpia", "country": "Honduras", "logo": "https://h/olimpia-hn.png"}},
+                {"team": {"name": "Olimpia", "country": "Paraguay", "logo": "https://h/olimpia-py.png"}}]})
+        if "thesportsdb" in req.url.host:
+            return httpx.Response(200, json={"teams": None})
+        return httpx.Response(200, content=_jpeg())
+
+    client = httpx.Client(transport=httpx.MockTransport(handle))
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=client)
+    pf.index["club:paraguay"] = {"logo": None, "image": None, "category": "Paraguay national football team"}
+    v = Visuals(pf, None)
+    got = v.backgrounds("NOTICIA", {"entidades": ["Paraguay"]}, 1, {}, "2026-12-13")
+    assert seen == ["Category:Paraguay national football team"] and got[0]["subject"].startswith("cat:")
+    cf = CrestFinder(tmp_path / "c.json", client=client, apifootball_key="k")
+    assert cf.find("Olimpia") == "https://h/olimpia-py.png"

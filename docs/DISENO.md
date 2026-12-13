@@ -55,3 +55,15 @@ diarios sin permiso, caras generadas por IA que parezcan reales.
 
 Toda foto libre lleva crédito en el slide y en el caption ("Foto: autor / licencia · Wikimedia Commons · editada").
 Las fotos con permiso llevan el crédito que pida el autor.
+
+## 7. Autogestión (sin subir archivos)
+
+El bot resuelve solo las imágenes; cargar fotos o escudos a mano es opcional.
+
+- **Fotos:** categoría de Commons del club o la selección (Wikidata P373), foto de la persona (P18), foto del club o
+  su estadio, foto de Commons que nombre a los dos equipos del partido. Todo con caché en la rama bot-state.
+- **Escudos:** TheSportsDB, Wikimedia (P154) y, si existe el secreto `API_FOOTBALL_KEY`, API-Football (plan gratis).
+- **Aprendizaje:** al rechazar una pieza en Telegram, el bot ofrece un motivo (📷 foto, 🎨 diseño, ✍️ texto,
+  🗑 tema). También vale escribir "❌ #abcd foto mala" o "no, foto mala" respondiendo a la pieza. Si una fuente de
+  portada acumula 4 o más respuestas y más del 60 % de rechazos por la foto, se saltea y se usa la siguiente.
+  El bosquejo con escudos y las fotos cargadas a mano nunca se saltean.

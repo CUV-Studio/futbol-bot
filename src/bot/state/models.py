@@ -105,6 +105,8 @@ class Job(_M):
     approval_msg_id: int | None = None
     approval_sent_at: str | None = None
     approval_decided_at: str | None = None
+    visual_source: str = ""       # de dónde salió la imagen de portada: propia | partido | persona | club | bosquejo
+    reject_reason: str = ""       # motivo al rechazar en Telegram: foto | diseno | texto | tema
     errors: int = 0
 
 
@@ -154,6 +156,8 @@ class State(_M):
     collab_pending: int = 0
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
+    # Aprendizaje de imágenes: por fuente de portada, cuántas se aprobaron y cuántas se rechazaron por la foto
+    visual_feedback: dict[str, dict[str, int]] = Field(default_factory=dict)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
 
     def task(self, name: str) -> TaskState:

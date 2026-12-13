@@ -216,14 +216,17 @@ class PhotoFinder:
         return None
 
     # ---- clubes y selecciones -----------------------------------------------------------
-    def find_club(self, name: str, country: str = "Q733") -> dict[str, Photo | None]:
+    def find_club(self, name: str, country: str = "Q733") -> dict[str, Any]:
         """Escudo (P154) y foto (P18 del club o de su estadio) libres de un club o selección en Wikidata/Commons."""
         key = "club:" + fold(name)
         if len(key) < 8:
             return {"logo": None, "image": None}
-        if key in self.index:
+        if key in self.index and ("category" in (self.index[key] or {}) or self.offline):
             hit = self.index[key] or {}
-            return {k: (Photo(**v) if v else None) for k, v in (("logo", hit.get("logo")), ("image", hit.get("image")))}
+            got: dict[str, Any] = {k: (Photo(**v) if v else None) for k, v in (("logo", hit.get("logo")),
+                                                                              ("image", hit.get("image")))}
+            got["category"] = hit.get("category")
+            return got
         if self.offline:
             return {"logo": None, "image": None}
         try:
@@ -231,18 +234,18 @@ class PhotoFinder:
         except (httpx.HTTPError, ValueError, KeyError) as exc:
             log.info("club %s: búsqueda falló (%s)", name, type(exc).__name__)
             return {"logo": None, "image": None}
-        self.index[key] = {k: (asdict(v) if v else None) for k, v in got.items()}
+        self.index[key] = {k: (asdict(v) if isinstance(v, Photo) else v) for k, v in got.items()}
         self._save()
         return got
 
-    def _lookup_club(self, name: str, country: str) -> dict[str, Photo | None]:
+    def _lookup_club(self, name: str, country: str) -> dict[str, Any]:
         ids: list[str] = []
         for q in (name, f"Club {name}", f"selección de fútbol de {name}"):
             for e in self._get(WIKIDATA, {"action": "wbsearchentities", "search": q, "language": "es", "uselang": "es",
                                           "type": "item", "limit": 8}).get("search", []):
                 if e.get("id") and e["id"] not in ids:
                     ids.append(str(e["id"]))
-        none: dict[str, Photo | None] = {"logo": None, "image": None}
+        none: dict[str, Any] = {"logo": None, "image": None, "category": None}
         if not ids:
             return none
         ents = self._get(WIKIDATA, {"action": "wbgetentities", "ids": "|".join(ids[:50]),
@@ -282,7 +285,9 @@ class PhotoFinder:
                                   if (p := self._commons(name, f))), None)
                     if image:
                         break
-        return {"logo": logo, "image": image}
+        cats = [((c.get("mainsnak") or {}).get("datavalue") or {}).get("value") for c in claims.get("P373", [])]
+        category = next((c for c in cats if isinstance(c, str)), None)   # categoría de Commons del club/selección
+        return {"logo": logo, "image": image, "category": category}
 
     def logo_uri(self, photo: Photo, width: int = 360) -> str | None:
         """Escudo tal cual (PNG con transparencia), como data URI. Sin duotono: no se modifica."""
@@ -313,10 +318,14 @@ class PhotoFinder:
             return [Photo(**p) for p in self.index[key] or []]
         if self.offline:
             return []
+        gen: dict[str, Any] = {"generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6,
+                               "gsrlimit": 30}
+        if query.startswith("cat:"):   # archivos de una categoría de Commons (ya son del club o la selección)
+            gen = {"generator": "categorymembers", "gcmtitle": "Category:" + query[4:], "gcmtype": "file",
+                   "gcmlimit": 40, "gcmsort": "timestamp", "gcmdir": "desc"}
         try:
             data = self._get(COMMONS, {
-                "action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
-                "gsrnamespace": 6, "gsrlimit": 30, "prop": "imageinfo|categories",
+                "action": "query", **gen, "prop": "imageinfo|categories",
                 "clshow": "!hidden", "cllimit": "max",
                 "iiprop": "url|extmetadata|mime|size", "iiurlwidth": 1200})
         except (httpx.HTTPError, ValueError) as exc:
@@ -432,8 +441,10 @@ class CrestFinder:
     """Escudo del club por nombre (TheSportsDB searchteams, gratis). Se usa tal cual, sin modificarlo."""
 
     def __init__(self, index_path: Path, key: str = "123", client: httpx.Client | None = None,
-                 offline: bool = False, country: str = "Paraguay", league_ids: list[str] | None = None) -> None:
+                 offline: bool = False, country: str = "Paraguay", league_ids: list[str] | None = None,
+                 apifootball_key: str = "") -> None:
         self.index_path = index_path
+        self.apifootball_key = apifootball_key   # respaldo: /teams?search= de API-Football (plan gratis)
         self.country = country
         self.league_ids = league_ids if league_ids is not None else ["4687"]   # Primera División de Paraguay
         self._teams: list[dict[str, Any]] | None = None
@@ -504,6 +515,9 @@ class CrestFinder:
         local = [t for t in matches if fold(str(t.get("strCountry", ""))) == fold(self.country)]
         pick = local[0] if local else (matches[0] if len(matches) == 1 else None)
         badge = (pick or {}).get("strBadge") or None
+        if badge is None and self.apifootball_key:
+            badge = self._apifootball(name)
+            teams = teams or ([{"x": 1}] if badge else [])
         if badge is None:
             log.info("escudo de %s: %s coincidencias, ninguna segura", name, len(matches))
             if not teams:
@@ -512,6 +526,25 @@ class CrestFinder:
         self.index_path.parent.mkdir(parents=True, exist_ok=True)
         self.index_path.write_text(json.dumps(self.index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
         return badge
+
+    def _apifootball(self, name: str) -> str | None:
+        """Escudo por nombre en API-Football (1 pedido, cacheado). Primero el club del país preferido."""
+        q = re.sub(r"[^A-Za-z0-9 ]", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()).strip()
+        if len(q) < 3:
+            return None
+        try:
+            r = self.client.get("https://v3.football.api-sports.io/teams", params={"search": q},
+                                headers={"x-apisports-key": self.apifootball_key})
+            r.raise_for_status()
+            found = [(t.get("team") or {}) for t in (r.json() or {}).get("response", []) or []]
+        except (httpx.HTTPError, ValueError) as exc:
+            log.info("escudo de %s en API-Football: %s", name, type(exc).__name__)
+            return None
+        key = fold(name)
+        same = [t for t in found if fold(str(t.get("name", ""))) == key or key in fold(str(t.get("name", ""))).split()]
+        local = [t for t in same if fold(str(t.get("country", ""))) == fold(self.country)]
+        pick = local[0] if local else (same[0] if len(same) == 1 else None)
+        return str(pick["logo"]) if pick and pick.get("logo") else None
 
 
 # Palabras que no identifican a un club o jugador (no cuentan para la prueba de pertinencia)
@@ -561,6 +594,8 @@ class Visuals:
         # del DT de la selección lleva el escudo de la selección aunque el texto no la nombre.
         self.aliases = {fold(k): str(v) for k, v in (aliases or {}).items()}
         self.cover_style = cover_style
+        # Fuentes de portada que el usuario viene rechazando por la foto (ver media/feedback.py): se saltean.
+        self.avoid: set[str] = set()
         # Tratamiento de las fotos libres (se alternan por slide). "lapiz" y "comic" las pasan a bosquejo o
         # historieta (sketch_effect); se activan con render.estilos_foto en settings.yaml.
         valid = set(PhotoFinder.STYLES) | {"lapiz", "comic", "natural"}
@@ -587,6 +622,12 @@ class Visuals:
 
         _, teams = self.subjects(pillar, data)
         queries = [str(q) for q in data.get("fondos", []) or [] if q]
+        cat_q: list[str] = []
+        for t in teams[:2]:   # primero las fotos de la categoría de Commons del club o la selección (P373)
+            cat = self.photos.find_club(self.aliases.get(fold(t), t)).get("category")
+            if cat and f"cat:{cat}" not in cat_q:
+                cat_q.append(f"cat:{cat}")
+        queries += cat_q
         team_q = {f"{t} {w}": t for t in teams[:2] for w in ("estadio", "hinchada")}
         queries += list(team_q)
         if pillar in self.generic_pillars:
@@ -614,7 +655,7 @@ class Visuals:
                 picked.append({"uri": uri, "credit": f"Foto: {ph.author}" if credit else "", "subject": f.stem,
                                "file": ph.file})
                 files.add(ph.file)
-        curated = {str(q) for q in data.get("fondos", []) or []}
+        curated = {str(q) for q in data.get("fondos", []) or []} | set(cat_q)
         for q in queries:
             taken = 0
             for ph in self.photos.search_backgrounds(q):
@@ -736,13 +777,14 @@ class Visuals:
                            license="")
                 uri = self.photos.duotone_uri(ph, style=self.cover_style)
                 if uri:
-                    return {"uri": uri, "credit": f"Foto: {credit}" if credit else "", "subject": t}
+                    return {"uri": uri, "credit": f"Foto: {credit}" if credit else "", "subject": t, "source": "propia"}
         if self.photos is not None and len(teams) == 2:
             for ph in self.photos.search_backgrounds(f"{teams[0]} {teams[1]}"):
                 if is_relevant(ph, [teams[0]]) and is_relevant(ph, [teams[1]]):
                     uri = self.photos.duotone_uri(ph, style=self.cover_style)
                     if uri:
-                        return {"uri": uri, "credit": ph.credit + " · editada", "subject": f"{teams[0]} {teams[1]}"}
+                        return {"uri": uri, "credit": ph.credit + " · editada", "subject": f"{teams[0]} {teams[1]}",
+                                "source": "partido"}
         return None
 
     def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
@@ -751,10 +793,12 @@ class Visuals:
         has_photo = bool((data.get("photo") or {}).get("uri"))   # ya viene cargada: no se pisa
         if pillar in ("POST_PARTIDO", "PREVIA") and not has_photo:
             got = self.match_photo(teams)
-            if got:
+            src = got.pop("source", "partido") if got else ""
+            if got and src not in self.avoid:
                 extra["photo"] = got
+                extra["visual_source"] = src
                 log.info("foto del partido para la portada: %s", got["subject"])
-        if self.photos is not None and not has_photo and "photo" not in extra:
+        if self.photos is not None and not has_photo and "photo" not in extra and "persona" not in self.avoid:
             for name in people:
                 photo = self.photos.find(name)
                 if photo is None:
@@ -763,9 +807,10 @@ class Visuals:
                 if uri:
                     extra["photo"] = {"uri": uri, "credit": photo.credit + " · editada", "subject": photo.subject}
                     extra["portrait"] = extra["photo"]   # retrato en círculo en los slides interiores
+                    extra["visual_source"] = "persona"
                     log.info("foto libre para %s: %s", name, photo.credit)
                     break
-        clubs: dict[str, dict[str, Photo | None]] = {}
+        clubs: dict[str, dict[str, Any]] = {}
         if self.photos is not None:
             for name in teams:
                 if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
@@ -795,14 +840,18 @@ class Visuals:
                     extra["crest_logo"] = uri
                     log.info("escudo libre (Wikimedia) para %s", name)
                     break
-        if self.photos is not None and "photo" not in extra and not has_photo:
+        if self.photos is not None and "photo" not in extra and not has_photo and "club" not in self.avoid:
             for name, club in clubs.items():
                 image = club.get("image")
                 uri = self.photos.duotone_uri(image, style=self.cover_style) if image else None
                 if image and uri:
                     extra["photo"] = {"uri": uri, "credit": image.credit + " · editada", "subject": name}
+                    extra["visual_source"] = "club"
                     log.info("foto libre del club/estadio de %s: %s", name, image.credit)
                     break
-        if set(extra) == {"tema_visual"}:
+        if has_photo:
+            extra["visual_source"] = str(data.get("visual_source") or "propia")
+        extra.setdefault("visual_source", "bosquejo")
+        if set(extra) == {"tema_visual", "visual_source"}:
             log.info("sin foto ni escudo libres para %s: ilustración propia '%s'", pillar, extra["tema_visual"])
         return extra
