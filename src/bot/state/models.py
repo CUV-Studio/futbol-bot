@@ -107,6 +107,7 @@ class Job(_M):
     approval_decided_at: str | None = None
     visual_source: str = ""       # de dónde salió la imagen de portada: propia | partido | persona | club | bosquejo
     reject_reason: str = ""       # motivo al rechazar en Telegram: foto | diseno | texto | tema
+    reject_note: str = ""         # lo que escribiste al rechazar ("muy largo", "no me interesa"): lo aprende el bot
     errors: int = 0
 
 
@@ -145,6 +146,7 @@ class State(_M):
     queue: list[QueueItem] = Field(default_factory=list)
     topics: dict[str, str] = Field(default_factory=dict)         # topic_key -> fecha PY
     entities: dict[str, str] = Field(default_factory=dict)       # entidad -> fecha PY
+    aprendizaje: dict[str, Any] = Field(default_factory=dict)    # decisiones de Telegram (learning.py)
     feeds: dict[str, FeedState] = Field(default_factory=dict)
     alerts: dict[str, str] = Field(default_factory=dict)         # alert_key -> último envío UTC
     circuit_breakers: dict[str, Breaker] = Field(default_factory=dict)

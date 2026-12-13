@@ -6,6 +6,7 @@ import logging
 from datetime import timedelta
 from typing import Any
 
+from .. import learning
 from ..ai.client import AIRefusal
 from ..ai.heuristics import find_similar
 from ..ai.schemas import Clasificacion
@@ -192,6 +193,12 @@ _DESCARTE = Clasificacion(relevante=False, score=0, categoria="otro", entidades=
 def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entidades: list[str],
                   sources: list[str]) -> bool:
     now = ctx.now
+    # Lo aprendido de tus ❌ por el tema: entidades que no te interesan y medios que rechazás seguido.
+    ok, score, why = learning.news_verdict(ctx, entidades, sources, score)
+    if not ok:
+        log.info("noticia descartada por lo aprendido: %s (%s)", it.title[:80], why)
+        ctx.discard(f"NEWS:{it.url_hash}", f"aprendido: {why}")
+        return False
     max_age = timedelta(hours=float(ctx.settings.get("news", "max_age_hours", 3)))
     base = it.published if it.published else now
     if isinstance(base, str):

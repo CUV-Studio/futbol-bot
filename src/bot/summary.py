@@ -26,6 +26,10 @@ def build_summary(ctx: Context) -> str:
     lines += [f"  · {p}: {n}" for p, n in by_pillar.most_common()]
     lines.append(f"Descartes: {len(ctx.state.daily.discarded)}")
     lines += [f"  · {r}: {n}" for r, n in reasons.most_common(5)]
+    from . import learning
+    learned = learning.summary_line(ctx)
+    if learned:
+        lines.append(learned)
     lines.append(f"API-Football restantes: {ctx.state.daily.apifootball_remaining}")
     lines.append(f"Gasto estimado Anthropic: {ctx.state.daily.anthropic_cost_usd:.3f} USD")
     if ctx.state.ai_quota.get("dia"):
