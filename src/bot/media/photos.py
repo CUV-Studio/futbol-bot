@@ -36,6 +36,7 @@ LICENSE_OK = re.compile(r"^(cc0|public domain|pd\b|dominio público|cc[ -]by(-sa
 TAG_RE = re.compile(r"<[^>]+>")
 
 
+OWN_DIR = Path(__file__).resolve().parents[3] / "assets" / "fotos"
 BG_SKIP = re.compile(r"logo|escudo|crest|badge|map|mapa|flag|bandera|diagram|signature|firma|kit|camiseta|"
                      r"jersey|ticket|entrada|stamp|sello|coin|moneda|poster|cartel|\.svg|\.pdf|\.tif", re.I)
 
@@ -319,17 +320,23 @@ class PhotoFinder:
         tag = hashlib.sha1((photo.url + "|".join(self.colors) + style).encode()).hexdigest()[:16]
         out = self.image_dir / f"{tag}.jpg"
         if not out.exists():
-            if self.offline:
-                return None
+            if photo.url.startswith("file://"):
+                from urllib.parse import unquote, urlparse
+
+                content = Path(unquote(urlparse(photo.url).path)).read_bytes()
+            else:
+                if self.offline:
+                    return None
+                try:
+                    r = self.client.get(photo.url)
+                except httpx.HTTPError as exc:
+                    log.info("no se pudo bajar la foto (%s)", type(exc).__name__)
+                    return None
+                if r.status_code != 200 or not r.content:
+                    return None
+                content = r.content
             try:
-                r = self.client.get(photo.url)
-            except httpx.HTTPError as exc:
-                log.info("no se pudo bajar la foto (%s)", type(exc).__name__)
-                return None
-            if r.status_code != 200 or not r.content:
-                return None
-            try:
-                img: Image.Image = ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("L")
+                img: Image.Image = ImageOps.exif_transpose(Image.open(io.BytesIO(content))).convert("L")
             except (OSError, ValueError):
                 return None
             if img.width > width:
@@ -481,7 +488,23 @@ class Visuals:
         queries += self.generic
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
+        # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
+        own_dir = OWN_DIR / str(data.get("topic_key") or "_")
+        for f in sorted(own_dir.glob("*.jp*g")) + sorted(own_dir.glob("*.png")) if own_dir.is_dir() else []:
+            if len(picked) >= n:
+                break
+            credit_file = f.with_suffix(".txt")
+            credit = credit_file.read_text(encoding="utf-8").strip() if credit_file.exists() else ""
+            ph = Photo(subject=f.stem, file=f"propia:{f.name}", url=f.as_uri(), author=credit or "archivo propio",
+                       license="")
+            uri = self.photos.duotone_uri(ph, style=PhotoFinder.STYLES[len(picked) % len(PhotoFinder.STYLES)])
+            if uri:
+                picked.append({"uri": uri, "credit": f"Foto: {ph.author}" if credit else "", "subject": f.stem,
+                               "file": ph.file})
+                files.add(ph.file)
+        curated = {str(q) for q in data.get("fondos", []) or []}
         for q in queries:
+            taken = 0
             for ph in self.photos.search_backgrounds(q):
                 if ph.file in files or recent(ph.file):
                     continue
@@ -491,7 +514,10 @@ class Visuals:
                     continue
                 picked.append({"uri": uri, "credit": ph.credit + " · editada", "subject": q, "file": ph.file})
                 files.add(ph.file)
-                break   # una por búsqueda: así cada slide es de un tema distinto
+                taken += 1
+                # las búsquedas de la época/tema aportan hasta 2 fotos; las genéricas, 1 (más variedad)
+                if taken >= (2 if q in curated else 1) or len(picked) >= n:
+                    break
             if len(picked) >= n:
                 break
         if len(picked) < n:   # faltan: segunda pasada tomando más de cada búsqueda

@@ -42,7 +42,8 @@ PILLAR_BRIEF = {
     "HISTORIA_DATO": (
         "Historia o dato curioso (mirá data.formato). {n} slides en orden, usando SOLO los hechos de data.facts: "
         "ni una cifra, nombre o fecha que no esté ahí. Si es un dato, la portada es una pregunta o una cifra "
-        "llamativa tomada de los hechos, y cada slide siguiente explica un hecho."
+        "llamativa tomada de los hechos, y cada slide siguiente explica un hecho. Cada slide con un título "
+        "distinto: no repitas títulos ni muletillas como 'Y además'."
     ),
     "AGENDA": "Agenda del día: 1 slide de portada (título y bajada). La lista de partidos la agrega la plantilla.",
     "JORNADA": "Resultados de la jornada: 1 slide de portada. La lista de resultados la agrega la plantilla.",
@@ -184,6 +185,25 @@ class ClaudeAI:
         raise PiezaInvalida(f"{candidate.dedupe_key}: {feedback}")
 
 
+HEADS_HISTORIA = ["Cómo empezó", "El momento clave", "La clave del partido", "Lo que pasó después", "Para la historia",
+                  "El detalle", "Así se dio", "El legado", "Un capítulo único", "La cifra", "El protagonista",
+                  "Lo que pocos recuerdan"]
+HEADS_DATO = ["El dato", "Mirá esto", "La cifra", "Otro detalle", "Para tener en cuenta", "Lo curioso",
+              "Un dato más", "Para la charla", "Lo que pocos saben", "El récord de la época"]
+
+
+def _rotating_heads(key: str, dato: bool, n: int) -> list[str]:
+    """Títulos de slide variados: sin repetir dentro de la pieza y con otro orden en cada pieza."""
+    import hashlib as _h
+
+    bank = HEADS_DATO if dato else HEADS_HISTORIA
+    start = int(_h.sha1(key.encode()).hexdigest(), 16) % len(bank)
+    rot = bank[start:] + bank[:start]
+    if dato:   # la primera siempre presenta el dato
+        rot = ["El dato", *[h for h in rot if h != "El dato"]]
+    return [rot[i % len(rot)] for i in range(n)]
+
+
 def _tag(name: str) -> str:
     import unicodedata
     t = unicodedata.normalize("NFKD", name)
@@ -221,8 +241,8 @@ class TemplateWriter:
             facts = list(d.get("facts", []))
             dato = d.get("formato") == "dato"
             slides = [Slide(titulo=title, cuerpo="¿Lo sabías?" if dato else "Una historia para recordar")]
-            slides += [Slide(titulo=(("El dato" if dato else title) if i == 1 else "Y además…"),
-                             cuerpo=" ".join(f.split()[:25])) for i, f in enumerate(facts, 1)]
+            heads = _rotating_heads(candidate.dedupe_key, dato, len(facts))
+            slides += [Slide(titulo=heads[i], cuerpo=" ".join(f.split()[:25])) for i, f in enumerate(facts)]
             while len(slides) < candidate.n_slides:
                 slides.append(Slide(titulo=title, cuerpo="Seguinos para más historias del fútbol"))
             slides = slides[:6]
