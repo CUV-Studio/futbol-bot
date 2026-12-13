@@ -22,7 +22,7 @@ from ..ai.validators import PiezaInvalida
 from ..clock import iso, parse_iso
 from ..context import Context
 from ..media.base import MediaError, safe_public_id
-from ..notify import approvals
+from ..notify import approvals, auto_approval
 from ..pillars.base import Candidate
 from ..render.renderer import BrowserUnavailable, RenderError, TextOverflow
 from ..state.models import TERMINAL, Job, JobState
@@ -115,6 +115,8 @@ class JobRunner:
                 and job.approval_msg_id:
             approvals.notify(self.ctx, job.approval_msg_id,
                              f"📣 Publicada · Instagram: {job.ig_status or '-'} · Facebook: {job.fb_status or '-'}")
+        elif state == JobState.DONE and job.approval == "AUTO" and not self.ctx.settings.dry_run:
+            auto_approval.announce(self.ctx, job)
 
     def _checkpoint(self, job: Job, msg: str) -> None:
         self.ctx.state.jobs[job.dedupe_key] = job
@@ -254,11 +256,14 @@ class JobRunner:
                         self._upload(job, keep_state=True)
                         if not job.media_urls:
                             return
-                    if approvals.request(ctx, job):
-                        log.info("%s: esperando aprobación por Telegram", job.dedupe_key)
+                    if auto_approval.allows(ctx, job):
+                        auto_approval.mark(ctx, job)   # tipo con muy buena aprobación reciente: sale sin esperar
                     else:
-                        log.warning("%s: no se pudo pedir la aprobación (se reintenta)", job.dedupe_key)
-                    return
+                        if approvals.request(ctx, job):
+                            log.info("%s: esperando aprobación por Telegram", job.dedupe_key)
+                        else:
+                            log.warning("%s: no se pudo pedir la aprobación (se reintenta)", job.dedupe_key)
+                        return
                 if job.approval == "PENDING":
                     if approvals.expire_if_late(ctx, job):
                         self._fail(job, "sin aprobación a tiempo", by_user=True)

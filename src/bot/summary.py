@@ -38,5 +38,9 @@ def build_summary(ctx: Context) -> str:
         lines.append(f"Feeds degradados: {', '.join(degraded)}")
     if ctx.state.collab_pending:
         lines.append(f"Invitaciones de collab pendientes: {ctx.state.collab_pending}")
+    from .notify import auto_approval
+    if auto_approval.enabled(ctx):
+        auto_approval.sync(ctx)
+        lines.append(auto_approval.status_text(ctx))
     lines.append(f"En cola: {len(ctx.state.queue)}")
     return "\n".join(lines)

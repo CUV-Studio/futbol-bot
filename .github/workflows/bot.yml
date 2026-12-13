@@ -64,6 +64,7 @@ jobs:
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
       MEDIA_HOST: ${{ vars.MEDIA_HOST || 'github' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      APROBACION_MIXTA: ${{ vars.APROBACION_MIXTA || 'false' }}
       GITHUB_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}

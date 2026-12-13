@@ -42,3 +42,10 @@ un máximo de 14 pedidos por día. Se cambian en `config/settings.yaml` → `app
   activo, sale después.
 - Nunca reacciona a los botones: verificá que el bot de Telegram no tenga un webhook configurado. Con webhook,
   `getUpdates` no funciona. Abrí `https://api.telegram.org/bot<TOKEN>/deleteWebhook` una vez.
+
+## Aprobación mixta (opcional, apagada por defecto)
+Con `APROBACION_MIXTA=true` (Variables de GitHub), los datos curiosos y las historias se publican sin pedir ✅
+cuando aprobaste al menos 8 de las últimas 10 de ese tipo y ninguna de las últimas 5 se rechazó por el texto
+(máx. 3 por día). Noticias, resultados y pedidos siempre piden ✅. Cada publicación automática llega a Telegram
+con su código: `❌ #código` (o "no" respondiendo) la marca como rechazada y pausa el automático.
+Comandos: "pausa auto", "reanudar auto", "estado auto". Ajustes en `config/settings.yaml → aprobacion_mixta`.

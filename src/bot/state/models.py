@@ -155,6 +155,7 @@ class State(_M):
     ai_cache: dict[str, Any] = Field(default_factory=dict)
     publish_blocked_until: str | None = None                     # p. ej. token inválido / rate limit
     recent_titles: list[dict[str, str]] = Field(default_factory=list)  # para dedupe semántico (48 h)
+    auto_aprob: dict[str, Any] = Field(default_factory=dict)   # aprobación mixta: historial por tipo y pausa
     news_pending: list[dict[str, Any]] = Field(default_factory=list)   # esperan segunda fuente (6 h)
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
