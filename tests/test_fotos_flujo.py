@@ -1,0 +1,205 @@
+"""Fotos por Telegram: rotación y pertinencia, fotos por jugador, «¿tenés foto de X?», comando «fotos» y capturas."""
+
+from __future__ import annotations
+
+import io
+import json
+from pathlib import Path
+from typing import Any
+
+import respx
+from PIL import Image
+
+from bot import app
+from bot.ai.schemas import CapturaNoticia
+from bot.context import Context
+from bot.media import own_photos
+from bot.media.photos import PhotoFinder, Visuals
+from bot.notify import approvals
+from bot.pillars import fotos_tg, pedido
+from bot.publish.jobs import JobRunner, new_job
+from bot.state.models import JobState
+
+from .test_approvals import TG, _setup
+from .test_jobs import PIECE, cand
+from .test_pedidos import _mock_file, _photo_msg
+
+
+def _img(w: int = 60, h: int = 80, fmt: str = "JPEG") -> bytes:
+    buf = io.BytesIO()
+    Image.new("RGB", (w, h), (200, 120, 40)).save(buf, fmt)
+    return buf.getvalue()
+
+
+def _put(root: Path, folder: str, name: str, credit: str = "ABC Color") -> None:
+    d = root / folder
+    d.mkdir(parents=True, exist_ok=True)
+    (d / name).write_bytes(_img())
+    (d / name).with_suffix(".txt").write_text(credit, encoding="utf-8")
+
+
+def _visuals(tmp_path: Path, roots: list[Path]) -> Visuals:
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", offline=True)
+    return Visuals(pf, None, own_roots=roots, club_colors={"Cerro Porteño": ["#1E3A8A", "#B91C1C"], "Olimpia": ["#FFFFFF", "#111111"]})
+
+
+def test_pertinencia_y_rotacion(tmp_path: Path) -> None:
+    root = tmp_path / "fotos"
+    for n in ("a.jpg", "b.jpg"):
+        _put(root, "gustavo-gomez", n)
+    _put(root, "olimpia", "c.jpg")
+    used: dict[str, str] = {}
+    # la persona va antes que el equipo, y rota: a, b, a…
+    seq = []
+    for day in ("2026-12-01", "2026-12-02", "2026-12-03"):
+        got = own_photos.choose([root], [["gustavo-gomez"], ["olimpia"]], used, 1)[0]
+        used[got.key] = day
+        seq.append(got.path.name)
+    assert seq == ["b.jpg", "a.jpg", "b.jpg"]   # nunca usadas: la más nueva primero; después, la más vieja
+    assert [p.folder for p in own_photos.choose([root], [["gustavo-gomez"], ["olimpia"]], {}, 3)] == [
+        "gustavo-gomez", "gustavo-gomez", "olimpia"]
+    assert own_photos.slug("Gustavo Gómez") == "gustavo-gomez" and own_photos.inventory([root])["olimpia"] == 1
+
+
+def test_portada_con_foto_del_jugador_rota_y_muestra_credito(tmp_path: Path) -> None:
+    root = tmp_path / "fotos"
+    _put(root, "gustavo-gomez", "a.jpg", "Foto: Ana")
+    _put(root, "gustavo-gomez", "b.jpg", "Luis")
+    v = _visuals(tmp_path, [root])
+    used: dict[str, str] = {}
+    data = {"entidades": ["Gustavo Gómez", "Olimpia"]}
+    first = v.resolve("NOTICIA", data, used, "2026-12-14")
+    second = v.resolve("NOTICIA", data, used, "2026-12-15")
+    assert first["visual_source"] == "propia" and first["photo"]["credit"].startswith("Foto: ")
+    assert first["photo"]["file"] != second["photo"]["file"]
+    assert "sin_foto" not in first
+    # otra persona con nombre parecido no usa esa foto (coincidencia exacta)
+    other = v.resolve("NOTICIA", {"entidades": ["Gustavo Gomes"]}, {}, "2026-12-14")
+    assert other.get("visual_source") != "propia"
+
+
+def test_protagonista_sin_foto_se_detecta(tmp_path: Path) -> None:
+    v = _visuals(tmp_path, [tmp_path / "fotos"])
+    got = v.resolve("NOTICIA", {"entidades": ["Edu Nascimento", "Cerro Porteño", "Liga Paraguaya", "Olimpia"]},
+                    {}, "2026-12-14")
+    assert got["sin_foto"] == ["Edu Nascimento"]
+
+
+def _opened(ctx: Context, tmp_path: Path) -> tuple[dict[str, Any], Any]:
+    r = _setup(ctx, tmp_path)
+    c = cand(ctx, n=2)
+    job = new_job(ctx, c, PIECE)
+    job.sin_foto = ["Edu Nascimento"]
+    runner = JobRunner(ctx)
+    runner.advance(job, c)
+    return r, job
+
+
+@respx.mock
+def test_pide_la_foto_y_rehace_la_pieza(ctx: Context, tmp_path: Path) -> None:
+    r, job = _opened(ctx, tmp_path)
+    texts = [json.loads(c.request.content).get("text", "") for c in r["msg"].calls]
+    assert any("¿Tenés foto de Edu Nascimento?" in t for t in texts) and job.approval == "PENDING"
+    assert ctx.state.fotos_pedidas
+    _mock_file(_img())
+    reply = _photo_msg(60, "crédito: ABC Color")
+    reply["reply_to_message"] = {"message_id": 501}
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 70, "message": reply}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    saved = list((ctx.store.root / "fotos" / "edu-nascimento").glob("*.jpg"))
+    assert len(saved) == 1 and saved[0].with_suffix(".txt").read_text() == "ABC Color"
+    assert job.state == JobState.WRITTEN and job.approval == "" and not ctx.state.fotos_pedidas
+    # una segunda respuesta ya no rehace nada (la pidió una sola vez)
+    assert "Edu Nascimento" in job.fotos_preguntadas
+
+
+@respx.mock
+def test_comando_fotos_lista_cargadas_y_faltantes(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.visuals = _visuals(tmp_path, [ctx.store.root / "fotos"])
+    _put(ctx.store.root / "fotos", "olimpia", "a.jpg")
+    _put(ctx.store.root / "fotos", "gustavo-gomez", "a.jpg")
+    ctx.state.fotos_faltantes["edu-nascimento"] = {"name": "Edu Nascimento", "count": 3, "last": ctx.today_py}
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 71, "message": {"message_id": 61, "chat": {"id": 4242}, "text": "fotos"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    text = json.loads(r["msg"].calls.last.request.content)["text"]
+    assert "Gustavo Gomez (1)" in text and "Olimpia (1)" not in text.split("Jugadores")[1].split("Clubes")[0]
+    assert "Edu Nascimento (3 veces)" in text
+
+
+class _FakeVision:
+    def __init__(self, out: CapturaNoticia) -> None:
+        self.out = out
+
+    def leer_captura(self, image: bytes, mime: str) -> CapturaNoticia:
+        return self.out
+
+    def transcribe_pedido(self, audio: bytes, mime: str = "") -> Any:  # pragma: no cover
+        raise AssertionError
+
+
+def _captura(foto: list[int], medio: str = "ABC Color") -> CapturaNoticia:
+    return CapturaNoticia(legible=True, medio=medio, fecha="14/12/2026", titular="Cerro refuerza su ataque",
+                          datos=["Cerro Porteño cerró a un delantero", "Firmó por dos temporadas"], equipo="Cerro Porteño",
+                          foto=foto)
+
+
+@respx.mock
+def test_captura_arma_pedido_con_la_foto_recortada(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.writer = _FakeVision(_captura([200, 0, 500, 1000]))   # type: ignore[assignment]
+    _mock_file(_img(1200, 2400, "PNG"))
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 72, "message": _photo_msg(62)}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    text = json.loads(r["msg"].calls.last.request.content)["text"]
+    assert "Entendí esta noticia de tu captura" in text and "Recorté la foto" in text and "Fuente: ABC Color" in text
+    assert not ctx.state.fotos_pendientes
+    code, entry = next(iter(ctx.state.pedidos_voz.items()))
+    crop = Image.open(ctx.store.root / "fotos" / entry["carpeta"] / "captura.jpg")
+    assert crop.size[0] > 1100 and 560 < crop.size[1] < 720   # solo la zona de la foto, sin los bordes
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 73, "message": {"message_id": 63, "chat": {"id": 4242}, "text": f"✅ pedido #{code}"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    q = pedido.queued(ctx)
+    assert len(q) == 1 and q[0].candidate["data"]["carpeta_fotos"] == entry["carpeta"]
+    assert q[0].candidate["data"]["fuente"] == "ABC Color"
+    credit = (ctx.store.root / "fotos" / entry["carpeta"] / "captura.txt").read_text()
+    assert credit == "ABC Color"
+
+
+@respx.mock
+def test_captura_sin_foto_clara_o_sin_medio(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.writer = _FakeVision(_captura([], medio=""))   # type: ignore[assignment]
+    _mock_file(_img(1200, 2400, "PNG"))
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 74, "message": _photo_msg(64)}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    text = json.loads(r["msg"].calls.last.request.content)["text"]
+    assert "No encontré una foto clara" in text and "No pude identificar el medio" in text
+    code, entry = next(iter(ctx.state.pedidos_voz.items()))
+    assert "carpeta" not in entry and entry["falta_fuente"]
+    # aclara el medio respondiendo, y recién ahí se puede dar el ✅
+    sent = entry["msg_id"]
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 75, "message": {"message_id": 65, "chat": {"id": 4242}, "text": "Última Hora",
+                                      "reply_to_message": {"message_id": sent}}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert ctx.state.pedidos_voz[code]["req"]["fuente"] == "Última Hora" and "falta_fuente" not in ctx.state.pedidos_voz[code]
+
+
+def test_recorte_de_baja_resolucion_se_descarta() -> None:
+    assert pedido.crop_photo(_img(400, 800, "PNG"), [200, 0, 500, 1000]) is None   # 400×240: se vería pixelado
+    assert pedido.crop_photo(_img(1200, 2400, "PNG"), []) is None
+    assert pedido.crop_photo(_img(1200, 2400, "PNG"), [0, 0, 100, 100]) is None   # caja minúscula
+
+
+def test_credit_of() -> None:
+    assert fotos_tg.credit_of("crédito: ABC Color") == "ABC Color"
+    assert fotos_tg.credit_of("ABC Color") == "ABC Color" and fotos_tg.credit_of("") == ""

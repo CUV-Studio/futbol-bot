@@ -530,16 +530,139 @@ def handle_voice(ctx: Context, voice: dict[str, Any]) -> bool:
     return True
 
 
+MIN_CROP_W, MIN_CROP_H = 600, 340   # recorte más chico que esto se ve pixelado en la pieza
+
+
+def crop_photo(image: bytes, box: list[int]) -> bytes | None:
+    """Recorta de la captura la caja de la foto principal ([ymin, xmin, ymax, xmax], 0-1000). None si no hay una foto
+    clara o queda de baja resolución."""
+    import io
+
+    from PIL import Image
+
+    if len(box) != 4:
+        return None
+    try:
+        img = Image.open(io.BytesIO(image)).convert("RGB")
+    except Exception:  # noqa: BLE001 - no es una imagen válida
+        return None
+    y0, x0, y1, x1 = (max(0, min(1000, int(v))) for v in box)
+    if y1 <= y0 or x1 <= x0 or (y1 - y0) * (x1 - x0) < 0.05 * 1000 * 1000:
+        return None
+    w, h = img.size
+    mx, my = (x1 - x0) * 0.01, (y1 - y0) * 0.01   # 1 % hacia adentro: sin bordes ni restos de la interfaz
+    crop = img.crop((round((x0 + mx) * w / 1000), round((y0 + my) * h / 1000),
+                     round((x1 - mx) * w / 1000), round((y1 - my) * h / 1000)))
+    if crop.width < MIN_CROP_W or crop.height < MIN_CROP_H:
+        return None
+    out = io.BytesIO()
+    crop.save(out, "JPEG", quality=92)
+    return out.getvalue()
+
+
+def entendi_captura(req: dict[str, str], code: str, foto: bool | None = None) -> str:
+    base = entendi(req, code).replace("🎙️ Entendí este pedido", "🖼️ Entendí esta noticia de tu captura", 1)
+    nota = ("Reescribo solo los datos (no copio la redacción del medio) y cito la fuente.")
+    if foto is True:
+        nota += (f" Recorté la foto de tu captura y la uso en la pieza con el crédito visible «Foto: {req.get('fuente') or '…'}» "
+                 "(decisión tuya).")
+    elif foto is False:
+        nota += (" No encontré una foto clara o quedó de baja resolución: va con la ilustración. Si querés foto, "
+                 "mandala aparte con «foto: X | crédito: Y».")
+    return base.replace("\n\n¿Lo armo así?", f"\n\n{nota}\n\n¿Lo armo así?", 1)
+
+
+def handle_screenshot(ctx: Context, file: dict[str, Any], msg_id: Any, *, forced: bool) -> bool:
+    """Captura de una noticia → lee titular, datos y medio con Gemini visión y pide ✅ como un audio. True si la tomó
+    como captura (se respondió algo); False si no lo parece y conviene seguir con el flujo de fotos."""
+    ai = _transcriber(ctx)
+    if ai is None or not hasattr(ai, "leer_captura"):
+        if forced:
+            _send(ctx, "⚠️ No puedo leer capturas: falta el secreto GEMINI_API_KEY. Escribilo así: "
+                       "pedido: tema | dato 1 | dato 2", msg_id)
+            return True
+        return False
+    try:
+        image = _download(ctx, str(file.get("file_id", "")))
+        mime = "image/png" if image[:4] == b"\x89PNG" else "image/jpeg"
+        out = ai.leer_captura(image, mime)
+    except Exception as exc:  # noqa: BLE001 - sin cupo, red o salida inválida: se avisa o se sigue como foto
+        cupo = "429" in str(exc) or "sin cupo" in str(exc)
+        log.warning("captura: no se pudo leer (%s)", str(exc)[:120])
+        if forced:
+            _send(ctx, ("⚠️ Ahora no tengo cupo gratis para leer capturas. " if cupo else "⚠️ No pude leer la captura. ")
+                  + "Escribilo así: pedido: tema | dato 1 | dato 2", msg_id)
+            return True
+        return False
+    datos = [d.strip() for d in out.datos if d.strip()]
+    if not out.legible or not datos or not out.titular.strip():
+        if forced:
+            _send(ctx, "⚠️ No pude leer la captura (se ve cortada o borrosa). Mandala de nuevo más nítida o escribilo: "
+                       "pedido: tema | dato 1 | dato 2", msg_id)
+            return True
+        return False
+    fecha = out.fecha.strip()
+    if fecha:
+        datos.insert(0, f"Nota publicada el {fecha}")
+    req = {"tema": out.titular.strip()[:80], "texto": " | ".join(datos[:7]), "formato": "carrusel",
+           "equipo": out.equipo.strip(), "fuente": out.medio.strip()}
+    code = hashlib.sha1(str(file.get("file_unique_id") or file.get("file_id")).encode()).hexdigest()[:4]
+    entry: dict[str, Any] = {"req": req, "at": iso(ctx.now), "origen": "captura"}
+    ctx.state.pedidos_voz[code] = entry
+    crop = crop_photo(image, [int(v) for v in out.foto]) if out.foto else None
+    if crop is not None:   # la foto de la captura que eligió el editor: se guarda y va en la pieza (docs/CAPTURAS.md)
+        folder = f"captura-{code}"
+        dest = ctx.store.root / "fotos" / folder
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "captura.jpg").write_bytes(crop)
+        entry["carpeta"] = folder
+        req["fotos"] = folder
+    foto = crop is not None
+    if req["fuente"]:
+        text = entendi_captura(req, code, foto)
+    else:
+        entry["falta_fuente"] = True
+        text = (entendi_captura(req, code, foto).split("\n\n¿Lo armo así?")[0]
+                + "\n\n❓ No pude identificar el medio en la captura. Respondé a este mensaje con el nombre "
+                  "(por ejemplo: ABC Color) y te pido el ✅.")
+    entry["msg_id"] = _send(ctx, text, msg_id, _keyboard(ctx))
+    return True
+
+
+def set_captura_fuente(ctx: Context, code: str, text: str) -> bool:
+    """El editor aclara el medio de una captura que no lo mostraba."""
+    p = (ctx.state.pedidos_voz or {}).get(code)
+    medio = re.sub(r"^\s*(fuente|medio)\s*[:=]\s*", "", text, flags=re.I).strip()[:80]
+    if p is None or not p.get("falta_fuente") or not medio:
+        return False
+    p["req"]["fuente"] = medio
+    p.pop("falta_fuente", None)
+    p["msg_id"] = _send(ctx, entendi_captura(p["req"], code, bool(p.get("carpeta")) or None), p.get("msg_id"),
+                        _keyboard(ctx)) or p.get("msg_id")
+    return True
+
+
 def handle_confirmation(ctx: Context, ok: bool, code: str) -> bool:
     """✅/❌ a lo entendido de un audio. Con ✅ se encola el pedido (después viene la aprobación de la pieza)."""
     p = (ctx.state.pedidos_voz or {}).pop(code, None)
     if p is None:
         _send(ctx, f"Ese pedido (#{code}) ya no está pendiente.", markup=_keyboard(ctx))
         return False
+    if ok and p.get("falta_fuente"):
+        ctx.state.pedidos_voz[code] = p
+        _send(ctx, "Antes del ✅ necesito el medio de la noticia: respondé a la captura con el nombre "
+                   "(por ejemplo: ABC Color).", p.get("msg_id"), _keyboard(ctx))
+        return False
+    if not ok and p.get("carpeta"):
+        import shutil
+        shutil.rmtree(ctx.store.root / "fotos" / str(p["carpeta"]), ignore_errors=True)
+    if ok and p.get("carpeta"):   # el crédito visible es el medio que se leyó en la captura (o el que aclaró el editor)
+        (ctx.store.root / "fotos" / str(p["carpeta"]) / "captura.txt").write_text(
+            str(p["req"].get("fuente") or "captura del editor"), encoding="utf-8")
     if not ok:
         _send(ctx, f"❌ Pedido #{code} descartado. Mandalo de nuevo cuando quieras.", p.get("msg_id"), _keyboard(ctx))
         return False
-    added, msg = add(ctx, dict(p["req"]), "voz")
+    added, msg = add(ctx, dict(p["req"]), str(p.get("origen") or "voz"))
     _send(ctx, f"{msg}\n\n{AYUDA}" if needs_help(msg) else msg, p.get("msg_id"), _keyboard(ctx))
     return added
 

@@ -1,5 +1,12 @@
 """Fotos que manda el editor por Telegram (pensado para el celular).
 
+- Carpeta = equipo ("olimpia") o PERSONA ("gustavo-gomez", nombre exacto). El bot elige por pertinencia (jugador de la
+  pieza > equipo) y rota las fotos (la que hace más que no se usa primero): ver media/own_photos.py.
+- Si una pieza nombra a un protagonista sin foto libre ni guardada, sale igual con la ilustración y el bot pregunta
+  «¿Tenés foto de X?»: la foto respondida (con «crédito: Y») se guarda y la pieza se rehace para ✅/❌.
+- Imagen sin pie (o con pie «captura») = captura de una noticia: Gemini visión lee los datos y el medio (pedido.py).
+- «fotos» (texto) lista qué personas y clubes tienen fotos y a quiénes les faltan.
+
 - Foto con pie "foto: olimpia | crédito: ABC Color" (o solo "olimpia | ABC Color") → se guarda en la rama
   bot-state, en fotos/olimpia/, con su .txt de crédito. Se usa en las piezas siguientes de ese equipo.
 - Foto con pie "pedido: tema | dato | dato" → se guarda en la carpeta del pedido y se arma esa pieza con ella.
@@ -17,12 +24,17 @@ from typing import Any
 
 from ..clock import iso, parse_iso
 from ..context import Context
+from ..media import own_photos
+from ..state.models import TERMINAL, Job, JobState
 from . import pedido
 
 log = logging.getLogger(__name__)
 
 MAX_BYTES = 10 * 1024 * 1024
 PENDING_TTL_HOURS = 24
+PEDIDA_TTL_HOURS = 48
+FALTANTES_DAYS = 30
+CAPTURE_RE = re.compile(r"^\s*(captura|noticia)\b", re.I)
 KEY_RE = re.compile(r"^\s*(fotos?|equipo|carpeta|cr[eé]dito|fuente|autor)\s*[:=]\s*(.+?)\s*$", re.I)
 
 
@@ -85,16 +97,15 @@ def save(ctx: Context, file: dict[str, Any], folder: str, credit: str) -> Path:
     uid = re.sub(r"[^A-Za-z0-9]", "", str(file.get("file_unique_id") or ""))[:8] or "tg"
     path = dest / f"{stamp}-{uid}{ext}"
     path.write_bytes(data)
-    if credit:
-        path.with_suffix(".txt").write_text(credit, encoding="utf-8")
+    path.with_suffix(".txt").write_text(credit or own_photos.NO_CREDIT, encoding="utf-8")
     log.info("foto de Telegram guardada en fotos/%s/%s", folder, path.name)
     return path
 
 
 def _saved_msg(folder: str, credit: str) -> str:
     who = (f"Crédito: {credit}." if credit else
-           "Sin crédito: la tomo como foto tuya (si es de otro, mandala de nuevo con «crédito: …»).")
-    return f"📷 Guardada para {folder}. {who} La uso en las próximas piezas de {folder}."
+           f"Sin crédito: va como «{own_photos.NO_CREDIT}» (si es de otro, mandala de nuevo con «crédito: …»).")
+    return f"📷 Guardada para {folder}. {who} La uso (rotando con las otras) en las piezas de {folder}."
 
 
 def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
@@ -109,6 +120,13 @@ def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
             continue
         caption = str(m.get("caption") or captions.get(str(m.get("media_group_id") or ""), ""))
         msg_id = m.get("message_id")
+        reply_to = str((m.get("reply_to_message") or {}).get("message_id") or "")
+        if reply_to in (ctx.state.fotos_pedidas or {}):
+            saved += handle_requested(ctx, m, file, caption, reply_to)
+            continue
+        if (not caption.strip() or CAPTURE_RE.match(caption)) and not m.get("media_group_id") \
+                and pedido.handle_screenshot(ctx, file, msg_id, forced=bool(caption.strip())):
+            continue   # era la captura de una noticia: se armó el pedido (o se avisó por qué no)
         if pedido.is_pedido(caption):
             req = pedido.parse_message(caption)
             folder = pedido.slug(req.get("fotos") or req.get("equipo") or req.get("tema") or "", 60)
@@ -172,3 +190,132 @@ def expire(ctx: Context) -> None:
         at = parse_iso(p.get("at"))
         if at is None or ctx.now - at > timedelta(hours=PENDING_TTL_HOURS):
             del ctx.state.fotos_pendientes[k]
+
+
+# ---- pedir la foto de un protagonista ---------------------------------------------------------------------
+
+def credit_of(text: str) -> str:
+    """'crédito: ABC Color' o directamente 'ABC Color' (respuesta con la foto) → 'ABC Color'."""
+    for raw in re.split(r"[\n|]", text or ""):
+        km = KEY_RE.match(raw.strip())
+        if km and not km.group(1).lower().startswith(("foto", "equipo", "carpeta")):
+            return km.group(2)[:80]
+    plain = re.sub(r"^\s*fotos?\s*:\s*", "", (text or "").split("\n")[0], flags=re.I).strip()
+    return plain[:80]
+
+
+def note_missing(ctx: Context, job: Job, names: list[str]) -> None:
+    """Anota qué protagonistas aparecen sin foto (para el comando «fotos») y los deja en la pieza."""
+    for n in names:
+        if n not in job.sin_foto:
+            rec = ctx.state.fotos_faltantes.setdefault(own_photos.slug(n), {"name": n, "count": 0})
+            rec["count"] = int(rec.get("count", 0)) + 1
+            rec["last"] = ctx.today_py
+    job.sin_foto = list(names)
+
+
+def ask_for_photo(ctx: Context, job: Job) -> None:
+    """Ya mandada la pieza a aprobación con la ilustración: pregunta (una vez por persona) si tiene su foto."""
+    names = [n for n in job.sin_foto if n not in job.fotos_preguntadas]
+    if not names:
+        return
+    name = names[0]
+    code = (job.approval_token or "")[:4]
+    text = (f"📷 ¿Tenés foto de {name}? Respondé a este mensaje con la foto y el crédito (por ejemplo «crédito: ABC "
+            f"Color») y rehago la pieza #{code}. Si no, tocá ✅ o ❌ como siempre: sale con la ilustración.")
+    msg = pedido._send(ctx, text, job.approval_msg_id)
+    if not msg:
+        return
+    job.fotos_preguntadas.append(name)
+    entry = {"job": job.dedupe_key, "persona": name, "at": iso(ctx.now)}
+    ctx.state.fotos_pedidas[str(msg)] = entry
+    if job.approval_msg_id:   # también vale responder con la foto a la vista previa de la pieza
+        ctx.state.fotos_pedidas.setdefault(str(job.approval_msg_id), entry)
+
+
+def _reopenable(ctx: Context, job: Job) -> bool:
+    if job.state not in TERMINAL:
+        return job.approval in ("", "PENDING")
+    return bool(ctx.settings.dry_run and job.state == JobState.DONE and job.ig_status == "SKIPPED")
+
+
+def reopen(ctx: Context, job: Job) -> None:
+    """Vuelve la pieza a «redactada»: se re-renderiza con la foto nueva y se manda otra vez para ✅/❌."""
+    from ..notify import approvals
+    old = job.approval_msg_id
+    job.state = JobState.WRITTEN
+    job.approval, job.approval_msg_id, job.last_error = "", None, ""
+    job.media_urls, job.local_files, job.render_attempts = [], [], 0
+    job.ig_status = job.fb_status = "PENDING"
+    job.caption_ig = re.sub(r"\n\n📷 [^\n]*$", "", job.caption_ig)
+    job.caption_fb = re.sub(r"\n\n📷 [^\n]*$", "", job.caption_fb)
+    approvals._edit_status(ctx, old, "REPLACED")
+
+
+def handle_requested(ctx: Context, m: dict[str, Any], file: dict[str, Any], caption: str, reply_to: str) -> int:
+    """Foto respondiendo a «¿Tenés foto de X?»: se guarda en fotos/<x>/ con su crédito y se rehace la pieza."""
+    req = ctx.state.fotos_pedidas[reply_to]
+    persona, msg_id = str(req["persona"]), m.get("message_id")
+    credit = credit_of(caption)
+    try:
+        save(ctx, file, own_photos.slug(persona), credit)
+    except Exception as exc:  # noqa: BLE001
+        pedido._send(ctx, f"⚠️ No pude guardar la foto: {str(exc)[:150]}.", msg_id)
+        return 0
+    for k in [k for k, v in ctx.state.fotos_pedidas.items() if v.get("job") == req.get("job")]:
+        del ctx.state.fotos_pedidas[k]
+    shown = credit or f"{own_photos.NO_CREDIT} (si es de otro, mandala de nuevo con «crédito: …»)"
+    job = ctx.state.jobs.get(str(req.get("job")))
+    if job is not None and _reopenable(ctx, job):
+        reopen(ctx, job)
+        pedido._send(ctx, f"📷 Guardada para {persona}. Crédito: {shown}. Rehago la pieza con esa foto y te la mando "
+                          "de nuevo para ✅/❌ en la próxima corrida (≈10 min).", msg_id,
+                     pedido._keyboard(ctx))
+    else:
+        pedido._send(ctx, f"📷 Guardada para {persona}. Crédito: {shown}. La pieza ya se cerró: la uso en las próximas "
+                          "que nombren a esa persona.", msg_id, pedido._keyboard(ctx))
+    return 1
+
+
+def expire_requests(ctx: Context) -> None:
+    for k, p in list((ctx.state.fotos_pedidas or {}).items()):
+        at = parse_iso(p.get("at"))
+        if at is None or ctx.now - at > timedelta(hours=PEDIDA_TTL_HOURS):
+            del ctx.state.fotos_pedidas[k]
+
+
+# ---- comando «fotos» ---------------------------------------------------------------------------------------
+
+def is_list_command(text: str) -> bool:
+    return text.lower().strip(" /.!¡¿?") in ("fotos", "mis fotos", "fotos cargadas", "que fotos tengo", "qué fotos tengo")
+
+
+def _pretty(folder: str) -> str:
+    return folder.replace("-", " ").title()
+
+
+def inventory_message(ctx: Context) -> str:
+    roots = list(ctx.visuals.own_roots) if ctx.visuals is not None else [root(ctx)]
+    inv = own_photos.inventory(roots)
+    clubs: set[str] = set()
+    if ctx.visuals is not None:
+        clubs = {own_photos.slug(k) for k in ctx.visuals.club_colors} | {own_photos.slug(v) for v in ctx.visuals.aliases.values()}
+    teams = {k: v for k, v in inv.items() if k in clubs}
+    people = {k: v for k, v in inv.items() if k not in clubs}
+
+    def fmt(d: dict[str, int]) -> str:
+        return ", ".join(f"{_pretty(k)} ({v})" for k, v in d.items()) or "ninguno todavía"
+
+    lines = ["📷 Fotos cargadas", f"Jugadores y personas: {fmt(people)}", f"Clubes y selecciones: {fmt(teams)}"]
+    cutoff = (ctx.clock.today_local() - timedelta(days=FALTANTES_DAYS)).isoformat()
+    miss = [r for k, r in ctx.state.fotos_faltantes.items()
+            if k not in inv and str(r.get("last", "")) >= cutoff]
+    miss.sort(key=lambda r: -int(r.get("count", 0)))
+    if miss:
+        lines += ["", f"Aparecen en las piezas sin foto (últimos {FALTANTES_DAYS} días), para cargar primero:"]
+        lines += [f"• {r['name']} ({r['count']} {'vez' if r['count'] == 1 else 'veces'})" for r in miss[:10]]
+    else:
+        lines += ["", "Todavía no apareció nadie sin foto."]
+    lines += ["", "Cómo cargar: mandá la foto con el pie «foto: Gustavo Gómez | crédito: ABC Color» (persona o club). "
+                  "El nombre tiene que ser exacto: así lo reconozco en las piezas."]
+    return "\n".join(lines)

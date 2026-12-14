@@ -421,9 +421,14 @@ def take_pedidos(ctx: Context) -> int:
         added += ok
     pedido.expire_voice(ctx)
     fotos_tg.expire(ctx)
+    fotos_tg.expire_requests(ctx)
     fotos_tg.handle(ctx, ctx.stats.pop("fotos_tg", []) or [])   # antes que los pedidos: así ya las usan
     for m in ctx.stats.pop("fotos_reply", []) or []:
         fotos_tg.handle_reply(ctx, (m.get("reply_to_message") or {}).get("message_id"), str(m.get("text") or ""))
+    for code, text in ctx.stats.pop("captura_fuente", []) or []:
+        pedido.set_captura_fuente(ctx, code, text)
+    if ctx.stats.pop("fotos_lista", False):   # "fotos": qué personas y clubes tienen fotos y a quién le faltan
+        pedido._send(ctx, fotos_tg.inventory_message(ctx), markup=pedido._keyboard(ctx))
     for ok, code, kind in ctx.stats.pop("pedidos_conf", []) or []:
         if kind == "investigar":
             pedido.handle_research(ctx, ok, code)

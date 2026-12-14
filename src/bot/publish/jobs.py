@@ -343,8 +343,10 @@ class JobRunner:
                     from ..media.feedback import avoided
 
                     ctx.visuals.avoid = avoided(ctx.state)
-                    data.update(ctx.visuals.resolve(job.pillar, data))
+                    data.update(ctx.visuals.resolve(job.pillar, data, ctx.state.media_used, ctx.today_py))
                     job.visual_source = str(data.get("visual_source") or "")
+                    from ..pillars import fotos_tg
+                    fotos_tg.note_missing(ctx, job, [str(x) for x in data.get("sin_foto") or []])
                     n = len((job.piece or {}).get("slides", []) or []) or 1
                     need = n - (1 if (data.get("photo") or {}).get("uri") else 0)
                     if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0:

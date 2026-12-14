@@ -40,3 +40,14 @@ class PedidoVoz(BaseModel):
     formato: Literal["post", "carrusel", "dato"]
     equipo: str
     fuente: str
+
+
+class CapturaNoticia(BaseModel):
+    """Lo que se lee en la captura de una noticia que manda el editor (solo datos, sin copiar la redacción)."""
+    legible: bool
+    medio: str
+    fecha: str
+    titular: str
+    datos: list[str]
+    equipo: str
+    foto: list[int]   # caja [ymin, xmin, ymax, xmax] (0-1000) de la foto principal, o []

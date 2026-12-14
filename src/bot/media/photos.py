@@ -23,6 +23,8 @@ from typing import Any
 
 import httpx
 
+from . import own_photos
+
 log = logging.getLogger(__name__)
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
@@ -33,6 +35,10 @@ OPENVERSE_SOURCES = "flickr,smithsonian,nasa,geographorg,rawpixel,stocksnap,open
 OPENVERSE_LICENSES = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Dominio público"}
 FOOTBALL_TERMS = re.compile(r"\b(futbol|football|soccer|fussball|calcio|futebol|futsal|copa|liga|cup|league|"
                             r"conmebol|fifa|world cup|mundial|eliminatorias|stadium|estadio|hinchada|fans)\b", re.I)
+# Nombres que no son una persona (ligas, selecciones, federaciones…): no se les pide foto al editor
+ORG_WORDS = re.compile(r"\b(liga|copa|campeonato|torneo|federacion|asociacion|confederacion|conmebol|fifa|apf|uefa|"
+                       r"seleccion|club|futbol|football|premier|serie|bundesliga|mundial|eliminatorias|clasico|"
+                       r"libertadores|sudamericana|champions|division|real madrid|united|city|sporting|deportivo)\b")
 UA = "football-news-bot/1.0 (open-source; contacto en el repositorio)"
 FOOTBALL_OCCUPATIONS = {"Q937857", "Q628099"}   # futbolista, entrenador de fútbol
 HUMAN = "Q5"
@@ -769,30 +775,15 @@ class Visuals:
             queries += self.generic
         picked: list[dict[str, Any]] = []
         files: set[str] = set()
-        # 1) fotos propias o con licencia que cargue el usuario: assets/fotos/<topic_key>/ (con <foto>.txt = crédito)
-        own_dirs = self.own_dirs(str(data.get("carpeta_fotos") or ""))
-        own_dirs += self.own_dirs(str(data.get("topic_key") or ""))
-        for t in teams:   # assets/fotos/olimpia/, etc.
-            own_dirs += self.own_dirs(fold(t).replace(" ", "-"))
-        # las más nuevas primero (una foto recién mandada por Telegram sale en la próxima pieza)
-        own_files = [f for d in dict.fromkeys(own_dirs)
-                     for f in sorted(d.iterdir(), reverse=True)
-                     if f.suffix.lower() in (".jpg", ".jpeg", ".png")]
-        for f in own_files:
-            if f"propia:{f.parent.name}/{f.name}" in files or recent(f"propia:{f.parent.name}/{f.name}"):
-                continue
-            if len(picked) >= n:
-                break
-            credit_file = f.with_suffix(".txt")
-            credit = credit_file.read_text(encoding="utf-8").strip() if credit_file.exists() else ""
-            credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I)
-            ph = Photo(subject=f.stem, file=f"propia:{f.parent.name}/{f.name}", url=f.as_uri(),
-                       author=credit or "archivo propio",
-                       license="")
+        # 1) fotos propias o con permiso (assets/fotos/ y las que manda el editor por Telegram), por pertinencia
+        # (carpeta del tema > protagonista > equipo) y rotando: primero la que hace más que no se usa
+        excluded = {str((data.get("photo") or {}).get("file") or "")}
+        for mine in own_photos.choose(self.own_roots, self._own_tiers(pillar, data), used, n, excluded):
+            ph = Photo(subject=mine.path.stem, file=mine.key, url=mine.path.as_uri(),
+                       author=mine.credit or own_photos.NO_CREDIT, license="")
             uri = self.photos.duotone_uri(ph, style=PhotoFinder.STYLES[len(picked) % len(PhotoFinder.STYLES)])
             if uri:
-                picked.append({"uri": uri, "credit": f"Foto: {ph.author}" if credit else "", "subject": f.stem,
-                               "file": ph.file})
+                picked.append({"uri": uri, "credit": f"Foto: {ph.author}", "subject": mine.path.stem, "file": ph.file})
                 files.add(ph.file)
         curated = {str(q) for q in data.get("fondos", []) or []} | set(cat_q)
         for q in queries:
@@ -834,8 +825,46 @@ class Visuals:
         log.info("fondos para %s: %s", pillar, ", ".join(p["subject"] for p in picked) or "ninguno")
         return picked
 
-    def slide_photos(self, data: dict[str, Any], teams: list[str],
-                     clubs: dict[str, dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    def _own_tiers(self, pillar: str, data: dict[str, Any]) -> list[list[str]]:
+        """Carpetas de fotos propias de más a menos pertinentes: tema/pedido > protagonistas (nombre exacto) > equipos."""
+        people, teams = self.subjects(pillar, data)
+        topic = [str(data.get("carpeta_fotos") or ""), str(data.get("topic_key") or "")]
+        who = [own_photos.slug(str(x)) for x in [*(data.get("protagonistas") or []), *people] if x]
+        return [[t for t in topic if t], who, [own_photos.slug(t) for t in teams]]
+
+    def own_person(self, name: str, used: dict[str, str]) -> own_photos.OwnPhoto | None:
+        got = own_photos.choose(self.own_roots, [[own_photos.slug(name)]], used, 1)
+        return got[0] if got else None
+
+    def _own_dict(self, p: own_photos.OwnPhoto, subject: str, style: str) -> dict[str, Any] | None:
+        if self.photos is None:
+            return None
+        ph = Photo(subject=subject, file=p.key, url=p.path.as_uri(), author=p.credit or own_photos.NO_CREDIT,
+                   license="")
+        uri = self.photos.duotone_uri(ph, style=style)
+        return {"uri": uri, "credit": f"Foto: {ph.author}", "subject": subject, "file": p.key} if uri else None
+
+    def missing_people(self, names: list[str], clubs: dict[str, dict[str, Any]], limit: int = 2) -> list[str]:
+        """Protagonistas (personas) de la pieza sin foto libre ni guardada: se le pide la foto al editor."""
+        out: list[str] = []
+        if self.photos is None:
+            return out
+        known_clubs = set(self.club_colors) | set(self.aliases.values()) | {fold(v) for v in self.aliases.values()}
+        for name in dict.fromkeys(str(x).strip() for x in names if x):
+            f = fold(name)
+            if len(f.split()) < 2 or ORG_WORDS.search(f) or f in self.club_colors or name in known_clubs \
+                    or (clubs.get(name) or {}).get("qid") or f in {fold(c) for c in self.aliases.values()}:
+                continue
+            if own_photos.has_folder(self.own_roots, own_photos.slug(name)):
+                continue
+            if self.photos.find(name) is None:
+                out.append(name)
+            if len(out) >= limit:
+                break
+        return out
+
+    def slide_photos(self, data: dict[str, Any], teams: list[str], clubs: dict[str, dict[str, Any]],
+                     used: dict[str, str] | None = None, today: str = "") -> dict[str, dict[str, Any]]:
         """Foto de cada protagonista en SU slide (slide 2 = primer dato). Sin una foto segura de esa persona, el
         slide queda sin foto de persona (escudo + ilustración): nunca la cara de otro."""
         out: dict[str, dict[str, Any]] = {}
@@ -846,6 +875,14 @@ class Visuals:
                 break
         for i, name in enumerate(data.get("protagonistas") or [], start=2):
             if not name:
+                continue
+            mine = self.own_person(str(name), used or {})
+            own = self._own_dict(mine, str(name), self.cover_style) if mine else None
+            if own:
+                out[str(i)] = own
+                if used is not None:
+                    used[own["file"]] = today
+                log.info("foto propia de %s para el slide %s", name, i)
                 continue
             photo = self.photos.find(str(name), team_qid) if self.photos is not None else None
             uri = self.photos.duotone_uri(photo, style=self.cover_style) if (photo and self.photos) else None
@@ -924,25 +961,18 @@ class Visuals:
                 out["logo"] = self.team_crest(out["name"])
         return out
 
-    def match_photo(self, teams: list[str]) -> dict[str, Any] | None:
-        """Foto del partido para la portada de previa/resultado: 1) cargada a mano en assets/fotos/<equipo>/ (con su
-        .txt de crédito); 2) foto libre de Commons que nombre a los dos equipos (el partido en sí)."""
-        for t in teams:
-            dirs = self.own_dirs(fold(self.aliases.get(fold(t), t)).replace(" ", "-"))
-            # las más nuevas primero (una foto recién mandada por Telegram sale en la próxima pieza)
-            files = sorted((f for d in dirs for f in d.iterdir() if f.suffix.lower() in (".jpg", ".jpeg", ".png")),
-                           key=lambda f: f.name, reverse=True)
-            if files and self.photos is not None:
-                f = files[0]
-                d = f.parent
-                credit_file = f.with_suffix(".txt")
-                credit = credit_file.read_text(encoding="utf-8").strip() if credit_file.exists() else ""
-                credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I)
-                ph = Photo(subject=t, file=f"propia:{d.name}/{f.name}", url=f.as_uri(), author=credit or "archivo propio",
-                           license="")
-                uri = self.photos.duotone_uri(ph, style=self.cover_style)
-                if uri:
-                    return {"uri": uri, "credit": f"Foto: {credit}" if credit else "", "subject": t, "source": "propia"}
+    def match_photo(self, teams: list[str], used: dict[str, str] | None = None,
+                    today: str = "") -> dict[str, Any] | None:
+        """Foto del partido para la portada de previa/resultado: 1) cargada a mano o por Telegram en <equipo>/ (rota entre
+        las que hay, con su crédito); 2) foto libre de Commons que nombre a los dos equipos (el partido en sí)."""
+        if self.photos is not None:
+            tiers = [[own_photos.slug(self.aliases.get(fold(t), t))] for t in teams]
+            for p in own_photos.choose(self.own_roots, tiers, used or {}, 1):
+                got = self._own_dict(p, teams[0] if teams else p.folder, self.cover_style)
+                if got:
+                    if used is not None:
+                        used[p.key] = today
+                    return {**got, "source": "propia"}
         if self.photos is not None and len(teams) == 2:
             for ph in self.photos.search_backgrounds(f"{teams[0]} {teams[1]}"):
                 if is_relevant(ph, [teams[0]]) and is_relevant(ph, [teams[1]]):
@@ -952,20 +982,34 @@ class Visuals:
                                 "source": "partido"}
         return None
 
-    def resolve(self, pillar: str, data: dict[str, Any]) -> dict[str, Any]:
+    def resolve(self, pillar: str, data: dict[str, Any], used: dict[str, str] | None = None,
+                today: str = "") -> dict[str, Any]:
         extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
         people, teams = self.subjects(pillar, data)
+        used = used if used is not None else {}
         has_photo = bool((data.get("photo") or {}).get("uri"))   # ya viene cargada: no se pisa
         own_folder = bool(self.own_dirs(str(data.get("carpeta_fotos") or "")))
         if own_folder:
             people = []   # el editor eligió sus fotos (assets/fotos/<carpeta>/): van en todos los slides
         if pillar in ("POST_PARTIDO", "PREVIA") and not has_photo and not own_folder:
-            got = self.match_photo(teams)
+            got = self.match_photo(teams, used, today)
             src = got.pop("source", "partido") if got else ""
             if got and src not in self.avoid:
                 extra["photo"] = got
                 extra["visual_source"] = src
                 log.info("foto del partido para la portada: %s", got["subject"])
+        if self.photos is not None and not has_photo and "photo" not in extra and not own_folder:
+            # foto propia/guardada del protagonista (carpeta con su nombre exacto): gana sobre cualquier foto libre
+            for name in [*(data.get("protagonistas") or [])[:1], *people]:
+                mine = self.own_person(str(name), used) if name else None
+                own_cover = self._own_dict(mine, str(name), self.cover_style) if mine else None
+                if mine and own_cover:
+                    extra["photo"] = own_cover
+                    extra["portrait"] = own_cover
+                    extra["visual_source"] = "propia"
+                    used[mine.key] = today
+                    log.info("foto propia de %s para la portada", name)
+                    break
         if self.photos is not None and not has_photo and "photo" not in extra and "persona" not in self.avoid:
             for name in people:
                 photo = self.photos.find(name)
@@ -1008,6 +1052,15 @@ class Visuals:
                     extra["crest_logo"] = uri
                     log.info("escudo libre (Wikimedia) para %s", name)
                     break
+        if self.photos is not None and "photo" not in extra and not has_photo and not own_folder:
+            tiers = [[own_photos.slug(self.aliases.get(fold(t), t))] for t in teams]
+            for club_ph in own_photos.choose(self.own_roots, tiers, used, 1):
+                club_own = self._own_dict(club_ph, club_ph.folder, self.cover_style)
+                if club_own:
+                    extra["photo"] = club_own
+                    extra["visual_source"] = "propia"
+                    used[club_ph.key] = today
+                    log.info("foto propia del club para la portada: %s", club_ph.key)
         if (self.photos is not None and "photo" not in extra and not has_photo and not own_folder
                 and "club" not in self.avoid):
             for name, club in clubs.items():
@@ -1022,9 +1075,17 @@ class Visuals:
                     log.info("foto libre del club/estadio de %s: %s", name, image.credit)
                     break
         if data.get("protagonistas"):
-            extra["slide_photos"] = self.slide_photos(data, teams, clubs)
+            extra["slide_photos"] = self.slide_photos(data, teams, clubs, used, today)
         if has_photo:
             extra["visual_source"] = str(data.get("visual_source") or "propia")
+        if pillar in ("NOTICIA", "HISTORIA_DATO", "LEGIONARIOS") and not own_folder:
+            shown = {fold(str((extra.get("photo") or {}).get("subject") or ""))}
+            shown |= {fold(str(sp.get("subject") or "")) for sp in (extra.get("slide_photos") or {}).values()
+                      if sp.get("uri")}
+            cands = [str(x) for x in [*(data.get("protagonistas") or []), *people] if x and fold(str(x)) not in shown]
+            faltan = self.missing_people(cands, clubs)
+            if faltan:
+                extra["sin_foto"] = faltan
         extra.setdefault("visual_source", "bosquejo")
         if extra["visual_source"] == "bosquejo" and not data.get("colores_club"):
             for name in teams:   # colores del club para la silueta "Ilustración conceptual"
