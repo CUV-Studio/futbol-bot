@@ -120,11 +120,13 @@ def _published(e: Any) -> datetime | None:
     return datetime.fromtimestamp(calendar.timegm(st), tz=UTC) if st else None
 
 
-def search(ctx: Context, query: str, hours: float | None = None, club: str = "") -> list[Hit]:
-    """Titulares recientes de los medios paraguayos configurados para esa búsqueda (vacío si falla la red)."""
+def search(ctx: Context, query: str, hours: float | None = None, club: str = "", mundo: bool = False) -> list[Hit]:
+    """Titulares recientes de los medios configurados (paraguayos; con mundo=True también los internacionales).
+    Vacío si falla la red."""
     c = cfg(ctx)
     hours = float(hours or c.get("ventana_horas", 48))
-    sites = " OR ".join(f"site:{m['site']}" for m in c.get("medios", []) or [])
+    medios = [*(c.get("medios", []) or []), *((c.get("medios_mundo", []) or []) if mundo else [])]
+    sites = " OR ".join(f"site:{m['site']}" for m in medios)
     q = f"{query} ({sites})" if sites else query
     q += f" when:{max(1, int(hours // 24) + (1 if hours % 24 else 0))}d"
     try:
@@ -180,8 +182,11 @@ def matches(hit: Hit, words: list[str]) -> bool:
 def classify(ctx: Context, hit: Hit) -> str:
     """Tema del titular según config/paraguay.yaml (el que más palabras suma; '' si ninguno)."""
     best, score = "", 0
+    text = f"{hit.title} {hit.summary}"
     for key, t in temas(ctx).items():
         words = t.get("palabras") or []
+        if t.get("excluir_si") and any(has_word(text, w) for w in t["excluir_si"]):
+            continue   # p. ej. un fichaje ya oficial no es «rumor»
         n = sum(1 for w in words if has_word(f"{hit.title} {hit.summary}", w))
         if n > score:
             best, score = key, n
@@ -211,7 +216,7 @@ def research(ctx: Context, tema: str, nota: str = "", exclude: list[str] | None 
     if club is not None:
         hits = club_hits(ctx, club, hours=24 * 120, extra=_angle_query(angulo))
     else:
-        hits = search(ctx, re.sub(r"[\"“”]", "", tema)[:80], hours=24 * 120)
+        hits = search(ctx, re.sub(r"[\"“”]", "", tema)[:80], hours=24 * 120, mundo=True)
     if words:
         hits = [h for h in hits if matches(h, words)]
     hits = [h for h in hits if h.link not in skip]
