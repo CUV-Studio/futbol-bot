@@ -11,7 +11,7 @@ noticia que ya vio (web de un medio, red social, etc.) para no escribir todo. Le
    comentarios, publicidad, menús y "leé también".
 6. "equipo": el club o selección principal si la nota lo nombra, si no "".
 7. "foto": la caja de la FOTO PRINCIPAL de la nota, como [ymin, xmin, ymax, xmax] con valores de 0 a 1000 relativos
-   al tamaño de la imagen. Solo la fotografía: sin el encabezado ni el menú del sitio, sin el logo del medio, sin
+   al tamaño de la imagen. Es la imagen de la noticia aunque sea de un post de Instagram, X o un sitio web; si hay varias fotos, la más grande o la primera. Solo la fotografía: sin el encabezado ni el menú del sitio, sin el logo del medio, sin
    epígrafe, botones, títulos ni publicidad, sin marcas de agua si se pueden dejar afuera. Si no hay una foto clara
    (solo texto, gráfico, captura de un tuit sin foto) devolvé [].
 Si es ilegible o no hay datos, dejá "datos" vacío y "legible" en false.

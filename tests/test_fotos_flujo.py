@@ -150,8 +150,8 @@ def _captura(foto: list[int], medio: str = "ABC Color") -> CapturaNoticia:
 @respx.mock
 def test_captura_arma_pedido_con_la_foto_recortada(ctx: Context, tmp_path: Path) -> None:
     r = _setup(ctx, tmp_path)
-    ctx.writer = _FakeVision(_captura([200, 0, 500, 1000]))   # type: ignore[assignment]
-    _mock_file(_img(1200, 2400, "PNG"))
+    ctx.writer = _FakeVision(_captura([274, 34, 509, 966]))   # type: ignore[assignment]
+    _mock_file(_captura_sintetica())
     respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 72, "message": _photo_msg(62)}]})
     approvals.poll(ctx)
     app.take_pedidos(ctx)
@@ -160,7 +160,7 @@ def test_captura_arma_pedido_con_la_foto_recortada(ctx: Context, tmp_path: Path)
     assert not ctx.state.fotos_pendientes
     code, entry = next(iter(ctx.state.pedidos_voz.items()))
     crop = Image.open(ctx.store.root / "fotos" / entry["carpeta"] / "captura.jpg")
-    assert crop.size[0] > 1100 and 560 < crop.size[1] < 720   # solo la zona de la foto, sin los bordes
+    assert 1050 < crop.size[0] < 1100 and 570 < crop.size[1] < 600   # solo la zona de la foto, sin los bordes
     respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
         {"update_id": 73, "message": {"message_id": 63, "chat": {"id": 4242}, "text": f"✅ pedido #{code}"}}]})
     approvals.poll(ctx)
@@ -175,13 +175,13 @@ def test_captura_arma_pedido_con_la_foto_recortada(ctx: Context, tmp_path: Path)
 @respx.mock
 def test_captura_sin_foto_clara_o_sin_medio(ctx: Context, tmp_path: Path) -> None:
     r = _setup(ctx, tmp_path)
-    ctx.writer = _FakeVision(_captura([], medio=""))   # type: ignore[assignment]
-    _mock_file(_img(1200, 2400, "PNG"))
+    ctx.writer = _FakeVision(_captura([200, 0, 500, 1000], medio=""))   # type: ignore[assignment]
+    _mock_file(_img(400, 800, "PNG"))
     respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 74, "message": _photo_msg(64)}]})
     approvals.poll(ctx)
     app.take_pedidos(ctx)
     text = json.loads(r["msg"].calls.last.request.content)["text"]
-    assert "No encontré una foto clara" in text and "No pude identificar el medio" in text
+    assert "No usé la foto de la captura" in text and "pixelada" in text and "No pude identificar el medio" in text
     code, entry = next(iter(ctx.state.pedidos_voz.items()))
     assert "carpeta" not in entry and entry["falta_fuente"]
     # aclara el medio respondiendo, y recién ahí se puede dar el ✅
@@ -194,10 +194,62 @@ def test_captura_sin_foto_clara_o_sin_medio(ctx: Context, tmp_path: Path) -> Non
     assert ctx.state.pedidos_voz[code]["req"]["fuente"] == "Última Hora" and "falta_fuente" not in ctx.state.pedidos_voz[code]
 
 
-def test_recorte_de_baja_resolucion_se_descarta() -> None:
-    assert pedido.crop_photo(_img(400, 800, "PNG"), [200, 0, 500, 1000]) is None   # 400×240: se vería pixelado
-    assert pedido.crop_photo(_img(1200, 2400, "PNG"), []) is None
-    assert pedido.crop_photo(_img(1200, 2400, "PNG"), [0, 0, 100, 100]) is None   # caja minúscula
+def _captura_sintetica(w: int = 1179, h: int = 2556, dark: bool = False, photo: tuple[int, int, int, int] = (40, 700, 1139, 1300)) -> bytes:
+    """Captura de un post: fondo, líneas de texto y UNA foto con ruido (x0, y0, x1, y1)."""
+    import random
+
+    bg = (18, 18, 18) if dark else (255, 255, 255)
+    ink = (235, 235, 235) if dark else (20, 20, 20)
+    img = Image.new("RGB", (w, h), bg)
+    px = img.load()
+    assert px is not None
+    rnd = random.Random(7)
+    for y in range(photo[1], photo[3]):
+        for x in range(photo[0], photo[2]):
+            px[x, y] = (rnd.randrange(60, 230), rnd.randrange(40, 200), rnd.randrange(20, 160))
+    for row in range(8):   # renglones de texto: delgados y con mucho fondo
+        y0 = 1400 + row * 60
+        for y in range(y0, y0 + 24):
+            for x in range(40, 40 + rnd.randrange(500, 1000)):
+                px[x, y] = ink
+    buf = io.BytesIO()
+    img.save(buf, "PNG")
+    return buf.getvalue()
+
+
+def test_recorte_con_la_caja_de_gemini() -> None:
+    from bot.media.crop import extract_photo
+
+    jpg, why = extract_photo(_captura_sintetica(), [274, 34, 509, 966])
+    assert jpg and not why
+    size = Image.open(io.BytesIO(jpg)).size
+    assert 1050 < size[0] < 1100 and 570 < size[1] < 600
+
+
+def test_recorte_sin_caja_detecta_la_foto_en_claro_y_oscuro() -> None:
+    from bot.media.crop import extract_photo
+
+    for dark in (False, True):
+        jpg, why = extract_photo(_captura_sintetica(dark=dark), None)
+        assert jpg and not why, why
+        w, h = Image.open(io.BytesIO(jpg)).size
+        assert w > 1000 and 540 < h < 620   # la franja de la foto, no el texto ni el fondo
+
+
+def test_motivos_concretos_cuando_no_se_usa_la_foto() -> None:
+    from bot.media.crop import extract_photo
+
+    jpg, why = extract_photo(_img(400, 800, "PNG"), [200, 0, 500, 1000])
+    assert jpg is None and "392×" in why and "pixelada" in why
+    text_only = Image.new("RGB", (1179, 2556), (255, 255, 255))
+    buf = io.BytesIO()
+    text_only.save(buf, "PNG")
+    jpg, why = extract_photo(buf.getvalue(), [])
+    assert jpg is None and "no distinguí una foto" in why
+    jpg, why = extract_photo(_captura_sintetica(), [0, 0, 100, 100])   # caja minúscula: busca por la imagen
+    assert jpg is not None
+    jpg, why = extract_photo(b"basura", [1, 2, 3, 4])
+    assert jpg is None and "abrir" in why
 
 
 def test_credit_of() -> None:
