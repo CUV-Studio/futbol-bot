@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T15:31:22Z",
+ "updated_at": "2026-12-14T15:40:33Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.09435,
+  "ia_costo_lista_usd": 0.095104,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -68,6 +68,14 @@
    },
    {
     "key": "HIST:olimpia-libertadores-1979:2026-12-14",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:13f84dfecb61ed23e99e4145e6f8ea2704703790",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:5ff67a20e74b27bd9795ff8d984228a6a8383cb0",
     "reason": "caducado en cola"
    }
   ],
@@ -756,7 +764,7 @@
    "league_name": "Pro League U23",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-14T15:22:50Z",
+   "last_poll_at": "2026-12-14T15:40:29Z",
    "kickoff_utc": "2026-12-14T12:45:00Z",
    "status": "NS",
    "home": "Al Wahda U23",
@@ -5135,84 +5143,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:13f84dfecb61ed23e99e4145e6f8ea2704703790",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-14T15:33:09Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:13f84dfecb61ed23e99e4145e6f8ea2704703790",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-14T15:33:09Z",
-    "title": "Moratalla analiza el Barça de Flick: \"Ahora tiene más consistencia defensiva\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Moratalla analiza el Barça de Flick: \"Ahora tiene más consistencia defensiva\"",
-     "summary": "Fue central del FC Barcelona durante siete temporadas en la década de los 80, entre 1981 y 1988. Una de las posiciones más difíciles en un club como el azulgrana.&nbsp;&nbsp; Josep Moratalla (68 años) ve una evolución positiva en el Barça de Hansi Flick . El excentral azulgrana, que habló para Mundo Deportivo en el espacio de entrevistas Café Culé, señaló que el equipo ha conseguido mejorar uno de los aspectos que más dudas le generaban en sus primeras etapas: el equilibrio defensivo.&nbsp;",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-14T12:33:09Z",
-     "texto_fuente": "Fue central del FC Barcelona durante siete temporadas en la década de los 80, entre 1981 y 1988. Una de las posiciones más difíciles en un club como el\nFue central del FC Barcelona durante siete temporadas en la década de los 80, entre 1981 y 1988. Una de las posiciones más difíciles en un club como el azulgrana. Josep Moratalla (68 años) ve una evolución positiva en el Barça de Hansi Flick . El excentral azulgrana, que habló para Mundo Deportivo en el espacio de entrevistas Café Culé, señaló que el equipo ha conseguido mejorar uno de los aspectos que más dudas le generaban en sus primeras etapas: el equilibrio defensivo.\n\"En los últimos partidos, hemos podido ver que ya tiene otra consistencia defensiva. El equipo está dando una sensación de ser más compacto\", destacó. Moratalla puso en valor, además, el potencial ofensivo de un conjunto que genera ocasiones y cuenta con numerosos recursos para marcar diferencias. \"A nivel de creatividad en el medio campo, de marcar la diferencia, de desequilibrio y de gol, genera muchísimas ocasiones y transforma\", explicó sobre un Barça que presume de una media de cuatro goles por partido en la Liga.\nEl exjugador recordó que al principio le preocupaba la facilidad con la que algunos rivales podían encontrar espacios a la espalda de la defensa. \"Me preocupaba un poquito esa descompensación. Daba facilidades al rival para tener opciones, sobre todo con muchos espacios\". También apuntó que mantener una presión alta durante los noventa minutos es complicado: \"A medida que va pasando el partido bajas físicamente y encuentras muchísimo más espacio para hacer daño\".\nPor eso, Moratalla echaba en falta alternativas para determinados momentos de los partidos. \"Yo encontraba a faltar un plan B. ¿Por qué no replegarnos un poquito más, dejar menos espacio a la espalda y aprovechar que tenemos jugadores arriba muy resolutivos, rápidos y que con espacios también pueden resolver el partido?\", planteaba.\nAhora, sin embargo, aprecia una mejoría en ese sentido. Para ilustrar la importancia de encontrar ese equilibrio, puso como ejemplo al Paris Saint-Germain : \"Es capaz de generarte ocasiones de gol, pero no te regala nada a nivel defensivo. Tiene equilibrio y hace que sea más difícil que tú también le hagas daño\".\nLa conclusión de Moratalla es clara: el Barça ha ganado consistencia y eso puede marcar la diferencia cuando llegan los grandes desafíos. \"Es muy importante ese equilibrio. Es decisivo para tener muchas más opciones de ganar to",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262880/moratalla-analiza-barca-flick-encontraba-faltar-plan-b.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262880/moratalla-analiza-barca-flick-encontraba-faltar-plan-b.html"
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:5ff67a20e74b27bd9795ff8d984228a6a8383cb0",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-14T15:40:06Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:5ff67a20e74b27bd9795ff8d984228a6a8383cb0",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-14T15:40:06Z",
-    "title": "Los momentos y gestos de Flick en la Copa",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Los momentos y gestos de Flick en la Copa",
-     "summary": "Hansi Flick vuelve a la Copa del Rey . Ha dirigido 11 partidos de los que ha ganado 9, ha empatado uno y ha perdido otro. Este torneo ha dejado numerosas historias.&nbsp;La temporada 2024-2025 fue especialmente importante, porque el técnico alemán consiguió conquistar el torneo en una final memorable contra el Real Madrid.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Real Madrid",
-      "Real Madrid"
-     ],
-     "published": "2026-12-14T12:40:06Z",
-     "texto_fuente": "Hansi Flick vuelve a la Copa del Rey. Ha dirigido 11 partidos de los que ha ganado 9, ha empatado uno y ha perdido otro. Este torneo ha dejado numerosas\nHansi Flick vuelve a la Copa del Rey . Ha dirigido 11 partidos de los que ha ganado 9, ha empatado uno y ha perdido otro. Este torneo ha dejado numerosas historias. La temporada 2024-2025 fue especialmente importante, porque el técnico alemán consiguió conquistar el torneo en una final memorable contra el Real Madrid.\nLa Copa del Rey es especial para Flick , por su espectacular porcentaje de victorias en partidos por un título. Además, ha demostrado una relación paternal con sus futbolistas, el caso de Araujo como ejemplo de su gestión humana. La deportividad con el Real Madrid es otro punto a tener en cuenta. El pasillo a los subcampeones después de ganar la final de 2025 fue un ejemplo. Y también su apuesta por la Copa , la utilización de titulares y futbolistas importantes incluso en eliminatorias aparentemente asequibles.\nFlick llegó al Barça en el verano de 2024 con el objetivo de devolver al equipo a la élite competitiva. En su primera temporada, convirtió la Copa del Rey en uno de los grandes objetivos del curso. El Barcelona eliminó al Barbastro, Betis y Valencia antes de superar al Atlético en semifinales. La recompensa fue una final contra el Real Madrid en el estadio de La Cartuja. El triunfo por 3-2 le permitió conquistar su primer título de Copa con el conjunto azulgrana.\nEl primer partido copero de Flick fue contra el Barbastro, el 4 de enero de 2025. El Barça ganó por 0-4 en un encuentro que sirvió para comenzar el año con buenas sensaciones. La eliminatoria también suponía el regreso a la competición después del parón navideño. El técnico alemán afrontó el encuentro con la obligación de evitar cualquier sorpresa ante un rival de inferior categoría. Fue el primer paso de una trayectoria que acabaría llevando al equipo hasta el título.\nEn octavos de final, el Barcelona goleó al Betis por 5-1 en Montjuïc. Marcaron Gavi, Koundé, Raphinha, Ferran Torres y Lamine Yamal. El partido permitió comprobar la capacidad ofensiva del equipo y su variedad de recursos. También evidenció la importancia que Flick concedía a futbolistas jóvenes como Gavi y Lamine . Fue una de las actuaciones más convincentes del Barça en aquella edición de la Copa.\nFerran Torres tuvo un protagonismo extraordinario durante la competición de 2024-2025. Su actuación más destacada llegó contra el Valencia, en cuartos de final. El ",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262890/momentos-gestos-flick-copa.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262890/momentos-gestos-flick-copa.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -5570,19 +5500,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"417bc-8ffZfq+Uja+YW17qRFaBR2Z47oU\"",
-   "modified": "Mon, 14 Dec 2026 15:29:43 GMT",
+   "etag": "W/\"417bc-Ye1pzMfCTCYflNLOK49O1P4i2Kg\"",
+   "modified": "Mon, 14 Dec 2026 15:38:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"237c-1zJmNRok+wMpDWHia2bByvEIL5s\"",
+   "etag": "W/\"23b9-mVVGGeVxQSgbQ7JyB1sjotOutuk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "marca": {
@@ -5590,15 +5520,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c872-pkW9OA2Ul3kHZ6eI1qf6CudBtV4\"",
+   "etag": "W/\"c872-U1lug2vuToypmLhkVrvfkxdw8hM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "espn": {
@@ -5614,7 +5544,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "as_int": {
@@ -5622,7 +5552,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5630,7 +5560,7 @@
    "modified": "Mon, 14 Dec 2026 15:30:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "bbc": {
@@ -5638,23 +5568,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"13416-s5EVmFVf3got/r69gqRkxTtl3M4\"",
-   "modified": "Mon, 14 Dec 2026 15:27:04 GMT",
+   "etag": "W/\"13416-HrdzZ/xx6vL4dWiv/IX3Flphey0\"",
+   "modified": "Mon, 14 Dec 2026 15:40:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7cd3e-droxHR0uGTgWt5AE44XXgHIv2Dg\"",
-   "modified": "Mon, 14 Dec 2026 15:30:23 GMT",
+   "etag": "W/\"7c3da-K/B3uSwm+/pPxuuAKYdzV6Z7xXQ\"",
+   "modified": "Mon, 14 Dec 2026 15:38:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -5662,7 +5592,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:31:13Z",
+   "last_try_at": "2026-12-14T15:40:29Z",
    "alerted": false
   }
  },
@@ -5993,7 +5923,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 49,
+    "clasificacion": 50,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -8955,6 +8885,16 @@
   {
    "title": "Pasqual Maragall también fue un visionario culé",
    "at": "2026-12-14T15:31:13Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fernando Gago, campeón en Chile: del baño que le dieron sus jugadores tras el título al \"me tocó vivir una situación muy particular este año y ahora voy a disfrutarlo\"",
+   "at": "2026-12-14T15:40:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Baggio habló sobre su relación con Messi: la cábala que tuvieron en el Mundial y \"me sorprendió su humildad\"",
+   "at": "2026-12-14T15:40:29Z",
    "status": "descartada"
   }
  ],
