@@ -10,11 +10,13 @@ medios distintos. Cada pieza usa SOLO esos titulares con el medio citado (nada i
 from __future__ import annotations
 
 import logging
+import re
 from datetime import timedelta
 from typing import Any
 
 from ..context import Context
 from ..sources import monitor
+from . import alerta as alerta_mod
 from . import pedido
 from .base import Candidate
 from .common import enqueue
@@ -49,6 +51,40 @@ def hot_clusters(ctx: Context) -> list[dict[str, Any]]:
     return out
 
 
+OFICIAL_RE = re.compile(r"oficializ|presentó|presento|anunci|firmó|firmo|confirm[oó]|ya es (?:jugador|nuevo)", re.I)
+ALERTA_TOPICS = ("rumores", "fichajes")
+
+
+def person_in(ctx: Context, titles: list[str]) -> str:
+    """Nombre de persona (2-3 palabras con mayúscula) que aparece en los titulares; nunca un club ni un medio."""
+    medios = [str(m["label"]) for m in [*monitor.cfg(ctx).get("medios", []), *monitor.cfg(ctx).get("medios_mundo", [])]]
+    for t in titles:
+        for m in alerta_mod._NAME.finditer(t):
+            name = m.group(0)
+            if alerta_mod._NOT_PERSON.search(name) or monitor.find_club(ctx, name) or \
+                    any(monitor.has_word(name, x) for x in medios):
+                continue
+            return name
+    return ""
+
+
+def alerta_request(ctx: Context, club: str, topic: str, hits: list[monitor.Hit], facts: list[str],
+                   fuentes: list[str]) -> dict[str, str] | None:
+    """Pedido interno con formato «alerta» si el tema es mercado, hay 2+ medios y se identifica al jugador.
+
+    Rumor por defecto; «confirmado» solo si algún titular lo dice como oficial. La cifra la lee la plantilla del
+    texto (nunca se inventa). Devuelve None si no corresponde (sale el carrusel de siempre)."""
+    if topic not in ALERTA_TOPICS or len(fuentes) < 2 or not hits:
+        return None
+    name = person_in(ctx, [h.title for h in hits])
+    if not name:
+        return None
+    oficial = any(OFICIAL_RE.search(h.title) for h in hits)
+    return {"tema": hits[0].title, "texto": " | ".join(facts), "formato": "alerta", "equipo": club,
+            "fuente": ", ".join(fuentes), "jugador": name, "estado": "confirmado" if oficial else "rumor",
+            "etiqueta": "Alerta de mercado"}
+
+
 def build(ctx: Context, group: dict[str, Any]) -> Candidate:
     club = group["club"]["nombre"]
     topic = group["tema"]
@@ -61,9 +97,17 @@ def build(ctx: Context, group: dict[str, Any]) -> Candidate:
     facts = [h.fact for h in chosen]
     fuentes = sorted({h.source for h in chosen if h.source})
     rumor = topic == "rumores"
-    req = {"tema": f"{club}: rumor de mercado (sin confirmar)" if rumor else f"{club}: {etiqueta.lower()} en los medios", "texto": " | ".join(facts), "formato": "carrusel",
-           "equipo": club, "fuente": ", ".join(fuentes), "etiqueta": etiqueta}
-    cand = pedido.build_candidate(ctx, req, "monitor")
+    req = {"tema": f"{club}: rumor de mercado (sin confirmar)" if rumor else f"{club}: {etiqueta.lower()} en los medios",
+           "texto": " | ".join(facts), "formato": "carrusel", "equipo": club, "fuente": ", ".join(fuentes),
+           "etiqueta": etiqueta}
+    alerta = alerta_request(ctx, club, topic, chosen, facts, fuentes)
+    cand = None
+    if alerta is not None:
+        try:   # fichaje / rumor con jugador identificado y 2 medios: sale como «Alerta de mercado»
+            cand = pedido.build_candidate(ctx, alerta, "monitor")
+        except pedido.PedidoInvalido as exc:
+            log.info("monitoreo: la alerta de %s no se pudo armar (%s): sale como carrusel", club, exc)
+    cand = cand or pedido.build_candidate(ctx, req, "monitor")
     day = ctx.clock.to_local(ctx.now).strftime("%Y%m%d")
     cand.dedupe_key = f"{PREFIX}{pedido.slug(club)}:{topic}:{day}"
     cand.priority_score = int(monitor.cfg(ctx).get("prioridad", 62))
@@ -71,7 +115,7 @@ def build(ctx: Context, group: dict[str, Any]) -> Candidate:
     cand.topic_key = f"py-{pedido.slug(club)}-{topic}"
     cand.data.update({"monitor": True, "monitor_tema": topic, "links": [h.link for h in chosen],
                       "fuentes": fuentes, "topic_key": cand.topic_key,
-                      "rumor": rumor})
+                      "rumor": rumor or bool(cand.data.get("rumor"))})
     return cand
 
 

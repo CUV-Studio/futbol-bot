@@ -12,6 +12,7 @@ from bot.ai.client import TemplateWriter
 from bot.context import Context
 from bot.pillars import monitor as pillar
 from bot.pillars import pedido
+from bot.pillars.base import Candidate
 from bot.scheduler import due_tasks
 from bot.sources import monitor
 
@@ -159,3 +160,63 @@ def test_un_solo_medio_no_es_tema_caliente(ctx: Context) -> None:
             for i in range(4)]
     respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
     assert pillar.scan(ctx) == 0 and not ctx.state.queue
+
+
+def _olimpia(ctx: Context) -> None:
+    ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"] if c["nombre"] == "Olimpia"]
+
+
+@respx.mock
+def test_monitor_arma_alerta_de_mercado_sola(ctx: Context) -> None:
+    _olimpia(ctx)
+    rows = [("Olimpia rechazó una oferta de 7.500.000$ por Eduardo Delmás: hay interés del Grupo City", "ABC Color",
+             "https://abc/a", 3),
+            ("Interés del Grupo City por Eduardo Delmás, la figura de Olimpia, según Última Hora", "Última Hora",
+             "https://uh/a", 4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    assert pillar.scan(ctx) == 1
+    item = ctx.state.queue[0]
+    d = item.candidate["data"]
+    assert item.dedupe_key.startswith("MONITOR:olimpia:rumores:") and item.priority_score < 90
+    assert d["alerta"]["estado"] == "rumor" and d["alerta"]["cifra"] == "$7.5M" and d["rumor"]
+    assert d["alerta"]["protagonista"] == "Eduardo Delmás" and len(d["alerta"]["fuentes"]) == 2
+    assert d["protagonistas"] == ["Eduardo Delmás"] and d["monitor"] and item.candidate["n_slides"] == 1
+    piece = TemplateWriter().write(Candidate.model_validate(item.candidate))
+    assert len(piece.slides) == 1 and "ABC Color" in piece.caption
+
+
+@respx.mock
+def test_monitor_alerta_confirmada_si_titular_oficial(ctx: Context) -> None:
+    _olimpia(ctx)
+    rows = [("Olimpia oficializó a Eduardo Delmás como refuerzo", "ABC Color", "https://abc/b", 3),
+            ("Es oficial: Eduardo Delmás ficha por Olimpia, anunció el club", "D10", "https://d10/b", 4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    assert pillar.scan(ctx) == 1
+    d = ctx.state.queue[0].candidate["data"]
+    assert d["alerta"]["estado"] == "confirmado" and not d["rumor"]
+
+
+@respx.mock
+def test_monitor_sin_jugador_identificado_sale_carrusel(ctx: Context) -> None:
+    _olimpia(ctx)
+    rows = [("Olimpia sondea refuerzos para la próxima temporada, según fuentes", "ABC Color", "https://abc/c", 3),
+            ("Olimpia tiene interés en dos delanteros para 2027", "D10", "https://d10/c", 4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    assert pillar.scan(ctx) == 1
+    d = ctx.state.queue[0].candidate["data"]
+    assert "alerta" not in d and d["rumor"]
+
+
+@respx.mock
+def test_tope_de_dos_piezas_de_monitoreo_por_dia(ctx: Context) -> None:
+    ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"]
+                                       if c["nombre"] in ("Olimpia", "Cerro Porteño", "Libertad")]
+    def reply(request: httpx.Request) -> httpx.Response:
+        club = "Olimpia" if "Olimpia" in str(request.url.params.get("q")) else \
+            "Cerro Porteño" if "Cerro" in str(request.url.params.get("q")) else "Libertad"
+        rows = [(f"{club} cierra el fichaje de Mario Benítez", "ABC Color", f"https://abc/{club}1", 3),
+                (f"{club} presentó a Mario Benítez como refuerzo", "D10", f"https://d10/{club}1", 4)]
+        return httpx.Response(200, text=feed(rows))
+    respx.get(GN).mock(side_effect=reply)
+    assert pillar.scan(ctx) == 2
+    assert pillar.scan(ctx) == 0   # ya están las 2 del día
