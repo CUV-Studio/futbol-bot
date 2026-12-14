@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T21:20:38Z",
+ "updated_at": "2026-12-14T21:30:48Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.150247,
+  "ia_costo_lista_usd": 0.151741,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -93,6 +93,10 @@
    {
     "key": "POST:1550227",
     "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-14",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -887,7 +891,7 @@
    "league_name": "Premier League 2 Division One",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-14T21:13:34Z",
+   "last_poll_at": "2026-12-14T21:30:37Z",
    "kickoff_utc": "2026-12-14T19:00:00Z",
    "status": "NS",
    "home": "West Bromwich Albion U21",
@@ -938,7 +942,7 @@
    "league_name": "Premier League 2 Division One",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-14T21:13:34Z",
+   "last_poll_at": "2026-12-14T21:30:37Z",
    "kickoff_utc": "2026-12-14T19:00:00Z",
    "status": "NS",
    "home": "AFC Bournemouth U21",
@@ -989,7 +993,7 @@
    "league_name": "Serie A",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-14T21:30:37Z",
    "kickoff_utc": "2026-12-14T19:45:00Z",
    "status": "NS",
    "home": "Juventus",
@@ -5492,47 +5496,6 @@
     "n_slides": 3,
     "meta": {}
    }
-  },
-  {
-   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-14T21:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-14T21:30:00Z",
-    "title": "Olimpia, primer campeón paraguayo de América",
-    "high": false,
-    "topic_key": "olimpia-libertadores-1979",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia, primer campeón paraguayo de América",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores de 1979.",
-      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
-      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
-      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "historia",
-     "fondos": [
-      "Club Olimpia 1979",
-      "Estadio Manuel Ferreira",
-      "Estadio Defensores del Chaco",
-      "Club Olimpia supporters"
-     ],
-     "topic_key": "olimpia-libertadores-1979"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -5870,19 +5833,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"41a7d-oOQ1JFtbyqzuK6Mj7RuXqzL20w4\"",
-   "modified": "Mon, 14 Dec 2026 21:14:57 GMT",
+   "etag": "W/\"3f8a7-llrkA/smZOLpw0Va/vNrGsYdRac\"",
+   "modified": "Mon, 14 Dec 2026 21:27:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"238c-x4Q6SXu3teEeaYAxDLHqzUtXLRc\"",
+   "etag": "W/\"2322-wMTvyCR5xSclb+3XRm5nZZr9ZEQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -5890,15 +5853,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bc16-2KYxdRoJPnUU6FAgA5Z9XmjRYLY\"",
+   "etag": "W/\"bbbc-vXEMHs+S0dh3RLODmDo+d5Vn/20\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -5914,15 +5877,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"416d-vvHqt7jIxodQ7bULECXsfTIpe1I\"",
+   "etag": "W/\"4146-Alfl42RuBlt9tgUzR4gDIUtV67c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5930,7 +5893,7 @@
    "modified": "Mon, 14 Dec 2026 21:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -5938,23 +5901,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-mhdrKOmfLa9P6ZPwdJH0ntHkXa0\"",
-   "modified": "Mon, 14 Dec 2026 21:20:34 GMT",
+   "etag": "W/\"1498e-sNFLQocN1JlRy5iAViG3KZ3Iby4\"",
+   "modified": "Mon, 14 Dec 2026 21:28:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f1eb-zHFzCSzfEWpJKFbwVWNeu+8jghQ\"",
-   "modified": "Mon, 14 Dec 2026 21:18:17 GMT",
+   "etag": "W/\"88b20-4zrosSNYHdn/Yu8XwP0OhdzK1ss\"",
+   "modified": "Mon, 14 Dec 2026 21:30:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5962,7 +5925,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:20:34Z",
+   "last_try_at": "2026-12-14T21:30:37Z",
    "alerted": false
   }
  },
@@ -6293,7 +6256,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 92,
+    "clasificacion": 93,
     "redaccion": 7,
     "audio": 3
    },
@@ -9930,6 +9893,26 @@
   {
    "title": "Matías Caruzzo regresa a San Lorenzo: volverá a cumplir el rol de manager y deberá rearmar el plantel que tendrá muchas salidas",
    "at": "2026-12-14T21:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¡Para qué te traje!: los dos bloopers del Tottenham contra el Hull City",
+   "at": "2026-12-14T21:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "No lo dice un cualquiera: el mensaje de Mijatovic que todo madridista necesita escuchar",
+   "at": "2026-12-14T21:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los candidatos de Nakis para ser el primer entrenador de su gestión en Independiente",
+   "at": "2026-12-14T21:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
+   "at": "2026-12-14T21:30:37Z",
    "status": "descartada"
   }
  ],
