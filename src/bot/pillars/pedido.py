@@ -17,6 +17,7 @@ Reglas:
 from __future__ import annotations
 
 import hashlib
+import json
 import logging
 import re
 import unicodedata
@@ -179,6 +180,14 @@ def _sentences(text: str, n: int) -> list[str]:
     return out[:n]
 
 
+def _json_list(raw: str | None) -> list[str]:
+    try:
+        val = json.loads(raw or "[]")
+    except ValueError:
+        return []
+    return [str(x).strip() for x in val] if isinstance(val, list) else []
+
+
 def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate:
     """Arma el candidato o explica qué falta (PedidoInvalido). No inventa nada."""
     tema = fit_title(req.get("tema") or "", 90)
@@ -194,6 +203,8 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     # una captura trae un dato por protagonista: aunque nombren al mismo club que el título, cada uno vale su slide
     keep = [i for i, f in enumerate(raw_facts) if captura or not restates(f, tema)]
     facts = [raw_facts[i] for i in keep]
+    prot_all = _json_list(req.get("protagonistas"))
+    prots = [prot_all[i] for i in keep] if len(prot_all) == len(raw_facts) else []
     fact_titles = [fit_title(titles[i], 35) for i in keep] if titles else []
     link = (req.get("link") or "").strip()
     texto_fuente = ""
@@ -224,7 +235,7 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
                           "Uso fondos libres (Wikimedia). Podés mandarme la foto por acá con el pie «foto: carpeta».")
         fotos = ""
     if captura:   # portada + un slide por dato (hasta 4) + cierre con pregunta
-        facts, fact_titles = facts[:4], fact_titles[:4]
+        facts, fact_titles, prots = facts[:4], fact_titles[:4], prots[:4]
         n = 1 if formato == "post" else len(facts) + 2
     else:
         n = 1 if formato == "post" else max(2, min(6, len(facts) + 1))
@@ -254,6 +265,8 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     if is_list_request(tema) and formato != "post":
         # lista: cada dato es de un protagonista → su foto va en su slide (o ninguna cara, nunca otra)
         data["protagonistas"] = [protagonist(f) for f in facts[: n - 1]]
+    elif captura and any(prots) and formato != "post":
+        data["protagonistas"] = prots   # una persona por dato → su foto (o la ilustración) arriba en su slide
     if req.get("nota"):
         data["nota_editor"] = str(req["nota"])[:300]   # cómo lo quiere (no agrega datos)
     hours = float(ctx.settings.get("pedidos", "expire_hours", 24))
@@ -610,6 +623,9 @@ def handle_screenshot(ctx: Context, file: dict[str, Any], msg_id: Any, *, forced
     req = {"tema": fit_title(out.titular, 60), "texto": " | ".join(datos[:5]), "formato": "carrusel",
            "equipo": out.equipo.strip(), "fuente": f"{medio} ({fecha})" if medio and fecha else medio,
            "titulos": " | ".join(titulos[:5]) if len(titulos) >= len(datos[:5]) else ""}
+    prot = [str(x).strip() for x in out.protagonistas][:5]
+    if len(prot) == len(datos[:5]) and any(prot):
+        req["protagonistas"] = json.dumps(prot, ensure_ascii=False)   # uno por dato (alineado), "" si no es persona
     code = hashlib.sha1(str(file.get("file_unique_id") or file.get("file_id")).encode()).hexdigest()[:4]
     entry: dict[str, Any] = {"req": req, "at": iso(ctx.now), "origen": "captura", "medio": medio}
     ctx.state.pedidos_voz[code] = entry
@@ -624,6 +640,8 @@ def handle_screenshot(ctx: Context, file: dict[str, Any], msg_id: Any, *, forced
         (dest / "captura.jpg").write_bytes(crop)
         entry["carpeta"] = folder
         req["fotos"] = folder
+    if _save_personas(ctx, image, out.personas, code, entry):
+        req["fotos"] = entry["carpeta"]
     entry["foto_motivo"] = motivo
     foto: bool | str = True if crop is not None else motivo
     if req["fuente"]:
@@ -635,6 +653,27 @@ def handle_screenshot(ctx: Context, file: dict[str, Any], msg_id: Any, *, forced
                   "(por ejemplo: ABC Color) y te pido el ✅.")
     entry["msg_id"] = _send(ctx, text, msg_id, _keyboard(ctx))
     return True
+
+
+def _save_personas(ctx: Context, image: bytes, personas: list[Any], code: str, entry: dict[str, Any]) -> bool:
+    """Recorta a cada persona que el pie de foto o el texto de la captura identifica con su posición (nunca por la
+    cara) y guarda el recorte en fotos/captura-<código>/personas/<nombre>.jpg para el slide de ese dato."""
+    from ..media.crop import crop_person
+    saved: list[str] = []
+    for item in personas[:4]:
+        name = str(getattr(item, "nombre", "") or "").strip()
+        box = [int(v) for v in (getattr(item, "caja", None) or [])]
+        data = crop_person(image, box) if name and len(name.split()) >= 2 else None
+        if data is None:
+            continue
+        dest = ctx.store.root / "fotos" / f"captura-{code}" / "personas"
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / f"{slug(name, 60)}.jpg").write_bytes(data)
+        saved.append(name)
+    if saved:
+        entry["carpeta"] = f"captura-{code}"
+        entry["personas"] = saved
+    return bool(saved)
 
 
 def set_captura_fuente(ctx: Context, code: str, text: str) -> bool:
@@ -665,8 +704,11 @@ def handle_confirmation(ctx: Context, ok: bool, code: str) -> bool:
         import shutil
         shutil.rmtree(ctx.store.root / "fotos" / str(p["carpeta"]), ignore_errors=True)
     if ok and p.get("carpeta"):   # el crédito visible es el medio que se leyó en la captura (o el que aclaró el editor)
-        (ctx.store.root / "fotos" / str(p["carpeta"]) / "captura.txt").write_text(
-            str(p.get("medio") or p["req"].get("fuente") or "captura del editor"), encoding="utf-8")
+        credit = str(p.get("medio") or p["req"].get("fuente") or "captura del editor")
+        folder = ctx.store.root / "fotos" / str(p["carpeta"])
+        (folder / "captura.txt").write_text(credit, encoding="utf-8")
+        for img in (folder / "personas").glob("*.jpg"):   # recortes de personas: mismo crédito (el medio)
+            img.with_suffix(".txt").write_text(credit, encoding="utf-8")
     if not ok:
         _send(ctx, f"❌ Pedido #{code} descartado. Mandalo de nuevo cuando quieras.", p.get("msg_id"), _keyboard(ctx))
         return False

@@ -11,6 +11,7 @@ from jinja2 import ChainableUndefined, Environment, FileSystemLoader, select_aut
 from markupsafe import Markup, escape
 
 from ..ai.hooks import cover_hook
+from ..media.own_photos import slug as slugify
 
 PILL = {
     "NOTICIA": "Último momento",
@@ -101,6 +102,35 @@ class SlideBuilder:
             return out[:20]
         raise ValueError(f"pilar sin plantilla: {pillar}")
 
+    HERO_POS = ("50% 22%", "18% 22%", "82% 22%", "50% 55%")
+
+    def _hero(self, data: dict[str, Any], idx: int, total: int) -> dict[str, Any]:
+        """Parte alta de los slides interiores de una captura: la persona del dato (recorte de la nota con su pie, o
+        foto libre/guardada de esa persona exacta), si no la foto general de la nota (sin nombrar a nadie) y si no
+        la silueta "Ilustración conceptual" con los colores del club. Nunca queda vacío."""
+        if data.get("origen") != "captura" or idx == 1 or total < 3:
+            return {}
+        cap = data.get("captura") or {}
+        general = cap.get("general") or {}
+        if idx == total:   # cierre: la foto de la nota si hay
+            return {"kind": "general", "uri": general["uri"], "credit": general.get("credit", ""),
+                    "pos": self.HERO_POS[0], "n": ""} if general.get("uri") else {}
+        names = data.get("protagonistas") or []
+        name = str(names[idx - 2]) if idx - 2 < len(names) else ""
+        n = f"{idx - 1:02d}"
+        crop = (cap.get("personas") or {}).get(slugify(name)) if name else None
+        if crop and crop.get("uri"):
+            return {"kind": "persona", "uri": crop["uri"], "credit": crop.get("credit", ""), "name": name, "n": n,
+                    "pos": "50% 30%"}
+        sp = (data.get("slide_photos") or {}).get(str(idx)) or {}
+        if name and sp.get("uri"):
+            return {"kind": "persona", "uri": sp["uri"], "credit": sp.get("credit", ""), "name": name, "n": n,
+                    "pos": "50% 18%"}
+        if general.get("uri"):
+            return {"kind": "general", "uri": general["uri"], "credit": general.get("credit", ""), "n": n,
+                    "pos": self.HERO_POS[(idx - 2) % len(self.HERO_POS)]}
+        return {"kind": "silueta", "name": name, "n": n, "credit": ""}
+
     def build(self, pillar: str, piece: dict[str, Any], data: dict[str, Any], key: str = "") -> list[str]:
         pages = self.pages(pillar, piece, data)
         total = len(pages)
@@ -118,6 +148,11 @@ class SlideBuilder:
             if sp is not None:   # slide de un protagonista: su foto en el círculo, o ninguna cara (nunca otra)
                 page_data["photo"] = {"credit": sp.get("credit", "")}
                 page_data["portrait"] = sp if sp.get("uri") else {}
+            hero = self._hero(data, idx, total) if tpl == "historia/slide.html" else {}
+            if hero:   # arriba va el protagonista (o la ilustración): sin círculo y con el crédito de esa imagen
+                page_data["hero"] = hero
+                page_data["portrait"] = {}
+                page_data["photo"] = {"credit": hero.get("credit", "")}
             ctx = {
                 "data": page_data,
                 "piece": piece,

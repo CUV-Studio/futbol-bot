@@ -42,6 +42,11 @@ class PedidoVoz(BaseModel):
     fuente: str
 
 
+class PersonaCaja(BaseModel):
+    nombre: str
+    caja: list[int]   # [ymin, xmin, ymax, xmax] (0-1000) de esa persona en la captura
+
+
 class CapturaNoticia(BaseModel):
     """Lo que se lee en la captura de una noticia que manda el editor (solo datos, sin copiar la redacción)."""
     legible: bool
@@ -53,3 +58,5 @@ class CapturaNoticia(BaseModel):
     foto: list[int]   # caja [ymin, xmin, ymax, xmax] (0-1000) de la foto principal, o []
     logo: list[int]   # caja del logo o marca de agua del medio sobre la foto, o []
     titulos: list[str]   # un título corto por dato (mismo orden que datos)
+    protagonistas: list[str]   # persona principal de cada dato (mismo orden que datos), "" si no hay
+    personas: list[PersonaCaja]   # personas que el pie de foto o el texto identifican con su posición en la foto

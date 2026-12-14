@@ -982,6 +982,21 @@ class Visuals:
                                 "source": "partido"}
         return None
 
+    def captura_assets(self, data: dict[str, Any]) -> dict[str, Any]:
+        """Fotos recortadas de la captura del editor: la general de la nota y las de cada persona identificada
+        (recortes en <carpeta>/personas/<nombre>.jpg, con el medio como crédito). Claves de personas = slug."""
+        out: dict[str, Any] = {"general": None, "personas": {}}
+        folder = str(data.get("carpeta_fotos") or "")
+        for d in self.own_dirs(folder):
+            cover = d / "captura.jpg"
+            if cover.exists() and out["general"] is None:
+                out["general"] = self._own_dict(own_photos.OwnPhoto(cover, d.name), "foto de la nota", self.cover_style)
+            for img in sorted((d / "personas").glob("*.jpg")) if (d / "personas").is_dir() else []:
+                got = self._own_dict(own_photos.OwnPhoto(img, f"{d.name}/personas"), img.stem, self.cover_style)
+                if got:
+                    out["personas"][img.stem] = got
+        return out
+
     def resolve(self, pillar: str, data: dict[str, Any], used: dict[str, str] | None = None,
                 today: str = "") -> dict[str, Any]:
         extra: dict[str, Any] = {"tema_visual": visual_theme(pillar, data)}
@@ -1078,11 +1093,16 @@ class Visuals:
             extra["slide_photos"] = self.slide_photos(data, teams, clubs, used, today)
         if has_photo:
             extra["visual_source"] = str(data.get("visual_source") or "propia")
-        if pillar in ("NOTICIA", "HISTORIA_DATO", "LEGIONARIOS") and not own_folder:
+        captura = data.get("origen") == "captura"
+        if captura:
+            extra["captura"] = self.captura_assets(data)
+        if pillar in ("NOTICIA", "HISTORIA_DATO", "LEGIONARIOS") and (not own_folder or captura):
             shown = {fold(str((extra.get("photo") or {}).get("subject") or ""))}
+            shown |= {k for k in (extra.get("captura") or {}).get("personas", {})}
             shown |= {fold(str(sp.get("subject") or "")) for sp in (extra.get("slide_photos") or {}).values()
                       if sp.get("uri")}
-            cands = [str(x) for x in [*(data.get("protagonistas") or []), *people] if x and fold(str(x)) not in shown]
+            cands = [str(x) for x in [*(data.get("protagonistas") or []), *people]
+                     if x and fold(str(x)) not in shown and own_photos.slug(str(x)) not in shown]
             faltan = self.missing_people(cands, clubs)
             if faltan:
                 extra["sin_foto"] = faltan

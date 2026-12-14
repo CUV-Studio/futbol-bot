@@ -21,4 +21,10 @@ noticia que ya vio (web de un medio, red social, etc.) para no escribir todo. Le
    (solo texto, gráfico, captura de un tuit sin foto) devolvé [].
 9. "logo": la caja ([ymin, xmin, ymax, xmax], 0-1000) del logo o marca de agua del medio que esté SOBRE la foto (por
    ejemplo «abc» en una esquina), si existe; si no, [].
+10. "protagonistas": para cada dato, el nombre completo de la persona de la que trata (como se escribe en la nota),
+    o "" si no trata de una persona. Mismo orden que "datos".
+11. "personas": SOLO si el pie de foto o el texto de la nota dice quién es quién en la foto (por ejemplo «de izquierda a
+    derecha: A, B y C» o un nombre al pie de cada rostro), devolvé una entrada por persona con su "nombre" y su "caja"
+    ([ymin, xmin, ymax, xmax], 0-1000, cabeza y hombros). Si no hay forma segura de saber quién es quién, devolvé []:
+    nunca identifiques a alguien solo por su cara.
 Si es ilegible o no hay datos, dejá "datos" vacío y "legible" en false.

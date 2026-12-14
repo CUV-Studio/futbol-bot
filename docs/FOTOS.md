@@ -45,3 +45,13 @@ falta), **un slide por dato** leído de la captura, cada uno con su título («�
 «¿Qué te parece?». Solo usa lo que dice la captura (reescrito); la fecha va en la fuente («abcdeportespy (14/12/2026)»).
 El texto de las capturas se arma con plantilla (sin segunda pasada de IA). Si el logo del medio queda sobre la foto, se
 recorta por el lado que menos foto pierde (siempre con un 2 % de margen).
+
+### Quién va arriba en cada slide de dato
+La parte alta de cada slide de una captura nunca queda vacía. Para el dato de una persona se usa, en este orden:
+1. **Recorte de esa persona** sacado de la captura, solo si el pie de foto o el texto de la nota dice quién es quién
+   («de izquierda a derecha: A, B y C»); Gemini marca la caja de cada uno y nunca identifica por la cara. Se guarda en
+   `fotos/captura-<código>/personas/<nombre>.jpg` con el medio como crédito.
+2. **Foto libre o guardada de esa persona exacta** (`fotos/<jugador>/` o Wikidata con una sola coincidencia).
+3. **La foto general de la nota**, con otro encuadre en cada slide y SIN nombrar a nadie (no se afirma quién es).
+4. **Silueta «Ilustración conceptual»** sin rostro y con la camiseta en los colores del club.
+Con nombre de persona sin recorte ni foto, el bot además pregunta «¿Tenés foto de X?» y rehace la pieza al recibirla.

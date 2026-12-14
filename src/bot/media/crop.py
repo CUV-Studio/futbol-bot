@@ -116,3 +116,32 @@ def extract_photo(image: bytes, box: list[int] | None,
     out = io.BytesIO()
     crop.save(out, "JPEG", quality=92)
     return out.getvalue(), ""
+
+
+MIN_PERSON = 240   # lado menor mínimo de un recorte de persona (menos se vería pixelado)
+
+
+def crop_person(image: bytes, box: list[int]) -> bytes | None:
+    """Recorta una persona (cabeza y hombros) de la captura con su caja [ymin, xmin, ymax, xmax] (0-1000), con un
+    margen, en formato casi cuadrado. None si la caja es inválida o el recorte quedaría chico."""
+    from PIL import Image
+
+    try:
+        img = Image.open(io.BytesIO(image)).convert("RGB")
+    except Exception:  # noqa: BLE001
+        return None
+    if len(box) != 4 or box[2] <= box[0] or box[3] <= box[1]:
+        return None
+    w, h = img.size
+    y0, x0, y1, x1 = (max(0, min(1000, int(v))) for v in box)
+    bw, bh = (x1 - x0) * w / 1000, (y1 - y0) * h / 1000
+    side = max(bw, bh) * 1.25
+    cx, cy = (x0 + x1) / 2 * w / 1000, (y0 + y1) / 2 * h / 1000
+    left = max(0.0, min(w - side, cx - side / 2)) if side < w else 0.0
+    top = max(0.0, min(h - side, cy - side / 2)) if side < h else 0.0
+    crop = img.crop((round(left), round(top), round(min(w, left + side)), round(min(h, top + side))))
+    if min(crop.size) < MIN_PERSON:
+        return None
+    out = io.BytesIO()
+    crop.save(out, "JPEG", quality=92)
+    return out.getvalue()

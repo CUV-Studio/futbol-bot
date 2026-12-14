@@ -141,10 +141,12 @@ class _FakeVision:
         raise AssertionError
 
 
-def _captura(foto: list[int], medio: str = "ABC Color") -> CapturaNoticia:
+def _captura(foto: list[int], medio: str = "ABC Color", **extra: Any) -> CapturaNoticia:
+    fields: dict[str, Any] = {"protagonistas": [], "personas": []}
+    fields.update(extra)
     return CapturaNoticia(legible=True, medio=medio, fecha="14/12/2026", titular="Cerro refuerza su ataque",
                           datos=["Cerro Porteño cerró a un delantero", "Firmó por dos temporadas"], equipo="Cerro Porteño",
-                          foto=foto, logo=[], titulos=["Delantero: acuerdo", "Contrato por dos años"])
+                          foto=foto, logo=[], titulos=["Delantero: acuerdo", "Contrato por dos años"], **fields)
 
 
 @respx.mock
@@ -300,3 +302,44 @@ def test_recorte_saca_el_logo_del_medio() -> None:
     assert w1 * h1 < w2 * h2 and (w1 < w2 or h1 < h2)   # se recortó por el lado que menos foto pierde
     from bot.media.crop import avoid_logo
     assert avoid_logo((274, 34, 509, 966), [0, 0, 10, 10]) == (274, 34, 509, 966)   # logo afuera: no toca nada
+
+
+@respx.mock
+def test_captura_recorta_personas_identificadas_y_las_pone_en_su_slide(ctx: Context, tmp_path: Path) -> None:
+    from bot.ai.schemas import PersonaCaja
+    _setup(ctx, tmp_path)
+    out = _captura([274, 34, 509, 966], protagonistas=["Ángel Romero", "Alan Benítez"],
+                   personas=[PersonaCaja(nombre="Ángel Romero", caja=[300, 100, 480, 300]),
+                             PersonaCaja(nombre="Pedro", caja=[300, 400, 480, 600])])   # sin apellido: no se usa
+    ctx.writer = _FakeVision(out)   # type: ignore[assignment]
+    _mock_file(_captura_sintetica())
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": 72, "message": _photo_msg(62)}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    code, entry = next(iter(ctx.state.pedidos_voz.items()))
+    folder = ctx.store.root / "fotos" / entry["carpeta"]
+    assert [p.name for p in (folder / "personas").glob("*.jpg")] == ["angel-romero.jpg"]
+    assert entry["personas"] == ["Ángel Romero"]
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 73, "message": {"message_id": 63, "chat": {"id": 4242}, "text": f"✅ pedido #{code}"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    assert (folder / "personas" / "angel-romero.txt").read_text() == "ABC Color"   # crédito = el medio
+    d = pedido.queued(ctx)[0].candidate["data"]
+    assert d["protagonistas"] == ["Ángel Romero", "Alan Benítez"] and d["origen"] == "captura"
+    # los recortes de personas no entran como fondos generales de la pieza
+    from bot.media import own_photos
+    assert [p.path.name for p in own_photos.photos_in([ctx.store.root / "fotos"], entry["carpeta"])] == ["captura.jpg"]
+
+
+def test_captura_carga_recortes_y_pregunta_solo_por_quien_no_tiene_foto(tmp_path: Path) -> None:
+    root = tmp_path / "fotos"
+    _put(root, "captura-ab12", "captura.jpg", "ABC Color")
+    _put(root / "captura-ab12", "personas", "angel-romero.jpg", "ABC Color")
+    v = _visuals(tmp_path, [root])
+    data = {"origen": "captura", "carpeta_fotos": "captura-ab12", "equipo": "Cerro Porteño",
+            "protagonistas": ["Ángel Romero", "Alan Benítez"]}
+    got = v.resolve("HISTORIA_DATO", data, {}, "2026-12-14")
+    assert got["captura"]["general"]["uri"] and set(got["captura"]["personas"]) == {"angel-romero"}
+    assert got["captura"]["personas"]["angel-romero"]["credit"] == "Foto: ABC Color"
+    assert got["sin_foto"] == ["Alan Benítez"]   # Ángel ya tiene su recorte; de Alan se le pide foto al editor

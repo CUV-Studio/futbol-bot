@@ -5,6 +5,11 @@
 .h-wrap { max-height: 620px; }
 .d-wrap { max-height: 470px; }
 .t-wrap { max-height: 230px; }
+.has-hero .box { padding: 54px 44px 36px; }
+.has-hero .title { font-size: 62px; }
+.has-hero .t-wrap { max-height: 190px; }
+.has-hero .d-wrap { max-height: 360px; }
+.has-hero .body { font-size: 46px; }
 {% endblock %}
 {% block content %}
 {% if index == 1 %}
@@ -14,7 +19,7 @@
   {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
   <div class="sub fit" style="max-height:200px" data-field="cuerpo">{{ slide.cuerpo }}</div>
 {% else %}
-  <div class="num">{{ "%02d"|format(index - 1) }}</div>
+  {% if not data.hero %}<div class="num">{{ "%02d"|format(index - 1) }}</div>{% endif %}
   <div class="box" style="text-align:left">
     <div class="tag">{% if data.serie == "verdad_o_mentira" and index == 2 %}Respuesta{% else %}{{ "Dato" if data.formato == "dato" else ("Clave" if data.pedido else "Capítulo") }} {{ index - 1 }}{% endif %}</div>
     <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
