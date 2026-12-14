@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T09:10:39Z",
+ "updated_at": "2026-12-14T09:20:44Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.029687,
+  "ia_costo_lista_usd": 0.03067,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -4039,19 +4039,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-RTVTcAd4vRSpHrQnD/uYLfYhXWY\"",
-   "modified": "Mon, 14 Dec 2026 09:07:49 GMT",
+   "etag": "W/\"34129-5sygB0jePoEq/jGUkRapiS3/JZI\"",
+   "modified": "Mon, 14 Dec 2026 09:20:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d6-VkrO0cB/o/6b797+ERhemFvhxtw\"",
+   "etag": "W/\"20a9-7fJ54Qj7nrj9kF3P7wnPw2uDUe4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "marca": {
@@ -4059,7 +4059,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "as": {
@@ -4067,7 +4067,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "espn": {
@@ -4083,15 +4083,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42e3-+Hol7KEJtPxPnRWZ8utSmhOKx6E\"",
+   "etag": "W/\"4250-FLmpd0cKEL4SKNc3Nr0gSPeXcAg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4099,7 +4099,7 @@
    "modified": "Mon, 14 Dec 2026 09:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "bbc": {
@@ -4107,23 +4107,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-GEABgk33FRQUoGg8z8/zghblO9s\"",
-   "modified": "Mon, 14 Dec 2026 09:05:19 GMT",
+   "etag": "W/\"ab95-8dfho2h6FHJSnAVCpt6t8rCBfkk\"",
+   "modified": "Mon, 14 Dec 2026 09:19:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"82713-O6Jvl1nE1nP2lVBx/HbqwifkHds\"",
-   "modified": "Mon, 14 Dec 2026 09:08:04 GMT",
+   "etag": "W/\"82713-heBiluAp8XHR4LlPthGyFgZUC6k\"",
+   "modified": "Mon, 14 Dec 2026 09:19:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -4131,7 +4131,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:10:35Z",
+   "last_try_at": "2026-12-14T09:20:29Z",
    "alerted": false
   }
  },
@@ -4456,7 +4456,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -6715,6 +6715,16 @@
   {
    "title": "Mourinho se pone a 100",
    "at": "2026-12-14T09:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Davide sanciona a Ethan Mbappé",
+   "at": "2026-12-14T09:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Partidos de hoy, lunes 14 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
+   "at": "2026-12-14T09:20:29Z",
    "status": "descartada"
   }
  ],
