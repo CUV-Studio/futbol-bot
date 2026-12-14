@@ -34,6 +34,7 @@ class SlideBuilder:
             undefined=ChainableUndefined,  # tolera campos opcionales ausentes sin romper el render
         )
         self.env.filters["hl"] = highlight_last
+        self.env.filters["hlkey"] = highlight_key
         fonts = templates_dir / "assets" / "fonts"
         self.fonts = {
             "oswald": self._font_uri(fonts / "Oswald-latin.woff2"),
@@ -84,6 +85,8 @@ class SlideBuilder:
             return [("previa/slide_1.html", {"slide": slides[0]})]
         if pillar == "HISTORIA_DATO" and data.get("formato") == "relato":
             return [("historia/relato.html", {"slide": s}) for s in slides]
+        if pillar == "HISTORIA_DATO" and data.get("alerta"):
+            return [("historia/alerta.html", {"slide": slides[0]})]
         if pillar in ("NOTICIA", "HISTORIA_DATO"):
             folder = "noticia" if pillar == "NOTICIA" else "historia"
             return [(f"{folder}/slide.html", {"slide": s}) for s in slides]
@@ -148,6 +151,9 @@ class SlideBuilder:
             if sp is not None:   # slide de un protagonista: su foto en el círculo, o ninguna cara (nunca otra)
                 page_data["photo"] = {"credit": sp.get("credit", "")}
                 page_data["portrait"] = sp if sp.get("uri") else {}
+            if tpl == "historia/alerta.html":   # el crédito es el de la foto del protagonista (si hay)
+                page_data["photo"] = {"credit": (data.get("alerta_hero") or {}).get("credit", "")}
+                page_data["portrait"] = {}
             hero = self._hero(data, idx, total) if tpl == "historia/slide.html" else {}
             if hero:   # arriba va el protagonista (o la ilustración): sin círculo y con el crédito de esa imagen
                 page_data["hero"] = hero
@@ -178,6 +184,18 @@ _SCORE_NW = re.compile(r"(\d{1,2}\s*[-–]\s*\d{1,2})")
 def _nowrap_scores(escaped: str) -> str:
     """Los marcadores ('3-0') no se parten entre dos renglones del titular."""
     return _SCORE_NW.sub(lambda m: f'<span class="nw">{m.group(1)}</span>', escaped)
+
+
+def highlight_key(text: object, key: object = "") -> Markup:
+    """Pinta en color de acento la palabra clave del titular (si no está, la última palabra)."""
+    words = str(text or "").split()
+    k = str(key or "").lower()
+    idx = next((i for i, w in enumerate(words) if w.strip(".,:;¡!¿?«»\"").lower() == k), -1) if k else -1
+    if idx < 0:
+        return highlight_last(text)
+    out = [str(escape(w)) for w in words]
+    out[idx] = f'<span class="hl">{out[idx]}</span>'
+    return Markup(_nowrap_scores(" ".join(out)))
 
 
 def highlight_last(text: object, words: int = 1) -> Markup:

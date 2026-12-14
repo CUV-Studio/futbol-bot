@@ -33,8 +33,8 @@ from .common import enqueue
 log = logging.getLogger(__name__)
 
 PREFIX = "PEDIDO:"
-FORMATOS = ("post", "carrusel", "dato")
-OPTION_RE = re.compile(r"^\s*(formato|fotos?|equipo|fuente|link|etiqueta)\s*[:=]\s*(.+?)\s*$", re.I)
+FORMATOS = ("post", "carrusel", "dato", "alerta")
+OPTION_RE = re.compile(r"^\s*(formato|fotos?|equipo|fuente|link|etiqueta|estado|cifra|jugador)\s*[:=]\s*(.+?)\s*$", re.I)
 URL_RE = re.compile(r"^https?://\S+$", re.I)
 CONFIRM_RE = re.compile(r"^\s*(✅|❌)\s*(pedido|investigar)\s*#([0-9a-f]{4})", re.I)
 # temas que piden una lista o ranking: sin datos concretos, el bot no arma una pieza vacía
@@ -51,7 +51,7 @@ TRIGGER_RE = re.compile(r"^\s*/?(?:pedido|investig[aá])(?:@\w+)?\b\s*[:\-–]?\
 AYUDA = (
     "Para pedir una pieza escribime así (una sola línea o varias):\n\n"
     "pedido: Tema de la pieza | dato 1 | dato 2 | dato 3\n"
-    "formato: carrusel   (post, carrusel o dato)\n"
+    "formato: carrusel   (post, carrusel, dato o alerta)\n"
     "fotos: nombre-de-carpeta   (opcional, de assets/fotos/)\n"
     "equipo: Olimpia   (opcional, para el escudo)\n"
     "fuente: ABC Color   (opcional)\n"
@@ -234,7 +234,17 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         ctx.notifier.send("WARN", f"Pedido «{tema}»: no encontré la carpeta assets/fotos/{fotos}/. "
                           "Uso fondos libres (Wikimedia). Podés mandarme la foto por acá con el pie «foto: carpeta».")
         fotos = ""
-    if captura:   # portada + un slide por dato (hasta 4) + cierre con pregunta
+    alerta: dict[str, Any] = {}
+    if formato == "alerta":   # «ALERTA DE MERCADO»: una sola pieza con cifra enorme, protagonista y rótulo
+        from . import alerta as alerta_mod
+        name = (req.get("jugador") or "").strip()[:60] or alerta_mod.find_person(tema, *facts)
+        try:
+            alerta = alerta_mod.build(req, tema, facts, name)
+        except ValueError as exc:
+            raise PedidoInvalido(str(exc)) from exc
+    if formato == "alerta":
+        n = 1
+    elif captura:   # portada + un slide por dato (hasta 4) + cierre con pregunta
         facts, fact_titles, prots = facts[:4], fact_titles[:4], prots[:4]
         n = 1 if formato == "post" else len(facts) + 2
     else:
@@ -253,6 +263,10 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         "etiqueta": (req.get("etiqueta") or "").strip()[:28] or ("Dato curioso" if formato == "dato" else "Especial"),
         "topic_key": f"pedido-{slug(tema)}",
     }
+    if alerta:
+        data.update({"alerta": alerta, "rumor": alerta["estado"] == "rumor", "fuente": " y ".join(alerta["fuentes"]),
+                     "etiqueta": "Alerta de mercado", "protagonistas": [alerta["protagonista"]]
+                     if alerta["protagonista"] else []})
     if fact_titles:
         data["fact_titles"] = fact_titles
     if texto_fuente:
@@ -341,7 +355,7 @@ def from_env(ctx: Context) -> dict[str, str] | None:
     if not tema:
         return None
     return {k: str(env.get(f"PEDIDO_{k.upper()}", "") or "").strip()
-            for k in ("tema", "texto", "formato", "fotos", "equipo", "fuente", "link", "etiqueta")}
+            for k in ("tema", "texto", "formato", "fotos", "equipo", "fuente", "link", "etiqueta", "estado", "cifra", "jugador")}
 
 
 def _fold(text: str) -> str:

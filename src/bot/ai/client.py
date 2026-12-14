@@ -318,6 +318,19 @@ SERIE_TAGS = {"crisis": "crisis", "liga": "ligas", "ascenso_caida": "historias",
               "leyenda": "leyendas", "hazana": "hazañas"}
 
 
+def alerta_template(candidate: Candidate, title: str) -> tuple[list[Slide], str]:
+    """«Alerta de mercado»: una sola pieza; el rumor sale siempre rotulado «sin confirmar» y con su «Vía:» real."""
+    d = candidate.data
+    a = d["alerta"]
+    facts = [str(f) for f in d.get("facts", [])][:3]
+    rumor = a.get("estado") == "rumor"
+    body = " ".join(str(facts[0] if facts else "").split()[:25])
+    slides = [Slide(titulo=title, cuerpo=body, dato_destacado=a.get("cifra") or None)]
+    caption = f"🚨 {title.upper()}" + ("\n⚠️ RUMOR, SIN CONFIRMAR" if rumor else "\n✅ CONFIRMADO") + "\n\n" + "\n".join(facts)
+    caption += "\n\n¿Qué opinás? Contanos 👇\n\nVía: " + " y ".join(a.get("fuentes") or [])
+    return slides, caption
+
+
 def relato_template(candidate: Candidate) -> tuple[list[Slide], str, list[str]]:
     """Relato con los textos del banco curado: portada (tema + gancho), un slide por dato y la pregunta final."""
     d = candidate.data
@@ -424,6 +437,10 @@ class TemplateWriter:
                 _table_line(d.get("standings") or [], (home, away))
         elif p == "HISTORIA_DATO" and d.get("formato") == "relato":
             slides, caption, tags = relato_template(candidate)
+        elif p == "HISTORIA_DATO" and (d.get("alerta") or {}):
+            slides, caption = alerta_template(candidate, title)
+            if d.get("equipo"):
+                tags = [_tag(str(d["equipo"])), *tags]
         elif p == "HISTORIA_DATO" and d.get("pedido"):
             facts = list(d.get("facts", []))
             dato = d.get("formato") == "dato"
