@@ -64,6 +64,10 @@
    {
     "key": "HIST:chilavert-arquero-goleador:2026-12-13",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2478,9 +2482,9 @@
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736": {
    "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-13T20:37:06Z",
-   "updated_at": "2026-12-13T20:37:11Z",
+   "updated_at": "2026-12-14T00:10:24Z",
    "title": "Jugadores de Cerro Porteño que no funcionaron",
    "priority_score": 95,
    "high": false,
@@ -2578,17 +2582,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "368de4c11891",
    "approval_msg_id": 486,
    "approval_sent_at": "2026-12-13T20:37:19Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-14T00:10:23Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -3072,11 +3076,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "e27bf3d0a98c",
    "approval_msg_id": 516,
    "approval_sent_at": "2026-12-13T23:50:54Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-14T00:10:23Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -6183,7 +6187,7 @@
   }
  },
  "fotos_pendientes": {},
- "tg_update_offset": 960378471,
+ "tg_update_offset": 960378473,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -6221,12 +6225,12 @@
   "club": {
    "ok": 0,
    "foto": 0,
-   "otro": 2
+   "otro": 3
   },
   "bosquejo": {
    "ok": 1,
    "foto": 0,
-   "otro": 0
+   "otro": 1
   }
  },
  "first_live_date_py": "2026-12-13",
