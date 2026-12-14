@@ -28,6 +28,13 @@ Lista qué personas y clubes tienen fotos y a quiénes les faltan (los más repe
 Una imagen sin pie (o con pie `captura`) se toma como captura de una noticia que ya viste. Gemini visión (gratis, mismo
 cupo que los audios) lee medio, fecha y datos, los **reescribe** (no copia la redacción) y responde «Entendí…» pidiendo
 ✅ como un audio; si no se ve el medio, lo pide. Además detecta la foto principal, la recorta (sin menú, logo ni
-epígrafe) y la usa en la pieza con crédito visible «Foto: <medio>». Si no hay foto clara o el recorte queda de baja
-resolución (menos de 600×340 px), la pieza sale con la ilustración y se avisa. Si la captura es ilegible, se pide otra.
+epígrafe) y la usa en la pieza con crédito visible «Foto: <medio>». La caja la marca Gemini; si no la marca o no sirve, el bot busca por la imagen la franja más alta que está «llena»
+(una foto ocupa el ancho; el texto deja casi todo el fondo; sirve en modo claro y oscuro). Si igual no hay foto, o el
+recorte mide menos de 480×270 px, la pieza sale con la ilustración y el aviso dice el motivo concreto (medidas, «no
+distinguí una foto», etc.); el motivo también queda en el log (`captura: foto no usada (…)`). Si la captura es ilegible, se pide otra.
 Con ❌ se borra el recorte.
+
+## Qué le puedo pedir al bot por Telegram
+No conversa libremente: entiende comandos. Para saber qué le falta: `fotos` (o `qué falta`) lista las personas y clubes con
+fotos y a quiénes les faltan; los mensajes «¿Tenés foto de X?» te piden la foto justo cuando una pieza la necesita.
+Para la info: `pedido: tema | dato | dato`, un audio, o una captura. `caption #código` corrige la caption de una pieza ya publicada.

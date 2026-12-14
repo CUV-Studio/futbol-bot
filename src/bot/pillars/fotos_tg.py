@@ -287,7 +287,8 @@ def expire_requests(ctx: Context) -> None:
 # ---- comando «fotos» ---------------------------------------------------------------------------------------
 
 def is_list_command(text: str) -> bool:
-    return text.lower().strip(" /.!¡¿?") in ("fotos", "mis fotos", "fotos cargadas", "que fotos tengo", "qué fotos tengo")
+    return text.lower().strip(" /.!¡¿?") in ("fotos", "mis fotos", "fotos cargadas", "que fotos tengo", "qué fotos tengo", "que falta",
+                                                    "qué falta", "faltan", "faltan fotos")
 
 
 def _pretty(folder: str) -> str:
