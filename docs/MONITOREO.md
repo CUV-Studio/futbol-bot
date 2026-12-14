@@ -19,3 +19,26 @@ pieza; si pide sumar, busca uno más.
 
 **Sumar clubes o temas:** editar `config/paraguay.yaml` (alias, `excluir` para homónimos, palabras de cada tema).
 **Apagar:** `monitor.activo: false`.
+
+## Autogestión: del titular a la «Alerta de mercado» (14-dic)
+Cuando 2 medios distintos cuentan un fichaje o rumor de un club y en los titulares aparece el jugador, el monitor arma solo
+el pedido interno con `formato: alerta` (plantilla de `docs/ALERTA.md`):
+- Estado **rumor** («sin confirmar») salvo que algún titular lo diga oficial (oficializó, presentó, anunció, firmó).
+- La cifra sale del monto que está en los titulares (`7.500.000$` → `$7.5M`); sin monto, sin cifra. Nada inventado.
+- Fuentes reales (los medios que lo cuentan) en «Vía». Jugador y club detectados; foto libre exacta o ilustración, y el bot
+  pregunta «¿Tenés foto de X?» si falta.
+- Si no se identifica al jugador, sale el carrusel de siempre. Siempre ✅/❌; tope de 2 piezas de monitoreo por día y 8 en total.
+
+## Qué sale solo hoy y qué sigue sin automatizar
+Solo (sin que lo pidas): resultados (POST_PARTIDO), previas, noticias, Legionarios del finde, Números de la fecha, Verdad o
+mentira, Tal día como hoy, relatos del banco y las piezas del monitoreo (mercado/rumor/polémica/club).
+
+Todavía manual o pendiente:
+1. **Récords y datos duros**: no hay banco de récords verificados con fuente (propuesto «Récord del día»).
+2. **Efemérides**: cargadas a mano en `historias.yaml` hasta el 16-ene-2027; después hay que cargar más.
+3. **Lista de legionarios y sus clubes**: hay que revisarla a mano tras cada mercado.
+4. **Listas «los que no funcionaron»** y similares: el bot las investiga cuando se piden; el monitor no las propone solo.
+5. **Paraguayos en el exterior** (rumores y fichajes de legionarios): el monitor solo mira clubes paraguayos y la Albirroja.
+6. **Resultados de la liga paraguaya**: sin partidos hasta 2027 (receso) y plan Free de API-Football con límites.
+7. **Dominios de Portal Fútbol, 433 y BR Football** sin verificar; Google Noticias no se probó en vivo desde el entorno de desarrollo.
+8. **Aprobación humana (✅/❌)**: sigue siendo obligatoria para todo lo del monitoreo, a propósito.
