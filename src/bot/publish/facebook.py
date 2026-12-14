@@ -49,3 +49,7 @@ class FacebookPublisher:
             f"{self.page_id}/feed", {"message": message, "attached_media": attached}, token=tok, context="fb.feed"
         )
         return str(data["id"])
+
+    def update_message(self, post_id: str, message: str) -> None:
+        """Corrige el texto de un post ya publicado en la Página (Instagram no permite editar el caption por API)."""
+        self.g.post(post_id, {"message": message}, token=self.page_token(), context="fb.edit")
