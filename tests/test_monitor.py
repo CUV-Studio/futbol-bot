@@ -116,3 +116,12 @@ def test_scan_sin_tema_caliente_no_propone(ctx: Context) -> None:
 def test_slots_de_monitoreo(ctx: Context) -> None:
     due = due_tasks(ctx.state, ctx.clock, py(2026, 12, 14, 8, 5), ctx.settings.section("schedule"))
     assert "monitor_08" in due
+
+
+@respx.mock
+def test_un_solo_medio_no_es_tema_caliente(ctx: Context) -> None:
+    ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"] if c["nombre"] == "Cerro Porteño"]
+    rows = [(f"Cerro Porteño: fichaje número {i} de la semana", "ABC Color", f"https://abc/{i}", i + 1)
+            for i in range(4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    assert pillar.scan(ctx) == 0 and not ctx.state.queue
