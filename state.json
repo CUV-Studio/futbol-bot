@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T23:10:46Z",
+ "updated_at": "2026-12-14T23:20:41Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.174152,
+  "ia_costo_lista_usd": 0.17604,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -116,6 +116,10 @@
    },
    {
     "key": "POST:1570487",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "POST:1575564",
     "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
@@ -1178,7 +1182,7 @@
    "away": "SC Braga",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1575564,
@@ -5978,19 +5982,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3d8e2-U86MbQrNXpK7pUC58+zUqllPhQc\"",
-   "modified": "Mon, 14 Dec 2026 23:09:20 GMT",
+   "etag": "W/\"3dfe6-C6YVqi5hoLojwb+cipPUBBFz4cI\"",
+   "modified": "Mon, 14 Dec 2026 23:20:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2338-R9k+/gYyIWK8XeooqToKKWCkY3g\"",
+   "etag": "W/\"22f4-RP0S33FxuhZF6LN+U3RXAUWqJ48\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "marca": {
@@ -5998,7 +6002,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "as": {
@@ -6006,7 +6010,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "espn": {
@@ -6022,7 +6026,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "as_int": {
@@ -6030,7 +6034,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6038,7 +6042,7 @@
    "modified": "Mon, 14 Dec 2026 23:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "bbc": {
@@ -6046,23 +6050,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-LStQ2XU91l0FGCW2v8LQRk7SArg\"",
-   "modified": "Mon, 14 Dec 2026 23:10:06 GMT",
+   "etag": "W/\"1498e-DJahQ0d3qkX4AD7Knf5t4u5aC1o\"",
+   "modified": "Mon, 14 Dec 2026 23:17:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9037a-IdJc/jNLFFJyGZqXh+4QnKkern4\"",
-   "modified": "Mon, 14 Dec 2026 23:08:46 GMT",
+   "etag": "W/\"8f2ad-TJzHQ26VHjpObO3Zlb+IFBXm4es\"",
+   "modified": "Mon, 14 Dec 2026 23:20:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -6070,7 +6074,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T23:10:38Z",
+   "last_try_at": "2026-12-14T23:20:32Z",
    "alerted": false
   }
  },
@@ -6401,7 +6405,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 106,
+    "clasificacion": 107,
     "redaccion": 7,
     "audio": 3
    },
@@ -10403,6 +10407,31 @@
   {
    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
    "at": "2026-12-14T23:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dani Vallejo debuta en el Road to Australia en Buenos Aires",
+   "at": "2026-12-14T23:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mercado de Estudiantes: cerró a Cristian Gallardo y define la salida de Fabricio Pérez",
+   "at": "2026-12-14T23:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los ganadores y perdedores del 2026 según la Fórmula 1 y la buena noticia para Colapinto",
+   "at": "2026-12-14T23:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Guiño desde Ecuador para River en la clasificación al Mundial de Clubes 2029",
+   "at": "2026-12-14T23:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+   "at": "2026-12-14T23:20:32Z",
    "status": "descartada"
   }
  ],
