@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T22:10:33Z",
+ "updated_at": "2026-12-14T22:21:17Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.160052,
+  "ia_costo_lista_usd": 0.162198,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -1006,7 +1006,7 @@
    "league_name": "Serie A",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-14T22:00:36Z",
+   "last_poll_at": "2026-12-14T22:20:34Z",
    "kickoff_utc": "2026-12-14T19:45:00Z",
    "status": "NS",
    "home": "Juventus",
@@ -1057,7 +1057,7 @@
    "league_name": "Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-14T22:00:36Z",
+   "last_poll_at": "2026-12-14T22:20:34Z",
    "kickoff_utc": "2026-12-14T20:00:00Z",
    "status": "NS",
    "home": "Hull City",
@@ -1108,7 +1108,7 @@
    "league_name": "La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-14T22:00:36Z",
+   "last_poll_at": "2026-12-14T22:20:34Z",
    "kickoff_utc": "2026-12-14T20:00:00Z",
    "status": "NS",
    "home": "Espanyol",
@@ -1159,7 +1159,7 @@
    "league_name": "Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-14T22:00:36Z",
+   "last_poll_at": "2026-12-14T22:20:34Z",
    "kickoff_utc": "2026-12-14T20:15:00Z",
    "status": "NS",
    "home": "Benfica",
@@ -5465,6 +5465,46 @@
    }
   },
   {
+   "dedupe_key": "NEWS:5f077d7bf7a3753021a9e8971b994b2a13700d08",
+   "pillar": "NOTICIA",
+   "priority_score": 85,
+   "expires_at": "2026-12-15T01:02:14Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:5f077d7bf7a3753021a9e8971b994b2a13700d08",
+    "pillar": "NOTICIA",
+    "priority_score": 85,
+    "expires_at": "2026-12-15T01:02:14Z",
+    "title": "Un merecido homenaje a nuestros campeones del mundo",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Un merecido homenaje a nuestros campeones del mundo",
+     "summary": "La APF, encabezada por su presidente, Robert Harrison, brindó un reconocimiento a la Selección Paraguaya de Fútbol de Talla Baja por su histórica consagración en el Mundial de Marruecos 2026.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "apf_news"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Selección Paraguaya",
+      "APF",
+      "Robert Harrison"
+     ],
+     "published": "2026-12-14T22:02:14Z",
+     "texto_fuente": "La APF, encabezada por su presidente, Robert Harrison, brindó un reconocimiento a la Selección Paraguaya de Fútbol de Talla Baja por su histórica consagración en el Mundial de Marruecos 2026.\nEn una jornada marcada por la alegría y el orgullo de haber llevado la bandera paraguaya a la cima del fútbol mundial, la Asociación Paraguaya de Fútbol rindió un merecido homenaje a Los Karapé, quienes conquistaron el título mundial en Marruecos.\nEl encuentro estuvo encabezado por el presidente de la APF, Robert Harrison, acompañado por otras autoridades de la institución, quienes compartieron este momento especial con los futbolistas de la selección nacional.\nDurante el encuentro, el titular de la APF hizo entrega de una placa de reconocimiento al plantel albirrojo, en homenaje al esfuerzo y el mérito deportivo de un grupo que llenó de alegría a todo el pueblo paraguayo.\nLos Karapé alcanzaron la gloria mundial de manera invicta, ganando todos sus compromisos y coronando una gran campaña con el triunfo ante Marruecos, anfitrión de la competencia, en la final.\nLa conquista de nuestros representantes es un ejemplo de perseverancia, trabajo en equipo y amor por los colores de nuestro país, valores que nos identifican como paraguayos dentro y fuera de la cancha.\nCon este homenaje, la Asociación Paraguaya de Fútbol, bajo la gestión de su presidente, Robert Harrison, reafirma su compromiso con un fútbol inclusivo, que genere oportunidades para todos.\n¡Gracias, campeones, por esta enorme alegría y por demostrar que los sueños no tienen límites!",
+     "fuente": "APF",
+     "link": "https://www.apf.org.py/noticias/un-merecido-homenaje-a-nuestros-campeones-del-mundo"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.apf.org.py/noticias/un-merecido-homenaje-a-nuestros-campeones-del-mundo"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -5846,19 +5886,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3f8a7-wI60lOpBnbO9mzu8McG4mg0vvS8\"",
-   "modified": "Mon, 14 Dec 2026 22:09:06 GMT",
+   "etag": "W/\"3f8a7-cxNLoJxEPHYgjKpcbotIBIzj4Yw\"",
+   "modified": "Mon, 14 Dec 2026 22:16:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24c3-VffFNWaLfySERiLtJgjA1PN8W6s\"",
+   "etag": "W/\"245b-X/ddm8AbbzI1RhpSXD92g1GBthY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "marca": {
@@ -5866,15 +5906,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bcc6-uheV5QXzoIqdwU94kG4VYBiGFYA\"",
+   "etag": "W/\"c0a9-ceyp4YOXpJN3HWLzE/tswAkl43Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "espn": {
@@ -5890,15 +5930,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41ee-jEZCLpIC/vSAMy52yyCJ1bqdu6Y\"",
+   "etag": "W/\"424e-0e06qE0IslEotvge1lZ8SMPmXTM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5906,7 +5946,7 @@
    "modified": "Mon, 14 Dec 2026 22:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "bbc": {
@@ -5914,31 +5954,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-CB7j686N7uPt5J2Zk79G39ro11M\"",
-   "modified": "Mon, 14 Dec 2026 22:01:34 GMT",
+   "etag": "W/\"1498e-XwUpTZINEyAnNFnIAgIQw+gs0+o\"",
+   "modified": "Mon, 14 Dec 2026 22:16:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d15e-aJzhIOuMw+xXknhmkaHMYo8hHTc\"",
-   "modified": "Mon, 14 Dec 2026 22:08:11 GMT",
+   "etag": "W/\"8df99-REDlP6LvMOq+p2WZVLcq8ltq7a8\"",
+   "modified": "Mon, 14 Dec 2026 22:18:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d23d-UD7XcHrB/agoZF3Y0EjLQVKbiu4\"",
+   "etag": "W/\"1cf0a-2GMk7bL6NcYLxAxJgmjDRWckX0w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:10:28Z",
+   "last_try_at": "2026-12-14T22:20:34Z",
    "alerted": false
   }
  },
@@ -6269,7 +6309,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 98,
+    "clasificacion": 101,
     "redaccion": 7,
     "audio": 3
    },
@@ -10042,6 +10082,41 @@
    "title": "Pedro: “Ojalá este año sea el de otra Champions League para el Barça”",
    "at": "2026-12-14T22:10:28Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Hull City vs Tottenham, jornada 15 de Premier League",
+   "at": "2026-12-14T22:20:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un merecido homenaje a nuestros campeones del mundo",
+   "at": "2026-12-14T22:21:16Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Un merecido homenaje a nuestros campeones del mundo",
+   "at": "2026-12-14T22:20:34Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Puado, pesadilla antes de Navidad",
+   "at": "2026-12-14T22:20:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "McBurnie quiere jugar en Europa",
+   "at": "2026-12-14T22:20:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un club de Primera confirmó a Mariano Andújar como director deportivo",
+   "at": "2026-12-14T22:20:34Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "Aprobados y suspensos de un Espanyol que tropieza dos veces en la misma piedra",
+   "at": "2026-12-14T22:20:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10208,30 +10283,6 @@
  },
  "news_pending": [
   {
-   "title": "Banfield tiene nuevo DT: Matheu deja Independiente y asume en el Taladro",
-   "at": "2026-12-14T16:20:27Z",
-   "feeds": [
-    "ole"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Banfield",
-    "Independiente",
-    "Matheu"
-   ],
-   "item": {
-    "feed": "ole",
-    "title": "Banfield tiene nuevo DT: Matheu deja Independiente y asume en el Taladro",
-    "link": "https://www.ole.com.ar/banfield/carlosmatheu-banfield-pedrotroglio-renatocivelli-dariocvitanich-matiasmariotto-independiente-cristianlucchetti-eduardotuzzio-torneodeproyeccion-taladro_0_vy47eVBHBL.html",
-    "canonical": "https://www.ole.com.ar/banfield/carlosmatheu-banfield-pedrotroglio-renatocivelli-dariocvitanich-matiasmariotto-independiente-cristianlucchetti-eduardotuzzio-torneodeproyeccion-taladro_0_vy47eVBHBL.html",
-    "summary": "Tras varias semanas de búsqueda y negociaciones, Banfield acordó el vínculo con quien era DT de la Reserva del Rojo.",
-    "published": "2026-12-14T16:01:01Z",
-    "trusted": false,
-    "weight": 1.0
-   }
-  },
-  {
    "title": "Libertad confirma la salida de Ariel Galeano",
    "at": "2026-12-14T16:30:39Z",
    "feeds": [
@@ -10321,6 +10372,31 @@
     "canonical": "https://www.ole.com.ar/futbol-ascenso/martincauteruccio-quilmes-primeradivision-ascenso-primeranacional_0_tPrYLdxyte.html",
     "summary": "Martín Cauteruccio selló su arribo al Cervecero para liderar el nuevo proyecto de Joaquín Iturrería, su técnico. La pareja del delantero fue la primera en dar la noticia.",
     "published": "2026-12-14T21:45:13Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  },
+  {
+   "title": "Un club de Primera confirmó a Mariano Andújar como director deportivo",
+   "at": "2026-12-14T22:20:34Z",
+   "feeds": [
+    "ole"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Banfield",
+    "Mariano Andújar",
+    "Estudiantes",
+    "Selección Argentina"
+   ],
+   "item": {
+    "feed": "ole",
+    "title": "Un club de Primera confirmó a Mariano Andújar como director deportivo",
+    "link": "https://www.ole.com.ar/futbol-primera/mariano-andujar-confirmado-director-deportivo-talleres-cordoba-felippe_0_7bMOLedc09.html",
+    "canonical": "https://www.ole.com.ar/futbol-primera/mariano-andujar-confirmado-director-deportivo-talleres-cordoba-felippe_0_7bMOLedc09.html",
+    "summary": "El ex arquero de Estudiantes y la Selección Argentina fue manager de Banfield hasta fines de 2025 y ahora tendrá un nuevo reto en su carrera.",
+    "published": "2026-12-14T22:08:06Z",
     "trusted": false,
     "weight": 1.0
    }
