@@ -17,6 +17,10 @@
    {
     "key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
     "reason": "redacción: NEWS:93a7b3865b62883c860211798905eb81d16b7260: nombres que no están en la fuente: Mirada"
+   },
+   {
+    "key": "POST:2489587",
+    "reason": "sin aprobación a tiempo"
    }
   ],
   "breaker_opens": 0,
@@ -456,7 +460,7 @@
    "away": "Marseille",
    "finished_seen_at": "2026-12-13T22:00:06Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "FAILED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2489587,
@@ -3353,9 +3357,9 @@
   "POST:2489587": {
    "dedupe_key": "POST:2489587",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-14T03:20:32Z",
-   "updated_at": "2026-12-14T03:20:37Z",
+   "updated_at": "2026-12-14T04:00:39Z",
    "title": "Lyon 1-2 Marseille",
    "priority_score": 60,
    "high": false,
@@ -3538,13 +3542,13 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "sin aprobación a tiempo",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "EXPIRED",
    "approval_token": "f13469dfd711",
    "approval_msg_id": 540,
    "approval_sent_at": "2026-12-14T03:20:45Z",
