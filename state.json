@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T22:21:17Z",
+ "updated_at": "2026-12-14T22:29:50Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.162198,
+  "ia_costo_lista_usd": 0.163914,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -5505,6 +5505,47 @@
    }
   },
   {
+   "dedupe_key": "NEWS:82fe7a0e5d043add52557afaac78244fd9e5a05a",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-15T01:13:47Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:82fe7a0e5d043add52557afaac78244fd9e5a05a",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-15T01:13:47Z",
+    "title": "El Monza del Changuito Zeballos se le dio vuelta a la Juve de Nico González y respira en la Serie A",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El Monza del Changuito Zeballos se le dio vuelta a la Juve de Nico González y respira en la Serie A",
+     "summary": "El ex Boca ganó el duelo de argentinos por la fecha 15 del Calcio. Su equipo escaló varias posiciones en la tabla y empezó a tomar distancia de la zona de descenso.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Monza",
+      "Juventus",
+      "Exequiel Zeballos",
+      "Nico González"
+     ],
+     "published": "2026-12-14T22:13:47Z",
+     "texto_fuente": "El ex Boca ganó el duelo de argentinos por la fecha 15 del Calcio. Su equipo escaló varias posiciones en la tabla y empezó a tomar distancia de la zona de descenso.\n¡Tres puntos de oro!: luego de empezar perdiendo, debido al gol de Nick Woltemade (35' del primer tiempo) , el Monza de Exequiel Zeballos reaccionó, se le dio vuelta a la Juventus de Nicolás González , ganó 2-1 de visitante y sumó tres unidades clave para alejarse de la zona de descenso de la Serie A .\nAmbos jugadores albicelestes comenzaron el partido por la fecha 15 del Calcio en el banco e ingresaron al campo de juego con un minuto de diferencia : el Changuito entró al campo de juego a los 19' del ST y el subcampeón del mundo pisó el césped por primera vez en el minuto 20.\nFinalmente el ex Boca se quedó con el duelo de argentinos: en una jugada que empezó con un córner corto ejecutado por el extremo , Idrissa Touré estableció el empate con una volea infernal (32' del ST) y después un tanto en contra de Federico Gatti le dio la victoria a los Blanquirrojos .\nGracias a este importante triunfo, el Monza tomó aire y escaló hasta el 14.º puesto de la clasificación, gracias a sus 16 puntos . Un puntaje que lo aleja del Parma , que marcha 18.º con 11 unidades y hoy es uno de los tres que está en descenso (Venezia y Udinese son los otros, con 11 y 9 puntos, respectivamente) . Por su parte, la Vecchia Signora finalizó la jornada en el 7.º lugar, por sus 24 porotos .\nComentar las notas de Olé es exclusivo para usuarios logueados.",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/serie-monza-changuito-zeballos-gano-juventus-nico-gonzalez-duelo-argentinos_0_KrlIaALISa.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/serie-monza-changuito-zeballos-gano-juventus-nico-gonzalez-duelo-argentinos_0_KrlIaALISa.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -5886,19 +5927,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3f8a7-cxNLoJxEPHYgjKpcbotIBIzj4Yw\"",
-   "modified": "Mon, 14 Dec 2026 22:16:12 GMT",
+   "etag": "W/\"3dd6a-Ni2J/SgK9DoKkUXBnh3vUX2IoZM\"",
+   "modified": "Mon, 14 Dec 2026 22:28:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"245b-X/ddm8AbbzI1RhpSXD92g1GBthY\"",
+   "etag": "W/\"2463-VA4kgD1YsGoSilNNEO7lHnmO0l4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "marca": {
@@ -5906,15 +5947,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c0a9-ceyp4YOXpJN3HWLzE/tswAkl43Y\"",
+   "etag": "W/\"c01e-cuXj9wT1dsbOOCg0N+uWFVsD3go\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "espn": {
@@ -5930,15 +5971,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"424e-0e06qE0IslEotvge1lZ8SMPmXTM\"",
+   "etag": "W/\"4594-73oyRy3znJzuwy18hFLXd/i43K0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5946,7 +5987,7 @@
    "modified": "Mon, 14 Dec 2026 22:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "bbc": {
@@ -5954,31 +5995,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-XwUpTZINEyAnNFnIAgIQw+gs0+o\"",
-   "modified": "Mon, 14 Dec 2026 22:16:34 GMT",
+   "etag": "W/\"1498e-oli6MySNpXPMPTDNYAo52VyFWvM\"",
+   "modified": "Mon, 14 Dec 2026 22:24:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8df99-REDlP6LvMOq+p2WZVLcq8ltq7a8\"",
-   "modified": "Mon, 14 Dec 2026 22:18:19 GMT",
+   "etag": "W/\"8fd20-3xQaVUtALQM0clleRSLyeI97YUg\"",
+   "modified": "Mon, 14 Dec 2026 22:29:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1cf0a-2GMk7bL6NcYLxAxJgmjDRWckX0w\"",
+   "etag": "W/\"1d23d-UD7XcHrB/agoZF3Y0EjLQVKbiu4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:20:34Z",
+   "last_try_at": "2026-12-14T22:29:43Z",
    "alerted": false
   }
  },
@@ -6309,7 +6350,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 101,
+    "clasificacion": 102,
     "redaccion": 7,
     "audio": 3
    },
@@ -10117,6 +10158,41 @@
    "title": "Aprobados y suspensos de un Espanyol que tropieza dos veces en la misma piedra",
    "at": "2026-12-14T22:20:34Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Campeonato Nacional de Rally ya tiene calendario para la temporada 2027",
+   "at": "2026-12-14T22:29:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuándo asumirá Luciano Nakis en Independiente",
+   "at": "2026-12-14T22:29:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Argentina acelera por el Mundial de rugby 2035: reunión clave entre la UAR, World Rugby y el Gobierno",
+   "at": "2026-12-14T22:29:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vídeo: la tierna salida a la cancha del Espanyol junto a perros abandonado para buscarles un hogar",
+   "at": "2026-12-14T22:29:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Central Córdoba ratificó sus autoridades y está cerca de abrochar su nuevo DT",
+   "at": "2026-12-14T22:29:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Monza del Changuito Zeballos se le dio vuelta a la Juve de Nico González y respira en la Serie A",
+   "at": "2026-12-14T22:29:50Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El Monza del Changuito Zeballos se le dio vuelta a la Juve de Nico González y respira en la Serie A",
+   "at": "2026-12-14T22:29:43Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
