@@ -1,18 +1,22 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T03:11:03Z",
+ "updated_at": "2026-12-14T03:15:56Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.007504,
+  "ia_costo_lista_usd": 0.009965,
   "apifootball_remaining": null,
   "discarded": [
    {
     "key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
     "reason": "redacción: NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e: nombres que no están en la fuente: Balance, Nuevos"
+   },
+   {
+    "key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
+    "reason": "redacción: NEWS:93a7b3865b62883c860211798905eb81d16b7260: nombres que no están en la fuente: Mirada"
    }
   ],
   "breaker_opens": 0,
@@ -3349,45 +3353,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-14T03:58:47Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-14T03:58:47Z",
-    "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Gustavo Gómez",
-      "Palmeiras"
-     ],
-     "published": "2026-12-14T00:58:47Z",
-     "texto_fuente": "El capitán paraguayo cerró la temporada con un mensaje de gratitud hacia la torcida y de orgullo por un plantel que peleó todos los frentes, pese al golpe en las semifinales de la Copa Intercontinental.\nLa temporada 2026 bajó el telón para Palmeiras con sabor agridulce en lo inmediato, pero con la certeza de haber construido un año memorable. Tras caer por la vía de los penales ante Mamelodi Sundowns de Sudáfrica en las semifinales de la Copa Intercontinental , el Verdão dijo adiós al certamen mundialista y dio por concluido su calendario oficial de la temporada.\nLea más: El Brighton de Diego Gómez derrota al Everton y coloca tercero en la Premier\nA través de su cuenta de Instagram, el zaguero y capitán Gustavo Gómez tomó la palabra para ponerle broche emocional al ciclo y dirigirse directamente a los aficionados paulistas. El defensor paraguayo destacó la entrega sostenida del equipo a lo largo de todo el año y celebró una vitrina que volvió a llenarse de vueltas olímpicas, tras conquistar el Campeonato Paulista , la Copa Libertadores , la Copa de Brasil y el Derby de las Américas .\n“ Un intenso e inolvidable 2026! Todo esfuerzo valió la pena: campeones Paulista, Libertadores, Copa de Brasil y Derby das Américas, luchando hasta el último minuto en el Brasileirão y el Intercontinental” , escribió el referente guaraní en el tramo inicial de su publicación.\nAunque el sueño de disputar la final intercontinental quedó truncado en los lanzamientos desde el punto penal, el defensor oriundo de San Juan Bautista (Misiones) puso el foco en el carácter competitivo del grupo y en el respaldo incondicional de las gradas durante todo el recorrido. De esta manera, el conjunto brasileño cierra un calendario exigente para dar paso al descanso del plantel antes de encarar la próxima campaña.\n“ Orgullo gigante en este grupo y gratitud eterna a nuestros fans. Ahora toca descansar y volver con todo en el 2027. Sigamos compitiendo y luchando por cada trofeo, como exige nuestra historia!” , cerró el capitán, dejando clara la vara alta con la que Palmeiras proyecta los desafíos del próximo año.",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/gustavo-gomez-y-el-balance-de-un-2026-dorado-con-palmeiras-todo-esfuerzo-valio-la-pena/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/gustavo-gomez-y-el-balance-de-un-2026-dorado-con-palmeiras-todo-esfuerzo-valio-la-pena/"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:5985affefb84e6e3ba73e9cbce9395891b8d83bf",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -3912,19 +3877,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-RrwzC7hyYfQQnZ+1LA4f+vKqbew\"",
-   "modified": "Mon, 14 Dec 2026 03:08:43 GMT",
+   "etag": "W/\"34129-TSKyC/clgbJM6iq6kjJo8zjM0pU\"",
+   "modified": "Mon, 14 Dec 2026 03:11:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d6-Vswm8evdpzklda9tU1Q/yJC6Taw\"",
+   "etag": "W/\"20d6-mownP1MR0V2UaFxcIBzPFIQbspM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "marca": {
@@ -3932,7 +3897,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "as": {
@@ -3940,7 +3905,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "espn": {
@@ -3956,7 +3921,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "as_int": {
@@ -3964,7 +3929,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3972,7 +3937,7 @@
    "modified": "Mon, 14 Dec 2026 03:00:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "bbc": {
@@ -3980,15 +3945,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-CLVu7j514bde0qI3FziZrRGJX1M\"",
-   "modified": "Mon, 14 Dec 2026 03:06:18 GMT",
+   "etag": "W/\"ab95-Ht9NPOQEo6ZCX/kpDd4u1deMRa4\"",
+   "modified": "Mon, 14 Dec 2026 03:12:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "lanacion": {
@@ -3996,7 +3961,7 @@
    "modified": "Mon, 14 Dec 2026 03:09:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   },
   "apf_news": {
@@ -4004,7 +3969,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:10:32Z",
+   "last_try_at": "2026-12-14T03:15:22Z",
    "alerted": false
   }
  },
@@ -4012,7 +3977,8 @@
   "fail:HIST:olimpia-libertadores-1979:2026-12-13": "2026-12-13T12:30:39Z",
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
-  "ai_budget": "2026-12-13T23:20:35Z"
+  "ai_budget": "2026-12-13T23:20:35Z",
+  "breaker:NOTICIA": "2026-12-14T03:15:55Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -4040,10 +4006,10 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": null,
-   "opens_today": 0,
-   "opens_date_py": null
+   "consecutive_failures": 0,
+   "open_until": "2026-12-14T05:15:55Z",
+   "opens_today": 1,
+   "opens_date_py": "2026-12-14"
   }
  },
  "standings_cache": {
@@ -4329,7 +4295,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 64,
-    "redaccion": 19,
+    "redaccion": 23,
     "audio": 6
    }
   },
