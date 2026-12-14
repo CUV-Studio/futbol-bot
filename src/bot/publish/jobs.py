@@ -11,6 +11,7 @@ from __future__ import annotations
 import contextlib
 import hashlib
 import logging
+import re
 import shutil
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -50,15 +51,32 @@ def pick(key: str, n: int) -> int:
     return int(hashlib.sha1(key.encode()).hexdigest(), 16) % max(1, n)
 
 
+ACCENTS = str.maketrans("áéíóúüÁÉÍÓÚÜ", "aeiouuAEIOUU")
+NIE = re.compile(r"((?<![A-Za-zñÑ])[Ee]spa|Espa)n(a|ol|ola|oles|olas)(?![a-zñ])")
+
+
+def clean_tag(tag: str) -> str:
+    """Hashtags parejos: sin tildes pero con ñ (#FutbolEspañol, #España; nunca #Espana ni #FútbolEspañol)."""
+    t = tag.lstrip("#").replace(" ", "").translate(ACCENTS)
+    return NIE.sub(lambda m: m.group(1) + "ñ" + m.group(2), t)
+
+
+def has_cta(caption: str) -> bool:
+    """¿El texto ya cierra con una invitación (pregunta o 👇)? Entonces no se suma otra: un solo CTA por pieza."""
+    last = caption.strip().split("\n\n")[-1].strip()
+    return last.endswith(("?", "👇", "?👇")) or "👇" in last[-4:]
+
+
 def build_captions(piece: dict[str, Any], ref: str, collaborators: list[str], fb_max_hashtags: int,
                    cta: str = "", source: str = "") -> tuple[str, str]:
-    tags = [f"#{h.lstrip('#')}" for h in piece.get("hashtags", [])]
+    """Caption + CTA único + hashtags. `ref` ya no se imprime: la recuperación tras un corte busca por el texto."""
+    tags = [f"#{t}" for t in dict.fromkeys(clean_tag(str(h)) for h in piece.get("hashtags", [])) if t]
     caption = str(piece.get("caption", "")).strip()
+    if cta and cta not in caption and not has_cta(caption):
+        caption = f"{caption}\n\n{cta}"
     if source and "fuente:" not in caption.lower():
         caption = f"{caption}\n\n📰 Fuente: {source}"
-    if cta and cta not in caption:
-        caption = f"{caption}\n\n{cta}"
-    ig = f"{caption}\n\n{' '.join(tags)} · ref {ref}"
+    ig = f"{caption}\n\n{' '.join(tags)}"
     fb = f"{caption}\n\n{' '.join(tags[:fb_max_hashtags])}".strip()
     return ig[:2200], fb
 
@@ -67,7 +85,8 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     now = iso(ctx.now) or ""
     collabs = ctx.settings.collaborators if ctx.settings.collab_enabled_for(cand.pillar) else []
     ref = ref_code(cand.dedupe_key)
-    ctas = ctx.settings.get("render", "ctas", []) or []
+    ctas = (ctx.settings.get("render", f"ctas_{cand.pillar.lower()}", []) or ctx.settings.get("render", "ctas", [])
+            or [])
     cta = str(ctas[pick(cand.dedupe_key + "cta", len(ctas))].get("caption", "")) if ctas else ""
     source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" or cand.data.get("pedido") \
         or cand.data.get("formato") == "relato" else ""
@@ -84,7 +103,7 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
 
 
 def photo_credits(data: dict[str, Any]) -> str:
-    """'Fotos: autor (licencia, Wikimedia Commons), crédito propio … · editadas', sin repetir."""
+    """'Fotos (editadas): autor (licencia, Wikimedia Commons), crédito propio …', sin repetir."""
     items = []
     for ph in [data.get("photo") or {}, *(data.get("backgrounds") or []), *(data.get("slide_photos") or {}).values()]:
         credit = str(ph.get("credit") or "")
@@ -100,7 +119,7 @@ def photo_credits(data: dict[str, Any]) -> str:
             items.append(item)
     if not items:
         return ""
-    return ("Foto: " if len(items) == 1 else "Fotos: ") + ", ".join(items) + " · editadas"
+    return ("Foto (editada): " if len(items) == 1 else "Fotos (editadas): ") + ", ".join(items)
 
 
 class JobRunner:
@@ -454,7 +473,7 @@ class JobRunner:
     def _recover_published(self, job: Job) -> bool:
         ctx = self.ctx
         assert ctx.ig is not None
-        media_id = ctx.ig.find_recent_by_ref(job.ref)
+        media_id = ctx.ig.find_recent_by_ref(job.ref, job.caption_ig)
         if media_id:
             log.warning("%s ya estaba publicado (recuperado por ref %s)", job.dedupe_key, job.ref)
             job.ig_media_id = media_id

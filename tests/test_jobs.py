@@ -179,3 +179,19 @@ def test_dry_run_no_publica(ctx: Context, tmp_path: Path) -> None:
     assert job.state == JobState.DONE
     assert ctx.store.dry_run_keys() == {"POST:1"} and not ctx.store.published_keys()
     assert (ctx.artifacts_dir / "POST_1" / "caption_ig.txt").exists()
+
+
+@respx.mock
+def test_publicado_sin_registrar_se_recupera_por_caption(ctx: Context, tmp_path: Path) -> None:
+    wire(ctx, tmp_path, 1)
+    r = mock_happy(respx.mock)
+    c = cand(ctx, n=1)
+    job = new_job(ctx, c, PIECE)
+    job.caption_ig = "Una caption bastante larga para reconocer el post publicado sin código ref\n\n#a #b"
+    job.media_urls, job.ig_container, job.state = ["file:///a.jpg"], "parent1", JobState.READY
+    r["status"].respond(json={"status_code": "PUBLISHED"})
+    respx.get(f"{G}/17841/media").respond(json={"data": [
+        {"id": "OTRO", "caption": "otra cosa"}, {"id": "M1", "caption": job.caption_ig}]})
+    JobRunner(ctx).advance(job, c)
+    assert r["publish"].call_count == 0
+    assert job.ig_media_id == "M1" and job.state == JobState.DONE

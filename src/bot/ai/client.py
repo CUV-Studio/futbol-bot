@@ -98,7 +98,12 @@ def brief_for(candidate: Candidate) -> str:
         text = (f"Resultado final. {len(plan)} slide(s) en este orden: {steps.rstrip(',')}. "
                 "Nunca escribas que un dato falta o no está disponible: si no está en <datos>, no lo menciones. "
                 "Si data.paraguayos tiene jugadores, destacá en el caption lo que hizo cada uno (goles, asistencias, "
-                "tarjetas) tal como figura ahí.")
+                "tarjetas) tal como figura ahí. "
+                "Caption de resultado: 1ª línea = el marcador exacto con el equipo ganador primero y el rasgo del "
+                "partido según los datos (goleada, remontada, doblete o triplete de alguien, valla invicta, gol en el "
+                "final). 2ª línea = goleadores con su minuto (de data.events). 3ª línea, si hay data.standings: en qué "
+                "puesto y con cuántos puntos quedó cada equipo (rank y points de esa lista). Nada de opiniones "
+                "genéricas ni preguntas al final.")
         return text
     if candidate.data.get("formato") == "relato":
         return RELATO_BRIEF.format(n=candidate.n_slides, m=candidate.n_slides - 1)
@@ -274,6 +279,30 @@ def _tag(name: str) -> str:
     return "".join(c for c in t if c.isalnum() and not unicodedata.combining(c)).lower()
 
 
+def _score_hook(home: str, away: str, g: dict[str, Any]) -> str:
+    """'Goleada de Real Madrid: 5-0 a Osasuna' / 'Empate 1-1 entre A y B' (ganador primero, sin opiniones)."""
+    try:
+        h, a = int(g.get("home")), int(g.get("away"))  # type: ignore[arg-type]
+    except (TypeError, ValueError):
+        return f"🔚 Final: {home} {g.get('home')}-{g.get('away')} {away}"
+    if h == a:
+        return f"🔚 Empate {h}-{a} entre {home} y {away}"
+    win, lose, w, lo = (home, away, h, a) if h > a else (away, home, a, h)
+    kind = "Goleada de" if w - lo >= 3 else "Triunfo de"
+    return f"🔚 {kind} {win}: {w}-{lo} {'a' if win == home else 'de visitante a'} {lose}"
+
+
+def _table_line(rows: list[dict[str, Any]], teams: tuple[str, str]) -> str:
+    """'📊 Real Madrid queda 2° con 37 puntos · Osasuna, 14° con 18' (solo con la tabla real)."""
+    parts = []
+    for name in teams:
+        row = next((r for r in rows if r.get("team") == name and r.get("rank") is not None), None)
+        if row:
+            pts = f" con {row['points']} puntos" if row.get("points") is not None else ""
+            parts.append(f"{name}, {row['rank']}°{pts}")
+    return f"\n📊 Así quedan: {' · '.join(parts)}" if parts else ""
+
+
 SERIE_TAGS = {"crisis": "crisis", "liga": "ligas", "ascenso_caida": "historias", "casi": "fichajes",
               "leyenda": "leyendas", "hazana": "hazañas"}
 
@@ -380,8 +409,8 @@ class TemplateWriter:
             scorers = ", ".join(f"{e['player']} {e['minute']}'" + (f" (asist. {e['assist']})" if e.get("assist") else "")
                                 for e in d.get("events", []) if e.get("type") != "red")
             pys = "".join(f"\n🇵🇾 {r['name']} ({r['team']}): {r['resumen']}" for r in d.get("paraguayos", []) or [])
-            caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
-                "\n\n¿Qué te pareció el partido? 👇"
+            caption = f"{_score_hook(home, away, g)}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
+                _table_line(d.get("standings") or [], (home, away))
         elif p == "HISTORIA_DATO" and d.get("formato") == "relato":
             slides, caption, tags = relato_template(candidate)
         elif p == "HISTORIA_DATO" and d.get("pedido"):
