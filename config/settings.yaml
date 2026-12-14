@@ -146,6 +146,7 @@ ai:
   plantilla_si_no_hay_cupo: true   # sin cupo en ningún modelo: plantilla (redacción) y palabras clave (noticias)
   cache_redaccion_horas: 24        # la misma pieza no se vuelve a pedir a la IA en este tiempo
   max_title_chars: 60
+  validar_ganchos: true   # gancho genérico/sin dato/con marcador distinto al real = pieza inválida (se reintenta)
   max_caption_chars: 2200
   hashtags_min: 5
   hashtags_max: 10
