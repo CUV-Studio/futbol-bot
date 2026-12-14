@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T19:50:44Z",
+ "updated_at": "2026-12-14T20:00:22Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.137181,
+  "ia_costo_lista_usd": 0.138903,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -121,7 +121,7 @@
    "last_attempt_at": "2026-12-14T18:00:49Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-13",
+   "last_done_date_py": "2026-12-14",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5488,6 +5488,47 @@
     "n_slides": 3,
     "meta": {}
    }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-14T21:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-14T21:30:00Z",
+    "title": "Olimpia, primer campeón paraguayo de América",
+    "high": false,
+    "topic_key": "olimpia-libertadores-1979",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia, primer campeón paraguayo de América",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores de 1979.",
+      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "historia",
+     "fondos": [
+      "Club Olimpia 1979",
+      "Estadio Manuel Ferreira",
+      "Estadio Defensores del Chaco",
+      "Club Olimpia supporters"
+     ],
+     "topic_key": "olimpia-libertadores-1979"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -5825,19 +5866,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"42354-CTs1sWKx/Rb84eLQ8RdSUjrLrig\"",
-   "modified": "Mon, 14 Dec 2026 19:49:14 GMT",
+   "etag": "W/\"42354-3Kk1cMfAlQ+OSIs5QfeSv5C1Nx0\"",
+   "modified": "Mon, 14 Dec 2026 19:58:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22b5-CQzc4iGRvEHg7TPf/t/1800mcNo\"",
+   "etag": "W/\"2282-WSmGwJ5Cv87gL8LkJjENE6vTp+g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "marca": {
@@ -5845,15 +5886,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd1e-AdMH6FbynZR7SN+qGUb/H9iGlps\"",
+   "etag": "W/\"bbdc-xgMYG9e9aT2N3g2KmDn738kw0pI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "espn": {
@@ -5869,15 +5910,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4140-OqYXdcThEnsGCsLuWGL59qo+r7Q\"",
+   "etag": "W/\"3fb6-qFF/HumDFm2kpmPPmFrvHab7Lvc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5885,7 +5926,7 @@
    "modified": "Mon, 14 Dec 2026 19:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "bbc": {
@@ -5893,23 +5934,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-wdu9ji4UyGPM1OfrlVOShNaSrTY\"",
-   "modified": "Mon, 14 Dec 2026 19:44:34 GMT",
+   "etag": "W/\"1498e-5ov53cwVnPh7vq2z5rEEle5Cu3U\"",
+   "modified": "Mon, 14 Dec 2026 19:56:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c56c-rSeHlTZI5Wi+p8IrFni/F2vV/JY\"",
-   "modified": "Mon, 14 Dec 2026 19:49:11 GMT",
+   "etag": "W/\"7cbd6-HoWcZe5KsV03sqWgseKDTZtL8rg\"",
+   "modified": "Mon, 14 Dec 2026 19:59:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   },
   "apf_news": {
@@ -5917,7 +5958,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T19:50:35Z",
+   "last_try_at": "2026-12-14T20:00:03Z",
    "alerted": false
   }
  },
@@ -6248,7 +6289,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 83,
+    "clasificacion": 85,
     "redaccion": 7,
     "audio": 3
    },
@@ -9710,6 +9751,36 @@
   {
    "title": "El título de Cruz Azul también fue para ella: el conmovedor recuerdo de una aficionada a su madre",
    "at": "2026-12-14T19:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hull - Tottenham, en directo: Premier League, hoy en vivo",
+   "at": "2026-12-14T20:00:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca recordó la histórica Intercontinental ante Milan y sacó chapa en el fútbol argentino",
+   "at": "2026-12-14T20:00:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El quinteto ideal de la semana en la Liga Nacional",
+   "at": "2026-12-14T20:00:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Manchester United, al rojo vivo: el informe que pronostica un posible descenso",
+   "at": "2026-12-14T20:00:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conflicto en Francia: el hijo de Ancelotti sancionó al hermano de Mbappé por motivos disciplinarios",
+   "at": "2026-12-14T20:00:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tras su salida de Central Córdoba, Sebastián Domínguez ya tiene nuevo club",
+   "at": "2026-12-14T20:00:03Z",
    "status": "descartada"
   }
  ],
