@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T00:20:51Z",
+ "updated_at": "2026-12-14T00:30:53Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 8,
   "published_high_post": 1,
   "last_published_at": "2026-12-13T22:21:15Z",
-  "anthropic_cost_usd": 0.04272,
+  "anthropic_cost_usd": 0.05503,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -3980,19 +3980,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"327a4-XjdT69i8GLmwUEN9LKKcSZ/G9fk\"",
-   "modified": "Mon, 14 Dec 2026 00:18:54 GMT",
+   "etag": "W/\"327d9-kVboHcNJ1Ste4zNszyc/11BMD9E\"",
+   "modified": "Mon, 14 Dec 2026 00:29:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f1-272vQtCt9cgcEHT25LCYGoSuF74\"",
+   "etag": "W/\"23f1-X+3dSEBeIxnmsVLtdNLRnoeb27M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "marca": {
@@ -4000,7 +4000,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "as": {
@@ -4008,7 +4008,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "espn": {
@@ -4024,15 +4024,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4344-TR3LyLmmIV+xdljxH63oLhG2irA\"",
+   "etag": "W/\"436d-CUJgps3HZXDdYk22/YVtsGw9b4I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4040,7 +4040,7 @@
    "modified": "Mon, 14 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4048,23 +4048,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebb-4w6bCin78E/FDMdQHuHB6V/oR0k\"",
-   "modified": "Mon, 14 Dec 2026 00:18:06 GMT",
+   "etag": "W/\"9ebb-oR+8C/uS6gQTskcGTHpx7VAzWu8\"",
+   "modified": "Mon, 14 Dec 2026 00:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92a9d-wJUTOBm2/aEkzWZFmA1l68IC3OE\"",
-   "modified": "Mon, 14 Dec 2026 00:19:12 GMT",
+   "etag": "W/\"92a9d-/zZxYWj0AxAjooQAhOCZ30yVRk0\"",
+   "modified": "Mon, 14 Dec 2026 00:26:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4072,7 +4072,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:20:45Z",
+   "last_try_at": "2026-12-14T00:30:35Z",
    "alerted": false
   }
  },
@@ -4396,7 +4396,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 56,
+    "clasificacion": 58,
     "redaccion": 14,
     "audio": 6
    }
@@ -6173,6 +6173,26 @@
    "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
    "at": "2026-12-14T00:20:45Z",
    "status": "encolada"
+  },
+  {
+   "title": "La Selección del futuro: Eloi, Morante, Espart, Espí, Tunkara, Tiago Polo...",
+   "at": "2026-12-14T00:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En el momento justo: Bonansea rompió la sequía y convirtió ante Deportivo Madryn",
+   "at": "2026-12-14T00:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
+   "at": "2026-12-14T00:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fernando Gago campeón: primer título con Universidad de Chile",
+   "at": "2026-12-14T00:30:35Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
