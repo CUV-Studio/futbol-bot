@@ -38,3 +38,10 @@ Con ❌ se borra el recorte.
 No conversa libremente: entiende comandos. Para saber qué le falta: `fotos` (o `qué falta`) lista las personas y clubes con
 fotos y a quiénes les faltan; los mensajes «¿Tenés foto de X?» te piden la foto justo cuando una pieza la necesita.
 Para la info: `pedido: tema | dato | dato`, un audio, o una captura. `caption #código` corrige la caption de una pieza ya publicada.
+
+## Cómo arma la pieza una captura
+Portada con un titular completo (hasta 60 caracteres, sin cortar palabras ni nombres; la letra se achica sola si hace
+falta), **un slide por dato** leído de la captura, cada uno con su título («Óscar Romero: acuerdo cerrado»), y un cierre
+«¿Qué te parece?». Solo usa lo que dice la captura (reescrito); la fecha va en la fuente («abcdeportespy (14/12/2026)»).
+El texto de las capturas se arma con plantilla (sin segunda pasada de IA). Si el logo del medio queda sobre la foto, se
+recorta por el lado que menos foto pierde (siempre con un 2 % de margen).

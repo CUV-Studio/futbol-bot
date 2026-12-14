@@ -427,8 +427,14 @@ class TemplateWriter:
         elif p == "HISTORIA_DATO" and d.get("pedido"):
             facts = list(d.get("facts", []))
             dato = d.get("formato") == "dato"
+            ftitles = list(d.get("fact_titles") or [])
             if candidate.n_slides == 1:
                 slides = [Slide(titulo=title, cuerpo=" ".join(str(facts[0] if facts else "").split()[:25]))]
+            elif d.get("origen") == "captura":   # portada, un slide por dato (con su título) y cierre con pregunta
+                slides = [Slide(titulo=title, cuerpo="Lo que tenés que saber")]
+                slides += [Slide(titulo=(ftitles[i] if i < len(ftitles) else HEADS_PEDIDO[i % len(HEADS_PEDIDO)]),
+                                 cuerpo=" ".join(f.split()[:25])) for i, f in enumerate(facts[:4])]
+                slides.append(Slide(titulo="¿Qué te parece?", cuerpo="Contanos en los comentarios qué opinás."))
             else:
                 slides = [Slide(titulo=title, cuerpo="¿Lo sabías?" if dato else "Lo que tenés que saber")]
                 heads = _rotating_heads(candidate.dedupe_key, dato, len(facts), None if dato else HEADS_PEDIDO)
