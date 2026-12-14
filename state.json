@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T21:30:48Z",
+ "updated_at": "2026-12-14T21:41:11Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.151741,
+  "ia_costo_lista_usd": 0.154043,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -891,7 +891,7 @@
    "league_name": "Premier League 2 Division One",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-14T21:30:37Z",
+   "last_poll_at": "2026-12-14T21:40:44Z",
    "kickoff_utc": "2026-12-14T19:00:00Z",
    "status": "NS",
    "home": "West Bromwich Albion U21",
@@ -942,7 +942,7 @@
    "league_name": "Premier League 2 Division One",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-14T21:30:37Z",
+   "last_poll_at": "2026-12-14T21:40:44Z",
    "kickoff_utc": "2026-12-14T19:00:00Z",
    "status": "NS",
    "home": "AFC Bournemouth U21",
@@ -993,7 +993,7 @@
    "league_name": "Serie A",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-14T21:30:37Z",
+   "last_poll_at": "2026-12-14T21:40:44Z",
    "kickoff_utc": "2026-12-14T19:45:00Z",
    "status": "NS",
    "home": "Juventus",
@@ -1044,7 +1044,7 @@
    "league_name": "Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-14T21:40:44Z",
    "kickoff_utc": "2026-12-14T20:00:00Z",
    "status": "NS",
    "home": "Hull City",
@@ -1095,7 +1095,7 @@
    "league_name": "La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-14T21:40:44Z",
    "kickoff_utc": "2026-12-14T20:00:00Z",
    "status": "NS",
    "home": "Espanyol",
@@ -5833,19 +5833,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3f8a7-llrkA/smZOLpw0Va/vNrGsYdRac\"",
-   "modified": "Mon, 14 Dec 2026 21:27:10 GMT",
+   "etag": "W/\"3f8a7-dIPgqBqCp6H9sgZE5y+xb4jjHfU\"",
+   "modified": "Mon, 14 Dec 2026 21:38:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2322-wMTvyCR5xSclb+3XRm5nZZr9ZEQ\"",
+   "etag": "W/\"2394-pqTlAmjclyBbtkFSZr5ViG5ZYoU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "marca": {
@@ -5853,15 +5853,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bbbc-vXEMHs+S0dh3RLODmDo+d5Vn/20\"",
+   "etag": "W/\"bbc3-e/NTKSmzojCa38ROiTyTeCshIyM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "espn": {
@@ -5877,7 +5877,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "as_int": {
@@ -5885,15 +5885,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"34c9e95eec9d7529ab8169e0cd2e10f6\"",
-   "modified": "Mon, 14 Dec 2026 21:00:19 GMT",
+   "etag": "W/\"73edaccb40bd03f074229289928465cb\"",
+   "modified": "Mon, 14 Dec 2026 21:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "bbc": {
@@ -5901,31 +5901,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-sNFLQocN1JlRy5iAViG3KZ3Iby4\"",
-   "modified": "Mon, 14 Dec 2026 21:28:34 GMT",
+   "etag": "W/\"1498e-7erHY0wrRm7dX8z5IO5W9N3cNJY\"",
+   "modified": "Mon, 14 Dec 2026 21:40:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88b20-4zrosSNYHdn/Yu8XwP0OhdzK1ss\"",
-   "modified": "Mon, 14 Dec 2026 21:30:03 GMT",
+   "etag": "W/\"89bc7-OghPRy3NHiFACtrVYaWt+v3fzr8\"",
+   "modified": "Mon, 14 Dec 2026 21:39:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d252-WSrxDshhUzIXdpkd6ndQ9W0rzpc\"",
+   "etag": "W/\"1d23d-UD7XcHrB/agoZF3Y0EjLQVKbiu4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T21:30:37Z",
+   "last_try_at": "2026-12-14T21:40:44Z",
    "alerted": false
   }
  },
@@ -6256,7 +6256,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 93,
+    "clasificacion": 95,
     "redaccion": 7,
     "audio": 3
    },
@@ -9913,6 +9913,36 @@
   {
    "title": "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
    "at": "2026-12-14T21:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estrenado el esperado documental del título de Copa del Rey de la Real Sociedad",
+   "at": "2026-12-14T21:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Inesperado: se cayó la millonaria venta del goleador del Brasileirao",
+   "at": "2026-12-14T21:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Castrilli, Closs, Azzaro y más: qué dijo el mundo del fútbol de las polémicas de River vs. Central",
+   "at": "2026-12-14T21:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Desde la cuna? La foto de Thiago Almada de chiquito con una remera de River",
+   "at": "2026-12-14T21:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Por norma, los jugadores del Madrid tienden a tirarse fácilmente\"",
+   "at": "2026-12-14T21:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 'efecto Cuti': los números hablan de una mejora defensiva pero aún insuficiente",
+   "at": "2026-12-14T21:40:44Z",
    "status": "descartada"
   }
  ],
