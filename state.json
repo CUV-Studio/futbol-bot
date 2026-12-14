@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T03:15:56Z",
+ "updated_at": "2026-12-14T03:20:45Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.009965,
+  "ia_costo_lista_usd": 0.011595,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -20,7 +20,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1
+  "approvals_sent": 2
  },
  "tasks": {
   "maintenance": {
@@ -3349,6 +3349,210 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "POST:2489587": {
+   "dedupe_key": "POST:2489587",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T03:20:32Z",
+   "updated_at": "2026-12-14T03:20:37Z",
+   "title": "Lyon 1-2 Marseille",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-14T04:00:06Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Triunfo fuera de casa",
+      "cuerpo": "Marseille le ganó 2 a 1 a Lyon en el Groupama Stadium por la Fecha 14.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "Goles del partido",
+      "cuerpo": "Amine Gouiri anotó a los 18 y a los 35 minutos para la visita. Zachary Athekame convirtió a los 27 para el local.",
+      "dato_destacado": "18, 27, 35"
+     },
+     {
+      "titulo": "Posiciones en la tabla",
+      "cuerpo": "Marseille quedó en el puesto 2 con 24 puntos. Lyon se ubicó en el puesto 4 con 23 puntos.",
+      "dato_destacado": "Puesto 2 y 4"
+     }
+    ],
+    "caption": "Marseille venció 2 a 1 a Lyon con doblete de Amine Gouiri.\nGoles de Amine Gouiri a los 18 y 35 minutos, y Zachary Athekame a los 27 minutos.\nMarseille quedó en el segundo puesto con 24 puntos y Lyon en el cuarto con 23 puntos.",
+    "hashtags": [
+     "Marseille",
+     "Lyon",
+     "FrenchLigue1",
+     "Ligue1",
+     "Francia",
+     "FutbolFrances"
+    ],
+    "datos_usados": [
+     "Marseille 2 Lyon 1",
+     "Amine Gouiri goles a los 18 y 35 minutos",
+     "Zachary Athekame gol a los 27 minutos",
+     "Marseille puesto 2 con 24 puntos",
+     "Lyon puesto 4 con 23 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 2489587,
+    "status": "FT",
+    "kickoff_utc": "2026-12-13T19:45:00Z",
+    "hora_py": "16:45",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Groupama Stadium",
+    "city": null,
+    "league": {
+     "id": 61,
+     "name": "French Ligue 1",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
+     "round": "Fecha 14",
+     "season": "2026-2027",
+     "country": "France"
+    },
+    "home": {
+     "id": 133713,
+     "name": "Lyon",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png"
+    },
+    "away": {
+     "id": 133707,
+     "name": "Marseille",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 2
+    },
+    "penalties": null,
+    "events": [
+     {
+      "minute": "18",
+      "type": "goal",
+      "player": "Amine Gouiri",
+      "team": "away",
+      "assist": "Pierre Hojbjerg"
+     },
+     {
+      "minute": "27",
+      "type": "goal",
+      "player": "Zachary Athekame",
+      "team": "home"
+     },
+     {
+      "minute": "35",
+      "type": "penalty",
+      "player": "Amine Gouiri",
+      "team": "away"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "33",
+      "player": "Nicolás Tagliafico",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Paris Saint-Germain",
+      "team_id": 133714,
+      "points": 35,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Marseille",
+      "team_id": 133707,
+      "points": 24,
+      "played": 13,
+      "highlight": true
+     },
+     {
+      "rank": 3,
+      "team": "Paris FC",
+      "team_id": 135465,
+      "points": 24,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Lyon",
+      "team_id": 133713,
+      "points": 23,
+      "played": 13,
+      "highlight": true
+     },
+     {
+      "rank": 5,
+      "team": "Monaco",
+      "team_id": 133823,
+      "points": 23,
+      "played": 13,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Marseille venció 2 a 1 a Lyon con doblete de Amine Gouiri.\nGoles de Amine Gouiri a los 18 y 35 minutos, y Zachary Athekame a los 27 minutos.\nMarseille quedó en el segundo puesto con 24 puntos y Lyon en el cuarto con 23 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#Marseille #Lyon #FrenchLigue1 #Ligue1 #Francia #FutbolFrances\n\n📷 Foto (editada): B.F. Paris \"Lux\" (Public domain, Wikimedia Commons)",
+   "caption_fb": "Marseille venció 2 a 1 a Lyon con doblete de Amine Gouiri.\nGoles de Amine Gouiri a los 18 y 35 minutos, y Zachary Athekame a los 27 minutos.\nMarseille quedó en el segundo puesto con 24 puntos y Lyon en el cuarto con 23 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#Marseille #Lyon #FrenchLigue1\n\n📷 Foto (editada): B.F. Paris \"Lux\" (Public domain, Wikimedia Commons)",
+   "ref": "F134",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2489587/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2489587/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2489587/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/POST-2489587/1-1797218438.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/POST-2489587/2-1797218439.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/POST-2489587/3-1797218441.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "f13469dfd711",
+   "approval_msg_id": 540,
+   "approval_sent_at": "2026-12-14T03:20:45Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [
@@ -3388,139 +3592,6 @@
     "n_slides": 3,
     "meta": {
      "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/cubas-bicampeon/"
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:2489587",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-14T04:00:06Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:2489587",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-14T04:00:06Z",
-    "title": "Lyon 1-2 Marseille",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 2489587,
-     "status": "FT",
-     "kickoff_utc": "2026-12-13T19:45:00Z",
-     "hora_py": "16:45",
-     "fecha_py": "domingo 13/12",
-     "date_py": "2026-12-13",
-     "venue": "Groupama Stadium",
-     "city": null,
-     "league": {
-      "id": 61,
-      "name": "French Ligue 1",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
-      "round": "Fecha 14",
-      "season": "2026-2027",
-      "country": "France"
-     },
-     "home": {
-      "id": 133713,
-      "name": "Lyon",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png"
-     },
-     "away": {
-      "id": 133707,
-      "name": "Marseille",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png"
-     },
-     "goals": {
-      "home": 1,
-      "away": 2
-     },
-     "penalties": null,
-     "events": [
-      {
-       "minute": "18",
-       "type": "goal",
-       "player": "Amine Gouiri",
-       "team": "away",
-       "assist": "Pierre Hojbjerg"
-      },
-      {
-       "minute": "27",
-       "type": "goal",
-       "player": "Zachary Athekame",
-       "team": "home"
-      },
-      {
-       "minute": "35",
-       "type": "penalty",
-       "player": "Amine Gouiri",
-       "team": "away"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "33",
-       "player": "Nicolás Tagliafico",
-       "team": "home"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Paris Saint-Germain",
-       "team_id": 133714,
-       "points": 35,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Marseille",
-       "team_id": 133707,
-       "points": 24,
-       "played": 13,
-       "highlight": true
-      },
-      {
-       "rank": 3,
-       "team": "Paris FC",
-       "team_id": 135465,
-       "points": 24,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Lyon",
-       "team_id": 133713,
-       "points": 23,
-       "played": 13,
-       "highlight": true
-      },
-      {
-       "rank": 5,
-       "team": "Monaco",
-       "team_id": 133823,
-       "points": 23,
-       "played": 13,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 2489587
     }
    }
   },
@@ -4295,7 +4366,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 64,
-    "redaccion": 23,
+    "redaccion": 24,
     "audio": 6
    }
   },
@@ -4530,6 +4601,45 @@
      "Diego Gómez dio dos asistencias",
      "Brighton se ubica tercero con 27 puntos",
      "Fecha 15 de la Premier League"
+    ]
+   }
+  },
+  "77d901e1b2e2183e4ebac184595afca0b60ebfdf": {
+   "at": "2026-12-14T03:20:32.297415+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Triunfo fuera de casa",
+      "cuerpo": "Marseille le ganó 2 a 1 a Lyon en el Groupama Stadium por la Fecha 14.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "Goles del partido",
+      "cuerpo": "Amine Gouiri anotó a los 18 y a los 35 minutos para la visita. Zachary Athekame convirtió a los 27 para el local.",
+      "dato_destacado": "18, 27, 35"
+     },
+     {
+      "titulo": "Posiciones en la tabla",
+      "cuerpo": "Marseille quedó en el puesto 2 con 24 puntos. Lyon se ubicó en el puesto 4 con 23 puntos.",
+      "dato_destacado": "Puesto 2 y 4"
+     }
+    ],
+    "caption": "Marseille venció 2 a 1 a Lyon con doblete de Amine Gouiri.\nGoles de Amine Gouiri a los 18 y 35 minutos, y Zachary Athekame a los 27 minutos.\nMarseille quedó en el segundo puesto con 24 puntos y Lyon en el cuarto con 23 puntos.",
+    "hashtags": [
+     "Marseille",
+     "Lyon",
+     "FrenchLigue1",
+     "Ligue1",
+     "Francia",
+     "FutbolFrances"
+    ],
+    "datos_usados": [
+     "Marseille 2 Lyon 1",
+     "Amine Gouiri goles a los 18 y 35 minutos",
+     "Zachary Athekame gol a los 27 minutos",
+     "Marseille puesto 2 con 24 puntos",
+     "Lyon puesto 4 con 23 puntos"
     ]
    }
   }
