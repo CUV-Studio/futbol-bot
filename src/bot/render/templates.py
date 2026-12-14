@@ -78,6 +78,8 @@ class SlideBuilder:
                     for i, n in enumerate(names)]
         if pillar == "PREVIA":
             return [("previa/slide_1.html", {"slide": slides[0]})]
+        if pillar == "HISTORIA_DATO" and data.get("formato") == "relato":
+            return [("historia/relato.html", {"slide": s}) for s in slides]
         if pillar in ("NOTICIA", "HISTORIA_DATO"):
             folder = "noticia" if pillar == "NOTICIA" else "historia"
             return [(f"{folder}/slide.html", {"slide": s}) for s in slides]

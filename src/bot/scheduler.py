@@ -47,6 +47,15 @@ def due_tasks(state: State, clock: Clock, now: datetime, cfg: dict[str, Any]) ->
         if not_done(name) and _window(clock, now, slot, minutes=win):
             due.append(name)
     local = clock.to_local(now)
+    rwin = int(cfg.get("relato_window_minutes", 180))
+    for slot in cfg.get("relato_slots", []) or []:   # relatos: día de la semana + hora (ver config/relatos.yaml)
+        try:
+            dia, hora = int(slot["dia"]), str(slot["hora"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        name = f"relato_{dia}_{hora.split(':')[0]}"
+        if local.weekday() == dia and not_done(name) and _window(clock, now, hora, minutes=rwin):
+            due.append(name)
     if local.weekday() == int(cfg.get("legionarios_weekday", 0)) and not_done("legionarios") and _window(
         clock, now, cfg.get("legionarios_at", "09:00"), cfg.get("legionarios_until", "13:00")
     ):

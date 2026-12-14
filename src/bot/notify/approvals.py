@@ -206,6 +206,11 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                 if text.lower().strip(" /.!¿?") in ("gasto", "gastos", "gasto ia", "tokens"):
                     ctx.stats["pedir_gasto"] = True   # app.run manda el reporte de gasto de IA
                     continue
+                from ..pillars import relatos as _relatos
+                if _relatos.is_command(text):
+                    # "historias" (lista de próximos relatos) o "historia: tema" (investigar / armar con datos)
+                    ctx.stats.setdefault("relatos_tg", []).append(text)
+                    continue
                 if is_pedido(text):
                     # "pedido: tema | dato | dato" → lo arma app.run en esta misma corrida
                     ctx.stats.setdefault("pedidos_tg", []).append(str(m.get("text")))

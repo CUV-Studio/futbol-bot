@@ -35,12 +35,31 @@ schedule:
   historia_slots: ["11:00", "17:00"]
   dato_slots: ["14:00"]            # datos curiosos: números de la jornada o config/curiosidades.yaml
   historia_window_minutes: 90
+  # Relatos (config/relatos.yaml): carruseles largos que cuentan una historia. dia: 0 = lunes … 6 = domingo.
+  # Coordinado con las series propias (que usan los slots de 09:00, 11:00 y 14:00): no se pisan.
+  relato_slots:
+    - {dia: 1, hora: "20:00"}     # martes
+    - {dia: 3, hora: "20:00"}     # jueves
+    - {dia: 5, hora: "16:00"}     # sábado
+  relato_window_minutes: 180      # si el tope o el cooldown lo frenan, tiene 3 h para salir
   legionarios_weekday: 0          # 0 = lunes
   legionarios_at: "09:00"
   legionarios_until: "13:00"
   weekly_report_weekday: 0
   weekly_report_at: "09:30"
   daily_summary_at: "23:30"
+
+# Series fijas (pillars/series.py). Cada serie OCUPA un slot que ya existe (historia_11, dato_14...) el día
+# indicado (0 = lunes ... 6 = domingo): no suma publicaciones, así que el tope diario y el cupo reservado para
+# resultados grandes no cambian. Sin material verificado ese día, el slot sale como siempre. Siempre piden ✅/❌.
+# Prueba manual: FORCE_TASK=serie:verdad_o_mentira (o tal_dia_como_hoy / numeros_de_la_fecha).
+series:
+  activa: true
+  calendario:
+    numeros_de_la_fecha: {dias: [0], slot: dato_14, dias_atras: 2, min_partidos: 4}   # lunes: el finde en cifras
+    verdad_o_mentira: {dias: [1, 6], slot: dato_14}                                   # martes y domingo
+    tal_dia_como_hoy: {dias: [3, 4, 5], slot: historia_11}                            # jueves a sábado
+  # "Legionarios del finde" es el pilar LEGIONARIOS: lunes 09:00-13:00 (schedule.legionarios_*).
 
 previa:
   due_minutes_before: 120
@@ -74,6 +93,16 @@ historia:
   entity_block_days: 14
   min_slides: 4
   max_slides: 6
+
+# Relatos (pillars/relatos.py). Siempre piden ✅/❌ por Telegram (nunca entran en la aprobación automática).
+# Telegram: "historias" muestra los próximos; "historia: tema" lo anota para investigar con fuentes;
+# "historia: tema | dato | dato | dato" lo arma ya como pedido con tus datos.
+relatos:
+  priority: 45                # por encima de historia/dato (40), por debajo de noticias y resultados
+  reemplaza_slot: "17:00"     # el día que hay relato no sale la historia de las 17:00 (mismo total de piezas)
+  redactar_con_ia: false      # false = texto del banco curado (gratis, sin invento). true = lo redacta la IA
+  topic_block_days: 365       # un relato no se repite en un año
+  saltar_fechas: ["2026-12-24", "2026-12-31"]   # Nochebuena y fin de año: no sale relato
 
 # Aprender de tus rechazos por Telegram (learning.py). Por Telegram: "olvidar rechazos" borra lo aprendido.
 aprendizaje:

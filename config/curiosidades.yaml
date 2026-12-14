@@ -2,6 +2,8 @@
 # Reglas: hechos estables (que no cambian con resultados nuevos), sin "récords vigentes" que puedan caer,
 # con fuente pública. Solo se publican las entradas con verified: true. Revisalas y agregá las tuyas.
 # Rotación: un tema no se repite en 60 días; la misma entidad no se repite en 14 días.
+# Serie "¿Verdad o mentira?": usa primero las entradas con el bloque verdad_o_mentira (la afirmación puede ser
+# falsa: la respuesta correcta sale de "facts"). Sin el bloque, la afirmación es el primer hecho (verdad).
 curiosidades:
   - topic_key: mundial-1930-primero
     fondos: ["1930 FIFA World Cup", "Estadio Centenario 1930", "1930 FIFA World Cup final"]   # búsquedas en Commons (época/tema)
@@ -9,6 +11,7 @@ curiosidades:
     entity: seleccion-uruguay
     on_this_day: "07-30"
     source: "Wikipedia: Copa Mundial de Fútbol de 1930"
+    verdad_o_mentira: {afirmacion: "El primer Mundial de la historia se jugó en Brasil.", es_verdad: false}
     verified: true
     facts:
       - "La primera Copa del Mundo se jugó en Uruguay en 1930."
@@ -21,6 +24,7 @@ curiosidades:
     entity: club-olimpia
     equipo: "Olimpia"
     source: "CONMEBOL - historial de la Copa Libertadores"
+    verdad_o_mentira: {afirmacion: "Olimpia es el club paraguayo con más Copas Libertadores.", es_verdad: true}
     verified: true
     facts:
       - "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002."
@@ -32,6 +36,7 @@ curiosidades:
     entity: pele
     foto: "Pelé"
     source: "FIFA - historial de la Copa Mundial"
+    verdad_o_mentira: {afirmacion: "Pelé ganó cuatro Copas del Mundo con Brasil.", es_verdad: false}
     verified: true
     facts:
       - "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970."
@@ -65,6 +70,7 @@ curiosidades:
     entity: club-arsenal
     equipo: "Arsenal"
     source: "Premier League - temporada 2003-04"
+    verdad_o_mentira: {afirmacion: "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.", es_verdad: true}
     verified: true
     facts:
       - "Arsenal ganó la Premier League 2003-04 sin perder ningún partido."
@@ -86,6 +92,7 @@ curiosidades:
     title: "El estadio de dos finales del mundo"
     entity: estadio-azteca
     source: "FIFA - historial de la Copa Mundial"
+    verdad_o_mentira: {afirmacion: "El Estadio Azteca fue sede de dos finales de la Copa del Mundo.", es_verdad: true}
     verified: true
     facts:
       - "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986."
@@ -96,6 +103,7 @@ curiosidades:
     title: "El primer Mundial con 48 selecciones"
     entity: mundial-2026
     source: "FIFA - Copa Mundial 2026"
+    verdad_o_mentira: {afirmacion: "El Mundial 2026 se jugó con 32 selecciones.", es_verdad: false}
     verified: true
     facts:
       - "La Copa del Mundo 2026 fue la primera con 48 selecciones."

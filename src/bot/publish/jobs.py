@@ -88,7 +88,8 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     ctas = (ctx.settings.get("render", f"ctas_{cand.pillar.lower()}", []) or ctx.settings.get("render", "ctas", [])
             or [])
     cta = str(ctas[pick(cand.dedupe_key + "cta", len(ctas))].get("caption", "")) if ctas else ""
-    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" or cand.data.get("pedido") else ""
+    source = str(cand.data.get("fuente", "")) if cand.pillar == "NOTICIA" or cand.data.get("pedido") \
+        or cand.data.get("formato") == "relato" else ""
     ig_cap, fb_cap = build_captions(piece, ref, collabs, int(ctx.settings.get("meta", "fb_max_hashtags", 3)), cta,
                                     source)
     return Job(
