@@ -144,7 +144,7 @@ class _FakeVision:
 def _captura(foto: list[int], medio: str = "ABC Color") -> CapturaNoticia:
     return CapturaNoticia(legible=True, medio=medio, fecha="14/12/2026", titular="Cerro refuerza su ataque",
                           datos=["Cerro Porteño cerró a un delantero", "Firmó por dos temporadas"], equipo="Cerro Porteño",
-                          foto=foto)
+                          foto=foto, logo=[], titulos=["Delantero: acuerdo", "Contrato por dos años"])
 
 
 @respx.mock
@@ -167,7 +167,7 @@ def test_captura_arma_pedido_con_la_foto_recortada(ctx: Context, tmp_path: Path)
     app.take_pedidos(ctx)
     q = pedido.queued(ctx)
     assert len(q) == 1 and q[0].candidate["data"]["carpeta_fotos"] == entry["carpeta"]
-    assert q[0].candidate["data"]["fuente"] == "ABC Color"
+    assert q[0].candidate["data"]["fuente"] == "ABC Color (14/12/2026)"   # la fecha va en la fuente, no es un dato
     credit = (ctx.store.root / "fotos" / entry["carpeta"] / "captura.txt").read_text()
     assert credit == "ABC Color"
 
@@ -240,7 +240,7 @@ def test_motivos_concretos_cuando_no_se_usa_la_foto() -> None:
     from bot.media.crop import extract_photo
 
     jpg, why = extract_photo(_img(400, 800, "PNG"), [200, 0, 500, 1000])
-    assert jpg is None and "392×" in why and "pixelada" in why
+    assert jpg is None and "384×" in why and "pixelada" in why
     text_only = Image.new("RGB", (1179, 2556), (255, 255, 255))
     buf = io.BytesIO()
     text_only.save(buf, "PNG")
@@ -255,3 +255,48 @@ def test_motivos_concretos_cuando_no_se_usa_la_foto() -> None:
 def test_credit_of() -> None:
     assert fotos_tg.credit_of("crédito: ABC Color") == "ABC Color"
     assert fotos_tg.credit_of("ABC Color") == "ABC Color" and fotos_tg.credit_of("") == ""
+
+
+def test_fit_title_nunca_corta_palabras_ni_nombres() -> None:
+    long = "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Romero y Alan Benítez"
+    t = pedido.fit_title(long, 60)
+    assert len(t) <= 60 and long.startswith(t) and not t.endswith((" de", " con", ",")) and t.split()[-1] != "Rom"
+    assert t == "Acuerdo cerrado de Cerro Porteño con Óscar Romero"
+    assert pedido.fit_title("Cerro suma a Óscar Romero, Ángel Romero y Alan Benítez", 60) == \
+        "Cerro suma a Óscar Romero, Ángel Romero y Alan Benítez"
+    assert pedido.fit_title("Palabrotamuylargasinespacios" * 4, 20) == ("Palabrotamuylargasinespacios" * 4)[:20]
+
+
+def test_captura_arma_un_slide_por_dato_con_cierre(ctx: Context) -> None:
+    from bot.ai.client import TemplateWriter, expected_slides
+    from bot.ai.validators import validate_piece
+
+    req = {"tema": "Cerro suma a Óscar Romero, Ángel Romero y Alan Benítez", "formato": "carrusel",
+           "texto": "Cerro Porteño llegó a un acuerdo con Óscar Romero | El club acordó la incorporación de Ángel Romero"
+                    " | Alan Benítez acordó su llegada a la institución",
+           "titulos": "Óscar Romero: acuerdo | Ángel Romero: incorporación | Alan Benítez: llegada",
+           "equipo": "Cerro Porteño", "fuente": "abcdeportespy (14/12/2026)"}
+    c = pedido.build_candidate(ctx, req, "captura")
+    assert c.n_slides == 5 and c.title == req["tema"] and len(c.data["facts"]) == 3   # ningún dato se descarta
+    piece = TemplateWriter().write(c)
+    assert [s.titulo for s in piece.slides] == [req["tema"], "Óscar Romero: acuerdo", "Ángel Romero: incorporación",
+                                                "Alan Benítez: llegada", "¿Qué te parece?"]
+    validate_piece(piece, expected_slides=expected_slides(c), data=c.data, cfg={"max_title_chars": 60})
+    # un pedido escrito a mano sigue descartando datos que solo repiten el título
+    c2 = pedido.build_candidate(ctx, {**req, "texto": "Cerro suma a Óscar Romero | Fichó en 2026"}, "telegram")
+    assert len(c2.data["facts"]) == 1
+
+
+def test_recorte_saca_el_logo_del_medio() -> None:
+    from bot.media.crop import extract_photo
+
+    shot = _captura_sintetica()   # foto en y 700-1300, x 40-1139 de 1179×2556
+    logo = [274, 880, 320, 966]   # «abc» arriba a la derecha de la foto
+    jpg, why = extract_photo(shot, [274, 34, 509, 966], logo)
+    assert jpg, why
+    with_logo, _ = extract_photo(shot, [274, 34, 509, 966], None)
+    w1, h1 = Image.open(io.BytesIO(jpg)).size
+    w2, h2 = Image.open(io.BytesIO(with_logo)).size   # type: ignore[arg-type]
+    assert w1 * h1 < w2 * h2 and (w1 < w2 or h1 < h2)   # se recortó por el lado que menos foto pierde
+    from bot.media.crop import avoid_logo
+    assert avoid_logo((274, 34, 509, 966), [0, 0, 10, 10]) == (274, 34, 509, 966)   # logo afuera: no toca nada

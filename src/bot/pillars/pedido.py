@@ -99,6 +99,26 @@ def protagonist(fact: str) -> str:
     return " ".join(words)
 
 
+CONNECTORS = {"de", "del", "con", "y", "e", "a", "al", "la", "el", "los", "las", "en", "por", "para", "su", "sus", "un",
+              "una", "que", "tras", "ante"}
+
+
+def fit_title(text: str, limit: int = 60) -> str:
+    """Título que entra en `limit` sin cortar palabras ni nombres: si no entra, corta en la última coma o conector
+    (antes de «y», «con»…) y nunca deja una palabra suelta al final."""
+    t = " ".join((text or "").split())
+    if len(t) <= limit:
+        return t
+    cut = t[:limit + 1]
+    spots = [m.start() for m in re.finditer(r",| y | e | con ", cut)]
+    best = max((i for i in spots if i >= limit * 0.5), default=-1)
+    head = cut[:best] if best >= 0 else cut[:cut.rfind(" ")] if " " in cut else t[:limit]
+    words = head.rstrip(" ,;:").split()
+    while len(words) > 1 and words[-1].lower() in CONNECTORS:
+        words.pop()
+    return " ".join(words)
+
+
 def is_list_request(tema: str) -> bool:
     return bool(LIST_RE.search(tema or ""))
 
@@ -161,13 +181,20 @@ def _sentences(text: str, n: int) -> list[str]:
 
 def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate:
     """Arma el candidato o explica qué falta (PedidoInvalido). No inventa nada."""
-    tema = " ".join((req.get("tema") or "").split())[:90]
+    tema = fit_title(req.get("tema") or "", 90)
     if not tema:
         raise PedidoInvalido("Falta el tema. Ejemplo: pedido: Olimpia campeón | dato 1 | dato 2")
     formato = (req.get("formato") or "carrusel").strip().lower()
     if formato not in FORMATOS:
         formato = "carrusel"
-    facts = [f for f in split_facts(req.get("texto", "")) if not restates(f, tema)]
+    captura = origen == "captura"
+    raw_facts = split_facts(req.get("texto", ""))
+    titles = [t.strip() for t in re.split(r"[\n|]", req.get("titulos", "") or "") if t.strip()]
+    titles = titles if len(titles) == len(raw_facts) else []   # solo si hay uno por dato
+    # una captura trae un dato por protagonista: aunque nombren al mismo club que el título, cada uno vale su slide
+    keep = [i for i, f in enumerate(raw_facts) if captura or not restates(f, tema)]
+    facts = [raw_facts[i] for i in keep]
+    fact_titles = [fit_title(titles[i], 35) for i in keep] if titles else []
     link = (req.get("link") or "").strip()
     texto_fuente = ""
     if link:
@@ -196,7 +223,11 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         ctx.notifier.send("WARN", f"Pedido «{tema}»: no encontré la carpeta assets/fotos/{fotos}/. "
                           "Uso fondos libres (Wikimedia). Podés mandarme la foto por acá con el pie «foto: carpeta».")
         fotos = ""
-    n = 1 if formato == "post" else max(2, min(6, len(facts) + 1))
+    if captura:   # portada + un slide por dato (hasta 4) + cierre con pregunta
+        facts, fact_titles = facts[:4], fact_titles[:4]
+        n = 1 if formato == "post" else len(facts) + 2
+    else:
+        n = 1 if formato == "post" else max(2, min(6, len(facts) + 1))
     stamp = ctx.clock.to_local(ctx.now).strftime("%Y%m%d%H%M")
     key = f"{PREFIX}{slug(tema)}:{stamp}"
     n_try = 1
@@ -211,6 +242,8 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         "etiqueta": (req.get("etiqueta") or "").strip()[:28] or ("Dato curioso" if formato == "dato" else "Especial"),
         "topic_key": f"pedido-{slug(tema)}",
     }
+    if fact_titles:
+        data["fact_titles"] = fact_titles
     if texto_fuente:
         data["texto_fuente"] = texto_fuente
     if investigado:
@@ -226,7 +259,7 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     hours = float(ctx.settings.get("pedidos", "expire_hours", 24))
     return Candidate(
         dedupe_key=key, pillar="HISTORIA_DATO", priority_score=int(ctx.settings.get("pedidos", "priority", 95)),
-        expires_at=ctx.now + timedelta(hours=hours), title=tema[:60], topic_key=None, template="historia",
+        expires_at=ctx.now + timedelta(hours=hours), title=fit_title(tema, 60), topic_key=None, template="historia",
         data=data, n_slides=n,
     )
 
@@ -565,6 +598,7 @@ def handle_screenshot(ctx: Context, file: dict[str, Any], msg_id: Any, *, forced
             return True
         return False
     datos = [d.strip() for d in out.datos if d.strip()]
+    titulos = [t.strip() for t in out.titulos]
     if not out.legible or not datos or not out.titular.strip():
         if forced:
             _send(ctx, "⚠️ No pude leer la captura (se ve cortada o borrosa). Mandala de nuevo más nítida o escribilo: "
@@ -572,15 +606,16 @@ def handle_screenshot(ctx: Context, file: dict[str, Any], msg_id: Any, *, forced
             return True
         return False
     fecha = out.fecha.strip()
-    if fecha:
-        datos.insert(0, f"Nota publicada el {fecha}")
-    req = {"tema": out.titular.strip()[:80], "texto": " | ".join(datos[:7]), "formato": "carrusel",
-           "equipo": out.equipo.strip(), "fuente": out.medio.strip()}
+    medio = out.medio.strip()
+    req = {"tema": fit_title(out.titular, 60), "texto": " | ".join(datos[:5]), "formato": "carrusel",
+           "equipo": out.equipo.strip(), "fuente": f"{medio} ({fecha})" if medio and fecha else medio,
+           "titulos": " | ".join(titulos[:5]) if len(titulos) >= len(datos[:5]) else ""}
     code = hashlib.sha1(str(file.get("file_unique_id") or file.get("file_id")).encode()).hexdigest()[:4]
-    entry: dict[str, Any] = {"req": req, "at": iso(ctx.now), "origen": "captura"}
+    entry: dict[str, Any] = {"req": req, "at": iso(ctx.now), "origen": "captura", "medio": medio}
     ctx.state.pedidos_voz[code] = entry
     from ..media.crop import extract_photo
-    crop, motivo = extract_photo(image, [int(v) for v in out.foto] if out.foto else None)
+    crop, motivo = extract_photo(image, [int(v) for v in out.foto] if out.foto else None,
+                                  [int(v) for v in out.logo] if out.logo else None)
     log.info("captura: foto %s", "recortada" if crop else f"no usada ({motivo})")
     if crop is not None:   # la foto de la captura que eligió el editor: se guarda y va en la pieza (docs/CAPTURAS.md)
         folder = f"captura-{code}"
@@ -608,7 +643,7 @@ def set_captura_fuente(ctx: Context, code: str, text: str) -> bool:
     medio = re.sub(r"^\s*(fuente|medio)\s*[:=]\s*", "", text, flags=re.I).strip()[:80]
     if p is None or not p.get("falta_fuente") or not medio:
         return False
-    p["req"]["fuente"] = medio
+    p["req"]["fuente"] = p["medio"] = medio
     p.pop("falta_fuente", None)
     p["msg_id"] = _send(ctx, entendi_captura(p["req"], code, True if p.get("carpeta") else (p.get("foto_motivo") or None)), p.get("msg_id"),
                         _keyboard(ctx)) or p.get("msg_id")
@@ -631,7 +666,7 @@ def handle_confirmation(ctx: Context, ok: bool, code: str) -> bool:
         shutil.rmtree(ctx.store.root / "fotos" / str(p["carpeta"]), ignore_errors=True)
     if ok and p.get("carpeta"):   # el crédito visible es el medio que se leyó en la captura (o el que aclaró el editor)
         (ctx.store.root / "fotos" / str(p["carpeta"]) / "captura.txt").write_text(
-            str(p["req"].get("fuente") or "captura del editor"), encoding="utf-8")
+            str(p.get("medio") or p["req"].get("fuente") or "captura del editor"), encoding="utf-8")
     if not ok:
         _send(ctx, f"❌ Pedido #{code} descartado. Mandalo de nuevo cuando quieras.", p.get("msg_id"), _keyboard(ctx))
         return False

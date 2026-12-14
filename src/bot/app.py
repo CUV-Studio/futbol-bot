@@ -482,6 +482,8 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
     writer = ctx.writer
     if cand.data.get("formato") == "relato" and relatos.use_template(ctx):
         writer = TemplateWriter()   # relatos: texto del banco curado, sin IA (gratis y sin riesgo de invento)
+    elif cand.data.get("origen") == "captura":
+        writer = TemplateWriter()   # capturas: los datos ya vienen leídos y reescritos; sin segunda pasada de IA
     elif series.es_serie_fija(cand.pillar, cand.data):
         writer = TemplateWriter()   # series fijas: solo hechos verificados, sin IA (gratis y sin inventar)
     try:

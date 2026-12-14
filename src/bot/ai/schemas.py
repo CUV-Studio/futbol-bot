@@ -51,3 +51,5 @@ class CapturaNoticia(BaseModel):
     datos: list[str]
     equipo: str
     foto: list[int]   # caja [ymin, xmin, ymax, xmax] (0-1000) de la foto principal, o []
+    logo: list[int]   # caja del logo o marca de agua del medio sobre la foto, o []
+    titulos: list[str]   # un título corto por dato (mismo orden que datos)

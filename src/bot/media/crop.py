@@ -13,7 +13,7 @@ from typing import Any
 
 MIN_W, MIN_H = 480, 270      # más chico que esto se ve pixelado en una pieza de 1080 px
 MIN_AREA = 0.03              # la foto tiene que ocupar al menos el 3 % de la captura
-INSET = 0.01                 # 1 % hacia adentro: sin bordes ni restos de la interfaz
+INSET = 0.02                 # 2 % hacia adentro: sin bordes ni restos de la interfaz
 
 
 def _valid(box: list[int]) -> tuple[int, int, int, int] | None:
@@ -63,7 +63,30 @@ def detect_region(img: Any) -> list[int] | None:
     return [round(y0 * 1000 / h), round(xs[0] * 1000 / w), round(y1 * 1000 / h), round((xs[-1] + 1) * 1000 / w)]
 
 
-def extract_photo(image: bytes, box: list[int] | None) -> tuple[bytes | None, str]:
+def avoid_logo(region: tuple[int, int, int, int], logo: list[int] | None) -> tuple[int, int, int, int]:
+    """Si un logo del medio queda sobre la foto, recorta por el lado que menos foto pierde (si deja lo suficiente)."""
+    if not logo or len(logo) != 4:
+        return region
+    y0, x0, y1, x1 = region
+    ly0, lx0, ly1, lx1 = (max(0, min(1000, int(v))) for v in logo)
+    if ly1 <= y0 or lx1 <= x0 or ly0 >= y1 or lx0 >= x1:
+        return region   # el logo está afuera de la foto
+    pad = 8
+    options = {   # nueva caja -> lo que se pierde
+        (min(ly1 + pad, y1), x0, y1, x1): (min(ly1 + pad, y1) - y0) * (x1 - x0),
+        (y0, x0, max(ly0 - pad, y0), x1): (y1 - max(ly0 - pad, y0)) * (x1 - x0),
+        (y0, min(lx1 + pad, x1), y1, x1): (min(lx1 + pad, x1) - x0) * (y1 - y0),
+        (y0, x0, y1, max(lx0 - pad, x0)): (x1 - max(lx0 - pad, x0)) * (y1 - y0),
+    }
+    area = (y1 - y0) * (x1 - x0)
+    for box, lost in sorted(options.items(), key=lambda kv: kv[1]):
+        if _valid(list(box)) and lost <= 0.35 * area:   # no regalar más de un tercio de la foto
+            return box
+    return region
+
+
+def extract_photo(image: bytes, box: list[int] | None,
+                  logo: list[int] | None = None) -> tuple[bytes | None, str]:
     from PIL import Image
 
     try:
@@ -83,7 +106,7 @@ def extract_photo(image: bytes, box: list[int] | None) -> tuple[bytes | None, st
             region = _valid(found)
     if region is None:
         return None, motivo
-    y0, x0, y1, x1 = region
+    y0, x0, y1, x1 = avoid_logo(region, logo)
     mx, my = (x1 - x0) * INSET, (y1 - y0) * INSET
     crop = img.crop((round((x0 + mx) * w / 1000), round((y0 + my) * h / 1000),
                      round((x1 - mx) * w / 1000), round((y1 - my) * h / 1000)))
