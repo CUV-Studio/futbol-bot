@@ -7,6 +7,7 @@ import re
 import unicodedata
 from typing import Any
 
+from .hooks import check_hook
 from .schemas import Pieza
 
 NUM_RE = re.compile(r"\d+")
@@ -73,6 +74,13 @@ def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict
         unknown_names = unknown_proper_nouns(visible, data, extra_allowed=cfg.get("allowed_names", []))
         if unknown_names:
             errors.append(f"nombres que no están en la fuente: {', '.join(unknown_names[:10])}")
+    # copywriting: gancho concreto, no genérico y coherente con los datos; títulos de slide distintos
+    if cfg.get("validar_ganchos", True) and piece.slides:
+        errors.extend(check_hook(piece.pilar, piece.caption, piece.slides[0].titulo, data))
+        if piece.pilar in ("NOTICIA", "HISTORIA_DATO"):
+            titles = [_fold(s.titulo).strip() for s in piece.slides[1:]]
+            if len(set(titles)) < len(titles):
+                errors.append("hay títulos de slide repetidos: cada slide necesita un título distinto")
     if errors:
         raise PiezaInvalida("; ".join(errors))
 

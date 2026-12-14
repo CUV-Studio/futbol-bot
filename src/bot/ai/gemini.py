@@ -23,6 +23,7 @@ from ..pillars.base import Candidate
 from . import usage as usage_log
 from .client import AIRefusal, CostCallback, TemplateWriter, brief_for, expected_slides
 from .heuristics import HeuristicClassifier
+from .hooks import writer_prompt
 from .quota import GeminiQuota, parse_429
 from .schemas import Clasificacion, PedidoVoz, Pieza
 from .validators import PiezaInvalida, validate_piece
@@ -92,7 +93,7 @@ class GeminiAI:
         self.cache: dict[str, Any] = cache if cache is not None else {}
         self.fallback_classifier = fallback_classifier or HeuristicClassifier()
         self.template_fallback = bool(cfg.get("plantilla_si_no_hay_cupo", True))
-        self.system_writer = (PROMPTS / "system.md").read_text(encoding="utf-8")
+        self.system_writer = writer_prompt((PROMPTS / "system.md").read_text(encoding="utf-8"))
         self.system_classifier = (PROMPTS / "classifier.md").read_text(encoding="utf-8")
 
     # ---- llamadas a la API ----------------------------------------------------------------

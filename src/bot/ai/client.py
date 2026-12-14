@@ -13,6 +13,7 @@ import anthropic
 
 from ..pillars.base import Candidate
 from . import usage as usage_log
+from .hooks import rotate, writer_prompt
 from .schemas import Clasificacion, Pieza, Slide
 from .validators import PiezaInvalida, validate_piece
 
@@ -138,7 +139,7 @@ class ClaudeAI:
         self.cfg = cfg
         self.client = client or anthropic.Anthropic(api_key=api_key, max_retries=3, timeout=60)
         self.on_usage = on_usage
-        self.system_writer = (PROMPTS / "system.md").read_text(encoding="utf-8")
+        self.system_writer = writer_prompt((PROMPTS / "system.md").read_text(encoding="utf-8"))
         self.system_classifier = (PROMPTS / "classifier.md").read_text(encoding="utf-8")
 
     # ---- utilidades -------------------------------------------------------------
@@ -279,7 +280,7 @@ def _tag(name: str) -> str:
     return "".join(c for c in t if c.isalnum() and not unicodedata.combining(c)).lower()
 
 
-def _score_hook(home: str, away: str, g: dict[str, Any]) -> str:
+def _score_hook(home: str, away: str, g: dict[str, Any], key: str = "") -> str:
     """'Goleada de Real Madrid: 5-0 a Osasuna' / 'Empate 1-1 entre A y B' (ganador primero, sin opiniones)."""
     try:
         h, a = int(g.get("home")), int(g.get("away"))  # type: ignore[arg-type]
@@ -289,6 +290,12 @@ def _score_hook(home: str, away: str, g: dict[str, Any]) -> str:
         return f"🔚 Empate {h}-{a} entre {home} y {away}"
     win, lose, w, lo = (home, away, h, a) if h > a else (away, home, a, h)
     kind = "Goleada de" if w - lo >= 3 else "Triunfo de"
+    if key:   # variantes del gancho (sin opiniones, solo datos del partido), estables por pieza
+        loc = "a" if win == home else "de visitante a"
+        variants = [f"🔚 {kind} {win}: {w}-{lo} {loc} {lose}",
+                    f"🔚 {win} le ganó {w}-{lo} a {lose}" if win == home else f"🔚 {win} ganó {w}-{lo} en la cancha de {lose}",
+                    f"🔚 {w}-{lo} para {win} frente a {lose}"]
+        return rotate(variants, key)
     return f"🔚 {kind} {win}: {w}-{lo} {'a' if win == home else 'de visitante a'} {lose}"
 
 
@@ -409,7 +416,7 @@ class TemplateWriter:
             scorers = ", ".join(f"{e['player']} {e['minute']}'" + (f" (asist. {e['assist']})" if e.get("assist") else "")
                                 for e in d.get("events", []) if e.get("type") != "red")
             pys = "".join(f"\n🇵🇾 {r['name']} ({r['team']}): {r['resumen']}" for r in d.get("paraguayos", []) or [])
-            caption = f"{_score_hook(home, away, g)}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
+            caption = f"{_score_hook(home, away, g, candidate.dedupe_key)}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
                 _table_line(d.get("standings") or [], (home, away))
         elif p == "HISTORIA_DATO" and d.get("formato") == "relato":
             slides, caption, tags = relato_template(candidate)

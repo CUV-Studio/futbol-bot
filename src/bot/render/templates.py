@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import base64
+import re
 from pathlib import Path
 from typing import Any
 
 from jinja2 import ChainableUndefined, Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
+
+from ..ai.hooks import cover_hook
 
 PILL = {
     "NOTICIA": "Último momento",
@@ -124,6 +127,7 @@ class SlideBuilder:
                 "brand": brand,
                 "pattern": theme.get("pattern", "stripes"),
                 "cta": cta if idx == total else "",
+                "hook": cover_hook(piece["slides"][0], pillar) if idx == 1 and piece.get("slides") else {},
                 "fonts": self.fonts,
                 "width": int(self.cfg.get("width", 1080)),
                 "height": int(self.cfg.get("height", 1350)),
@@ -133,10 +137,18 @@ class SlideBuilder:
         return html
 
 
+_SCORE_NW = re.compile(r"(\d{1,2}\s*[-–]\s*\d{1,2})")
+
+
+def _nowrap_scores(escaped: str) -> str:
+    """Los marcadores ('3-0') no se parten entre dos renglones del titular."""
+    return _SCORE_NW.sub(lambda m: f'<span class="nw">{m.group(1)}</span>', escaped)
+
+
 def highlight_last(text: object, words: int = 1) -> Markup:
     """Pinta en color de acento la(s) última(s) palabra(s) de un titular (estilo portada deportiva)."""
     parts = str(text or "").split()
     if len(parts) < 3:
-        return Markup(escape(" ".join(parts)))
+        return Markup(_nowrap_scores(str(escape(" ".join(parts)))))
     head, tail = parts[:-words], parts[-words:]
-    return Markup(f"{escape(' '.join(head))} <span class=\"hl\">{escape(' '.join(tail))}</span>")
+    return Markup(_nowrap_scores(f"{escape(' '.join(head))} <span class=\"hl\">{escape(' '.join(tail))}</span>"))
