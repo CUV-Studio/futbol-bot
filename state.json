@@ -81,6 +81,10 @@
    {
     "key": "POST:1643151",
     "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -5121,9 +5125,9 @@
   "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350": {
    "dedupe_key": "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-14T16:51:01Z",
-   "updated_at": "2026-12-14T16:51:03Z",
+   "updated_at": "2026-12-14T17:09:17Z",
    "title": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom",
    "priority_score": 95,
    "high": false,
@@ -5200,17 +5204,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "4efd67a618b2",
    "approval_msg_id": 631,
    "approval_sent_at": "2026-12-14T16:51:10Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-14T17:09:17Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -9518,7 +9522,7 @@
  "fotos_pendientes": {},
  "fotos_pedidas": {},
  "fotos_faltantes": {},
- "tg_update_offset": 960378496,
+ "tg_update_offset": 960378497,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9583,7 +9587,7 @@
   "bosquejo": {
    "ok": 2,
    "foto": 1,
-   "otro": 2
+   "otro": 3
   }
  },
  "first_live_date_py": "2026-12-13",
