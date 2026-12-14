@@ -115,12 +115,15 @@ class InstagramPublisher:
         total = int((first.get("config") or {}).get("quota_total", 50))
         return usage, total
 
-    def find_recent_by_ref(self, ref: str, limit: int = 10) -> str | None:
+    def find_recent_by_ref(self, ref: str, caption: str = "", limit: int = 10) -> str | None:
+        """Post ya publicado de esta pieza: por su caption (los nuevos) o por 'ref XXXX' (los viejos)."""
         data = self.g.get(
             f"{self.uid}/media", {"fields": "id,caption,timestamp", "limit": str(limit)}, context="ig.recent"
         )
+        head = " ".join(caption.split())[:300]
         for item in data.get("data", []):
-            if ref and ref in (item.get("caption") or ""):
+            text = item.get("caption") or ""
+            if ref and f"ref {ref}" in text or len(head) >= 40 and " ".join(text.split())[:300] == head:
                 return str(item["id"])
         return None
 

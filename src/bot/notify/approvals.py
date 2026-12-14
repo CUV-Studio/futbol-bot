@@ -72,7 +72,9 @@ def keyboard(jobs: list[Job], pedidos: list[str] | None = None,
     rows = [[{"text": f"✅ #{code(j)} {j.title[:24]}"}, {"text": f"❌ #{code(j)}"}] for j in jobs[-4:]]
     rows += [[{"text": f"✅ pedido #{c}"}, {"text": f"❌ pedido #{c}"}] for c in (pedidos or [])[-2:]]
     rows += [[{"text": f"✅ investigar #{c}"}, {"text": f"❌ investigar #{c}"}] for c in (investigar or [])[-2:]]
-    return {"keyboard": rows, "resize_keyboard": True, "is_persistent": True,
+    # one_time_keyboard: el teclado se esconde apenas tocás una opción (en el celular, al instante). Si quedan otras
+    # piezas pendientes, el bot lo vuelve a mostrar solo con esas cuando registra tu respuesta.
+    return {"keyboard": rows, "resize_keyboard": True, "one_time_keyboard": True,
             "input_field_placeholder": "Tocá ✅ o ❌, o respondé sí / no a la pieza"}
 
 

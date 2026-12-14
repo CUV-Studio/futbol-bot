@@ -184,6 +184,11 @@ render:
     - {slide: "Mandáselo a ese amigo hincha 📲", caption: "📲 Mandáselo a quien tiene que verlo."}
     - {slide: "Guardalo para tenerlo a mano 🔖", caption: "🔖 Guardalo para después."}
     - {slide: "Dejanos tu opinión en comentarios 💬", caption: "💬 ¿Vos qué decís? Te leemos."}
+  # Resultados: un solo CTA, pensado para el partido (comentar), en vez del genérico de envío
+  ctas_post_partido:
+    - {slide: "¿Quién fue la figura? 💬", caption: "💬 ¿Quién fue la figura del partido? Te leemos."}
+    - {slide: "¿Lo viste? Contanos 💬", caption: "💬 ¿Lo viste? Contanos qué te pareció."}
+    - {slide: "Guardalo para la charla 🔖", caption: "🔖 Guardalo para la charla de la semana."}
 
 # Historias verticales de Instagram (APAGADAS por defecto; variable HISTORIAS_IG=true o activa: true).
 # Después de cada post publicado sale una historia 1080x1920 con su portada y la invitación a verlo en el perfil.

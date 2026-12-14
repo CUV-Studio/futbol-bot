@@ -49,8 +49,8 @@ class SlideBuilder:
         import hashlib
         return dict(themes[int(hashlib.sha1(key.encode()).hexdigest(), 16) % len(themes)])
 
-    def _cta(self, key: str) -> str:
-        ctas = self.cfg.get("ctas") or []
+    def _cta(self, key: str, pillar: str = "") -> str:
+        ctas = self.cfg.get(f"ctas_{pillar.lower()}") or self.cfg.get("ctas") or []
         if not ctas:
             return ""
         import hashlib
@@ -102,7 +102,7 @@ class SlideBuilder:
         brand = self._brand()
         theme = self._theme(key)
         brand["colors"] = {k: theme.get(k, v) for k, v in brand["colors"].items()} if brand["colors"] else theme
-        cta = self._cta(key)
+        cta = self._cta(key, pillar)
         html = []
         # una foto distinta por slide: la principal (persona o club) en la portada y los fondos en el resto.
         # Sin repetir: los slides que se quedan sin foto llevan la ilustración propia del tema (arte.html).
