@@ -30,7 +30,7 @@ if TYPE_CHECKING:
 
 log = logging.getLogger(__name__)
 
-NUNCA_AUTO = {"noticia", "resultado", "jornada", "pedido"}
+NUNCA_AUTO = {"noticia", "resultado", "jornada", "pedido", "relato"}
 PAUSA_RE = re.compile(r"^\s*(pausa|pausar|frenar|parar)\s+(el\s+)?auto(m[aá]tico)?\s*[.!]*$", re.I)
 REANUDAR_RE = re.compile(r"^\s*(reanudar|activar|seguir)\s+(el\s+)?auto(m[aá]tico)?\s*[.!]*$", re.I)
 ESTADO_RE = re.compile(r"^\s*estado\s+(del\s+)?auto(m[aá]tico)?\s*[?.!]*$", re.I)
@@ -44,7 +44,7 @@ def tipo(pillar: str, data: dict[str, Any] | None) -> str:
     if d.get("pedido"):
         return "pedido"
     if pillar == "HISTORIA_DATO":
-        return "dato_curioso" if d.get("formato") == "dato" else "historia"
+        return {"dato": "dato_curioso", "relato": "relato"}.get(str(d.get("formato")), "historia")
     return {"NOTICIA": "noticia", "POST_PARTIDO": "resultado", "PREVIA": "previa", "AGENDA": "agenda",
             "JORNADA": "jornada", "LEGIONARIOS": "legionarios"}.get(pillar, pillar.lower())
 

@@ -56,6 +56,7 @@ class Settings:
     high_priority_teams: list[str]
     feeds: list[dict[str, Any]]
     historias: list[dict[str, Any]]
+    relatos: list[dict[str, Any]] = field(default_factory=list)   # config/relatos.yaml
     dry_run: bool = True
     paused: bool = False
     publish_targets: set[str] = field(default_factory=lambda: {"ig", "fb"})
@@ -135,6 +136,10 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         cur_doc = load_yaml("curiosidades.yaml")
     except FileNotFoundError:
         cur_doc = {}
+    try:
+        rel_doc = load_yaml("relatos.yaml")
+    except FileNotFoundError:
+        rel_doc = {}
 
     # Overrides por entorno (variables del repo) ------------------------------------
     ai = raw.setdefault("ai", {})
@@ -180,6 +185,7 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         feeds=[f for f in feeds_doc.get("feeds", []) if f.get("enabled", True)],
         historias=list(hist_doc.get("historias", []))
         + [{**c, "formato": "dato"} for c in (cur_doc or {}).get("curiosidades", [])],
+        relatos=list((rel_doc or {}).get("relatos", []) or []),
         dry_run=_bool(env.get("DRY_RUN"), True),
         paused=_bool(env.get("PAUSED"), False),
         publish_targets=targets,
