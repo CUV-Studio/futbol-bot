@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T15:40:33Z",
+ "updated_at": "2026-12-14T15:55:34Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.095104,
+  "ia_costo_lista_usd": 0.097343,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -77,6 +77,10 @@
    {
     "key": "NEWS:5ff67a20e74b27bd9795ff8d984228a6a8383cb0",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "POST:1643151",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
   "breaker_opens": 0,
@@ -771,7 +775,7 @@
    "away": "Ittihad Kalba U23",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1643151,
@@ -1306,6 +1310,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "HIST:maracanazo-1950:2026-12-13": {
@@ -1419,6 +1425,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "HIST:olimpia-libertadores-1979:2026-12-13": {
@@ -1532,6 +1540,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "HIST:paraguay-sudamericano-1953:2026-12-13": {
@@ -1637,6 +1647,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "HIST:olimpia-tres-libertadores:2026-12-13": {
@@ -1743,6 +1755,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "HIST:paraguay-mundial-2010:2026-12-13": {
@@ -1870,6 +1884,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "HIST:paraguay-copa-america-1979:2026-12-13": {
@@ -1989,6 +2005,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2506319": {
@@ -2194,6 +2212,8 @@
    "visual_source": "",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2494142": {
@@ -2385,6 +2405,8 @@
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2494144": {
@@ -2565,6 +2587,8 @@
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410": {
@@ -2656,6 +2680,8 @@
    "visual_source": "club",
    "reject_reason": "texto",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131422": {
@@ -2770,6 +2796,8 @@
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2506326": {
@@ -2964,6 +2992,8 @@
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736": {
@@ -3083,6 +3113,8 @@
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2494145": {
@@ -3276,6 +3308,8 @@
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2514054": {
@@ -3480,6 +3514,8 @@
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:real-madrid-gano-5-a-0:202612132040": {
@@ -3571,6 +3607,8 @@
    "visual_source": "bosquejo",
    "reject_reason": "texto",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:POST:2506324": {
@@ -3776,6 +3814,8 @@
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd": {
@@ -3886,6 +3926,8 @@
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2489587": {
@@ -4094,6 +4136,8 @@
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "POST:2514052": {
@@ -4305,6 +4349,8 @@
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "AGENDA:2026-12-14": {
@@ -4721,6 +4767,8 @@
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "NEWS:3c23325d77c72243188ccd6bf686a658a6c68279": {
@@ -4811,6 +4859,8 @@
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:jugadores-de-cerro-que-no-funcionaron:202612140911": {
@@ -4920,6 +4970,8 @@
    "visual_source": "bosquejo",
    "reject_reason": "foto",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612140926": {
@@ -5057,6 +5109,8 @@
    "visual_source": "club",
    "reject_reason": "diseno",
    "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
    "errors": 0
   }
  },
@@ -5500,19 +5554,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"417bc-Ye1pzMfCTCYflNLOK49O1P4i2Kg\"",
-   "modified": "Mon, 14 Dec 2026 15:38:33 GMT",
+   "etag": "W/\"42268-4hOp1Tk5OkaJ5cMMQ4bzvu6If20\"",
+   "modified": "Mon, 14 Dec 2026 15:51:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b9-mVVGGeVxQSgbQ7JyB1sjotOutuk\"",
+   "etag": "W/\"23b5-XmT+6lMlEF0Z0iQMGMT5YvKSJDI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "marca": {
@@ -5520,15 +5574,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c872-U1lug2vuToypmLhkVrvfkxdw8hM\"",
+   "etag": "W/\"bf6b-/zx3Sa0xeisdLBh9FxUuplsEJvI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "espn": {
@@ -5544,15 +5598,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40ae-DHP+69qgl4gbZAQZESEuD3Z56Xc\"",
+   "etag": "W/\"40ad-P15olvwOGA0pvWPkRuSkpNDlPnE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5560,7 +5614,7 @@
    "modified": "Mon, 14 Dec 2026 15:30:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "bbc": {
@@ -5568,23 +5622,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"13416-HrdzZ/xx6vL4dWiv/IX3Flphey0\"",
-   "modified": "Mon, 14 Dec 2026 15:40:00 GMT",
+   "etag": "W/\"13ec2-31AekUjMfIlvkJP8QUsxYMwa3xE\"",
+   "modified": "Mon, 14 Dec 2026 15:52:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c3da-K/B3uSwm+/pPxuuAKYdzV6Z7xXQ\"",
-   "modified": "Mon, 14 Dec 2026 15:38:27 GMT",
+   "etag": "W/\"7cdeb-sY0seb3j8Ti32X4Td7QTJDDuLqY\"",
+   "modified": "Mon, 14 Dec 2026 15:50:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -5592,7 +5646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:40:29Z",
+   "last_try_at": "2026-12-14T15:55:28Z",
    "alerted": false
   }
  },
@@ -5923,8 +5977,9 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
-    "redaccion": 5
+    "clasificacion": 51,
+    "redaccion": 5,
+    "audio": 1
    },
    "gemini-3.8-flash": {
     "redaccion": 9
@@ -8896,6 +8951,21 @@
    "title": "Baggio habló sobre su relación con Messi: la cábala que tuvieron en el Mundial y \"me sorprendió su humildad\"",
    "at": "2026-12-14T15:40:29Z",
    "status": "descartada"
+  },
+  {
+   "title": "Olimpia: detalles de la transferencia de Mateo Gamarra",
+   "at": "2026-12-14T15:55:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El elegante gesto de Courtois con un joven madridista: lo que hace habla muy bien de él",
+   "at": "2026-12-14T15:55:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El clásico de Roma, bajo la sombra del fascismo: gritos por Mussolini y ataques antisemitas",
+   "at": "2026-12-14T15:55:28Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9089,10 +9159,25 @@
  ],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {},
+ "pedidos_voz": {
+  "fcbd": {
+   "req": {
+    "tema": "Acuerdo cerrado entre Cerro Porteño y los hermanos Romero y Alan Benítez",
+    "texto": "Cerro Porteño llegó a un acuerdo con Óscar Romero | El club también acordó la incorporación de Ángel Romero | Alan Benítez acordó su llegada a la institución",
+    "formato": "carrusel",
+    "equipo": "Cerro Porteño",
+    "fuente": "abcdeportespy"
+   },
+   "at": "2026-12-14T15:55:27Z",
+   "origen": "captura",
+   "msg_id": 624
+  }
+ },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "tg_update_offset": 960378493,
+ "fotos_pedidas": {},
+ "fotos_faltantes": {},
+ "tg_update_offset": 960378494,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
