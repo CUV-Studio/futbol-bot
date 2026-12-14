@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T18:20:54Z",
+ "updated_at": "2026-12-14T18:31:12Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.123586,
+  "ia_costo_lista_usd": 0.125322,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -85,6 +85,10 @@
    {
     "key": "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:fecha-2026-12-12-2026-12-13:2026-12-14",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -5484,46 +5488,6 @@
     "n_slides": 3,
     "meta": {}
    }
-  },
-  {
-   "dedupe_key": "HIST:fecha-2026-12-12-2026-12-13:2026-12-14",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-14T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:fecha-2026-12-12-2026-12-13:2026-12-14",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-14T18:30:00Z",
-    "title": "Los números de la fecha",
-    "high": false,
-    "topic_key": "fecha-2026-12-12-2026-12-13",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "tema": "Los números de la fecha",
-     "facts": [
-      "El fin de semana se jugaron 9 partidos en las ligas que seguimos y hubo 28 goles.",
-      "El partido con más goles fue Rennes 4-2 Monaco (French Ligue 1).",
-      "La victoria más amplia fue Arsenal 4-1 Bournemouth (English Premier League).",
-      "Hubo 4 empates."
-     ],
-     "fuente": "resultados oficiales cargados por el bot",
-     "foto": null,
-     "equipo": "Rennes",
-     "entity": null,
-     "formato": "dato",
-     "fondos": [],
-     "topic_key": "fecha-2026-12-12-2026-12-13",
-     "serie": "numeros_de_la_fecha",
-     "etiqueta": "Números de la fecha",
-     "desde": "2026-12-12",
-     "hasta": "2026-12-13"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -5861,19 +5825,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4319a-gHbVogMUzKdKz1F9pPuLJ5h0TEc\"",
-   "modified": "Mon, 14 Dec 2026 18:17:20 GMT",
+   "etag": "W/\"4319a-vzLFVc+jWg+eIrvW67XsBbWOooQ\"",
+   "modified": "Mon, 14 Dec 2026 18:27:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2275-M9pbaj0yX5kXzLnQNVQTeApkgBo\"",
+   "etag": "W/\"2252-JHCB2ph5SzelzHY93tfbiUScLlA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "marca": {
@@ -5881,7 +5845,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "as": {
@@ -5889,7 +5853,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "espn": {
@@ -5905,7 +5869,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "as_int": {
@@ -5913,15 +5877,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"794797950dff5274089749abb3c87016\"",
-   "modified": "Mon, 14 Dec 2026 18:00:14 GMT",
+   "etag": "W/\"7280a725be1971cc884d5cf1e90ffeb8\"",
+   "modified": "Mon, 14 Dec 2026 18:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5929,31 +5893,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"140f5-8ww7d+i9SxvDBCG5sBqRxDx9NHQ\"",
-   "modified": "Mon, 14 Dec 2026 18:17:34 GMT",
+   "etag": "W/\"140f5-VXdJzDXHppoLVlQaYT8gO6EiHG8\"",
+   "modified": "Mon, 14 Dec 2026 18:26:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7bb8d-WQH7GKPprLf/3mWGyGdg+AlR9v0\"",
-   "modified": "Mon, 14 Dec 2026 18:19:27 GMT",
+   "etag": "W/\"7bb8d-NvTg6dNtglD8EKTl4aTnVmGJyY0\"",
+   "modified": "Mon, 14 Dec 2026 18:25:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d252-WSrxDshhUzIXdpkd6ndQ9W0rzpc\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T18:20:48Z",
+   "last_try_at": "2026-12-14T18:30:33Z",
    "alerted": false
   }
  },
@@ -6284,7 +6248,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 71,
+    "clasificacion": 74,
     "redaccion": 7,
     "audio": 3
    },
@@ -9557,6 +9521,26 @@
    "title": "Santos aseguró a Cuca para la Libertadores y apunta a renovar a Neymar",
    "at": "2026-12-14T18:20:48Z",
    "status": "pendiente"
+  },
+  {
+   "title": "De Presiniño a Chilindrina: la respuesta de Di Carlo a sus apodos virales",
+   "at": "2026-12-14T18:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Arosa se mete en problemas justo antes de su gran noche ante el Atlético",
+   "at": "2026-12-14T18:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Laporta presume de La Masia y sus Golden Boys en Turín: \"Somos un club que cuida a los jóvenes talentos\"",
+   "at": "2026-12-14T18:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Valencia de Aguirre vuelve a creer en sí mismo",
+   "at": "2026-12-14T18:30:33Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
