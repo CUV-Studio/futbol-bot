@@ -57,6 +57,7 @@ class Settings:
     feeds: list[dict[str, Any]]
     historias: list[dict[str, Any]]
     relatos: list[dict[str, Any]] = field(default_factory=list)   # config/relatos.yaml
+    paraguay: dict[str, Any] = field(default_factory=dict)   # config/paraguay.yaml (monitoreo del fútbol paraguayo)
     dry_run: bool = True
     paused: bool = False
     publish_targets: set[str] = field(default_factory=lambda: {"ig", "fb"})
@@ -140,6 +141,10 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         rel_doc = load_yaml("relatos.yaml")
     except FileNotFoundError:
         rel_doc = {}
+    try:
+        py_doc = load_yaml("paraguay.yaml")
+    except FileNotFoundError:
+        py_doc = {}
 
     # Overrides por entorno (variables del repo) ------------------------------------
     ai = raw.setdefault("ai", {})
@@ -186,6 +191,7 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         historias=list(hist_doc.get("historias", []))
         + [{**c, "formato": "dato"} for c in (cur_doc or {}).get("curiosidades", [])],
         relatos=list((rel_doc or {}).get("relatos", []) or []),
+        paraguay=dict(py_doc or {}),
         dry_run=_bool(env.get("DRY_RUN"), True),
         paused=_bool(env.get("PAUSED"), False),
         publish_targets=targets,

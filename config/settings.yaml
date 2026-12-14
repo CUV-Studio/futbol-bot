@@ -42,6 +42,9 @@ schedule:
     - {dia: 3, hora: "20:00"}     # jueves
     - {dia: 5, hora: "16:00"}     # sábado
   relato_window_minutes: 180      # si el tope o el cooldown lo frenan, tiene 3 h para salir
+  # Monitoreo del fútbol paraguayo (config/paraguay.yaml): 3 pasadas por día, propone hasta 2 piezas con ✅/❌
+  monitor_slots: ["08:00", "13:00", "19:00"]
+  monitor_window_minutes: 120
   legionarios_weekday: 0          # 0 = lunes
   legionarios_at: "09:00"
   legionarios_until: "13:00"

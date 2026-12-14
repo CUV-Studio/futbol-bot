@@ -46,6 +46,11 @@ def due_tasks(state: State, clock: Clock, now: datetime, cfg: dict[str, Any]) ->
         name = f"dato_{slot.split(':')[0]}"
         if not_done(name) and _window(clock, now, slot, minutes=win):
             due.append(name)
+    mwin = int(cfg.get("monitor_window_minutes", 120))
+    for slot in cfg.get("monitor_slots", []) or []:   # monitoreo del fútbol paraguayo (config/paraguay.yaml)
+        name = f"monitor_{slot.split(':')[0]}"
+        if not_done(name) and _window(clock, now, slot, minutes=mwin):
+            due.append(name)
     local = clock.to_local(now)
     rwin = int(cfg.get("relato_window_minutes", 180))
     for slot in cfg.get("relato_slots", []) or []:   # relatos: día de la semana + hora (ver config/relatos.yaml)
