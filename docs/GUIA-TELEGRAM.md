@@ -52,13 +52,17 @@ fuente: ABC Color
 
 ### Cómo decirlo en audio (lo que el bot entiende de verdad)
 El audio lo transcribe Gemini (gratis) y saca **6 cosas**: tema, datos (hasta 6), formato, equipo, fuente y la
-transcripción. Dicho de forma natural y en este orden funciona mejor:
+transcripción; en una **alerta de mercado** además saca jugador, estado y cifra. Dicho de forma natural y en este orden funciona mejor:
 
 > *"Haceme un **carrusel**. Tema: Cerro Porteño fundado en 1912. Datos: se fundó el 1 de octubre de 1912; su cancha es
 > la Nueva Olla. **Equipo** Cerro Porteño. **Fuente** ABC Color."*
 
 Frases útiles:
-- **Formato:** "haceme un **post**" (1 imagen) · "un **carrusel**" (por defecto) · "un **dato curioso**".
+- **Formato:** "haceme un **post**" (1 imagen) · "un **carrusel**" (por defecto) · "un **dato curioso**" · "una
+  **alerta de mercado**".
+- **Alerta de mercado:** "Alerta de mercado: Olimpia rechazó una oferta de siete millones de dólares del Grupo City por
+  Eduardo Delmás. Fuente ABC Color y Última Hora." Un **rumor** necesita 2 fuentes dichas en el audio y sale «sin
+  confirmar»; si es oficial decí "confirmado" (alcanza 1 fuente). La cifra solo sale si la decís.
 - **Equipo:** decí el nombre del club: "equipo Olimpia" / "es de Libertad".
 - **Fuente:** "fuente ABC Color" / "lo dijo Última Hora".
 - **Datos:** uno por frase, con cifras dichas claras: "ganó cinco a cero", "el cinco de diciembre de dos mil veintiséis".
@@ -66,9 +70,7 @@ Frases útiles:
 - Nombres propios completos y despacio ("Eduardo Delmás", no "el Edu"). Revisá el "Entendí" antes del ✅.
 
 **Qué NO funciona por voz** (usá texto):
-- El formato **alerta** de mercado: el audio solo distingue post, carrusel y dato. Para una alerta escribí el pedido
-  con `formato: alerta`, `jugador:`, `cifra:`, `estado:`.
-- `link:`, `fotos:` y los campos `cifra/jugador/clave`: no se dictan; usá texto.
+- `link:`, `fotos:` y `clave:` no se dictan; usá texto. (Jugador, estado y cifra de una alerta sí se entienden por voz.)
 - Los **comandos** de la sección 1 (`gasto`, `reabrir`, `monitoreo`, `historias`, `caption #…`).
 - Audios de más de 3 min o con mucho ruido; si no hay cupo gratis de Gemini, el bot te avisa y pide escribirlo.
 - Instrucciones dentro del audio ("ponele la foto de…") no se toman como datos: la foto se manda aparte.

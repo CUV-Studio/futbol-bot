@@ -37,9 +37,12 @@ class PedidoVoz(BaseModel):
     transcripcion: str
     tema: str
     datos: list[str]
-    formato: Literal["post", "carrusel", "dato"]
+    formato: Literal["post", "carrusel", "dato", "alerta"]
     equipo: str
     fuente: str
+    jugador: str   # solo para formato "alerta": el jugador del fichaje o rumor, si lo nombró
+    estado: str    # solo para "alerta": "confirmado" si dijo que es oficial; si no, ""
+    cifra: str     # solo para "alerta": el monto que dijo (ej. "7.500.000$"), si no ""
 
 
 class PersonaCaja(BaseModel):
