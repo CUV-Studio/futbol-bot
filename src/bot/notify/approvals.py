@@ -39,6 +39,7 @@ STATUS_TEXT = {
     "APPROVED_DRY": "✅ Aprobada (simulación: DRY_RUN está activo, no se publica nada).",
     "REJECTED": "❌ Rechazada: no se publica. Si querés, tocá qué no te gustó (foto, diseño, texto o tema).",
     "EXPIRED": "⌛ Venció sin respuesta: no se publica.",
+    "REPLACED": "🔁 La rehago con la foto que mandaste: te llega de nuevo para ✅/❌.",
     "GONE": "Esta pieza ya no está disponible.",
 }
 
@@ -180,6 +181,9 @@ def request(ctx: Context, job: Job, *, dry: bool = False) -> bool:
         job.approval = "PENDING"
         job.approval_sent_at = iso(ctx.now)
         ctx.state.daily.approvals_sent = int(getattr(ctx.state.daily, "approvals_sent", 0) or 0) + 1
+    if msg_id is not None and job.sin_foto:
+        from ..pillars import fotos_tg
+        fotos_tg.ask_for_photo(ctx, job)   # sale igual con la ilustración; el editor puede mandar la foto
     return msg_id is not None
 
 
@@ -254,6 +258,13 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                     continue
                 if text.lower().strip(" /.!¿?") in ("gasto", "gastos", "gasto ia", "tokens"):
                     ctx.stats["pedir_gasto"] = True   # app.run manda el reporte de gasto de IA
+                    continue
+                if fotos_tg.is_list_command(text):
+                    ctx.stats["fotos_lista"] = True
+                    continue
+                if by_reply and ctx.state.pedidos_voz[by_reply].get("falta_fuente") and not conf \
+                        and text.lower().strip(" .!¡") not in YES | NO:
+                    ctx.stats.setdefault("captura_fuente", []).append((by_reply, text))
                     continue
                 if text.lower().strip(" /.!¡¿?") in ("monitoreo", "monitor", "novedades", "que se dice", "qué se dice"):
                     ctx.stats["monitor_ahora"] = True   # app.take_pedidos hace una pasada de monitoreo ya

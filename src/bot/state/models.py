@@ -114,6 +114,8 @@ class Job(_M):
     visual_source: str = ""       # de dónde salió la imagen de portada: propia | partido | persona | club | bosquejo
     reject_reason: str = ""       # motivo al rechazar en Telegram: foto | diseno | texto | tema
     reject_note: str = ""         # lo que escribiste al rechazar ("muy largo", "no me interesa"): lo aprende el bot
+    sin_foto: list[str] = Field(default_factory=list)          # protagonistas sin foto libre ni guardada
+    fotos_preguntadas: list[str] = Field(default_factory=list)  # a quién ya se le pidió la foto al editor
     errors: int = 0
 
 
@@ -170,6 +172,8 @@ class State(_M):
     pedidos_voz: dict[str, dict[str, Any]] = Field(default_factory=dict)  # código -> pedido por audio sin confirmar
     pedidos_investigar: dict[str, dict[str, Any]] = Field(default_factory=dict)  # lista sin datos -> ¿investigar?
     fotos_pendientes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # foto sin pie -> esperando carpeta
+    fotos_pedidas: dict[str, dict[str, Any]] = Field(default_factory=dict)   # msg de «¿tenés foto de X?» -> pieza
+    fotos_faltantes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # slug -> {name, count, last}
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)
     media_used: dict[str, str] = Field(default_factory=dict)   # archivo de Commons -> fecha PY (rotación de fondos)
     # Aprendizaje de imágenes: por fuente de portada, cuántas se aprobaron y cuántas se rechazaron por la foto

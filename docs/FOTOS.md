@@ -1,0 +1,33 @@
+# Fotos por Telegram: cómo las elige el bot
+
+**El bot nunca baja fotos ajenas por su cuenta.** Solo usa fotos libres (Wikimedia/Openverse, con crédito) y las que
+manda el editor. Las fotos del editor y de las capturas son **decisión del editor, caso por caso**: él las elige y
+las manda; el bot no las busca.
+
+## Carpetas
+`fotos/<nombre>/` en la rama `bot-state` (o `assets/fotos/<nombre>/` en el repo), con un `.txt` de crédito por foto.
+La carpeta es un **equipo** (`olimpia`) o una **persona** (`gustavo-gomez`, nombre exacto: sin acentos ni mayúsculas).
+Se carga mandando la foto por Telegram con el pie `foto: Gustavo Gómez | crédito: ABC Color`. Sin crédito sale como
+«Cancha Sur (archivo propio)». El crédito sale siempre visible en la pieza y en el pie (`📷 Foto (editada): …`).
+
+## Cuál usa (media/own_photos.py)
+1. Por pertinencia: carpeta del pedido/tema → carpeta de cada protagonista (nombre exacto) → carpeta del equipo.
+2. Por rotación: dentro de cada nivel, primero la foto que hace más que no se usa (las nunca usadas, la más nueva
+   primero). Con 5 fotos de un club no se repiten las mismas hasta pasar por las 5.
+3. Portada: foto propia del protagonista > foto libre de la persona > foto propia del club > foto libre del club.
+
+## «¿Tenés foto de X?»
+Si la pieza nombra a una persona sin foto libre ni guardada, sale igual con la ilustración a ✅/❌ y llega un mensaje:
+«¿Tenés foto de X?». Respondé a ese mensaje (o a la vista previa) con la foto y `crédito: Y`: se guarda en
+`fotos/x/` y la pieza se rehace y vuelve a aprobación. Se pregunta una vez por persona y pieza; vence a las 48 h.
+
+## Comando `fotos`
+Lista qué personas y clubes tienen fotos y a quiénes les faltan (los más repetidos primero, últimos 30 días).
+
+## Capturas de noticias
+Una imagen sin pie (o con pie `captura`) se toma como captura de una noticia que ya viste. Gemini visión (gratis, mismo
+cupo que los audios) lee medio, fecha y datos, los **reescribe** (no copia la redacción) y responde «Entendí…» pidiendo
+✅ como un audio; si no se ve el medio, lo pide. Además detecta la foto principal, la recorta (sin menú, logo ni
+epígrafe) y la usa en la pieza con crédito visible «Foto: <medio>». Si no hay foto clara o el recorte queda de baja
+resolución (menos de 600×340 px), la pieza sale con la ilustración y se avisa. Si la captura es ilegible, se pide otra.
+Con ❌ se borra el recorte.
