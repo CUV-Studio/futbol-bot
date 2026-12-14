@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T09:50:36Z",
+ "updated_at": "2026-12-14T10:00:38Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
@@ -36,6 +36,10 @@
    },
    {
     "key": "NEWS:7a0f83bff6415223bc0c9e9cdc37b95b2f84698a",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:4ce4aeb53c19ef554a33fea4ba74efbc8dd92704",
     "reason": "caducado en cola"
    }
   ],
@@ -3782,47 +3786,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:4ce4aeb53c19ef554a33fea4ba74efbc8dd92704",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-14T09:56:07Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:4ce4aeb53c19ef554a33fea4ba74efbc8dd92704",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-14T09:56:07Z",
-    "title": "Cruz Azul gana su undécimo título de liga al vencer a Guadalajara en la tanda de penaltis",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Cruz Azul gana su undécimo título de liga al vencer a Guadalajara en la tanda de penaltis",
-     "summary": "Cruz Azul derrotó este domingo 4-5 en la tanda de penaltis a las Chivas de Guadalajara, tras un empate 3-3 en el marcador global de la final, para ganar el título del Apertura del fútbol mexicano y sumar su undécimo cetro de liga.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Cruz Azul",
-      "Guadalajara"
-     ],
-     "published": "2026-12-14T06:56:07Z",
-     "texto_fuente": "Cruz Azul derrotó este domingo 4-5 en la tanda de penaltis a las Chivas de Guadalajara, tras un empate 3-3 en el marcador global de la final, para ganar el título del\nCruz Azul derrotó este domingo 4-5 en la tanda de penaltis a las Chivas de Guadalajara, tras un empate 3-3 en el marcador global de la final, para ganar el título del Apertura del fútbol mexicano y sumar su undécimo cetro de liga.\nCon goles de José Castillo y Roberto Alvarado, Guadalajara ganó por 2-1 el partido de vuelta, en el que los Azules, descontaron con una diana del argentino José Paradela, lo cual dejó la final empatada 3-3.\nEn los penaltis, Alvarado falló su disparo y pasó de héroe a malvado, al propiciar la victoria de los Azules, que convirtieron sus cinco disparos desde los 11 metros.\nObligadas a ganar, después de caer por 1-2 el pasado jueves en el partido de ida de la serie, las Chivas comenzaron en busca de la portería defendida por Andrés Gudiño y en el minuto dos estuvieron cerca de tomar ventaja con un remate de Efraín Álvarez.\nEn el 15, el mundialista Luis Romo salió lesionado del partido; dos minutos más tarde, su sustituto, Brian Gutiérrez disparó a puerta y fue detenido por Gudiño.\nLos Azules presionaron por las bandas; el argentino Nicolás Ibáñez creó peligro dos veces en el área de las Chivas que cerraron mejor y, si no se fueron delante fue por dos atajadas de Gudiño, quien salvó a los Azules, al quedarse con remates de cabeza de Ricardo Marín y Luis Gabriel Rey.\nEl Guadalajara salió a la segunda mitad a matar o morir; se volcó al ataque en busca del gol necesario para seguir vivo y en el 50 tomó ventaja con un gol de derecha, cruzado de Castillo, a pase de Brian González.\nApoyadas por los hinchas, que repitieron el grito homofóbico que se repite con frecuencia en los estadio mexicanos, las Chivas fueron mejores en el resto de la segunda mitad, mas no pudieron lastimar al rival.\nCon la serie 2-2, el tiempo extra comenzó con dominio de los Azules, que en el 90+2 tomaron ventaja con un gol de derecha a pase del 'Toro' Fernández, quien apareció por la banda derecha y puso la asistencia.\nEn el segundo segmento de la prórroga, Guadalajara salió a proponer y en el 107 retomó la ventaja en el partido y empató la serie de nueva cuenta. Alvarado convirtió de zurda a pase de Kevin Castañeda.\nDesde los 11 metros, Cruz Azul fue perfecto con anotaciones de Carlos Rodríguez, el argentino Gonzalo Piovi, el colombiano Willer Ditta, el uruguayo Gabriel Fernández y el nigeriano Christ",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261214/1004262761/cruz-azul-gana-undecimo-titulo-liga-vencer-guadalajara-tanda-penaltis.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261214/1004262761/cruz-azul-gana-undecimo-titulo-liga-vencer-guadalajara-tanda-penaltis.html"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4039,19 +4003,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-KzUt1wSrXvDOXuRLK9cEKY2Vb5g\"",
-   "modified": "Mon, 14 Dec 2026 09:48:25 GMT",
+   "etag": "W/\"34129-5B3lxD+H+0vmg7boKff4iY8/uHw\"",
+   "modified": "Mon, 14 Dec 2026 09:59:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a9-uvEJlARWkpjayZU3OnCcpdEEGeo\"",
+   "etag": "W/\"20a9-x+MRimMjB1Ei1fYK4ubdv9AvKUY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -4059,7 +4023,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "as": {
@@ -4067,7 +4031,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -4083,15 +4047,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4247-2pA3D2bTwFw51mI/+LLCBCznugA\"",
+   "etag": "W/\"424e-LRtsdszVzRpKMHnRdwtObqThEJ8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4099,7 +4063,7 @@
    "modified": "Mon, 14 Dec 2026 09:30:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4107,23 +4071,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-gZf5zKSEta6bd+YgQma/2hAF090\"",
-   "modified": "Mon, 14 Dec 2026 09:47:02 GMT",
+   "etag": "W/\"ab95-40Oqpwodjtr3EjRj69mkx02bAJI\"",
+   "modified": "Mon, 14 Dec 2026 09:57:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"829dc-8/TNqInZ6QXzhrZkA/PlkdJW72A\"",
-   "modified": "Mon, 14 Dec 2026 09:48:21 GMT",
+   "etag": "W/\"82f97-PjfsoPmmeWrROGQn9xkC6uXJjtY\"",
+   "modified": "Mon, 14 Dec 2026 09:57:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4131,7 +4095,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T09:50:32Z",
+   "last_try_at": "2026-12-14T10:00:35Z",
    "alerted": false
   }
  },
