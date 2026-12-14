@@ -86,7 +86,7 @@ def test_efemeride_no_se_gasta_otro_dia(settings: Settings, tmp_path: Path) -> N
 
 
 def test_tal_dia_sin_efemeride_sale_la_historia_de_siempre(settings: Settings, tmp_path: Path) -> None:
-    ctx = _ctx(settings, tmp_path, 2027, 1, 7, 11)   # jueves sin efeméride cargada
+    ctx = _ctx(settings, tmp_path, 2027, 1, 21, 11)   # jueves sin efeméride cargada
     assert historia.historia_candidate(ctx, "historia_11", "11:00") == 1
     assert "serie" not in _cand(ctx).data
 
