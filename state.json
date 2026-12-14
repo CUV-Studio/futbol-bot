@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T00:40:32Z",
+ "updated_at": "2026-12-14T00:50:36Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 8,
@@ -73,6 +73,10 @@
    {
     "key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "POST:2489582",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -411,7 +415,7 @@
    "away": "Monaco",
    "finished_seen_at": "2026-12-13T18:40:41Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2489582,
@@ -3133,127 +3137,6 @@
    }
   },
   {
-   "dedupe_key": "POST:2489582",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-14T00:40:41Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:2489582",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-14T00:40:41Z",
-    "title": "Rennes 4-2 Monaco",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 2489582,
-     "status": "FT",
-     "kickoff_utc": "2026-12-13T16:15:00Z",
-     "hora_py": "13:15",
-     "fecha_py": "domingo 13/12",
-     "date_py": "2026-12-13",
-     "venue": "Roazhon Park",
-     "city": null,
-     "league": {
-      "id": 61,
-      "name": "French Ligue 1",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
-      "round": "Fecha 14",
-      "season": "2026-2027",
-      "country": "France"
-     },
-     "home": {
-      "id": 133719,
-      "name": "Rennes",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png"
-     },
-     "away": {
-      "id": 133823,
-      "name": "Monaco",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png"
-     },
-     "goals": {
-      "home": 4,
-      "away": 2
-     },
-     "penalties": null,
-     "events": [
-      {
-       "minute": "25",
-       "type": "goal",
-       "player": "Eliezer Mayenda",
-       "team": "home",
-       "assist": "Mahamadou Nagida"
-      },
-      {
-       "minute": "29",
-       "type": "goal",
-       "player": "Folarin Balogun",
-       "team": "away",
-       "assist": "Matthis Abline"
-      },
-      {
-       "minute": "45",
-       "type": "goal",
-       "player": "Esteban Lepaul",
-       "team": "home",
-       "assist": "Mahamadou Nagida"
-      }
-     ],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 2,
-       "team": "Marseille",
-       "team_id": 133707,
-       "points": 24,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Paris FC",
-       "team_id": 135465,
-       "points": 24,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Lyon",
-       "team_id": 133713,
-       "points": 23,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Monaco",
-       "team_id": 133823,
-       "points": 23,
-       "played": 13,
-       "highlight": true
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 2489582
-    }
-   }
-  },
-  {
    "dedupe_key": "POST:2514055",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -3980,19 +3863,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"327d9-PEYampoVKwWMgNCrFEXDwXnBVDI\"",
-   "modified": "Mon, 14 Dec 2026 00:36:56 GMT",
+   "etag": "W/\"327d9-78z33OpH5dziaV10aSpgUi2HkJw\"",
+   "modified": "Mon, 14 Dec 2026 00:50:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23f1-3kz4wBlVp5tEUd9O84mAU32ga5M\"",
+   "etag": "W/\"23f1-OTbeOLoIjgsGMPPr+SHhDG4VgxM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "marca": {
@@ -4000,7 +3883,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "as": {
@@ -4008,7 +3891,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "espn": {
@@ -4024,7 +3907,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4032,7 +3915,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4040,7 +3923,7 @@
    "modified": "Mon, 14 Dec 2026 00:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4048,23 +3931,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebb-SeXmDgENMt3q/dJ2OpGFG+nTXE4\"",
-   "modified": "Mon, 14 Dec 2026 00:39:18 GMT",
+   "etag": "W/\"9ebb-RLiiQIJgq5JoE0qywe3aBgjy5j8\"",
+   "modified": "Mon, 14 Dec 2026 00:49:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92a9d-vcoldcIX0Z3ohNvUlAsscL7g12Y\"",
-   "modified": "Mon, 14 Dec 2026 00:38:14 GMT",
+   "etag": "W/\"92a9d-lHLroDKVM14JPBnV9gt4Szax7Cs\"",
+   "modified": "Mon, 14 Dec 2026 00:46:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -4072,7 +3955,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:40:29Z",
+   "last_try_at": "2026-12-14T00:50:33Z",
    "alerted": false
   }
  },
