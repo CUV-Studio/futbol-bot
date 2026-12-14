@@ -109,7 +109,11 @@ def brief_for(candidate: Candidate) -> str:
     if candidate.data.get("formato") == "relato":
         return RELATO_BRIEF.format(n=candidate.n_slides, m=candidate.n_slides - 1)
     text = PEDIDO_BRIEF if candidate.data.get("pedido") else PILLAR_BRIEF[candidate.pillar]
-    return text.format(n=candidate.n_slides)
+    text = text.format(n=candidate.n_slides)
+    if candidate.data.get("rumor"):
+        text += (" IMPORTANTE: esto es un RUMOR de mercado contado por medios, no un hecho. Escribí «según X» o «se "
+                 "habla de», nunca afirmes que el fichaje está hecho, y cerrá aclarando que no está confirmado.")
+    return text
 
 
 class AIRefusal(RuntimeError):
@@ -431,7 +435,7 @@ class TemplateWriter:
                 slides += [Slide(titulo=heads[i], cuerpo=" ".join(f.split()[:25]))
                            for i, f in enumerate(facts[: candidate.n_slides - 1])]
             caption = f"{'🤓' if dato else '⚽'} {title}\n\n" + "\n".join(f"• {f}" for f in facts[:5]) + \
-                "\n\n¿Qué opinás? Contanos 👇"
+                "\n\n" + ("⚠️ Rumor: ningún club lo confirmó. " if d.get("rumor") else "") + "¿Qué opinás? Contanos 👇"
             if d.get("equipo"):
                 tags = [_tag(str(d["equipo"])), *tags]
         elif p == "HISTORIA_DATO" and d.get("serie") in SERIES_FIJAS:

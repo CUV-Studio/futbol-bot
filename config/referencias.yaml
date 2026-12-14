@@ -1,0 +1,29 @@
+# Cuentas de Instagram de referencia (lista del editor, 14-dic-2026).
+# NO se scrapean (viola los términos de Instagram y no es gratis ni estable) y NO se copia ni republica su contenido.
+# Sirven para dos cosas: (1) saber qué tipo de pieza rinde (formato y tema) y proponer series PROPIAS con datos
+# verificados; (2) donde existe un sitio o RSS público equivalente, ese sitio se suma a las fuentes del monitoreo
+# (config/paraguay.yaml → medios / medios_mundo), siempre citando el medio y exigiendo 2 medios distintos.
+# Campo `web`: dominio ya conectado al monitoreo; vacío = sin fuente equivalente verificada (solo referencia de formato).
+referencias:
+  mundo:
+    - {cuenta: "@fabriziorom", tipo: "rumores y confirmaciones de mercado", web: "", uso: "formato: rumor rotulado con 2 fuentes (nunca como hecho)"}
+    - {cuenta: "@433", tipo: "tendencias virales y resultados", web: "", uso: "formato: placa de resultado rápida; dominio por verificar"}
+    - {cuenta: "@invictosomos", tipo: "placas rápidas, frases y récords", web: "", uso: "formato: placa de récord con dato verificado"}
+    - {cuenta: "@portalfutbol", tipo: "carruseles, curiosidades y efemérides", web: "", uso: "formato: carrusel de efemérides (ya existe «Tal día como hoy»); dominio por verificar"}
+    - {cuenta: "@fichajes", tipo: "mercado de pases en Europa", web: "", uso: "tema: mercado europeo (pedidos sin club PY buscan en medios_mundo)"}
+    - {cuenta: "@entrefichajes", tipo: "rumores y traspasos de LaLiga, Premier y Serie A", web: "", uso: "tema: rumores de ligas grandes, 2 fuentes y rotulados"}
+    - {cuenta: "@optajoe", tipo: "datos duros, récords y métricas", web: "theanalyst.com", uso: "datos: The Analyst (Opta) como fuente citada; formato «Récord del día»"}
+    - {cuenta: "@brfootball", tipo: "gráficos de tendencias y reacciones", web: "", uso: "formato: gráfico de tendencia propio; dominio por verificar"}
+    - {cuenta: "@tntsportsar", tipo: "Libertadores y Sudamericana", web: "tntsports.com.ar", uso: "fuente citada de actualidad sudamericana"}
+    - {cuenta: "@espnfutbol", tipo: "cobertura general, tablas y resultados", web: "espn.com", uso: "fuente citada de actualidad general"}
+  paraguay:
+    - {cuenta: "@futbolpyo", tipo: "torneo local, resultados y fichajes", web: "", uso: "tema: fecha y mercado local"}
+    - {cuenta: "@srfubolpy", tipo: "datos históricos y paraguayos en el exterior", web: "", uso: "formato: legionarios y datos históricos (ya existen «Legionarios del finde» y relatos)"}
+    - {cuenta: "@somosvssports", tipo: "clubes locales, mercado y placas", web: "vssports.com.py", uso: "fuente citada (Versus)"}
+    - {cuenta: "@ahorafutbolparaguay", tipo: "campeonato paraguayo y Selección", web: "", uso: "tema: actualidad rápida"}
+    - {cuenta: "@mbohapy_sports", tipo: "datos del fútbol nacional y entrevistas", web: "", uso: "formato: dato de estadística propio"}
+    - {cuenta: "@d10py", tipo: "portal de Primera División", web: "d10.com.py", uso: "fuente citada (D10)"}
+    - {cuenta: "@apfoficial", tipo: "comunicados, convocatorias y programación", web: "apf.org.py", uso: "fuente oficial citada (APF)"}
+    - {cuenta: "@tigosportspy", tipo: "goles, polémicas y clubes", web: "tigosports.com.py", uso: "fuente citada (Tigo Sports)"}
+    - {cuenta: "@versuspy", tipo: "mercado local y equipos grandes", web: "vssports.com.py", uso: "fuente citada (Versus)"}
+    - {cuenta: "@cesarguerreros3", tipo: "creador: datos, crónicas y cancha", web: "", uso: "solo referencia de estilo"}

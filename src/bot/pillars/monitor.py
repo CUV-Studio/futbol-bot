@@ -61,7 +61,8 @@ def build(ctx: Context, group: dict[str, Any]) -> Candidate:
     chosen = chosen[:4]
     facts = [h.fact for h in chosen]
     fuentes = sorted({h.source for h in chosen if h.source})
-    req = {"tema": f"{club}: {etiqueta.lower()} en los medios", "texto": " | ".join(facts), "formato": "carrusel",
+    rumor = topic == "rumores"
+    req = {"tema": f"{club}: rumor de mercado (sin confirmar)" if rumor else f"{club}: {etiqueta.lower()} en los medios", "texto": " | ".join(facts), "formato": "carrusel",
            "equipo": club, "fuente": ", ".join(fuentes), "etiqueta": etiqueta}
     cand = pedido.build_candidate(ctx, req, "monitor")
     day = ctx.clock.to_local(ctx.now).strftime("%Y%m%d")
@@ -70,7 +71,8 @@ def build(ctx: Context, group: dict[str, Any]) -> Candidate:
     cand.expires_at = ctx.now + timedelta(hours=float(monitor.cfg(ctx).get("vence_horas", 14)))
     cand.topic_key = f"py-{pedido.slug(club)}-{topic}"
     cand.data.update({"monitor": True, "monitor_tema": topic, "links": [h.link for h in chosen],
-                      "fuentes": fuentes, "topic_key": cand.topic_key})
+                      "fuentes": fuentes, "topic_key": cand.topic_key,
+                      "rumor": rumor})
     return cand
 
 

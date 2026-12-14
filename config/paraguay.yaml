@@ -18,8 +18,14 @@ monitor:
     - {label: "D10", site: "d10.com.py"}
     - {label: "Tigo Sports", site: "tigosports.com.py"}
     - {label: "Hoy", site: "hoy.com.py"}
-    - {label: "Versus", site: "versus.com.py"}
+    - {label: "Versus", site: "vssports.com.py"}
     - {label: "APF", site: "apf.org.py"}
+  # Medios internacionales (solo para pedidos sin club paraguayo y para sumar contexto): ESPN, TNT Sports y The Analyst (Opta).
+  # Dominios no verificados de Portal Fútbol, 433 y BR Football: no se agregan hasta confirmarlos (ver config/referencias.yaml).
+  medios_mundo:
+    - {label: "ESPN", site: "espn.com"}
+    - {label: "TNT Sports", site: "tntsports.com.ar"}
+    - {label: "The Analyst (Opta)", site: "theanalyst.com"}
 
 # Clubes monitoreados (alias = como los nombran los medios). Se consulta un club por vez, rotando.
 clubes:
@@ -41,6 +47,13 @@ clubes:
 
 # Ángulos: palabras que deben aparecer en el titular o resumen. "tema" decide cómo se rotula la pieza.
 temas:
+  # Rumores de mercado: solo si 2 medios distintos lo cuentan (regla general del monitoreo) y SIEMPRE rotulados
+  # «rumor» y sin afirmarse como hecho. Si el titular ya dice que es oficial, cae en «fichajes».
+  rumores:
+    etiqueta: "Rumor de mercado"
+    palabras: [rumor, rumores, suena, suenan, sonó, interés, interes, sondea, sondeo, habría, habria, podría, podria,
+               negocia, negociaciones, apunta, en carpeta, en la mira, tentó, tento, pretende, quiere, según, segun]
+    excluir_si: [oficializa, oficializó, oficializo, presentó, presento, anunció, anuncio, confirmó, confirmo, firmó, firmo]
   fichajes:
     etiqueta: "Mercado de pases"
     palabras: [fichaje, fichó, ficha, refuerzo, refuerzos, llega, llegaría, contrata, incorpora, presenta, presentó,

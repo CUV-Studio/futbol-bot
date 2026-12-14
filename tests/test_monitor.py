@@ -116,3 +116,39 @@ def test_scan_sin_tema_caliente_no_propone(ctx: Context) -> None:
 def test_slots_de_monitoreo(ctx: Context) -> None:
     due = due_tasks(ctx.state, ctx.clock, py(2026, 12, 14, 8, 5), ctx.settings.section("schedule"))
     assert "monitor_08" in due
+
+
+def test_referencias_con_web_estan_conectadas_al_monitoreo(ctx: Context) -> None:
+    import yaml
+
+    from bot.config import CONFIG_DIR
+    refs = yaml.safe_load((CONFIG_DIR / "referencias.yaml").read_text())["referencias"]
+    m = monitor.cfg(ctx)
+    sites = {x["site"] for x in [*m["medios"], *m["medios_mundo"]]}
+    cuentas = [r for grupo in refs.values() for r in grupo]
+    assert len(cuentas) == 20
+    for r in cuentas:
+        assert not r["web"] or r["web"] in sites, r["cuenta"]
+
+
+def test_rumor_se_rotula_y_no_se_afirma(ctx: Context) -> None:
+    h = monitor.Hit("Cerro Porteño", "Cerro Porteño sondea a Fulano, según ABC", "ABC Color", "u", None)
+    assert monitor.classify(ctx, h) == "rumores"
+    oficial = monitor.Hit("Cerro Porteño", "Cerro Porteño oficializó a Fulano", "ABC Color", "u2", None)
+    assert monitor.classify(ctx, oficial) == "fichajes"
+
+
+@respx.mock
+def test_scan_de_rumor_exige_dos_medios_y_va_rotulado(ctx: Context) -> None:
+    ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"] if c["nombre"] == "Cerro Porteño"]
+    rows = [("Cerro Porteño sondea a Fulano de Tal, según el entorno", "ABC Color", "https://abc/r", 3),
+            ("Suena en Cerro Porteño el delantero Fulano de Tal", "D10", "https://d10/r", 4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    assert pillar.scan(ctx) == 1
+    d = ctx.state.queue[0].candidate["data"]
+    assert d["rumor"] and "sin confirmar" in d["tema"]
+    from bot.ai.client import brief_for
+    from bot.pillars.base import Candidate
+    assert "RUMOR" in brief_for(Candidate.model_validate(ctx.state.queue[0].candidate))
+    piece = TemplateWriter().write(Candidate.model_validate(ctx.state.queue[0].candidate))
+    assert "Rumor: ningún club lo confirmó" in piece.caption
