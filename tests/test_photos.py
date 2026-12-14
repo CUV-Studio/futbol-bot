@@ -176,8 +176,8 @@ def test_creditos_en_el_caption() -> None:
             "backgrounds": [{"credit": "Foto: Luis / CC BY 2.0 · Wikimedia Commons · editada"},
                             {"credit": "Foto: Ana / CC BY-SA 4.0 · Wikimedia Commons · editada"}]}
     data["backgrounds"].append({"credit": "Foto: ABC Color"})
-    assert photo_credits(data) == ("Fotos (editadas): Ana (CC BY-SA 4.0, Wikimedia Commons), Luis (CC BY 2.0, "
-                                   "Wikimedia Commons), ABC Color")
+    assert photo_credits(data) == ("Fotos (editadas): Ana (CC BY-SA 4.0, Wikimedia Commons); Luis (CC BY 2.0, "
+                                   "Wikimedia Commons); ABC Color")
     assert photo_credits({}) == ""
 
 

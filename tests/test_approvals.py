@@ -239,3 +239,28 @@ def test_reabrir_en_run_nuevo_vuelve_a_pedir_aprobacion(ctx: Context, tmp_path: 
         Path(f).unlink(missing_ok=True)
     runner.advance(job, c)
     assert job.approval == "PENDING" and job.state == JobState.RENDERED
+
+
+@respx.mock
+def test_comando_caption_corrige_facebook_y_manda_la_de_instagram(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    c = cand(ctx, n=2)
+    job = new_job(ctx, c, PIECE)
+    job.approval_token = "abcd1234"
+    job.ig_media_id, job.fb_post_id = "17900", "555_777"
+    dup = "\n\n📷 Fotos (editadas): Ana (CC BY 2.0, Wikimedia Commons)"
+    job.caption_ig = "Final\n\n#FutbolIngles #Brighton #Everton" + dup * 3
+    job.caption_fb = "Final\n\n#FutbolIngles" + dup * 3
+    ctx.state.jobs[job.dedupe_key] = job
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 80, "message": {"message_id": 70, "chat": {"id": 4242}, "text": "caption #abcd"}}]})
+    approvals.poll(ctx)
+    text = json.loads(r["msg"].calls.last.request.content)["text"]
+    assert text.count("📷") == 1 and "Instagram no deja editar" in text and "✅ caption #abcd" in text
+    graph = respx.post("https://graph.facebook.com/v24.0/555_777").respond(json={"success": True})
+    respx.get("https://graph.facebook.com/v24.0/555").respond(json={"access_token": "pagetok"})
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 81, "message": {"message_id": 71, "chat": {"id": 4242}, "text": "✅ caption #abcd"}}]})
+    approvals.poll(ctx)
+    assert graph.called
+    assert job.caption_fb.count("📷") == 1

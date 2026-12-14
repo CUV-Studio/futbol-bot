@@ -11,7 +11,6 @@ from __future__ import annotations
 import contextlib
 import hashlib
 import logging
-import re
 import shutil
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -28,6 +27,14 @@ from ..pillars.base import Candidate
 from ..render.renderer import BrowserUnavailable, RenderError, TextOverflow
 from ..state.models import TERMINAL, Job, JobState
 from ..state.store import StatePushError
+from .caption import (  # noqa: F401 - clean_tag se reexporta
+    accent_map,
+    clean_tag,
+    compose,
+    credit_items,
+    credit_line,
+    with_credits,
+)
 from .errors import ErrorKind, MetaError
 from .instagram import ContainerTimeout
 
@@ -51,16 +58,6 @@ def pick(key: str, n: int) -> int:
     return int(hashlib.sha1(key.encode()).hexdigest(), 16) % max(1, n)
 
 
-ACCENTS = str.maketrans("áéíóúüÁÉÍÓÚÜ", "aeiouuAEIOUU")
-NIE = re.compile(r"((?<![A-Za-zñÑ])[Ee]spa|Espa)n(a|ol|ola|oles|olas)(?![a-zñ])")
-
-
-def clean_tag(tag: str) -> str:
-    """Hashtags parejos: sin tildes pero con ñ (#FutbolEspañol, #España; nunca #Espana ni #FútbolEspañol)."""
-    t = tag.lstrip("#").replace(" ", "").translate(ACCENTS)
-    return NIE.sub(lambda m: m.group(1) + "ñ" + m.group(2), t)
-
-
 def has_cta(caption: str) -> bool:
     """¿El texto ya cierra con una invitación (pregunta o 👇)? Entonces no se suma otra: un solo CTA por pieza."""
     last = caption.strip().split("\n\n")[-1].strip()
@@ -70,15 +67,17 @@ def has_cta(caption: str) -> bool:
 def build_captions(piece: dict[str, Any], ref: str, collaborators: list[str], fb_max_hashtags: int,
                    cta: str = "", source: str = "") -> tuple[str, str]:
     """Caption + CTA único + hashtags. `ref` ya no se imprime: la recuperación tras un corte busca por el texto."""
-    tags = [f"#{t}" for t in dict.fromkeys(clean_tag(str(h)) for h in piece.get("hashtags", [])) if t]
     caption = str(piece.get("caption", "")).strip()
+    texts = [caption, *(f"{sl.get('titulo', '')} {sl.get('cuerpo', '')}" for sl in piece.get("slides", []) or [])]
+    vocab = accent_map(*texts)   # los hashtags llevan las tildes con que está escrito el texto (#DiegoGómez)
+    tags = [f"#{t}" for t in dict.fromkeys(clean_tag(str(h), vocab) for h in piece.get("hashtags", [])) if t]
     if cta and cta not in caption and not has_cta(caption):
         caption = f"{caption}\n\n{cta}"
     if source and "fuente:" not in caption.lower():
         caption = f"{caption}\n\n📰 Fuente: {source}"
-    ig = f"{caption}\n\n{' '.join(tags)}"
+    ig = compose(caption, tags)   # tope de 2200: primero el texto y la fuente; los hashtags se recortan de atrás
     fb = f"{caption}\n\n{' '.join(tags[:fb_max_hashtags])}".strip()
-    return ig[:2200], fb
+    return ig, fb
 
 
 def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
@@ -102,24 +101,28 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
     )
 
 
-def photo_credits(data: dict[str, Any]) -> str:
-    """'Fotos (editadas): autor (licencia, Wikimedia Commons), crédito propio …', sin repetir."""
-    items = []
+def credit_chunks(data: dict[str, Any]) -> list[str]:
+    """Créditos de todas las fotos de la pieza ('Autor (licencia, Wikimedia Commons)' o el crédito propio)."""
+    chunks: list[str] = []
     for ph in [data.get("photo") or {}, *(data.get("backgrounds") or []), *(data.get("slide_photos") or {}).values()]:
         credit = str(ph.get("credit") or "")
-        if not credit.startswith("Foto: "):
-            continue
-        body = credit.removeprefix("Foto: ").replace(" · editada", "")
-        if " · Wikimedia Commons" in body:
-            author, _, lic = body.replace(" · Wikimedia Commons", "").partition(" / ")
-            item = f"{author} ({lic}, Wikimedia Commons)" if lic else f"{author} (Wikimedia Commons)"
-        else:
-            item = body   # foto cargada por el usuario: su crédito tal cual
-        if item not in items:
-            items.append(item)
-    if not items:
-        return ""
-    return ("Foto (editada): " if len(items) == 1 else "Fotos (editadas): ") + ", ".join(items)
+        if credit.startswith("Foto: "):
+            chunks.append(credit.removeprefix("Foto: ").replace(" · editada", "").replace(" · Wikimedia Commons",
+                                                                                          " (Wikimedia Commons)"))
+    return chunks
+
+
+def photo_credits(data: dict[str, Any]) -> str:
+    """'Fotos (editadas): A (CC BY 2.0), B (CC0) · Wikimedia Commons': una sola línea, sin autores repetidos."""
+    return credit_line(credit_items([_license_inside(c) for c in credit_chunks(data)]))
+
+
+def _license_inside(chunk: str) -> str:
+    """'Autor / CC BY 2.0 (Wikimedia Commons)' → 'Autor (CC BY 2.0, Wikimedia Commons)'; los propios quedan igual."""
+    if "(Wikimedia Commons)" not in chunk:
+        return chunk
+    author, _, lic = chunk.replace(" (Wikimedia Commons)", "").partition(" / ")
+    return f"{author} ({lic}, Wikimedia Commons)" if lic else f"{author} (Wikimedia Commons)"
 
 
 class JobRunner:
@@ -378,13 +381,11 @@ class JobRunner:
             self._fail(job, f"render inválido: {exc}")
             return
         job.local_files = [str(p) for p in files]
-        credits = photo_credits(data)
-        if credits:
-            line = "\n\n📷 " + credits
-            if line.strip() not in job.caption_ig:
-                job.caption_ig = (job.caption_ig + line)[:2200]
-            if job.caption_fb and line.strip() not in job.caption_fb:
-                job.caption_fb = job.caption_fb + line
+        items = credit_items([_license_inside(c) for c in credit_chunks(data)])
+        if items:   # UNA línea de créditos: reemplaza la de un render anterior (antes se sumaba una por render)
+            job.caption_ig = with_credits(job.caption_ig, items)
+            if job.caption_fb:
+                job.caption_fb = with_credits(job.caption_fb, items, limit=60000)
         self._set(job, JobState.RENDERED)
 
     def _dry_run_finish(self, job: Job) -> None:

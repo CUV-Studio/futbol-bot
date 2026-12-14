@@ -9,12 +9,13 @@ from bot.publish.jobs import build_captions, clean_tag, has_cta
 CTA = "💬 ¿Quién fue la figura del partido? Te leemos."
 
 
-def test_hashtags_sin_tildes_con_enie() -> None:
+def test_hashtags_con_tildes_y_enie() -> None:
     assert clean_tag("Espana") == "España"
-    assert clean_tag("#FútbolEspañol") == "FutbolEspañol"
-    assert clean_tag("FutbolEspanol") == "FutbolEspañol"
+    assert clean_tag("#FútbolEspañol") == "FútbolEspañol"
+    assert clean_tag("FutbolEspanol") == "FútbolEspañol"
+    assert clean_tag("FutbolIngles") == "FútbolInglés"
     assert clean_tag("Espanyol") == "Espanyol"   # el club no se toca
-    assert clean_tag("Atlético Madrid") == "AtleticoMadrid"
+    assert clean_tag("Atlético Madrid") == "AtléticoMadrid"
 
 
 def test_caption_sin_ref_y_un_solo_cta() -> None:

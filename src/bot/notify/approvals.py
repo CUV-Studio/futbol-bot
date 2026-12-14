@@ -63,6 +63,8 @@ def reason_keyboard(job: Job) -> dict[str, object]:
 SHOW_CMDS = {"botones", "pendientes", "pendiente", "teclado", "aprobar", "aprobaciones", "menu", "menú"}
 REOPEN_CMDS = {"reabrir", "reabrir piezas", "reabrir vencidas", "recuperar", "recuperar piezas"}
 REOPEN_HOURS = 48
+CAPTION_RE = re.compile(r"^\s*(?:corregir\s+)?caption\s+#([0-9a-f]{4})\s*$", re.I)
+CAPTION_FB_RE = re.compile(r"^\s*✅\s*caption\s+#([0-9a-f]{4})\s*$", re.I)
 
 
 def _resend_buttons(ctx: Context, http: httpx.Client, base: str, pending: list[Job]) -> None:
@@ -320,6 +322,10 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
     if cmd in REOPEN_CMDS:
         _reopen_expired(ctx, http, base)
         return 0
+    cap = CAPTION_RE.match(text) or CAPTION_FB_RE.match(text)
+    if cap:
+        _fix_caption(ctx, http, base, cap.group(1).lower(), apply_fb=bool(CAPTION_FB_RE.match(text)))
+        return 0
     action = ""
     reason = ""
     job: Job | None = None
@@ -430,6 +436,39 @@ def _just_rejected(ctx: Context, minutes: float = 30) -> Job | None:
         if best is None or at > (parse_iso(best.approval_decided_at) or at):
             best = j
     return best
+
+
+def _fix_caption(ctx: Context, http: httpx.Client, base: str, c: str, apply_fb: bool) -> None:
+    """«caption #abcd»: arma la caption corregida de una pieza ya publicada (créditos en una línea, hashtags con tildes).
+    Instagram no deja editar el texto por API: se manda para pegarlo a mano. En Facebook se cambia con «✅ caption #abcd»."""
+    from ..publish.caption import normalize_caption
+    job = next((j for j in ctx.state.jobs.values() if code(j) == c and j.approval_token), None)
+    pending = pending_jobs(ctx)
+    if job is None or not job.ig_media_id and not job.fb_post_id:
+        _say(http, base, ctx, f"No encuentro una pieza publicada con el código #{c}.", keyboard(pending))
+        return
+    fixed_ig = normalize_caption(job.caption_ig)
+    fixed_fb = normalize_caption(job.caption_fb, limit=60000) if job.caption_fb else ""
+    if apply_fb:
+        if not job.fb_post_id or ctx.fb is None or not fixed_fb:
+            _say(http, base, ctx, "Esa pieza no tiene un post de Facebook que pueda corregir.", keyboard(pending))
+            return
+        try:
+            ctx.fb.update_message(job.fb_post_id, fixed_fb)
+        except Exception as exc:  # noqa: BLE001 - la API puede negarse (permisos, post viejo): se avisa
+            _say(http, base, ctx, f"⚠️ No pude corregir el post de Facebook: {str(exc)[:200]}", keyboard(pending))
+            return
+        job.caption_fb = fixed_fb
+        _say(http, base, ctx, f"✅ Corregí la caption del post de Facebook de #{c}.", keyboard(pending))
+        return
+    job.caption_ig = fixed_ig
+    lines = [f"📝 Caption corregida de #{c} ({job.title[:50]}). Instagram no deja editar el texto de un post ya "
+             "publicado por API: copiala y pegala en la app (⋯ → Editar).", "", fixed_ig]
+    markup: dict[str, object] = keyboard(pending)
+    if job.fb_post_id and fixed_fb:
+        lines += ["", "El post de Facebook lo puedo corregir yo: tocá «✅ caption #" + c + "»."]
+        markup = {"keyboard": [[{"text": f"✅ caption #{c}"}]], "resize_keyboard": True, "one_time_keyboard": True}
+    _say(http, base, ctx, "\n".join(lines)[:4000], markup)
 
 
 def _say(http: httpx.Client, base: str, ctx: Context, text: str, markup: dict[str, object]) -> None:
