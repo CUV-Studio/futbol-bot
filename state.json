@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T13:50:50Z",
+ "updated_at": "2026-12-14T14:02:52Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T11:11:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.083081,
+  "ia_costo_lista_usd": 0.084641,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -74,7 +74,7 @@
    "last_attempt_at": "2026-12-14T10:30:27Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-13",
+   "last_done_date_py": "2026-12-14",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3763,7 +3763,7 @@
    "pillar": "NOTICIA",
    "state": "RENDERED",
    "created_at": "2026-12-14T03:10:49Z",
-   "updated_at": "2026-12-14T13:50:40Z",
+   "updated_at": "2026-12-14T14:00:45Z",
    "title": "Diego Gómez: show, asistencias y partidazo",
    "priority_score": 80,
    "high": false,
@@ -3869,7 +3869,7 @@
    "pillar": "POST_PARTIDO",
    "state": "RENDERED",
    "created_at": "2026-12-14T03:20:32Z",
-   "updated_at": "2026-12-14T13:50:43Z",
+   "updated_at": "2026-12-14T14:00:47Z",
    "title": "Lyon 1-2 Marseille",
    "priority_score": 60,
    "high": false,
@@ -4073,7 +4073,7 @@
    "pillar": "POST_PARTIDO",
    "state": "RENDERED",
    "created_at": "2026-12-14T03:30:33Z",
-   "updated_at": "2026-12-14T13:50:46Z",
+   "updated_at": "2026-12-14T14:00:49Z",
    "title": "Porto 3-2 Estrela Amadora",
    "priority_score": 60,
    "high": false,
@@ -5311,6 +5311,47 @@
     "n_slides": 3,
     "meta": {}
    }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-14T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-14T15:30:00Z",
+    "title": "Olimpia, primer campeón paraguayo de América",
+    "high": false,
+    "topic_key": "olimpia-libertadores-1979",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia, primer campeón paraguayo de América",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores de 1979.",
+      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "historia",
+     "fondos": [
+      "Club Olimpia 1979",
+      "Estadio Manuel Ferreira",
+      "Estadio Defensores del Chaco",
+      "Club Olimpia supporters"
+     ],
+     "topic_key": "olimpia-libertadores-1979"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -5583,19 +5624,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3f215-rOgdNeVoxwkD8JLAYEW64E7k+ks\"",
-   "modified": "Mon, 14 Dec 2026 13:48:00 GMT",
+   "etag": "W/\"3f215-bXp5/nKqtwcm9TGsixowoi2JJRY\"",
+   "modified": "Mon, 14 Dec 2026 13:59:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2403-bffzyevTo7dp6FHo0qsgM8gt/H8\"",
+   "etag": "W/\"233c-BIHT8Y5PaeOFBps9NUJ5Yz6JVQk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "marca": {
@@ -5603,15 +5644,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c80d-zbhlzqftW+ybe9zHsCxf39bMlRA\"",
+   "etag": "W/\"c80d-Pt5HoZfyiCbugQbaq04R7sfgYVc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "espn": {
@@ -5627,23 +5668,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40b5-RUfzEbr0eaOFuLxY/fRfZXFhZTA\"",
+   "etag": "W/\"40b7-efSaK3L5LS+4j8W7vN8blbc9vs8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e0195c0dabd2773ee9418e13caabf537\"",
-   "modified": "Mon, 14 Dec 2026 13:31:59 GMT",
+   "etag": "W/\"d14752af414a7a4f36ffac075cd204fb\"",
+   "modified": "Mon, 14 Dec 2026 14:00:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "bbc": {
@@ -5651,23 +5692,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11e06-G1QJMQAaz8amiw96qNn423+LC0U\"",
-   "modified": "Mon, 14 Dec 2026 13:50:03 GMT",
+   "etag": "W/\"11e06-zpyyjQuOzG4VACfNI5uczUNfWvs\"",
+   "modified": "Mon, 14 Dec 2026 13:59:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8047f-q6YJKfMqjvuM96r5zvaf/xItmYc\"",
-   "modified": "Mon, 14 Dec 2026 13:45:56 GMT",
+   "etag": "W/\"80572-GTZuMXsqCB4Oj20RdsGS0lWbrR4\"",
+   "modified": "Mon, 14 Dec 2026 13:57:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -5675,7 +5716,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T13:50:46Z",
+   "last_try_at": "2026-12-14T14:00:49Z",
    "alerted": false
   }
  },
@@ -6006,7 +6047,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35,
+    "clasificacion": 38,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -8838,6 +8879,26 @@
   {
    "title": "Se traza la hoja de ruta del fútbol paraguayo 2027",
    "at": "2026-12-14T13:50:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid acabará el año con un entrenamiento abierto a los socios",
+   "at": "2026-12-14T14:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nakis: \"Bochini va a estar en mi gestión\", \"la miseria humana se vio mucho en esta campaña\" y el rol de Agüero",
+   "at": "2026-12-14T14:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Regional Amateur: confirmados los cuatro cruces por los ascensos al Federal A",
+   "at": "2026-12-14T14:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Málaga tiene hasta el 3 de enero para encontrar entrenador",
+   "at": "2026-12-14T14:00:49Z",
    "status": "descartada"
   }
  ],
