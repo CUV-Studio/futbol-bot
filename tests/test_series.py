@@ -122,3 +122,14 @@ def test_series_apagadas(settings: Settings, tmp_path: Path) -> None:
     settings.raw["series"] = {**settings.raw["series"], "activa": False}
     ctx = _ctx(settings, tmp_path, 2026, 12, 15, 14)
     assert series.serie_del_slot(ctx, "dato_14") is None
+
+
+def test_efemerides_caen_en_dias_de_la_serie(settings: Settings) -> None:
+    dias = set(settings.raw["series"]["calendario"]["tal_dia_como_hoy"]["dias"])
+    efes = [h for h in settings.historias if h.get("solo_efemeride")]
+    assert len(efes) >= 11
+    for h in efes:
+        m, d = (int(x) for x in str(h["on_this_day"]).split("-"))
+        fecha = datetime(2026 if m == 12 else 2027, m, d)
+        assert fecha.weekday() in dias, h["topic_key"]
+        assert h.get("verified") and h.get("source") and len(h["facts"]) >= 3, h["topic_key"]
