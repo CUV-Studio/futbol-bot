@@ -45,6 +45,9 @@ def pieza_de(candidate: Any) -> str:
     pillar = str(getattr(candidate, "pillar", "") or "")
     if data.get("pedido") or str(getattr(candidate, "dedupe_key", "")).startswith("PEDIDO:"):
         return "pedido"
+    from ..pillars.series import es_serie_fija
+    if es_serie_fija(pillar, data):
+        return str(data["serie"])
     if pillar == "HISTORIA_DATO":
         return {"dato": "dato_curioso", "relato": "relato"}.get(str(data.get("formato")), "historia")
     return {"NOTICIA": "noticia", "POST_PARTIDO": "resultado", "JORNADA": "jornada", "PREVIA": "previa",

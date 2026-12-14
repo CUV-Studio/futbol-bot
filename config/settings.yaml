@@ -49,6 +49,18 @@ schedule:
   weekly_report_at: "09:30"
   daily_summary_at: "23:30"
 
+# Series fijas (pillars/series.py). Cada serie OCUPA un slot que ya existe (historia_11, dato_14...) el día
+# indicado (0 = lunes ... 6 = domingo): no suma publicaciones, así que el tope diario y el cupo reservado para
+# resultados grandes no cambian. Sin material verificado ese día, el slot sale como siempre. Siempre piden ✅/❌.
+# Prueba manual: FORCE_TASK=serie:verdad_o_mentira (o tal_dia_como_hoy / numeros_de_la_fecha).
+series:
+  activa: true
+  calendario:
+    numeros_de_la_fecha: {dias: [0], slot: dato_14, dias_atras: 2, min_partidos: 4}   # lunes: el finde en cifras
+    verdad_o_mentira: {dias: [1, 6], slot: dato_14}                                   # martes y domingo
+    tal_dia_como_hoy: {dias: [3, 4, 5], slot: historia_11}                            # jueves a sábado
+  # "Legionarios del finde" es el pilar LEGIONARIOS: lunes 09:00-13:00 (schedule.legionarios_*).
+
 previa:
   due_minutes_before: 120
   expires_minutes_before: 15

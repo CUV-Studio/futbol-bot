@@ -43,6 +43,9 @@ def tipo(pillar: str, data: dict[str, Any] | None) -> str:
     d = data or {}
     if d.get("pedido"):
         return "pedido"
+    from ..pillars.series import es_serie_fija
+    if es_serie_fija(pillar, d):   # series fijas: siempre con ✅/❌, nunca en tipos_auto
+        return str(d["serie"])
     if pillar == "HISTORIA_DATO":
         return {"dato": "dato_curioso", "relato": "relato"}.get(str(d.get("formato")), "historia")
     return {"NOTICIA": "noticia", "POST_PARTIDO": "resultado", "PREVIA": "previa", "AGENDA": "agenda",

@@ -18,7 +18,7 @@ from .insights import effective_cap, weekly_report
 from .logging_setup import setup_logging
 from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
-from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa, relatos
+from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa, relatos, series
 from .pillars.base import Candidate
 from .planner import plan
 from .publish.jobs import JobRunner, NeedBrowser, PublishBlocked, cleanup_jobs, new_job
@@ -321,7 +321,8 @@ def gather(ctx: Context, due: list[str]) -> None:
 
 
 def force_task(ctx: Context, spec: str) -> list[QueueItem]:
-    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | relato[:<topic_key>] | agenda — ignora cooldown y topes (pruebas)."""
+    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | relato[:<topic_key>] | agenda | serie:<nombre> —
+    ignora cooldown y topes (pruebas). serie: verdad_o_mentira, tal_dia_como_hoy o numeros_de_la_fecha."""
     kind, _, arg = spec.partition(":")
     kind = kind.lower()
     before = {q.dedupe_key for q in ctx.state.queue}
@@ -363,6 +364,8 @@ def force_task(ctx: Context, spec: str) -> list[QueueItem]:
         cand.dedupe_key += ":forced"
         cand.priority_score = 999
         enqueue(ctx, cand)
+    elif kind == "serie" and arg:
+        historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"), serie=arg)
     elif kind == "reset-breakers":
         ctx.state.circuit_breakers.clear()
         log.info("breakers reiniciados a mano")
@@ -446,6 +449,8 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
     writer = ctx.writer
     if cand.data.get("formato") == "relato" and relatos.use_template(ctx):
         writer = TemplateWriter()   # relatos: texto del banco curado, sin IA (gratis y sin riesgo de invento)
+    elif series.es_serie_fija(cand.pillar, cand.data):
+        writer = TemplateWriter()   # series fijas: solo hechos verificados, sin IA (gratis y sin inventar)
     try:
         piece = writer.write(cand)
     except PiezaInvalida as exc:

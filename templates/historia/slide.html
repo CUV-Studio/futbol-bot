@@ -9,14 +9,14 @@
 {% block content %}
 {% if index == 1 %}
   {% if data.crest_logo and not (data.photo and data.photo.uri) %}<img class="crest-hero" src="{{ data.crest_logo }}">{% endif %}
-  <div style="display:flex;align-items:center;gap:18px;margin-bottom:22px"><div class="pill" style="margin-bottom:0">{{ data.etiqueta if data.pedido and data.etiqueta else ("Dato curioso" if data.formato == "dato" else "Historias del fútbol") }}</div>{% if data.crest_logo and data.photo and data.photo.uri %}<img class="crest-badge" src="{{ data.crest_logo }}">{% endif %}</div>
+  <div style="display:flex;align-items:center;gap:18px;margin-bottom:22px"><div class="pill" style="margin-bottom:0">{{ data.etiqueta if (data.pedido or data.serie) and data.etiqueta else ("Dato curioso" if data.formato == "dato" else "Historias del fútbol") }}</div>{% if data.crest_logo and data.photo and data.photo.uri %}<img class="crest-badge" src="{{ data.crest_logo }}">{% endif %}</div>
   <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo|hl }}</div>
   {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
   <div class="sub fit" style="max-height:200px" data-field="cuerpo">{{ slide.cuerpo }}</div>
 {% else %}
   <div class="num">{{ "%02d"|format(index - 1) }}</div>
   <div class="box" style="text-align:left">
-    <div class="tag">{{ "Dato" if data.formato == "dato" else ("Clave" if data.pedido else "Capítulo") }} {{ index - 1 }}</div>
+    <div class="tag">{% if data.serie == "verdad_o_mentira" and index == 2 %}Respuesta{% else %}{{ "Dato" if data.formato == "dato" else ("Clave" if data.pedido else "Capítulo") }} {{ index - 1 }}{% endif %}</div>
     <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
     <div class="body fit d-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div>
     {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
