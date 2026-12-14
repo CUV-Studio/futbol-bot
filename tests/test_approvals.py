@@ -223,6 +223,16 @@ def test_comando_botones_y_reabrir(ctx: Context, tmp_path: Path) -> None:
 
 
 @respx.mock
+def test_comando_guia_responde_la_chuleta(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    for i, word in enumerate(("guia bot", "Guía", "ayuda")):
+        _say(word, update_id=60 + i)
+        approvals.poll(ctx)
+        body = json.loads(r["msg"].calls.last.request.content)
+        assert "GUÍA RÁPIDA" in body["text"] and "pedido:" in body["text"]
+
+
+@respx.mock
 def test_reabrir_en_run_nuevo_vuelve_a_pedir_aprobacion(ctx: Context, tmp_path: Path) -> None:
     """En Actions cada corrida es nueva: los JPEG ya no están en disco. La pieza reabierta se re-renderiza y
     pide ✅/❌ en esa misma corrida (antes quedaba re-renderizando para siempre)."""

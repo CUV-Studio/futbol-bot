@@ -62,7 +62,21 @@ def reason_keyboard(job: Job) -> dict[str, object]:
 
 SHOW_CMDS = {"botones", "pendientes", "pendiente", "teclado", "aprobar", "aprobaciones", "menu", "menú"}
 REOPEN_CMDS = {"reabrir", "reabrir piezas", "reabrir vencidas", "recuperar", "recuperar piezas"}
+GUIDE_CMDS = {"guia", "guía", "guia bot", "guía bot", "ayuda", "help", "comandos", "chuleta"}
 REOPEN_HOURS = 48
+GUIDE_TEXT = (
+    "📌 GUÍA RÁPIDA CANCHA SUR\n\n"
+    "APROBAR: ✅ #abcd = publicar · ❌ #abcd = no · o respondé sí / no. "
+    "Tras ❌: 📷 foto · 🎨 diseño · ✍️ texto · 🗑 tema (y escribí qué querías).\n\n"
+    "COMANDOS (escritos): botones · reabrir · gasto · monitoreo · historias · fotos · caption #abcd · guia bot\n\n"
+    "PEDIDO POR TEXTO:\npedido: tema | dato | dato\nformato: post/carrusel/dato/alerta\nequipo: Olimpia\n"
+    "fuente: ABC Color\nlink: https://…\n\n"
+    "PEDIDO POR AUDIO (máx. 3 min): «Haceme un carrusel. Tema… Datos… Equipo… Fuente…» → el bot responde "
+    "«Entendí» → tocá ✅ pedido #xxxx. Por voz NO: alerta de mercado, link, fotos ni comandos.\n\n"
+    "FOTO: mandala con el pie «foto: Nombre o equipo | crédito: ABC Color».\n"
+    "CAPTURA de noticia: mandala sola → ✅ pedido #xxxx.\n\n"
+    "Las respuestas tardan ~10 min. Nada sale sin tu ✅."
+)
 CAPTION_RE = re.compile(r"^\s*(?:corregir\s+)?caption\s+#([0-9a-f]{4})\s*$", re.I)
 CAPTION_FB_RE = re.compile(r"^\s*✅\s*caption\s+#([0-9a-f]{4})\s*$", re.I)
 
@@ -318,6 +332,9 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
     cmd = text.lower().strip(" /.!¡¿?")
     if cmd in SHOW_CMDS:
         _resend_buttons(ctx, http, base, pending)
+        return 0
+    if cmd in GUIDE_CMDS:
+        _say(http, base, ctx, GUIDE_TEXT, keyboard(pending))
         return 0
     if cmd in REOPEN_CMDS:
         _reopen_expired(ctx, http, base)
