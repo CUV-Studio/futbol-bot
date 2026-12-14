@@ -220,3 +220,22 @@ def test_comando_botones_y_reabrir(ctx: Context, tmp_path: Path) -> None:
     assert job.approval == "" and job.state == JobState.RENDERED
     runner.advance(job, c)
     assert job.approval == "PENDING"
+
+
+@respx.mock
+def test_reabrir_en_run_nuevo_vuelve_a_pedir_aprobacion(ctx: Context, tmp_path: Path) -> None:
+    """En Actions cada corrida es nueva: los JPEG ya no están en disco. La pieza reabierta se re-renderiza y
+    pide ✅/❌ en esa misma corrida (antes quedaba re-renderizando para siempre)."""
+    _setup(ctx, tmp_path)
+    runner = JobRunner(ctx)
+    c = cand(ctx, n=2)
+    job = runner.advance(new_job(ctx, c, PIECE), c)
+    ctx.clock.set(ctx.now + timedelta(hours=25))
+    runner.advance(job, c)
+    assert job.approval == "EXPIRED"
+    _say("reabrir", update_id=50)
+    approvals.poll(ctx)
+    for f in job.local_files:
+        Path(f).unlink(missing_ok=True)
+    runner.advance(job, c)
+    assert job.approval == "PENDING" and job.state == JobState.RENDERED
