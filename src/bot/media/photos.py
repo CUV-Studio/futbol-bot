@@ -982,6 +982,34 @@ class Visuals:
                                 "source": "partido"}
         return None
 
+    def alerta_hero(self, name: str, used: dict[str, str], today: str) -> dict[str, Any]:
+        """Protagonista de la «Alerta de mercado»: foto que mandó el editor (recortada del fondo si se puede), si no
+        la foto libre exacta de esa persona; sin ninguna, {} y la plantilla dibuja la silueta conceptual."""
+        if not name:
+            return {}
+        mine = self.own_person(name, used)
+        if mine is not None:
+            from .cutout import cutout
+            credit = f"Foto: {mine.credit or own_photos.NO_CREDIT}"
+            try:
+                png = cutout(mine.path.read_bytes())
+            except OSError:
+                png = None
+            used[mine.key] = today
+            if png:
+                import base64
+                return {"kind": "recorte", "uri": "data:image/png;base64," + base64.b64encode(png).decode(),
+                        "credit": credit + " · recortada", "name": name}
+            framed = self._own_dict(mine, name, self.cover_style)
+            if framed:
+                return {"kind": "marco", "uri": framed["uri"], "credit": framed["credit"], "name": name}
+        if self.photos is not None:
+            photo = self.photos.find(name)
+            uri = self.photos.duotone_uri(photo, style=self.cover_style) if photo else None
+            if photo and uri:
+                return {"kind": "marco", "uri": uri, "credit": photo.credit + " · editada", "name": name}
+        return {}
+
     def captura_assets(self, data: dict[str, Any]) -> dict[str, Any]:
         """Fotos recortadas de la captura del editor: la general de la nota y las de cada persona identificada
         (recortes en <carpeta>/personas/<nombre>.jpg, con el medio como crédito). Claves de personas = slug."""
@@ -1093,6 +1121,8 @@ class Visuals:
             extra["slide_photos"] = self.slide_photos(data, teams, clubs, used, today)
         if has_photo:
             extra["visual_source"] = str(data.get("visual_source") or "propia")
+        if data.get("alerta"):
+            extra["alerta_hero"] = self.alerta_hero(str((data["alerta"] or {}).get("protagonista") or ""), used, today)
         captura = data.get("origen") == "captura"
         if captura:
             extra["captura"] = self.captura_assets(data)

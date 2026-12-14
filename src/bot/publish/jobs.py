@@ -73,7 +73,7 @@ def build_captions(piece: dict[str, Any], ref: str, collaborators: list[str], fb
     tags = [f"#{t}" for t in dict.fromkeys(clean_tag(str(h), vocab) for h in piece.get("hashtags", [])) if t]
     if cta and cta not in caption and not has_cta(caption):
         caption = f"{caption}\n\n{cta}"
-    if source and "fuente:" not in caption.lower():
+    if source and "fuente:" not in caption.lower() and "vía:" not in caption.lower():
         caption = f"{caption}\n\n📰 Fuente: {source}"
     ig = compose(caption, tags)   # tope de 2200: primero el texto y la fuente; los hashtags se recortan de atrás
     fb = f"{caption}\n\n{' '.join(tags[:fb_max_hashtags])}".strip()
