@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T10:10:50Z",
+ "updated_at": "2026-12-14T10:26:39Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.034444,
+  "ia_costo_lista_usd": 0.041188,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -41,6 +41,10 @@
    {
     "key": "NEWS:4ce4aeb53c19ef554a33fea4ba74efbc8dd92704",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:702698be3235d7b74a0b92dcb211ab3c6cc645c8",
+    "reason": "redacción: NEWS:702698be3235d7b74a0b92dcb211ab3c6cc645c8: nombres que no están en la fuente: Votación, Destacados"
    }
   ],
   "breaker_opens": 0,
@@ -4003,19 +4007,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-AJM4UzTTvZrd6fNe6EBrDmDXFPg\"",
-   "modified": "Mon, 14 Dec 2026 10:06:57 GMT",
+   "etag": "W/\"37e11-6uiyz/7GAdezrUeWOoGpxxtF2OM\"",
+   "modified": "Mon, 14 Dec 2026 10:18:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a9-loiZj5TNBuEEb9AJ/K7hedIXuio\"",
+   "etag": "W/\"20a9-Ep1Ivp2ikDlD2C/7GCyf4Ewqw+c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "marca": {
@@ -4023,15 +4027,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c7ca-4mV3Ynb5qiE4+T/K93YYdWw6/GU\"",
+   "etag": "W/\"c72a-x36pQqSrtHGexuVshLr18hqaWxM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "espn": {
@@ -4047,7 +4051,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4055,7 +4059,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4063,7 +4067,7 @@
    "modified": "Mon, 14 Dec 2026 10:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4071,23 +4075,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-twmxefuf1pq9WeTOsJkehCnkHso\"",
-   "modified": "Mon, 14 Dec 2026 10:10:03 GMT",
+   "etag": "W/\"e87d-vkgAakCRGcm8Ogtbz9+N5E5cL0Y\"",
+   "modified": "Mon, 14 Dec 2026 10:18:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"832d0-PckOcmczFZW3j3wUJQ6C0UqI1bw\"",
-   "modified": "Mon, 14 Dec 2026 10:09:55 GMT",
+   "etag": "W/\"832d0-o/ioHewx/iofePfUmuL/bGlaY5E\"",
+   "modified": "Mon, 14 Dec 2026 10:17:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -4095,7 +4099,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:10:44Z",
+   "last_try_at": "2026-12-14T10:20:33Z",
    "alerted": false
   }
  },
@@ -4132,7 +4136,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-14T05:15:55Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-14"
@@ -4420,7 +4424,10 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 9
+    "clasificacion": 10
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 3
    }
   },
   "agotado": {},
@@ -6744,6 +6751,21 @@
   {
    "title": "El Metropolitano, de fortín a punto débil",
    "at": "2026-12-14T10:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¡Elegí al Futbolista Paraguayo del año!",
+   "at": "2026-12-14T10:20:37Z",
+   "status": "encolada"
+  },
+  {
+   "title": "¡Elegí al Futbolista Paraguayo del año!",
+   "at": "2026-12-14T10:20:33Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El tirón de pelos de Carreras a Mbappé en el banquillo",
+   "at": "2026-12-14T10:20:33Z",
    "status": "descartada"
   }
  ],
