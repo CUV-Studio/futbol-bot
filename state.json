@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T16:41:03Z",
+ "updated_at": "2026-12-14T16:51:10Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.105348,
+  "ia_costo_lista_usd": 0.108182,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -84,7 +84,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 10
+  "approvals_sent": 11
  },
  "tasks": {
   "maintenance": {
@@ -5117,6 +5117,106 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350": {
+   "dedupe_key": "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T16:51:01Z",
+   "updated_at": "2026-12-14T16:51:03Z",
+   "title": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-15T16:50:45Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom",
+      "cuerpo": "Lo que tenés que saber",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Lo que hay que saber",
+      "cuerpo": "El club también acordó la llegada de Ángel Romero.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom\n\n• El club también acordó la llegada de Ángel Romero.\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "captura",
+    "tema": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Romero y Alan Benítez",
+    "facts": [
+     "El club también acordó la llegada de Ángel Romero."
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "abcdeportespy",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "captura-fcbd",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-acuerdo-cerrado-de-cerro-porteno-con-osc"
+   },
+   "caption_ig": "⚽ Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom\n\n• El club también acordó la llegada de Ángel Romero.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): abcdeportespy; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
+   "caption_fb": "⚽ Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom\n\n• El club también acordó la llegada de Ángel Romero.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): abcdeportespy; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
+   "ref": "4EFD",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_acuerdo-cerrado-de-cerro-porteno-con-osc_202612141350/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_acuerdo-cerrado-de-cerro-porteno-con-osc_202612141350/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-acuerdo-cerrado-de-cerro-porteno-con-osc-202612141350/1-1797267064.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-acuerdo-cerrado-de-cerro-porteno-con-osc-202612141350/2-1797267066.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "4efd67a618b2",
+   "approval_msg_id": 631,
+   "approval_sent_at": "2026-12-14T16:51:10Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -5559,19 +5659,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"417b4-w2LPXyVodO2YB3F/c+QPw1+8Vyg\"",
-   "modified": "Mon, 14 Dec 2026 16:37:19 GMT",
+   "etag": "W/\"40a35-A6IA/Ev2nHUO2iQiwXJBmA8za5k\"",
+   "modified": "Mon, 14 Dec 2026 16:49:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2417-Zg961AMIyji9eHx04PglMG8RYBA\"",
+   "etag": "W/\"2350-VopvgLB9ed+st9zQWLNkkjhWYz0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "marca": {
@@ -5579,15 +5679,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bfce-2B5nwtEcBMstN57QyRZ09xEDa/E\"",
+   "etag": "W/\"bfce-peMO7WpLnJBPT9rDlzoN0pzEEA0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "espn": {
@@ -5603,15 +5703,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40a3-icrmx9I6LrREAqr3QVtzBhq2oQ4\"",
+   "etag": "W/\"3e84-uO6YKCE6oZioIZorG2CktbTgIis\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5619,7 +5719,7 @@
    "modified": "Mon, 14 Dec 2026 16:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "bbc": {
@@ -5627,23 +5727,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1340e-15W1L1wjuAr/N4yjTrqoDs9vxwg\"",
-   "modified": "Mon, 14 Dec 2026 16:39:03 GMT",
+   "etag": "W/\"1268f-9jtKcUekqcvFPPskPcipXiiTQTk\"",
+   "modified": "Mon, 14 Dec 2026 16:47:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"780a5-epzIWBT62j55WZ4sRjfGjynhg8w\"",
-   "modified": "Mon, 14 Dec 2026 16:40:27 GMT",
+   "etag": "W/\"780a5-ne40bo9ES6CZRpHtLhqlhhUYAkg\"",
+   "modified": "Mon, 14 Dec 2026 16:43:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -5651,7 +5751,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:40:59Z",
+   "last_try_at": "2026-12-14T16:50:45Z",
    "alerted": false
   }
  },
@@ -5982,8 +6082,8 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
-    "redaccion": 5,
+    "clasificacion": 59,
+    "redaccion": 7,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -9060,6 +9160,11 @@
    "title": "La Real mide las cargas en una semana de máxima exigencia entre Copa y Camp Nou",
    "at": "2026-12-14T16:30:39Z",
    "status": "descartada"
+  },
+  {
+   "title": "Liga Nacional: Atenas sigue en racha y Oberá se impuso en Mar del Plata",
+   "at": "2026-12-14T16:50:45Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9140,6 +9245,18 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-14T01:10:32Z"
+    },
+    {
+     "key": "POST:2489587",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-14T15:20:32Z"
+    },
+    {
+     "key": "POST:2514052",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-14T15:20:32Z"
     }
    ],
    "pedido": [
@@ -9194,6 +9311,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-14T12:00:40Z"
+    },
+    {
+     "key": "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-14T15:20:31Z"
     }
    ]
   },
@@ -9300,28 +9423,12 @@
  ],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {
-  "fcbd": {
-   "req": {
-    "tema": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Romero y Alan Benítez",
-    "texto": "Cerro Porteño tiene un acuerdo cerrado con Óscar Romero. | El club también acordó la llegada de Ángel Romero. | Alan Benítez jugará en la institución.",
-    "formato": "carrusel",
-    "equipo": "Cerro Porteño",
-    "fuente": "abcdeportespy",
-    "fotos": "captura-fcbd"
-   },
-   "at": "2026-12-14T16:40:58Z",
-   "origen": "captura",
-   "carpeta": "captura-fcbd",
-   "foto_motivo": "",
-   "msg_id": 626
-  }
- },
+ "pedidos_voz": {},
  "pedidos_investigar": {},
  "fotos_pendientes": {},
  "fotos_pedidas": {},
  "fotos_faltantes": {},
- "tg_update_offset": 960378495,
+ "tg_update_offset": 960378496,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9368,7 +9475,9 @@
   "Martín Montoyachelsea oct 2019.jpg": "2026-12-14",
   "Together Tifo.jpg": "2026-12-14",
   "View of the Brighton and Hove Albion FC Amex Stadium from The Drove - geograph.org.uk - 2717285.jpg": "2026-12-14",
-  "Dick Knight - Falmer opening.jpg": "2026-12-14"
+  "Dick Knight - Falmer opening.jpg": "2026-12-14",
+  "propia:captura-fcbd/captura.jpg": "2026-12-14",
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 30.JPG": "2026-12-14"
  },
  "visual_feedback": {
   "partido": {
