@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T16:51:10Z",
+ "updated_at": "2026-12-14T17:00:43Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.108182,
+  "ia_costo_lista_usd": 0.11085,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -103,7 +103,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-13",
+   "last_done_date_py": "2026-12-14",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5346,6 +5346,46 @@
     "n_slides": 3,
     "meta": {}
    }
+  },
+  {
+   "dedupe_key": "HIST:fecha-2026-12-12-2026-12-13:2026-12-14",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-14T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:fecha-2026-12-12-2026-12-13:2026-12-14",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-14T18:30:00Z",
+    "title": "Los números de la fecha",
+    "high": false,
+    "topic_key": "fecha-2026-12-12-2026-12-13",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "tema": "Los números de la fecha",
+     "facts": [
+      "El fin de semana se jugaron 9 partidos en las ligas que seguimos y hubo 28 goles.",
+      "El partido con más goles fue Rennes 4-2 Monaco (French Ligue 1).",
+      "La victoria más amplia fue Arsenal 4-1 Bournemouth (English Premier League).",
+      "Hubo 4 empates."
+     ],
+     "fuente": "resultados oficiales cargados por el bot",
+     "foto": null,
+     "equipo": "Rennes",
+     "entity": null,
+     "formato": "dato",
+     "fondos": [],
+     "topic_key": "fecha-2026-12-12-2026-12-13",
+     "serie": "numeros_de_la_fecha",
+     "etiqueta": "Números de la fecha",
+     "desde": "2026-12-12",
+     "hasta": "2026-12-13"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -5659,19 +5699,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"40a35-A6IA/Ev2nHUO2iQiwXJBmA8za5k\"",
-   "modified": "Mon, 14 Dec 2026 16:49:50 GMT",
+   "etag": "W/\"40a35-7VjKurKkBfVLRIYFvO1jEC0ARrs\"",
+   "modified": "Mon, 14 Dec 2026 16:59:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2350-VopvgLB9ed+st9zQWLNkkjhWYz0\"",
+   "etag": "W/\"223d-dxX7HWcNpkQ1qPrWeStd2LTZLPc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -5679,15 +5719,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bfce-peMO7WpLnJBPT9rDlzoN0pzEEA0\"",
+   "etag": "W/\"bfce-igpXdxuLw341QwUKJ841gZpWN0M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -5703,23 +5743,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3e84-uO6YKCE6oZioIZorG2CktbTgIis\"",
+   "etag": "W/\"40a3-clPfaYo97vdvP+2fKl9Gv4+4czs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"231fd0578024a61115aec39ad0406d3f\"",
-   "modified": "Mon, 14 Dec 2026 16:30:21 GMT",
+   "etag": "W/\"7f62f923cafd6f0b1e7929c18dddfcec\"",
+   "modified": "Mon, 14 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -5727,23 +5767,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1268f-9jtKcUekqcvFPPskPcipXiiTQTk\"",
-   "modified": "Mon, 14 Dec 2026 16:47:02 GMT",
+   "etag": "W/\"1268f-9hZ179hFW3EFozf/GrQqqHz3DyA\"",
+   "modified": "Mon, 14 Dec 2026 16:57:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"780a5-ne40bo9ES6CZRpHtLhqlhhUYAkg\"",
-   "modified": "Mon, 14 Dec 2026 16:43:54 GMT",
+   "etag": "W/\"780a5-jXNUCqVwn6kwMuuK+4UgRK2eyzg\"",
+   "modified": "Mon, 14 Dec 2026 16:57:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -5751,7 +5791,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T16:50:45Z",
+   "last_try_at": "2026-12-14T17:00:35Z",
    "alerted": false
   }
  },
@@ -6082,7 +6122,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59,
+    "clasificacion": 60,
     "redaccion": 7,
     "audio": 2
    },
@@ -9164,6 +9204,56 @@
   {
    "title": "Liga Nacional: Atenas sigue en racha y Oberá se impuso en Mar del Plata",
    "at": "2026-12-14T16:50:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El primer mensaje del Kun Agüero tras la victoria de Luciano Nakis en las elecciones de Independiente",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Buena noticia para el Bayer Leverkusen, segundo en la Bundesliga",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ángel Torres, tras el incidente en Anoeta: \"Tengo más culpa que nadie\"",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las críticas a Vozinha por su actuación en la final de la Copa Chile",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Di Carlo, post campeonato: \"El año de River fue muy bueno\" y la trama de Ponzio DT",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético se queda sin poder de reacción",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Íñigo: Nuestra preparación mental debe ser la misma que cuando fuimos a Dortmund o Anfield",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las imágenes de la comida de Navidad del Atlético con los medios",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cerezo: \"Seguiremos peleando por LaLiga, digan lo que digan\"",
+   "at": "2026-12-14T17:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atalanta - Genoa, en directo | Serie A",
+   "at": "2026-12-14T17:00:35Z",
    "status": "descartada"
   }
  ],
