@@ -28,6 +28,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("check-workflows", help="verifica que bot.yml esté activo (keepalive)")
     wr = sub.add_parser("weekly-report", help="manda ya el reporte semanal de métricas por Telegram")
     wr.add_argument("--sample", action="store_true", help="reporte de muestra con datos inventados")
+    sub.add_parser("fotos-cobertura", help="mide cuántas piezas recientes habrían ganado foto legal")
     sub.add_parser("probe", help="prueba las fuentes gratuitas/pagas con los partidos de hoy")
     sub.add_parser("meta-setup", help="token corto -> token de Página + FB_PAGE_ID/IG_USER_ID (solo por Telegram)")
     tc = sub.add_parser("token-check", help="verifica el token de Meta y avisa por Telegram")
@@ -93,6 +94,10 @@ def main(argv: list[str] | None = None) -> int:
         text = sample_report(ctx.now) if args.sample else weekly_report(ctx, save=False)
         print(text)
         ctx.notifier.send("INFO", text)
+        return 0
+    if args.cmd == "fotos-cobertura":
+        from .cobertura_fotos import run as run_cobertura
+        print("\n".join(run_cobertura(app.build_context(settings))))
         return 0
     if args.cmd == "probe":
         from .probe import run_probe

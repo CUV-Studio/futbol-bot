@@ -27,6 +27,12 @@ log = logging.getLogger(__name__)
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
+OPENVERSE = "https://api.openverse.org/v1/images/"
+# Openverse: buscador abierto (sin clave) de imágenes con licencia Creative Commons. Wikimedia ya se consulta aparte.
+OPENVERSE_SOURCES = "flickr,smithsonian,nasa,geographorg,rawpixel,stocksnap,openverse"
+OPENVERSE_LICENSES = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Dominio público"}
+FOOTBALL_TERMS = re.compile(r"\b(futbol|football|soccer|fussball|calcio|futebol|futsal|copa|liga|cup|league|"
+                            r"conmebol|fifa|world cup|mundial|eliminatorias|stadium|estadio|hinchada|fans)\b", re.I)
 UA = "football-news-bot/1.0 (open-source; contacto en el repositorio)"
 FOOTBALL_OCCUPATIONS = {"Q937857", "Q628099"}   # futbolista, entrenador de fútbol
 HUMAN = "Q5"
@@ -89,10 +95,11 @@ class Photo:
     author: str
     license: str
     tags: str = ""     # título + categorías de Commons, normalizados (para la prueba de pertinencia)
+    source: str = "Wikimedia Commons"   # dónde está alojada (Flickr, Wikimedia Commons...), se muestra en el crédito
 
     @property
     def credit(self) -> str:
-        return f"Foto: {self.author} / {self.license} · Wikimedia Commons"
+        return f"Foto: {self.author} / {self.license} · {self.source}"
 
 
 def natural_grade(img: Any, width: int = 1080) -> Any:
@@ -170,17 +177,21 @@ class PhotoFinder:
         key = fold(name) + (f"@{team_qid}" if team_qid else "")
         if len(key) < 4 or len(key.split()) < 2 and len(key) < 6:
             return None
-        if key in self.index:
-            hit = self.index[key]
-            return Photo(**hit) if hit else None
+        if key in self.index and self.index[key]:
+            return Photo(**self.index[key])
         if self.offline:
-            return None
+            return Photo(**self.index[key]) if self.index.get(key) else None
         photo: Photo | None = None
-        try:
-            photo = self._lookup(name, team_qid)
-        except (httpx.HTTPError, ValueError, KeyError) as exc:
-            log.info("foto de %s: búsqueda falló (%s)", name, type(exc).__name__)
-            return None   # no se cachea el error de red: se reintenta en otro run
+        if key not in self.index:   # un "no encontrado" viejo no repite Wikidata, pero sí prueba Openverse
+            try:
+                photo = self._lookup(name, team_qid)
+            except (httpx.HTTPError, ValueError, KeyError) as exc:
+                log.info("foto de %s: búsqueda falló (%s)", name, type(exc).__name__)
+                return None   # no se cachea el error de red: se reintenta en otro run
+        if photo is None:   # respaldo: CC de Flickr/Openverse solo con el nombre completo y contexto de fútbol
+            photo = self.person_photo_openverse(name)
+            if photo:
+                log.info("foto de %s desde %s", name, photo.source)
         self.index[key] = asdict(photo) if photo else None
         self._save()
         return photo
@@ -220,6 +231,13 @@ class PhotoFinder:
             photo = self._commons(name, file)
             if photo:
                 return photo
+        # sin P18 (o con licencia no libre): fotos de la categoría de Commons de ESA persona (P373)
+        want_words = fold(name).split()
+        for cat in [c for c in [((x.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+                                for x in claims.get("P373", [])] if isinstance(c, str)][:1]:
+            for ph in self.search_backgrounds(f"cat:{cat}", limit=6):
+                if all(w in ph.tags for w in want_words[-1:]):
+                    return Photo(**{**asdict(ph), "subject": name})
         return None
 
     def _commons(self, subject: str, file: str) -> Photo | None:
@@ -371,8 +389,8 @@ class PhotoFinder:
                 "clshow": "!hidden", "cllimit": "max",
                 "iiprop": "url|extmetadata|mime|size", "iiurlwidth": 1200})
         except (httpx.HTTPError, ValueError) as exc:
-            log.info("fondos '%s': búsqueda falló (%s)", query, type(exc).__name__)
-            return []
+            log.info("fondos '%s': Commons falló (%s), pruebo Openverse", query, type(exc).__name__)
+            return [] if query.startswith("cat:") else self.openverse(query, limit)   # sin cachear: se reintenta
         pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: int(p.get("index", 99)))
         out: list[Photo] = []
         for page in pages:
@@ -391,9 +409,73 @@ class PhotoFinder:
                     out.append(photo)
             if len(out) >= limit:
                 break
+        if len(out) < limit and not query.startswith("cat:"):
+            known = {p.file for p in out}
+            out += [p for p in self.openverse(query, limit - len(out)) if p.file not in known]
         self.index[key] = [asdict(p) for p in out]
         self._save()
         return out
+
+    # ---- Openverse (CC de Flickr y otras fuentes, con autor y licencia) ------------------------
+    def openverse(self, query: str, limit: int = 12, min_width: int = 900) -> list[Photo]:
+        """Fotos con licencia CC (BY, BY-SA, CC0, dominio público; nunca NC ni ND) de Openverse. Con caché.
+        Devuelve solo fotos con autor, enlace de origen y tamaño usable. La licencia se verifica en cada resultado."""
+        key = "ov:" + fold(query)
+        if key in self.index:
+            return [Photo(**p) for p in self.index[key] or []]
+        if self.offline:
+            return []
+        try:
+            data = self._get_plain(OPENVERSE, {
+                "q": query, "license": ",".join(OPENVERSE_LICENSES), "source": OPENVERSE_SOURCES,
+                "category": "photograph", "page_size": 30, "mature": "false", "extension": "jpg"})
+        except (httpx.HTTPError, ValueError) as exc:
+            log.info("openverse '%s': falló (%s)", query, type(exc).__name__)
+            return []
+        out: list[Photo] = []
+        for r in data.get("results", []) or []:
+            lic = str(r.get("license") or "").lower()
+            if lic not in OPENVERSE_LICENSES:
+                continue
+            w, h = int(r.get("width") or 0), int(r.get("height") or 0)
+            url = str(r.get("url") or "")
+            if (w and w < min_width) or (h and h < 500) or not url.startswith("https://"):
+                continue
+            title = str(r.get("title") or "")
+            if BG_SKIP.search(title):
+                continue
+            author = clean_author(str(r.get("creator") or ""))
+            if author == "autor desconocido" and lic in ("by", "by-sa"):
+                continue   # CC BY exige nombrar al autor
+            name = OPENVERSE_LICENSES[lic] + (f" {r.get('license_version')}" if lic in ("by", "by-sa") else "")
+            tags = " ".join(str(t.get("name", "")) for t in (r.get("tags") or []) if isinstance(t, dict))
+            src = {"flickr": "Flickr"}.get(str(r.get("source") or ""), str(r.get("source") or "Openverse").title())
+            out.append(Photo(subject=query, file=f"ov:{r.get('id')}", url=url, author=author, license=name,
+                             tags=fold(f"{title} {tags}"), source=src))
+            if len(out) >= limit:
+                break
+        self.index[key] = [asdict(p) for p in out]
+        self._save()
+        return out
+
+    def _get_plain(self, url: str, params: dict[str, Any]) -> dict[str, Any]:
+        r = self.client.get(url, params=params)
+        r.raise_for_status()
+        data = r.json()
+        return data if isinstance(data, dict) else {}
+
+    def person_photo_openverse(self, name: str, team: str = "") -> Photo | None:
+        """Foto de una persona SOLO si el título/etiquetas nombran su nombre completo Y hablan de fútbol (o de su club):
+        evita la cara de un homónimo. Sin coincidencia exacta, None."""
+        want = fold(name).split()
+        if len(want) < 2:
+            return None
+        for ph in self.openverse(f"{name} futbol"):
+            hay = f" {ph.tags} "
+            if all(f" {w} " in hay for w in want) and (
+                    FOOTBALL_TERMS.search(hay) or (team and is_relevant(ph, [team]))):
+                return ph
+        return None
 
     def _from_info(self, subject: str, file: str, info: dict[str, Any]) -> Photo | None:
         meta = info.get("extmetadata") or {}
@@ -631,8 +713,10 @@ class Visuals:
                  generic: list[str] | None = None, generic_pillars: list[str] | None = None,
                  styles: list[str] | None = None, cover_style: str = "natural",
                  aliases: dict[str, str] | None = None, own_roots: list[Path] | None = None,
-                 covers: dict[str, str] | None = None) -> None:
+                 covers: dict[str, str] | None = None, club_colors: dict[str, list[str]] | None = None) -> None:
         self.photos = photos
+        self.club_colors = {fold(k): [str(c) for c in v][:2] for k, v in (club_colors or {}).items()
+                            if re.fullmatch(r"#[0-9A-Fa-f]{6}", str(v[0])) and len(v) >= 2}
         # Portada elegida a mano por club (archivo de Commons): pisa la foto de Wikidata, que puede estar vieja
         # (p. ej. Cerro Porteño: la Wikidata muestra la Olla anterior a la remodelación de 2017).
         self.covers = {fold(k): str(v) for k, v in (covers or {}).items()}
@@ -942,6 +1026,12 @@ class Visuals:
         if has_photo:
             extra["visual_source"] = str(data.get("visual_source") or "propia")
         extra.setdefault("visual_source", "bosquejo")
+        if extra["visual_source"] == "bosquejo" and not data.get("colores_club"):
+            for name in teams:   # colores del club para la silueta "Ilustración conceptual"
+                cols = self.club_colors.get(fold(self.aliases.get(fold(name), name)))
+                if cols:
+                    extra["colores_club"] = cols
+                    break
         if set(extra) == {"tema_visual", "visual_source"}:
             log.info("sin foto ni escudo libres para %s: ilustración propia '%s'", pillar, extra["tema_visual"])
         return extra
