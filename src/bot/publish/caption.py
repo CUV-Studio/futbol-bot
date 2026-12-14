@@ -1,7 +1,7 @@
 """Caption de Instagram/Facebook: hashtags con tildes y ñ, UNA sola línea de créditos de fotos y tope de largo.
 
-Prioridad cuando no entra en 2200 caracteres: texto principal y fuente > hashtags (se recortan de atrás) > créditos
-abreviados. Los créditos se reemplazan en cada render (antes se sumaban una vez por render y se repetían 8 veces).
+Prioridad cuando no entra en 2200 caracteres: texto principal, fuente y créditos (todos los autores: las licencias CC
+lo exigen) > hashtags (se recortan de atrás). Los créditos se reemplazan en cada render (antes se sumaban una vez por render y se repetían 8 veces).
 """
 
 from __future__ import annotations
@@ -10,8 +10,6 @@ import re
 import unicodedata
 
 CAPTION_MAX = 2200
-MIN_TAGS = 3
-MAX_AUTHORS = 4
 CREDIT_RE = re.compile(r"\n*📷 [^\n]*")
 SOURCE_RE = re.compile(r"\n\n📰 Fuente: [^\n]*$")
 WORD_RE = re.compile(r"[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]*|[a-záéíóúüñ]+|\d+")
@@ -65,24 +63,20 @@ def credit_items(chunks: list[str]) -> list[Item]:
     return list(seen.values())
 
 
-def credit_line(items: list[Item], short: bool = False) -> str:
-    """'Fotos (editadas): A (CC BY 2.0), B (CC0) · Wikimedia Commons'. Con más de 4 autores: 3 y «N más» + licencias.
-    Si todas son de Commons se dice una vez al final; si hay propias mezcladas, cada una lleva su fuente."""
+def credit_line(items: list[Item]) -> str:
+    """'Fotos (editadas): A, B (CC BY 2.0); C (CC0) · Wikimedia Commons'. Nombra SIEMPRE a todos los autores (CC BY y
+    CC BY-SA lo exigen), una vez cada uno y con las licencias agrupadas. Si todas son de Commons se dice una vez al
+    final; si hay propias mezcladas, cada grupo lleva su fuente."""
     if not items:
         return ""
     head = "Foto (editada): " if len(items) == 1 else "Fotos (editadas): "
-    shown = items if not short and len(items) <= MAX_AUTHORS else items[:MAX_AUTHORS - 1]
     all_commons = all(c for _, _, c in items)
-
-    def one(a: str, lic: str, commons: bool) -> str:
-        inner = ", ".join(x for x in (lic, "Wikimedia Commons" if commons and not all_commons else "") if x)
-        return f"{a} ({inner})" if inner else a
-
-    body = ", ".join(one(*it) for it in shown)
-    if len(shown) < len(items):
-        lics = list(dict.fromkeys(lic for _, lic, _ in items[len(shown):] if lic))
-        body += f" y {len(items) - len(shown)} más" + (f" (licencias: {', '.join(lics)})" if lics else "")
-    return head + body + (" · Wikimedia Commons" if all_commons else "")
+    groups: dict[str, list[str]] = {}
+    for author, lic, commons in items:
+        label = ", ".join(x for x in (lic, "Wikimedia Commons" if commons and not all_commons else "") if x)
+        groups.setdefault(label, []).append(author)
+    parts = [f"{', '.join(names)} ({label})" if label else ", ".join(names) for label, names in groups.items()]
+    return head + "; ".join(parts) + (" · Wikimedia Commons" if all_commons else "")
 
 
 # ---- armado con tope de largo ----------------------------------------------------------------------------------
@@ -96,34 +90,28 @@ def split_caption(caption: str) -> tuple[str, list[str]]:
     return base, []
 
 
-def compose(head: str, tags: list[str], credits: str = "", limit: int = CAPTION_MAX,
-            short_credits: str = "") -> str:
-    def join(h: str, t: list[str], c: str) -> str:
-        return "\n\n".join(p for p in (h, " ".join(t), f"📷 {c}" if c else "") if p)
+def compose(head: str, tags: list[str], credits: str = "", limit: int = CAPTION_MAX) -> str:
+    """Si no entra: primero se recortan hashtags (de atrás), después el texto principal; los créditos y la fuente se
+    conservan siempre (las licencias CC exigen nombrar al autor)."""
+    def join(h: str, t: list[str]) -> str:
+        return "\n\n".join(p for p in (h, " ".join(t), f"📷 {credits}" if credits else "") if p)
 
     tags = list(tags)
-    if len(join(head, tags, credits)) > limit and short_credits:
-        credits = short_credits
-    while len(join(head, tags, credits)) > limit and len(tags) > MIN_TAGS:
+    while len(join(head, tags)) > limit and tags:
         tags.pop()
-    if len(join(head, tags, credits)) > limit and credits:
-        credits = ""   # sin lugar: el texto principal y la fuente van primero
-        if short_credits:
-            credits = short_credits if len(join(head, tags, short_credits)) <= limit else ""
-    over = len(join(head, tags, credits)) - limit
+    over = len(join(head, tags)) - limit
     if over > 0:   # recorta el texto principal, nunca la línea de fuente
         m = SOURCE_RE.search(head)
         tail = m.group(0) if m else ""
         main = head[:m.start()] if m else head
-        main = main[:max(0, len(main) - over - 1)].rstrip() + "…"
-        head = main + tail
-    return join(head, tags, credits)[:limit]
+        head = main[:max(0, len(main) - over - 1)].rstrip() + "…" + tail
+    return join(head, tags)[:limit]
 
 
 def with_credits(caption: str, items: list[Item], limit: int = CAPTION_MAX) -> str:
     """Pone UNA línea de créditos en la caption (reemplazando la anterior, si había)."""
     head, tags = split_caption(caption)
-    return compose(head, tags, credit_line(items), limit, credit_line(items, short=True))
+    return compose(head, tags, credit_line(items), limit)
 
 
 def normalize_caption(caption: str, limit: int = CAPTION_MAX) -> str:
@@ -140,4 +128,4 @@ def normalize_caption(caption: str, limit: int = CAPTION_MAX) -> str:
     vocab = accent_map(head)
     tags = [f"#{t}" for t in dict.fromkeys(clean_tag(x, vocab) for x in tags) if t]
     items = credit_items(chunks)
-    return compose(head, tags, credit_line(items), limit, credit_line(items, short=True))
+    return compose(head, tags, credit_line(items), limit)

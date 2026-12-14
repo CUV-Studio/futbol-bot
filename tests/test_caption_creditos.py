@@ -25,8 +25,7 @@ def _data(n: int) -> dict[str, object]:
 def test_creditos_en_una_sola_linea_sin_repetir_autores() -> None:
     line = photo_credits(_data(8))
     assert line.count("James Boyes") == 1 and line.count("Autor1") == 1 and "\n" not in line
-    assert line == ("Fotos (editadas): James Boyes from UK (CC BY 2.0), Autor0 (CC BY 2.0), Autor1 (CC BY 2.0), "
-                    "Autor2 (CC BY 2.0) · Wikimedia Commons")
+    assert line == "Fotos (editadas): James Boyes from UK, Autor0, Autor1, Autor2 (CC BY 2.0) · Wikimedia Commons"
 
 
 def test_re_render_reemplaza_la_linea_en_vez_de_sumar() -> None:
@@ -38,21 +37,24 @@ def test_re_render_reemplaza_la_linea_en_vez_de_sumar() -> None:
     assert cap.startswith("Diego Gómez brilló") and "📰 Fuente: La Nación" in cap
 
 
-def test_mas_de_cuatro_autores_se_abrevia_y_conserva_licencias() -> None:
+def test_nombra_a_todos_los_autores_con_licencias_agrupadas() -> None:
     items = [(f"Autor{i}", "CC BY 2.0" if i % 2 else "CC0", True) for i in range(7)]
     line = credit_line(items)
-    assert "y 4 más" in line and "licencias: " in line and line.endswith("· Wikimedia Commons")
-    assert line.count("Autor") == 3
+    assert all(f"Autor{i}" in line for i in range(7)) and "más" not in line
+    assert line == ("Fotos (editadas): Autor0, Autor2, Autor4, Autor6 (CC0); Autor1, Autor3, Autor5 (CC BY 2.0) "
+                    "· Wikimedia Commons")
+    mixed = credit_line([("Ana", "CC0", True), ("ABC Color", "", False)])
+    assert mixed == "Fotos (editadas): Ana (CC0, Wikimedia Commons); ABC Color"
 
 
-def test_tope_de_largo_prioriza_texto_y_fuente() -> None:
-    head = "x" * 2100 + "\n\n📰 Fuente: La Nación"
+def test_tope_de_largo_recorta_hashtags_antes_que_creditos() -> None:
     items = [(f"Autor {i}", "CC BY-SA 4.0", True) for i in range(6)]
+    head = "x" * 2080 + "\n\n📰 Fuente: La Nación"
     out = with_credits(head + "\n\n#A #B #C #D #E #F", items)
-    assert len(out) <= CAPTION_MAX and "📰 Fuente: La Nación" in out and out.count("📷") <= 1
+    assert len(out) <= CAPTION_MAX and "Autor 5" in out and "📰 Fuente: La Nación" in out and "#A" not in out
     long_head = "y" * 2500 + "\n\n📰 Fuente: ABC"
-    cut = compose(long_head, ["#A", "#B", "#C", "#D"], "Foto: X")
-    assert len(cut) <= CAPTION_MAX and "📰 Fuente: ABC" in cut and "…" in cut
+    cut = compose(long_head, ["#A", "#B"], "Foto: X")
+    assert len(cut) <= CAPTION_MAX and "📰 Fuente: ABC" in cut and "…" in cut and "📷 Foto: X" in cut
 
 
 def test_hashtags_con_tildes_segun_el_texto() -> None:
@@ -84,4 +86,4 @@ def test_normaliza_el_formato_viejo_de_creditos() -> None:
            "📷 Fotos: Pedro (CC BY-SA 2.0), Luis (CC0) · Wikimedia Commons · editadas")
     out = normalize_caption(old)
     assert out.count("📷") == 1 and out.count("Luis") == 1
-    assert out.endswith("Fotos (editadas): Ana (CC BY 2.0), Luis (CC0), Pedro (CC BY-SA 2.0) · Wikimedia Commons")
+    assert out.endswith("Fotos (editadas): Ana (CC BY 2.0); Luis (CC0); Pedro (CC BY-SA 2.0) · Wikimedia Commons")
