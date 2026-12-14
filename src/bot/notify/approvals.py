@@ -72,7 +72,7 @@ GUIDE_TEXT = (
     "PEDIDO POR TEXTO:\npedido: tema | dato | dato\nformato: post/carrusel/dato/alerta\nequipo: Olimpia\n"
     "fuente: ABC Color\nlink: https://…\n\n"
     "PEDIDO POR AUDIO (máx. 3 min): «Haceme un carrusel. Tema… Datos… Equipo… Fuente…» → el bot responde "
-    "«Entendí» → tocá ✅ pedido #xxxx. Por voz NO: alerta de mercado, link, fotos ni comandos.\n\n"
+    "«Entendí» → tocá ✅ pedido #xxxx. Por voz también: alerta de mercado (jugador, fuentes y cifra). Por voz NO: link, fotos ni comandos.\n\n"
     "FOTO: mandala con el pie «foto: Nombre o equipo | crédito: ABC Color».\n"
     "CAPTURA de noticia: mandala sola → ✅ pedido #xxxx.\n\n"
     "Las respuestas tardan ~10 min. Nada sale sin tu ✅."
