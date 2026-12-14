@@ -2,89 +2,21 @@
  "schema_version": 1,
  "updated_at": "2026-12-14T02:50:30Z",
  "daily": {
-  "date_py": "2026-12-13",
-  "published_count": 9,
-  "published_high_post": 2,
-  "last_published_at": "2026-12-14T01:11:00Z",
-  "anthropic_cost_usd": 0.05503,
-  "ia_costo_lista_usd": 1.009612,
+  "date_py": "2026-12-14",
+  "published_count": 0,
+  "published_high_post": 0,
+  "last_published_at": null,
+  "anthropic_cost_usd": 0.0,
+  "ia_costo_lista_usd": 0.002738,
   "apifootball_remaining": null,
   "discarded": [
    {
-    "key": "HIST:olimpia-libertadores-1979:2026-12-13",
-    "reason": "redacción: Gemini sin respuesta (ReadTimeout)"
-   },
-   {
-    "key": "HIST:olimpia-libertadores-1979:2026-12-13",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:paraguay-sudamericano-1953:2026-12-13",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:olimpia-tres-libertadores:2026-12-13",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131422",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "POST:2489583",
-    "reason": "sin resultado final dentro de la ventana de sondeo"
-   },
-   {
-    "key": "POST:2646432",
-    "reason": "sin resultado final dentro de la ventana de sondeo"
-   },
-   {
-    "key": "HIST:pele-tres-mundiales:2026-12-13",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "PREVIA:2494145",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "PREVIA:2506324",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:53ead28beaa4a5673bdb45e20b7c8cf9f4b3dc49",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:a661d6a6d4fa0f6c4e601049582349edc1c94bad",
-    "reason": "redacción: NEWS:a661d6a6d4fa0f6c4e601049582349edc1c94bad: números que no están en los datos: 7; nombres que no están en la fuente: Podrán, Dejanos, Buscarán"
-   },
-   {
-    "key": "HIST:chilavert-arquero-goleador:2026-12-13",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "POST:2489582",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "POST:2514055",
-    "reason": "caducado en cola"
+    "key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
+    "reason": "redacción: NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e: nombres que no están en la fuente: Balance, Nuevos"
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 16
+  "approvals_sent": 0
  },
  "tasks": {
   "maintenance": {
@@ -2795,7 +2727,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -3310,46 +3242,6 @@
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-14T03:02:28Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-14T03:02:28Z",
-    "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
-     "summary": "Fideo posteó un mensaje de fin de año en el que mostró su orgullo por el 2026 del Canalla y, al mismo tiempo, confirmó su continuidad: \"Tenemos más objetivos por delante\".",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Ángel Di María",
-      "Rosario Central",
-      "River Plate"
-     ],
-     "published": "2026-12-14T00:02:28Z",
-     "texto_fuente": "Fideo posteó un mensaje de fin de año en el que mostró su orgullo por el 2026 del Canalla y, al mismo tiempo, confirmó su continuidad: \"Tenemos más objetivos por delante\".\nEl mensaje de Di María luego de la final perdida con River (REUTERS/Rodrigo Valle).\nEl año para Rosario Central llegó a su fin. El Canalla cerró el 2026 con la derrota ante River en la final del Torneo Clausura , perdiéndose la chance de salir campeón. Pero, si bien el cierre de la temporada no fue el esperado, Ángel Di María se mostró orgulloso por el año que tuvo el conjunto rosarino.\nA menos de 24 horas de la derrota en la definición del campeonato, Fideo realizó un posteo en el que sacó pecho por el 2026 de Central: \"Un año en que nos propusimos muchos objetivos y que varios de ellos los conseguimos , mientras que en otros llegamos hasta el último día\", es la definición que le puso el ofensivo a la temporada del Canalla.\nY acto seguido destacó: \"Sólo tengo palabras de agradecimiento a este grupo de jugadores, que hizo que el club siga este año creciendo a pasos agigantados. Un grupo de chicos que cada partido dejó la vida por estos colores\". Claro que también les agradeció \"a la gente, al hincha, al que cada día nos demostró su amor y cariño, fuera del Gigante y en cualquier parte de Rosario\".\nEs así que destacó: \"Qué hermoso que es ser de Central. Qué lindo es poder vivir estos momentos\", antes de confirmar que seguirá en el club: \"El año que viene tenemos muchos más objetivos por delante y quédense tranquilos que vamos a seguir dejando la vida por cada uno de ellos\" , prometió en unas líneas que generan una gran alegría en el Canalla, sobre todo luego de que, después de la eliminación ante Corinthians en la Copa Libertadores, pusiera en duda su continuidad.\nAsí, sin hacer referencia directa a la final perdida con River, Di María valoró lo conseguido por Rosario Central en este año y se ilusiona con seguir consiguiendo victorias y títulos en el 2027 que se viene.\nUna publicación compartida por Ángel Di María (@angeldimariajm)\nComentar las notas de Olé es exclusivo para usuarios logueados.",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
    "pillar": "NOTICIA",
@@ -3875,19 +3767,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-nDbcAlrbYQeKEy3520H6GW1JFkM\"",
-   "modified": "Mon, 14 Dec 2026 02:47:52 GMT",
+   "etag": "W/\"34129-qyira88jKfxw0aJWqyNCU+zpAhg\"",
+   "modified": "Mon, 14 Dec 2026 02:58:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a7-/1R0X33grP3aeIrN9T4XDOyle1E\"",
+   "etag": "W/\"20d6-10NAp0Raw0blpVfmh1PmpsNDKn0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -3895,7 +3787,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "as": {
@@ -3903,7 +3795,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -3919,7 +3811,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "as_int": {
@@ -3927,7 +3819,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3935,7 +3827,7 @@
    "modified": "Mon, 14 Dec 2026 02:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3943,23 +3835,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-dujtA1rB3TQYo29DMF3FC0U1WNg\"",
-   "modified": "Mon, 14 Dec 2026 02:43:18 GMT",
+   "etag": "W/\"ab95-OlxJ/D9ehHjwrXDXcNaW03hue0U\"",
+   "modified": "Mon, 14 Dec 2026 02:58:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92a9d-WURf1T0bMc+62GUOXXB24+l08Z4\"",
-   "modified": "Mon, 14 Dec 2026 02:45:52 GMT",
+   "etag": "W/\"92c46-5ZvHHBC0JXmvhSSjk7kjn6PTIzs\"",
+   "modified": "Mon, 14 Dec 2026 02:57:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -3967,7 +3859,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:50:26Z",
+   "last_try_at": "2026-12-14T03:00:45Z",
    "alerted": false
   }
  },
@@ -4003,7 +3895,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
@@ -4292,7 +4184,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 63,
-    "redaccion": 15,
+    "redaccion": 17,
     "audio": 6
    }
   },
