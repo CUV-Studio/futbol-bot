@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T11:20:38Z",
+ "updated_at": "2026-12-14T11:30:36Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T11:11:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.051217,
+  "ia_costo_lista_usd": 0.052301,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -4755,7 +4755,48 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:fc2f44ad328ba57ee5ebc89abbab12550f7d3767",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-14T14:14:01Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:fc2f44ad328ba57ee5ebc89abbab12550f7d3767",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-14T14:14:01Z",
+    "title": "El Chelo Díaz se retiró campeón con Gago: de la histórica banana a verdugo de Argentina",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El Chelo Díaz se retiró campeón con Gago: de la histórica banana a verdugo de Argentina",
+     "summary": "El volante chileno cerró su carrera siendo campeón con la U de Chile y después de más de dos décadas en las que dejó una huella imborrable en el fútbol sudamericano.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Marcelo Díaz",
+      "Fernando Gago",
+      "Universidad de Chile"
+     ],
+     "published": "2026-12-14T11:14:01Z",
+     "texto_fuente": "El volante chileno cerró su carrera siendo campeón con la U de Chile y después de más de dos décadas en las que dejó una huella imborrable en el fútbol sudamericano.\nSe retira el Chelo Díaz, bicampeón de América y de gran paso por Racing.\nLos hinchas de Racing difícilmente olviden aquella imagen de Marcelo Díaz con una banana en pleno clásico ante Independiente . Tampoco los que sufrieron las dos finales de la Copa América frente a Chile. Protagonista de grandes historias a lo largo de su carrera, el Chelo tuvo un último capítulo especial en el fútbol profesional .\nA sus 39 años, Díaz colgó los botines este domingo tras consagrarse campeón de la Copa Chile con Universidad de Chile, equipo dirigido por Fernando Gago . Los azules vencieron 3-2 por penales a Colo Colo, luego de igualar 1-1, y conquistaron su séptimo trofeo en dicha competencia .\nAunque no sumó minutos en la final, el mediocampista se despidió con una sonrisa: \" Me voy feliz. No podría haberlo terminado de otra manera \". El Chelo, quien había anunciado su retiro el pasado 13 de agosto, culminó una trayectoria de 613 encuentros, 34 goles y 16 títulos .\nDurante su paso por Racing, Díaz fue una pieza importante del equipo de Eduardo Coudet que conquistó la Superliga 2018/19 y el Trofeo de Campeones 2019 . Sin embargo, su momento más recordado en Avellaneda llegó el 9 de febrero de 2020 , bajo la conducción de Sebastián Beccacece.\nCon la Academia en inferioridad numérica por las expulsiones de Gabriel Arias y Leonardo Sigali, el chileno protagonizó una de las imágenes más icónicas del clásico: se comió una banana en pleno partido para contrarrestar el desgaste físico . Poco después, marcó el gol del triunfo por 1-0 ante el Rojo .\nCuriosamente, aquel fue el único tanto que convirtió en los 46 encuentros que disputó con la camiseta de Racing , donde dejó un gran recuerdo entre los hinchas.\nGol de M. Díaz (S). Racing 1 - Independiente 0. Fecha 19, Superliga 2019/2020. Video: Fox Sports\nDíaz también fue uno de los integrantes de la Generación Dorada de Chile, con la que disputó el Mundial de Brasil 2014 y conquistó las Copas América de 2015 y 2016 , ambas tras vencer a la Argentina de Lionel Messi en la definición por penales.\nFormado en Universidad de Chile, donde conquistó la Copa Sudamericana 2011, el mediocampista también tuvo experiencia en el fútbol europeo con Basilea de Suiza, Hamburgo de Alemania y Celta de Vigo de España. Además, vistió las camisetas de Pumas de México y Libertad de Paraguay",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/america/chelo-diaz-campeon-universidad-chile-copa-verdugo-seleccion-argentina-gol-racing-independiente-fernando-gago_0_mPap63HHOi.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/america/chelo-diaz-campeon-universidad-chile-copa-verdugo-seleccion-argentina-gol-racing-independiente-fernando-gago_0_mPap63HHOi.html"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4984,19 +5025,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38f3b-ntxVzooy0GVrUO5FBLb25egJXuE\"",
-   "modified": "Mon, 14 Dec 2026 11:15:16 GMT",
+   "etag": "W/\"3a038-xhMla0KiR7ArVpvSNvW9VgMsqu0\"",
+   "modified": "Mon, 14 Dec 2026 11:28:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"212f-6t9aLOeEbYQhGdx3ZgC3+tZVgrg\"",
+   "etag": "W/\"21ff-xLguGSfMB7rH0QlLXT5H2Y4wKsg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "marca": {
@@ -5004,7 +5045,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "as": {
@@ -5012,7 +5053,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "espn": {
@@ -5028,7 +5069,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "as_int": {
@@ -5036,7 +5077,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5044,7 +5085,7 @@
    "modified": "Mon, 14 Dec 2026 11:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "bbc": {
@@ -5052,23 +5093,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e87a-sWdKCzw5hZjww5Bl/tW8Sql51EY\"",
-   "modified": "Mon, 14 Dec 2026 11:20:03 GMT",
+   "etag": "W/\"f977-NF92KfVRXbDtkjoEoLdAHfWSO74\"",
+   "modified": "Mon, 14 Dec 2026 11:29:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"808dc-+YfqOhUwRWtMd/hFvdqFVnAPiEU\"",
-   "modified": "Mon, 14 Dec 2026 11:17:31 GMT",
+   "etag": "W/\"7ffd8-13VWvWaEqcDWPP1Z/OspTURJJP4\"",
+   "modified": "Mon, 14 Dec 2026 11:28:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -5076,7 +5117,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T11:20:35Z",
+   "last_try_at": "2026-12-14T11:30:32Z",
    "alerted": false
   }
  },
@@ -5407,7 +5448,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18,
+    "clasificacion": 19,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -7898,6 +7939,21 @@
    "title": "Milito quedó a un paso de la gloria: su Chivas perdió la final de la Liga MX frente a Cruz Azul y ahora deberá definir su futuro",
    "at": "2026-12-14T11:20:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "Las ocho selecciones que siguen en carrera en el Interligas",
+   "at": "2026-12-14T11:30:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Chelo Díaz se retiró campeón con Gago: de la histórica banana a verdugo de Argentina",
+   "at": "2026-12-14T11:30:36Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El Chelo Díaz se retiró campeón con Gago: de la histórica banana a verdugo de Argentina",
+   "at": "2026-12-14T11:30:32Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
