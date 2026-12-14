@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T10:41:10Z",
+ "updated_at": "2026-12-14T10:56:10Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045201,
+  "ia_costo_lista_usd": 0.046926,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -48,7 +48,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4
+  "approvals_sent": 5
  },
  "tasks": {
   "maintenance": {
@@ -4658,6 +4658,96 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "NEWS:3c23325d77c72243188ccd6bf686a658a6c68279": {
+   "dedupe_key": "NEWS:3c23325d77c72243188ccd6bf686a658a6c68279",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T10:56:01Z",
+   "updated_at": "2026-12-14T10:56:06Z",
+   "title": "Terremoto Mundial por Netflix",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-14T12:55:57Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Terremoto Mundial por Netflix",
+      "cuerpo": "Netflix compró los derechos de 2030 en EE UU y España. FOX y cadenas tradicionales emitieron un comunicado de repulsa.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Netflix compró los derechos de 2030 en EE UU y España agitando el mercado televisivo. FOX y demás cadenas tradicionales lanzaron un comunicado de repulsa. 🎬⚽",
+    "hashtags": [
+     "Netflix",
+     "FOX",
+     "FutbolMundial",
+     "DerechosTelevisivos",
+     "Mundial2030"
+    ],
+    "datos_usados": [
+     "Netflix compró derechos de 2030 en EE UU y España",
+     "Comunicado conjunto de repulsa de FOX y cadenas tradicionales"
+    ]
+   },
+   "data": {
+    "title": "Terremoto Mundial por Netflix",
+    "summary": "La compra de los derechos de 2030 en EE UU y España por parte de la plataforma de streaming agita el mercado televisivo. Comunicado conjunto de repulsa de FOX y demás cadenas tradicionales.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "as_int"
+    ],
+    "categoria": "otro",
+    "entidades": [
+     "Netflix",
+     "FOX"
+    ],
+    "published": "2026-12-14T09:55:57Z",
+    "texto_fuente": "",
+    "fuente": "AS",
+    "link": "https://as.com/futbol/internacional/terremoto-mundial-por-netflix-f202612-n/"
+   },
+   "caption_ig": "Netflix compró los derechos de 2030 en EE UU y España agitando el mercado televisivo. FOX y demás cadenas tradicionales lanzaron un comunicado de repulsa. 🎬⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Netflix #FOX #FutbolMundial #DerechosTelevisivos #Mundial2030",
+   "caption_fb": "Netflix compró los derechos de 2030 en EE UU y España agitando el mercado televisivo. FOX y demás cadenas tradicionales lanzaron un comunicado de repulsa. 🎬⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Netflix #FOX #FutbolMundial",
+   "ref": "966C",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_3c23325d77c72243188ccd6bf686a658a6c68279/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/NEWS-3c23325d77c72243188ccd6bf686a658a6c68279/1-1797245766.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "966c7e6a3e49",
+   "approval_msg_id": 555,
+   "approval_sent_at": "2026-12-14T10:56:10Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [],
@@ -4877,19 +4967,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"37e11-HWP09ZdJvtR/SMs2KOiJwflX2yY\"",
-   "modified": "Mon, 14 Dec 2026 10:39:45 GMT",
+   "etag": "W/\"37e0e-/BtL4JuH/Ln24QBUCZk3iB/ubiw\"",
+   "modified": "Mon, 14 Dec 2026 10:47:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a9-ubHV8z5O2Aufrvw8tkcjH+7UVvw\"",
+   "etag": "W/\"20a9-S/J+3ajXUyr4SxsN79kGoaM5SOk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "marca": {
@@ -4897,7 +4987,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "as": {
@@ -4905,7 +4995,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "espn": {
@@ -4921,15 +5011,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"424e-LRtsdszVzRpKMHnRdwtObqThEJ8\"",
+   "etag": "W/\"40b1-TxbSZAajFEEA7HmkO/+nEdzP6j0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4937,7 +5027,7 @@
    "modified": "Mon, 14 Dec 2026 10:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "bbc": {
@@ -4945,23 +5035,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e87d-PghuafHNbZsg6+5LINEz2dIEkjU\"",
-   "modified": "Mon, 14 Dec 2026 10:37:03 GMT",
+   "etag": "W/\"e87a-kqv/Vm0od1bPyxk6DyB28aBlCVs\"",
+   "modified": "Mon, 14 Dec 2026 10:50:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81d48-XHjuiR8qx/nD/KR5zbNWq6H2yM0\"",
-   "modified": "Mon, 14 Dec 2026 10:40:29 GMT",
+   "etag": "W/\"808f2-ldIYQCSJ7MIKQbmBtKh32QggJ94\"",
+   "modified": "Mon, 14 Dec 2026 10:46:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -4969,7 +5059,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:40:32Z",
+   "last_try_at": "2026-12-14T10:50:28Z",
    "alerted": false
   }
  },
@@ -5294,8 +5384,8 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 13,
-    "redaccion": 2
+    "clasificacion": 15,
+    "redaccion": 5
    },
    "gemini-3.8-flash": {
     "redaccion": 4
@@ -5650,6 +5740,31 @@
     "datos_usados": [
      "Fecha py lunes 14/12",
      "9 partidos agendados"
+    ]
+   }
+  },
+  "ce9902e26b336972fe9bd1a0a35e9c4d47e79877": {
+   "at": "2026-12-14T10:56:01.789691+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Terremoto Mundial por Netflix",
+      "cuerpo": "Netflix compró los derechos de 2030 en EE UU y España. FOX y cadenas tradicionales emitieron un comunicado de repulsa.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Netflix compró los derechos de 2030 en EE UU y España agitando el mercado televisivo. FOX y demás cadenas tradicionales lanzaron un comunicado de repulsa. 🎬⚽",
+    "hashtags": [
+     "Netflix",
+     "FOX",
+     "FutbolMundial",
+     "DerechosTelevisivos",
+     "Mundial2030"
+    ],
+    "datos_usados": [
+     "Netflix compró derechos de 2030 en EE UU y España",
+     "Comunicado conjunto de repulsa de FOX y cadenas tradicionales"
     ]
    }
   }
@@ -7694,6 +7809,21 @@
   {
    "title": "Días decisivos: empieza la audiencia por el recurso del Manchester City",
    "at": "2026-12-14T10:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Terremoto Mundial por Netflix",
+   "at": "2026-12-14T10:50:43Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Terremoto Mundial por Netflix",
+   "at": "2026-12-14T10:50:28Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Argentina encuentra la ‘fórmula’ del éxito",
+   "at": "2026-12-14T10:50:28Z",
    "status": "descartada"
   }
  ],
