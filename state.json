@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T01:01:05Z",
+ "updated_at": "2026-12-14T01:11:21Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 9,
   "published_high_post": 2,
   "last_published_at": "2026-12-14T01:11:00Z",
   "anthropic_cost_usd": 0.05503,
-  "ia_costo_lista_usd": 1.004479,
+  "ia_costo_lista_usd": 1.005907,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -3342,6 +3342,45 @@
    }
   },
   {
+   "dedupe_key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-14T03:58:47Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:93a7b3865b62883c860211798905eb81d16b7260",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-14T03:58:47Z",
+    "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
+     "summary": "",
+     "source_label": "Último momento",
+     "fuentes": [
+      "abc_deportes"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Gustavo Gómez",
+      "Palmeiras"
+     ],
+     "published": "2026-12-14T00:58:47Z",
+     "texto_fuente": "El capitán paraguayo cerró la temporada con un mensaje de gratitud hacia la torcida y de orgullo por un plantel que peleó todos los frentes, pese al golpe en las semifinales de la Copa Intercontinental.\nLa temporada 2026 bajó el telón para Palmeiras con sabor agridulce en lo inmediato, pero con la certeza de haber construido un año memorable. Tras caer por la vía de los penales ante Mamelodi Sundowns de Sudáfrica en las semifinales de la Copa Intercontinental , el Verdão dijo adiós al certamen mundialista y dio por concluido su calendario oficial de la temporada.\nLea más: El Brighton de Diego Gómez derrota al Everton y coloca tercero en la Premier\nA través de su cuenta de Instagram, el zaguero y capitán Gustavo Gómez tomó la palabra para ponerle broche emocional al ciclo y dirigirse directamente a los aficionados paulistas. El defensor paraguayo destacó la entrega sostenida del equipo a lo largo de todo el año y celebró una vitrina que volvió a llenarse de vueltas olímpicas, tras conquistar el Campeonato Paulista , la Copa Libertadores , la Copa de Brasil y el Derby de las Américas .\n“ Un intenso e inolvidable 2026! Todo esfuerzo valió la pena: campeones Paulista, Libertadores, Copa de Brasil y Derby das Américas, luchando hasta el último minuto en el Brasileirão y el Intercontinental” , escribió el referente guaraní en el tramo inicial de su publicación.\nAunque el sueño de disputar la final intercontinental quedó truncado en los lanzamientos desde el punto penal, el defensor oriundo de San Juan Bautista (Misiones) puso el foco en el carácter competitivo del grupo y en el respaldo incondicional de las gradas durante todo el recorrido. De esta manera, el conjunto brasileño cierra un calendario exigente para dar paso al descanso del plantel antes de encarar la próxima campaña.\n“ Orgullo gigante en este grupo y gratitud eterna a nuestros fans. Ahora toca descansar y volver con todo en el 2027. Sigamos compitiendo y luchando por cada trofeo, como exige nuestra historia!” , cerró el capitán, dejando clara la vara alta con la que Palmeiras proyecta los desafíos del próximo año.",
+     "fuente": "ABC Color",
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/gustavo-gomez-y-el-balance-de-un-2026-dorado-con-palmeiras-todo-esfuerzo-valio-la-pena/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/gustavo-gomez-y-el-balance-de-un-2026-dorado-con-palmeiras-todo-esfuerzo-valio-la-pena/"
+    }
+   }
+  },
+  {
    "dedupe_key": "POST:2514055",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -3931,24 +3970,36 @@
     "topic": "pedido-real-madrid-gano-5-a-0",
     "motivo": "texto",
     "nota": ""
+   },
+   {
+    "key": "PEDIDO:POST:2506324",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Real Madrid 5-0 Osasuna",
+    "r": "ok",
+    "at": "2026-12-14T01:10:32Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"327d9-bFIcaIufh7N+Y0zNOvxAGDsd2LQ\"",
-   "modified": "Mon, 14 Dec 2026 00:59:58 GMT",
+   "etag": "W/\"35a73-hJzM0b/NICxZHs17b/N/37/RwuI\"",
+   "modified": "Mon, 14 Dec 2026 01:09:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23f1-AcuOqZNJ7bev5hFf+Wu1FhkpEK8\"",
+   "etag": "W/\"23fc-fJjFnKnU2x9USqaHwoaEdmDwG3Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "marca": {
@@ -3956,15 +4007,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c372-EkesfPVEI3MJ1L+B6aM4QZkX/Os\"",
+   "etag": "W/\"c375-VyldUGWM6Cl0xz9hA89Uw1ZC+HI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "espn": {
@@ -3980,7 +4031,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "as_int": {
@@ -3988,15 +4039,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"92425a1674ecd9c362e0d31a508bdbdf\"",
-   "modified": "Mon, 14 Dec 2026 00:30:15 GMT",
+   "etag": "W/\"18768f7cf52e2d516cff3907e9d1882a\"",
+   "modified": "Mon, 14 Dec 2026 01:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "bbc": {
@@ -4004,23 +4055,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebb-vlngYSNNeKruUsUI+L4eWP38U1E\"",
-   "modified": "Mon, 14 Dec 2026 00:57:18 GMT",
+   "etag": "W/\"ab6d-4GfmaMSWZi8aFxLaojgXUSjLm3s\"",
+   "modified": "Mon, 14 Dec 2026 01:04:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92a9d-O449ueTu45Mgr8RqlQkOF/0sG7k\"",
-   "modified": "Mon, 14 Dec 2026 01:00:09 GMT",
+   "etag": "W/\"92a9d-j7lvVd64qxTNOue4MZ0AkJYi34s\"",
+   "modified": "Mon, 14 Dec 2026 01:08:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   },
   "apf_news": {
@@ -4028,7 +4079,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T01:00:38Z",
+   "last_try_at": "2026-12-14T01:11:10Z",
    "alerted": false
   }
  },
@@ -4352,7 +4403,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
+    "clasificacion": 59,
     "redaccion": 15,
     "audio": 6
    }
@@ -6185,6 +6236,26 @@
   {
    "title": "Fernando Gago campeón: primer título con Universidad de Chile",
    "at": "2026-12-14T00:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
+   "at": "2026-12-14T01:11:21Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
+   "at": "2026-12-14T01:11:10Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Vídeo: el golazo de Cosi para empatar la ida ante Colón",
+   "at": "2026-12-14T01:11:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Muslera ganó un ascenso a dos semanas de retirarse",
+   "at": "2026-12-14T01:11:10Z",
    "status": "descartada"
   }
  ],
