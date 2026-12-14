@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T15:23:38Z",
+ "updated_at": "2026-12-14T15:30:40Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.092483,
+  "ia_costo_lista_usd": 0.093583,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -64,6 +64,10 @@
    },
    {
     "key": "NEWS:74d93f66d7f6709517beacff88f0cfc6d6dbbb6c",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-14",
     "reason": "caducado en cola"
    }
   ],
@@ -5253,47 +5257,6 @@
     "n_slides": 3,
     "meta": {}
    }
-  },
-  {
-   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-14T15:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-14",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-14T15:30:00Z",
-    "title": "Olimpia, primer campeón paraguayo de América",
-    "high": false,
-    "topic_key": "olimpia-libertadores-1979",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia, primer campeón paraguayo de América",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores de 1979.",
-      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
-      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
-      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "historia",
-     "fondos": [
-      "Club Olimpia 1979",
-      "Estadio Manuel Ferreira",
-      "Estadio Defensores del Chaco",
-      "Club Olimpia supporters"
-     ],
-     "topic_key": "olimpia-libertadores-1979"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -5561,24 +5524,65 @@
     "topic": "pedido-jugadores-de-cerro-porteno-que-no-funcio",
     "motivo": "diseno",
     "nota": ""
+   },
+   {
+    "key": "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd",
+    "pilar": "NOTICIA",
+    "titulo": "Diego Gómez: show, asistencias y partidazo",
+    "r": "ok",
+    "at": "2026-12-14T15:20:31Z",
+    "ents": [
+     "diego gomez",
+     "brighton"
+    ],
+    "feeds": [
+     "lanacion"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "POST:2489587",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Lyon 1-2 Marseille",
+    "r": "ok",
+    "at": "2026-12-14T15:20:32Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "POST:2514052",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Porto 3-2 Estrela Amadora",
+    "r": "ok",
+    "at": "2026-12-14T15:20:32Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"40825-TUDVI9o+B7d8wW1rBGdddJdw+g0\"",
-   "modified": "Mon, 14 Dec 2026 15:21:48 GMT",
+   "etag": "W/\"417bc-8ffZfq+Uja+YW17qRFaBR2Z47oU\"",
+   "modified": "Mon, 14 Dec 2026 15:29:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b8-zzOkXkuF5cAxUOBrdhz6ETIYDnU\"",
+   "etag": "W/\"237c-1zJmNRok+wMpDWHia2bByvEIL5s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "marca": {
@@ -5586,15 +5590,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c872-0Y9E3b6A5/SEDLRD93NqOWxmwqA\"",
+   "etag": "W/\"c872-pkW9OA2Ul3kHZ6eI1qf6CudBtV4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "espn": {
@@ -5610,7 +5614,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "as_int": {
@@ -5618,7 +5622,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5626,7 +5630,7 @@
    "modified": "Mon, 14 Dec 2026 15:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "bbc": {
@@ -5634,23 +5638,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"13416-CqlghwHv90AjKP+Ndajo5r6QS04\"",
-   "modified": "Mon, 14 Dec 2026 15:21:03 GMT",
+   "etag": "W/\"13416-s5EVmFVf3got/r69gqRkxTtl3M4\"",
+   "modified": "Mon, 14 Dec 2026 15:27:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8178b-fW5NuEzeXCHcrFdYgWc7JR4OaJo\"",
-   "modified": "Mon, 14 Dec 2026 15:22:18 GMT",
+   "etag": "W/\"7cd3e-droxHR0uGTgWt5AE44XXgHIv2Dg\"",
+   "modified": "Mon, 14 Dec 2026 15:30:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -5658,7 +5662,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T15:22:51Z",
+   "last_try_at": "2026-12-14T15:30:35Z",
    "alerted": false
   }
  },
@@ -5989,7 +5993,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 48,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -8936,6 +8940,16 @@
   {
    "title": "Oficial: Galliani es el nuevo presidente de la Federación Italiana de Fútbol",
    "at": "2026-12-14T15:22:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Racing eligió a un campeón de 2014 como nuevo team manager",
+   "at": "2026-12-14T15:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rangers and Hibs face sanctions over use of flares",
+   "at": "2026-12-14T15:30:35Z",
    "status": "descartada"
   }
  ],
