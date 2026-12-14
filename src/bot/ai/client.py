@@ -261,6 +261,56 @@ def _tag(name: str) -> str:
     return "".join(c for c in t if c.isalnum() and not unicodedata.combining(c)).lower()
 
 
+def _corto(text: str, n: int = 25) -> str:
+    return " ".join(str(text).split()[:n])
+
+
+def _head_numero(fact: str) -> str:
+    for inicio, head in (("El partido con más goles", "El más goleador"), ("La victoria más amplia", "La goleada"),
+                         ("Hubo", "Los empates")):
+        if fact.startswith(inicio):
+            return head
+    return "Partidos y goles"
+
+
+def _serie_slides(candidate: Candidate, title: str) -> tuple[list[Slide], str, str]:
+    """Series fijas (pillars/series.py): textos armados solo con data.facts, sin IA y sin inventar nada."""
+    from ..pillars.series import HASHTAGS
+
+    d = candidate.data
+    serie = str(d["serie"])
+    facts = [str(f) for f in d.get("facts", [])]
+    n = max(2, int(candidate.n_slides or 2))
+    fuente = f"\nFuente: {d['fuente']}" if d.get("fuente") else ""
+    if serie == "verdad_o_mentira":
+        vom = d.get("vom") or {}
+        af = str(vom.get("afirmacion") or (facts[0] if facts else title))
+        veredicto = "¡VERDAD!" if vom.get("es_verdad", True) else "¡MENTIRA!"
+        slides = [Slide(titulo=_corto(af, 20), cuerpo="Comentá V o M y deslizá para ver la respuesta 👉"),
+                  Slide(titulo=veredicto, cuerpo=_corto(facts[0]) if facts else "")]
+        heads = _rotating_heads(candidate.dedupe_key, True, len(facts))
+        slides += [Slide(titulo=heads[i + 1], cuerpo=_corto(f)) for i, f in enumerate(facts[1:])]
+        caption = (f"🤔 ¿Verdad o mentira?\n\n«{af}»\n\nComentá V o M antes de deslizar 👇 "
+                   "La respuesta está en el segundo slide." + fuente)
+    elif serie == "tal_dia_como_hoy":
+        cuando = f"Tal día como hoy, un {d['fecha_larga']}" if d.get("fecha_larga") else "Tal día como hoy"
+        slides = [Slide(titulo=title, cuerpo=cuando)]
+        heads = _rotating_heads(candidate.dedupe_key, False, len(facts))
+        slides += [Slide(titulo=heads[i], cuerpo=_corto(f)) for i, f in enumerate(facts)]
+        caption = (f"📅 Tal día como hoy: {title}\n\n" + "\n".join(f"• {f}" for f in facts[:4])
+                   + "\n\n¿Lo viviste? Contanos dónde estabas 👇" + fuente)
+    else:   # numeros_de_la_fecha
+        rango = ""
+        if d.get("desde") and d.get("hasta"):
+            a, b = str(d["desde"]), str(d["hasta"])
+            rango = f"Del {a[8:10]}/{a[5:7]} al {b[8:10]}/{b[5:7]}"
+        slides = [Slide(titulo=title, cuerpo=rango or "Las cifras de la fecha")]
+        slides += [Slide(titulo=_head_numero(f), cuerpo=_corto(f)) for f in facts]
+        caption = (f"📊 {title}\n\n" + "\n".join(f"• {f}" for f in facts[:5])
+                   + "\n\n¿Qué número te sorprendió más? 👇" + fuente)
+    return slides[: max(n, 2)][:6], caption, HASHTAGS.get(serie, "futbol")
+
+
 class TemplateWriter:
     """Redactor sin IA (gratis): textos armados con los datos estructurados. También sirve para tests."""
 
@@ -303,6 +353,11 @@ class TemplateWriter:
                            for i, f in enumerate(facts[: candidate.n_slides - 1])]
             caption = f"{'🤓' if dato else '⚽'} {title}\n\n" + "\n".join(f"• {f}" for f in facts[:5]) + \
                 "\n\n¿Qué opinás? Contanos 👇"
+            if d.get("equipo"):
+                tags = [_tag(str(d["equipo"])), *tags]
+        elif p == "HISTORIA_DATO" and d.get("serie"):
+            slides, caption, tag = _serie_slides(candidate, title)
+            tags = [tag, *tags]
             if d.get("equipo"):
                 tags = [_tag(str(d["equipo"])), *tags]
         elif p == "HISTORIA_DATO":

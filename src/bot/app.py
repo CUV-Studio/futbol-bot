@@ -311,7 +311,8 @@ def gather(ctx: Context, due: list[str]) -> None:
 
 
 def force_task(ctx: Context, spec: str) -> list[QueueItem]:
-    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | agenda — ignora cooldown y topes (pruebas)."""
+    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | agenda | serie:<nombre> — ignora cooldown y topes
+    (pruebas). serie: verdad_o_mentira, tal_dia_como_hoy o numeros_de_la_fecha."""
     kind, _, arg = spec.partition(":")
     kind = kind.lower()
     before = {q.dedupe_key for q in ctx.state.queue}
@@ -343,6 +344,8 @@ def force_task(ctx: Context, spec: str) -> list[QueueItem]:
     elif kind in ("historia", "dato"):
         historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"),
                                     formato="dato" if kind == "dato" else "historia")
+    elif kind == "serie" and arg:
+        historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"), serie=arg)
     elif kind == "reset-breakers":
         ctx.state.circuit_breakers.clear()
         log.info("breakers reiniciados a mano")
@@ -416,7 +419,9 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
                           state=ctx.state, alert_key="ai_budget", now=ctx.now)
         return False
     try:
-        piece = ctx.writer.write(cand)
+        # series fijas: textos armados solo con los hechos verificados, sin IA (gratis y sin inventar)
+        piece = TemplateWriter().write(cand) if cand.pillar == "HISTORIA_DATO" and cand.data.get("serie") \
+            else ctx.writer.write(cand)
     except PiezaInvalida as exc:
         # Si la IA no responde, los formatos con datos estructurados se arman con plantilla (sin inventar nada).
         transient = any(k in str(exc) for k in ("sin respuesta", "HTTP 5", "HTTP 429", "no respondió"))
