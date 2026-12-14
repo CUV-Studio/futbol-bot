@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T02:20:32Z",
+ "updated_at": "2026-12-14T02:30:38Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 9,
   "published_high_post": 2,
   "last_published_at": "2026-12-14T01:11:00Z",
   "anthropic_cost_usd": 0.05503,
-  "ia_costo_lista_usd": 1.008834,
+  "ia_costo_lista_usd": 1.009612,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -113,6 +113,11 @@
    "last_attempt_at": "2026-12-13T18:00:40Z"
   },
   "historia_17": {
+   "last_done_date_py": "2026-12-13",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "daily_summary": {
    "last_done_date_py": "2026-12-13",
    "attempts": 0,
    "last_attempt_at": null
@@ -3870,19 +3875,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-AhbVcnyg7+qB7VHmg4llyXiqsvg\"",
-   "modified": "Mon, 14 Dec 2026 02:19:38 GMT",
+   "etag": "W/\"34129-Zm7VAWsihwfN8Yc5lSURStS5rkI\"",
+   "modified": "Mon, 14 Dec 2026 02:29:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"211b-m9NFLMHj0BzVfwDqXv3oKvCWAoI\"",
+   "etag": "W/\"20a7-aHFILmt+NJB59bg7clRPohLZbWM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "marca": {
@@ -3890,7 +3895,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "as": {
@@ -3898,7 +3903,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "espn": {
@@ -3914,7 +3919,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "as_int": {
@@ -3922,7 +3927,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3930,7 +3935,7 @@
    "modified": "Mon, 14 Dec 2026 01:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "bbc": {
@@ -3938,23 +3943,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-oCPRWCwLFgnS5hXmbAagwVConSs\"",
-   "modified": "Mon, 14 Dec 2026 02:19:18 GMT",
+   "etag": "W/\"ab95-G0i8x8wknZkZ5JCo3AIwife+Zf8\"",
+   "modified": "Mon, 14 Dec 2026 02:27:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92a9d-t5A2FE0l43HiojLrxQRhFfQi4HA\"",
-   "modified": "Mon, 14 Dec 2026 02:19:15 GMT",
+   "etag": "W/\"92a9d-wSUlBO2UIGfK2zk7SkwKeC4AwRo\"",
+   "modified": "Mon, 14 Dec 2026 02:29:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -3962,7 +3967,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T02:20:28Z",
+   "last_try_at": "2026-12-14T02:30:33Z",
    "alerted": false
   }
  },
@@ -4286,7 +4291,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 62,
+    "clasificacion": 63,
     "redaccion": 15,
     "audio": 6
    }
@@ -6170,6 +6175,11 @@
    "title": "El técnico al que apuntará Nakis como prioridad para  Independiente",
    "at": "2026-12-14T02:10:33Z",
    "status": "descartada"
+  },
+  {
+   "title": "Tapia felicitó a Nakis por su victoria en las elecciones de Independiente",
+   "at": "2026-12-14T02:30:33Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -6244,6 +6254,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-13T22:20:41Z"
+    },
+    {
+     "key": "PEDIDO:POST:2506324",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-14T01:10:32Z"
     }
    ],
    "pedido": [
