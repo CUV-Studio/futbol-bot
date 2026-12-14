@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T03:20:45Z",
+ "updated_at": "2026-12-14T03:30:45Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011595,
+  "ia_costo_lista_usd": 0.013117,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -20,7 +20,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2
+  "approvals_sent": 3
  },
  "tasks": {
   "maintenance": {
@@ -3553,6 +3553,213 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "POST:2514052": {
+   "dedupe_key": "POST:2514052",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T03:30:33Z",
+   "updated_at": "2026-12-14T03:30:38Z",
+   "title": "Porto 3-2 Estrela Amadora",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-14T04:50:32Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Porto 3-2 Estrela Amadora",
+      "cuerpo": "Triunfo ajustado en el Estádio do Dragão por la Primeira Liga de Portugal.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Goles en el primer tiempo",
+      "cuerpo": "Kevin Höög Jansson a los 30 y Victor Froholdt a los 39 convirtieron en la primera mitad.",
+      "dato_destacado": "30 y 39"
+     },
+     {
+      "titulo": "Liderazgo en la tabla",
+      "cuerpo": "Porto quedó en el puesto 1 con 37 puntos tras este encuentro.",
+      "dato_destacado": "Puesto 1"
+     }
+    ],
+    "caption": "Porto 3-2 Estrela Amadora en la Primeira Liga con goles de Kevin Höög Jansson a los 30 y Victor Froholdt a los 39. Porto quedó en el puesto 1 con 37 puntos. ⚽🏟️🔥",
+    "hashtags": [
+     "Porto",
+     "EstrelaAmadora",
+     "PrimeiraLiga",
+     "Portugal",
+     "FutbolPortugues",
+     "Fecha14"
+    ],
+    "datos_usados": [
+     "Porto 3 - 2 Estrela Amadora",
+     "Goles de Kevin Höög Jansson (30) y Victor Froholdt (39)",
+     "Porto puesto 1 con 37 puntos",
+     "Estádio do Dragão",
+     "Fecha 14 de Portuguese Primeira Liga"
+    ]
+   },
+   "data": {
+    "fixture_id": 2514052,
+    "status": "FT",
+    "kickoff_utc": "2026-12-13T20:30:00Z",
+    "hora_py": "17:30",
+    "fecha_py": "domingo 13/12",
+    "date_py": "2026-12-13",
+    "venue": "Estádio do Dragão",
+    "city": null,
+    "league": {
+     "id": 94,
+     "name": "Portuguese Primeira Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+     "round": "Fecha 14",
+     "season": "2026-2027",
+     "country": "Portugal"
+    },
+    "home": {
+     "id": 134114,
+     "name": "Porto",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png"
+    },
+    "away": {
+     "id": 140008,
+     "name": "Estrela Amadora",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
+    },
+    "goals": {
+     "home": 3,
+     "away": 2
+    },
+    "penalties": null,
+    "events": [
+     {
+      "minute": "30",
+      "type": "goal",
+      "player": "Kevin Höög Jansson",
+      "team": "away"
+     },
+     {
+      "minute": "39",
+      "type": "goal",
+      "player": "Victor Froholdt",
+      "team": "home"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "20",
+      "player": "Bernardo Schappo",
+      "team": "away"
+     },
+     {
+      "minute": "29",
+      "player": "Pepê",
+      "team": "home"
+     },
+     {
+      "minute": "45",
+      "player": "Jan Bednarek",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Porto",
+      "team_id": 134114,
+      "points": 37,
+      "played": 13,
+      "highlight": true
+     },
+     {
+      "rank": 2,
+      "team": "Benfica",
+      "team_id": 134108,
+      "points": 34,
+      "played": 13,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Sporting CP",
+      "team_id": 135708,
+      "points": 27,
+      "played": 13,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Santa Clara",
+      "team_id": 136192,
+      "points": 25,
+      "played": 13,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Arouca",
+      "team_id": 134387,
+      "points": 22,
+      "played": 14,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Porto 3-2 Estrela Amadora en la Primeira Liga con goles de Kevin Höög Jansson a los 30 y Victor Froholdt a los 39. Porto quedó en el puesto 1 con 37 puntos. ⚽🏟️🔥\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#Porto #EstrelaAmadora #PrimeiraLiga #Portugal #FutbolPortugues #Fecha14\n\n📷 Foto (editada): Edgar Jiménez from Porto, Portugal (CC BY-SA 2.0, Wikimedia Commons)",
+   "caption_fb": "Porto 3-2 Estrela Amadora en la Primeira Liga con goles de Kevin Höög Jansson a los 30 y Victor Froholdt a los 39. Porto quedó en el puesto 1 con 37 puntos. ⚽🏟️🔥\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#Porto #EstrelaAmadora #PrimeiraLiga\n\n📷 Foto (editada): Edgar Jiménez from Porto, Portugal (CC BY-SA 2.0, Wikimedia Commons)",
+   "ref": "4944",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2514052/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2514052/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2514052/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/POST-2514052/1-1797219038.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/POST-2514052/2-1797219040.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/POST-2514052/3-1797219041.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "49445807b024",
+   "approval_msg_id": 544,
+   "approval_sent_at": "2026-12-14T03:30:45Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [
@@ -3592,142 +3799,6 @@
     "n_slides": 3,
     "meta": {
      "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/cubas-bicampeon/"
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:2514052",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-14T04:50:32Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:2514052",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-14T04:50:32Z",
-    "title": "Porto 3-2 Estrela Amadora",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 2514052,
-     "status": "FT",
-     "kickoff_utc": "2026-12-13T20:30:00Z",
-     "hora_py": "17:30",
-     "fecha_py": "domingo 13/12",
-     "date_py": "2026-12-13",
-     "venue": "Estádio do Dragão",
-     "city": null,
-     "league": {
-      "id": 94,
-      "name": "Portuguese Primeira Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-      "round": "Fecha 14",
-      "season": "2026-2027",
-      "country": "Portugal"
-     },
-     "home": {
-      "id": 134114,
-      "name": "Porto",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png"
-     },
-     "away": {
-      "id": 140008,
-      "name": "Estrela Amadora",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
-     },
-     "goals": {
-      "home": 3,
-      "away": 2
-     },
-     "penalties": null,
-     "events": [
-      {
-       "minute": "30",
-       "type": "goal",
-       "player": "Kevin Höög Jansson",
-       "team": "away"
-      },
-      {
-       "minute": "39",
-       "type": "goal",
-       "player": "Victor Froholdt",
-       "team": "home"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "20",
-       "player": "Bernardo Schappo",
-       "team": "away"
-      },
-      {
-       "minute": "29",
-       "player": "Pepê",
-       "team": "home"
-      },
-      {
-       "minute": "45",
-       "player": "Jan Bednarek",
-       "team": "home"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Porto",
-       "team_id": 134114,
-       "points": 37,
-       "played": 13,
-       "highlight": true
-      },
-      {
-       "rank": 2,
-       "team": "Benfica",
-       "team_id": 134108,
-       "points": 34,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Sporting CP",
-       "team_id": 135708,
-       "points": 27,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Santa Clara",
-       "team_id": 136192,
-       "points": 25,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Arouca",
-       "team_id": 134387,
-       "points": 22,
-       "played": 14,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 2514052
     }
    }
   }
@@ -4366,7 +4437,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 64,
-    "redaccion": 24,
+    "redaccion": 25,
     "audio": 6
    }
   },
@@ -4640,6 +4711,45 @@
      "Zachary Athekame gol a los 27 minutos",
      "Marseille puesto 2 con 24 puntos",
      "Lyon puesto 4 con 23 puntos"
+    ]
+   }
+  },
+  "5789b9d4c30450b68334a441c8c4c53fd2b486f6": {
+   "at": "2026-12-14T03:30:33.181323+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Porto 3-2 Estrela Amadora",
+      "cuerpo": "Triunfo ajustado en el Estádio do Dragão por la Primeira Liga de Portugal.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Goles en el primer tiempo",
+      "cuerpo": "Kevin Höög Jansson a los 30 y Victor Froholdt a los 39 convirtieron en la primera mitad.",
+      "dato_destacado": "30 y 39"
+     },
+     {
+      "titulo": "Liderazgo en la tabla",
+      "cuerpo": "Porto quedó en el puesto 1 con 37 puntos tras este encuentro.",
+      "dato_destacado": "Puesto 1"
+     }
+    ],
+    "caption": "Porto 3-2 Estrela Amadora en la Primeira Liga con goles de Kevin Höög Jansson a los 30 y Victor Froholdt a los 39. Porto quedó en el puesto 1 con 37 puntos. ⚽🏟️🔥",
+    "hashtags": [
+     "Porto",
+     "EstrelaAmadora",
+     "PrimeiraLiga",
+     "Portugal",
+     "FutbolPortugues",
+     "Fecha14"
+    ],
+    "datos_usados": [
+     "Porto 3 - 2 Estrela Amadora",
+     "Goles de Kevin Höög Jansson (30) y Victor Froholdt (39)",
+     "Porto puesto 1 con 37 puntos",
+     "Estádio do Dragão",
+     "Fecha 14 de Portuguese Primeira Liga"
     ]
    }
   }
