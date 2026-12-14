@@ -85,7 +85,7 @@ class Notifier:
         """Vista previa: imágenes (1 foto o álbum de hasta 10) + caption completo aparte (con botones si hay).
 
         Devuelve el message_id del mensaje del caption (el que lleva los botones) o None si falló."""
-        body_header = mask("[DRY_RUN] " + header)[:1000]
+        body_header = mask(("[DRY_RUN] " if self.dry_run else "") + header)[:1000]
         self.sent.append(("INFO", body_header))
         if not self.enabled:
             return None

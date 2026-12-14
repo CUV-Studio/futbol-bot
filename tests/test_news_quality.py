@@ -119,3 +119,21 @@ def test_dato_curioso_numeros_de_la_jornada(settings, clock, tmp_path) -> None: 
 def test_curiosidades_se_cargan_como_dato(settings) -> None:  # type: ignore[no-untyped-def]
     datos = [h for h in settings.historias if h.get("formato") == "dato"]
     assert len(datos) >= 8 and all(h.get("verified") and h.get("facts") and h.get("source") for h in datos)
+
+
+def test_vista_previa_real_no_dice_dry_run(tmp_path: Path) -> None:
+    f = tmp_path / "slide_0.jpg"
+    f.write_bytes(b"\xff\xd8\xff fake")
+    bodies: list[str] = []
+
+    def handler(req: httpx.Request) -> httpx.Response:
+        bodies.append(req.content.decode("utf-8", "ignore"))
+        return httpx.Response(200, json={"ok": True, "result": {"message_id": 5}})
+
+    real = Notifier("TOK123456", "42", client=httpx.Client(transport=httpx.MockTransport(handler)), dry_run=False)
+    real.send_preview([str(f)], "¿Publicamos?", "Caption")
+    assert not any("DRY_RUN" in b for b in bodies)
+    bodies.clear()
+    seco = Notifier("TOK123456", "42", client=httpx.Client(transport=httpx.MockTransport(handler)), dry_run=True)
+    seco.send_preview([str(f)], "¿Publicamos?", "Caption")
+    assert any("DRY_RUN" in b for b in bodies)

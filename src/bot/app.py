@@ -138,6 +138,7 @@ def wire_clients(ctx: Context) -> None:
                               styles=[str(x) for x in s.get("render", "estilos_foto", []) or []],
                               cover_style=str(s.get("render", "estilo_portada", "natural") or "natural"),
                               aliases={str(k): str(v) for k, v in (s.get("render", "alias_equipos", {}) or {}).items()},
+                              covers={str(k): str(v) for k, v in (s.get("render", "portadas_club", {}) or {}).items()},
                               own_roots=photo_roots(ctx))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))
@@ -329,23 +330,37 @@ def take_pedidos(ctx: Context) -> int:
     """Encola los pedidos del editor: el del workflow manual (PEDIDO_*), los mensajes 'pedido:' de Telegram y los
     audios ya confirmados con ✅ (un audio nuevo se transcribe y primero se confirma lo entendido)."""
     added = 0
+
+    def reply(ok: bool, msg: str) -> None:
+        text = f"{msg}\n\n{pedido.AYUDA}" if not ok and pedido.needs_help(msg) else msg
+        pedido._send(ctx, text, markup=pedido._keyboard(ctx))
+
     req = pedido.from_env(ctx)
     if req is not None:
         ok, msg = pedido.add(ctx, req, "workflow")
-        ctx.notifier.send("INFO" if ok else "WARN", msg)
+        reply(ok, msg)
         added += ok
     pedido.expire_voice(ctx)
     fotos_tg.expire(ctx)
     fotos_tg.handle(ctx, ctx.stats.pop("fotos_tg", []) or [])   # antes que los pedidos: así ya las usan
     for m in ctx.stats.pop("fotos_reply", []) or []:
         fotos_tg.handle_reply(ctx, (m.get("reply_to_message") or {}).get("message_id"), str(m.get("text") or ""))
-    for ok, code in ctx.stats.pop("pedidos_conf", []) or []:
-        added += pedido.handle_confirmation(ctx, ok, code)
+    for ok, code, kind in ctx.stats.pop("pedidos_conf", []) or []:
+        if kind == "investigar":
+            pedido.handle_research(ctx, ok, code)
+        else:
+            added += pedido.handle_confirmation(ctx, ok, code)
+    for key, nota in ctx.stats.pop("pedidos_rehacer", []) or []:
+        job = ctx.state.jobs.get(key)
+        if job is not None:   # "❌" y enseguida "armá la lista…": se rehace con esa indicación
+            ok, msg = pedido.redo(ctx, dict(job.data or {}), nota)
+            reply(ok, ("🔁 Lo rehago con tu indicación. " + msg) if ok else msg)
+            added += ok
     for voice in ctx.stats.pop("pedidos_voz", []) or []:
         pedido.handle_voice(ctx, voice)
     for text in ctx.stats.pop("pedidos_tg", []) or []:
         ok, msg = pedido.add(ctx, pedido.parse_message(text), "telegram")
-        ctx.notifier.send("INFO" if ok else "WARN", msg if ok else f"{msg}\n\n{pedido.AYUDA}")
+        reply(ok, msg)
         added += ok
     return added
 

@@ -139,7 +139,8 @@ def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
             pedido._send(ctx, _saved_msg(folder, credit), msg_id)
     for req, msg_id in pedidos.values():
         ok, text = pedido.add(ctx, req, "telegram")
-        pedido._send(ctx, text if ok else f"{text}\n\n{pedido.AYUDA}", msg_id)
+        pedido._send(ctx, f"{text}\n\n{pedido.AYUDA}" if pedido.needs_help(text) else text, msg_id,
+                     pedido._keyboard(ctx))
     return saved
 
 

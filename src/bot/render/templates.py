@@ -109,6 +109,10 @@ class SlideBuilder:
         photos = ([data["photo"]] if (data.get("photo") or {}).get("uri") else []) + list(data.get("backgrounds") or [])
         for idx, (tpl, extra) in enumerate(pages, 1):
             page_data = {**data, "photo": photos[idx - 1] if idx - 1 < len(photos) else {}}
+            sp = (data.get("slide_photos") or {}).get(str(idx))
+            if sp is not None:   # slide de un protagonista: su foto en el círculo, o ninguna cara (nunca otra)
+                page_data["photo"] = {"credit": sp.get("credit", "")}
+                page_data["portrait"] = sp if sp.get("uri") else {}
             ctx = {
                 "data": page_data,
                 "piece": piece,
