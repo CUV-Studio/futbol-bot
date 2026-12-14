@@ -21,6 +21,10 @@
    {
     "key": "POST:2489587",
     "reason": "sin aprobación a tiempo"
+   },
+   {
+    "key": "POST:2514052",
+    "reason": "sin aprobación a tiempo"
    }
   ],
   "breaker_opens": 0,
@@ -508,7 +512,7 @@
    "away": "Estrela Amadora",
    "finished_seen_at": "2026-12-13T22:50:32Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "FAILED",
    "date_py": "2026-12-13",
    "data": {
     "fixture_id": 2514052,
@@ -3561,9 +3565,9 @@
   "POST:2514052": {
    "dedupe_key": "POST:2514052",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-14T03:30:33Z",
-   "updated_at": "2026-12-14T03:30:38Z",
+   "updated_at": "2026-12-14T05:00:48Z",
    "title": "Porto 3-2 Estrela Amadora",
    "priority_score": 60,
    "high": false,
@@ -3749,13 +3753,13 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "sin aprobación a tiempo",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "EXPIRED",
    "approval_token": "49445807b024",
    "approval_msg_id": 544,
    "approval_sent_at": "2026-12-14T03:30:45Z",
