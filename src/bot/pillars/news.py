@@ -113,7 +113,9 @@ def news_candidates(ctx: Context) -> int:
             continue
         if c.es_duplicado:
             reason = "duplicada (semántica)"
-        elif not c.relevante or c.score < int(cfg.get("min_score", 75)) or c.categoria == "rumor":
+        elif not c.relevante or c.score < int(cfg.get("min_score", 75)) or c.categoria == "rumor" \
+                or (c.categoria == "otro" and not c.motivo.startswith("sin IA")):
+            # "otro" = no es un hecho deportivo (derechos de TV, plataformas, política, farándula): no se publica
             reason = f"irrelevante o rumor (score {c.score}, {c.categoria})"
         elif c.categoria == "fichaje_oficial" and not c.es_oficial:
             reason = "fichaje no oficial"

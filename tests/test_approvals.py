@@ -75,7 +75,7 @@ def test_rechazo_y_vencimiento_no_publican(ctx: Context, tmp_path: Path) -> None
     c2.dedupe_key = "POST:2"
     job2 = runner.advance(new_job(ctx, c2, PIECE), c2)
     assert job2.approval == "PENDING"
-    ctx.clock.set(ctx.now + timedelta(hours=4))   # la pieza caduca a las 3 h (expires_at)
+    ctx.clock.set(ctx.now + timedelta(hours=25))   # vence a las 24 h de enviada (ttl_hours), no por la caducidad de la noticia
     runner.advance(job2, c2)
     assert job2.state == JobState.FAILED and job2.approval == "EXPIRED" and r["publish"].call_count == 0
 
@@ -185,3 +185,38 @@ def test_respuestas_escritas_con_motivo() -> None:
 
     assert parse_reason("foto mala") == "foto" and parse_reason("el título está mal") == "texto"
     assert parse_reason("no me gusta el diseño") == "diseno" and parse_reason("ok") == ""
+
+
+@respx.mock
+def test_pieza_no_vence_por_caducidad_de_la_noticia_y_aprobada_tarde_sale(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    runner = JobRunner(ctx)
+    c = cand(ctx, n=2)
+    job = runner.advance(new_job(ctx, c, PIECE), c)
+    ctx.clock.set(ctx.now + timedelta(hours=5))   # la noticia ya caducó (3 h) pero no estabas: sigue pendiente
+    runner.advance(job, c)
+    assert job.approval == "PENDING"
+    _say(f"✅ #{approvals.code(job)}", update_id=30)
+    assert approvals.poll(ctx) == 1
+    runner.advance(job, c)
+    assert job.state == JobState.DONE and r["publish"].call_count == 1
+
+
+@respx.mock
+def test_comando_botones_y_reabrir(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    runner = JobRunner(ctx)
+    c = cand(ctx, n=2)
+    job = runner.advance(new_job(ctx, c, PIECE), c)
+    _say("botones", update_id=40)
+    approvals.poll(ctx)
+    body = json.loads(r["msg"].calls.last.request.content)
+    assert "esperando" in body["text"] and body["reply_markup"]["keyboard"]
+    ctx.clock.set(ctx.now + timedelta(hours=25))
+    runner.advance(job, c)
+    assert job.approval == "EXPIRED" and job.state == JobState.FAILED
+    _say("reabrir", update_id=41)
+    approvals.poll(ctx)
+    assert job.approval == "" and job.state == JobState.RENDERED
+    runner.advance(job, c)
+    assert job.approval == "PENDING"

@@ -59,6 +59,47 @@ def reason_keyboard(job: Job) -> dict[str, object]:
             "input_field_placeholder": "¿Qué no te gustó? (opcional)"}
 
 
+SHOW_CMDS = {"botones", "pendientes", "pendiente", "teclado", "aprobar", "aprobaciones", "menu", "menú"}
+REOPEN_CMDS = {"reabrir", "reabrir piezas", "reabrir vencidas", "recuperar", "recuperar piezas"}
+REOPEN_HOURS = 48
+
+
+def _resend_buttons(ctx: Context, http: httpx.Client, base: str, pending: list[Job]) -> None:
+    """Vuelve a mostrar el teclado ✅/❌ con la lista de piezas que esperan respuesta."""
+    if not pending:
+        _say(http, base, ctx, "No hay piezas esperando aprobación ahora. Si alguna venció, escribí «reabrir».",
+             keyboard([]))
+        return
+    lines = [f"• #{code(j)} {j.title[:60]} (hasta las {deadline_hhmm(ctx, j)} PY)" for j in pending[-4:]]
+    _say(http, base, ctx, "Piezas esperando tu respuesta:\n" + "\n".join(lines) + "\nTocá ✅ o ❌ abajo.",
+         keyboard(pending))
+
+
+def _reopen_expired(ctx: Context, http: httpx.Client, base: str) -> int:
+    """Reabre las piezas vencidas sin respuesta en las últimas REOPEN_HOURS: vuelven a pedir aprobación."""
+    from datetime import timedelta as _td
+
+    from ..state.models import JobState
+    n = 0
+    for j in ctx.state.jobs.values():
+        sent = parse_iso(j.approval_sent_at)
+        if j.approval != "EXPIRED" or sent is None or ctx.now - sent > _td(hours=REOPEN_HOURS):
+            continue
+        if len(pending_jobs(ctx)) + n >= int(cfg(ctx).get("max_pending", 4)):
+            break
+        j.approval = ""
+        j.approval_msg_id = None
+        j.last_error = ""
+        j.state = JobState.RENDERED   # el motor la vuelve a mostrar y a pedir ✅/❌ en la próxima corrida
+        n += 1
+    if n:
+        _say(http, base, ctx, f"🔁 Reabrí {n} pieza(s) vencida(s): te las vuelvo a mandar con botones en la próxima "
+                              "corrida (≈10 min).", keyboard(pending_jobs(ctx)))
+    else:
+        _say(http, base, ctx, "No hay piezas vencidas recientes para reabrir.", keyboard(pending_jobs(ctx)))
+    return n
+
+
 def code(job: Job) -> str:
     return (job.approval_token or approval_token(job))[:4]
 
@@ -103,10 +144,18 @@ def can_request_more(ctx: Context) -> bool:
 
 
 def deadline(ctx: Context, job: Job) -> datetime:
+    """Hasta cuándo espera tu respuesta. Solo cuenta el tiempo desde que se mandó la pieza (ttl_hours): que la
+    noticia "caduque" no la cancela, porque quizá no estabas disponible; al aprobar se le da margen para salir."""
     sent = parse_iso(job.approval_sent_at) or ctx.now
-    limit = sent + timedelta(hours=float(cfg(ctx).get("ttl_hours", 12)))
+    return sent + timedelta(hours=float(cfg(ctx).get("ttl_hours", 24)))
+
+
+def grant_publish_window(ctx: Context, job: Job) -> None:
+    """Una pieza aprobada tarde no debe caducar antes de salir: se le da al menos `publish_grace_hours` desde ahora."""
+    floor = ctx.now + timedelta(hours=float(cfg(ctx).get("publish_grace_hours", 6)))
     exp = parse_iso(job.expires_at)
-    return min(limit, exp) if exp else limit
+    if exp is None or exp < floor:
+        job.expires_at = iso(floor)
 
 
 def request(ctx: Context, job: Job, *, dry: bool = False) -> bool:
@@ -234,6 +283,8 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
         else:
             job.approval = "APPROVED" if action == "ap" else "REJECTED"
             job.approval_decided_at = iso(ctx.now)
+            if job.approval == "APPROVED":
+                grant_publish_window(ctx, job)
             feedback.record(ctx.state, job)
             status = job.approval
             applied += 1
@@ -248,6 +299,13 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
         return 0
     text = str(m.get("text") or "").strip()
     pending = pending_jobs(ctx)
+    cmd = text.lower().strip(" /.!¡¿?")
+    if cmd in SHOW_CMDS:
+        _resend_buttons(ctx, http, base, pending)
+        return 0
+    if cmd in REOPEN_CMDS:
+        _reopen_expired(ctx, http, base)
+        return 0
     action = ""
     reason = ""
     job: Job | None = None
@@ -291,7 +349,10 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
                                       "deslizando sobre la pieza.", keyboard(pending))
                 return 0
     if not action:
-        return _note_on_rejected(ctx, http, base, m, text)
+        done = _note_on_rejected(ctx, http, base, m, text)
+        if pending and text and not (m.get("reply_to_message") or {}) and _just_rejected(ctx) is None:
+            _resend_buttons(ctx, http, base, pending)   # escribís algo y hay piezas esperando: reaparecen los botones
+        return done
     if job is None:
         _say(http, base, ctx, STATUS_TEXT["GONE"], keyboard(pending))
         return 0
@@ -303,6 +364,8 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
         return 0
     job.approval = "APPROVED" if action == "ap" else "REJECTED"
     job.approval_decided_at = iso(ctx.now)
+    if job.approval == "APPROVED":
+        grant_publish_window(ctx, job)
     job.reject_reason = reason
     job.reject_note = note if job.approval == "REJECTED" else ""
     feedback.record(ctx.state, job)
