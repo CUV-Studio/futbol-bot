@@ -15,6 +15,7 @@ Detalle de cada tema: [PEDIDOS](PEDIDOS.md) · [FOTOS](FOTOS.md) · [ALERTA](ALE
 | `historias` | Lista los próximos relatos; `historia: tema` investiga o arma uno con tus datos |
 | `fotos` (o `qué falta`) | Qué personas y clubes tienen fotos y a quiénes les faltan |
 | `caption #abcd` | Arma la caption corregida de una pieza ya publicada (créditos y hashtags) |
+| `guia bot` (o `guía`, `ayuda`) | Te manda esta guía resumida dentro del chat, para repasar sin abrir archivos |
 | `olvidar rechazos` | El bot deja de "aprender" de tus ❌ anteriores |
 
 Los comandos son texto exacto: **no los entiende por audio** (un audio siempre se interpreta como pedido de pieza).
