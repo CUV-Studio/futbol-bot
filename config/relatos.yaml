@@ -1,0 +1,533 @@
+# Banco de RELATOS: carruseles largos que cuentan una historia (crisis de clubes, ligas que perdieron brillo,
+# ascenso y caída de cracks, casi fichajes, leyendas y hazañas). Guía completa: docs/RELATOS.md.
+#
+# Reglas (el bot no navega la web y la IA no puede inventar):
+# - Cada dato lleva su fuente (`fuente` = nombre visible en el caption, `url` = enlace para revisar).
+# - Solo hechos verificables: fechas, cifras, nombres. Nada de rumores ni acusaciones sin sentencia firme.
+# - Lo que no se pudo confirmar va en `no_confirmado` (nota interna: NUNCA se publica).
+# - De 3 a 6 datos por relato (carrusel de 5 a 8 slides: portada + un dato por slide + pregunta final).
+#   Título de slide hasta 60 caracteres; texto del dato hasta 25 palabras.
+# - `vigente_hasta`: para historias que cambian (una crisis en curso). Después de esa fecha no sale.
+# - `fecha_datos`: día en que se verificaron los datos (va en el caption cuando hay `vigente_hasta`).
+# - `prioridad`: orden de salida (1 sale primero). Sin prioridad, va después de las numeradas.
+# - Solo salen los que tienen verified: true. Siempre llegan a Telegram para aprobar con ✅/❌.
+# - serie: crisis | liga | ascenso_caida | casi | leyenda | hazana
+relatos:
+  - topic_key: man-united-crisis-2026
+    serie: crisis
+    prioridad: 1
+    title: "Manchester United, en zona de descenso"
+    gancho: "De volver a la Champions a pelear abajo"
+    entity: club-manchester-united
+    equipo: "Manchester United"
+    fondos: ["Old Trafford", "Old Trafford stadium interior", "Manchester United supporters"]
+    verified: true
+    fecha_datos: "2026-12-13"
+    vigente_hasta: "2026-12-21"
+    facts:
+      - titulo: "Un año para olvidar"
+        texto: "En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League."
+        fuente: "Wikipedia (temporada 2025-26 del United)"
+        url: "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season"
+      - titulo: "El cambio de enero"
+        texto: "Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick."
+        fuente: "Wikipedia (temporada 2025-26 del United)"
+        url: "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season"
+      - titulo: "La resurrección"
+        texto: "Con Carrick terminó tercero, con 71 puntos, y volvió a la Champions League."
+        fuente: "Wikipedia (temporada 2025-26 del United)"
+        url: "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season"
+      - titulo: "El derrumbe"
+        texto: "En 2026-27 ganó 1 de sus primeros 10 partidos de liga y Carrick fue despedido en noviembre."
+        fuente: "Goal"
+        url: "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-manager-usmnt-liverpool/bltce123719a1128621"
+      - titulo: "Un récord de 1921"
+        texto: "Mauricio Pochettino asumió el 18 de noviembre y perdió sus 3 primeros partidos de liga, algo que no pasaba desde 1921."
+        fuente: "Goal; Daily Jagran"
+        url: "https://www.thedailyjagran.com/sports/news/manchester-united-crisis-relegation-deepens-after-newcastle-loss-mauricio-pochettino-makes-unwanted-history-after-consecutive-defeats-10338681"
+      - titulo: "Hoy, penúltimo"
+        texto: "Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos."
+        fuente: "ESPN"
+        url: "https://www.espn.com/soccer/report/_/gameId/401879207"
+    pregunta: "¿Pochettino lo salva o el United desciende?"
+    no_confirmado:
+      - "Fecha exacta y motivo del despido de Carrick (Goal solo dice 'el jueves'): no se publican."
+      - "Si juega antes del 15-dic, actualizar el último dato o dejar que venza (vigente_hasta)."
+
+  - topic_key: romerito-fifa-100
+    serie: leyenda
+    prioridad: 2
+    title: "Romerito, el paraguayo que eligió Pelé"
+    gancho: "De Sportivo Luqueño a la lista de los mejores de Pelé"
+    entity: jugador-romerito
+    foto: "Romerito"
+    fondos: ["Estadio Defensores del Chaco", "New York Cosmos 1980", "Estádio do Maracanã"]
+    verified: true
+    facts:
+      - titulo: "Hecho en Luque"
+        texto: "Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979."
+        fuente: "Wikipedia (Romerito)"
+        url: "https://en.wikipedia.org/wiki/Romerito"
+      - titulo: "Campeón de América"
+        texto: "Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles."
+        fuente: "Wikipedia (Romerito)"
+        url: "https://en.wikipedia.org/wiki/Romerito"
+      - titulo: "Junto a Beckenbauer"
+        texto: "En el New York Cosmos jugó con Beckenbauer y Carlos Alberto, e hizo el gol del triunfo en el Soccer Bowl 1980."
+        fuente: "Wikipedia (Romerito)"
+        url: "https://en.wikipedia.org/wiki/Romerito"
+      - titulo: "Ídolo en Fluminense"
+        texto: "Con Fluminense ganó el Brasileirão 1984 y el Campeonato Carioca 1984 y 1985."
+        fuente: "Wikipedia (Romerito)"
+        url: "https://en.wikipedia.org/wiki/Romerito"
+      - titulo: "El mejor de América"
+        texto: "En 1985 fue elegido Futbolista Sudamericano del Año."
+        fuente: "Wikipedia (Romerito)"
+        url: "https://en.wikipedia.org/wiki/Romerito"
+      - titulo: "Elegido por Pelé"
+        texto: "En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista."
+        fuente: "Wikipedia (Romerito)"
+        url: "https://en.wikipedia.org/wiki/Romerito"
+    pregunta: "¿Quién es el mejor jugador paraguayo de la historia?"
+
+  - topic_key: serie-a-perdio-brillo
+    serie: liga
+    prioridad: 3
+    title: "Serie A: de dueña de Europa a mirar de lejos"
+    gancho: "Fue la liga que todo el mundo quería ver. ¿Qué pasó?"
+    entity: liga-serie-a
+    fondos: ["San Siro", "Stadio Olimpico Rome", "Juventus Stadium", "Italy national football team"]
+    verified: true
+    facts:
+      - titulo: "La década dorada"
+        texto: "Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League."
+        fuente: "Wikipedia (finales de la Copa de Europa)"
+        url: "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+      - titulo: "Hasta la final era italiana"
+        texto: "En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus."
+        fuente: "Wikipedia (finales de la Copa de Europa)"
+        url: "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+      - titulo: "La última copa"
+        texto: "El último club italiano campeón de Europa fue el Inter, en 2010, ante el Bayern Múnich."
+        fuente: "Wikipedia (finales de la Copa de Europa)"
+        url: "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+      - titulo: "Cuatro finales perdidas"
+        texto: "Desde entonces perdió 4 finales: Juventus en 2015 y 2017, e Inter en 2023 y 2025, esta última 5-0 ante el PSG."
+        fuente: "Wikipedia (finales de la Copa de Europa)"
+        url: "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
+      - titulo: "La selección, afuera"
+        texto: "Italia, 4 veces campeona del mundo, no jugó los Mundiales 2018, 2022 ni 2026."
+        fuente: "Sky Sports"
+        url: "https://www.skysports.com/football/news/23827/13526666/italy-miss-out-on-third-world-cup-in-a-row-after-penalties-defeat-to-bosn"
+      - titulo: "El golpe de 2026"
+        texto: "El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1."
+        fuente: "Al Jazeera; Sky Sports"
+        url: "https://www.aljazeera.com/amp/sports/2026/3/31/bosnia-and-herzegovina-dump-italy-out-of-world-cup-2026-qualifier"
+    pregunta: "¿La Serie A puede volver a ser la mejor liga del mundo?"
+    no_confirmado:
+      - "Cifras de derechos de TV Serie A vs Premier: varían según la fuente, no se usan."
+
+  - topic_key: ronaldinho-casi-united-2003
+    serie: casi
+    prioridad: 4
+    title: "Ronaldinho pudo ser del Manchester United"
+    gancho: "En 2003 dos gigantes lo querían. Ganó Barcelona"
+    entity: jugador-ronaldinho
+    foto: "Ronaldinho"
+    fondos: ["Camp Nou", "Ronaldinho Barcelona", "Parc des Princes"]
+    verified: true
+    facts:
+      - titulo: "La vidriera de París"
+        texto: "Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros."
+        fuente: "Wikipedia (Ronaldinho)"
+        url: "https://en.wikipedia.org/wiki/Ronaldinho"
+      - titulo: "La pulseada"
+        texto: "En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros."
+        fuente: "Wikipedia (Ronaldinho)"
+        url: "https://en.wikipedia.org/wiki/Ronaldinho"
+      - titulo: "El mejor del mundo"
+        texto: "Fue elegido Jugador FIFA del Año en 2004 y 2005, y ganó el Balón de Oro 2005."
+        fuente: "Wikipedia (Ronaldinho)"
+        url: "https://en.wikipedia.org/wiki/Ronaldinho"
+      - titulo: "Aplaudido en el Bernabéu"
+        texto: "El 19 de noviembre de 2005 le hizo 2 goles al Real Madrid en el 3-0 y el público local lo aplaudió."
+        fuente: "Wikipedia (Ronaldinho)"
+        url: "https://en.wikipedia.org/wiki/Ronaldinho"
+      - titulo: "La Champions"
+        texto: "El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League."
+        fuente: "Wikipedia (Ronaldinho)"
+        url: "https://en.wikipedia.org/wiki/Ronaldinho"
+    pregunta: "¿Cómo habría sido Ronaldinho en la Premier League?"
+    no_confirmado:
+      - "Monto de la oferta del United y si Ronaldinho eligió personalmente Barcelona: no confirmado."
+
+  - topic_key: river-descenso-2011
+    serie: crisis
+    prioridad: 5
+    title: "El día que River se fue a la B"
+    gancho: "26 de junio de 2011, el golpe más duro de su historia"
+    entity: club-river-plate
+    equipo: "River Plate"
+    on_this_day: "06-26"
+    fondos: ["Estadio Monumental Antonio Vespucio Liberti", "River Plate supporters", "Estadio Mario Alberto Kempes"]
+    verified: true
+    facts:
+      - titulo: "Los promedios"
+        texto: "Desde 1982 el descenso en Argentina se definía por promedios: los puntos de las últimas 3 temporadas divididos por los partidos jugados."
+        fuente: "Goal"
+        url: "https://www.goal.com/es/noticias/river-en-la-b-cuando-descendio-por-que-y-toda-la-historia-de-un-evento-unico/1gafq2y4ba1w61jmv8cvgqijtk"
+      - titulo: "La promoción"
+        texto: "River tuvo que jugar la promoción contra Belgrano de Córdoba y perdió 2-0 en la ida."
+        fuente: "Goal"
+        url: "https://www.goal.com/es/noticias/river-en-la-b-cuando-descendio-por-que-y-toda-la-historia-de-un-evento-unico/1gafq2y4ba1w61jmv8cvgqijtk"
+      - titulo: "La vuelta en el Monumental"
+        texto: "En la vuelta empató 1-1. Mariano Pavone erró un penal que le atajó Juan Carlos Olave."
+        fuente: "Goal"
+        url: "https://www.goal.com/es/noticias/river-en-la-b-cuando-descendio-por-que-y-toda-la-historia-de-un-evento-unico/1gafq2y4ba1w61jmv8cvgqijtk"
+      - titulo: "Primera vez"
+        texto: "Fue el primer descenso de River en toda su historia."
+        fuente: "L'Avenir"
+        url: "https://www.lavenir.net/sports/football/2011/06/26/river-plate-relegue-en-deuxieme-division-argentine-pour-la-1e-fois-de-son-histoire-KRHGFCLDBVHZBOXHJESEZMAWCY/"
+      - titulo: "Vuelta rápida"
+        texto: "Volvió a Primera después de una sola temporada en la B Nacional."
+        fuente: "Goal"
+        url: "https://www.goal.com/es/noticias/river-en-la-b-cuando-descendio-por-que-y-toda-la-historia-de-un-evento-unico/1gafq2y4ba1w61jmv8cvgqijtk"
+      - titulo: "La revancha"
+        texto: "En 2018 ganó la Copa Libertadores ante Boca Juniors, en una final que se jugó en Madrid."
+        fuente: "Goal"
+        url: "https://www.goal.com/es/noticias/river-en-la-b-cuando-descendio-por-que-y-toda-la-historia-de-un-evento-unico/1gafq2y4ba1w61jmv8cvgqijtk"
+    pregunta: "¿Cuál es el descenso más impactante que viste?"
+
+  - topic_key: santa-cruz-olimpia-bayern
+    serie: leyenda
+    prioridad: 6
+    title: "Roque Santa Cruz: de Olimpia al Bayern con 18"
+    gancho: "Debutó con 15 años y terminó siendo el goleador de la Albirroja"
+    entity: jugador-santa-cruz
+    foto: "Roque Santa Cruz"
+    equipo: "Olimpia"
+    fondos: ["Estadio Manuel Ferreira", "Allianz Arena", "Ewood Park", "Paraguay national football team 2010"]
+    verified: true
+    fecha_datos: "2026-12-13"
+    facts:
+      - titulo: "Debut a los 15"
+        texto: "Debutó en Olimpia con 15 años, el 27 de julio de 1997, en un clásico ante Cerro Porteño."
+        fuente: "Wikipedia (Roque Santa Cruz)"
+        url: "https://en.wikipedia.org/wiki/Roque_Santa_Cruz"
+      - titulo: "Rumbo a Alemania"
+        texto: "En agosto de 1999, con 18 años, fichó por el Bayern Múnich."
+        fuente: "Wikipedia (Roque Santa Cruz)"
+        url: "https://en.wikipedia.org/wiki/Roque_Santa_Cruz"
+      - titulo: "Campeón de Europa"
+        texto: "Con el Bayern ganó la Champions League 2000-01 y la Copa Intercontinental 2001."
+        fuente: "Wikipedia (Roque Santa Cruz)"
+        url: "https://en.wikipedia.org/wiki/Roque_Santa_Cruz"
+      - titulo: "Las lesiones"
+        texto: "Una serie de lesiones le impidió consolidarse en Alemania."
+        fuente: "Wikipedia (Roque Santa Cruz)"
+        url: "https://en.wikipedia.org/wiki/Roque_Santa_Cruz"
+      - titulo: "Resurgir en Inglaterra"
+        texto: "En 2007-08 hizo 19 goles de Premier League con el Blackburn. En 2009 el Manchester City pagó 17,5 millones de libras."
+        fuente: "Wikipedia (Roque Santa Cruz)"
+        url: "https://en.wikipedia.org/wiki/Roque_Santa_Cruz"
+      - titulo: "Goleador de la Albirroja"
+        texto: "Jugó los Mundiales 2002, 2006 y 2010 y es el máximo goleador de la selección paraguaya, con 32 goles."
+        fuente: "Wikipedia (Roque Santa Cruz)"
+        url: "https://en.wikipedia.org/wiki/Roque_Santa_Cruz"
+    pregunta: "¿Su mejor momento fue en el Bayern, en el Blackburn o en la Albirroja?"
+    no_confirmado:
+      - "Monto del pase al Bayern: Wikipedia da 5 millones de euros y 7 millones de dólares en distintas partes. No se usa."
+
+  - topic_key: liga-china-boom-y-caida
+    serie: liga
+    prioridad: 7
+    title: "La liga china: el boom que se apagó"
+    gancho: "Pagaba como Europa. Después llegó el freno"
+    entity: liga-china
+    fondos: ["Guangzhou Tianhe Stadium", "Shanghai Stadium", "Chinese Super League match"]
+    verified: true
+    facts:
+      - titulo: "Lluvia de millones"
+        texto: "En 2016 Jiangsu pagó 50 millones de euros por Alex Teixeira, y Shanghai SIPG 55,8 millones por Hulk."
+        fuente: "Wikipedia (Superliga china)"
+        url: "https://en.wikipedia.org/wiki/Chinese_Super_League"
+      - titulo: "El fichaje de Oscar"
+        texto: "En diciembre de 2016 Shanghai SIPG le pagó 60 millones de euros al Chelsea por Oscar."
+        fuente: "Wikipedia (Superliga china)"
+        url: "https://en.wikipedia.org/wiki/Chinese_Super_League"
+      - titulo: "Campeón de Asia"
+        texto: "Guangzhou Evergrande ganó la Liga de Campeones de Asia en 2013 y 2015."
+        fuente: "Wikipedia (Superliga china)"
+        url: "https://en.wikipedia.org/wiki/Chinese_Super_League"
+      - titulo: "El impuesto"
+        texto: "Desde junio de 2017, los fichajes caros obligaron a pagar el mismo monto a un fondo de la federación china."
+        fuente: "Wikipedia (Superliga china)"
+        url: "https://en.wikipedia.org/wiki/Chinese_Super_League"
+      - titulo: "Tope de sueldos"
+        texto: "Desde 2021 un extranjero no puede cobrar más de 3 millones de euros por temporada en la Superliga."
+        fuente: "Wikipedia (Superliga china)"
+        url: "https://en.wikipedia.org/wiki/Chinese_Super_League"
+      - titulo: "Campeón y disuelto"
+        texto: "Jiangsu fue campeón en noviembre de 2020 y dejó de existir el 28 de febrero de 2021."
+        fuente: "Sky Sports"
+        url: "https://www.skysports.com/football/news/11095/12231456/chinese-champions-jiangsu-fc-cease-operations"
+    pregunta: "¿La liga de Arabia Saudita va por el mismo camino?"
+
+  - topic_key: cristiano-casi-city-2021
+    serie: casi
+    prioridad: 8
+    title: "Cristiano Ronaldo estuvo cerca del City"
+    gancho: "En agosto de 2021 casi se pasa a la vereda de enfrente"
+    entity: jugador-cristiano-ronaldo
+    foto: "Cristiano Ronaldo"
+    fondos: ["Old Trafford", "Etihad Stadium", "Allianz Stadium Turin"]
+    verified: true
+    facts:
+      - titulo: "Ídolo del United"
+        texto: "Cristiano jugó en el Manchester United de 2003 a 2009, con Alex Ferguson como técnico."
+        fuente: "Sky Sports"
+        url: "https://www.skysports.com/football/news/11667/12392208/man-utd-in-ronaldo-talks-city-pull-out"
+      - titulo: "Lo que ganó"
+        texto: "En esa etapa ganó 3 Premier League, la Champions League, la FA Cup y 2 Copas de la Liga."
+        fuente: "Sky Sports"
+        url: "https://www.skysports.com/football/news/11667/12392208/man-utd-in-ronaldo-talks-city-pull-out"
+      - titulo: "La sorpresa"
+        texto: "En agosto de 2021 el Manchester City analizó ficharlo desde Juventus, pero el 27 de agosto se bajó."
+        fuente: "Sky Sports"
+        url: "https://www.skysports.com/football/news/11667/12392208/man-utd-in-ronaldo-talks-city-pull-out"
+      - titulo: "La vuelta a casa"
+        texto: "Ese mismo día el United ofreció 25 millones de euros a Juventus y anunció su regreso."
+        fuente: "Sky Sports; SportsBusiness Daily"
+        url: "https://www.sportsbusinessdaily.com/Daily/Global/2021/08/27.aspx"
+    pregunta: "¿Te lo imaginás con la camiseta celeste del City?"
+
+  - topic_key: erico-idolo-independiente
+    serie: leyenda
+    prioridad: 9
+    title: "Arsenio Erico, el paraguayo ídolo de Independiente"
+    gancho: "Nació en Asunción y se volvió leyenda en Argentina"
+    entity: jugador-erico
+    foto: "Arsenio Erico"
+    equipo: "Nacional"
+    fondos: ["Estadio Libertadores de América", "Club Atlético Independiente 1930s", "Asunción 1930s"]
+    verified: true
+    facts:
+      - titulo: "Hecho en Asunción"
+        texto: "Arsenio Erico nació en Asunción el 30 de marzo de 1915 y empezó en el Club Nacional."
+        fuente: "Wikipedia (Arsenio Erico)"
+        url: "https://en.wikipedia.org/wiki/Arsenio_Erico"
+      - titulo: "El viaje"
+        texto: "A comienzos de los años 30 llegó a Argentina con un equipo de la Cruz Roja paraguaya, e Independiente lo fichó."
+        fuente: "Wikipedia (Arsenio Erico)"
+        url: "https://en.wikipedia.org/wiki/Arsenio_Erico"
+      - titulo: "Goleador de época"
+        texto: "En 1937 hizo 47 goles en 29 partidos de liga con Independiente."
+        fuente: "Wikipedia (Arsenio Erico)"
+        url: "https://en.wikipedia.org/wiki/Arsenio_Erico"
+      - titulo: "El récord en discusión"
+        texto: "Una revisión del CIHF de octubre de 2025 le contó 293 goles en Primera y le dio el récord a Ángel Labruna, con 295."
+        fuente: "Wikipedia (Arsenio Erico)"
+        url: "https://en.wikipedia.org/wiki/Arsenio_Erico"
+      - titulo: "Fiel a Paraguay"
+        texto: "Antes del Mundial de 1938 rechazó una gran oferta para jugar con la selección argentina."
+        fuente: "Wikipedia (Arsenio Erico)"
+        url: "https://en.wikipedia.org/wiki/Arsenio_Erico"
+    pregunta: "¿Conocías la historia de Erico? Contásela a alguien que no la sepa"
+    no_confirmado:
+      - "Total de goles: la ficha dice 295 con Independiente y la revisión del CIHF 293. Por eso se cuenta como récord discutido."
+
+  - topic_key: leicester-campeon-2016
+    serie: hazana
+    prioridad: 10
+    title: "Leicester, el campeón 5000 a 1"
+    gancho: "La hazaña más improbable de la Premier League"
+    entity: club-leicester
+    equipo: "Leicester City"
+    on_this_day: "05-02"
+    fondos: ["King Power Stadium", "Leicester City 2016 celebration", "Leicester city centre 2016"]
+    verified: true
+    facts:
+      - titulo: "Nadie daba nada"
+        texto: "Antes de la temporada 2015-16, las casas de apuestas pagaban 5000 a 1 por un título del Leicester."
+        fuente: "Wikipedia (temporada 2015-16 del Leicester)"
+        url: "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+      - titulo: "El técnico"
+        texto: "Lo dirigía el italiano Claudio Ranieri, elegido mejor entrenador de la temporada."
+        fuente: "Wikipedia (temporada 2015-16 del Leicester)"
+        url: "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+      - titulo: "La racha de Vardy"
+        texto: "Jamie Vardy marcó en 11 partidos seguidos, un récord de la Premier League en ese momento."
+        fuente: "Wikipedia (temporada 2015-16 del Leicester)"
+        url: "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+      - titulo: "Campeón desde el sillón"
+        texto: "El 2 de mayo de 2016 el empate entre Chelsea y Tottenham lo consagró campeón."
+        fuente: "Wikipedia (temporada 2015-16 del Leicester)"
+        url: "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+      - titulo: "Los números"
+        texto: "Sumó 81 puntos, 10 más que el Arsenal, y ganó la primera liga de su historia."
+        fuente: "Wikipedia (temporada 2015-16 del Leicester)"
+        url: "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+    pregunta: "¿Va a volver a pasar algo así en una gran liga?"
+
+  - topic_key: adriano-emperador
+    serie: ascenso_caida
+    prioridad: 11
+    title: "Adriano, el Emperador"
+    gancho: "Fue el delantero más temido del mundo. Hasta que todo cambió"
+    entity: jugador-adriano
+    foto: "Adriano Leite Ribeiro"
+    fondos: ["San Siro", "Estádio do Maracanã", "Inter Milan supporters"]
+    verified: true
+    facts:
+      - titulo: "Presentación de lujo"
+        texto: "Su primer gol con el Inter fue de suplente ante el Real Madrid, en un amistoso en el Bernabéu en 2001."
+        fuente: "Wikipedia (Adriano)"
+        url: "https://en.wikipedia.org/wiki/Adriano_Leite_Ribeiro"
+      - titulo: "Copa América 2004"
+        texto: "En la final ante Argentina empató en el minuto 93 y fue el goleador del torneo, con 7 goles."
+        fuente: "Wikipedia (Adriano)"
+        url: "https://en.wikipedia.org/wiki/Adriano_Leite_Ribeiro"
+      - titulo: "El mejor de 2005"
+        texto: "En la Copa Confederaciones 2005 fue el mejor jugador y goleador, con 2 goles en el 4-1 de la final a Argentina."
+        fuente: "Wikipedia (Adriano)"
+        url: "https://en.wikipedia.org/wiki/Adriano_Leite_Ribeiro"
+      - titulo: "La llamada"
+        texto: "Su padre murió 9 días después de ganar la Copa América 2004. Zanetti: «Después de esa llamada nada fue igual»."
+        fuente: "Wikipedia (Adriano)"
+        url: "https://en.wikipedia.org/wiki/Adriano_Leite_Ribeiro"
+      - titulo: "La caída"
+        texto: "Su rendimiento bajó y él mismo admitió que cayó en el alcohol después de esa pérdida."
+        fuente: "Wikipedia (Adriano)"
+        url: "https://en.wikipedia.org/wiki/Adriano_Leite_Ribeiro"
+      - titulo: "Revancha en Flamengo"
+        texto: "En 2009 fue campeón y goleador del Brasileirão con Flamengo, con 19 goles."
+        fuente: "Wikipedia (Adriano)"
+        url: "https://en.wikipedia.org/wiki/Adriano_Leite_Ribeiro"
+    pregunta: "¿Hasta dónde habría llegado Adriano?"
+
+  - topic_key: santos-descenso-2023
+    serie: crisis
+    prioridad: 12
+    title: "Santos, el club de Pelé, se fue al descenso"
+    gancho: "111 años sin bajar, hasta diciembre de 2023"
+    entity: club-santos
+    equipo: "Santos"
+    fondos: ["Estádio Urbano Caldeira Vila Belmiro", "Santos FC supporters", "Pelé Santos"]
+    verified: true
+    facts:
+      - titulo: "La gloria"
+        texto: "Santos ganó la Copa Libertadores en 1962 y 1963, en la era de Pelé."
+        fuente: "CBS Sports"
+        url: "https://www.cbssports.com/soccer/news/brazilian-club-santos-relegated-for-first-time-in-111-year-history-irate-fans-force-players-to-run-for-safety"
+      - titulo: "El golpe"
+        texto: "En diciembre de 2023 perdió 2-1 en casa con Fortaleza y descendió por primera vez en 111 años."
+        fuente: "CBS Sports"
+        url: "https://www.cbssports.com/soccer/news/brazilian-club-santos-relegated-for-first-time-in-111-year-history-irate-fans-force-players-to-run-for-safety"
+      - titulo: "Sin la 10"
+        texto: "El club decidió no usar la camiseta 10 de Pelé hasta volver a la Serie A."
+        fuente: "CBS Sports"
+        url: "https://www.cbssports.com/soccer/news/santos-to-retire-peles-legendary-no-10-jersey-until-they-return-to-brasileirao-after-shock-relegation"
+      - titulo: "El regreso"
+        texto: "En noviembre de 2024 le ganó 2-0 a Coritiba y aseguró la vuelta a la Serie A."
+        fuente: "Goal Brasil"
+        url: "https://www.goal.com/br/listas/santos-sobe-serie-a-2025-ganha-volta-camisa-10/blt6fe4442c7f68f1d8"
+      - titulo: "Campeón de la B"
+        texto: "Terminó campeón de la Serie B 2024 y la camiseta 10 volvió a estar disponible."
+        fuente: "CBF; Goal Brasil"
+        url: "https://www.cbf.com.br/futebol-brasileiro/noticias/detalhes/campeonato-brasileiro-serie-b/santos-e-campeao-da-serie-b-de-2024"
+    pregunta: "¿Qué otro grande te sorprendería ver descender?"
+
+  - topic_key: barcelona-adios-messi-2021
+    serie: crisis
+    prioridad: 13
+    title: "El día que Barcelona dejó ir a Messi"
+    gancho: "Agosto de 2021: el adiós que nadie esperaba"
+    entity: jugador-messi
+    foto: "Lionel Messi"
+    equipo: "Barcelona"
+    fondos: ["Camp Nou", "FC Barcelona supporters", "Parc des Princes"]
+    verified: true
+    facts:
+      - titulo: "Una vida en el Barça"
+        texto: "Messi jugó 17 temporadas en el primer equipo del Barcelona, desde su debut en 2004."
+        fuente: "Sports Illustrated"
+        url: "https://www.si.com/soccer/2021/08/05/lionel-messi-not-returning-barcelona-free-agent"
+      - titulo: "Los números"
+        texto: "Hizo 672 goles en 778 partidos y ganó 35 títulos, entre ellos 10 Ligas y 4 Champions League."
+        fuente: "Sports Illustrated"
+        url: "https://www.si.com/soccer/2021/08/05/lionel-messi-not-returning-barcelona-free-agent"
+      - titulo: "El anuncio"
+        texto: "El 5 de agosto de 2021 el club anunció que no seguiría por obstáculos económicos y estructurales."
+        fuente: "Sports Illustrated"
+        url: "https://www.si.com/soccer/2021/08/05/lionel-messi-not-returning-barcelona-free-agent"
+      - titulo: "El tope salarial"
+        texto: "Para renovarlo, el Barcelona tenía que bajar su masa salarial y cumplir el límite de LaLiga."
+        fuente: "Sports Illustrated"
+        url: "https://www.si.com/soccer/2021/08/05/lionel-messi-not-returning-barcelona-free-agent"
+      - titulo: "Destino París"
+        texto: "El 10 de agosto de 2021 firmó con el PSG por 2 temporadas."
+        fuente: "Al Jazeera"
+        url: "https://www.aljazeera.com/news/2021/8/10/messi-signs-two-year-contract-with-psg-after-leaving-barcelona"
+    pregunta: "¿Barcelona podía haber hecho algo más para retenerlo?"
+
+  - topic_key: mbappe-casi-real-2022
+    serie: casi
+    prioridad: 14
+    title: "Mbappé le dijo que no al Real Madrid"
+    gancho: "En 2022 todo parecía cerrado. Tuvo que esperar 2 años"
+    entity: jugador-mbappe
+    foto: "Kylian Mbappé"
+    fondos: ["Santiago Bernabéu Stadium", "Parc des Princes", "Paris Saint-Germain supporters"]
+    verified: true
+    facts:
+      - titulo: "El giro"
+        texto: "El 21 de mayo de 2022 Mbappé rechazó al Real Madrid y renovó con el PSG por 3 temporadas."
+        fuente: "Sports Illustrated"
+        url: "https://www.si.com/soccer/2022/05/21/kylian-mbappe-stays-psg-real-madrid-transfer-decision"
+      - titulo: "Récord en París"
+        texto: "En 7 años en el PSG se convirtió en el máximo goleador de la historia del club, con 256 goles."
+        fuente: "Al Jazeera"
+        url: "https://www.aljazeera.com/sports/2024/6/3/real-madrid-sign-frances-kylian-mbappe-on-free-transfer-after-psg-exit"
+      - titulo: "Al fin, Madrid"
+        texto: "El 3 de junio de 2024 el Real Madrid anunció su llegada, libre, por 5 temporadas."
+        fuente: "Al Jazeera"
+        url: "https://www.aljazeera.com/sports/2024/6/3/real-madrid-sign-frances-kylian-mbappe-on-free-transfer-after-psg-exit"
+    pregunta: "¿Hizo bien en esperar 2 años?"
+
+  - topic_key: robinho-heredero-que-no-fue
+    serie: ascenso_caida
+    prioridad: 15
+    title: "Robinho, el heredero que no fue"
+    gancho: "Llegó al Real Madrid como el próximo gran crack de Brasil"
+    entity: jugador-robinho
+    equipo: "Santos"
+    fondos: ["Santiago Bernabéu Stadium", "City of Manchester Stadium", "Estádio Urbano Caldeira Vila Belmiro"]
+    verified: true
+    facts:
+      - titulo: "El chico de Santos"
+        texto: "Con 18 años fue campeón brasileño con Santos en 2002, en su primera temporada."
+        fuente: "Wikipedia (Robinho)"
+        url: "https://en.wikipedia.org/wiki/Robinho"
+      - titulo: "El salto a Madrid"
+        texto: "En julio de 2005 el Real Madrid pagó 24 millones de euros por él. Ganó 2 Ligas: 2006-07 y 2007-08."
+        fuente: "Wikipedia (Robinho)"
+        url: "https://en.wikipedia.org/wiki/Robinho"
+      - titulo: "La apuesta del City"
+        texto: "El 1 de septiembre de 2008 el Manchester City pagó 32,5 millones de libras. Hizo 14 goles en su primera Premier."
+        fuente: "Wikipedia (Robinho)"
+        url: "https://en.wikipedia.org/wiki/Robinho"
+      - titulo: "Vuelta y Milan"
+        texto: "En 2010 volvió a Santos a préstamo y después pasó al Milan, donde ganó la Serie A 2010-11."
+        fuente: "Wikipedia (Robinho)"
+        url: "https://en.wikipedia.org/wiki/Robinho"
+      - titulo: "Con la verdeamarela"
+        texto: "Jugó 100 partidos con Brasil, hizo 28 goles y fue el mejor jugador de la Copa América 2007."
+        fuente: "Wikipedia (Robinho)"
+        url: "https://en.wikipedia.org/wiki/Robinho"
+      - titulo: "El final"
+        texto: "En 2022 quedó firme en Italia su condena a 9 años por violencia sexual. La cumple en Brasil desde marzo de 2024."
+        fuente: "Wikipedia (Robinho)"
+        url: "https://en.wikipedia.org/wiki/Robinho"
+    pregunta: "¿Lo viste jugar? ¿Qué recordás de su fútbol?"
+    no_confirmado:
+      - "Tono: el último dato es una condena firme (no un rumor). Revisá el tono al aprobar; si preferís no tocarlo, rechazalo con ❌ y no vuelve."

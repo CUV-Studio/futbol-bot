@@ -18,7 +18,7 @@ from .insights import effective_cap, weekly_report
 from .logging_setup import setup_logging
 from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
-from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa
+from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa, relatos, series
 from .pillars.base import Candidate
 from .planner import plan
 from .publish.jobs import JobRunner, NeedBrowser, PublishBlocked, cleanup_jobs, new_job
@@ -299,7 +299,9 @@ def gather(ctx: Context, due: list[str]) -> None:
     for slot in s.get("schedule", "historia_slots", ["11:00", "17:00"]):
         name = f"historia_{slot.split(':')[0]}"
         if name in due:
-            if not breakers.is_open(ctx, "HISTORIA_DATO"):
+            if relatos.replaces_slot(ctx, slot):
+                log.info("slot %s saltado: hoy sale un relato", name)
+            elif not breakers.is_open(ctx, "HISTORIA_DATO"):
                 historia.historia_candidate(ctx, name, slot)
             mark_done(ctx.state, name, ctx.today_py)   # el slot no se acumula
     for slot in s.get("schedule", "dato_slots", ["14:00"]):
@@ -308,11 +310,19 @@ def gather(ctx: Context, due: list[str]) -> None:
             if not breakers.is_open(ctx, "HISTORIA_DATO"):
                 historia.historia_candidate(ctx, name, slot, formato="dato")
             mark_done(ctx.state, name, ctx.today_py)
+    for dia, hora in relatos.slots(ctx):
+        name = relatos.task_name(dia, hora)
+        if name in due:
+            if relatos.skip_day(ctx, ctx.clock.today_local()):
+                log.info("relato %s saltado: fecha marcada en relatos.saltar_fechas", name)
+            elif not breakers.is_open(ctx, "HISTORIA_DATO"):
+                relatos.relato_candidate(ctx, hora)
+            mark_done(ctx.state, name, ctx.today_py)
 
 
 def force_task(ctx: Context, spec: str) -> list[QueueItem]:
-    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | agenda | serie:<nombre> — ignora cooldown y topes
-    (pruebas). serie: verdad_o_mentira, tal_dia_como_hoy o numeros_de_la_fecha."""
+    """FORCE_TASK=previa:<id> | post:<id> | historia | dato | relato[:<topic_key>] | agenda | serie:<nombre> —
+    ignora cooldown y topes (pruebas). serie: verdad_o_mentira, tal_dia_como_hoy o numeros_de_la_fecha."""
     kind, _, arg = spec.partition(":")
     kind = kind.lower()
     before = {q.dedupe_key for q in ctx.state.queue}
@@ -344,6 +354,16 @@ def force_task(ctx: Context, spec: str) -> list[QueueItem]:
     elif kind in ("historia", "dato"):
         historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"),
                                     formato="dato" if kind == "dato" else "historia")
+    elif kind == "relato":   # FORCE_TASK=relato (el próximo del banco) o relato:<topic_key>
+        hhmm = ctx.clock.to_local(ctx.now).strftime("%H:%M")
+        r = next((x for x in ctx.settings.relatos if x.get("topic_key") == arg), None) if arg else relatos.pick(ctx)
+        if r is None:
+            raise SystemExit(f"relato {arg or '(próximo)'} no encontrado en config/relatos.yaml")
+        from .pillars.common import enqueue
+        cand = relatos.build_candidate(ctx, r, hhmm)
+        cand.dedupe_key += ":forced"
+        cand.priority_score = 999
+        enqueue(ctx, cand)
     elif kind == "serie" and arg:
         historia.historia_candidate(ctx, "forced", ctx.clock.to_local(ctx.now).strftime("%H:%M"), serie=arg)
     elif kind == "reset-breakers":
@@ -400,6 +420,14 @@ def take_pedidos(ctx: Context) -> int:
         ok, msg = pedido.add(ctx, pedido.parse_message(text), "telegram")
         reply(ok, msg)
         added += ok
+    for text in ctx.stats.pop("relatos_tg", []) or []:
+        msg, req = relatos.handle_command(ctx, text)
+        if req is not None:   # "historia: tema | dato | dato | dato": sale ya como pedido, con aprobación
+            ok, msg = pedido.add(ctx, req, "telegram")
+            reply(ok, msg)
+            added += ok
+        else:
+            pedido._send(ctx, msg, markup=pedido._keyboard(ctx))
     return added
 
 
@@ -418,10 +446,13 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
                           "detalle por pieza.",
                           state=ctx.state, alert_key="ai_budget", now=ctx.now)
         return False
+    writer = ctx.writer
+    if cand.data.get("formato") == "relato" and relatos.use_template(ctx):
+        writer = TemplateWriter()   # relatos: texto del banco curado, sin IA (gratis y sin riesgo de invento)
+    elif series.es_serie_fija(cand.pillar, cand.data):
+        writer = TemplateWriter()   # series fijas: solo hechos verificados, sin IA (gratis y sin inventar)
     try:
-        # series fijas: textos armados solo con los hechos verificados, sin IA (gratis y sin inventar)
-        piece = TemplateWriter().write(cand) if cand.pillar == "HISTORIA_DATO" and cand.data.get("serie") \
-            else ctx.writer.write(cand)
+        piece = writer.write(cand)
     except PiezaInvalida as exc:
         # Si la IA no responde, los formatos con datos estructurados se arman con plantilla (sin inventar nada).
         transient = any(k in str(exc) for k in ("sin respuesta", "HTTP 5", "HTTP 429", "no respondió"))

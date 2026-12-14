@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{# Relato: portada (serie + tema + gancho), un capítulo por dato y cierre con la pregunta para comentar. #}
+{% block art %}{% if index == 1 %}{{ slide.titulo.split()[0] }}{% elif index == total %}?{% else %}{{ "%02d"|format(index - 1) }}{% endif %}{% endblock %}
+{% block style %}
+.num { font-family: "Oswald"; font-weight: 700; font-style: italic; font-size: 200px; line-height: .85; color: var(--accent); margin-bottom: 10px; }
+.h-wrap { max-height: 600px; }
+.d-wrap { max-height: 470px; }
+.t-wrap { max-height: 230px; }
+.q-wrap { max-height: 560px; }
+.progress { display: flex; gap: 10px; margin-bottom: 26px; }
+.progress span { height: 8px; flex: 1; border-radius: 4px; background: rgba(255,255,255,.22); }
+.progress span.on { background: var(--accent); }
+.serie { color: var(--highlight); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 26px; margin-bottom: 14px; }
+{% endblock %}
+{% block content %}
+{% set capitulos = total - 2 %}
+{% if index == 1 %}
+  {% if data.crest_logo and not (data.photo and data.photo.uri) %}<img class="crest-hero" src="{{ data.crest_logo }}">{% endif %}
+  <div style="display:flex;align-items:center;gap:18px;margin-bottom:22px"><div class="pill" style="margin-bottom:0">{{ data.serie_label or "Historias" }}</div>{% if data.crest_logo and data.photo and data.photo.uri %}<img class="crest-badge" src="{{ data.crest_logo }}">{% endif %}</div>
+  <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo|hl }}</div>
+  <div class="sub fit" style="max-height:200px" data-field="cuerpo">{{ slide.cuerpo }}</div>
+{% elif index == total %}
+  <div class="serie">{{ data.serie_label or "Historias" }}</div>
+  <div class="headline fit q-wrap" data-field="titulo">{{ slide.titulo }}</div>
+  <div class="sub fit" style="max-height:160px" data-field="cuerpo">{{ slide.cuerpo }}</div>
+{% else %}
+  <div class="progress">{% for i in range(capitulos) %}<span class="{{ 'on' if i < index - 1 else '' }}"></span>{% endfor %}</div>
+  <div class="num">{{ "%02d"|format(index - 1) }}</div>
+  <div class="box" style="text-align:left">
+    <div class="tag">Capítulo {{ index - 1 }} de {{ capitulos }}</div>
+    <div class="title fit t-wrap" data-field="titulo">{{ slide.titulo }}</div>
+    <div class="body fit d-wrap" data-field="cuerpo">{{ slide.cuerpo }}</div>
+  </div>
+{% endif %}
+{% endblock %}

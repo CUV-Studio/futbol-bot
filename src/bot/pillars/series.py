@@ -37,6 +37,12 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "noviembre", "diciembre"]
 
 
+def es_serie_fija(pillar: str, data: dict[str, Any] | None) -> bool:
+    """Pieza de una serie fija (no confundir con data.serie de los relatos: crisis, liga, leyenda...)."""
+    d = data or {}
+    return pillar == "HISTORIA_DATO" and d.get("formato") != "relato" and d.get("serie") in ETIQUETAS
+
+
 def _cfg(ctx: Context) -> dict[str, Any]:
     return dict(ctx.settings.section("series") or {})
 

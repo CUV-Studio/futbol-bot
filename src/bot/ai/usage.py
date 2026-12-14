@@ -27,6 +27,7 @@ NOMBRES = {
     "filtro_noticias": "noticias (filtro/clasificación)",
     "historia": "historia",
     "dato_curioso": "dato curioso",
+    "relato": "relato",
     "pedido": "pedido del editor",
     "pedido_audio": "pedido por audio",
     "resultado": "resultado",
@@ -44,10 +45,11 @@ def pieza_de(candidate: Any) -> str:
     pillar = str(getattr(candidate, "pillar", "") or "")
     if data.get("pedido") or str(getattr(candidate, "dedupe_key", "")).startswith("PEDIDO:"):
         return "pedido"
-    if data.get("serie"):
+    from ..pillars.series import es_serie_fija
+    if es_serie_fija(pillar, data):
         return str(data["serie"])
     if pillar == "HISTORIA_DATO":
-        return "dato_curioso" if data.get("formato") == "dato" else "historia"
+        return {"dato": "dato_curioso", "relato": "relato"}.get(str(data.get("formato")), "historia")
     return {"NOTICIA": "noticia", "POST_PARTIDO": "resultado", "JORNADA": "jornada", "PREVIA": "previa",
             "AGENDA": "agenda", "LEGIONARIOS": "legionarios"}.get(pillar, pillar.lower() or "otra")
 

@@ -74,7 +74,18 @@ POST_SLIDES = {
 }
 
 
+RELATO_BRIEF = (
+    "Relato en carrusel de {n} slides, en este orden: 1) portada: título con data.tema y cuerpo con data.gancho; "
+    "2 a {m}) un slide por cada hecho de data.facts, en el mismo orden, con un título corto (podés usar "
+    "data.titulos) y el hecho contado en una o dos frases; {n}) cierre: título con data.pregunta y cuerpo que invite "
+    "a comentar. Usá SOLO lo que está en data: ni una cifra, nombre, fecha, cita, causa ni opinión que no esté "
+    "escrita ahí. Nada de rumores. En el caption: gancho, 2 a 4 líneas con lo central y la pregunta final."
+)
+
+
 def expected_slides(candidate: Candidate) -> tuple[int, ...]:
+    if candidate.data.get("formato") == "relato":
+        return (candidate.n_slides,)
     if candidate.data.get("pedido") or (candidate.pillar == "POST_PARTIDO" and candidate.data.get("plan")):
         return (candidate.n_slides,)
     return EXPECTED_SLIDES[candidate.pillar]
@@ -89,6 +100,8 @@ def brief_for(candidate: Candidate) -> str:
                 "Si data.paraguayos tiene jugadores, destacá en el caption lo que hizo cada uno (goles, asistencias, "
                 "tarjetas) tal como figura ahí.")
         return text
+    if candidate.data.get("formato") == "relato":
+        return RELATO_BRIEF.format(n=candidate.n_slides, m=candidate.n_slides - 1)
     text = PEDIDO_BRIEF if candidate.data.get("pedido") else PILLAR_BRIEF[candidate.pillar]
     return text.format(n=candidate.n_slides)
 
@@ -261,6 +274,34 @@ def _tag(name: str) -> str:
     return "".join(c for c in t if c.isalnum() and not unicodedata.combining(c)).lower()
 
 
+SERIE_TAGS = {"crisis": "crisis", "liga": "ligas", "ascenso_caida": "historias", "casi": "fichajes",
+              "leyenda": "leyendas", "hazana": "hazañas"}
+
+
+def relato_template(candidate: Candidate) -> tuple[list[Slide], str, list[str]]:
+    """Relato con los textos del banco curado: portada (tema + gancho), un slide por dato y la pregunta final."""
+    d = candidate.data
+    facts = [str(f) for f in d.get("facts", [])]
+    titulos = list(d.get("titulos") or [])
+    heads = _rotating_heads(candidate.dedupe_key, False, len(facts))
+    slides = [Slide(titulo=str(d.get("tema") or candidate.title)[:60], cuerpo=str(d.get("gancho") or ""))]
+    for i, f in enumerate(facts):
+        head = str(titulos[i]) if i < len(titulos) and titulos[i] else heads[i]
+        slides.append(Slide(titulo=head[:60], cuerpo=" ".join(f.split()[:25])))
+    slides.append(Slide(titulo=str(d.get("pregunta") or "¿Vos qué pensás?")[:60], cuerpo="Te leemos en comentarios"))
+    lead = facts[:2] + ([facts[-1]] if len(facts) > 2 else [])
+    caption = (f"📖 {d.get('tema') or candidate.title}\n{d.get('gancho') or ''}".rstrip() + "\n\n"
+               + "\n".join(f"• {f}" for f in lead) + f"\n\n💬 {d.get('pregunta') or '¿Vos qué pensás?'}")
+    if d.get("fecha_datos"):
+        caption += f"\n🗓️ Datos al {d['fecha_datos']}."
+    tags = [t for t in [_tag(str(d.get("equipo") or "")), _tag(SERIE_TAGS.get(str(d.get("serie")), "historias")),
+                        "historiasdelfutbol", "futbol", "futbolmundial", "deportes", "paraguay"] if t]
+    return slides, caption, list(dict.fromkeys(tags))[:10]
+
+
+SERIES_FIJAS = ("verdad_o_mentira", "tal_dia_como_hoy", "numeros_de_la_fecha")
+
+
 def _corto(text: str, n: int = 25) -> str:
     return " ".join(str(text).split()[:n])
 
@@ -341,6 +382,8 @@ class TemplateWriter:
             pys = "".join(f"\n🇵🇾 {r['name']} ({r['team']}): {r['resumen']}" for r in d.get("paraguayos", []) or [])
             caption = f"🔚 Final: {score}\n{league}" + (f"\n⚽ {scorers}" if scorers else "") + pys + \
                 "\n\n¿Qué te pareció el partido? 👇"
+        elif p == "HISTORIA_DATO" and d.get("formato") == "relato":
+            slides, caption, tags = relato_template(candidate)
         elif p == "HISTORIA_DATO" and d.get("pedido"):
             facts = list(d.get("facts", []))
             dato = d.get("formato") == "dato"
@@ -355,7 +398,7 @@ class TemplateWriter:
                 "\n\n¿Qué opinás? Contanos 👇"
             if d.get("equipo"):
                 tags = [_tag(str(d["equipo"])), *tags]
-        elif p == "HISTORIA_DATO" and d.get("serie"):
+        elif p == "HISTORIA_DATO" and d.get("serie") in SERIES_FIJAS:
             slides, caption, tag = _serie_slides(candidate, title)
             tags = [tag, *tags]
             if d.get("equipo"):
