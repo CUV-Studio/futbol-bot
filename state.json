@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T05:30:33Z",
+ "updated_at": "2026-12-14T05:40:41Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.014227,
+  "ia_costo_lista_usd": 0.014974,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -3809,6 +3809,46 @@
      "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/cubas-bicampeon/"
     }
    }
+  },
+  {
+   "dedupe_key": "NEWS:7a0f83bff6415223bc0c9e9cdc37b95b2f84698a",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-14T08:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:7a0f83bff6415223bc0c9e9cdc37b95b2f84698a",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-14T08:30:00Z",
+    "title": "Cubarsí se corona hoy con el Golden Boy",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Cubarsí se corona hoy con el Golden Boy",
+     "summary": "Después de recibir el premio al Mejor Joven del pasado Mundial de Estados Unidos, México y Canadá, después de que España ganara el título en la final ante Argentina, Pau Cubarsí sumará este lunes un nuevo galardón individual.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Pau Cubarsí",
+      "Selección de España",
+      "Selección de Argentina"
+     ],
+     "published": "2026-12-14T05:30:00Z",
+     "texto_fuente": "Después de recibir el premio al Mejor Joven del pasado Mundial de Estados Unidos, México y Canadá, después de que España ganara el título en la final ante\nDespués de recibir el premio al Mejor Joven del pasado Mundial de Estados Unidos, México y Canadá, después de que España ganara el título en la final ante Argentina, Pau Cubarsí sumará este lunes un nuevo galardón individual.\nLa espectacular temporada del central azulgrana será reconocida hoy con el Golden Boy , galardón que premia al mejor jugador Sub'21 por el prestigioso periódico italiano Tuttosport . Salvo cambio de última hora, Cubarsí no estará en la gala que se celebrará esta tarde a partir de las 18 horas en el edificio central de Nuvola Lavazza en Turín. El premio lo recogerá en su nombre el presidente del FC Barcelona, Joan Laporta , que también será reconocido con el galardón como mejor presidente de Europa. Cubarsí se quedará en Barcelona pensando en el estreno de este martes en la Copa del Rey en Zaragoza\nAcostumbrado a recibir galardones en nombre del club que dirige, como en el pasado Balón de Oro en el que el club acaparó seis premios, esta vez Laporta recibirá un premio que reconoce su trayectoria al frente del FC Barcelona.\nEl jurado lo forman leyendas del mundo del fútbol como Cesc Fàbregas, Rui Costa, Shevchenko, Stoichkov o Nedved , que eligieron a Laporta por varias razones. “Su ejemplo debería servirnos de enorme aprendizaje a todos nosotros y también a todos los clubes, porque siguiendo su modelo, que es un modelo ganador, se pueden obtener beneficios tanto deportivos como económicos”, justificaron desde el jurado.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262593/cubarsi-corona-hoy-golden-boy.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004262593/cubarsi-corona-hoy-golden-boy.html"
+    }
+   }
   }
  ],
  "topics": {
@@ -4027,19 +4067,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-LzZ0AaWCaTaNF6GBwZorCuAAKMc\"",
-   "modified": "Mon, 14 Dec 2026 05:24:35 GMT",
+   "etag": "W/\"34129-XT8NyCkUnSslAtYoq2BXrtmSfYA\"",
+   "modified": "Mon, 14 Dec 2026 05:39:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d6-EMN1FPXYBtayygv1XrUobmvbkjk\"",
+   "etag": "W/\"20d6-msROL+lgjR75hPyhJ7tr61/Olqc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "marca": {
@@ -4047,15 +4087,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c378-Xa91cwEL+HsM1A4qLnFiVifdrtA\"",
+   "etag": "W/\"c376-n3zPFQ3Kz6/6+TNaQ6QoTaxQ4JI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "espn": {
@@ -4071,7 +4111,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "as_int": {
@@ -4079,15 +4119,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"82377c8cccd3a95e5c00062b174f900e\"",
-   "modified": "Mon, 14 Dec 2026 04:30:10 GMT",
+   "etag": "W/\"68c58c1f9241aa80f9d4df983031cb23\"",
+   "modified": "Mon, 14 Dec 2026 05:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4095,23 +4135,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-y9iUdqmOFEjtpYCPbuMOLUuSA8Y\"",
-   "modified": "Mon, 14 Dec 2026 05:25:18 GMT",
+   "etag": "W/\"ab95-TOcGiRe/znmy3hS3fjf+gcdyvJ8\"",
+   "modified": "Mon, 14 Dec 2026 05:37:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81e8c-JZ7CVGiaEXFP2c7sF9H02Az77tY\"",
-   "modified": "Mon, 14 Dec 2026 05:27:39 GMT",
+   "etag": "W/\"81e8c-DXpM9bgNt1yEk8Zvo7rCWxc4Pp0\"",
+   "modified": "Mon, 14 Dec 2026 05:39:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4119,7 +4159,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T05:30:31Z",
+   "last_try_at": "2026-12-14T05:40:35Z",
    "alerted": false
   }
  },
@@ -4444,7 +4484,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 65,
+    "clasificacion": 66,
     "redaccion": 25,
     "audio": 6
    }
@@ -6503,6 +6543,16 @@
    "title": "Fermín, a un gol de su récord realizador en el Barça",
    "at": "2026-12-14T05:20:24Z",
    "status": "descartada"
+  },
+  {
+   "title": "Cubarsí se corona hoy con el Golden Boy",
+   "at": "2026-12-14T05:40:41Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cubarsí se corona hoy con el Golden Boy",
+   "at": "2026-12-14T05:40:35Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
