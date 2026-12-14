@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T17:40:55Z",
+ "updated_at": "2026-12-14T17:51:00Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.118981,
+  "ia_costo_lista_usd": 0.119758,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -88,7 +88,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 11
+  "approvals_sent": 12
  },
  "tasks": {
   "maintenance": {
@@ -5221,6 +5221,134 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450": {
+   "dedupe_key": "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T17:50:45Z",
+   "updated_at": "2026-12-14T17:50:49Z",
+   "title": "Cerro Porteño busca fichar a Romero y Benítez",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-15T17:50:26Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cerro Porteño busca fichar a Romero y Benítez",
+      "cuerpo": "Lo que tenés que saber",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Óscar Romero: acuerdo cerrado",
+      "cuerpo": "Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Ángel Romero: acuerdo cerrado",
+      "cuerpo": "El club también tiene un acuerdo con Ángel Romero.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Alan Benítez: acuerdo cerrado",
+      "cuerpo": "Alan Benítez es otro de los jugadores con acuerdo cerrado.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "¿Qué te parece?",
+      "cuerpo": "Contanos en los comentarios qué opinás.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Cerro Porteño busca fichar a Romero y Benítez\n\n• Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.\n• El club también tiene un acuerdo con Ángel Romero.\n• Alan Benítez es otro de los jugadores con acuerdo cerrado.\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "captura",
+    "tema": "Cerro Porteño busca fichar a Romero y Benítez",
+    "facts": [
+     "Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.",
+     "El club también tiene un acuerdo con Ángel Romero.",
+     "Alan Benítez es otro de los jugadores con acuerdo cerrado."
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "abcdeportespy",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "captura-2415",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-cerro-porteno-busca-fichar-a-romero-y-be",
+    "fact_titles": [
+     "Óscar Romero: acuerdo cerrado",
+     "Ángel Romero: acuerdo cerrado",
+     "Alan Benítez: acuerdo cerrado"
+    ]
+   },
+   "caption_ig": "⚽ Cerro Porteño busca fichar a Romero y Benítez\n\n• Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.\n• El club también tiene un acuerdo con Ángel Romero.\n• Alan Benítez es otro de los jugadores con acuerdo cerrado.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): abcdeportespy, Jimmy Baikovicius from Montevideo; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons); Uruguay (CC BY-SA 2.0, Wikimedia Commons); Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons)",
+   "caption_fb": "⚽ Cerro Porteño busca fichar a Romero y Benítez\n\n• Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.\n• El club también tiene un acuerdo con Ángel Romero.\n• Alan Benítez es otro de los jugadores con acuerdo cerrado.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): abcdeportespy, Jimmy Baikovicius from Montevideo; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons); Uruguay (CC BY-SA 2.0, Wikimedia Commons); Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons)",
+   "ref": "5B35",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/1-1797270650.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/2-1797270652.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/3-1797270653.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/4-1797270655.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/5-1797270656.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "5b359caed84e",
+   "approval_msg_id": 643,
+   "approval_sent_at": "2026-12-14T17:51:00Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -5715,19 +5843,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"419bb-WuQoRVtRk63EQsAj5rqu6Q8UT9E\"",
-   "modified": "Mon, 14 Dec 2026 17:37:00 GMT",
+   "etag": "W/\"4319a-qXDK5C12coN2BmgOAaS0YY2XxNg\"",
+   "modified": "Mon, 14 Dec 2026 17:42:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2191-AhPAmzeFOYf73k0QnIn2GHXJ2EQ\"",
+   "etag": "W/\"21fd-TgphBbaLuwUk7FpTJF799x0dp4s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "marca": {
@@ -5735,7 +5863,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "as": {
@@ -5743,7 +5871,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "espn": {
@@ -5759,7 +5887,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "as_int": {
@@ -5767,7 +5895,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5775,7 +5903,7 @@
    "modified": "Mon, 14 Dec 2026 17:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "bbc": {
@@ -5783,31 +5911,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"140f5-+3JU4pPxL/e7ojAJsDakqKW93+g\"",
-   "modified": "Mon, 14 Dec 2026 17:39:54 GMT",
+   "etag": "W/\"140f5-E5AACSHwOPSrk+0rsPwNUdPdP2I\"",
+   "modified": "Mon, 14 Dec 2026 17:46:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7dec9-n3pHEmqT7nRLepqnjz8iyDZYyEY\"",
-   "modified": "Mon, 14 Dec 2026 17:38:37 GMT",
+   "etag": "W/\"7bed6-HDMcdnLrJcuTRJtDbVWOvqvf9HQ\"",
+   "modified": "Mon, 14 Dec 2026 17:50:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d252-WSrxDshhUzIXdpkd6ndQ9W0rzpc\"",
+   "etag": "W/\"20cd4-j7UCK9V5RAdK4CIsS4mRWDFpKn4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:40:32Z",
+   "last_try_at": "2026-12-14T17:50:27Z",
    "alerted": false
   }
  },
@@ -6138,7 +6266,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 66,
+    "clasificacion": 68,
     "redaccion": 7,
     "audio": 3
    },
@@ -9361,6 +9489,11 @@
    "title": "Ibai Gómez: \"No quiero vivir la experiencia, quiero pasar la eliminatoria\"",
    "at": "2026-12-14T17:40:32Z",
    "status": "descartada"
+  },
+  {
+   "title": "Fue técnico campeón y clasificó a su equipo para la Libertadores, pero debió bajarse del barco 2027 por una operación",
+   "at": "2026-12-14T17:50:27Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9491,6 +9624,12 @@
      "r": "no",
      "motivo": "diseno",
      "at": "2026-12-14T12:40:31Z"
+    },
+    {
+     "key": "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-14T17:09:17Z"
     }
    ],
    "agenda": [
@@ -9642,30 +9781,12 @@
  ],
  "rate_limit_hits": [],
  "collab_pending": 0,
- "pedidos_voz": {
-  "2415": {
-   "req": {
-    "tema": "Cerro Porteño busca fichar a Romero y Benítez",
-    "texto": "Cerro Porteño tiene un acuerdo cerrado con Óscar Romero. | El club también tiene un acuerdo con Ángel Romero. | Alan Benítez es otro de los jugadores con acuerdo cerrado.",
-    "formato": "carrusel",
-    "equipo": "Cerro Porteño",
-    "fuente": "abcdeportespy",
-    "titulos": "Óscar Romero: acuerdo cerrado | Ángel Romero: acuerdo cerrado | Alan Benítez: acuerdo cerrado",
-    "fotos": "captura-2415"
-   },
-   "at": "2026-12-14T17:30:44Z",
-   "origen": "captura",
-   "medio": "abcdeportespy",
-   "carpeta": "captura-2415",
-   "foto_motivo": "",
-   "msg_id": 635
-  }
- },
+ "pedidos_voz": {},
  "pedidos_investigar": {},
  "fotos_pendientes": {},
  "fotos_pedidas": {},
  "fotos_faltantes": {},
- "tg_update_offset": 960378498,
+ "tg_update_offset": 960378499,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9714,7 +9835,12 @@
   "View of the Brighton and Hove Albion FC Amex Stadium from The Drove - geograph.org.uk - 2717285.jpg": "2026-12-14",
   "Dick Knight - Falmer opening.jpg": "2026-12-14",
   "propia:captura-fcbd/captura.jpg": "2026-12-14",
-  "Copa Libertadores Deportivo Cali vs Cerro Porteño 30.JPG": "2026-12-14"
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 30.JPG": "2026-12-14",
+  "propia:captura-2415/captura.jpg": "2026-12-14",
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 29.JPG": "2026-12-14",
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 28.JPG": "2026-12-14",
+  "River Plate 2 - Cerro Porteño 0 190822-7884-jikatu (48607075861).jpg": "2026-12-14",
+  "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14"
  },
  "visual_feedback": {
   "partido": {
