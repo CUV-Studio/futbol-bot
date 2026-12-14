@@ -35,13 +35,48 @@ log = logging.getLogger(__name__)
 
 # ---- construcción ----------------------------------------------------------------------
 def make_usage_cb(ctx: Context) -> Any:
-    prices = ctx.settings.get("ai", "prices", {})
+    """Cada llamada a la IA: suma al gasto del día y deja una línea en ia_gasto.jsonl (rama bot-state).
+
+    El tope diario (ai.daily_budget_usd) mira solo el costo REAL: Gemini en plan gratis cuenta 0.
+    Antes los modelos sin precio cargado (Gemini) se cobraban a 3/15 USD por millón y frenaban noticias e historias.
+    """
+    from .ai import usage
+
+    cfg = ctx.settings.section("ai")
 
     def cb(model: str, inp: int, out: int, cache_read: int, cache_write: int) -> None:
-        pin, pout = prices.get(model, [3.0, 15.0])
-        cost = (inp * pin + cache_write * pin * 1.25 + cache_read * pin * 0.1 + out * pout) / 1_000_000
-        ctx.state.daily.anthropic_cost_usd = round(ctx.state.daily.anthropic_cost_usd + cost, 5)
+        rec = usage.make_record(cfg, ctx.now, ctx.clock.today_local(), model, inp, out, cache_read, cache_write)
+        d = ctx.state.daily
+        d.anthropic_cost_usd = round(d.anthropic_cost_usd + rec["usd_real"], 6)
+        d.ia_costo_lista_usd = round(d.ia_costo_lista_usd + rec["usd_lista"], 6)
+        try:
+            ctx.store.append_ai_usage(rec)
+        except Exception:  # noqa: BLE001 - el registro nunca frena la redacción
+            log.exception("no se pudo registrar el gasto de IA")
     return cb
+
+
+def fix_old_ai_counter(ctx: Context) -> None:
+    """Corrige el contador viejo: hasta dic-2026 Gemini gratis se sumaba como costo real (a 3/15 USD por millón)."""
+    from .ai import usage
+
+    d = ctx.state.daily
+    cfg = ctx.settings.section("ai")
+    if ctx.settings.llm_provider == "gemini" and not usage.es_pago(cfg, "gemini") \
+            and d.anthropic_cost_usd > 0 and d.ia_costo_lista_usd == 0:
+        log.info("contador de IA viejo (%.3f USD) pasa a 'si fuera pago': Gemini gratis no cuesta", d.anthropic_cost_usd)
+        d.ia_costo_lista_usd = d.anthropic_cost_usd
+        d.anthropic_cost_usd = 0.0
+
+
+def send_ai_report(ctx: Context) -> None:
+    from .ai import usage
+    try:
+        text = usage.reporte(ctx.store.read_ai_usage(), ctx.clock.today_local())
+    except Exception:  # noqa: BLE001
+        log.exception("reporte de gasto de IA falló")
+        return
+    ctx.notifier.send("INFO", text)
 
 
 def make_gemini(ctx: Context) -> Any:
@@ -375,7 +410,9 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
         log.warning("sin redactor disponible")
         return False
     if cand.pillar in ("NOTICIA", "HISTORIA_DATO") and not ctx.ai_budget_ok():
-        ctx.notifier.send("WARN", "Presupuesto diario de Anthropic agotado: se pausan NOTICIA e HISTORIA.",
+        ctx.notifier.send("WARN", f"Tope diario de IA paga alcanzado ({ctx.state.daily.anthropic_cost_usd:.2f} USD "
+                          "de costo real): se pausan NOTICIA e HISTORIA hasta mañana. Mandá 'gasto' para ver el "
+                          "detalle por pieza.",
                           state=ctx.state, alert_key="ai_budget", now=ctx.now)
         return False
     try:
@@ -420,6 +457,9 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
     if n:
         log.info("aprobaciones recibidas por Telegram: %s", n)
     take_pedidos(ctx)
+    fix_old_ai_counter(ctx)
+    if ctx.stats.pop("pedir_gasto", False):   # mensaje "gasto" en Telegram
+        send_ai_report(ctx)
     runner = JobRunner(ctx)
     exit_code = 0
     try:
@@ -516,8 +556,9 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
 
 
 def _mark_expired(ctx: Context, item: QueueItem) -> None:
-    if item.dedupe_key.startswith(("PREVIA:", "POST:")):
-        fid = item.dedupe_key.split(":")[1]
+    key = item.dedupe_key.removeprefix(pedido.PREFIX)
+    if key.startswith(("PREVIA:", "POST:")):
+        fid = key.split(":")[1]
         f = ctx.state.fixtures.get(fid)
         if f is not None:
             setattr(f, "previa" if item.pillar == "PREVIA" else "post", "EXPIRED")

@@ -201,6 +201,9 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                     ctx.stats.setdefault("pedidos_conf", []).append((ok, conf.group(3).lower() if conf else by_reply,
                                                                      kind))
                     continue
+                if text.lower().strip(" /.!¿?") in ("gasto", "gastos", "gasto ia", "tokens"):
+                    ctx.stats["pedir_gasto"] = True   # app.run manda el reporte de gasto de IA
+                    continue
                 if is_pedido(text):
                     # "pedido: tema | dato | dato" → lo arma app.run en esta misma corrida
                     ctx.stats.setdefault("pedidos_tg", []).append(str(m.get("text")))

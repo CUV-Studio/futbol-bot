@@ -50,6 +50,7 @@ def plan(
     live.sort(key=lambda i: (-i.priority_score, i.expires_at))
 
     cap = int(cfg.get("daily_cap", 8))
+    extra_high = int(cfg.get("extra_post_high", 2))   # el resultado de un grande no se pierde por el tope
     reserve = int(cfg.get("reserve_post_high", 2))
     reserve_until = int(cfg.get("reserve_until_hour_py", 18))
     cooldown = timedelta(minutes=float(cfg.get("cooldown_minutes", 45)))
@@ -70,7 +71,7 @@ def plan(
         reason = ""
         if item.pillar in blocked_pillars:
             reason = "breaker abierto o presupuesto agotado"
-        elif count >= cap:
+        elif count >= cap and not (high and count < cap + extra_high):
             reason = "tope diario"
         elif not high and count >= cap - reserve_left:
             reason = "cupo reservado para POST_PARTIDO high"

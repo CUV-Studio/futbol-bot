@@ -238,8 +238,42 @@ def from_env(ctx: Context) -> dict[str, str] | None:
             for k in ("tema", "texto", "formato", "fotos", "equipo", "fuente", "link", "etiqueta")}
 
 
+def _fold(text: str) -> str:
+    return unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
+
+
+def match_result(ctx: Context, req: dict[str, str]) -> Any:
+    """Si el pedido habla de un partido terminado cuyo resultado está en cola (POST:<id>), devuelve ese ítem.
+
+    Ej.: "Real Madrid ganó 5 a 0" con POST:2506324 (Real Madrid 5-0 Osasuna) esperando por el tope diario.
+    Así el pedido sale con los datos reales del partido (goles, autores, tabla) en vez de una plantilla de 1 frase.
+    """
+    text = _fold(" ".join(str(req.get(k) or "") for k in ("tema", "texto", "equipo")))
+    if not text.strip():
+        return None
+    for q in ctx.state.queue:
+        if not q.dedupe_key.startswith("POST:") or q.pillar != "POST_PARTIDO":
+            continue
+        fid = q.dedupe_key.split(":", 1)[1]
+        f = ctx.state.fixtures.get(fid)
+        if f is None:
+            continue
+        names = [n for n in (_fold(f.home), _fold(f.away)) if len(n) >= 4]
+        if any(n in text for n in names):
+            return q
+    return None
+
+
 def add(ctx: Context, req: dict[str, str], origen: str) -> tuple[bool, str]:
     """Encola el pedido. Devuelve (ok, mensaje para el editor)."""
+    q = match_result(ctx, req)
+    if q is not None:
+        old = q.dedupe_key
+        q.dedupe_key = f"{PREFIX}{old}"          # PEDIDO:POST:<id> → sale en esta corrida, sin tope ni cooldown
+        q.candidate["dedupe_key"] = q.dedupe_key
+        log.info("pedido %r: se usa el resultado en cola %s", req.get("tema"), old)
+        return True, (f"📝 Pedido recibido: ya tenía el resultado «{q.candidate.get('title', '')}» con los datos "
+                      "del partido (goles, autores, tabla). Lo armo ahora y te llega acá para aprobar con ✅/❌.")
     try:
         cand = build_candidate(ctx, req, origen)
     except PedidoInvestigar:

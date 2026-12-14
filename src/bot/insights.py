@@ -269,14 +269,27 @@ def save_followers(ctx: Context, wd: WeeklyData) -> None:
 def weekly_report(ctx: Context, graph: Any = None, save: bool = True) -> str:
     s = ctx.settings
     if not s.meta_token:
-        return "📈 Reporte semanal: no hay token de Meta configurado."
+        return "📈 Reporte semanal: no hay token de Meta configurado." + gasto_semana(ctx)
     if graph is None:
         from .publish.graph import GraphClient
         graph = GraphClient(s.meta_token, str(s.get("meta", "graph_version", "v24.0")))
     wd = collect(ctx, graph)
     if save:
         save_followers(ctx, wd)
-    return format_report(wd)
+    return format_report(wd) + gasto_semana(ctx)
+
+
+def gasto_semana(ctx: Context) -> str:
+    """Sección de gasto de IA por tipo de pieza (últimos 7 días) para el reporte semanal."""
+    from .ai import usage
+    try:
+        recs = ctx.store.read_ai_usage()
+        hoy = ctx.clock.today_local()
+        semana = usage.por_dia(recs, hoy - timedelta(days=6), hoy)
+        return "\n\n" + "\n".join(usage.bloque("🤖 Gasto de IA, últimos 7 días", semana))
+    except Exception:  # noqa: BLE001 - el reporte sale igual
+        log.exception("sección de gasto de IA falló")
+        return ""
 
 
 def sample_report(now: datetime) -> str:

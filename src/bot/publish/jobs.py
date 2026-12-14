@@ -148,7 +148,8 @@ class JobRunner:
     def _release_sources(self, job: Job, failed: bool) -> None:
         """Actualiza fixtures/temas según el resultado final del job."""
         st = self.ctx.state
-        fid = job.dedupe_key.split(":", 1)[1] if job.dedupe_key.startswith(("PREVIA:", "POST:")) else None
+        key = job.dedupe_key.removeprefix("PEDIDO:")   # un resultado pedido por el editor (PEDIDO:POST:<id>)
+        fid = key.split(":", 1)[1] if key.startswith(("PREVIA:", "POST:")) else None
         if fid and fid in st.fixtures:
             field = "previa" if job.pillar == "PREVIA" else "post"
             setattr(st.fixtures[fid], field, "FAILED" if failed else "PUBLISHED")

@@ -70,6 +70,9 @@ def run_maintenance(ctx: Context) -> None:
             ctx.notifier.send("WARN", f"Limpieza de Cloudinary falló: {exc}", state=ctx.state,
                               alert_key="media_cleanup", now=ctx.now)
     ctx.store.prune(ctx.now, int(ctx.settings.get("state", "published_archive_days", 90)))
+    if hasattr(ctx.store, "prune_ai_usage"):
+        from .ai.usage import KEEP_DAYS
+        ctx.store.prune_ai_usage(ctx.now, int(ctx.settings.get("ai", "gasto_dias", KEEP_DAYS)))
     topic_days = int(ctx.settings.get("state", "topics_keep_days", 365))
     cutoff = (ctx.clock.today_local() - timedelta(days=topic_days)).isoformat()
     ctx.state.topics = {k: v for k, v in ctx.state.topics.items() if v >= cutoff}
