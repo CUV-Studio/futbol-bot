@@ -54,7 +54,7 @@ def test_tope_y_reserva() -> None:
     c.set(py(2026, 12, 13, 19))   # después de las 18:00 la reserva se libera
     r = plan([item("n", clock=c)], st, c.now(), c, CFG, set())
     assert r.selected
-    st.daily.published_count = 8
+    st.daily.published_count = 10   # tope (8) + margen para resultados de grandes (extra_post_high, 2 por defecto)
     r = plan([item("p", "POST_PARTIDO", 100, True, clock=c)], st, c.now(), c, CFG, set())
     assert r.reasons["p"] == "tope diario"
 

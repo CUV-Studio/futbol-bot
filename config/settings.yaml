@@ -11,6 +11,7 @@ planner:
     - {from_day: 0, cap: 3}
     - {from_day: 14, cap: 5}
   match_day_cap_after_day: 14
+  extra_post_high: 2              # POST_PARTIDO high puede pasar el tope diario hasta en 2 (ej. Real Madrid de noche)
   reserve_post_high: 2            # cupos reservados para POST_PARTIDO high...
   reserve_until_hour_py: 18       # ...hasta esta hora PY
   max_per_run: 1

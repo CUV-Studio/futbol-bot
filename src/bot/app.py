@@ -541,8 +541,9 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
 
 
 def _mark_expired(ctx: Context, item: QueueItem) -> None:
-    if item.dedupe_key.startswith(("PREVIA:", "POST:")):
-        fid = item.dedupe_key.split(":")[1]
+    key = item.dedupe_key.removeprefix(pedido.PREFIX)
+    if key.startswith(("PREVIA:", "POST:")):
+        fid = key.split(":")[1]
         f = ctx.state.fixtures.get(fid)
         if f is not None:
             setattr(f, "previa" if item.pillar == "PREVIA" else "post", "EXPIRED")
