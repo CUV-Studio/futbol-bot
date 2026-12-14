@@ -290,6 +290,7 @@ def test_lista_sin_datos_ofrece_investigar_y_abre_issue(ctx: Context, tmp_path: 
     ctx.settings.env.update({"GITHUB_REPOSITORY": "o/r", "GITHUB_TOKEN": "ghs_x"})
     issue = respx.post("https://api.github.com/repos/o/r/issues").respond(
         201, json={"html_url": "https://github.com/o/r/issues/9"})
+    respx.get("https://news.google.com/rss/search").respond(text="<rss version='2.0'><channel></channel></rss>")
     req = {"tema": "Jugadores de Cerro Porteño que no funcionaron",
            "texto": "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron", "formato": "post"}
     ok, msg = pedido.add(ctx, req, "voz")

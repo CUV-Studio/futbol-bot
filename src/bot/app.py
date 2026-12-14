@@ -18,7 +18,18 @@ from .insights import effective_cap, weekly_report
 from .logging_setup import setup_logging
 from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
-from .pillars import fotos_tg, historia, legionarios, news, pedido, postmatch, previa, relatos, series
+from .pillars import (
+    fotos_tg,
+    historia,
+    legionarios,
+    monitor,
+    news,
+    pedido,
+    postmatch,
+    previa,
+    relatos,
+    series,
+)
 from .pillars.base import Candidate
 from .planner import plan
 from .publish.jobs import JobRunner, NeedBrowser, PublishBlocked, cleanup_jobs, new_job
@@ -289,6 +300,14 @@ def gather(ctx: Context, due: list[str]) -> None:
         except Exception as exc:  # noqa: BLE001 - un pilar no debe tumbar el run
             log.exception("pilar NOTICIA falló")
             breakers.failure(ctx, "NOTICIA", str(exc))
+    for slot in s.get("schedule", "monitor_slots", []) or []:
+        name = f"monitor_{slot.split(':')[0]}"
+        if name in due:
+            try:
+                monitor.scan(ctx)
+            except Exception:  # noqa: BLE001 - el monitoreo es un extra: nunca tumba el run
+                log.exception("monitoreo del fútbol paraguayo falló")
+            mark_done(ctx.state, name, ctx.today_py)
     if "legionarios" in due:
         if not breakers.is_open(ctx, "LEGIONARIOS"):
             try:
@@ -420,6 +439,13 @@ def take_pedidos(ctx: Context) -> int:
         ok, msg = pedido.add(ctx, pedido.parse_message(text), "telegram")
         reply(ok, msg)
         added += ok
+    if ctx.stats.pop("monitor_ahora", False):   # "monitoreo": pasada a pedido, propone ya lo más caliente
+        n = monitor.scan(ctx, force=True)
+        msg = (f"🛰️ Monitoreo: encontré {n} tema(s) caliente(s) en medios paraguayos; te llegan para aprobar con ✅/❌."
+               if n else "🛰️ Monitoreo: no hay nada caliente ahora en los medios paraguayos (miré ABC, Última Hora, "
+                         "La Nación, D10, Tigo Sports, Hoy, Versus y APF).")
+        pedido._send(ctx, msg, markup=pedido._keyboard(ctx))
+        added += n
     for text in ctx.stats.pop("relatos_tg", []) or []:
         msg, req = relatos.handle_command(ctx, text)
         if req is not None:   # "historia: tema | dato | dato | dato": sale ya como pedido, con aprobación

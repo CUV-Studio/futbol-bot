@@ -42,8 +42,10 @@ LIST_RE = re.compile(r"\b(jugadores|lista|listado|top|ranking|los\s+\d+|las\s+\d
                      r"[ií]dolos|cracks|campeones)\b", re.I)
 REDO_RE = re.compile(r"\b(arm[aá]|hac[eé]|haceme|rehac[eé]|pon[eé]|ponele|agreg[aá]|sum[aá]|cambi[aá]|sac[aá]|"
                      r"quiero|quer[ií]a|la idea|mostr[aá]|us[aá])\b", re.I)
+ADD_RE = re.compile(r"\b(falta\w*|agreg\w+|sum[aá]\w*|otros?|otras?|m[aá]s|incluí\w*|inclu[ií]\w*|cuart[oa]|quint[oa]|sext[oa]|"
+                    r"tercer\w*|segund[oa])\b", re.I)
 INVESTIGAR_TTL_HOURS = 48
-TRIGGER_RE = re.compile(r"^\s*/?pedido(?:@\w+)?\b\s*[:\-–]?\s*", re.I)
+TRIGGER_RE = re.compile(r"^\s*/?(?:pedido|investig[aá])(?:@\w+)?\b\s*[:\-–]?\s*", re.I)
 
 AYUDA = (
     "Para pedir una pieza escribime así (una sola línea o varias):\n\n"
@@ -135,6 +137,14 @@ def parse_message(text: str) -> dict[str, str]:
     return out
 
 
+def is_redo_request(text: str) -> bool:
+    """Texto tras un ❌ que pide cambiar la pieza (no solo un motivo suelto como «foto mala»)."""
+    from ..media.feedback import parse_reason
+    if REDO_RE.search(text) or ADD_RE.search(text):
+        return True
+    return len(text.split()) >= 4 and not parse_reason(text)
+
+
 def split_facts(texto: str) -> list[str]:
     """Datos del editor: separados por '|' o por renglón; si viene un solo bloque, por oraciones."""
     parts = [p.strip(" •-\t") for p in re.split(r"[\n|]", texto or "")]
@@ -167,8 +177,11 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         if not texto_fuente and not facts:
             raise PedidoInvalido("No pude leer el texto de ese link y no pasaste datos. Pasame los datos "
                                  "separados por | o probá con otro link.")
-    if is_list_request(tema) and not texto_fuente and len(facts) < 2:
-        raise PedidoInvestigar(tema)
+    investigado: dict[str, Any] = {}
+    if is_list_request(tema) and not texto_fuente:
+        facts, investigado = investigate(ctx, tema, facts, str(req.get("nota") or ""), req)
+        if len(facts) < 2:
+            raise PedidoInvestigar(tema)
     if not facts and not texto_fuente:
         raise PedidoInvalido("Necesito al menos un dato (separados por |) o un link a una nota: "
                              "solo uso lo que me pasás, no invento.")
@@ -200,6 +213,11 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     }
     if texto_fuente:
         data["texto_fuente"] = texto_fuente
+    if investigado:
+        data["investigado"] = True
+        data["links_investigados"] = investigado.get("links", [])
+        if investigado.get("fuentes") and not req.get("fuente") and not link:
+            data["fuente"] = ", ".join(investigado["fuentes"])[:120]
     if is_list_request(tema) and formato != "post":
         # lista: cada dato es de un protagonista → su foto va en su slide (o ninguna cara, nunca otra)
         data["protagonistas"] = [protagonist(f) for f in facts[: n - 1]]
@@ -211,6 +229,48 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         expires_at=ctx.now + timedelta(hours=hours), title=tema[:60], topic_key=None, template="historia",
         data=data, n_slides=n,
     )
+
+
+def investigate(ctx: Context, tema: str, facts: list[str], nota: str,
+                req: dict[str, str]) -> tuple[list[str], dict[str, Any]]:
+    """Pedido de lista (ej. «Jugadores de Cerro que no funcionaron»): en vez de pedir datos, el bot los busca.
+
+    1) Nombres sueltos que dio el editor se sostienen con un titular real (medio citado).
+    2) Si faltan datos, suma titulares recientes de medios paraguayos sobre ese club y ángulo.
+    Solo titulares reales con su medio: si no aparece nada, devuelve lo que había (y el pedido ofrece investigar).
+    """
+    from ..sources import monitor
+    maxn = int(monitor.cfg(ctx).get("pedido_max_datos", 5))
+    club = monitor.find_club(ctx, f"{tema} {req.get('equipo', '')}")
+    club_name = club["nombre"] if club else ""
+    out: list[str] = []
+    links: list[str] = list(req.get("links_previos", "").split(",")) if req.get("links_previos") else []
+    fuentes: set[str] = set()
+    names = [n for n in monitor.names_in(nota) if not monitor.find_club(ctx, n)]
+    for f in [*facts, *[n for n in names if n not in facts]]:
+        if monitor.is_bare_name(f) and club:
+            h = monitor.enrich_name(ctx, f, club_name)
+            if h is not None:
+                out.append(f"{f}: {h.fact}")
+                links.append(h.link)
+                fuentes.add(h.source)
+                continue
+        out.append(f)
+    have = len(out)
+    if nota and have and not ADD_RE.search(nota):
+        return out, ({"links": links, "fuentes": sorted(x for x in fuentes if x)} if links else {})
+    if have < maxn and (len(facts) < 2 or nota):
+        want = 1 if nota and have else maxn - have   # "falta un cuarto jugador": una más de las que había
+        res = monitor.research(ctx, tema, nota, exclude=links, want=want)
+        known = " ".join(out).lower()
+        for fact, link in zip(res.facts, res.links, strict=False):
+            if fact.lower() not in known:
+                out.append(fact)
+                links.append(link)
+        fuentes |= set(res.fuentes)
+    if len(out) > have or links:
+        return out[:maxn + 3], {"links": [x for x in links if x], "fuentes": sorted(x for x in fuentes if x)}
+    return out, {}
 
 
 def has_photos(ctx: Context, folder: str) -> bool:
@@ -298,7 +358,8 @@ def offer_research(ctx: Context, req: dict[str, str]) -> str:
     code = hashlib.sha1(f"{tema}{iso(ctx.now)}".encode()).hexdigest()[:4]
     ctx.state.pedidos_investigar[code] = {"req": dict(req), "at": iso(ctx.now)}
     log.info("pedido de lista sin datos: se ofrece investigar #%s (%s)", code, tema)
-    return (f"📋 «{tema}» es una lista y no tengo los datos: solo publico datos verificables, no armo una pieza vacía.\n\n"
+    return (f"📋 «{tema}»: busqué en medios paraguayos (ABC, Última Hora, La Nación, D10, Tigo Sports, APF) y no "
+            "encontré suficientes titulares para armar la lista sin inventar nada.\n\n"
             f"¿Querés que lo investigue con fuentes (ABC, APF, Transfermarkt, Wikipedia…)? Tocá «✅ investigar #{code}» "
             f"o «❌ investigar #{code}».\n\nTambién podés pasarme vos los datos: pedido: {tema} | jugador 1: dato | "
             "jugador 2: dato")
@@ -356,7 +417,8 @@ def redo(ctx: Context, data: dict[str, Any], nota: str) -> tuple[bool, str]:
     req = {"tema": str(data.get("tema") or ""), "texto": " | ".join(data.get("facts") or []),
            "formato": str(data.get("formato_pedido") or "carrusel"), "equipo": str(data.get("equipo") or ""),
            "fuente": str(data.get("fuente") or ""), "link": str(data.get("link") or ""),
-           "fotos": str(data.get("carpeta_fotos") or ""), "nota": nota}
+           "fotos": str(data.get("carpeta_fotos") or ""), "nota": nota,
+           "links_previos": ",".join(str(x) for x in data.get("links_investigados") or [])}
     return add(ctx, req, "rehacer")
 
 

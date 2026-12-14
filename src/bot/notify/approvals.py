@@ -255,6 +255,9 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                 if text.lower().strip(" /.!¿?") in ("gasto", "gastos", "gasto ia", "tokens"):
                     ctx.stats["pedir_gasto"] = True   # app.run manda el reporte de gasto de IA
                     continue
+                if text.lower().strip(" /.!¡¿?") in ("monitoreo", "monitor", "novedades", "que se dice", "qué se dice"):
+                    ctx.stats["monitor_ahora"] = True   # app.take_pedidos hace una pasada de monitoreo ya
+                    continue
                 from ..pillars import relatos as _relatos
                 if _relatos.is_command(text):
                     # "historias" (lista de próximos relatos) o "historia: tema" (investigar / armar con datos)
@@ -389,9 +392,10 @@ def _note_on_rejected(ctx: Context, http: httpx.Client, base: str, m: dict[str, 
         job = _just_rejected(ctx)   # texto suelto justo después de un ❌: es sobre esa pieza
     if job is None:
         return 0
-    from ..pillars.pedido import REDO_RE
-    if (job.data or {}).get("pedido") and REDO_RE.search(text) and not job.reject_note:
-        # "armá la lista", "hacelo más corto": se rehace el pedido con esa indicación (sin inventar datos)
+    from ..pillars.pedido import is_redo_request
+    if (job.data or {}).get("pedido") and is_redo_request(text) and job.reject_note != text[:300]:
+        # "armá la lista", "falta un cuarto jugador", "más corto": se rehace el pedido con esa indicación y, si
+        # pide sumar datos, el bot los busca en medios paraguayos (sin inventar nada)
         job.reject_note = text[:300]
         ctx.stats.setdefault("pedidos_rehacer", []).append((job.dedupe_key, text[:300]))
         return 0

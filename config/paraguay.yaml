@@ -1,0 +1,64 @@
+# Monitoreo del fútbol paraguayo (src/bot/sources/monitor.py + pillars/monitor.py).
+# Solo LEE titulares y resúmenes públicos (RSS de Google Noticias con filtro site:, y los feeds de feeds.yaml)
+# y SIEMPRE cita el medio. No copia notas, fotos ni publicaciones de terceros; las cuentas de referencia
+# (@ccg.py, etc.) son solo inspiración de formato. Todo gratis, sin claves.
+monitor:
+  activo: true
+  max_propuestas_por_dia: 2
+  ventana_horas: 48                    # solo titulares de las últimas 48 h
+  min_fuentes: 2                       # un tema es "caliente" con 2 medios distintos (o 1 medio y 3 titulares)
+  prioridad: 62                        # normal: no pisa resultados ni pedidos; siempre pide ✅/❌
+  vence_horas: 14
+  pedido_max_datos: 5                  # titulares por pieza cuando alguien pide investigar un club
+  # Medios paraguayos sin RSS propio: se leen vía Google Noticias con site:dominio (titular + medio + fecha).
+  medios:
+    - {label: "ABC Color", site: "abc.com.py"}
+    - {label: "Última Hora", site: "ultimahora.com"}
+    - {label: "La Nación", site: "lanacion.com.py"}
+    - {label: "D10", site: "d10.com.py"}
+    - {label: "Tigo Sports", site: "tigosports.com.py"}
+    - {label: "Hoy", site: "hoy.com.py"}
+    - {label: "Versus", site: "versus.com.py"}
+    - {label: "APF", site: "apf.org.py"}
+
+# Clubes monitoreados (alias = como los nombran los medios). Se consulta un club por vez, rotando.
+clubes:
+  - {nombre: "Olimpia", alias: ["Olimpia"]}
+  - {nombre: "Cerro Porteño", alias: ["Cerro Porteño", "Cerro Porteno", "Cerro"]}
+  - {nombre: "Libertad", alias: ["Libertad"], excluir: ["Libertad de Expresión"]}
+  - {nombre: "Guaraní", alias: ["Guaraní", "Guarani"]}
+  - {nombre: "Nacional", alias: ["Club Nacional", "Nacional"], excluir: ["Atlético Nacional", "Atletico Nacional", "Nacional de Uruguay", "Nacional de Potosí"]}
+  - {nombre: "Sol de América", alias: ["Sol de América", "Sol de America"]}
+  - {nombre: "Sportivo Luqueño", alias: ["Sportivo Luqueño", "Luqueño", "Luqueno"]}
+  - {nombre: "2 de Mayo", alias: ["2 de Mayo", "Dos de Mayo"]}
+  - {nombre: "Sportivo Ameliano", alias: ["Ameliano", "Sportivo Ameliano"]}
+  - {nombre: "Trinidense", alias: ["Trinidense", "Sportivo Trinidense"]}
+  - {nombre: "Recoleta", alias: ["Recoleta"]}
+  - {nombre: "Tacuary", alias: ["Tacuary"]}
+  - {nombre: "General Caballero JLM", alias: ["General Caballero", "Caballero JLM"]}
+  - {nombre: "Resistencia", alias: ["Resistencia SC", "Resistencia"]}
+  - {nombre: "Selección paraguaya", alias: ["Albirroja", "Selección paraguaya", "Seleccion paraguaya"]}
+
+# Ángulos: palabras que deben aparecer en el titular o resumen. "tema" decide cómo se rotula la pieza.
+temas:
+  fichajes:
+    etiqueta: "Mercado de pases"
+    palabras: [fichaje, fichó, ficha, refuerzo, refuerzos, llega, llegaría, contrata, incorpora, presenta, presentó,
+               oficializa, oficializó, renueva, renovó, préstamo, prestamo, transferencia, pase, mercado, vuelve, sale, deja]
+  polemica:
+    etiqueta: "Polémica"
+    palabras: [polémica, polemica, denuncia, sanción, sancion, castigo, suspensión, suspension, tribunal, conflicto,
+               escándalo, escandalo, crisis, renuncia, renunció, despide, despidió, cuestiona, reclamo, tensión]
+  rendimiento:
+    etiqueta: "Rendimiento"
+    palabras: [racha, goleada, invicto, récord, record, campaña, campana, tabla, promedio, descenso, clasifica, balance]
+  institucional:
+    etiqueta: "Club"
+    palabras: [directiva, presidente, asamblea, estadio, socios, elecciones, deuda, técnico, tecnico, entrenador, dt]
+  # Ángulo "los que no funcionaron" (pedidos tipo «Jugadores de X que no funcionaron»)
+  no_funcionaron:
+    etiqueta: "Los que no funcionaron"
+    pedido: ["no funcion", "no rindi", "no convenc", "flop", "fracas", "decepci", "bajo rendimiento", "no cumpli",
+             "cuestionad", "críticas", "criticas", "salida", "sale", "rescind", "rescis", "se va", "deja el club",
+             "dejan el club", "bajas", "libres", "descart", "no seguirá", "no seguira", "no continúa", "no continua",
+             "no renov", "fin de ciclo", "despedida", "cesión", "cesion", "préstamo", "prestamo"]
