@@ -152,3 +152,10 @@ def test_scan_de_rumor_exige_dos_medios_y_va_rotulado(ctx: Context) -> None:
     assert "RUMOR" in brief_for(Candidate.model_validate(ctx.state.queue[0].candidate))
     piece = TemplateWriter().write(Candidate.model_validate(ctx.state.queue[0].candidate))
     assert "Rumor: ningún club lo confirmó" in piece.caption
+@respx.mock
+def test_un_solo_medio_no_es_tema_caliente(ctx: Context) -> None:
+    ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"] if c["nombre"] == "Cerro Porteño"]
+    rows = [(f"Cerro Porteño: fichaje número {i} de la semana", "ABC Color", f"https://abc/{i}", i + 1)
+            for i in range(4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    assert pillar.scan(ctx) == 0 and not ctx.state.queue

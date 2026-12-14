@@ -21,7 +21,6 @@ from .common import enqueue
 
 log = logging.getLogger(__name__)
 PREFIX = "MONITOR:"
-MIN_HITS_ONE_SOURCE = 3
 
 
 def proposals_today(ctx: Context) -> int:
@@ -43,7 +42,7 @@ def hot_clusters(ctx: Context) -> list[dict[str, Any]]:
                 groups.setdefault(h.topic, []).append(h)
         for topic, hits in groups.items():
             srcs = {h.source for h in hits if h.source}
-            if len(srcs) >= min_src or len(hits) >= MIN_HITS_ONE_SOURCE:
+            if len(srcs) >= min_src:   # un solo medio, aunque saque varias notas, no es un tema caliente
                 newest = max((h.published.timestamp() for h in hits if h.published), default=0)
                 out.append({"club": club, "tema": topic, "hits": hits, "fuentes": sorted(srcs), "newest": newest})
     out.sort(key=lambda g: (-len(g["fuentes"]), -len(g["hits"]), -g["newest"]))

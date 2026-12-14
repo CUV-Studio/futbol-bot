@@ -270,7 +270,9 @@ class JobRunner:
                     if not all(Path(p).exists() for p in job.local_files):
                         self._set(job, JobState.WRITTEN)
                         self._render(job, cand)
-                        return
+                        if job.state != JobState.RENDERED:
+                            return
+                        # re-renderizada en esta corrida (pieza reabierta o run nuevo): sigue y pide la aprobación
                     # Se suben YA las imágenes: lo que se aprueba es exactamente lo que se publica
                     # (los archivos locales no sobreviven entre corridas de GitHub Actions).
                     if not job.media_urls:

@@ -6,7 +6,7 @@ monitor:
   activo: true
   max_propuestas_por_dia: 2
   ventana_horas: 48                    # solo titulares de las últimas 48 h
-  min_fuentes: 2                       # un tema es "caliente" con 2 medios distintos (o 1 medio y 3 titulares)
+  min_fuentes: 2                       # un tema es "caliente" con 2 medios distintos
   prioridad: 62                        # normal: no pisa resultados ni pedidos; siempre pide ✅/❌
   vence_horas: 14
   pedido_max_datos: 5                  # titulares por pieza cuando alguien pide investigar un club
