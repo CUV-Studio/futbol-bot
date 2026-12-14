@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T17:51:00Z",
+ "updated_at": "2026-12-14T18:00:56Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T15:22:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.119758,
-  "apifootball_remaining": 98,
+  "ia_costo_lista_usd": 0.12205,
+  "apifootball_remaining": 74,
   "discarded": [
    {
     "key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
@@ -112,9 +112,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-13",
+   "last_done_date_py": "2026-12-14",
    "attempts": 0,
-   "last_attempt_at": "2026-12-13T18:00:40Z"
+   "last_attempt_at": "2026-12-14T18:00:49Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-13",
@@ -779,7 +779,7 @@
    "paraguayo": true,
    "last_poll_at": "2026-12-14T15:40:29Z",
    "kickoff_utc": "2026-12-14T12:45:00Z",
-   "status": "NS",
+   "status": "FT",
    "home": "Al Wahda U23",
    "away": "Ittihad Kalba U23",
    "finished_seen_at": null,
@@ -788,7 +788,7 @@
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1643151,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-14T12:45:00Z",
     "hora_py": "09:45",
     "fecha_py": "lunes 14/12",
@@ -814,8 +814,8 @@
      "logo": "https://media.api-sports.io/football/teams/27495.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 4
     },
     "penalties": {
      "home": null,
@@ -830,7 +830,7 @@
    "paraguayo": true,
    "last_poll_at": null,
    "kickoff_utc": "2026-12-14T17:30:00Z",
-   "status": "NS",
+   "status": "1H",
    "home": "Atalanta",
    "away": "Genoa",
    "finished_seen_at": null,
@@ -839,7 +839,7 @@
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1550227,
-    "status": "NS",
+    "status": "1H",
     "kickoff_utc": "2026-12-14T17:30:00Z",
     "hora_py": "14:30",
     "fecha_py": "lunes 14/12",
@@ -865,8 +865,8 @@
      "logo": "https://media.api-sports.io/football/teams/495.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 0
     },
     "penalties": {
      "home": null,
@@ -5843,19 +5843,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4319a-qXDK5C12coN2BmgOAaS0YY2XxNg\"",
-   "modified": "Mon, 14 Dec 2026 17:42:44 GMT",
+   "etag": "W/\"4319a-s5YcY33Leiz7VZiZETc8QPI0ivk\"",
+   "modified": "Mon, 14 Dec 2026 17:56:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21fd-TgphBbaLuwUk7FpTJF799x0dp4s\"",
+   "etag": "W/\"2242-oMyT0rCeOFikTcJGdFXuGfYYD6o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "marca": {
@@ -5863,7 +5863,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "as": {
@@ -5871,7 +5871,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "espn": {
@@ -5887,7 +5887,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "as_int": {
@@ -5895,15 +5895,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b73013aad665d441fbbcbd0ffbc71e70\"",
-   "modified": "Mon, 14 Dec 2026 17:30:09 GMT",
+   "etag": "W/\"794797950dff5274089749abb3c87016\"",
+   "modified": "Mon, 14 Dec 2026 18:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "bbc": {
@@ -5911,31 +5911,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"140f5-E5AACSHwOPSrk+0rsPwNUdPdP2I\"",
-   "modified": "Mon, 14 Dec 2026 17:46:33 GMT",
+   "etag": "W/\"140f5-qGguK7xr2VWnj1kCYZ+454nRtBg\"",
+   "modified": "Mon, 14 Dec 2026 17:58:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7bed6-HDMcdnLrJcuTRJtDbVWOvqvf9HQ\"",
-   "modified": "Mon, 14 Dec 2026 17:50:05 GMT",
+   "etag": "W/\"7bed6-LmcUPaXZ35xP5Lu0KTpdWoEqR2k\"",
+   "modified": "Mon, 14 Dec 2026 17:56:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"20cd4-j7UCK9V5RAdK4CIsS4mRWDFpKn4\"",
+   "etag": "W/\"1d252-WSrxDshhUzIXdpkd6ndQ9W0rzpc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T17:50:27Z",
+   "last_try_at": "2026-12-14T18:00:51Z",
    "alerted": false
   }
  },
@@ -6266,7 +6266,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 68,
+    "clasificacion": 69,
     "redaccion": 7,
     "audio": 3
    },
@@ -9493,6 +9493,41 @@
   {
    "title": "Fue técnico campeón y clasificó a su equipo para la Libertadores, pero debió bajarse del barco 2027 por una operación",
    "at": "2026-12-14T17:50:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Racing felicitó a Independiente por las elecciones",
+   "at": "2026-12-14T18:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Entradas para el Trofeo de Campeones entre River y Belgrano: precios, cómo y cuándo se venderán",
+   "at": "2026-12-14T18:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Martínez-Almeida pide unidad en el Atlético y no da la temporada por perdida",
+   "at": "2026-12-14T18:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jorge Mendes: \"Hay clubs esperando por Balde\"",
+   "at": "2026-12-14T18:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Santiago Bernabéu cumple 79 años en plena incertidumbre por los conciertos y la final del Mundial",
+   "at": "2026-12-14T18:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ocho expulsiones y cinco penaltis en contra para el Getafe",
+   "at": "2026-12-14T18:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone rompe con su tradición en su felicitación navideña",
+   "at": "2026-12-14T18:00:51Z",
    "status": "descartada"
   }
  ],
