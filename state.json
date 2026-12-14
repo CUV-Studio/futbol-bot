@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T22:50:30Z",
+ "updated_at": "2026-12-14T23:00:47Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.169408,
+  "ia_costo_lista_usd": 0.172285,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -108,6 +108,14 @@
    },
    {
     "key": "POST:1550231",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "POST:1557512",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "POST:1570487",
     "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
@@ -1068,7 +1076,7 @@
    "away": "Tottenham",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1557512,
@@ -1119,7 +1127,7 @@
    "away": "Celta Vigo",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1570487,
@@ -5931,19 +5939,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3dd6a-6SHLuwBVx7VDRNdDGBNafRWLcx8\"",
-   "modified": "Mon, 14 Dec 2026 22:45:03 GMT",
+   "etag": "W/\"3d4b2-DzPfBXuBLJherp+giX2xEs7MYwk\"",
+   "modified": "Mon, 14 Dec 2026 22:56:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23cd-0AHoea65xHgc8rp14tdcp75zOUo\"",
+   "etag": "W/\"2381-amJSKScjnb1+vUsTS0rLifUEPWs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -5951,15 +5959,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be17-TOT55iXuFB2XgWQnEU6hE8M3quY\"",
+   "etag": "W/\"c041-oLQc9fiiXC1KUaSRvjAnzN/9OdA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -5975,23 +5983,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"43e7-4JzBjLnJH+0qMFir9ioKW42s41k\"",
+   "etag": "W/\"4462-Gi7D7BoIvvNIHZRksu/P5gF0RiQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b58b4d563e12559c506433f4ba9e8662\"",
-   "modified": "Mon, 14 Dec 2026 22:30:12 GMT",
+   "etag": "W/\"04b4cd7a3d5198e3eb4b00906c405193\"",
+   "modified": "Mon, 14 Dec 2026 23:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -5999,23 +6007,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1498e-mWjm3QdHKmj67okq2D0a8hlN/XM\"",
-   "modified": "Mon, 14 Dec 2026 22:50:06 GMT",
+   "etag": "W/\"1498e-HaUdVc07nDEE9Ppn3l35De1GuK0\"",
+   "modified": "Mon, 14 Dec 2026 22:56:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ec27-7BfxQCEBNtC2uHdl1A/Dc84vFeU\"",
-   "modified": "Mon, 14 Dec 2026 22:47:11 GMT",
+   "etag": "W/\"90987-RL54L9VF6mlYl0j51x1b28enTNM\"",
+   "modified": "Mon, 14 Dec 2026 22:56:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -6023,7 +6031,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T22:50:26Z",
+   "last_try_at": "2026-12-14T23:00:38Z",
    "alerted": false
   }
  },
@@ -6354,7 +6362,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 104,
+    "clasificacion": 105,
     "redaccion": 7,
     "audio": 3
    },
@@ -10276,6 +10284,56 @@
   {
    "title": "Hull punish Spurs' early errors to extend unbeaten run",
    "at": "2026-12-14T22:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "RCD Espanyol - Celta, en imágenes",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pablo Longoria: un español en el River campeón al que ahora valoran",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Amaia Gorostiza, diez años de pasión armera",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "San Martín de Tucumán se refuerza de cara al 2027",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sarabia: “¿El penalti? Ahora todos diremos que debía tirarlo Roberto”",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Lo de Radu ha sido poético”",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jesús de Miguel, siempre en nuestro recuerdo",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "3-2: Palhinha da el triunfo al Benfica en el último suspiro",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Claudio Giráldez: \"Los últimos minutos dan para una novela\"",
+   "at": "2026-12-14T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carreira: \"Tenemos que apretar\"",
+   "at": "2026-12-14T23:00:38Z",
    "status": "descartada"
   }
  ],
