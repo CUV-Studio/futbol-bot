@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T10:26:39Z",
+ "updated_at": "2026-12-14T10:34:21Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041188,
-  "apifootball_remaining": null,
+  "ia_costo_lista_usd": 0.042866,
+  "apifootball_remaining": 98,
   "discarded": [
    {
     "key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
@@ -48,7 +48,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3
+  "approvals_sent": 4
  },
  "tasks": {
   "maintenance": {
@@ -57,9 +57,9 @@
    "last_attempt_at": null
   },
   "daily_fixtures": {
-   "last_done_date_py": "2026-12-13",
+   "last_done_date_py": "2026-12-14",
    "attempts": 0,
-   "last_attempt_at": "2026-12-13T10:59:19Z"
+   "last_attempt_at": "2026-12-14T10:30:27Z"
   },
   "historia_11": {
    "last_done_date_py": "2026-12-13",
@@ -710,6 +710,465 @@
      "away": 0
     },
     "penalties": null
+   }
+  },
+  "1643151": {
+   "league_id": 1218,
+   "league_name": "Pro League U23",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T12:45:00Z",
+   "status": "NS",
+   "home": "Al Wahda U23",
+   "away": "Ittihad Kalba U23",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1643151,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T12:45:00Z",
+    "hora_py": "09:45",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": null,
+    "city": null,
+    "league": {
+     "id": 1218,
+     "name": "Pro League U23",
+     "logo": "https://media.api-sports.io/football/leagues/1218.png",
+     "round": "Regular Season - 11",
+     "season": 2026,
+     "country": "United-Arab-Emirates"
+    },
+    "home": {
+     "id": 27491,
+     "name": "Al Wahda U23",
+     "logo": "https://media.api-sports.io/football/teams/27491.png"
+    },
+    "away": {
+     "id": 27495,
+     "name": "Ittihad Kalba U23",
+     "logo": "https://media.api-sports.io/football/teams/27495.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1550227": {
+   "league_id": 135,
+   "league_name": "Serie A",
+   "priority": "normal",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T17:30:00Z",
+   "status": "NS",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1550227,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T17:30:00Z",
+    "hora_py": "14:30",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "New Balance Arena",
+    "city": "Bergamo",
+    "league": {
+     "id": 135,
+     "name": "Serie A",
+     "logo": "https://media.api-sports.io/football/leagues/135.png",
+     "round": "Regular Season - 15",
+     "season": 2026,
+     "country": "Italy"
+    },
+    "home": {
+     "id": 499,
+     "name": "Atalanta",
+     "logo": "https://media.api-sports.io/football/teams/499.png"
+    },
+    "away": {
+     "id": 495,
+     "name": "Genoa",
+     "logo": "https://media.api-sports.io/football/teams/495.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1621107": {
+   "league_id": 702,
+   "league_name": "Premier League 2 Division One",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T19:00:00Z",
+   "status": "NS",
+   "home": "West Bromwich Albion U21",
+   "away": "Brighton U21",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1621107,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T19:00:00Z",
+    "hora_py": "16:00",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "Alexander Stadium",
+    "city": "Birmingham",
+    "league": {
+     "id": 702,
+     "name": "Premier League 2 Division One",
+     "logo": "https://media.api-sports.io/football/leagues/702.png",
+     "round": "Regular Season",
+     "season": 2026,
+     "country": "England"
+    },
+    "home": {
+     "id": 11913,
+     "name": "West Bromwich Albion U21",
+     "logo": "https://media.api-sports.io/football/teams/11913.png"
+    },
+    "away": {
+     "id": 7191,
+     "name": "Brighton U21",
+     "logo": "https://media.api-sports.io/football/teams/7191.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1621113": {
+   "league_id": 702,
+   "league_name": "Premier League 2 Division One",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T19:00:00Z",
+   "status": "NS",
+   "home": "AFC Bournemouth U21",
+   "away": "Sunderland U21",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1621113,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T19:00:00Z",
+    "hora_py": "16:00",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "The Wyatt Homes Stadium",
+    "city": "Dorset",
+    "league": {
+     "id": 702,
+     "name": "Premier League 2 Division One",
+     "logo": "https://media.api-sports.io/football/leagues/702.png",
+     "round": "Regular Season",
+     "season": 2026,
+     "country": "England"
+    },
+    "home": {
+     "id": 20000,
+     "name": "AFC Bournemouth U21",
+     "logo": "https://media.api-sports.io/football/teams/20000.png"
+    },
+    "away": {
+     "id": 11915,
+     "name": "Sunderland U21",
+     "logo": "https://media.api-sports.io/football/teams/11915.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1550231": {
+   "league_id": 135,
+   "league_name": "Serie A",
+   "priority": "high",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T19:45:00Z",
+   "status": "NS",
+   "home": "Juventus",
+   "away": "Monza",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1550231,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T19:45:00Z",
+    "hora_py": "16:45",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "Allianz Stadium",
+    "city": "Turin",
+    "league": {
+     "id": 135,
+     "name": "Serie A",
+     "logo": "https://media.api-sports.io/football/leagues/135.png",
+     "round": "Regular Season - 15",
+     "season": 2026,
+     "country": "Italy"
+    },
+    "home": {
+     "id": 496,
+     "name": "Juventus",
+     "logo": "https://media.api-sports.io/football/teams/496.png"
+    },
+    "away": {
+     "id": 1579,
+     "name": "Monza",
+     "logo": "https://media.api-sports.io/football/teams/1579.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1557512": {
+   "league_id": 39,
+   "league_name": "Premier League",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T20:00:00Z",
+   "status": "NS",
+   "home": "Hull City",
+   "away": "Tottenham",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1557512,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "MKM Stadium",
+    "city": "Hull",
+    "league": {
+     "id": 39,
+     "name": "Premier League",
+     "logo": "https://media.api-sports.io/football/leagues/39.png",
+     "round": "Regular Season - 15",
+     "season": 2026,
+     "country": "England"
+    },
+    "home": {
+     "id": 64,
+     "name": "Hull City",
+     "logo": "https://media.api-sports.io/football/teams/64.png"
+    },
+    "away": {
+     "id": 47,
+     "name": "Tottenham",
+     "logo": "https://media.api-sports.io/football/teams/47.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1570487": {
+   "league_id": 140,
+   "league_name": "La Liga",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T20:00:00Z",
+   "status": "NS",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1570487,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "RCDE Stadium",
+    "city": "Cornella",
+    "league": {
+     "id": 140,
+     "name": "La Liga",
+     "logo": "https://media.api-sports.io/football/leagues/140.png",
+     "round": "Regular Season - 16",
+     "season": 2026,
+     "country": "Spain"
+    },
+    "home": {
+     "id": 540,
+     "name": "Espanyol",
+     "logo": "https://media.api-sports.io/football/teams/540.png"
+    },
+    "away": {
+     "id": 538,
+     "name": "Celta Vigo",
+     "logo": "https://media.api-sports.io/football/teams/538.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1575564": {
+   "league_id": 94,
+   "league_name": "Primeira Liga",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-14T20:15:00Z",
+   "status": "NS",
+   "home": "Benfica",
+   "away": "SC Braga",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1575564,
+    "status": "NS",
+    "kickoff_utc": "2026-12-14T20:15:00Z",
+    "hora_py": "17:15",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "Estádio da Luz",
+    "city": "Lisbon",
+    "league": {
+     "id": 94,
+     "name": "Primeira Liga",
+     "logo": "https://media.api-sports.io/football/leagues/94.png",
+     "round": "Regular Season - 14",
+     "season": 2026,
+     "country": "Portugal"
+    },
+    "home": {
+     "id": 211,
+     "name": "Benfica",
+     "logo": "https://media.api-sports.io/football/teams/211.png"
+    },
+    "away": {
+     "id": 217,
+     "name": "SC Braga",
+     "logo": "https://media.api-sports.io/football/teams/217.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1655319": {
+   "league_id": 673,
+   "league_name": "Liga MX Femenil",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-15T01:00:00Z",
+   "status": "NS",
+   "home": "América W",
+   "away": "Pumas UNAM W",
+   "finished_seen_at": null,
+   "previa": "IN_AGENDA",
+   "post": "PENDING",
+   "date_py": "2026-12-14",
+   "data": {
+    "fixture_id": 1655319,
+    "status": "NS",
+    "kickoff_utc": "2026-12-15T01:00:00Z",
+    "hora_py": "22:00",
+    "fecha_py": "lunes 14/12",
+    "date_py": "2026-12-14",
+    "venue": "Estadio Banorte",
+    "city": "Mexico City",
+    "league": {
+     "id": 673,
+     "name": "Liga MX Femenil",
+     "logo": "https://media.api-sports.io/football/leagues/673.png",
+     "round": "Semi-finals",
+     "season": 2026,
+     "country": "Mexico"
+    },
+    "home": {
+     "id": 14868,
+     "name": "América W",
+     "logo": "https://media.api-sports.io/football/teams/14868.png"
+    },
+    "away": {
+     "id": 14870,
+     "name": "Pumas UNAM W",
+     "logo": "https://media.api-sports.io/football/teams/14870.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
    }
   }
  },
@@ -3788,6 +4247,417 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "AGENDA:2026-12-14": {
+   "dedupe_key": "AGENDA:2026-12-14",
+   "pillar": "AGENDA",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T10:34:09Z",
+   "updated_at": "2026-12-14T10:34:12Z",
+   "title": "Agenda del día",
+   "priority_score": 72,
+   "high": false,
+   "expires_at": "2026-12-14T12:30:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "agenda",
+   "piece": {
+    "pilar": "AGENDA",
+    "slides": [
+     {
+      "titulo": "Agenda de partidos",
+      "cuerpo": "Lunes 14/12 llega con 9 partidos para seguir hoy en varias ligas del mundo.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Lunes 14/12 con 9 partidos programados en la jornada de hoy. Serie A, La Liga y Premier League se destacan en la agenda futbolística. ⚽",
+    "hashtags": [
+     "SerieA",
+     "LaLiga",
+     "PremierLeague",
+     "Benfica",
+     "Juventus",
+     "Atalanta",
+     "Tottenham"
+    ],
+    "datos_usados": [
+     "Fecha py lunes 14/12",
+     "9 partidos agendados"
+    ]
+   },
+   "data": {
+    "fecha_py": "lunes 14/12",
+    "fixtures": [
+     {
+      "fixture_id": 1643151,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T12:45:00Z",
+      "hora_py": "09:45",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": null,
+      "city": null,
+      "league": {
+       "id": 1218,
+       "name": "Pro League U23",
+       "logo": "https://media.api-sports.io/football/leagues/1218.png",
+       "round": "Regular Season - 11",
+       "season": 2026,
+       "country": "United-Arab-Emirates"
+      },
+      "home": {
+       "id": 27491,
+       "name": "Al Wahda U23",
+       "logo": "https://media.api-sports.io/football/teams/27491.png"
+      },
+      "away": {
+       "id": 27495,
+       "name": "Ittihad Kalba U23",
+       "logo": "https://media.api-sports.io/football/teams/27495.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1550227,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T17:30:00Z",
+      "hora_py": "14:30",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "New Balance Arena",
+      "city": "Bergamo",
+      "league": {
+       "id": 135,
+       "name": "Serie A",
+       "logo": "https://media.api-sports.io/football/leagues/135.png",
+       "round": "Regular Season - 15",
+       "season": 2026,
+       "country": "Italy"
+      },
+      "home": {
+       "id": 499,
+       "name": "Atalanta",
+       "logo": "https://media.api-sports.io/football/teams/499.png"
+      },
+      "away": {
+       "id": 495,
+       "name": "Genoa",
+       "logo": "https://media.api-sports.io/football/teams/495.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1621107,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T19:00:00Z",
+      "hora_py": "16:00",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "Alexander Stadium",
+      "city": "Birmingham",
+      "league": {
+       "id": 702,
+       "name": "Premier League 2 Division One",
+       "logo": "https://media.api-sports.io/football/leagues/702.png",
+       "round": "Regular Season",
+       "season": 2026,
+       "country": "England"
+      },
+      "home": {
+       "id": 11913,
+       "name": "West Bromwich Albion U21",
+       "logo": "https://media.api-sports.io/football/teams/11913.png"
+      },
+      "away": {
+       "id": 7191,
+       "name": "Brighton U21",
+       "logo": "https://media.api-sports.io/football/teams/7191.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1621113,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T19:00:00Z",
+      "hora_py": "16:00",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "The Wyatt Homes Stadium",
+      "city": "Dorset",
+      "league": {
+       "id": 702,
+       "name": "Premier League 2 Division One",
+       "logo": "https://media.api-sports.io/football/leagues/702.png",
+       "round": "Regular Season",
+       "season": 2026,
+       "country": "England"
+      },
+      "home": {
+       "id": 20000,
+       "name": "AFC Bournemouth U21",
+       "logo": "https://media.api-sports.io/football/teams/20000.png"
+      },
+      "away": {
+       "id": 11915,
+       "name": "Sunderland U21",
+       "logo": "https://media.api-sports.io/football/teams/11915.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1550231,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T19:45:00Z",
+      "hora_py": "16:45",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "Allianz Stadium",
+      "city": "Turin",
+      "league": {
+       "id": 135,
+       "name": "Serie A",
+       "logo": "https://media.api-sports.io/football/leagues/135.png",
+       "round": "Regular Season - 15",
+       "season": 2026,
+       "country": "Italy"
+      },
+      "home": {
+       "id": 496,
+       "name": "Juventus",
+       "logo": "https://media.api-sports.io/football/teams/496.png"
+      },
+      "away": {
+       "id": 1579,
+       "name": "Monza",
+       "logo": "https://media.api-sports.io/football/teams/1579.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1557512,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T20:00:00Z",
+      "hora_py": "17:00",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "MKM Stadium",
+      "city": "Hull",
+      "league": {
+       "id": 39,
+       "name": "Premier League",
+       "logo": "https://media.api-sports.io/football/leagues/39.png",
+       "round": "Regular Season - 15",
+       "season": 2026,
+       "country": "England"
+      },
+      "home": {
+       "id": 64,
+       "name": "Hull City",
+       "logo": "https://media.api-sports.io/football/teams/64.png"
+      },
+      "away": {
+       "id": 47,
+       "name": "Tottenham",
+       "logo": "https://media.api-sports.io/football/teams/47.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1570487,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T20:00:00Z",
+      "hora_py": "17:00",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "RCDE Stadium",
+      "city": "Cornella",
+      "league": {
+       "id": 140,
+       "name": "La Liga",
+       "logo": "https://media.api-sports.io/football/leagues/140.png",
+       "round": "Regular Season - 16",
+       "season": 2026,
+       "country": "Spain"
+      },
+      "home": {
+       "id": 540,
+       "name": "Espanyol",
+       "logo": "https://media.api-sports.io/football/teams/540.png"
+      },
+      "away": {
+       "id": 538,
+       "name": "Celta Vigo",
+       "logo": "https://media.api-sports.io/football/teams/538.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1575564,
+      "status": "NS",
+      "kickoff_utc": "2026-12-14T20:15:00Z",
+      "hora_py": "17:15",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "Estádio da Luz",
+      "city": "Lisbon",
+      "league": {
+       "id": 94,
+       "name": "Primeira Liga",
+       "logo": "https://media.api-sports.io/football/leagues/94.png",
+       "round": "Regular Season - 14",
+       "season": 2026,
+       "country": "Portugal"
+      },
+      "home": {
+       "id": 211,
+       "name": "Benfica",
+       "logo": "https://media.api-sports.io/football/teams/211.png"
+      },
+      "away": {
+       "id": 217,
+       "name": "SC Braga",
+       "logo": "https://media.api-sports.io/football/teams/217.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     },
+     {
+      "fixture_id": 1655319,
+      "status": "NS",
+      "kickoff_utc": "2026-12-15T01:00:00Z",
+      "hora_py": "22:00",
+      "fecha_py": "lunes 14/12",
+      "date_py": "2026-12-14",
+      "venue": "Estadio Banorte",
+      "city": "Mexico City",
+      "league": {
+       "id": 673,
+       "name": "Liga MX Femenil",
+       "logo": "https://media.api-sports.io/football/leagues/673.png",
+       "round": "Semi-finals",
+       "season": 2026,
+       "country": "Mexico"
+      },
+      "home": {
+       "id": 14868,
+       "name": "América W",
+       "logo": "https://media.api-sports.io/football/teams/14868.png"
+      },
+      "away": {
+       "id": 14870,
+       "name": "Pumas UNAM W",
+       "logo": "https://media.api-sports.io/football/teams/14870.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": {
+       "home": null,
+       "away": null
+      }
+     }
+    ],
+    "bajada": "9 partidos para seguir hoy"
+   },
+   "caption_ig": "Lunes 14/12 con 9 partidos programados en la jornada de hoy. Serie A, La Liga y Premier League se destacan en la agenda futbolística. ⚽\n\n💬 ¿Vos qué decís? Te leemos.\n\n#SerieA #LaLiga #PremierLeague #Benfica #Juventus #Atalanta #Tottenham",
+   "caption_fb": "Lunes 14/12 con 9 partidos programados en la jornada de hoy. Serie A, La Liga y Premier League se destacan en la agenda futbolística. ⚽\n\n💬 ¿Vos qué decís? Te leemos.\n\n#SerieA #LaLiga #PremierLeague",
+   "ref": "524B",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-14/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-14/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-14/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-14/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/AGENDA-2026-12-14/1-1797244452.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/AGENDA-2026-12-14/2-1797244454.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/AGENDA-2026-12-14/3-1797244456.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/AGENDA-2026-12-14/4-1797244457.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "524ba4be4df1",
+   "approval_msg_id": 552,
+   "approval_sent_at": "2026-12-14T10:34:21Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [],
@@ -4007,19 +4877,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"37e11-6uiyz/7GAdezrUeWOoGpxxtF2OM\"",
-   "modified": "Mon, 14 Dec 2026 10:18:16 GMT",
+   "etag": "W/\"37e11-/UeaLZPoa2ovejHNoIGg3olcRCM\"",
+   "modified": "Mon, 14 Dec 2026 10:29:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a9-Ep1Ivp2ikDlD2C/7GCyf4Ewqw+c\"",
+   "etag": "W/\"20a9-LoGzPZlTen9r7NL6s4cd4AiILSs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "marca": {
@@ -4027,7 +4897,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "as": {
@@ -4035,7 +4905,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "espn": {
@@ -4051,7 +4921,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "as_int": {
@@ -4059,7 +4929,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4067,7 +4937,7 @@
    "modified": "Mon, 14 Dec 2026 10:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "bbc": {
@@ -4075,23 +4945,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e87d-vkgAakCRGcm8Ogtbz9+N5E5cL0Y\"",
-   "modified": "Mon, 14 Dec 2026 10:18:02 GMT",
+   "etag": "W/\"e87d-jslungcIRQ216b9HLy3EKxdNXk8\"",
+   "modified": "Mon, 14 Dec 2026 10:29:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"832d0-o/ioHewx/iofePfUmuL/bGlaY5E\"",
-   "modified": "Mon, 14 Dec 2026 10:17:17 GMT",
+   "etag": "W/\"8305c-v+IRnHm/TjOy1FHZOZctzJway3A\"",
+   "modified": "Mon, 14 Dec 2026 10:28:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -4099,7 +4969,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T10:20:33Z",
+   "last_try_at": "2026-12-14T10:30:27Z",
    "alerted": false
   }
  },
@@ -4424,10 +5294,11 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10
+    "clasificacion": 10,
+    "redaccion": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 3
+    "redaccion": 4
    }
   },
   "agotado": {},
@@ -4752,6 +5623,33 @@
      "Porto puesto 1 con 37 puntos",
      "Estádio do Dragão",
      "Fecha 14 de Portuguese Primeira Liga"
+    ]
+   }
+  },
+  "9b923a8d53cb22342b8b1d095015b2c8f105ca34": {
+   "at": "2026-12-14T10:34:09.472617+00:00",
+   "pieza": {
+    "pilar": "AGENDA",
+    "slides": [
+     {
+      "titulo": "Agenda de partidos",
+      "cuerpo": "Lunes 14/12 llega con 9 partidos para seguir hoy en varias ligas del mundo.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Lunes 14/12 con 9 partidos programados en la jornada de hoy. Serie A, La Liga y Premier League se destacan en la agenda futbolística. ⚽",
+    "hashtags": [
+     "SerieA",
+     "LaLiga",
+     "PremierLeague",
+     "Benfica",
+     "Juventus",
+     "Atalanta",
+     "Tottenham"
+    ],
+    "datos_usados": [
+     "Fecha py lunes 14/12",
+     "9 partidos agendados"
     ]
    }
   }
