@@ -5225,9 +5225,9 @@
   "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450": {
    "dedupe_key": "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-14T17:50:45Z",
-   "updated_at": "2026-12-14T17:50:49Z",
+   "updated_at": "2026-12-14T18:10:53Z",
    "title": "Cerro Porteño busca fichar a Romero y Benítez",
    "priority_score": 95,
    "high": false,
@@ -5321,12 +5321,18 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18136749694651712",
+    "18136749715651712",
+    "18136749742651712",
+    "18136749781651712",
+    "18136749799651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-14",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -5338,11 +5344,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "5b359caed84e",
    "approval_msg_id": 643,
    "approval_sent_at": "2026-12-14T17:51:00Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-14T18:10:35Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -9821,7 +9827,7 @@
  "fotos_pendientes": {},
  "fotos_pedidas": {},
  "fotos_faltantes": {},
- "tg_update_offset": 960378499,
+ "tg_update_offset": 960378500,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9889,7 +9895,7 @@
    "otro": 4
   },
   "bosquejo": {
-   "ok": 2,
+   "ok": 3,
    "foto": 1,
    "otro": 3
   }
