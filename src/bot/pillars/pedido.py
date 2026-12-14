@@ -35,7 +35,14 @@ PREFIX = "PEDIDO:"
 FORMATOS = ("post", "carrusel", "dato")
 OPTION_RE = re.compile(r"^\s*(formato|fotos?|equipo|fuente|link|etiqueta)\s*[:=]\s*(.+?)\s*$", re.I)
 URL_RE = re.compile(r"^https?://\S+$", re.I)
-CONFIRM_RE = re.compile(r"^\s*(✅|❌)\s*pedido\s*#([0-9a-f]{4})", re.I)
+CONFIRM_RE = re.compile(r"^\s*(✅|❌)\s*(pedido|investigar)\s*#([0-9a-f]{4})", re.I)
+# temas que piden una lista o ranking: sin datos concretos, el bot no arma una pieza vacía
+LIST_RE = re.compile(r"\b(jugadores|lista|listado|top|ranking|los\s+\d+|las\s+\d+|mejores|peores|goleadores|"
+                     r"refuerzos|fichajes|clubes|equipos|figuras|t[eé]cnicos|entrenadores|arqueros|delanteros|"
+                     r"[ií]dolos|cracks|campeones)\b", re.I)
+REDO_RE = re.compile(r"\b(arm[aá]|hac[eé]|haceme|rehac[eé]|pon[eé]|ponele|agreg[aá]|sum[aá]|cambi[aá]|sac[aá]|"
+                     r"quiero|quer[ií]a|la idea|mostr[aá]|us[aá])\b", re.I)
+INVESTIGAR_TTL_HOURS = 48
 TRIGGER_RE = re.compile(r"^\s*/?pedido(?:@\w+)?\b\s*[:\-–]?\s*", re.I)
 
 AYUDA = (
@@ -52,6 +59,46 @@ AYUDA = (
 
 class PedidoInvalido(ValueError):
     pass
+
+
+class PedidoInvestigar(PedidoInvalido):
+    """Pedido de lista/ranking sin datos: hay que investigarlo con fuentes antes de armar nada."""
+
+
+def _words(text: str) -> set[str]:
+    t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return {w for w in re.findall(r"[a-z0-9]+", t) if len(w) > 3}
+
+
+def restates(fact: str, tema: str) -> bool:
+    """True si el 'dato' solo repite el tema con otras palabras (no aporta ningún hecho)."""
+    fw, tw = _words(fact), _words(tema)
+    if not fw or re.search(r"\d", fact):
+        return not fw
+    return len(fw & tw) / len(fw) >= 0.5 and len(fw - tw) <= 3
+
+
+NAME_RE = re.compile(r"^\s*((?:[A-ZÁÉÍÓÚÑ][\wáéíóúñü'’.-]+\s+){1,3}[A-ZÁÉÍÓÚÑ][\wáéíóúñü'’-]+)")
+NOT_NAMES = {"el", "la", "los", "las", "en", "un", "una", "con", "su", "del", "de", "para", "por", "tras", "hasta"}
+
+
+def protagonist(fact: str) -> str:
+    """'Edu Nascimento (Brasil) llegó…' o 'Edu Nascimento: llegó…' → 'Edu Nascimento' (o "" si no empieza por
+    un nombre de al menos dos palabras con mayúscula)."""
+    head = fact.split(":", 1)[0] if ":" in fact[:60] else fact
+    m = NAME_RE.match(head)
+    if not m:
+        return ""
+    words = m.group(1).split()
+    while words and words[-1].lower().strip(".") in NOT_NAMES:
+        words.pop()
+    if len(words) < 2 or words[0].lower() in NOT_NAMES:
+        return ""
+    return " ".join(words)
+
+
+def is_list_request(tema: str) -> bool:
+    return bool(LIST_RE.search(tema or ""))
 
 
 def slug(text: str, max_len: int = 40) -> str:
@@ -110,7 +157,7 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     formato = (req.get("formato") or "carrusel").strip().lower()
     if formato not in FORMATOS:
         formato = "carrusel"
-    facts = split_facts(req.get("texto", ""))
+    facts = [f for f in split_facts(req.get("texto", "")) if not restates(f, tema)]
     link = (req.get("link") or "").strip()
     texto_fuente = ""
     if link:
@@ -120,6 +167,8 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         if not texto_fuente and not facts:
             raise PedidoInvalido("No pude leer el texto de ese link y no pasaste datos. Pasame los datos "
                                  "separados por | o probá con otro link.")
+    if is_list_request(tema) and not texto_fuente and len(facts) < 2:
+        raise PedidoInvestigar(tema)
     if not facts and not texto_fuente:
         raise PedidoInvalido("Necesito al menos un dato (separados por |) o un link a una nota: "
                              "solo uso lo que me pasás, no invento.")
@@ -137,6 +186,10 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     n = 1 if formato == "post" else max(2, min(6, len(facts) + 1))
     stamp = ctx.clock.to_local(ctx.now).strftime("%Y%m%d%H%M")
     key = f"{PREFIX}{slug(tema)}:{stamp}"
+    n_try = 1
+    while key in ctx.state.jobs or any(q.dedupe_key == key for q in ctx.state.queue):
+        n_try += 1   # rehacer el mismo pedido en el mismo minuto
+        key = f"{PREFIX}{slug(tema)}:{stamp}-{n_try}"
     fuente = (req.get("fuente") or "").strip()[:120] or link
     data: dict[str, Any] = {
         "pedido": True, "origen": origen, "tema": tema, "facts": facts, "formato": "dato" if formato == "dato"
@@ -147,6 +200,11 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     }
     if texto_fuente:
         data["texto_fuente"] = texto_fuente
+    if is_list_request(tema) and formato != "post":
+        # lista: cada dato es de un protagonista → su foto va en su slide (o ninguna cara, nunca otra)
+        data["protagonistas"] = [protagonist(f) for f in facts[: n - 1]]
+    if req.get("nota"):
+        data["nota_editor"] = str(req["nota"])[:300]   # cómo lo quiere (no agrega datos)
     hours = float(ctx.settings.get("pedidos", "expire_hours", 24))
     return Candidate(
         dedupe_key=key, pillar="HISTORIA_DATO", priority_score=int(ctx.settings.get("pedidos", "priority", 95)),
@@ -218,6 +276,8 @@ def add(ctx: Context, req: dict[str, str], origen: str) -> tuple[bool, str]:
                       "del partido (goles, autores, tabla). Lo armo ahora y te llega acá para aprobar con ✅/❌.")
     try:
         cand = build_candidate(ctx, req, origen)
+    except PedidoInvestigar:
+        return False, offer_research(ctx, req)
     except PedidoInvalido as exc:
         return False, f"⚠️ No pude armar el pedido: {exc}"
     enqueue(ctx, cand)
@@ -226,6 +286,78 @@ def add(ctx: Context, req: dict[str, str], origen: str) -> tuple[bool, str]:
     log.info("pedido encolado: %s (%s, %s slides)", cand.dedupe_key, fmt, n)
     return True, (f"📝 Pedido recibido: «{cand.title}» ({fmt}, {n} {'slide' if n == 1 else 'slides'}). "
                   "Lo armo ahora y te llega acá para aprobar con ✅/❌.")
+
+
+def needs_help(msg: str) -> bool:
+    """El mensaje de error merece la ayuda de formato (no la oferta de investigar)."""
+    return msg.startswith("⚠️")
+
+
+def offer_research(ctx: Context, req: dict[str, str]) -> str:
+    tema = " ".join((req.get("tema") or "").split())[:90]
+    code = hashlib.sha1(f"{tema}{iso(ctx.now)}".encode()).hexdigest()[:4]
+    ctx.state.pedidos_investigar[code] = {"req": dict(req), "at": iso(ctx.now)}
+    log.info("pedido de lista sin datos: se ofrece investigar #%s (%s)", code, tema)
+    return (f"📋 «{tema}» es una lista y no tengo los datos: solo publico datos verificables, no armo una pieza vacía.\n\n"
+            f"¿Querés que lo investigue con fuentes (ABC, APF, Transfermarkt, Wikipedia…)? Tocá «✅ investigar #{code}» "
+            f"o «❌ investigar #{code}».\n\nTambién podés pasarme vos los datos: pedido: {tema} | jugador 1: dato | "
+            "jugador 2: dato")
+
+
+def handle_research(ctx: Context, ok: bool, code: str) -> bool:
+    """✅ investigar: deja la tarea anotada como issue del repo (gratis) para investigarla con fuentes."""
+    p = (ctx.state.pedidos_investigar or {}).pop(code, None)
+    if p is None:
+        _send(ctx, f"Ese pedido (#{code}) ya no está pendiente.", markup=_keyboard(ctx))
+        return False
+    req = dict(p.get("req") or {})
+    if not ok:
+        _send(ctx, f"Listo, no lo investigo (#{code}).", markup=_keyboard(ctx))
+        return False
+    url = _open_issue(ctx, req)
+    where = f"Quedó anotado como tarea: {url}" if url else "Quedó anotado (no pude crear la tarea en GitHub)."
+    _send(ctx, f"🔎 {where}\nAvisale a Claude en el proyecto para que lo investigue con fuentes verificables. "
+               "Cuando esté la lista, la pieza te llega acá para aprobar con ✅/❌.", markup=_keyboard(ctx))
+    return True
+
+
+def _open_issue(ctx: Context, req: dict[str, str]) -> str:
+    repo = ctx.settings.env.get("GITHUB_REPOSITORY", "")
+    token = ctx.settings.secret("GITHUB_TOKEN")
+    if not repo or not token:
+        return ""
+    tema = req.get("tema", "")
+    body = "\n".join([
+        "Pedido del editor por Telegram que necesita investigación antes de armar la pieza.", "",
+        f"**Tema:** {tema}",
+        f"**Datos que dio:** {req.get('texto') or '(ninguno)'}",
+        f"**Formato:** {req.get('formato') or 'carrusel'} · **Equipo:** {req.get('equipo') or '-'}",
+        f"**Indicación:** {req.get('nota') or '-'}", "",
+        "Reglas: solo fuentes verificables (ABC, APF, Última Hora, Transfermarkt, Wikipedia…), fuente y año por dato, "
+        "sin opiniones ni insultos; marcar lo que no se pueda verificar. Con la lista lista, mandar la pieza con el "
+        "workflow `pedido` (datos separados por |) para aprobarla en Telegram.",
+    ])
+    try:
+        r = ctx.notifier.client.post(f"https://api.github.com/repos/{repo}/issues",
+                                     headers={"Authorization": f"Bearer {token}",
+                                              "Accept": "application/vnd.github+json"},
+                                     json={"title": f"Investigar pedido: {tema}"[:120], "body": body,
+                                           "labels": ["investigar"]})
+        if r.status_code == 201:
+            return str((r.json() or {}).get("html_url", ""))
+        log.warning("no se pudo crear el issue de investigación: HTTP %s", r.status_code)
+    except Exception as exc:  # noqa: BLE001
+        log.warning("no se pudo crear el issue de investigación: %s", type(exc).__name__)
+    return ""
+
+
+def redo(ctx: Context, data: dict[str, Any], nota: str) -> tuple[bool, str]:
+    """Rehace un pedido rechazado con la indicación del editor ("armá la lista", "más corto"…), sin inventar datos."""
+    req = {"tema": str(data.get("tema") or ""), "texto": " | ".join(data.get("facts") or []),
+           "formato": str(data.get("formato_pedido") or "carrusel"), "equipo": str(data.get("equipo") or ""),
+           "fuente": str(data.get("fuente") or ""), "link": str(data.get("link") or ""),
+           "fotos": str(data.get("carpeta_fotos") or ""), "nota": nota}
+    return add(ctx, req, "rehacer")
 
 
 def queued(ctx: Context) -> list[Any]:
@@ -263,7 +395,8 @@ def _send(ctx: Context, text: str, reply_to: Any = None, markup: dict[str, objec
 
 def _keyboard(ctx: Context) -> dict[str, object]:
     from ..notify import approvals
-    return approvals.keyboard(approvals.pending_jobs(ctx), list((ctx.state.pedidos_voz or {}).keys()))
+    return approvals.keyboard(approvals.pending_jobs(ctx), list((ctx.state.pedidos_voz or {}).keys()),
+                              list((ctx.state.pedidos_investigar or {}).keys()))
 
 
 def _transcriber(ctx: Context) -> Any:
@@ -345,7 +478,7 @@ def handle_confirmation(ctx: Context, ok: bool, code: str) -> bool:
         _send(ctx, f"❌ Pedido #{code} descartado. Mandalo de nuevo cuando quieras.", p.get("msg_id"), _keyboard(ctx))
         return False
     added, msg = add(ctx, dict(p["req"]), "voz")
-    _send(ctx, msg if added else f"{msg}\n\n{AYUDA}", p.get("msg_id"), _keyboard(ctx))
+    _send(ctx, f"{msg}\n\n{AYUDA}" if needs_help(msg) else msg, p.get("msg_id"), _keyboard(ctx))
     return added
 
 
@@ -354,3 +487,7 @@ def expire_voice(ctx: Context) -> None:
         at = parse_iso(p.get("at"))
         if at is None or ctx.now - at > timedelta(hours=VOZ_TTL_HOURS):
             del ctx.state.pedidos_voz[code]
+    for code, p in list((ctx.state.pedidos_investigar or {}).items()):
+        at = parse_iso(p.get("at"))
+        if at is None or ctx.now - at > timedelta(hours=INVESTIGAR_TTL_HOURS):
+            del ctx.state.pedidos_investigar[code]

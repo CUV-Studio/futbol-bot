@@ -85,7 +85,7 @@ def new_job(ctx: Context, cand: Candidate, piece: dict[str, Any]) -> Job:
 def photo_credits(data: dict[str, Any]) -> str:
     """'Fotos: autor (licencia, Wikimedia Commons), crédito propio … · editadas', sin repetir."""
     items = []
-    for ph in [data.get("photo") or {}, *(data.get("backgrounds") or [])]:
+    for ph in [data.get("photo") or {}, *(data.get("backgrounds") or []), *(data.get("slide_photos") or {}).values()]:
         credit = str(ph.get("credit") or "")
         if not credit.startswith("Foto: "):
             continue

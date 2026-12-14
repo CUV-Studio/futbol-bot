@@ -352,3 +352,49 @@ def test_fotos_por_categoria_de_commons_y_escudo_de_api_football(tmp_path: Path)
     assert seen == ["Category:Paraguay national football team"] and got[0]["subject"].startswith("cat:")
     cf = CrestFinder(tmp_path / "c.json", client=client, apifootball_key="k")
     assert cf.find("Olimpia") == "https://h/olimpia-py.png"
+
+
+# --- pieza #3267: nunca la cara de otra persona ---------------------------------------------------------------
+
+def test_foto_de_politico_de_la_categoria_del_club_no_es_fondo() -> None:
+    from bot.media.photos import Photo, looks_like_person
+    pettengill = Photo("Club Cerro Porteño", "Luis pettengill.png", "u", "a", "CC0",
+                       tags="luis pettengill pettengill surname politicians of paraguay")
+    estadio = Photo("Club Cerro Porteño", "Panorámica La Nueva Olla.jpg", "u", "a", "CC BY-SA 4.0",
+                    tags="panoramica la nueva olla estadio general pablo rojas")
+    assert looks_like_person(pettengill)
+    assert not looks_like_person(estadio)
+
+
+def _homonimos(team_of_q3: str = "") -> httpx.MockTransport:
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "www.wikidata.org" and p.get("action") == "wbsearchentities":
+            return httpx.Response(200, json={"search": [{"id": "Q1"}, {"id": "Q3"}]})
+        if req.url.host == "www.wikidata.org":
+            q1 = _human("Q1", "Miguel Almirón", image="Otro.jpg")
+            q3 = _human("Q3", "Miguel Almirón")
+            if team_of_q3:
+                q3["claims"]["P54"] = [{"mainsnak": {"datavalue": {"value": {"id": team_of_q3}}}}]
+            return httpx.Response(200, json={"entities": {"Q1": q1, "Q3": q3}})
+        return _handler().handle_request(req)
+    return httpx.MockTransport(handle)
+
+
+def test_dos_futbolistas_homonimos_sin_club_no_da_foto(tmp_path: Path) -> None:
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=_homonimos()))
+    assert pf.find("Miguel Almirón") is None
+
+
+def test_homonimos_elige_el_que_jugo_en_el_club(tmp_path: Path) -> None:
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=_homonimos("Q999")))
+    photo = pf.find("Miguel Almirón", team_qid="Q999")
+    assert photo is not None and photo.file == "Foto.jpg"
+
+
+def test_slide_photos_sin_foto_segura_deja_el_slide_sin_cara(tmp_path: Path) -> None:
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", offline=True)
+    pf.index["edu nascimento"] = None
+    v = Visuals(pf, None)
+    out = v.slide_photos({"protagonistas": ["Edu Nascimento", ""]}, ["Cerro Porteño"], {})
+    assert out == {"2": {"uri": "", "credit": "", "subject": "Edu Nascimento"}}

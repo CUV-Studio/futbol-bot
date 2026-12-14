@@ -61,7 +61,8 @@ PEDIDO_BRIEF = (
     "de data.facts y, si existe, de data.texto_fuente: ni una cifra, nombre, fecha o cita que no esté escrita ahí. "
     "Si es 1 slide, título con el tema y cuerpo con el hecho principal. Si son más: 1) portada con el tema; "
     "después un hecho por slide, cada uno con un título distinto (sin muletillas repetidas). "
-    "No cites al medio en los slides; la fuente la agrega el sistema al caption."
+    "No cites al medio en los slides; la fuente la agrega el sistema al caption. Si hay data.nota_editor, seguí "
+    "esa indicación de forma y enfoque, sin agregar ningún dato que no esté en data.facts."
 )
 
 

@@ -38,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  issues: write      # pedidos de lista sin datos: se anotan como tarea "investigar"
 
 jobs:
   pedido:

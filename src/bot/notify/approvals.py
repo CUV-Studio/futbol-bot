@@ -63,13 +63,15 @@ def code(job: Job) -> str:
     return (job.approval_token or approval_token(job))[:4]
 
 
-def keyboard(jobs: list[Job], pedidos: list[str] | None = None) -> dict[str, object]:
+def keyboard(jobs: list[Job], pedidos: list[str] | None = None,
+             investigar: list[str] | None = None) -> dict[str, object]:
     """Teclado de respuesta con un par de botones por pieza pendiente (los toques llegan como mensajes).
     `pedidos`: códigos de pedidos por audio esperando confirmación ("✅ pedido #abcd")."""
-    if not jobs and not pedidos:
+    if not jobs and not pedidos and not investigar:
         return {"remove_keyboard": True}
     rows = [[{"text": f"✅ #{code(j)} {j.title[:24]}"}, {"text": f"❌ #{code(j)}"}] for j in jobs[-4:]]
     rows += [[{"text": f"✅ pedido #{c}"}, {"text": f"❌ pedido #{c}"}] for c in (pedidos or [])[-2:]]
+    rows += [[{"text": f"✅ investigar #{c}"}, {"text": f"❌ investigar #{c}"}] for c in (investigar or [])[-2:]]
     return {"keyboard": rows, "resize_keyboard": True, "is_persistent": True,
             "input_field_placeholder": "Tocá ✅ o ❌, o respondé sí / no a la pieza"}
 
@@ -195,7 +197,9 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                                  if reply_to and p.get("msg_id") == reply_to), None)
                 if conf or (by_reply and text.lower().strip(" .!¡") in YES | NO):
                     ok = conf.group(1) == "✅" if conf else text.lower().strip(" .!¡") in YES
-                    ctx.stats.setdefault("pedidos_conf", []).append((ok, conf.group(2).lower() if conf else by_reply))
+                    kind = conf.group(2).lower() if conf else "pedido"
+                    ctx.stats.setdefault("pedidos_conf", []).append((ok, conf.group(3).lower() if conf else by_reply,
+                                                                     kind))
                     continue
                 if text.lower().strip(" /.!¿?") in ("gasto", "gastos", "gasto ia", "tokens"):
                     ctx.stats["pedir_gasto"] = True   # app.run manda el reporte de gasto de IA
@@ -306,10 +310,20 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
 def _note_on_rejected(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any], text: str) -> int:
     """Texto libre respondiendo a una pieza rechazada (o a su aviso): es el porqué, el bot lo anota y aprende."""
     reply_to = (m.get("reply_to_message") or {}).get("message_id")
-    if not reply_to or not text:
+    if not text:
         return 0
-    job = next((j for j in ctx.state.jobs.values() if j.approval == "REJECTED" and j.approval_msg_id == reply_to), None)
+    if reply_to:
+        job = next((j for j in ctx.state.jobs.values() if j.approval == "REJECTED" and j.approval_msg_id == reply_to),
+                   None)
+    else:
+        job = _just_rejected(ctx)   # texto suelto justo después de un ❌: es sobre esa pieza
     if job is None:
+        return 0
+    from ..pillars.pedido import REDO_RE
+    if (job.data or {}).get("pedido") and REDO_RE.search(text) and not job.reject_note:
+        # "armá la lista", "hacelo más corto": se rehace el pedido con esa indicación (sin inventar datos)
+        job.reject_note = text[:300]
+        ctx.stats.setdefault("pedidos_rehacer", []).append((job.dedupe_key, text[:300]))
         return 0
     reason = feedback.parse_reason(text)
     if reason and reason != job.reject_reason:
@@ -318,6 +332,19 @@ def _note_on_rejected(ctx: Context, http: httpx.Client, base: str, m: dict[str, 
     _say(http, base, ctx, f"Anotado ({job.reject_reason or 'otro motivo'}): lo tengo en cuenta para las próximas.",
          keyboard(pending_jobs(ctx)))
     return 0
+
+
+def _just_rejected(ctx: Context, minutes: float = 30) -> Job | None:
+    """La última pieza rechazada en los últimos `minutes` (para tomar un texto suelto como su motivo)."""
+    from datetime import timedelta as _td
+    best: Job | None = None
+    for j in ctx.state.jobs.values():
+        at = parse_iso(j.approval_decided_at)
+        if j.approval != "REJECTED" or at is None or ctx.now - at > _td(minutes=minutes):
+            continue
+        if best is None or at > (parse_iso(best.approval_decided_at) or at):
+            best = j
+    return best
 
 
 def _say(http: httpx.Client, base: str, ctx: Context, text: str, markup: dict[str, object]) -> None:
