@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T00:10:47Z",
+ "updated_at": "2026-12-14T00:20:51Z",
  "daily": {
   "date_py": "2026-12-13",
   "published_count": 8,
   "published_high_post": 1,
   "last_published_at": "2026-12-13T22:21:15Z",
-  "anthropic_cost_usd": 0.03436,
+  "anthropic_cost_usd": 0.04272,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -3086,7 +3086,7 @@
    "approval_sent_at": "2026-12-13T23:50:54Z",
    "approval_decided_at": "2026-12-14T00:10:23Z",
    "visual_source": "bosquejo",
-   "reject_reason": "",
+   "reject_reason": "texto",
    "reject_note": "",
    "errors": 0
   }
@@ -3221,6 +3221,46 @@
     "n_slides": 3,
     "meta": {
      "fixture_id": 2506324
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-14T03:02:28Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:221e93205f4cffbd481e29380f8aa47386e85d9e",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-14T03:02:28Z",
+    "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
+     "summary": "Fideo posteó un mensaje de fin de año en el que mostró su orgullo por el 2026 del Canalla y, al mismo tiempo, confirmó su continuidad: \"Tenemos más objetivos por delante\".",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Ángel Di María",
+      "Rosario Central",
+      "River Plate"
+     ],
+     "published": "2026-12-14T00:02:28Z",
+     "texto_fuente": "Fideo posteó un mensaje de fin de año en el que mostró su orgullo por el 2026 del Canalla y, al mismo tiempo, confirmó su continuidad: \"Tenemos más objetivos por delante\".\nEl mensaje de Di María luego de la final perdida con River (REUTERS/Rodrigo Valle).\nEl año para Rosario Central llegó a su fin. El Canalla cerró el 2026 con la derrota ante River en la final del Torneo Clausura , perdiéndose la chance de salir campeón. Pero, si bien el cierre de la temporada no fue el esperado, Ángel Di María se mostró orgulloso por el año que tuvo el conjunto rosarino.\nA menos de 24 horas de la derrota en la definición del campeonato, Fideo realizó un posteo en el que sacó pecho por el 2026 de Central: \"Un año en que nos propusimos muchos objetivos y que varios de ellos los conseguimos , mientras que en otros llegamos hasta el último día\", es la definición que le puso el ofensivo a la temporada del Canalla.\nY acto seguido destacó: \"Sólo tengo palabras de agradecimiento a este grupo de jugadores, que hizo que el club siga este año creciendo a pasos agigantados. Un grupo de chicos que cada partido dejó la vida por estos colores\". Claro que también les agradeció \"a la gente, al hincha, al que cada día nos demostró su amor y cariño, fuera del Gigante y en cualquier parte de Rosario\".\nEs así que destacó: \"Qué hermoso que es ser de Central. Qué lindo es poder vivir estos momentos\", antes de confirmar que seguirá en el club: \"El año que viene tenemos muchos más objetivos por delante y quédense tranquilos que vamos a seguir dejando la vida por cada uno de ellos\" , prometió en unas líneas que generan una gran alegría en el Canalla, sobre todo luego de que, después de la eliminación ante Corinthians en la Copa Libertadores, pusiera en duda su continuidad.\nAsí, sin hacer referencia directa a la final perdida con River, Di María valoró lo conseguido por Rosario Central en este año y se ilusiona con seguir consiguiendo victorias y títulos en el 2027 que se viene.\nUna publicación compartida por Ángel Di María (@angeldimariajm)\nComentar las notas de Olé es exclusivo para usuarios logueados.",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html"
     }
    }
   },
@@ -3911,24 +3951,48 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Jugadores de Cerro Porteño que no funcionaron",
+    "r": "no",
+    "at": "2026-12-14T00:10:23Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "pedido-jugadores-de-cerro-porteno-que-no-funcio",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "PEDIDO:real-madrid-gano-5-a-0:202612132040",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Real Madrid ganó 5 a 0",
+    "r": "no",
+    "at": "2026-12-14T00:10:23Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "pedido-real-madrid-gano-5-a-0",
+    "motivo": "texto",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31258-5XlFHeCUB0eGkDr1CECFQQ1Y988\"",
-   "modified": "Mon, 14 Dec 2026 00:04:18 GMT",
+   "etag": "W/\"327a4-XjdT69i8GLmwUEN9LKKcSZ/G9fk\"",
+   "modified": "Mon, 14 Dec 2026 00:18:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2301-YqMNpYlOfU7KJxCyQAMBFzZyXCc\"",
+   "etag": "W/\"22f1-272vQtCt9cgcEHT25LCYGoSuF74\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "marca": {
@@ -3936,7 +4000,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "as": {
@@ -3944,7 +4008,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "espn": {
@@ -3960,7 +4024,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "as_int": {
@@ -3968,7 +4032,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3976,7 +4040,7 @@
    "modified": "Mon, 14 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3984,23 +4048,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9ebb-3xDzC7+zHg6ZEa1rd46Y5G3f4IQ\"",
-   "modified": "Mon, 14 Dec 2026 00:10:18 GMT",
+   "etag": "W/\"9ebb-4w6bCin78E/FDMdQHuHB6V/oR0k\"",
+   "modified": "Mon, 14 Dec 2026 00:18:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92a9d-MGi0hsahXMFyAks24evqeVkjG8c\"",
-   "modified": "Mon, 14 Dec 2026 00:03:12 GMT",
+   "etag": "W/\"92a9d-wJUTOBm2/aEkzWZFmA1l68IC3OE\"",
+   "modified": "Mon, 14 Dec 2026 00:19:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -4008,7 +4072,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T00:10:27Z",
+   "last_try_at": "2026-12-14T00:20:45Z",
    "alerted": false
   }
  },
@@ -4332,7 +4396,7 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 55,
+    "clasificacion": 56,
     "redaccion": 14,
     "audio": 6
    }
@@ -6094,6 +6158,21 @@
    "title": "3 duelos culminan la jornada 12 del grupo 3 de Primera Catalana",
    "at": "2026-12-14T00:10:27Z",
    "status": "descartada"
+  },
+  {
+   "title": "Mbokaja’i deja en casa el clásico Central vs. Ñeembucú en la pista de Paso Puente",
+   "at": "2026-12-14T00:20:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
+   "at": "2026-12-14T00:20:51Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
+   "at": "2026-12-14T00:20:45Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -6206,7 +6285,7 @@
   }
  },
  "fotos_pendientes": {},
- "tg_update_offset": 960378473,
+ "tg_update_offset": 960378474,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
