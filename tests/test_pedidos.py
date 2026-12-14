@@ -120,7 +120,7 @@ class FakeEar:
         assert audio == b"OGG" and mime == "audio/ogg"
         return PedidoVoz(transcripcion="haceme un post: Cerro Porteño cumple 114 años, fue fundado en 1912",
                          tema=self.tema, datos=["Cerro Porteño fue fundado en 1912"] if self.tema else [],
-                         formato="post", equipo="Cerro Porteño", fuente="")
+                         formato="post", equipo="Cerro Porteño", fuente="", jugador="", estado="", cifra="")
 
 
 def _voice_update(update_id: int = 20) -> dict[str, object]:
@@ -190,7 +190,7 @@ def test_audio_sin_gemini_pide_que_lo_escriba(ctx: Context, tmp_path: Path) -> N
 def test_gemini_recibe_el_audio_en_linea() -> None:
     from bot.ai.gemini import BASE, GeminiAI
     out = {"transcripcion": "hola", "tema": "Tema", "datos": ["dato"], "formato": "carrusel", "equipo": "",
-           "fuente": ""}
+           "fuente": "", "jugador": "", "estado": "", "cifra": ""}
     route = respx.post(f"{BASE}/m:generateContent").respond(json={"candidates": [
         {"finishReason": "STOP", "content": {"parts": [{"text": json.dumps(out)}]}}]})
     ai = GeminiAI({"model_gemini": "m"}, "k", sleep=lambda s: None)
@@ -331,3 +331,16 @@ def test_protagonista_sale_del_comienzo_del_dato() -> None:
     assert pedido.protagonist("Harold Santiago Mosquera: 7 partidos y 275 minutos") == "Harold Santiago Mosquera"
     assert pedido.protagonist("Se jugó en el Defensores del Chaco") == ""
     assert pedido.protagonist("Llegó en 2025 y jugó 2 partidos") == ""
+
+
+def test_audio_de_alerta_de_mercado(ctx: Context) -> None:
+    req = {"tema": "Olimpia rechazó una oferta por Eduardo Delmás", "texto": "La oferta era de 7.500.000 dólares",
+           "formato": "alerta", "equipo": "Olimpia", "fuente": "ABC Color y Última Hora",
+           "jugador": "Eduardo Delmás", "estado": "", "cifra": "$7.5M"}
+    msg = pedido.entendi(req, "ab12")
+    assert "Eduardo Delmás" in msg and "rumor (sin confirmar)" in msg and "$7.5M" in msg
+    c = pedido.build_candidate(ctx, req, "voz")
+    a = c.data["alerta"]
+    assert a["estado"] == "rumor" and a["cifra"] == "$7.5M" and a["fuentes"] == ["ABC Color", "Última Hora"]
+    ok, err = pedido.add(ctx, {**req, "fuente": "ABC Color"}, "voz")
+    assert not ok and "2 fuentes" in err

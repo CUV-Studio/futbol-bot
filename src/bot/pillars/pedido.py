@@ -553,6 +553,10 @@ def entendi(req: dict[str, str], code: str) -> str:
         lines.append(f"Equipo: {req['equipo']}")
     if req.get("fuente"):
         lines.append(f"Fuente: {req['fuente']}")
+    if req.get("formato") == "alerta":
+        lines.append(f"Alerta: {req.get('jugador') or 'jugador a detectar'} · "
+                     f"{'confirmado' if str(req.get('estado', '')).startswith('conf') else 'rumor (sin confirmar)'}"
+                     + (f" · cifra {req['cifra']}" if req.get("cifra") else ""))
     lines += ["", f"¿Lo armo así? Tocá «✅ pedido #{code}» o «❌ pedido #{code}», o respondé sí / no a este mensaje.",
               "Si entendí mal, tocá ❌ y mandalo de nuevo (o escribilo: pedido: tema | dato | dato)."]
     return "\n".join(lines)
@@ -583,6 +587,10 @@ def handle_voice(ctx: Context, voice: dict[str, Any]) -> bool:
         return False
     req = {"tema": out.tema.strip(), "texto": " | ".join(d.strip() for d in out.datos if d.strip()),
            "formato": out.formato, "equipo": out.equipo.strip(), "fuente": out.fuente.strip()}
+    if out.formato == "alerta":
+        from .alerta import big_figure
+        req.update({"jugador": out.jugador.strip(), "estado": out.estado.strip(),
+                    "cifra": big_figure(out.cifra) if out.cifra.strip() else ""})   # «7.500.000 dólares» → $7.5M
     code = hashlib.sha1(str(voice.get("file_unique_id") or voice.get("file_id")).encode()).hexdigest()[:4]
     ctx.state.pedidos_voz[code] = {"req": req, "at": iso(ctx.now), "transcripcion": out.transcripcion[:1000]}
     sent = _send(ctx, entendi(req, code), msg_id, _keyboard(ctx))
