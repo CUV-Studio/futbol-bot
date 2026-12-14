@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-14T03:01:41Z",
+ "updated_at": "2026-12-14T03:11:03Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002738,
+  "ia_costo_lista_usd": 0.007504,
   "apifootball_remaining": null,
   "discarded": [
    {
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0
+  "approvals_sent": 1
  },
  "tasks": {
   "maintenance": {
@@ -3239,6 +3239,112 @@
    "reject_reason": "",
    "reject_note": "",
    "errors": 0
+  },
+  "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd": {
+   "dedupe_key": "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-14T03:10:49Z",
+   "updated_at": "2026-12-14T03:10:55Z",
+   "title": "Diego Gómez: show, asistencias y partidazo",
+   "priority_score": 80,
+   "high": false,
+   "expires_at": "2026-12-14T06:02:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Diego Gómez: show y asistencias",
+      "cuerpo": "Brighton venció 2-1 al Everton como local y se ubica tercero en la tabla de posiciones.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Asistencias decisivas",
+      "cuerpo": "Diego Gómez dio dos asistencias para los goles de Brighton en el partido.",
+      "dato_destacado": "Diego Gómez"
+     },
+     {
+      "titulo": "Escala en la tabla",
+      "cuerpo": "Con 27 puntos, el equipo corta una racha de cuatro encuentros sin ganar.",
+      "dato_destacado": "27 puntos"
+     }
+    ],
+    "caption": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.",
+    "hashtags": [
+     "DiegoGomez",
+     "Brighton",
+     "Everton",
+     "PremierLeague",
+     "FutbolIngles"
+    ],
+    "datos_usados": [
+     "Brighton venció 2-1 al Everton como local",
+     "Diego Gómez dio dos asistencias",
+     "Brighton se ubica tercero con 27 puntos",
+     "Fecha 15 de la Premier League"
+    ]
+   },
+   "data": {
+    "title": "Diego Gómez: show, asistencias y partidazo",
+    "summary": "Brighton venció como local por 2-1 al Everton y se ubica tercero en la tabla.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "lanacion"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Diego Gómez",
+     "Brighton"
+    ],
+    "published": "2026-12-14T03:02:00Z",
+    "texto_fuente": "Brighton venció como local por 2-1 al Everton y se ubica tercero en la tabla.\nPor la fecha 15 de la Pre­mier League, el Bri­ghton venció como local por 2-1 al Everton con dos asistencias del paraguayo Diego Gómez, quien hizo un partidazo y se robó el show.\nTras una pelota parada tra­bajada, Gómez ganó en lo alto en el segundo palo y bajó el balón de cabeza para que Pas­cal Groß empujara el primer tanto a los 21 minutos.\nA los 61 minutos, el volante albirrojo recuperó la pelota en el mediocampo, lideró el contragolpe y asistió a Chara­lampos Kostoulas, quien defi­nió para ampliar la ventaja.\nEl paraguayo fue titular y disputó prácticamente todo el encuentro, siendo reemplazado por Michael Svo­boda recién en el tiempo aña­dido (minuto 90+2). A los 72 minutos, Tyler Dibling des­contó para el Everton tras un pase de Merlin Röhl, poniendo suspenso en los minutos finales.\nCon este resultado en el Ame­rican Express Stadium, las Gaviotas cortan una racha de cuatro encuentros sin ganar y escalan al tercer puesto de la tabla con 27 puntos, ubicán­dose a una unidad del Man­chester City (28) y a siete del líder Arsenal (34).\nEl Arsenal goleó 4-1 al Bour­nemouth y se escapa en la clasificación de la Premier League, aventajando en 6 puntos al Manchester City tras 15 jornadas disputadas. Cuatro días después de ser arrollado en casa por el Real Madrid (derrota por 4-2) el equipo de Mikel Arteta reac­cionó y dio un paso impor­tante en su objetivo de reva­lidar el título nacional.",
+    "fuente": "La Nación",
+    "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/diego-gomez-show-asistencias-y-partidazo/"
+   },
+   "caption_ig": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: La Nación\n\n#DiegoGomez #Brighton #Everton #PremierLeague #FutbolIngles",
+   "caption_fb": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: La Nación\n\n#DiegoGomez #Brighton #Everton",
+   "ref": "F935",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/NEWS-e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/1-1797217855.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/NEWS-e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/2-1797217857.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/NEWS-e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/3-1797217858.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "f935acf2e6e8",
+   "approval_msg_id": 535,
+   "approval_sent_at": "2026-12-14T03:11:03Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "errors": 0
   }
  },
  "queue": [
@@ -3278,6 +3384,45 @@
     "n_slides": 3,
     "meta": {
      "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/13/gustavo-gomez-y-el-balance-de-un-2026-dorado-con-palmeiras-todo-esfuerzo-valio-la-pena/"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:5985affefb84e6e3ba73e9cbce9395891b8d83bf",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-14T06:02:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:5985affefb84e6e3ba73e9cbce9395891b8d83bf",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-14T06:02:00Z",
+    "title": "Cubas, bicampeón",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Cubas, bicampeón",
+     "summary": "Vancouver Whitecaps se consagró monarca al vencer 2-0 al St. Louis City SC.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "lanacion"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Andrés Cubas",
+      "Vancouver Whitecaps"
+     ],
+     "published": "2026-12-14T03:02:00Z",
+     "texto_fuente": "Vancouver Whitecaps se consagró monarca al vencer 2-0 al St. Louis City SC.\nCon el paraguayo Andrés Cubas de titular, el Vancou­ver Whitecaps venció 2-0 al St. Louis City SC en el esta­dio BC Place, consagrándose bicampeón de la Conferen­cia Oeste y clasificando a su segunda final consecutiva de la MLS Cup.\nEl volante de la selección albirroja completó los 90 minutos y registró un remate al arco, reafirmando su rol clave en una temporada en la que también fue elegido Jugador del Año de su club e incluido en el Once Ideal de la MLS 2026. El delantero estadounidense Brian White anotó un doblete para sellar el triunfo local: abrió el marcador de cabeza al minuto 7 tras asis­tencia del ecuatoriano Bruno Caicedo y sentenció el 2-0 al minuto 62 luego de un pase del alemán Thomas Müller.\nCon esta victoria, el equipo canadiense buscará revancha tras caer en la definición del año pasado. Disputará el título de la MLS Cup 2026 como local en Vancouver el próximo vier­nes 18 de diciembre frente al New England Revolution (campeón de la Conferencia Este tras vencer 2-0 al Charlo­tte FC), garantizando un cam­peón inédito en la liga.",
+     "fuente": "La Nación",
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/cubas-bicampeon/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/cubas-bicampeon/"
     }
    }
   },
@@ -3767,19 +3912,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34129-qyira88jKfxw0aJWqyNCU+zpAhg\"",
-   "modified": "Mon, 14 Dec 2026 02:58:57 GMT",
+   "etag": "W/\"34129-RrwzC7hyYfQQnZ+1LA4f+vKqbew\"",
+   "modified": "Mon, 14 Dec 2026 03:08:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d6-10NAp0Raw0blpVfmh1PmpsNDKn0\"",
+   "etag": "W/\"20d6-Vswm8evdpzklda9tU1Q/yJC6Taw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "marca": {
@@ -3787,15 +3932,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c372-gwmN/myqfI0Jtw/LBbMO+a6uqKg\"",
+   "etag": "W/\"c373-uQwHi8Ht6fe8owHf99Gt1+L5dOY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "espn": {
@@ -3811,7 +3956,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "as_int": {
@@ -3819,15 +3964,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"2fe5ba3026b65989cc52c6ca4ba141d3\"",
-   "modified": "Mon, 14 Dec 2026 02:30:15 GMT",
+   "etag": "W/\"0a2e4a6e068d74d3f623dc714e310aa8\"",
+   "modified": "Mon, 14 Dec 2026 03:00:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "bbc": {
@@ -3835,23 +3980,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ab95-OlxJ/D9ehHjwrXDXcNaW03hue0U\"",
-   "modified": "Mon, 14 Dec 2026 02:58:18 GMT",
+   "etag": "W/\"ab95-CLVu7j514bde0qI3FziZrRGJX1M\"",
+   "modified": "Mon, 14 Dec 2026 03:06:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92c46-5ZvHHBC0JXmvhSSjk7kjn6PTIzs\"",
-   "modified": "Mon, 14 Dec 2026 02:57:46 GMT",
+   "etag": "W/\"82329-rArl3dfH2CqYV4r5vtplKzFekL8\"",
+   "modified": "Mon, 14 Dec 2026 03:09:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -3859,7 +4004,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-14T03:00:45Z",
+   "last_try_at": "2026-12-14T03:10:32Z",
    "alerted": false
   }
  },
@@ -4183,8 +4328,8 @@
   "dia": "2026-12-13",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 63,
-    "redaccion": 17,
+    "clasificacion": 64,
+    "redaccion": 19,
     "audio": 6
    }
   },
@@ -4382,6 +4527,43 @@
      "Estadio Santiago Bernabéu",
      "Goles de Kylian Mbappé y Bernardo Silva",
      "Real Madrid segundo con 37 puntos"
+    ]
+   }
+  },
+  "59062d756f447399ee96a83e352ed7725657af14": {
+   "at": "2026-12-14T03:10:49.255778+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Diego Gómez: show y asistencias",
+      "cuerpo": "Brighton venció 2-1 al Everton como local y se ubica tercero en la tabla de posiciones.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Asistencias decisivas",
+      "cuerpo": "Diego Gómez dio dos asistencias para los goles de Brighton en el partido.",
+      "dato_destacado": "Diego Gómez"
+     },
+     {
+      "titulo": "Escala en la tabla",
+      "cuerpo": "Con 27 puntos, el equipo corta una racha de cuatro encuentros sin ganar.",
+      "dato_destacado": "27 puntos"
+     }
+    ],
+    "caption": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.",
+    "hashtags": [
+     "DiegoGomez",
+     "Brighton",
+     "Everton",
+     "PremierLeague",
+     "FutbolIngles"
+    ],
+    "datos_usados": [
+     "Brighton venció 2-1 al Everton como local",
+     "Diego Gómez dio dos asistencias",
+     "Brighton se ubica tercero con 27 puntos",
+     "Fecha 15 de la Premier League"
     ]
    }
   }
@@ -6071,6 +6253,51 @@
   {
    "title": "Tapia felicitó a Nakis por su victoria en las elecciones de Independiente",
    "at": "2026-12-14T02:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River Plate, campeón",
+   "at": "2026-12-14T03:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Habría otra inhibición",
+   "at": "2026-12-14T03:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los fixtures, desde hoy",
+   "at": "2026-12-14T03:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cubas, bicampeón",
+   "at": "2026-12-14T03:10:39Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cubas, bicampeón",
+   "at": "2026-12-14T03:10:32Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Diego Gómez: show, asistencias y partidazo",
+   "at": "2026-12-14T03:10:39Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Diego Gómez: show, asistencias y partidazo",
+   "at": "2026-12-14T03:10:32Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El caso del techo infinito",
+   "at": "2026-12-14T03:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Portada de hoy de la Edición Bizkaia-Araba de Mundo Deportivo",
+   "at": "2026-12-14T03:10:32Z",
    "status": "descartada"
   }
  ],
