@@ -3097,9 +3097,9 @@
   "PEDIDO:POST:2506324": {
    "dedupe_key": "PEDIDO:POST:2506324",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-14T01:00:51Z",
-   "updated_at": "2026-12-14T01:00:56Z",
+   "updated_at": "2026-12-14T01:10:43Z",
    "title": "Real Madrid 5-0 Osasuna",
    "priority_score": 100,
    "high": true,
@@ -3268,12 +3268,16 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18136562200651712",
+    "18136562224651712",
+    "18136562314651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-13",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3285,11 +3289,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "efea5ec81f88",
    "approval_msg_id": 526,
    "approval_sent_at": "2026-12-14T01:01:05Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-14T01:10:32Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -6307,7 +6311,7 @@
  },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "tg_update_offset": 960378474,
+ "tg_update_offset": 960378475,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -6338,7 +6342,7 @@
  },
  "visual_feedback": {
   "partido": {
-   "ok": 4,
+   "ok": 5,
    "foto": 0,
    "otro": 0
   },
