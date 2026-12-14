@@ -181,6 +181,21 @@ render:
   estilo_portada: natural
   # Persona o apodo -> equipo, para poner el escudo correcto aunque la noticia no nombre al club.
   # Los escudos que no estén en las fuentes libres se cargan a mano en assets/escudos/<club>.png.
+  # Colores de camiseta (principal, secundario) para la "Ilustración conceptual" cuando no hay foto libre.
+  colores_clubes:
+    Olimpia: ["#FFFFFF", "#111111"]
+    Cerro Porteño: ["#1E3A8A", "#B91C1C"]
+    Libertad: ["#111111", "#FFFFFF"]
+    Nacional: ["#1D4ED8", "#FFFFFF"]
+    Guaraní: ["#F5C518", "#111111"]
+    Paraguay: ["#B91C1C", "#FFFFFF"]
+    Boca Juniors: ["#1E3A8A", "#F5C518"]
+    River Plate: ["#FFFFFF", "#DC2626"]
+    Real Madrid: ["#FFFFFF", "#6D28D9"]
+    Barcelona: ["#A50044", "#004D98"]
+    Inter Miami: ["#F7B5CD", "#111111"]
+    Flamengo: ["#DC2626", "#111111"]
+    Palmeiras: ["#15803D", "#FFFFFF"]
   alias_equipos:
     Gustavo Alfaro: Paraguay
     Albirroja: Paraguay

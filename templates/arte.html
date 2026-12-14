@@ -3,14 +3,14 @@
     sin caras reales, escudos ni marcas. El tema sale de Visuals (data.tema_visual) y cada slide del
     carrusel rota a otra escena del mismo tema para no repetir. -#}
 {% set SECUENCIAS = {
-  "fichaje": ["fichaje", "estadio", "pizarra", "hinchada"],
+  "fichaje": ["protagonista", "fichaje", "estadio", "pizarra", "hinchada"],
   "lesion": ["lesion", "pizarra", "estadio"],
   "gol": ["gol", "hinchada", "pizarra", "estadio"],
-  "declaracion": ["declaracion", "estadio", "pizarra"],
+  "declaracion": ["protagonista", "declaracion", "estadio", "pizarra"],
   "hinchada": ["hinchada", "estadio", "gol", "pizarra"],
   "estadio": ["estadio", "hinchada", "pizarra", "gol"],
   "pizarra": ["pizarra", "estadio", "hinchada", "gol"],
-  "legionarios": ["legionarios", "gol", "estadio", "hinchada"],
+  "legionarios": ["protagonista", "legionarios", "gol", "estadio", "hinchada"],
 } %}
 
 {% macro ilustracion(tema, index, data) -%}
@@ -27,7 +27,19 @@
   {#- cada escena se dibuja dos veces con distinto temblor: da el doble trazo de lápiz -#}
   {% for pase in [1, 2] %}
   <g filter="url(#sk{{ pase }})" class="pase{{ pase }}">
-  {% if escena == "fichaje" %}
+  {% if escena == "protagonista" %}
+    {#- silueta SIN rostro (dibujada desde cero, no parte de ninguna foto) con camiseta lisa en los colores del club
+        de la noticia; el rótulo "Ilustración conceptual" va siempre. Nada de escudos ni marcas reales. -#}
+    {%- set c1 = (data.colores_club or [])[0] or "var(--accent)" -%}
+    {%- set c2 = (data.colores_club or [])[1] or "var(--highlight)" -%}
+    <ellipse cx="540" cy="700" rx="330" ry="40" fill="url(#hatch)"/>
+    <circle class="ink" cx="540" cy="215" r="88"/>
+    <path d="M365 340 L460 310 Q540 355 620 310 L715 340 L815 520 L735 565 L705 505 L705 700 L375 700 L375 505 L345 565 L265 520 Z" style="fill: {{ c1 }}; opacity:.9"/>
+    <path d="M375 560 H705 V610 H375 Z" style="fill: {{ c2 }}; opacity:.85"/>
+    <path class="ink" d="M365 340 L460 310 Q540 355 620 310 L715 340 L815 520 L735 565 L705 505 L705 700 L375 700 L375 505 L345 565 L265 520 Z"/>
+    <path class="ink thin" d="M460 310 Q540 400 620 310"/>
+    {% if data.dorsal %}<text x="540" y="505" text-anchor="middle" class="num" style="font-size:150px">{{ data.dorsal }}</text>{% endif %}
+  {% elif escena == "fichaje" %}
     {#- camiseta colgada, sin escudo, con dorsal; contrato y firma -#}
     <path class="fill-h" d="M330 170 L450 120 Q540 185 630 120 L750 170 L860 330 L770 390 L725 330 L725 720 L355 720 L355 330 L310 390 L220 330 Z"/>
     <path class="ink" d="M330 170 L450 120 Q540 185 630 120 L750 170 L860 330 L770 390 L725 330 L725 720 L355 720 L355 330 L310 390 L220 330 Z"/>
@@ -110,5 +122,8 @@
   {% endif %}
   </g>
   {% endfor %}
+  {% if escena == "protagonista" %}
+  <text x="540" y="780" text-anchor="middle" class="num" style="font-size:34px; letter-spacing:6px; fill: var(--accent); stroke: none">ILUSTRACIÓN CONCEPTUAL</text>
+  {% endif %}
 </svg>
 {%- endmacro %}

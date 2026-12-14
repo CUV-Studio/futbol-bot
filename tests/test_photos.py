@@ -230,8 +230,8 @@ def test_slides_sin_foto_llevan_ilustracion_y_no_repiten_foto() -> None:
             "photo": {"uri": "data:image/jpeg;base64,FOTOUNICA", "credit": "Foto: Ana"}}
     html = b.build("NOTICIA", {"slides": slides}, data, key="k")
     assert "has-photo" in html[0] and "ill-fichaje" not in html[0]
-    assert "has-ill" in html[1] and "ill-estadio" in html[1] and "FOTOUNICA" not in html[1]
-    assert "ill-pizarra" in html[2]
+    assert "has-ill" in html[1] and "ill-fichaje" in html[1] and "FOTOUNICA" not in html[1]
+    assert "ill-estadio" in html[2]
     for tema in ("fichaje", "lesion", "gol", "declaracion", "hinchada", "estadio", "pizarra", "legionarios", "otro"):
         out = b.build("NOTICIA", {"slides": slides[:1]}, {"tema_visual": tema}, key=tema)
         assert "<svg class=\"ill" in out[0]
@@ -398,3 +398,82 @@ def test_slide_photos_sin_foto_segura_deja_el_slide_sin_cara(tmp_path: Path) -> 
     v = Visuals(pf, None)
     out = v.slide_photos({"protagonistas": ["Edu Nascimento", ""]}, ["Cerro Porteño"], {})
     assert out == {"2": {"uri": "", "credit": "", "subject": "Edu Nascimento"}}
+
+
+def _ov_result(i: int, title: str, lic: str = "by", creator: str = "Ana Pérez", w: int = 1600, tags: tuple[str, ...] = ()) -> dict[str, Any]:
+    return {"id": f"id{i}", "title": title, "license": lic, "license_version": "2.0", "creator": creator,
+            "width": w, "height": 1000, "url": f"https://live.staticflickr.com/{i}.jpg", "source": "flickr",
+            "tags": [{"name": t} for t in tags]}
+
+
+def _ov_finder(tmp_path: Path, results: list[dict[str, Any]]) -> PhotoFinder:
+    def handle(req: httpx.Request) -> httpx.Response:
+        if req.url.host == "api.openverse.org":
+            return httpx.Response(200, json={"results": results})
+        return httpx.Response(404)
+    return PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+
+
+def test_openverse_solo_licencias_libres_con_autor_y_credito_de_flickr(tmp_path: Path) -> None:
+    pf = _ov_finder(tmp_path, [
+        _ov_result(1, "Hinchada de Cerro Porteño"),
+        _ov_result(2, "Cerro Porteño NC", lic="by-nc"),
+        _ov_result(3, "Cerro Porteño ND", lic="by-nd"),
+        _ov_result(4, "Cerro Porteño sin autor", creator=""),
+        _ov_result(5, "Cerro Porteño chica", w=400),
+        _ov_result(6, "Cerro Porteño CC0", lic="cc0", creator=""),
+    ])
+    got = pf.openverse("Cerro Porteño")
+    assert [p.file for p in got] == ["ov:id1", "ov:id6"]
+    assert got[0].credit == "Foto: Ana Pérez / CC BY 2.0 · Flickr"
+    assert got[1].license == "CC0"
+
+
+def test_fondos_suma_openverse_cuando_commons_no_alcanza(tmp_path: Path) -> None:
+    pf = _ov_finder(tmp_path, [_ov_result(1, "Cerro Porteño vs Olimpia clásico")])
+    out = pf.search_backgrounds("Cerro Porteño Olimpia")
+    assert [p.source for p in out] == ["Flickr"] and "olimpia" in out[0].tags
+
+
+def test_foto_de_persona_en_openverse_exige_nombre_completo_y_futbol(tmp_path: Path) -> None:
+    pf = _ov_finder(tmp_path, [
+        _ov_result(1, "Gustavo Gómez", tags=("selfie",)),
+        _ov_result(2, "Gustavo Gómez - Palmeiras football match", tags=("futebol",)),
+    ])
+    ph = pf.person_photo_openverse("Gustavo Gómez")
+    assert ph is not None and ph.file == "ov:id2"
+    assert _ov_finder(tmp_path / "x", [_ov_result(1, "Gómez en el parque")]).person_photo_openverse("Gustavo Gómez") is None
+    assert pf.person_photo_openverse("Gómez") is None   # un solo apellido: nunca
+
+
+def test_cobertura_cuenta_piezas_que_ganan_foto(tmp_path: Path) -> None:
+    from types import SimpleNamespace
+
+    from bot.cobertura_fotos import medir
+
+    pf_results = [_ov_result(1, "Cerro Porteño hinchada")]
+    job = SimpleNamespace(created_at="2026-12-13", data={"entidades": ["Cerro Porteño"]}, visual_source="bosquejo",
+                          pillar="NOTICIA", title="Cerro ficha")
+    ctx = SimpleNamespace(state=SimpleNamespace(jobs={"a": job}), store=SimpleNamespace(root=tmp_path))
+    import bot.cobertura_fotos as cf
+    orig = cf.PhotoFinder
+    cf.PhotoFinder = lambda i, d: _ov_finder(tmp_path, pf_results)  # type: ignore[assignment,misc]
+    try:
+        out = medir(ctx)  # type: ignore[arg-type]
+    finally:
+        cf.PhotoFinder = orig  # type: ignore[misc]
+    assert "ganan foto: 1" in out[1]
+
+
+def test_ilustracion_conceptual_con_colores_del_club_y_sin_foto() -> None:
+    from bot.config import load_settings
+    from bot.render.templates import SlideBuilder
+
+    root = Path(__file__).resolve().parents[1]
+    b = SlideBuilder(root / "templates", load_settings({}).section("render"))
+    v = Visuals(None, None, club_colors={"Cerro Porteño": ["#1E3A8A", "#B91C1C"]})
+    extra = v.resolve("NOTICIA", {"entidades": ["Cerro Porteño"], "tema_visual": "fichaje"})
+    assert extra["visual_source"] == "bosquejo" and extra["colores_club"] == ["#1E3A8A", "#B91C1C"]
+    html = b.build("NOTICIA", {"slides": [{"titulo": "Cerro ficha", "cuerpo": "x", "dato_destacado": None}]},
+                   {"tema_visual": "fichaje", **extra}, key="k")
+    assert "ill-protagonista" in html[0] and "ILUSTRACIÓN CONCEPTUAL" in html[0] and "#1E3A8A" in html[0]

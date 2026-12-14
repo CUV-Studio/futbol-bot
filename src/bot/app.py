@@ -185,6 +185,8 @@ def wire_clients(ctx: Context) -> None:
                               cover_style=str(s.get("render", "estilo_portada", "natural") or "natural"),
                               aliases={str(k): str(v) for k, v in (s.get("render", "alias_equipos", {}) or {}).items()},
                               covers={str(k): str(v) for k, v in (s.get("render", "portadas_club", {}) or {}).items()},
+                              club_colors={str(k): list(v) for k, v in
+                                           (s.get("render", "colores_clubes", {}) or {}).items()},
                               own_roots=photo_roots(ctx))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))

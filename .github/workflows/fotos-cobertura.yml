@@ -1,0 +1,30 @@
+name: fotos-cobertura
+
+# Manual: mide cuántas piezas recientes habrían ganado foto legal (Wikimedia + Openverse). No publica nada.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SPORTS_PROVIDER: ${{ vars.SPORTS_PROVIDER || 'auto' }}
+      DRY_RUN: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -q -r requirements.txt && pip install -q --no-deps -e .
+      - run: bash scripts/checkout_state.sh
+      - name: Medir
+        run: |
+          python -m bot fotos-cobertura | tee cobertura.txt
+          { echo '```'; cat cobertura.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

@@ -46,3 +46,19 @@
     porque la transcripción puede fallar). Sin cupo o sin clave, pide que lo escriba.
     Fotos por Telegram: se guardan en la rama `bot-state` (`fotos/<carpeta>/` + `.txt` de crédito), nunca en `main`;
     `Visuals` las lee junto con `assets/fotos/`. Solo JPEG/PNG (se verifica la firma del archivo), hasta 10 MB.
+
+15. **Más fotos, solo legales (14-dic-2026).** El usuario rechazó una pieza por falta de fotos y pidió usar fotos de
+    internet con derechos de autor. NO se implementa: bajar y republicar fotos protegidas (o hacer fotomontajes con
+    IA a partir de ellas, que además muestran como real algo que no pasó) es infracción y arriesga la cuenta; Instagram
+    saca de recomendaciones a las cuentas que suben trabajo ajeno. En su lugar se amplió la cobertura legal:
+    - **Openverse** (`PhotoFinder.openverse`, sin clave): CC BY, CC BY-SA, CC0 y dominio público de Flickr y otras
+      fuentes; nunca NC ni ND; exige autor; el crédito dice la fuente real ("Foto: autor / CC BY 2.0 · Flickr").
+      Suma resultados a `search_backgrounds` cuando Commons no alcanza.
+    - **Personas**: Wikidata P18 → categoría de Commons de esa persona (P373) → Openverse solo si el título o las
+      etiquetas traen el nombre completo y hablan de fútbol. Sin coincidencia exacta, sin foto de persona.
+    - **Ilustración conceptual** (`templates/arte.html`, escena `protagonista`): silueta SIN rostro, dibujada desde cero,
+      con camiseta lisa en los colores del club (`render.colores_clubes`), rotulada "ILUSTRACIÓN CONCEPTUAL". Sin
+      escudos ni marcas, sin IA externa. Se usa en fichajes, declaraciones y legionarios cuando no hay foto libre.
+    - **Medición**: workflow manual `fotos-cobertura` (`python -m bot fotos-cobertura`) cuenta cuántas piezas
+      recientes habrían ganado foto con las fuentes actuales.
+    - El editor puede mandar fotos propias o con permiso por Telegram (pie `foto: equipo | crédito: X`).
