@@ -49,6 +49,10 @@
    {
     "key": "NEWS:3c23325d77c72243188ccd6bf686a658a6c68279",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "PEDIDO:jugadores-de-cerro-que-no-funcionaron:202612140911",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -3745,7 +3749,7 @@
    "pillar": "NOTICIA",
    "state": "RENDERED",
    "created_at": "2026-12-14T03:10:49Z",
-   "updated_at": "2026-12-14T12:11:52Z",
+   "updated_at": "2026-12-14T12:20:39Z",
    "title": "Diego Gómez: show, asistencias y partidazo",
    "priority_score": 80,
    "high": false,
@@ -3804,8 +3808,8 @@
     "fuente": "La Nación",
     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/14/diego-gomez-show-asistencias-y-partidazo/"
    },
-   "caption_ig": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: La Nación\n\n#DiegoGomez #Brighton #Everton #PremierLeague #FutbolIngles\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), Colin Smith (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), S5A-0043 (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)",
-   "caption_fb": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: La Nación\n\n#DiegoGomez #Brighton #Everton\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), Colin Smith (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), S5A-0043 (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)",
+   "caption_ig": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: La Nación\n\n#DiegoGomez #Brighton #Everton #PremierLeague #FutbolIngles\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), Colin Smith (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), S5A-0043 (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), Dacia 1410 Sport (CC BY-SA 4.0, Wikimedia Commons), D. Benjamin Miller (CC0, Wikimedia Commons)",
+   "caption_fb": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: La Nación\n\n#DiegoGomez #Brighton #Everton\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), Colin Smith (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), S5A-0043 (CC BY-SA 2.0, Wikimedia Commons), Andy Li (CC0, Wikimedia Commons)\n\n📷 Fotos (editadas): James Boyes from UK (CC BY 2.0, Wikimedia Commons), Dacia 1410 Sport (CC BY-SA 4.0, Wikimedia Commons), D. Benjamin Miller (CC0, Wikimedia Commons)",
    "ref": "F935",
    "local_files": [
     "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_e8cf1f74094b220ebfffdb901d0a2ce2ca46defd/slide_1.jpg",
@@ -3851,7 +3855,7 @@
    "pillar": "POST_PARTIDO",
    "state": "RENDERED",
    "created_at": "2026-12-14T03:20:32Z",
-   "updated_at": "2026-12-14T12:11:56Z",
+   "updated_at": "2026-12-14T12:20:42Z",
    "title": "Lyon 1-2 Marseille",
    "priority_score": 60,
    "high": false,
@@ -4055,7 +4059,7 @@
    "pillar": "POST_PARTIDO",
    "state": "RENDERED",
    "created_at": "2026-12-14T03:30:33Z",
-   "updated_at": "2026-12-14T12:12:00Z",
+   "updated_at": "2026-12-14T12:20:44Z",
    "title": "Porto 3-2 Estrela Amadora",
    "priority_score": 60,
    "high": false,
@@ -4766,9 +4770,9 @@
   "PEDIDO:jugadores-de-cerro-que-no-funcionaron:202612140911": {
    "dedupe_key": "PEDIDO:jugadores-de-cerro-que-no-funcionaron:202612140911",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-14T12:13:16Z",
-   "updated_at": "2026-12-14T12:13:21Z",
+   "updated_at": "2026-12-14T12:20:44Z",
    "title": "Jugadores de Cerro que no funcionaron",
    "priority_score": 95,
    "high": false,
@@ -4856,17 +4860,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "3ae4b958c92c",
    "approval_msg_id": 570,
    "approval_sent_at": "2026-12-14T12:13:29Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-14T12:20:34Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -8487,7 +8491,7 @@
  "pedidos_voz": {},
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "tg_update_offset": 960378481,
+ "tg_update_offset": 960378482,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8521,7 +8525,9 @@
   "Brighton & Hove Albion Football Club in Brighton Pride 2023 parade.jpg": "2026-12-14",
   "Estadio Defensores del Chaco 18-11-2022 (1).jpg": "2026-12-14",
   "Manuel Ferreira.JPG": "2026-12-14",
-  "Estadio General Pablo Rojas.jpg": "2026-12-14"
+  "Estadio General Pablo Rojas.jpg": "2026-12-14",
+  "Perfide Albion, le retour.jpg": "2026-12-14",
+  "Brighton and Hove Albion and New York Mets, July 19, 2023 (2).jpg": "2026-12-14"
  },
  "visual_feedback": {
   "partido": {
@@ -8537,7 +8543,7 @@
   "bosquejo": {
    "ok": 2,
    "foto": 0,
-   "otro": 2
+   "otro": 3
   }
  },
  "first_live_date_py": "2026-12-13",
