@@ -120,6 +120,9 @@ def test_partidos_de_hoy_y_de_los_proximos_dias(settings: Settings, tmp_path: Pa
 
 def test_efemerides_del_banco(settings: Settings, tmp_path: Path) -> None:
     ctx = _ctx(settings, tmp_path, py(2026, 7, 14, 9, 0))   # el 16-jul hay una efeméride (Maracanazo)
+    txt = calendario.build_calendar(ctx)   # jueves: la serie «Tal día como hoy» ya la nombra y no se repite
+    assert "Tal día como hoy: El Maracanazo" in txt and txt.count("El Maracanazo") == 1
+    ctx.settings.raw["series"] = {"activa": False}   # sin la serie, la efeméride sale como línea propia
     assert "📅 Efeméride: El Maracanazo" in calendario.build_calendar(ctx)
 
 
