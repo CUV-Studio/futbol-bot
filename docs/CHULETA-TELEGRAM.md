@@ -3,7 +3,7 @@
 ✅ #abcd = publicar · ❌ #abcd = no · o respondé sí / no
 Tras ❌: 📷 foto · 🎨 diseño · ✍️ texto · 🗑 tema (y escribí qué querías)
 
-COMANDOS (escritos): botones · reabrir · gasto · monitoreo · historias · fotos · caption #abcd · guia bot
+COMANDOS (escritos): botones · reabrir · gasto · monitoreo · calendario · historias · fotos · caption #abcd · guia bot
 
 PEDIDO POR TEXTO:
 pedido: tema | dato | dato

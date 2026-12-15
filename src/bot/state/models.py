@@ -183,6 +183,7 @@ class State(_M):
     visual_feedback: dict[str, dict[str, int]] = Field(default_factory=dict)
     first_live_date_py: str | None = None   # primer día con publicación real (para el calentamiento)
     weekly_followers: dict[str, Any] = Field(default_factory=dict)   # foto de seguidores del último reporte
+    calendario_partidos: dict[str, list[dict[str, Any]]] = Field(default_factory=dict)   # día -> partidos (calendario.py)
 
     def task(self, name: str) -> TaskState:
         if name not in self.tasks:
