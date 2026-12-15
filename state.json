@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T14:02:02Z",
+ "updated_at": "2026-12-15T14:11:10Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -52,6 +52,10 @@
    },
    {
     "key": "NEWS:33b69ae167a39ee80de78ee99d23168c5018fce8",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:8b04e583d51e3ed69c7de83a3e25eab9fd05b6bb",
     "reason": "caducado en cola"
    }
   ],
@@ -4834,44 +4838,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:8b04e583d51e3ed69c7de83a3e25eab9fd05b6bb",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T14:07:13Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:8b04e583d51e3ed69c7de83a3e25eab9fd05b6bb",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T14:07:13Z",
-    "title": "Sorloth ya trabaja en el césped",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Sorloth ya trabaja en el césped",
-     "summary": "Cuatro son los futbolistas del Atlético de Madrid que ahora están en la enfermería. Ademola Lookman, Álex Baena, Julián Alvarez y Alexander Sorloth . Ninguno estará a disposición de Diego Simeone para el encuentro de este miércoles ante el Arosa SC en A Lomba, estreno de los colchoneros en la Copa del Rey Mapfre.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Atletico De Madrid"
-     ],
-     "published": "2026-12-15T11:07:13Z",
-     "texto_fuente": "Cuatro son los futbolistas del Atlético de Madrid que ahora están en la enfermería. Ademola Lookman, Álex Baena, Julián Alvarez y Alexander Sorloth. Ninguno estará\nCuatro son los futbolistas del Atlético de Madrid que ahora están en la enfermería. Ademola Lookman, Álex Baena, Julián Alvarez y Alexander Sorloth . Ninguno estará a disposición de Diego Simeone para el encuentro de este miércoles ante el Arosa SC en A Lomba, estreno de los colchoneros en la Copa del Rey Mapfre.\nDe los cuatro, el internacional argentino es el que tiene opciones de despedir el año en el terreno de juego. Fuera del choque frente al Valencia por un traumatismo en un pie, no ha vuelto a ejercitarse con el grupo pero se espera que pueda estar en condciones de jugar el domingo en Balaídos.\nPor su parte, Sorloth avanza en su recuperación. Este martes ya saltó al césped para trabajar con Óscar Pitilla s. Lo hizo con las zapatillas de deporte y de forma suave, realizando carrera continua, con un vendaje en la pierna derecha.\nMucho tendría que mejorar para despedir 2026 en el terreno de juego. Lo lógico es que no se arriesgue con el atacante escandinavo para que esté de vuelta tras las vacaciones navideñas. El primer compromiso del año para el Atlético será el 2 de enero frente al Rayo en Vallecas.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263323/sorloth-trabaja-cesped.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263323/sorloth-trabaja-cesped.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:54e15dcc39d60b48cba3958085e925fcb5c636ab",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5065,6 +5031,83 @@
     "n_slides": 3,
     "meta": {
      "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:dbf251a6cbd982838b61c8fac28236f6a1828c5e",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-15T16:42:46Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:dbf251a6cbd982838b61c8fac28236f6a1828c5e",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-15T16:42:46Z",
+    "title": "Sentido último adiós a Pablo Ornaque",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Sentido último adiós a Pablo Ornaque",
+     "summary": "Este martes Pablo Ornaque Vaquero ( 1940-2026 ), exdirectivo del RCD Espanyol y candidato a la presidencia del club perico en 1989, ha recibido el último adiós en su Barcelona natal, de la que el también coleccionista y reconocido especialista en museología deportiva se declaró siempre un profundo enamorado.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Barcelona",
+      "Barcelona"
+     ],
+     "published": "2026-12-15T13:42:46Z",
+     "texto_fuente": "Este martes Pablo Ornaque Vaquero (1940-2026), exdirectivo del RCD Espanyol y candidato a la presidencia del club perico en 1989, ha recibido el último adiós en su\nEste martes Pablo Ornaque Vaquero ( 1940-2026 ), exdirectivo del RCD Espanyol y candidato a la presidencia del club perico en 1989, ha recibido el último adiós en su Barcelona natal, de la que el también coleccionista y reconocido especialista en museología deportiva se declaró siempre un profundo enamorado.\nCristina Cubero , subdirectora de Mundo Deportivo , ha representado a este diario en el sentido velatorio que ha tenido lugar en el Tanatorio Mémora San Gervasi y en el que sus hijos, Héctor, Omar, Seida y Zusnia , han recibido el cariño de los seres más queridos de Ornaque . Entre ellos, familiares, amigos y personalidades del ámbito deportivo, con presencia de la familia Samaranch .\nPor parte del Espanyol , han estado Rafa Marañón , consejero y exfutbolista, y los también exjugadores y actuales embajadores de la entidad blanquiazul, Toni Blanch e Iñaki Pérez de Arrilucea.\nTal era la vinculación de Ornaque con el Espanyol que su ceremonia de despedida estuvo presidida por una fotografía suya en el histórico estadio de Sarrià con dos rosas, una blanca y otra azul. Incluso su familia, presente el lunes en un RCDE Stadium donde se guardó un respetuoso minuto de silencio en memoria de Pablo , recordaba con cariño cómo el equipo de sus amores lo despidió con un partido que fue pura esencia perica.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261215/1004263378/sentido-ultimo-adios-pablo-ornaque.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261215/1004263378/sentido-ultimo-adios-pablo-ornaque.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-15T16:48:27Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-15T16:48:27Z",
+    "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
+     "summary": "Entrando ya en los últimos partidos del año 2026, se puede ir haciendo balance del rendimiento de algunos equipos y jugadores. Un buen medidor de cómo está yendo la campaña es la página especializada en valores de mercado, Transfermarkt, que va actualizando la cotización de los futbolistas dependiendo de sus actuaciones partido a partido.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Yamal"
+     ],
+     "published": "2026-12-15T13:48:27Z",
+     "texto_fuente": "Entrando ya en los últimos partidos del año 2026, se puede ir haciendo balance del rendimiento de algunos equipos y jugadores. Un buen medidor de cómo está yendo la\nEntrando ya en los últimos partidos del año 2026, se puede ir haciendo balance del rendimiento de algunos equipos y jugadores. Un buen medidor de cómo está yendo la campaña es la página especializada en valores de mercado, Transfermarkt, que va actualizando la cotización de los futbolistas dependiendo de sus actuaciones partido a partido.\nEn este contexto y aprovechando que la temporada está cerca de llegar al ecuador, el medio ha actualizado la cotización de los futbolistas de LaLiga y, con ello, los del FC Barcelona , donde hay una gran sorpresa. Lamine Yamal , con 19 años, se ha convertido en el jugador con mayor tasación en la historia de la página, llegando a un valor de 250 millones de euros tras revalorizarse con 30 millones más este diciembre.\nEsta cifra supera en 30 millones el valor de Haaland , que también fue actualizado recientemente con un valor de mercado de 220 millones de euros, el segundo más alto en la historia de la página. Cierra el podio Mbappé en la temporada 2018-19, en la que el francés logró una cotización de 200 millones, misma cifra que Vinicius en la campaña 2024-25 y que Michael Olise y Jude Bellingham , ambos con un valor de 200 'kilos' también.\nCon este nuevo reajuste de 'precios', Transfermark también ha variado el valor de otros futbolistas azulgranas. El temporadón de Fermín está haciendo que siga al alza en estos parámetros, teniendo ya un valor de 120 millones (10 más). Xavi Espart está ya valorado en 45 kilos (+20), Bernal , 50 millones (+10) y Brian Fariñas también ha aumentado de valor, con un precio actual de 10 millones (+5).",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263399/lamine-yamal-convierte-jugador-caro-historia.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263399/lamine-yamal-convierte-jugador-caro-historia.html"
     }
    }
   },
@@ -5457,19 +5500,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"43af0-TiYl2OrOhm9NqOKZIxn5CrianPo\"",
-   "modified": "Tue, 15 Dec 2026 13:58:33 GMT",
+   "etag": "W/\"43af2-c4oIBLkLvMbRVnH3/9u0X0Syg0I\"",
+   "modified": "Tue, 15 Dec 2026 14:07:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2336-aUDgeF8KM6WXVsmdzZPqoVlmkB0\"",
+   "etag": "W/\"23dd-IHYpXQ8FOMNWG5j/xNKngb0Se0k\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "marca": {
@@ -5477,7 +5520,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "as": {
@@ -5485,7 +5528,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "espn": {
@@ -5501,7 +5544,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "as_int": {
@@ -5509,15 +5552,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"194ac9a0f2623aad8b52bb590a6395ec\"",
-   "modified": "Tue, 15 Dec 2026 13:30:09 GMT",
+   "etag": "W/\"0e659419a012660348555f0d43d3a1b3\"",
+   "modified": "Tue, 15 Dec 2026 14:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "bbc": {
@@ -5525,23 +5568,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1aeaf-crHaB8vAmpmrexkVbbYY0OvgHLs\"",
-   "modified": "Tue, 15 Dec 2026 13:57:09 GMT",
+   "etag": "W/\"1bc9b-AASEUUhifQVa2xNfI+G8841OIWw\"",
+   "modified": "Tue, 15 Dec 2026 14:09:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"706ef-tgLfZPvfShm9YSZWVDffELEhCkc\"",
-   "modified": "Tue, 15 Dec 2026 14:00:05 GMT",
+   "etag": "W/\"706e8-cK9gt0XHjg95utTvuyhFzLzvw1U\"",
+   "modified": "Tue, 15 Dec 2026 14:08:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -5549,7 +5592,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:00:37Z",
+   "last_try_at": "2026-12-15T14:10:29Z",
    "alerted": false
   }
  },
@@ -5886,7 +5929,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
+    "clasificacion": 39,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -5895,7 +5938,7 @@
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 23
+   "heuristica": 28
   }
  },
  "ai_usage_history": [
@@ -10601,6 +10644,41 @@
    "title": "Refuerzos y más: los pibes de Boca Predio que se sumarán al plantel del Vasco en 2027",
    "at": "2026-12-15T14:00:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Es una de las joyas de Racing y fue consolado tras perder una una final... ¡contra su propio club!",
+   "at": "2026-12-15T14:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "The clubs that have never been relegated from Premier League",
+   "at": "2026-12-15T14:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un 2026 horribilis en el RCDE Stadium",
+   "at": "2026-12-15T14:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
+   "at": "2026-12-15T14:11:10Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
+   "at": "2026-12-15T14:10:29Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Sentido último adiós a Pablo Ornaque",
+   "at": "2026-12-15T14:11:10Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Sentido último adiós a Pablo Ornaque",
+   "at": "2026-12-15T14:10:29Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -10820,12 +10898,100 @@
     "height": 1280
    },
    "at": "2026-12-15T10:20:40Z"
+  },
+  "668": {
+   "files": [
+    {
+     "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
+     "file_unique_id": "AQADXxBrGySNCEV-",
+     "file_size": 107525,
+     "width": 590,
+     "height": 1280
+    },
+    {
+     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
+     "file_unique_id": "AQADYBBrGySNCEV-",
+     "file_size": 120499,
+     "width": 590,
+     "height": 1280
+    },
+    {
+     "file_id": "AgACAgEAAxkBAAICjWshFG6V8KJKR3bDlUDsE1meuhSeAAJhEGsbJI0IRWnZ8Ixd13LbAQADAgADeQADPQQ",
+     "file_unique_id": "AQADYRBrGySNCEV-",
+     "file_size": 116211,
+     "width": 590,
+     "height": 1280
+    }
+   ],
+   "file": {
+    "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
+    "file_unique_id": "AQADXxBrGySNCEV-",
+    "file_size": 107525,
+    "width": 590,
+    "height": 1280
+   },
+   "group": "14378750279273921",
+   "at": "2026-12-15T14:10:29Z"
+  },
+  "669": {
+   "files": [
+    {
+     "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
+     "file_unique_id": "AQADXxBrGySNCEV-",
+     "file_size": 107525,
+     "width": 590,
+     "height": 1280
+    },
+    {
+     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
+     "file_unique_id": "AQADYBBrGySNCEV-",
+     "file_size": 120499,
+     "width": 590,
+     "height": 1280
+    },
+    {
+     "file_id": "AgACAgEAAxkBAAICjWshFG6V8KJKR3bDlUDsE1meuhSeAAJhEGsbJI0IRWnZ8Ixd13LbAQADAgADeQADPQQ",
+     "file_unique_id": "AQADYRBrGySNCEV-",
+     "file_size": 116211,
+     "width": 590,
+     "height": 1280
+    }
+   ],
+   "group": "14378750279273921",
+   "at": "2026-12-15T14:10:29Z"
+  },
+  "670": {
+   "files": [
+    {
+     "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
+     "file_unique_id": "AQADXxBrGySNCEV-",
+     "file_size": 107525,
+     "width": 590,
+     "height": 1280
+    },
+    {
+     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
+     "file_unique_id": "AQADYBBrGySNCEV-",
+     "file_size": 120499,
+     "width": 590,
+     "height": 1280
+    },
+    {
+     "file_id": "AgACAgEAAxkBAAICjWshFG6V8KJKR3bDlUDsE1meuhSeAAJhEGsbJI0IRWnZ8Ixd13LbAQADAgADeQADPQQ",
+     "file_unique_id": "AQADYRBrGySNCEV-",
+     "file_size": 116211,
+     "width": 590,
+     "height": 1280
+    }
+   ],
+   "group": "14378750279273921",
+   "at": "2026-12-15T14:10:29Z"
   }
  },
  "fotos_pedidas": {},
  "fotos_lote": {},
  "fotos_faltantes": {},
- "tg_update_offset": 960378508,
+ "tg_update_offset": 960378512,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
