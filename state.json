@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T07:50:52Z",
+ "updated_at": "2026-12-15T08:00:57Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.028613,
+  "ia_costo_lista_usd": 0.029304,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -5381,19 +5381,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-/7PjUzApV67XTDWAJ1LxcbS28so\"",
-   "modified": "Tue, 15 Dec 2026 07:50:16 GMT",
+   "etag": "W/\"3aa09-KgPUXYr5nGNSe5sSgkvIgLQRCzg\"",
+   "modified": "Tue, 15 Dec 2026 08:00:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2237-77hPk5ZJPCTexNERrOy+OTVczpk\"",
+   "etag": "W/\"2237-5U8+ev5ED25HqciB5VmvNBHHXFw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "marca": {
@@ -5401,15 +5401,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd57-uGy3m5z6nIPXkJbu9rKEVPeRZWo\"",
+   "etag": "W/\"bd68-YSNbv4s1BzbWa2ui5zRVgvLAP48\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "espn": {
@@ -5425,7 +5425,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "as_int": {
@@ -5433,7 +5433,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5441,7 +5441,7 @@
    "modified": "Tue, 15 Dec 2026 07:30:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "bbc": {
@@ -5449,31 +5449,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-yT8ro42Nl0OaimrsgbjGrP3PRw8\"",
-   "modified": "Tue, 15 Dec 2026 07:47:27 GMT",
+   "etag": "W/\"1497a-rqDcJ5uR/XhzqE+68c502gAPfK4\"",
+   "modified": "Tue, 15 Dec 2026 08:00:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850bb-0JmD/HbmvOsaUrqpKl2bYgJwc7o\"",
-   "modified": "Tue, 15 Dec 2026 07:49:00 GMT",
+   "etag": "W/\"850bb-VRhSYqzz+Iiatl/fUy6FkgzWi18\"",
+   "modified": "Tue, 15 Dec 2026 07:57:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d78a-/2vDnAAE26Qb6TecouVdVEnVhhk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 2,
    "status": "ok",
-   "last_try_at": "2026-12-15T07:50:50Z",
+   "last_try_at": "2026-12-15T08:00:52Z",
    "alerted": false
   }
  },
@@ -5801,25 +5801,14 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-14",
+  "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 133,
-    "redaccion": 11,
-    "audio": 3
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 9,
-    "audio": 1
+    "clasificacion": 1
    }
   },
-  "agotado": {
-   "gemini-3.8-flash": "cupo diario"
-  },
-  "eventos": {
-   "heuristica": 6,
-   "429_dia": 1
-  }
+  "agotado": {},
+  "eventos": {}
  },
  "ai_usage_history": [
   {
@@ -5835,6 +5824,27 @@
     "gemini-3.8-flash": "cupo diario"
    },
    "eventos": {
+    "429_dia": 1
+   }
+  },
+  {
+   "dia": "2026-12-14",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 133,
+     "redaccion": 11,
+     "audio": 3
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 9,
+     "audio": 1
+    }
+   },
+   "agotado": {
+    "gemini-3.8-flash": "cupo diario"
+   },
+   "eventos": {
+    "heuristica": 6,
     "429_dia": 1
    }
   }
@@ -10101,6 +10111,11 @@
   {
    "title": "\"Haría bien en callarse la boca sobre el motivo de su despido\"",
    "at": "2026-12-15T07:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "The Irishman thriving in Norway after leaving Liverpool",
+   "at": "2026-12-15T08:00:52Z",
    "status": "descartada"
   }
  ],
