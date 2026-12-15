@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T16:30:44Z",
+ "updated_at": "2026-12-15T16:41:21Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -89,7 +89,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 11
+  "news_classified": 13
  },
  "tasks": {
   "maintenance": {
@@ -4795,6 +4795,46 @@
    }
   },
   {
+   "dedupe_key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-15T22:29:07Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-15T22:29:07Z",
+    "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
+     "summary": "Pau Quesada cuestionó el horario del último partido de Liga F antes de cerrar la fase liga de la Champions . El Real Madrid jugó el sábado a las 20.30 horas en Mendizorroza , donde remontó ante el Alavés (2-3), y, según el técnico, regresó a las cuatro de la madrugada. Quesada explicó que un horario más temprano habría permitido a sus jugadoras entrenarse con normalidad el domingo.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Champions",
+      "Real Madrid",
+      "Real Madrid"
+     ],
+     "published": "2026-12-15T16:29:07Z",
+     "texto_fuente": "Pau Quesada cuestionó el horario del último partido de Liga F antes de cerrar la fase liga de la Champions. El Real Madrid jugó el sábado a las 20.30 horas en\nPau Quesada cuestionó el horario del último partido de Liga F antes de cerrar la fase liga de la Champions . El Real Madrid jugó el sábado a las 20.30 horas en Mendizorroza , donde remontó ante el Alavés (2-3), y, según el técnico, regresó a las cuatro de la madrugada. Quesada explicó que un horario más temprano habría permitido a sus jugadoras entrenarse con normalidad el domingo.\nEl entrenador también abordó las opciones de pasar directamente a cuartos de final. El Madrid, sexto con nueve puntos y con la repesca asegurada , necesita ganar este miércoles a la Roma (21.00 h) y que le acompañen los resultados. La diferencia de goles puede decidir la clasificación, aunque Quesada puso el foco en sumar los tres puntos ante la vigente campeona italiana. “No nos obsesionamos con el tema de los goles” , señaló.\nArianna Caruso coincidió con su entrenador al señalar que un partido más temprano en Vitoria les habría dado más margen para recuperarse física y mentalmente. La centrocampista italiana también habló de lo que supone para ella jugar en Roma . “Es muy especial para mí” , afirmó Caruso , que espera que mucha gente vaya a verla al Tre Fontane y destacó lo cómoda que se siente junto a Elisa y Andreia Jacinto en el centro del campo.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263486/pau-quesada-margen-recuperacion-han-dejado.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263486/pau-quesada-margen-recuperacion-han-dejado.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "NEWS:566daf338aeaa9e15852aefd484526bffa09e498",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5194,19 +5234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"47b3d-hbpBIyE3S1QcVKRLhADhvuung6w\"",
-   "modified": "Tue, 15 Dec 2026 16:29:52 GMT",
+   "etag": "W/\"47b3d-nxEFrSTsvpZ2ZA0T98kIuV7afbk\"",
+   "modified": "Tue, 15 Dec 2026 16:38:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-HAgIXLCaNIE+EKMUQvfjTdIyFA4\"",
+   "etag": "W/\"2499-1BQUhbWifOesvH7LcoPFfACniaU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -5214,15 +5254,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c012-dA47/OqCijBBb3DwuLKrWA64XVo\"",
+   "etag": "W/\"c012-bgbFmDGzRZ5a7bzVI7BRwh1kxwY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -5238,7 +5278,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5246,15 +5286,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"493fc036297c21a760144602ba411597\"",
-   "modified": "Tue, 15 Dec 2026 16:00:37 GMT",
+   "etag": "W/\"7e04beeb8a26c895ec9260e206b4dd60\"",
+   "modified": "Tue, 15 Dec 2026 16:30:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5262,23 +5302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f24d-whu9bcKMzNkm3oWOtNRh9Qa4IaI\"",
-   "modified": "Tue, 15 Dec 2026 16:27:07 GMT",
+   "etag": "W/\"1f24d-8Ks0G3RqXxAX5SlQXjn4iibiHAM\"",
+   "modified": "Tue, 15 Dec 2026 16:33:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7838d-HfnQKZbVJKcDd1FfIClDkVdoz/4\"",
-   "modified": "Tue, 15 Dec 2026 16:29:15 GMT",
+   "etag": "W/\"788d1-EHC/xgXjxneTqCKeX54CN9+UHp0\"",
+   "modified": "Tue, 15 Dec 2026 16:38:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5286,7 +5326,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:30:33Z",
+   "last_try_at": "2026-12-15T16:40:36Z",
    "alerted": false
   }
  },
@@ -5623,7 +5663,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
+    "clasificacion": 61,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -5632,7 +5672,7 @@
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 38
+   "heuristica": 40
   }
  },
  "ai_usage_history": [
@@ -6089,86 +6129,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Coventry - Aston Villa, en directo: Premier League, hoy en vivo",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Este sí es el Arsenal",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: el gol de Giovanni Simeone ante el Inter con una curiosidad",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Elecciones en Independiente, EN VIVO: los candidatos ya votaron y hay una multitud en Avellaneda",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Beltrán, inédito: lo que le dijo a Copetti antes del penal atajado y la revelación académica",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El plan del Vasco se lo creyeron",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Naufragio de Davide",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oficial: el número de personas que ingresaron a la Bombonera en el Día del Hincha de Boca",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Simeone deprime al Inter",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El alocado festejo de Andrada por el título de River y su emotivo \"fue lo que siempre soñé\"",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético de Madrid ya piensa en la renovación de Diego Simeone: \"Es algo más que un entrenador, es una institución acá\"",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Stade Rennes - Mónaco, en directo: Ligue 1, hoy en vivo",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cómo sigue la vida de River después de la vuelta olímpica en el Clausura",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Simeone: “Necesitamos tener autocrítica, el primero yo”",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aprobados y suspensos del Valencia: Puntazo y botes verdes",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La peligrosa acción de Ferrari dentro del área por la que vio la expulsión",
-   "at": "2026-12-13T16:30:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Córdoba - Castellón, en directo: LaLiga Hypermotion, hoy en vivo",
    "at": "2026-12-13T16:42:11Z",
@@ -10628,6 +10588,21 @@
    "title": "Facundo Medina: \"Contento por River\", las apuestas con Equi y Balerdi por Boca y el guiño a Demichelis",
    "at": "2026-12-15T16:30:33Z",
    "status": "descartada"
+  },
+  {
+   "title": "Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores",
+   "at": "2026-12-15T16:40:36Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
+   "at": "2026-12-15T16:41:20Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
+   "at": "2026-12-15T16:40:36Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -10874,6 +10849,28 @@
     "published": "2026-12-15T16:20:06Z",
     "trusted": false,
     "weight": 1.2
+   }
+  },
+  {
+   "title": "Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores",
+   "at": "2026-12-15T16:40:36Z",
+   "feeds": [
+    "ole"
+   ],
+   "score": 80,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Libertadores"
+   ],
+   "item": {
+    "feed": "ole",
+    "title": "Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores",
+    "link": "https://www.ole.com.ar/futbol-internacional/diego-martinez-nuevo-equipo-campeon-copa-libertadores_0_YEcIOA6SuU.html",
+    "canonical": "https://www.ole.com.ar/futbol-internacional/diego-martinez-nuevo-equipo-campeon-copa-libertadores_0_YEcIOA6SuU.html",
+    "summary": "El DT, tras su salida del Globo luego de quedar afuera en octavos de los playoffs del Clausura, fue confirmado en un nuevo club.",
+    "published": "2026-12-15T16:26:16Z",
+    "trusted": false,
+    "weight": 1.0
    }
   }
  ],
