@@ -1,18 +1,22 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T03:10:44Z",
+ "updated_at": "2026-12-15T03:20:39Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005785,
+  "ia_costo_lista_usd": 0.009117,
   "apifootball_remaining": 74,
   "discarded": [
    {
     "key": "NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759",
     "reason": "redacción: NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759: números que no están en los datos: 1; gancho de 248 caracteres (máx 120): una sola idea, corta"
+   },
+   {
+    "key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
+    "reason": "redacción: NEWS:0227430343d8280fadb13fa094c0127262cbcebb: nombres que no están en la fuente: Definición; gancho de 175 caracteres (máx 120): una sola idea, corta"
    }
   ],
   "breaker_opens": 0,
@@ -1070,7 +1074,7 @@
    "league_name": "Liga MX Femenil",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-15T03:00:42Z",
+   "last_poll_at": "2026-12-15T03:20:29Z",
    "kickoff_utc": "2026-12-15T01:00:00Z",
    "status": "NS",
    "home": "América W",
@@ -5242,48 +5246,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-15T06:02:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-15T06:02:00Z",
-    "title": "El Always Ready se consagra con Godoy",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El Always Ready se consagra con Godoy",
-     "summary": "DT paraguayo es bicampeón luego que su equipo venció 3-1 al Real Potosí.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "lanacion"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Always Ready",
-      "Godoy",
-      "Real Potosí"
-     ],
-     "published": "2026-12-15T03:02:00Z",
-     "texto_fuente": "DT paraguayo es bicampeón luego que su equipo venció 3-1 al Real Potosí.\nAlways Ready del técnico paraguayo Pablo Godoy se proclamó bicampeón de la Primera División del fútbol boliviano, al vencer 3-1 a Real Potosí, un título que le aseguró la clasificación a la Copa Libertadores 2027.\nEl campeón se benefició del empate 1-1 de Bolívar en su visita a San Antonio de Bulo Bulo. Ambos equipos llegaron igualados a la última fecha, pero el traspié de Bolívar le entregó la corona al equipo de Godoy y del Shaqiri paraguayo Juan Sinforiano Godoy, quien forma parte del plantel.\nConsecuentemente, Always llegó a los 70 puntos. Con igual cantidad de victorias 21, el Bolívar del arquero Carlos Lampe terminó segundo con dos puntos menos.\n“Tengo la suerte del bicampeonato, sumamos dos copas, estoy agradecido a los jugadores y a los dirigentes. Es algo increíble para mí”, dijo Godoy a periodistas, en medio de los festejos por la consagración de su equipo.\nEl club de El Alto se había consagrado campeón de la liga en 2025. También fue ganador de la Copa Bolivia, al vencer 3-1 a Real Potosí en la final el pasado 25 de noviembre.\nEl Cruz Azul se consagró campeón del torneo Apertura 2026 del fútbol mexicano al vencer 5-4 en penales al Guadalajara, en el partido de vuelta de la final jugado en el estadio Akron.\nLa Máquina del Cruz Azul consiguió el bicampeonato en apenas 235 días bajo el mando del entrenador mexicano Joel Huiqui. Es el título de liga número 11 en la historia del club.\nObligado a ganar para levantarse de la derrota de 2-1 sufrida el jueves en el estadio Azteca por la ida, el Guadalajara tuvo las mejores aproximaciones del primer tiempo.\nEl portero celeste Andrés Gudiño fue figura con tres lances. El primero fue al minuto 17 para atajar un disparo de Brian Gutiérrez desde fuera del área. Gudiño realizó dos vuelos espectaculares, al 44’ y al 45’, para desviar dos amenazantes remates de cabeza de Ricardo Marín y de Luis Rey. Al minuto 50, las Chivas tejieron una jugada por el sector izquierdo.\nJosé Castillo apareció en el área y firmó el 1-0 con un toque cruzado. En la prórroga, al 92’, el uruguayo Gabriel Fernández desbordó por el corredor derecho y mandó un centro al área chica para que el argentino José Paradela firmara el 1-1.\nRoberto Alvarado marcó el 2-1 al 107’, y con el empate global 3-3 forzó los penales, donde fue el único en errar su disparo.",
-     "fuente": "La Nación",
-     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/15/el-always-ready-se-consagra-con-godoy/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/15/el-always-ready-se-consagra-con-godoy/"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5619,19 +5582,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-w7me2KO6YlrPbbfBxKmHAm4L2dw\"",
-   "modified": "Tue, 15 Dec 2026 03:05:18 GMT",
+   "etag": "W/\"3aa09-M4Ai4rdKPwMLx2FqM3OPquj1c/o\"",
+   "modified": "Tue, 15 Dec 2026 03:17:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2237-Lh0Cg6aE3ScLibouRJEegLtyKZs\"",
+   "etag": "W/\"2237-CeG6Qu7GdpsdN3/ZkLSGXYRF210\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "marca": {
@@ -5639,7 +5602,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "as": {
@@ -5647,7 +5610,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "espn": {
@@ -5663,7 +5626,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "as_int": {
@@ -5671,7 +5634,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5679,7 +5642,7 @@
    "modified": "Tue, 15 Dec 2026 02:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "bbc": {
@@ -5687,23 +5650,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-ikJOToQZY7SLV6kWTo7YEG7oVXU\"",
-   "modified": "Tue, 15 Dec 2026 03:08:06 GMT",
+   "etag": "W/\"1497a-62I3UobF8rjphfOo1RZMecsaRWE\"",
+   "modified": "Tue, 15 Dec 2026 03:19:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850bb-vr4feydwmOuYJONWSYApYUeDy6U\"",
-   "modified": "Tue, 15 Dec 2026 03:05:23 GMT",
+   "etag": "W/\"850bb-UHoWWkQPWf3sz64y+EnPKrIiTHg\"",
+   "modified": "Tue, 15 Dec 2026 03:19:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -5711,7 +5674,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:10:29Z",
+   "last_try_at": "2026-12-15T03:20:29Z",
    "alerted": false
   }
  },
@@ -5748,7 +5711,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-14T05:15:55Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-14"
@@ -6043,7 +6006,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 120,
-    "redaccion": 9,
+    "redaccion": 11,
     "audio": 3
    },
    "gemini-3.8-flash": {
