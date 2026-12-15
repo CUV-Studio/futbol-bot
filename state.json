@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T14:11:10Z",
+ "updated_at": "2026-12-15T14:20:42Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.059241,
+  "ia_costo_lista_usd": 0.059951,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -56,6 +56,10 @@
    },
    {
     "key": "NEWS:8b04e583d51e3ed69c7de83a3e25eab9fd05b6bb",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:54e15dcc39d60b48cba3958085e925fcb5c636ab",
     "reason": "caducado en cola"
    }
   ],
@@ -4838,49 +4842,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:54e15dcc39d60b48cba3958085e925fcb5c636ab",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T14:16:16Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:54e15dcc39d60b48cba3958085e925fcb5c636ab",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T14:16:16Z",
-    "title": "Raül Sanllehí: \"El 'se queda' de Piqué con Neymar no era un farol\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Raül Sanllehí: \"El 'se queda' de Piqué con Neymar no era un farol\"",
-     "summary": "Raül Sanllehí , director de fútbol del FC Barcelona entre 2008 y 2017, pasó ayer por el programa 'Tu diràs' (RAC 1) tras poner fin en julio a una etapa de dos años en el Inter Miami como presidente de Operaciones. Arsenal , como director de fútbol entre 2017 y 2020, y Real Zaragoza, como director general entre 2022 y 2024, fueron sus&nbsp; otros clubs tras dejar el Barça , donde fue la persona más determinante para fichar a Neymar , que también era pretendido por el Real Madrid . Ahora ejerce de consultor para distintos actores del mundo del fútbol.&nbsp;",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Arsenal",
-      "Inter Miami",
-      "Barcelona",
-      "Arsenal",
-      "Inter"
-     ],
-     "published": "2026-12-15T11:16:16Z",
-     "texto_fuente": "Raül Sanllehí, director de fútbol del FC Barcelona entre 2008 y 2017, pasó ayer por el programa 'Tu diràs' (RAC 1) tras poner fin en julio a una etapa de dos añ...\nRaül Sanllehí , director de fútbol del FC Barcelona entre 2008 y 2017, pasó ayer por el programa 'Tu diràs' (RAC 1) tras poner fin en julio a una etapa de dos años en el Inter Miami como presidente de Operaciones. Arsenal , como director de fútbol entre 2017 y 2020, y Real Zaragoza, como director general entre 2022 y 2024, fueron sus otros clubs tras dejar el Barça , donde fue la persona más determinante para fichar a Neymar , que también era pretendido por el Real Madrid . Ahora ejerce de consultor para distintos actores del mundo del fútbol.\nPrecisamente sobre la salida del brasileño se prodigó Sanllehí en la entrevista a RAC 1 recordando los intensos días de la gira de pretemporada por Estados Unidos al final de julio de 2017 en que Neymar decidió irse al Paris Saint-Germain . Según Sanllehí , que pugnó por el Barça para que no se fuera, el delantero llegó a dudar días antes asegurando que la histórica foto de Piqué abrazando a Neymar la noche del 23 de julio en Nueva Jersey con el mensaje \"se queda\" no era de cara a la galería aunque el desenlace fuera distinto. \" Neymar dudó hasta el final y el día del 'se queda' de Piqué , Neymar se quedaba aquel día. No es un farol lo que hizo Piqué . ¿Qué pasó después? Esta es la historia que me guardo para mí\", explicó Sanllehí .\nEl exejecutivo barcelonista, que ejerció su cargo en el club azulgrana con tres presidentes diferentes ( Joan Laporta, Sandro Rosell y Josep Maria Bartomeu ) y tres directores deportivos ( Txiki Begiristain, Andoni Zubizarreta y Robert Fernández) , negó también que la motivación de la salida fuera el deseo de crecer lejos de Leo Messi : \"Su padre es quien buscaba cada año traer una oferta pero su padre, al final, no quería que fuera al PSG. Lo que se ha explicado es que no quería estar a la sombra de Leo Messi pero Neymar no ha tenido nunca celos de Leo . Al revés, él viene al Barça porque quiere jugar con Leo . Es una obsesión. Incluso se da una conversación aquel verano en que Leo y Suárez le dicen que se quede y que lo harán Balón de Oro . Lo tenían clarísimo porque son muy inteligentes. Son muy buenos estos futbolistas pero quieren ganar y tenían clarísimo que necesitaban a Neymar en el equipo, que perdía competitividad sin él\".\nTambién desveló Sanllehí por qué la cláusula de rescisión de Neymar en el Barça , que acabó paga",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263310/raul-sanllehi-queda-pique-neymar-no-farol.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263310/raul-sanllehi-queda-pique-neymar-no-farol.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:7ea4ea1a1c46efea4be1ff9bf59245c919d3119f",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5500,19 +5461,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"43af2-c4oIBLkLvMbRVnH3/9u0X0Syg0I\"",
-   "modified": "Tue, 15 Dec 2026 14:07:45 GMT",
+   "etag": "W/\"43af2-py7O7Flq7v0hyk8dyswZFIg1iwo\"",
+   "modified": "Tue, 15 Dec 2026 14:16:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23dd-IHYpXQ8FOMNWG5j/xNKngb0Se0k\"",
+   "etag": "W/\"240a-gUt2EmPp11b2ZzH11auhHoG6uPQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "marca": {
@@ -5520,7 +5481,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "as": {
@@ -5528,7 +5489,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "espn": {
@@ -5544,7 +5505,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "as_int": {
@@ -5552,7 +5513,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5560,7 +5521,7 @@
    "modified": "Tue, 15 Dec 2026 14:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "bbc": {
@@ -5568,23 +5529,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bc9b-AASEUUhifQVa2xNfI+G8841OIWw\"",
-   "modified": "Tue, 15 Dec 2026 14:09:09 GMT",
+   "etag": "W/\"1bc9b-FoXQmgJzNO2GyElraagJ7we2YvY\"",
+   "modified": "Tue, 15 Dec 2026 14:17:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"706e8-cK9gt0XHjg95utTvuyhFzLzvw1U\"",
-   "modified": "Tue, 15 Dec 2026 14:08:21 GMT",
+   "etag": "W/\"7094d-Kg0WW7zQDRbojhhsaI7vFQzthHs\"",
+   "modified": "Tue, 15 Dec 2026 14:16:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5592,7 +5553,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:10:29Z",
+   "last_try_at": "2026-12-15T14:20:37Z",
    "alerted": false
   }
  },
@@ -5929,7 +5890,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 39,
+    "clasificacion": 40,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -10679,6 +10640,11 @@
    "title": "Sentido último adiós a Pablo Ornaque",
    "at": "2026-12-15T14:10:29Z",
    "status": "encolada"
+  },
+  {
+   "title": "Partidazo en la NBA: fuerte pelea entre dos figuras y el récord de LeBron que rompió Cooper Flagg",
+   "at": "2026-12-15T14:20:37Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10898,100 +10864,19 @@
     "height": 1280
    },
    "at": "2026-12-15T10:20:40Z"
-  },
-  "668": {
-   "files": [
-    {
-     "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
-     "file_unique_id": "AQADXxBrGySNCEV-",
-     "file_size": 107525,
-     "width": 590,
-     "height": 1280
-    },
-    {
-     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
-     "file_unique_id": "AQADYBBrGySNCEV-",
-     "file_size": 120499,
-     "width": 590,
-     "height": 1280
-    },
-    {
-     "file_id": "AgACAgEAAxkBAAICjWshFG6V8KJKR3bDlUDsE1meuhSeAAJhEGsbJI0IRWnZ8Ixd13LbAQADAgADeQADPQQ",
-     "file_unique_id": "AQADYRBrGySNCEV-",
-     "file_size": 116211,
-     "width": 590,
-     "height": 1280
-    }
-   ],
-   "file": {
-    "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
-    "file_unique_id": "AQADXxBrGySNCEV-",
-    "file_size": 107525,
-    "width": 590,
-    "height": 1280
-   },
-   "group": "14378750279273921",
-   "at": "2026-12-15T14:10:29Z"
-  },
-  "669": {
-   "files": [
-    {
-     "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
-     "file_unique_id": "AQADXxBrGySNCEV-",
-     "file_size": 107525,
-     "width": 590,
-     "height": 1280
-    },
-    {
-     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
-     "file_unique_id": "AQADYBBrGySNCEV-",
-     "file_size": 120499,
-     "width": 590,
-     "height": 1280
-    },
-    {
-     "file_id": "AgACAgEAAxkBAAICjWshFG6V8KJKR3bDlUDsE1meuhSeAAJhEGsbJI0IRWnZ8Ixd13LbAQADAgADeQADPQQ",
-     "file_unique_id": "AQADYRBrGySNCEV-",
-     "file_size": 116211,
-     "width": 590,
-     "height": 1280
-    }
-   ],
-   "group": "14378750279273921",
-   "at": "2026-12-15T14:10:29Z"
-  },
-  "670": {
-   "files": [
-    {
-     "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
-     "file_unique_id": "AQADXxBrGySNCEV-",
-     "file_size": 107525,
-     "width": 590,
-     "height": 1280
-    },
-    {
-     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
-     "file_unique_id": "AQADYBBrGySNCEV-",
-     "file_size": 120499,
-     "width": 590,
-     "height": 1280
-    },
-    {
-     "file_id": "AgACAgEAAxkBAAICjWshFG6V8KJKR3bDlUDsE1meuhSeAAJhEGsbJI0IRWnZ8Ixd13LbAQADAgADeQADPQQ",
-     "file_unique_id": "AQADYRBrGySNCEV-",
-     "file_size": 116211,
-     "width": 590,
-     "height": 1280
-    }
-   ],
-   "group": "14378750279273921",
-   "at": "2026-12-15T14:10:29Z"
   }
  },
  "fotos_pedidas": {},
- "fotos_lote": {},
+ "fotos_lote": {
+  "folder": "cerro-porteno",
+  "credit": "cuenta oficial de Instagram del club Cerro Porteño",
+  "equipo": "",
+  "tema": "",
+  "n": 3,
+  "at": "2026-12-15T14:20:37Z"
+ },
  "fotos_faltantes": {},
- "tg_update_offset": 960378512,
+ "tg_update_offset": 960378513,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
