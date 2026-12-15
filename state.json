@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T15:20:43Z",
+ "updated_at": "2026-12-15T15:31:11Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -73,6 +73,10 @@
    {
     "key": "PEDIDO:fixture-de-cerro-porteno:202612151140",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-15",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -5027,44 +5031,42 @@
    }
   },
   {
-   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-15",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-15T15:30:00Z",
+   "dedupe_key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-15T18:13:57Z",
    "high": false,
    "candidate": {
-    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-15",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-15T15:30:00Z",
-    "title": "Olimpia, primer campeón paraguayo de América",
+    "dedupe_key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-15T18:13:57Z",
+    "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
     "high": false,
-    "topic_key": "olimpia-libertadores-1979",
-    "entity": "club-olimpia",
-    "template": "historia",
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
     "data": {
-     "tema": "Olimpia, primer campeón paraguayo de América",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores de 1979.",
-      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
-      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
-      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
+     "summary": "El entrenador argentino no logra revertir el presente de los Diablos Rojos, que pelean por la permanencia. Los medios británicos cuestionaron sus decisiones y expusieron cifras.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
      ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "historia",
-     "fondos": [
-      "Club Olimpia 1979",
-      "Estadio Manuel Ferreira",
-      "Estadio Defensores del Chaco",
-      "Club Olimpia supporters"
+     "categoria": "otro",
+     "entidades": [
+      "Manchester",
+      "Manchester United"
      ],
-     "topic_key": "olimpia-libertadores-1979"
+     "published": "2026-12-15T15:13:57Z",
+     "texto_fuente": "El entrenador argentino no logra revertir el presente de los Diablos Rojos, que pelean por la permanencia. Los medios británicos cuestionaron sus decisiones y expusieron cifras.\nLa llegada de Mauricio Pochettino al Manchester United despertó expectativas en medio de uno de los momentos más complicados del club en las últimas décadas. Sin embargo, a menos de un mes de su estreno en el banco de suplentes, los resultados no acompañan al entrenador argentino y la preocupación crece en Inglaterra.\nTras la derrota por 2-1 ante Crystal Palace , la prensa británica puso bajo la lupa al ex técnico de la selección de Estados Unidos. El Daily Mail publicó dos artículos en los que cuestionó tanto sus decisiones como el funcionamiento del equipo, mientras que Sky Sports y The Guardian también analizaron las dificultades del nuevo ciclo.\n\" Ha aportado encanto, amabilidad, madurez y prestigio, pero, hasta ahora, poco más \", escribió Oliver Holt, periodista del Daily Mail, quien consideró que el cambio de entrenador no generó la reacción esperada en el plantel. Incluso, utilizó una particular expresión para describirlo: \" Simplemente, un efecto de gato muerto \".\nEl columnista sostuvo que los problemas se profundizaron desde el debut de Pochettino ante Liverpool, el 22 de noviembre. Desde entonces, perdió cuatro de sus cinco encuentros de Premier League , sufrió dos goleadas por 4-0 y apenas consiguió una victoria : el 3-1 frente a Coventry City .\nHolt cuestionó la elección de Leny Yoro y Matthijs de Ligt como dupla central ante Liverpool y apuntó contra la decisión de mantener en cancha a Ayden Heaven frente al Crystal Palace tras un golpe en la cabeza. Según el periodista, el defensor \" parecía estar desorientado \" antes del segundo gol de Mateta, aunque Poch aseguró que había recibido la autorización médica para continuar.\n\" Pochettino aún no ha dado muestras de ser el hombre indicado para sacarlos de esta situación \", sostuvo el periodista, quien cerró su columna con una contundente reflexión: \" El club es un manicomio. Todos lo sabemos. Pero es hora de que Pochettino ponga orden \".\nEn otro artículo, el Daily Mail comparó el ciclo de Pochettino con el de Michael Carrick y señaló que la presión alta y el juego directo dejaron expuestas las falencias defensivas del United. En cinco fechas de Premier League , recibió 14 remates de contraataque y tres goles por esa vía , mientras que con su antecesor había concedido nueve disparos en 10 partidos , sin sufrir tantos.\nAnte e",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-fuego-prensa-inglesa-critica-manchester-united-premier-league_0_5mOmvdgsuH.html"
     },
-    "n_slides": 5,
-    "meta": {}
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-fuego-prensa-inglesa-critica-manchester-united-premier-league_0_5mOmvdgsuH.html"
+    }
    }
   }
  ],
@@ -5427,19 +5429,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"44d1b-xCNbXMYZ3X0ortfGHjcJUG2RWiE\"",
-   "modified": "Tue, 15 Dec 2026 15:20:13 GMT",
+   "etag": "W/\"45420-atut3ztFmhBN3F5a6kq2NeZRftw\"",
+   "modified": "Tue, 15 Dec 2026 15:30:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2472-TyjqZC/K0VD0aCM0j5mhdrR87M8\"",
+   "etag": "W/\"23d1-b4W+3GDz5F6jvzfZyM+mm3+xPjQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "marca": {
@@ -5447,7 +5449,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "as": {
@@ -5455,7 +5457,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "espn": {
@@ -5471,7 +5473,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "as_int": {
@@ -5479,7 +5481,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5487,7 +5489,7 @@
    "modified": "Tue, 15 Dec 2026 15:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "bbc": {
@@ -5495,23 +5497,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1d06c-Ilguy88E2GSZvDbMFj8wMEsUdFU\"",
-   "modified": "Tue, 15 Dec 2026 15:20:17 GMT",
+   "etag": "W/\"1d3e0-oWnNOHkQJ7tD2YVZSodbBEIg/Y4\"",
+   "modified": "Tue, 15 Dec 2026 15:26:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7277f-WyCpfVHh5dKH5aBdad6foUrMSpg\"",
-   "modified": "Tue, 15 Dec 2026 15:18:58 GMT",
+   "etag": "W/\"7277f-YY5lttPuw9xl3QztuOVwGvnSONU\"",
+   "modified": "Tue, 15 Dec 2026 15:29:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5519,7 +5521,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:20:36Z",
+   "last_try_at": "2026-12-15T15:30:34Z",
    "alerted": false
   }
  },
@@ -5856,7 +5858,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 50,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -5865,7 +5867,7 @@
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 28
+   "heuristica": 32
   }
  },
  "ai_usage_history": [
@@ -10716,6 +10718,31 @@
    "title": "Gimnasia, cerca de acordar la renovación de una de sus figuras de cara al 2027 y la Sudamericana",
    "at": "2026-12-15T15:20:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Brahian Ferreira, el primer refuerzo de Daniel Garnero...",
+   "at": "2026-12-15T15:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La contundente definición de Ander Herrera para los hinchas de Boca: \"No están locos, yo los llamo dementes...\"",
+   "at": "2026-12-15T15:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ponzio, íntimo: del \"los cagones no hacen historia\" al \"puteame por dentro\" a Borré y la banca a Martínez Quarta",
+   "at": "2026-12-15T15:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
+   "at": "2026-12-15T15:31:11Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
+   "at": "2026-12-15T15:30:34Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -10968,6 +10995,7 @@
  "rate_limit_hits": [],
  "collab_pending": 0,
  "pedidos_voz": {},
+ "calendarios": {},
  "pedidos_investigar": {},
  "fotos_pendientes": {
   "652": {
