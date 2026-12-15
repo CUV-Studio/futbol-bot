@@ -35,9 +35,36 @@ def placeholder_text(texts: list[str]) -> str:
     return ""
 
 
+# Números escritos con letras en la fuente ("cinco goles") → su forma en dígitos. El texto visible solo se
+# valida por dígitos, así que "5" es legítimo si la fuente dice "cinco". Se excluyen "un/una" (demasiado ambiguos).
+NUMBER_WORDS = {
+    "cero": 0, "uno": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8,
+    "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15,
+    "dieciseis": 16, "diecisiete": 17, "dieciocho": 18, "diecinueve": 19, "veinte": 20, "veintiuno": 21,
+    "veintiun": 21, "veintidos": 22, "veintitres": 23, "veinticuatro": 24, "veinticinco": 25,
+    "veintiseis": 26, "veintisiete": 27, "veintiocho": 28, "veintinueve": 29, "treinta": 30,
+    "cuarenta": 40, "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90,
+    "cien": 100, "ciento": 100, "doscientos": 200, "trescientos": 300, "quinientos": 500, "mil": 1000,
+    "primero": 1, "primer": 1, "segundo": 2, "tercero": 3, "tercer": 3, "cuarto": 4, "quinto": 5, "sexto": 6,
+    "septimo": 7, "octavo": 8, "noveno": 9, "decimo": 10,
+    "doble": 2, "triple": 3, "hat-trick": 3, "triplete": 3, "doblete": 2, "bicampeon": 2, "tricampeon": 3,
+}
+_WORD_RE = re.compile(r"[a-z][a-z-]+")
+
+
 def _numbers(value: Any) -> set[str]:
     text = json.dumps(value, ensure_ascii=False, default=str)
     return {n.lstrip("0") or "0" for n in NUM_RE.findall(text)}
+
+
+def _data_numbers(value: Any) -> set[str]:
+    """Dígitos de los datos más los números escritos con letras (cinco → 5)."""
+    nums = _numbers(value)
+    text = _fold(json.dumps(value, ensure_ascii=False, default=str))
+    for w in _WORD_RE.findall(text):
+        if w in NUMBER_WORDS:
+            nums.add(str(NUMBER_WORDS[w]))
+    return nums
 
 
 def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict[str, Any], cfg: dict[str, Any]) -> None:
@@ -61,7 +88,7 @@ def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict
         if any(c in h for c in FORBIDDEN_CHARS) or " " in h:
             errors.append(f"hashtag inválido: {h!r} (sin '#' ni espacios)")
     # anti-alucinación: todo número del texto visible debe existir en los datos de entrada
-    allowed = _numbers(data)
+    allowed = _data_numbers(data)
     visible = [piece.caption] + [s.titulo + " " + s.cuerpo + " " + (s.dato_destacado or "") for s in piece.slides]
     filler = placeholder_text(visible)
     if filler:
@@ -97,7 +124,15 @@ COMMON_CAPS = {
     "final", "gol", "goles", "partido", "fútbol", "futbol", "último", "ultimo", "momento", "más", "mas",
     "contexto", "fuente", "seguinos", "comentá", "comenta", "contanos", "opinás", "opinas", "atención",
     "oficial", "confirmado", "urgente", "dt", "var", "copa", "liga", "torneo", "campeón", "campeon", "técnico",
+    # sustantivos comunes que abren frase ("Victoria ante…", "Derrota en…")
+    "victoria", "derrota", "empate", "triunfo", "goleada", "clasico", "clásico", "histórico", "historico",
+    "gran", "nuevo", "nueva", "otra", "otro", "doble", "triple", "primer", "primera", "segunda", "tercera",
+    "todo", "toda", "todos", "todas", "cada", "ante", "contra", "desde", "hasta", "según", "luego", "pero",
+    "mientras", "cuando", "como", "entre", "sobre", "durante", "después", "antes", "ahora", "también",
 }
+# Verbos conjugados que abren frase ("Superó el récord…"): terminaciones inequívocas de verbo.
+_VERB_END = ("ó", "ió", "aron", "ieron", "ará", "erá", "irá", "ando", "iendo")
+_SENT_START_RE = re.compile(r"(?:^|[.!?¡¿:\n]\s*|[\"“«(]\s*)$")
 _CAP_RE = re.compile(r"(?<![\w@#])([A-ZÁÉÍÓÚÑÜ][\wáéíóúñü'’-]+)")
 
 
@@ -109,6 +144,9 @@ def unknown_proper_nouns(visible: list[str], data: dict[str, Any], extra_allowed
         for m in _CAP_RE.finditer(text):
             word = m.group(1).strip("'’-")
             f = _fold(word)
+            # palabra con mayúscula solo por abrir frase y que es un verbo conjugado: no es un nombre propio
+            if word.lower().endswith(_VERB_END) and _SENT_START_RE.search(text[: m.start(1)]):
+                continue
             if len(f) < 3 or f in allowed or f in corpus:
                 continue
             # tolera plurales/terminaciones: "Paraguayos" vs "paraguayo"

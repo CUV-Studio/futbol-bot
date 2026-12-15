@@ -31,3 +31,34 @@ def test_hashtags_y_palabras() -> None:
         validate_piece(pieza("x " * 30), expected_slides=(1,), data=DATA, cfg=CFG)
     with pytest.raises(PiezaInvalida, match="slides"):
         validate_piece(pieza(), expected_slides=(4,), data=DATA, cfg=CFG)
+
+
+from bot.ai.validators import _data_numbers, unknown_proper_nouns  # noqa: E402
+
+NEWS = {"titulo": "Olimpia supera a Cerro con cinco goles de Derlis González",
+        "resumen": "El campeón ganó por quinta vez seguida."}
+
+
+def test_numero_escrito_en_letras_en_la_fuente() -> None:
+    assert "5" in _data_numbers(NEWS)
+    assert "7" not in _data_numbers(NEWS)
+
+
+def test_numero_inventado_sigue_fallando_con_fuente_en_letras() -> None:
+    p = Pieza(pilar="PREVIA", slides=[Slide(titulo="Olimpia", cuerpo="Ganó 7 veces")], caption="x",
+              hashtags=["a", "b", "c", "d", "e"], datos_usados=[])
+    with pytest.raises(PiezaInvalida, match="números"):
+        validate_piece(p, expected_slides=(1,), data=NEWS, cfg=CFG)
+    ok = Pieza(pilar="PREVIA", slides=[Slide(titulo="Olimpia", cuerpo="Ganó con 5 goles")], caption="x",
+               hashtags=["a", "b", "c", "d", "e"], datos_usados=[])
+    validate_piece(ok, expected_slides=(1,), data=NEWS, cfg=CFG)
+
+
+def test_palabras_comunes_a_inicio_de_frase_no_son_nombres() -> None:
+    visible = ["Victoria clave. Superó a Cerro con cinco goles.", "Derlis González brilló"]
+    assert unknown_proper_nouns(visible, NEWS) == []
+
+
+def test_nombre_inventado_sigue_detectado() -> None:
+    assert unknown_proper_nouns(["Messi llegó a Cerro. Neymar firmó."], NEWS) == ["Messi", "Neymar"]
+    assert unknown_proper_nouns(["Gran gol. Cerro y Falcao ganaron"], NEWS) == ["Falcao"]
