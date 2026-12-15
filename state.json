@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T17:41:33Z",
+ "updated_at": "2026-12-15T17:48:55Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.077744,
+  "ia_costo_lista_usd": 0.078496,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -101,7 +101,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 21
+  "news_classified": 22
  },
  "tasks": {
   "maintenance": {
@@ -1305,202 +1305,6 @@
   }
  },
  "jobs": {
-  "POST:2506326": {
-   "dedupe_key": "POST:2506326",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-13T17:31:06Z",
-   "updated_at": "2026-12-13T17:41:12Z",
-   "title": "Deportivo de A Coruña 1-1 Athletic Bilbao",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-13T23:20:37Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Empate en Riazor",
-      "cuerpo": "Deportivo de A Coruña y Athletic Bilbao igualaron 1 a 1 en la Fecha 16 de la Spanish La Liga.",
-      "dato_destacado": "1-1"
-     },
-     {
-      "titulo": "Acciones del partido",
-      "cuerpo": "Bil Nsongo anotó para el local a los 19 minutos con asistencia de Miguel Loureiro.",
-      "dato_destacado": "19'"
-     },
-     {
-      "titulo": "Asi marcha la tabla",
-      "cuerpo": "Barcelona lidera la Spanish La Liga con 48 puntos tras 17 partidos jugados.",
-      "dato_destacado": "1°"
-     }
-    ],
-    "caption": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.",
-    "hashtags": [
-     "LaLiga",
-     "DeportivoDeLaCoruna",
-     "AthleticBilbao",
-     "FutbolEspanol",
-     "Fecha16"
-    ],
-    "datos_usados": [
-     "Deportivo de A Coruña 1 - 1 Athletic Bilbao",
-     "Gol de Bil Nsongo a los 19 minutos",
-     "Asistencia de Miguel Loureiro",
-     "Tabla de posiciones liderada por Barcelona con 48 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 2506326,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T15:15:00Z",
-    "hora_py": "12:15",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estadio Abanca-Riazor",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133816,
-     "name": "Deportivo de A Coruña",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
-    },
-    "away": {
-     "id": 133727,
-     "name": "Athletic Bilbao",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
-    },
-    "goals": {
-     "home": 1,
-     "away": 1
-    },
-    "penalties": null,
-    "events": [
-     {
-      "minute": "19",
-      "type": "goal",
-      "player": "Bil Nsongo",
-      "team": "home",
-      "assist": "Miguel Loureiro"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "56",
-      "player": "Aitor Paredes",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Barcelona",
-      "team_id": 133739,
-      "points": 48,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Real Madrid",
-      "team_id": 133738,
-      "points": 37,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Atlético Madrid",
-      "team_id": 133729,
-      "points": 35,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Real Betis",
-      "team_id": 133722,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Sevilla",
-      "team_id": 133735,
-      "points": 26,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#LaLiga #DeportivoDeLaCoruna #AthleticBilbao #FutbolEspanol #Fecha16 · ref 1868",
-   "caption_fb": "Repartija de puntos en el Estadio Abanca-Riazor tras el 1 a 1. ¿Qué te pareció el rendimiento de los equipos en este encuentro? Dejanos tu opinión en los comentarios.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#LaLiga #DeportivoDeLaCoruna #AthleticBilbao",
-   "ref": "1868",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506326/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506326/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2506326/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506326/1-1797183069.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506326/2-1797183071.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2506326/3-1797183073.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136486966651712",
-    "18136486984651712",
-    "18136487008651712"
-   ],
-   "ig_container": "18136487029651712",
-   "ig_media_id": "18147014614744116",
-   "ig_permalink": "https://www.instagram.com/p/Dg5cAsenQlS/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099551209581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-13T17:41:05Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18409553218203848",
-   "story_at": "2026-12-13T17:41:36Z",
-   "approval": "APPROVED",
-   "approval_token": "1868c9328b3c",
-   "approval_msg_id": 474,
-   "approval_sent_at": "2026-12-13T17:31:16Z",
-   "approval_decided_at": "2026-12-13T17:40:29Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736": {
    "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131736",
    "pillar": "HISTORIA_DATO",
@@ -4591,19 +4395,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4cd65-H+3gpfabgGmeBE0w7gTMnH2TbkY\"",
-   "modified": "Tue, 15 Dec 2026 17:40:06 GMT",
+   "etag": "W/\"4d618-WWfeeSMraOM2rUJRqoq9yta4Kls\"",
+   "modified": "Tue, 15 Dec 2026 17:45:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"238d-qt2k4Lb8Br5gqDZto+TbzX3LhYI\"",
+   "etag": "W/\"2391-nuBYG4/dlzRdR7E++RBith4ERLc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "marca": {
@@ -4611,15 +4415,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c017-WddvZZoSYdaEwl8Ftb0N1IWzX28\"",
+   "etag": "W/\"c01b-ffVE2KuYUK4u8ohFqRvz3tZsGs0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "espn": {
@@ -4635,15 +4439,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42cf-RrPGYeZXbfb+to4Y8IEm3H8Uhas\"",
+   "etag": "W/\"42d1-7ow3e7P1LbWZIfLaQJAZ3F09uC8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4651,7 +4455,7 @@
    "modified": "Tue, 15 Dec 2026 17:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4659,23 +4463,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-y4qQsiZpKI6nsZU3zCWvsPZKR3Y\"",
-   "modified": "Tue, 15 Dec 2026 17:36:23 GMT",
+   "etag": "W/\"225a9-h7mR5SKh+PZajR9XHjtrFJS0fCU\"",
+   "modified": "Tue, 15 Dec 2026 17:47:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d698-yb0OptbGphGfKNCn3rJh9/GIBX0\"",
-   "modified": "Tue, 15 Dec 2026 17:39:55 GMT",
+   "etag": "W/\"7d698-6Fj70/3rLkWzKI8vpm8Dcsh0XX0\"",
+   "modified": "Tue, 15 Dec 2026 17:41:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4683,7 +4487,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:40:49Z",
+   "last_try_at": "2026-12-15T17:48:39Z",
    "alerted": false
   }
  },
@@ -5020,7 +4824,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 70,
+    "clasificacion": 72,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -5486,16 +5290,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Deportivo vs. Athletic, jornada 16 de LaLiga EA Sports",
-   "at": "2026-12-13T17:41:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sin goles no hay paraíso",
-   "at": "2026-12-13T17:41:15Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen del Granada vs. Girona, jornada 18 de LaLiga Hypermotion",
    "at": "2026-12-13T18:03:22Z",
@@ -9834,6 +9628,21 @@
   {
    "title": "El Atlético ya sabe el precio de Gustavo Varela: 40 millones",
    "at": "2026-12-15T17:40:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "México jugará contra Uruguay su primer partido del 2027",
+   "at": "2026-12-15T17:48:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mayweather, contra las cuerdas: piden forzar su bancarrota por 15 millones",
+   "at": "2026-12-15T17:48:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El impactante accidente que sufrió Tiziano Gravier en un entrenamiento: \"La saqué barata\"",
+   "at": "2026-12-15T17:48:39Z",
    "status": "descartada"
   }
  ],
