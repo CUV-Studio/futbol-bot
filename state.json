@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T13:50:42Z",
+ "updated_at": "2026-12-15T14:02:02Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -45,6 +45,14 @@
    {
     "key": "NEWS:19dda0532afd0a2b0ea531b8e0370ff06ddd9e4f",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "POST:1569479",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "NEWS:33b69ae167a39ee80de78ee99d23168c5018fce8",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -62,7 +70,7 @@
    "last_attempt_at": "2026-12-15T10:30:33Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-14",
+   "last_done_date_py": "2026-12-15",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1160,7 +1168,7 @@
    "away": "Cagliari U20",
    "finished_seen_at": null,
    "previa": "PUBLISHED",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-15",
    "data": {
     "fixture_id": 1569479,
@@ -4826,44 +4834,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:33b69ae167a39ee80de78ee99d23168c5018fce8",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T13:51:51Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:33b69ae167a39ee80de78ee99d23168c5018fce8",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T13:51:51Z",
-    "title": "Simeone mantiene las bajas en el último ensayo antes del Arosa",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Simeone mantiene las bajas en el último ensayo antes del Arosa",
-     "summary": "El Atlético de Madrid ha completado este martes en la ciudad deportiva de Majadahonda el último entrenamiento antes de estrenarse en la Copa del Rey Mapfre, visitando el miércoles al Arosa en A Lomba.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Atletico De Madrid"
-     ],
-     "published": "2026-12-15T10:51:51Z",
-     "texto_fuente": "El Atlético de Madrid ha completado este martes en la ciudad deportiva de Majadahonda el último entrenamiento antes de estrenarse en la Copa del Rey Mapfre, visitando\nEl Atlético de Madrid ha completado este martes en la ciudad deportiva de Majadahonda el último entrenamiento antes de estrenarse en la Copa del Rey Mapfre, visitando el miércoles al Arosa en A Lomba.\nDiego Simeone mantendrá para este compromiso las bajas de cuatro futbolistas: Lookman, Baena, Sorloth y Julián Alvarez . Nuinguno de los cuatro estará a disposición del preparador argentino para el duelo en tierras pontevedresas.\nGrimaldo , que el lunes se quedó en el gimnasio por acumulación de fatiga, repitió en esta sesión, y habrá que ver si entra en la convocatoria o, por el contrario, el Cholo le da descanso, jugando Dani Martínez en el lateral izquierdo.\nLa novedad fue Jorge Domínguez , que se ha incorporado al trabajo con el primer equipo tras su participación en el Mundial Sub-17, en el que la selección españa fue subcampeona tras caer ante Italia en la final disputada el domingo. Cubo, Domenech, Hueso y Castillo también se ejercitaron con los 'mayores' y podrían entrar en la lista que se conocerá el miércoles por la mañana.\nTras un calentamiento de unos 15 minutos, el Atlético comenzó a trabajar la táctica. Simeone medita hacer varios cambios en el equipo, y hombres como Hjulmand o Mendoza podrían tener la oportunidad desde el inicio, si bien el equipo no quiere ninguna confianza con un Arosa que ya ha eliminado al Celta y que quiere seguir haciendo historia en la Copa del Rey Mapfre.\nLo que es seguro es que en la portería estará Juan Musso , que no ha jugado un solo minuto en lo que va de temporada. Como el pasado curso, el internacional argentino será el guardameta en esta competición.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263316/simeone-mantiene-bajas-ultimo-ensayo-arosa.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263316/simeone-mantiene-bajas-ultimo-ensayo-arosa.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:8b04e583d51e3ed69c7de83a3e25eab9fd05b6bb",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5096,6 +5066,47 @@
     "meta": {
      "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss"
     }
+   }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-15",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-15T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-15",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-15T15:30:00Z",
+    "title": "Olimpia, primer campeón paraguayo de América",
+    "high": false,
+    "topic_key": "olimpia-libertadores-1979",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia, primer campeón paraguayo de América",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores de 1979.",
+      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "historia",
+     "fondos": [
+      "Club Olimpia 1979",
+      "Estadio Manuel Ferreira",
+      "Estadio Defensores del Chaco",
+      "Club Olimpia supporters"
+     ],
+     "topic_key": "olimpia-libertadores-1979"
+    },
+    "n_slides": 5,
+    "meta": {}
    }
   }
  ],
@@ -5446,19 +5457,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"42d06-v7KOB8kB6MupjB+NJ6bZBiQr6sA\"",
-   "modified": "Tue, 15 Dec 2026 13:50:23 GMT",
+   "etag": "W/\"43af0-TiYl2OrOhm9NqOKZIxn5CrianPo\"",
+   "modified": "Tue, 15 Dec 2026 13:58:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"229c-6Jm1vGOToGaVRbmr10h8EWMK1Dg\"",
+   "etag": "W/\"2336-aUDgeF8KM6WXVsmdzZPqoVlmkB0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "marca": {
@@ -5466,7 +5477,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "as": {
@@ -5474,7 +5485,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "espn": {
@@ -5490,7 +5501,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "as_int": {
@@ -5498,7 +5509,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5506,7 +5517,7 @@
    "modified": "Tue, 15 Dec 2026 13:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "bbc": {
@@ -5514,23 +5525,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1aeaf-bjE/SbeFk6w0/MNu8kM5+1cT7uI\"",
-   "modified": "Tue, 15 Dec 2026 13:48:54 GMT",
+   "etag": "W/\"1aeaf-crHaB8vAmpmrexkVbbYY0OvgHLs\"",
+   "modified": "Tue, 15 Dec 2026 13:57:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7054a-G2nmzPSxS4cs/1JOEGgmoxpC7Tw\"",
-   "modified": "Tue, 15 Dec 2026 13:48:39 GMT",
+   "etag": "W/\"706ef-tgLfZPvfShm9YSZWVDffELEhCkc\"",
+   "modified": "Tue, 15 Dec 2026 14:00:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5538,7 +5549,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T13:50:32Z",
+   "last_try_at": "2026-12-15T14:00:37Z",
    "alerted": false
   }
  },
@@ -5875,7 +5886,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 36,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -5884,7 +5895,7 @@
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 22
+   "heuristica": 23
   }
  },
  "ai_usage_history": [
@@ -10579,6 +10590,16 @@
   {
    "title": "Driussi, tras el título de River: del \"no seas boludo\" de Ponzio a la confesión sobre Paredes",
    "at": "2026-12-15T13:50:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Calendario de la Primera B 2027, el tercer nivel de nuestro fútbol",
+   "at": "2026-12-15T14:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Refuerzos y más: los pibes de Boca Predio que se sumarán al plantel del Vasco en 2027",
+   "at": "2026-12-15T14:00:37Z",
    "status": "descartada"
   }
  ],
