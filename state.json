@@ -1,15 +1,20 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T03:00:46Z",
+ "updated_at": "2026-12-15T03:10:44Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.005785,
   "apifootball_remaining": 74,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759",
+    "reason": "redacción: NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759: números que no están en los datos: 1; gancho de 248 caracteres (máx 120): una sola idea, corta"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0
  },
@@ -5237,7 +5242,48 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-15T06:02:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-15T06:02:00Z",
+    "title": "El Always Ready se consagra con Godoy",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El Always Ready se consagra con Godoy",
+     "summary": "DT paraguayo es bicampeón luego que su equipo venció 3-1 al Real Potosí.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "lanacion"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Always Ready",
+      "Godoy",
+      "Real Potosí"
+     ],
+     "published": "2026-12-15T03:02:00Z",
+     "texto_fuente": "DT paraguayo es bicampeón luego que su equipo venció 3-1 al Real Potosí.\nAlways Ready del técnico paraguayo Pablo Godoy se proclamó bicampeón de la Primera División del fútbol boliviano, al vencer 3-1 a Real Potosí, un título que le aseguró la clasificación a la Copa Libertadores 2027.\nEl campeón se benefició del empate 1-1 de Bolívar en su visita a San Antonio de Bulo Bulo. Ambos equipos llegaron igualados a la última fecha, pero el traspié de Bolívar le entregó la corona al equipo de Godoy y del Shaqiri paraguayo Juan Sinforiano Godoy, quien forma parte del plantel.\nConsecuentemente, Always llegó a los 70 puntos. Con igual cantidad de victorias 21, el Bolívar del arquero Carlos Lampe terminó segundo con dos puntos menos.\n“Tengo la suerte del bicampeonato, sumamos dos copas, estoy agradecido a los jugadores y a los dirigentes. Es algo increíble para mí”, dijo Godoy a periodistas, en medio de los festejos por la consagración de su equipo.\nEl club de El Alto se había consagrado campeón de la liga en 2025. También fue ganador de la Copa Bolivia, al vencer 3-1 a Real Potosí en la final el pasado 25 de noviembre.\nEl Cruz Azul se consagró campeón del torneo Apertura 2026 del fútbol mexicano al vencer 5-4 en penales al Guadalajara, en el partido de vuelta de la final jugado en el estadio Akron.\nLa Máquina del Cruz Azul consiguió el bicampeonato en apenas 235 días bajo el mando del entrenador mexicano Joel Huiqui. Es el título de liga número 11 en la historia del club.\nObligado a ganar para levantarse de la derrota de 2-1 sufrida el jueves en el estadio Azteca por la ida, el Guadalajara tuvo las mejores aproximaciones del primer tiempo.\nEl portero celeste Andrés Gudiño fue figura con tres lances. El primero fue al minuto 17 para atajar un disparo de Brian Gutiérrez desde fuera del área. Gudiño realizó dos vuelos espectaculares, al 44’ y al 45’, para desviar dos amenazantes remates de cabeza de Ricardo Marín y de Luis Rey. Al minuto 50, las Chivas tejieron una jugada por el sector izquierdo.\nJosé Castillo apareció en el área y firmó el 1-0 con un toque cruzado. En la prórroga, al 92’, el uruguayo Gabriel Fernández desbordó por el corredor derecho y mandó un centro al área chica para que el argentino José Paradela firmara el 1-1.\nRoberto Alvarado marcó el 2-1 al 107’, y con el empate global 3-3 forzó los penales, donde fue el único en errar su disparo.",
+     "fuente": "La Nación",
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/15/el-always-ready-se-consagra-con-godoy/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/15/el-always-ready-se-consagra-con-godoy/"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5573,19 +5619,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-OCNsT1p6e9GDi8Ep3k2sDcSTXlQ\"",
-   "modified": "Tue, 15 Dec 2026 03:00:33 GMT",
+   "etag": "W/\"3aa09-w7me2KO6YlrPbbfBxKmHAm4L2dw\"",
+   "modified": "Tue, 15 Dec 2026 03:05:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2237-5LVp0BQoD4tpYgQLm1tbuPeL6XE\"",
+   "etag": "W/\"2237-Lh0Cg6aE3ScLibouRJEegLtyKZs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "marca": {
@@ -5593,7 +5639,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "as": {
@@ -5601,7 +5647,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "espn": {
@@ -5617,7 +5663,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "as_int": {
@@ -5625,7 +5671,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5633,7 +5679,7 @@
    "modified": "Tue, 15 Dec 2026 02:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "bbc": {
@@ -5641,23 +5687,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-jGtPfl87Z8YQl1rBHnh1+ZnBAK4\"",
-   "modified": "Tue, 15 Dec 2026 03:00:06 GMT",
+   "etag": "W/\"1497a-ikJOToQZY7SLV6kWTo7YEG7oVXU\"",
+   "modified": "Tue, 15 Dec 2026 03:08:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92bf9-BlYvtSPBmP+7+WaKEGYaUbqNtVY\"",
-   "modified": "Tue, 15 Dec 2026 02:59:40 GMT",
+   "etag": "W/\"850bb-vr4feydwmOuYJONWSYApYUeDy6U\"",
+   "modified": "Tue, 15 Dec 2026 03:05:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -5665,7 +5711,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:00:42Z",
+   "last_try_at": "2026-12-15T03:10:29Z",
    "alerted": false
   }
  },
@@ -5702,7 +5748,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-14T05:15:55Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-14"
@@ -5996,8 +6042,8 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 119,
-    "redaccion": 7,
+    "clasificacion": 120,
+    "redaccion": 9,
     "audio": 3
    },
    "gemini-3.8-flash": {
@@ -10109,6 +10155,51 @@
    "title": "Doble triunfo de Luqueño en Costa Rica",
    "at": "2026-12-15T02:30:48Z",
    "status": "descartada"
+  },
+  {
+   "title": "Manchester City expresa “confianza” en audiencia",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Libertad despidió al entrenador Galeano",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "El fixture ya fue elaborado",
+   "at": "2026-12-15T03:10:37Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El fixture ya fue elaborado",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Gustavo Gómez exhibió sus trofeos",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Always Ready se consagra con Godoy",
+   "at": "2026-12-15T03:10:38Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El Always Ready se consagra con Godoy",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Pretemporada definida",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Interligas definió a sus clasificados",
+   "at": "2026-12-15T03:10:29Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10327,6 +10418,29 @@
     "published": "2026-12-14T22:08:06Z",
     "trusted": false,
     "weight": 1.0
+   }
+  },
+  {
+   "title": "Libertad despidió al entrenador Galeano",
+   "at": "2026-12-15T03:10:29Z",
+   "feeds": [
+    "lanacion"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Libertad",
+    "Galeano"
+   ],
+   "item": {
+    "feed": "lanacion",
+    "title": "Libertad despidió al entrenador Galeano",
+    "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/15/libertad-despidio-al-entrenador-galeano/",
+    "canonical": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/15/libertad-despidio-al-entrenador-galeano",
+    "summary": "Directiva optó por interrumpir el vínculo con el técnico al finalizar la participación en el torneo Clausura.",
+    "published": "2026-12-15T03:02:00Z",
+    "trusted": false,
+    "weight": 1.1
    }
   }
  ],
