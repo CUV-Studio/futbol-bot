@@ -4,8 +4,8 @@ APAGADA por defecto. Se prende con la variable APROBACION_MIXTA=true (GitHub →
 `aprobacion_mixta.activa: true` en config/settings.yaml. No cambia PUBLISH_MODE: solo actúa en modo aprobación.
 
 Reglas (configurables en settings.yaml → aprobacion_mixta):
-- Solo los tipos de `tipos_auto` (por defecto dato curioso e historia). Noticias, resultados y pedidos del editor
-  SIEMPRE piden ✅, aunque se los ponga en la lista.
+- Solo los tipos de `tipos_auto` (desde el 15-dic: solo `resultado`, que se aprobó 9 de 9). Noticias, jornadas,
+  relatos y pedidos del editor SIEMPRE piden ✅, aunque se los ponga en la lista.
 - Un tipo pasa a automático si, de sus últimas `ventana` decisiones (10), aprobaste al menos `min_aprobadas_pct`
   (80 %), y en las últimas `sin_rechazo_texto_ultimas` (5) no hubo un rechazo por el texto.
 - Como mucho `max_auto_por_dia` piezas automáticas por día.
@@ -30,7 +30,7 @@ if TYPE_CHECKING:
 
 log = logging.getLogger(__name__)
 
-NUNCA_AUTO = {"noticia", "resultado", "jornada", "pedido", "relato"}
+NUNCA_AUTO = {"noticia", "jornada", "pedido", "relato"}
 PAUSA_RE = re.compile(r"^\s*(pausa|pausar|frenar|parar)\s+(el\s+)?auto(m[aá]tico)?\s*[.!]*$", re.I)
 REANUDAR_RE = re.compile(r"^\s*(reanudar|activar|seguir)\s+(el\s+)?auto(m[aá]tico)?\s*[.!]*$", re.I)
 ESTADO_RE = re.compile(r"^\s*estado\s+(del\s+)?auto(m[aá]tico)?\s*[?.!]*$", re.I)
@@ -157,7 +157,7 @@ def status_text(ctx: Context) -> str:
     c = cfg(ctx)
     st = store(ctx)
     if not enabled(ctx):
-        head = "Aprobación mixta: APAGADA (todo pide ✅). Se prende con la variable APROBACION_MIXTA=true."
+        head = "Aprobación mixta: APAGADA (todo pide ✅). Se prende con la variable APROBACION_MIXTA=true (o activa: true en settings)."
     elif st["pausado"]:
         head = f"Aprobación mixta: EN PAUSA ({st['pausado']}). Escribí \"reanudar auto\" para volver."
     else:
@@ -169,7 +169,7 @@ def status_text(ctx: Context) -> str:
         extra = " · hubo un rechazo por el texto" if texto else ""
         lines.append(f"  · {t.replace('_', ' ')}: {ok}/{n} aprobadas (necesita {int(c.get('ventana', 10))} "
                      f"decisiones y {int(c.get('min_aprobadas_pct', 80))} %) → {state}{extra}")
-    lines.append("  · noticias, resultados y pedidos: siempre piden ✅")
+    lines.append("  · noticias, jornadas, relatos y pedidos: siempre piden ✅")
     return "\n".join(lines)
 
 

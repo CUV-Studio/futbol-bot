@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
 import respx
 
 from bot.context import Context
@@ -15,6 +16,14 @@ from bot.state.models import Job, JobState
 
 from .test_approvals import TG, _setup
 from .test_jobs import PIECE, cand
+
+
+@pytest.fixture(autouse=True)
+def _config_clasica(ctx: Context) -> None:
+    """Estas pruebas parten de la config clásica (datos e historias, apagada); la de producción se prueba aparte."""
+    ctx.settings.raw["aprobacion_mixta"] = {"activa": False, "tipos_auto": ["dato_curioso", "historia"],
+                                            "ventana": 10, "min_aprobadas_pct": 80, "sin_rechazo_texto_ultimas": 5,
+                                            "max_auto_por_dia": 3}
 
 
 def dato(ctx: Context, key: str = "HIST:1", formato: str = "dato") -> Candidate:
@@ -133,3 +142,26 @@ def test_pausa_y_rechazo_de_lo_publicado(ctx: Context, tmp_path: Path) -> None:
     _msg("no", 43, reply_to=999)                   # "no" a otra cosa: sigue el flujo normal sin romper
     approvals.poll(ctx)
     assert "siempre piden ✅" in auto_approval.status_text(ctx)
+
+
+def test_resultados_pasan_a_automatico_con_la_config_de_produccion(ctx: Context) -> None:
+    """15-dic: solo los resultados salen solos (9 de 9 aprobados); noticias y datos siguen pidiendo ✅."""
+    from bot.config import load_settings  # noqa: PLC0415
+
+    ctx.settings.raw["aprobacion_mixta"] = dict(load_settings().raw["aprobacion_mixta"])
+    ctx.settings.env.pop("APROBACION_MIXTA", None)
+    ctx.settings.dry_run = False
+    c = cand(ctx, pillar="POST_PARTIDO", n=2)
+    c.dedupe_key = "POST:1"
+    c.data = {}
+    j = new_job(ctx, c, PIECE)
+    assert auto_approval.enabled(ctx) and auto_approval.tipo("POST_PARTIDO", {}) == "resultado"
+    history(ctx, "resultado", ["ok"] * 9)
+    assert not auto_approval.allows(ctx, j)            # todavía no hay 10 decisiones
+    history(ctx, "resultado", ["ok"] * 10)
+    assert auto_approval.allows(ctx, j)
+    for t, pillar, d in (("dato_curioso", "HISTORIA_DATO", {"formato": "dato"}), ("noticia", "NOTICIA", {})):
+        history(ctx, t, ["ok"] * 10)
+        assert not auto_approval.allows(ctx, j.model_copy(update={"pillar": pillar, "data": d}))
+    auto_approval.pause(ctx, "la pediste por Telegram")
+    assert not auto_approval.allows(ctx, j)            # «pausa auto» vuelve todo a ✅
