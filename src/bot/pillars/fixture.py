@@ -44,7 +44,7 @@ def parse_lines(facts: list[str]) -> list[dict[str, Any]]:
         if not m:
             continue
         a, b = m.group("a").strip(" .:"), m.group("b").strip(" .:")
-        if not a or not b or len(a) > 40 or len(b) > 40:
+        if not a or not b or len(a) > 48 or len(b) > 48:
             continue
         fecha, hora = _when(m.group("extra") or m.group("extra2") or "")
         out.append({"n": int(m.group("n") or 0), "home": a, "away": b, "fecha": fecha, "hora": hora})

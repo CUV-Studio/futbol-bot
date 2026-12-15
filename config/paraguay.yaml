@@ -41,7 +41,8 @@ clubes:
   - {nombre: "Trinidense", alias: ["Trinidense", "Sportivo Trinidense"]}
   - {nombre: "Recoleta", alias: ["Recoleta"]}
   - {nombre: "Tacuary", alias: ["Tacuary"]}
-  - {nombre: "General Caballero JLM", alias: ["General Caballero", "Caballero JLM"]}
+  - {nombre: "General Caballero JLM", alias: ["General Caballero", "Caballero JLM", "Juan León Mallorquín", "Mallorquín"]}
+  - {nombre: "Deportivo Santaní", alias: ["Deportivo Santaní", "Santaní", "Santani"]}
   - {nombre: "Resistencia", alias: ["Resistencia SC", "Resistencia"]}
   - {nombre: "Selección paraguaya", alias: ["Albirroja", "Selección paraguaya", "Seleccion paraguaya"]}
 
@@ -75,3 +76,16 @@ temas:
              "cuestionad", "críticas", "criticas", "salida", "sale", "rescind", "rescis", "se va", "deja el club",
              "dejan el club", "bajas", "libres", "descart", "no seguirá", "no seguira", "no continúa", "no continua",
              "no renov", "fin de ciclo", "despedida", "cesión", "cesion", "préstamo", "prestamo"]
+
+# Calendario de torneos (pillars/calendario.py): el bot detecta cuándo se publica el fixture y propone las piezas solo.
+calendario:
+  activo: true
+  busquedas: ["fixture Apertura", "fixture Clausura", "fecha 1 Apertura", "fecha 1 Clausura"]   # titulares a mirar
+  ventana_dias: 21                  # solo notas de las últimas 3 semanas
+  max_notas: 6                      # notas que se leen por pasada
+  proveedor: true                   # TheSportsDB (gratis) como segunda fuente de calendario si responde
+  fechas_por_pieza: 4               # un carrusel por bloque de 4 fechas (4 x 6 partidos = 24 filas, 7 slides)
+  grandes: ["Olimpia", "Cerro Porteño", "Libertad"]   # una pieza por club cuando hay min_fechas_club partidos conocidos
+  min_fechas_club: 3
+  semanal_dia: 0                    # lunes: «próximos partidos» de la semana (necesita 3+ partidos con fecha)
+  prioridad: 66

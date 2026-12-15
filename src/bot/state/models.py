@@ -170,6 +170,7 @@ class State(_M):
     rate_limit_hits: list[str] = Field(default_factory=list)
     collab_pending: int = 0
     pedidos_voz: dict[str, dict[str, Any]] = Field(default_factory=dict)  # código -> pedido por audio sin confirmar
+    calendarios: dict[str, dict[str, Any]] = Field(default_factory=dict)   # torneo -> fechas conocidas (pillars/calendario)
     pedidos_investigar: dict[str, dict[str, Any]] = Field(default_factory=dict)  # lista sin datos -> ¿investigar?
     fotos_pendientes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # foto sin pie -> esperando carpeta
     fotos_pedidas: dict[str, dict[str, Any]] = Field(default_factory=dict)   # msg de «¿tenés foto de X?» -> pieza

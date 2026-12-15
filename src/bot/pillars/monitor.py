@@ -17,7 +17,7 @@ from typing import Any
 from ..context import Context
 from ..sources import monitor
 from . import alerta as alerta_mod
-from . import pedido
+from . import calendario, pedido
 from .base import Candidate
 from .common import enqueue
 
@@ -130,8 +130,14 @@ def scan(ctx: Context, force: bool = False) -> int:
         log.info("monitoreo: ya se propusieron las piezas del día")
         return 0
     n = 0
+    limit = max(room, 1 if force else 0)
+    # Calendario de torneos (fixture): se detecta solo y se propone antes que los temas sueltos (comparte el tope)
+    n += calendario.scan(ctx, limit)
+    wk = calendario.weekly(ctx) if n < limit else None
+    if wk is not None and enqueue(ctx, wk):
+        n += 1
     for g in hot_clusters(ctx):
-        if n >= max(room, 1 if force else 0):
+        if n >= limit:
             break
         key = f"py-{pedido.slug(g['club']['nombre'])}-{g['tema']}"
         if key in ctx.state.topics and not force:   # ese club y tema ya se propusieron hace poco
