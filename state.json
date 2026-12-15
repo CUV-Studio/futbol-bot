@@ -69,6 +69,10 @@
    {
     "key": "NEWS:49ce7ab12b82e9c98176b1369ebda5fc174083d3",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "PEDIDO:fixture-de-cerro-porteno:202612151140",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -4729,9 +4733,9 @@
   "PEDIDO:fixture-de-cerro-porteno:202612151140": {
    "dedupe_key": "PEDIDO:fixture-de-cerro-porteno:202612151140",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-15T14:46:10Z",
-   "updated_at": "2026-12-15T14:46:13Z",
+   "updated_at": "2026-12-15T15:00:38Z",
    "title": "Fixture de Cerro Porteño",
    "priority_score": 95,
    "high": false,
@@ -4808,17 +4812,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "7f22eaf67765",
    "approval_msg_id": 680,
    "approval_sent_at": "2026-12-15T14:46:19Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-15T15:00:38Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -10873,7 +10877,7 @@
   "at": "2026-12-15T14:20:37Z"
  },
  "fotos_faltantes": {},
- "tg_update_offset": 960378515,
+ "tg_update_offset": 960378516,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10946,7 +10950,7 @@
   "bosquejo": {
    "ok": 4,
    "foto": 1,
-   "otro": 3
+   "otro": 4
   }
  },
  "first_live_date_py": "2026-12-13",
