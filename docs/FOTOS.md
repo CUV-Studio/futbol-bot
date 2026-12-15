@@ -65,3 +65,6 @@ Con nombre de persona sin recorte ni foto, el bot además pregunta «¿Tenés fo
 - Después, «crea el contenido» o «prepará el carrusel del fixture de Cerro Porteño» arma un pedido con esas fotos (lote de
   las últimas 24 h): Gemini visión lee cada imagen, recorta la foto sin la pantalla del celular y saca los datos; si no hay
   cupo, el dato sale de lo que dijiste (tema y fuente). Te llega para ✅/❌ como todo.
+- Si escribís «crea el contenido» (o «crea contenido, carrusel») **antes** de contestar de qué son las fotos, el bot lo anota
+  y arma el pedido apenas las guarda (hasta 24 h), sin que repitas la orden.
+- La respuesta también puede ir con barras: `Cerro porteño | fixture 2027 | Fuente: cuenta oficial del club` (equipo | tema | fuente).

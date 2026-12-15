@@ -173,6 +173,7 @@ class State(_M):
     pedidos_investigar: dict[str, dict[str, Any]] = Field(default_factory=dict)  # lista sin datos -> ¿investigar?
     fotos_pendientes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # foto sin pie -> esperando carpeta
     fotos_pedidas: dict[str, dict[str, Any]] = Field(default_factory=dict)   # msg de «¿tenés foto de X?» -> pieza
+    fotos_orden: dict[str, Any] = Field(default_factory=dict)  # «crea el contenido» que llegó antes de guardar las fotos
     fotos_lote: dict[str, Any] = Field(default_factory=dict)   # último lote de fotos guardado (para «crea el contenido»)
     fotos_faltantes: dict[str, dict[str, Any]] = Field(default_factory=dict)  # slug -> {name, count, last}
     tg_update_offset: int = 0               # último update de Telegram leído (botones de aprobación)

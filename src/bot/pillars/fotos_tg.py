@@ -198,9 +198,20 @@ def parse_reply(ctx: Context, text: str) -> dict[str, str]:
     """Respuesta a «¿de qué equipo o tema?». Formato corto («foto: olimpia | crédito: X») o lenguaje libre
     («Cerro porteño, fixture apertura 2027. Fuente: el club mismo lo publicó…») → {folder, credit, equipo, tema}."""
     text = (text or "").strip()
-    if re.match(r"\s*(fotos?|equipo|carpeta)\s*[:=]", text, re.I) or "|" in text:
-        folder, credit = parse_caption(text)
+    parts = [p.strip() for p in re.split(r"[\n|]", text) if p.strip()]
+    keyed = [KEY_RE.match(p) for p in parts]
+    explicit = any(k and k.group(1).lower().startswith(("foto", "equipo", "carpeta")) for k in keyed)
+    loose = [p for p, k in zip(parts, keyed, strict=True) if not k]
+    has_credit_key = any(k and not k.group(1).lower().startswith(("foto", "equipo", "carpeta")) for k in keyed)
+    if explicit or (len(parts) > 1 and not (has_credit_key or len(loose) >= 3)):
+        folder, credit = parse_caption(text)   # «foto: olimpia | crédito: X» y «olimpia | ABC Color»
         return {"folder": folder, "credit": credit, "equipo": "", "tema": ""}
+    if len(parts) > 1:   # «Cerro porteño | fixture 2027 | Fuente: cuenta oficial del club»: equipo | tema | fuente
+        credit_raw = next((k.group(2) for k in keyed if k and not k.group(1).lower().startswith(("foto", "equipo", "carpeta"))),
+                          loose[2] if len(loose) >= 3 else "")
+        equipo, tema = loose[0].title(), " ".join(loose[1:2])
+        credit = f"{equipo} (cuenta oficial)" if credit_raw and OFFICIAL_RE.search(credit_raw) else credit_raw[:60]
+        return {"folder": pedido.slug(f"{equipo} {tema}".strip(), 60), "credit": credit, "equipo": equipo, "tema": tema[:80]}
     src = SOURCE_RE.search(text)
     head = (text[: src.start()] if src else text).strip(" .,;:-–\n")
     raw_credit = (src.group(1) if src else "").strip(" .\n")
@@ -222,10 +233,12 @@ def parse_reply(ctx: Context, text: str) -> dict[str, str]:
     return {"folder": folder, "credit": credit, "equipo": equipo, "tema": tema[:80]}
 
 
+MAKE_VERB = r"(?:crea|cre[aá]|cre[aá]me|prepar[aá]|prepara|prepar[aá]me|arm[aá]|arma|arm[aá]me|hac[eé]|hace|haceme|gener[aá]|genera)"
+MAKE_NOUN = r"(?:contenido|carrusel|pieza|post|publicaci[oó]n)"
 MAKE_RE = re.compile(
-    r"^\s*(?:por favor\s*,?\s*|porfa\s*,?\s*)?(?:crea|cre[aá]|cre[aá]me|prepar[aá]|prepara|prepar[aá]me|arm[aá]|arma|arm[aá]me|"
-    r"hac[eé]|hace|haceme|gener[aá]|genera)\s+(?:el|la|un|una|los|las)?\s*"
-    r"(contenido|carrusel|pieza|post|publicaci[oó]n)\b\s*(?:(?:de la|de los|de las|del|de|sobre|con)\s+(.+?))?\s*[.!]?\s*$",
+    rf"^\s*(?:(?:por favor|porfa)\s*[,.]?\s*)?{MAKE_VERB}\s+(?:(?:el|la|un|una|los|las)\s+)?({MAKE_NOUN})\b"
+    r"(?:\s*[,;:.\-–]*\s*(?:(?:el|la|un|una)\s+)?(?:contenido|carrusel|pieza|post|publicaci[oó]n)\b)*"   # «crea contenido, carrusel»
+    r"\s*[,;:]?\s*(?:(?:de la|de los|de las|del|de|sobre|con)\s+(.+?))?\s*[.!]?\s*$",
     re.I)
 LOTE_TTL_HOURS = 24
 
@@ -272,6 +285,12 @@ def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
     m = MAKE_RE.match(text or "")
     noun = (m.group(1) if m else "").lower()
     tail = (m.group(2) if m else "") or ""
+    if (ctx.state.fotos_pendientes or {}) and not ctx.state.fotos_orden.get("running"):
+        # llegó la orden antes de guardar las fotos (hay un álbum esperando la respuesta): se recuerda y se ejecuta
+        # apenas el editor diga de qué son (handle_reply)
+        ctx.state.fotos_orden = {"text": text, "at": iso(ctx.now)}
+        return None, ("📝 Anotado. Apenas me digas de qué son las fotos (respondé sobre el álbum), armo el carrusel "
+                      "sin que lo repitas.")
     lote = dict(ctx.state.fotos_lote or {})
     at = parse_iso(lote.get("at"))
     if lote and (at is None or ctx.now - at > timedelta(hours=LOTE_TTL_HOURS)):
@@ -326,7 +345,13 @@ def handle_reply(ctx: Context, reply_to: Any, text: str) -> bool:
         return True
     ctx.state.fotos_lote = {"folder": folder, "credit": credit, "equipo": info["equipo"], "tema": info["tema"],
                             "n": saved, "at": iso(ctx.now)}
-    tail = (" Decime «crea el contenido» y armo la pieza con ellas." if info["tema"] else "")
+    orden = dict(ctx.state.fotos_orden or {})
+    oat = parse_iso(orden.get("at"))
+    queued = bool(orden.get("text")) and oat is not None and ctx.now - oat <= timedelta(hours=LOTE_TTL_HOURS)
+    ctx.state.fotos_orden = {}
+    if queued:   # la orden «crea el contenido» ya estaba dada: se ejecuta ahora que las fotos están guardadas
+        ctx.stats.setdefault("crear_tg", []).append(str(orden["text"]))
+    tail = ("" if queued else " Decime «crea el contenido» y armo la pieza con ellas." if info["tema"] else "")
     msg = _saved_msg(folder, credit) if saved == 1 else (
         f"📷 Guardé las {saved} fotos en {folder}. " + (f"Crédito: {credit}." if credit else
                                                       f"Sin crédito: van como «{own_photos.NO_CREDIT}».")
@@ -341,6 +366,9 @@ def is_pending_reply(ctx: Context, m: dict[str, Any]) -> bool:
 
 
 def expire(ctx: Context) -> None:
+    oat = parse_iso((ctx.state.fotos_orden or {}).get("at"))
+    if ctx.state.fotos_orden and (oat is None or ctx.now - oat > timedelta(hours=LOTE_TTL_HOURS)):
+        ctx.state.fotos_orden = {}
     for k, p in list((ctx.state.fotos_pendientes or {}).items()):
         at = parse_iso(p.get("at"))
         if at is None or ctx.now - at > timedelta(hours=PENDING_TTL_HOURS):
