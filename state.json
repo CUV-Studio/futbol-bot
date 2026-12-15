@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T12:30:54Z",
+ "updated_at": "2026-12-15T12:40:30Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.053633,
+  "ia_costo_lista_usd": 0.054403,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -40,6 +40,10 @@
    },
    {
     "key": "NEWS:860e8cef95b00d79ffcb14cd704b8e52c1051d43",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:19dda0532afd0a2b0ea531b8e0370ff06ddd9e4f",
     "reason": "caducado en cola"
    }
   ],
@@ -1149,7 +1153,7 @@
    "league_name": "Campionato Primavera - 1",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-15T12:40:24Z",
    "kickoff_utc": "2026-12-15T11:00:00Z",
    "status": "NS",
    "home": "Genoa U20",
@@ -1248,336 +1252,6 @@
   }
  },
  "jobs": {
-  "HIST:olimpia-libertadores-1979:2026-12-13": {
-   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-13",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-13T11:10:25Z",
-   "updated_at": "2026-12-13T12:30:39Z",
-   "title": "Olimpia, primer campeón paraguayo de América",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-13T12:39:00Z",
-   "topic_key": "olimpia-libertadores-1979",
-   "entity": "club-olimpia",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Gloria continental en 1979",
-      "cuerpo": "Olimpia ganó la Copa Libertadores de 1979 y alcanzó la cima del continente.",
-      "dato_destacado": "1979"
-     },
-     {
-      "titulo": "El primer club paraguayo",
-      "cuerpo": "Con esta consagración, fue el primer club paraguayo en ganar la Copa Libertadores.",
-      "dato_destacado": "Primer club paraguayo"
-     },
-     {
-      "titulo": "La final ante Boca Juniors",
-      "cuerpo": "En la serie decisiva, el equipo sacó ventaja con un 2-0 en Asunción.",
-      "dato_destacado": "2-0 en Asunción"
-     },
-     {
-      "titulo": "Consagración en Buenos Aires",
-      "cuerpo": "Con un empate 0-0 en Buenos Aires, Olimpia aseguró el título continental.",
-      "dato_destacado": "0-0 en Buenos Aires"
-     },
-     {
-      "titulo": "La Copa Intercontinental",
-      "cuerpo": "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia.",
-      "dato_destacado": "Copa Intercontinental"
-     }
-    ],
-    "caption": "Olimpia y una hazaña inolvidable para el fútbol continental. 🏆 En 1979 superó a Boca Juniors para convertirse en el primer club paraguayo en levantar la Copa Libertadores. En ese mismo ciclo, también ganó la Copa Intercontinental ante el Malmö de Suecia. ⭐ ¿Qué momento de esta gran campaña recordás más? Contanos en los comentarios. 🇵🇾",
-    "hashtags": [
-     "Olimpia",
-     "ClubOlimpia",
-     "CopaLibertadores",
-     "FutbolParaguayo",
-     "BocaJuniors",
-     "Malmo",
-     "CopaIntercontinental"
-    ],
-    "datos_usados": [
-     "Olimpia ganó la Copa Libertadores de 1979",
-     "Primer club paraguayo en ganar la Copa Libertadores",
-     "Venció a Boca Juniors en la final: 2-0 en Asunción y 0-0 en Buenos Aires",
-     "Ganó la Copa Intercontinental ante el Malmö de Suecia en ese mismo ciclo"
-    ]
-   },
-   "data": {
-    "tema": "Olimpia, primer campeón paraguayo de América",
-    "facts": [
-     "Olimpia ganó la Copa Libertadores de 1979.",
-     "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
-     "Fue el primer club paraguayo en ganar la Copa Libertadores.",
-     "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
-    ],
-    "fuente": "CONMEBOL - historial de la Copa Libertadores",
-    "foto": null,
-    "equipo": "Olimpia"
-   },
-   "caption_ig": "Olimpia y una hazaña inolvidable para el fútbol continental. 🏆 En 1979 superó a Boca Juniors para convertirse en el primer club paraguayo en levantar la Copa Libertadores. En ese mismo ciclo, también ganó la Copa Intercontinental ante el Malmö de Suecia. ⭐ ¿Qué momento de esta gran campaña recordás más? Contanos en los comentarios. 🇵🇾\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Olimpia #ClubOlimpia #CopaLibertadores #FutbolParaguayo #BocaJuniors #Malmo #CopaIntercontinental · ref C077",
-   "caption_fb": "Olimpia y una hazaña inolvidable para el fútbol continental. 🏆 En 1979 superó a Boca Juniors para convertirse en el primer club paraguayo en levantar la Copa Libertadores. En ese mismo ciclo, también ganó la Copa Intercontinental ante el Malmö de Suecia. ⭐ ¿Qué momento de esta gran campaña recordás más? Contanos en los comentarios. 🇵🇾\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Olimpia #ClubOlimpia #CopaLibertadores",
-   "ref": "C077",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-13/slide_5.jpg"
-   ],
-   "media_urls": [],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "c0771f710567",
-   "approval_msg_id": 324,
-   "approval_sent_at": "2026-12-13T11:10:30Z",
-   "approval_decided_at": "2026-12-13T12:30:37Z",
-   "visual_source": "",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "HIST:paraguay-sudamericano-1953:2026-12-13": {
-   "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-13",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-13T11:55:03Z",
-   "updated_at": "2026-12-13T12:30:41Z",
-   "title": "Paraguay campeón en Lima 1953",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-13T13:24:00Z",
-   "topic_key": "paraguay-sudamericano-1953",
-   "entity": "seleccion-paraguay",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "La gloria en Lima 1953",
-      "cuerpo": "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
-      "dato_destacado": "1953"
-     },
-     {
-      "titulo": "El duelo decisivo",
-      "cuerpo": "La definición del torneo requirió de un partido final de desempate.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Victoria ante Brasil",
-      "cuerpo": "En ese partido final de desempate, Paraguay le ganó 3-2 a Brasil.",
-      "dato_destacado": "3-2"
-     },
-     {
-      "titulo": "Primer título continental",
-      "cuerpo": "Fue el primer título continental conseguido por la selección paraguaya.",
-      "dato_destacado": "Primer título"
-     }
-    ],
-    "caption": "Un momento histórico para el fútbol paraguayo. 🏆\n\nEn 1953, en Lima, Paraguay ganó el Campeonato Sudamericano tras superar 3-2 a Brasil en un partido final de desempate, alcanzando su primer título continental. 🇵🇾\n\n¿Conocías este histórico logro de la selección?",
-    "hashtags": [
-     "SeleccionParaguaya",
-     "FutbolParaguayo",
-     "CampeonatoSudamericano",
-     "CopaAmerica",
-     "Paraguay",
-     "Lima1953"
-    ],
-    "datos_usados": [
-     "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima",
-     "En el partido final de desempate le ganó 3-2 a Brasil",
-     "Fue el primer título continental de la selección paraguaya"
-    ]
-   },
-   "data": {
-    "tema": "Paraguay campeón en Lima 1953",
-    "facts": [
-     "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
-     "En el partido final de desempate le ganó 3-2 a Brasil.",
-     "Fue el primer título continental de la selección paraguaya."
-    ],
-    "fuente": "CONMEBOL - historial de la Copa América",
-    "foto": null,
-    "equipo": null,
-    "entity": "seleccion-paraguay"
-   },
-   "caption_ig": "Un momento histórico para el fútbol paraguayo. 🏆\n\nEn 1953, en Lima, Paraguay ganó el Campeonato Sudamericano tras superar 3-2 a Brasil en un partido final de desempate, alcanzando su primer título continental. 🇵🇾\n\n¿Conocías este histórico logro de la selección?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#SeleccionParaguaya #FutbolParaguayo #CampeonatoSudamericano #CopaAmerica #Paraguay #Lima1953 · ref EABF",
-   "caption_fb": "Un momento histórico para el fútbol paraguayo. 🏆\n\nEn 1953, en Lima, Paraguay ganó el Campeonato Sudamericano tras superar 3-2 a Brasil en un partido final de desempate, alcanzando su primer título continental. 🇵🇾\n\n¿Conocías este histórico logro de la selección?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#SeleccionParaguaya #FutbolParaguayo #CampeonatoSudamericano",
-   "ref": "EABF",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-13/slide_4.jpg"
-   ],
-   "media_urls": [],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "eabf886b7325",
-   "approval_msg_id": 329,
-   "approval_sent_at": "2026-12-13T11:55:10Z",
-   "approval_decided_at": "2026-12-13T12:30:38Z",
-   "visual_source": "",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "HIST:olimpia-tres-libertadores:2026-12-13": {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-13",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-13T12:27:14Z",
-   "updated_at": "2026-12-13T12:37:44Z",
-   "title": "Olimpia y sus tres Libertadores",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-13T13:56:00Z",
-   "topic_key": "olimpia-tres-libertadores",
-   "entity": "club-olimpia",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "¿Conocés la historia de Olimpia en América?",
-      "cuerpo": "Un repaso por las conquistas de Olimpia en la Copa Libertadores.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Tres títulos continentales",
-      "cuerpo": "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "dato_destacado": "1979, 1990 y 2002"
-     },
-     {
-      "titulo": "La consagración de 2002",
-      "cuerpo": "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "dato_destacado": "Por penales"
-     },
-     {
-      "titulo": "Orgullo paraguayo",
-      "cuerpo": "Es el club paraguayo con más Copas Libertadores.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Olimpia y su historia grande en la Copa Libertadores 🏆\n\nEl club ganó el certamen en 1979, 1990 y 2002, año en que venció por penales a São Caetano de Brasil. Con estos logros, se posiciona como el club paraguayo con más Copas Libertadores.\n\n¿Cuál de estas tres consagraciones recordás más?",
-    "hashtags": [
-     "Olimpia",
-     "ClubOlimpia",
-     "CopaLibertadores",
-     "Libertadores",
-     "FutbolParaguayo",
-     "Paraguay"
-    ],
-    "datos_usados": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002",
-     "En 2002 se consagró por penales ante São Caetano de Brasil",
-     "Es el club paraguayo con más Copas Libertadores"
-    ]
-   },
-   "data": {
-    "tema": "Olimpia y sus tres Libertadores",
-    "facts": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-     "En 2002 se consagró por penales ante São Caetano de Brasil.",
-     "Es el club paraguayo con más Copas Libertadores."
-    ],
-    "fuente": "CONMEBOL - historial de la Copa Libertadores",
-    "foto": null,
-    "equipo": "Olimpia",
-    "entity": "club-olimpia",
-    "formato": "dato"
-   },
-   "caption_ig": "Olimpia y su historia grande en la Copa Libertadores 🏆\n\nEl club ganó el certamen en 1979, 1990 y 2002, año en que venció por penales a São Caetano de Brasil. Con estos logros, se posiciona como el club paraguayo con más Copas Libertadores.\n\n¿Cuál de estas tres consagraciones recordás más?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Olimpia #ClubOlimpia #CopaLibertadores #Libertadores #FutbolParaguayo #Paraguay · ref 78AA",
-   "caption_fb": "Olimpia y su historia grande en la Copa Libertadores 🏆\n\nEl club ganó el certamen en 1979, 1990 y 2002, año en que venció por penales a São Caetano de Brasil. Con estos logros, se posiciona como el club paraguayo con más Copas Libertadores.\n\n¿Cuál de estas tres consagraciones recordás más?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Olimpia #ClubOlimpia #CopaLibertadores",
-   "ref": "78AA",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-13/slide_4.jpg"
-   ],
-   "media_urls": [],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "78aac275df16",
-   "approval_msg_id": 335,
-   "approval_sent_at": "2026-12-13T12:27:19Z",
-   "approval_decided_at": "2026-12-13T12:37:43Z",
-   "visual_source": "",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:paraguay-mundial-2010:2026-12-13": {
    "dedupe_key": "HIST:paraguay-mundial-2010:2026-12-13",
    "pillar": "HISTORIA_DATO",
@@ -5279,47 +4953,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:19dda0532afd0a2b0ea531b8e0370ff06ddd9e4f",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T12:38:41Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:19dda0532afd0a2b0ea531b8e0370ff06ddd9e4f",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T12:38:41Z",
-    "title": "‘Sufrió’ a Mourinho durante dos años y medio: madridistas, atentos a esto que apunta Herrera",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "‘Sufrió’ a Mourinho durante dos años y medio: madridistas, atentos a esto que apunta Herrera",
-     "summary": "El futbolista del Real Zaragoza se pasó por El Larguero para charlar con Manu Carreño en la previa de la eliminatoria de Copa del Rey en la que reciben en el Ibercaja al FC Barcelona.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-15T09:38:41Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/videos/sufrio-a-mourinho-durante-dos-anos-y-medio-madridistas-atentos-a-esto-que-apunta-herrera-f202612-v/"
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/videos/sufrio-a-mourinho-durante-dos-anos-y-medio-madridistas-atentos-a-esto-que-apunta-herrera-f202612-v/"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5667,19 +5301,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4115a-CIn68IC5i/e3UZ7u1jWhYFCZx+o\"",
-   "modified": "Tue, 15 Dec 2026 12:30:25 GMT",
+   "etag": "W/\"4115a-rDmuBsZt8kNLMdBmnisZ5BbOSlA\"",
+   "modified": "Tue, 15 Dec 2026 12:36:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2338-6yx/c1vwlrbrMGoNPZxF8NPACso\"",
+   "etag": "W/\"232d-WrY3RChxK3BsqeJcJfie6/Ajgpo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "marca": {
@@ -5687,7 +5321,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "as": {
@@ -5695,7 +5329,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "espn": {
@@ -5711,7 +5345,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "as_int": {
@@ -5719,7 +5353,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5727,7 +5361,7 @@
    "modified": "Tue, 15 Dec 2026 12:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "bbc": {
@@ -5735,23 +5369,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19303-INGIh+sQqKlR2uNG8fcA+2/wvZ8\"",
-   "modified": "Tue, 15 Dec 2026 12:29:08 GMT",
+   "etag": "W/\"19303-ZHKDvtIBJqa4dDTY5RNWI+BrhPA\"",
+   "modified": "Tue, 15 Dec 2026 12:39:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e9c1-16l7mD/mm9PpIMQC/A0sS4cEqHM\"",
-   "modified": "Tue, 15 Dec 2026 12:25:16 GMT",
+   "etag": "W/\"7aa47-GJQVGPSI9I4Qpu4Qj/B66ZWNGco\"",
+   "modified": "Tue, 15 Dec 2026 12:38:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   },
   "apf_news": {
@@ -5759,7 +5393,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:30:36Z",
+   "last_try_at": "2026-12-15T12:40:24Z",
    "alerted": false
   }
  },
@@ -6096,7 +5730,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 20,
+    "clasificacion": 21,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -10656,6 +10290,16 @@
    "title": "Yeray dice adiós a lo que queda de 2026",
    "at": "2026-12-15T12:30:36Z",
    "status": "pendiente"
+  },
+  {
+   "title": "Cushing leading candidate to become Arsenal head coach",
+   "at": "2026-12-15T12:40:24Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El otro Ascacibar: la historia del hermano del Ruso que ascendió en Uruguay",
+   "at": "2026-12-15T12:40:24Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
