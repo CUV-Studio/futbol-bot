@@ -460,3 +460,54 @@ def test_orden_antes_de_guardar_las_fotos_se_recuerda_y_se_ejecuta(ctx: Context,
     q = pedido.queued(ctx)
     assert len(q) == 1 and q[0].candidate["data"]["fuente"] == "Cerro Porteño (cuenta oficial)"
     assert q[0].candidate["data"]["formato_pedido"] == "fixture"
+
+
+def _poll(ctx: Context, uid: int, msg: dict[str, Any]) -> None:
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [{"update_id": uid, "message": msg}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+
+
+@respx.mock
+def test_foto_suelta_con_credito_va_al_pedido_abierto(ctx: Context, tmp_path: Path) -> None:
+    _r, job = _opened(ctx, tmp_path)
+    _mock_file(_img())
+    _poll(ctx, 80, _photo_msg(62, "Crédito: BBC"))   # sin responder al mensaje del bot
+    saved = list((ctx.store.root / "fotos" / "edu-nascimento").glob("*.jpg"))
+    assert len(saved) == 1 and saved[0].with_suffix(".txt").read_text() == "BBC"
+    assert job.state == JobState.WRITTEN and not ctx.state.fotos_pedidas and not ctx.state.fotos_pendientes
+
+
+@respx.mock
+def test_foto_suelta_sin_credito_pregunta_y_el_credito_cierra_el_pedido(ctx: Context, tmp_path: Path) -> None:
+    r, job = _opened(ctx, tmp_path)
+    _mock_file(_img())
+    _poll(ctx, 81, _photo_msg(63, ""))
+    texts = [json.loads(c.request.content).get("text", "") for c in r["msg"].calls]
+    assert any("¿Es para la pieza #" in t and "Edu Nascimento" in t for t in texts)
+    assert not any("¿De qué equipo o tema" in t for t in texts)
+    assert ctx.state.fotos_pendientes and ctx.state.fotos_pedidas
+    # texto que nombra la pieza y trae el crédito, respondiendo a la foto
+    _poll(ctx, 82, {"message_id": 64, "chat": {"id": 4242}, "reply_to_message": {"message_id": 63},
+                    "text": "Me pediste la foto para el contenido de Edu Nascimento. Crédito: BBC"})
+    saved = list((ctx.store.root / "fotos" / "edu-nascimento").glob("*.jpg"))
+    assert len(saved) == 1 and saved[0].with_suffix(".txt").read_text() == "BBC"
+    assert job.state == JobState.WRITTEN and not ctx.state.fotos_pedidas and not ctx.state.fotos_pendientes
+
+
+@respx.mock
+def test_solo_credito_respondiendo_a_la_foto_toma_el_ultimo_pedido(ctx: Context, tmp_path: Path) -> None:
+    _r, job = _opened(ctx, tmp_path)
+    _mock_file(_img())
+    _poll(ctx, 83, _photo_msg(65, ""))
+    _poll(ctx, 84, {"message_id": 66, "chat": {"id": 4242}, "reply_to_message": {"message_id": 65}, "text": "Crédito: BBC"})
+    assert len(list((ctx.store.root / "fotos" / "edu-nascimento").glob("*.jpg"))) == 1
+    assert job.state == JobState.WRITTEN and not ctx.state.fotos_pedidas
+
+
+@respx.mock
+def test_foto_suelta_con_carpeta_explicita_no_se_asocia(ctx: Context, tmp_path: Path) -> None:
+    _opened(ctx, tmp_path)
+    _mock_file(_img())
+    _poll(ctx, 85, _photo_msg(67, "foto: olimpia | crédito: X"))
+    assert list((ctx.store.root / "fotos" / "olimpia").glob("*.jpg")) and ctx.state.fotos_pedidas
