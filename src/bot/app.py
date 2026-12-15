@@ -8,7 +8,7 @@ from datetime import timedelta
 from pathlib import Path
 from typing import Any
 
-from . import breakers
+from . import breakers, calendario
 from .ai.client import AIRefusal, ClaudeAI, TemplateWriter
 from .ai.validators import PiezaInvalida
 from .clock import Clock, iso, parse_iso
@@ -454,6 +454,8 @@ def take_pedidos(ctx: Context) -> int:
         ok, msg = pedido.add(ctx, pedido.parse_message(text), "telegram")
         reply(ok, msg)
         added += ok
+    if ctx.stats.pop("calendario_ahora", False):   # "calendario": el plan de contenido de los próximos 7 días
+        calendario.send(ctx)
     if ctx.stats.pop("monitor_ahora", False):   # "monitoreo": pasada a pedido, propone ya lo más caliente
         n = monitor.scan(ctx, force=True)
         msg = (f"🛰️ Monitoreo: encontré {n} tema(s) caliente(s) en medios paraguayos; te llegan para aprobar con ✅/❌."
@@ -613,6 +615,13 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
             except Exception:  # noqa: BLE001 - el reporte nunca debe frenar el run
                 log.exception("reporte semanal falló")
             mark_done(ctx.state, "weekly_report", ctx.today_py)
+        if "calendario_semanal" in due:
+            try:
+                calendario.refresh_partidos(ctx)
+                calendario.send(ctx)
+            except Exception:  # noqa: BLE001 - el calendario nunca debe frenar el run
+                log.exception("calendario semanal falló")
+            mark_done(ctx.state, "calendario_semanal", ctx.today_py)
         if "daily_summary" in due:
             ctx.notifier.send("INFO", build_summary(ctx))
             mark_done(ctx.state, "daily_summary", ctx.today_py)
