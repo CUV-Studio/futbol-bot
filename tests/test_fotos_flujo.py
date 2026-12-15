@@ -131,8 +131,14 @@ def test_comando_fotos_lista_cargadas_y_faltantes(ctx: Context, tmp_path: Path) 
 
 
 class _FakeVision:
-    def __init__(self, out: CapturaNoticia) -> None:
+    def __init__(self, out: CapturaNoticia, fixture: Any = None) -> None:
         self.out = out
+        self.fixture = fixture
+
+    def leer_fixture(self, image: bytes, mime: str) -> Any:
+        if self.fixture is None:
+            raise RuntimeError("sin cupo")
+        return self.fixture
 
     def leer_captura(self, image: bytes, mime: str) -> CapturaNoticia:
         return self.out
@@ -369,8 +375,17 @@ def test_frases_de_crear_contenido() -> None:
         assert not fotos_tg.is_make_command(t), t
 
 
+def _fixture_leido() -> Any:
+    from bot.ai.schemas import FixtureImagen, PartidoLeido
+    return FixtureImagen(legible=True, club="Cerro Porteño", torneo="Apertura 2027", partidos=[
+        PartidoLeido(fecha_n=1, izquierda="Cerro Porteño", derecha="Libertad", dia="dom 25/01", hora="16:00", seguro=True),
+        PartidoLeido(fecha_n=2, izquierda="Olimpia", derecha="Cerro Porteño", dia="", hora="", seguro=True),
+        PartidoLeido(fecha_n=3, izquierda="Cerro Porteño", derecha="", dia="", hora="", seguro=False)])
+
+
 @respx.mock
 def test_album_pregunta_una_vez_guarda_todas_y_crea_el_contenido(ctx: Context, tmp_path: Path) -> None:
+    ctx.writer = _FakeVision(_captura([]), _fixture_leido())   # type: ignore[assignment]
     r = _setup(ctx, tmp_path)
     ctx.visuals = _visuals(tmp_path, [ctx.store.root / "fotos"])
     _mock_file()
@@ -398,9 +413,11 @@ def test_album_pregunta_una_vez_guarda_todas_y_crea_el_contenido(ctx: Context, t
     q = pedido.queued(ctx)
     assert len(q) == 1
     d = q[0].candidate["data"]
-    assert d["carpeta_fotos"] == "cerro-porteno-fixture-apertura-2027" and d["equipo"] == "Cerro Porteño"
+    assert d["carpeta_fotos"] == "" and d["equipo"] == "Cerro Porteño"   # un fixture no lleva fotos de fondo
     assert d["tema"] == "Fixture de Cerro Porteño" and d["fuente"] == "Cerro Porteño (cuenta oficial)"
-    assert d["formato_pedido"] == "carrusel"
+    assert d["formato_pedido"] == "fixture" and len(d["fixtures"]) == 2
+    assert d["fixtures"][0]["home"]["name"] == "Cerro Porteño" and d["fixtures"][0]["hora_py"] == "16:00"
+    assert d["fixtures"][1]["hora_py"] == "VS"   # sin hora en la captura: no se inventa
 
 
 def test_crear_contenido_sin_fotos_recientes_explica_que_falta(ctx: Context) -> None:
@@ -420,6 +437,7 @@ def test_prepara_album_lee_datos_de_cada_imagen_y_los_junta(ctx: Context, tmp_pa
 
 @respx.mock
 def test_orden_antes_de_guardar_las_fotos_se_recuerda_y_se_ejecuta(ctx: Context, tmp_path: Path) -> None:
+    ctx.writer = _FakeVision(_captura([]), _fixture_leido())   # type: ignore[assignment]
     r = _setup(ctx, tmp_path)
     ctx.visuals = _visuals(tmp_path, [ctx.store.root / "fotos"])
     _mock_file()
@@ -441,4 +459,4 @@ def test_orden_antes_de_guardar_las_fotos_se_recuerda_y_se_ejecuta(ctx: Context,
     assert len(list(folder.glob("*.jpg"))) == 3 and not ctx.state.fotos_orden
     q = pedido.queued(ctx)
     assert len(q) == 1 and q[0].candidate["data"]["fuente"] == "Cerro Porteño (cuenta oficial)"
-    assert q[0].candidate["data"]["carpeta_fotos"] == "cerro-porteno-fixture-2027"
+    assert q[0].candidate["data"]["formato_pedido"] == "fixture"

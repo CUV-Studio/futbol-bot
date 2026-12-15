@@ -33,7 +33,7 @@ from .common import enqueue
 log = logging.getLogger(__name__)
 
 PREFIX = "PEDIDO:"
-FORMATOS = ("post", "carrusel", "dato", "alerta")
+FORMATOS = ("post", "carrusel", "dato", "alerta", "fixture")
 OPTION_RE = re.compile(r"^\s*(formato|fotos?|equipo|fuente|link|etiqueta|estado|cifra|jugador)\s*[:=]\s*(.+?)\s*$", re.I)
 URL_RE = re.compile(r"^https?://\S+$", re.I)
 CONFIRM_RE = re.compile(r"^\s*(✅|❌)\s*(pedido|investigar)\s*#([0-9a-f]{4})", re.I)
@@ -51,7 +51,7 @@ TRIGGER_RE = re.compile(r"^\s*/?(?:pedido|investig[aá])(?:@\w+)?\b\s*[:\-–]?\
 AYUDA = (
     "Para pedir una pieza escribime así (una sola línea o varias):\n\n"
     "pedido: Tema de la pieza | dato 1 | dato 2 | dato 3\n"
-    "formato: carrusel   (post, carrusel, dato o alerta)\n"
+    "formato: carrusel   (post, carrusel, dato, alerta o fixture)\n"
     "fotos: nombre-de-carpeta   (opcional, de assets/fotos/)\n"
     "equipo: Olimpia   (opcional, para el escudo)\n"
     "fuente: ABC Color   (opcional)\n"
@@ -234,6 +234,14 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         ctx.notifier.send("WARN", f"Pedido «{tema}»: no encontré la carpeta assets/fotos/{fotos}/. "
                           "Uso fondos libres (Wikimedia). Podés mandarme la foto por acá con el pie «foto: carpeta».")
         fotos = ""
+    fixture_rows: list[dict[str, Any]] = []
+    if formato == "fixture":   # carrusel con el diseño de la agenda: los partidos salen solo de lo que cargó el editor
+        from . import fixture as fixture_mod
+        fixture_rows = fixture_mod.parse_lines(facts)
+        if not fixture_rows:
+            raise PedidoInvalido("Para un fixture necesito los partidos, uno por dato, así: «Fecha 1: Cerro Porteño vs "
+                                 "Libertad (dom 25/01 16:00)». La fecha y la hora son opcionales; no los invento.")
+        fotos = ""   # un fixture no lleva fotos de fondo: ni capturas del celular ni fotos del club
     alerta: dict[str, Any] = {}
     if formato == "alerta":   # «ALERTA DE MERCADO»: una sola pieza con cifra enorme, protagonista y rótulo
         from . import alerta as alerta_mod
@@ -242,7 +250,7 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
             alerta = alerta_mod.build(req, tema, facts, name)
         except ValueError as exc:
             raise PedidoInvalido(str(exc)) from exc
-    if formato == "alerta":
+    if formato in ("alerta", "fixture"):
         n = 1
     elif captura:   # portada + un slide por dato (hasta 4) + cierre con pregunta
         facts, fact_titles, prots = facts[:4], fact_titles[:4], prots[:4]
@@ -263,6 +271,14 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         "etiqueta": (req.get("etiqueta") or "").strip()[:28] or ("Dato curioso" if formato == "dato" else "Especial"),
         "topic_key": f"pedido-{slug(tema)}",
     }
+    if fixture_rows:
+        from . import fixture as fixture_mod
+        torneo = fixture_mod.tournament(tema, *facts)
+        club = equipo or ""
+        data.update({"fixtures": fixture_mod.fixtures_data(fixture_rows, torneo), "fecha_py": torneo,
+                     "bajada": f"{len(fixture_rows)} partidos{' de ' + club if club else ''} · {torneo}",
+                     "chip": f"{len(fixture_rows)} {'fechas' if all(r['n'] for r in fixture_rows) else 'partidos'}",
+                     "etiqueta": "Fixture", "facts": [fixture_mod.line_of(r) for r in fixture_rows]})
     if alerta:
         data.update({"alerta": alerta, "rumor": alerta["estado"] == "rumor", "fuente": " y ".join(alerta["fuentes"]),
                      "etiqueta": "Alerta de mercado", "protagonistas": [alerta["protagonista"]]

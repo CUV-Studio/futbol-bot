@@ -68,3 +68,14 @@ Con nombre de persona sin recorte ni foto, el bot además pregunta «¿Tenés fo
 - Si escribís «crea el contenido» (o «crea contenido, carrusel») **antes** de contestar de qué son las fotos, el bot lo anota
   y arma el pedido apenas las guarda (hasta 24 h), sin que repitas la orden.
 - La respuesta también puede ir con barras: `Cerro porteño | fixture 2027 | Fuente: cuenta oficial del club` (equipo | tema | fuente).
+
+## Fixtures y calendarios (sin fotos de fondo)
+Las capturas se usan como **imagen** solo cuando el protagonista es una persona. Para un fixture, calendario o programación
+se usan únicamente para **leer los partidos** (Gemini visión) y la pieza sale con el diseño de la «Agenda de partidos»:
+portada con los escudos y el título, y filas «escudo · local · hora · visitante · escudo», 4 partidos por slide.
+- «Crea el contenido» / «prepará el carrusel del fixture de Cerro Porteño» lee las capturas del lote. Solo entran los
+  partidos que se leen con certeza (los dos clubes y su orden); los demás se avisan («No incluí 2 partidos…») y no se inventan.
+- Si no se puede leer ninguno (por ejemplo, si la captura solo muestra escudos) el bot pregunta y explica cómo pasarlos en texto:
+  `pedido: Fixture de Cerro Porteño | Fecha 1: Cerro Porteño vs Libertad (dom 25/01 16:00) | Fecha 2: Olimpia vs Cerro Porteño`
+  con `formato: fixture` y `equipo: Cerro Porteño`. La fecha y la hora son opcionales (sin hora la fila dice «VS»).
+- Los escudos salen de `assets/escudos/`, TheSportsDB y Wikimedia; un club sin escudo queda con el hueco, no con imagen rota.

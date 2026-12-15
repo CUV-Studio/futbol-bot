@@ -63,3 +63,20 @@ class CapturaNoticia(BaseModel):
     titulos: list[str]   # un título corto por dato (mismo orden que datos)
     protagonistas: list[str]   # persona principal de cada dato (mismo orden que datos), "" si no hay
     personas: list[PersonaCaja]   # personas que el pie de foto o el texto identifican con su posición en la foto
+
+
+class PartidoLeido(BaseModel):
+    fecha_n: int          # número de fecha/jornada si se ve (0 si no)
+    izquierda: str        # club de la izquierda, tal cual figura (texto o escudo reconocido con certeza); "" si no se sabe
+    derecha: str          # club de la derecha; "" si no se sabe
+    dia: str              # día y fecha como figuran (ej. "dom 25/01"), "" si no se ven
+    hora: str             # hora como figura (ej. "16:00"), "" si no se ve
+    seguro: bool          # True solo si ambos clubes y su orden se leen con certeza
+
+
+class FixtureImagen(BaseModel):
+    """Fixture leído de una imagen o captura (solo lo que se ve; nada inventado)."""
+    legible: bool
+    club: str             # club al que pertenece el fixture, si se ve
+    torneo: str           # ej. "Apertura 2027", si se ve
+    partidos: list[PartidoLeido]

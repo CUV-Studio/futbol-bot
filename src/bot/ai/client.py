@@ -437,6 +437,12 @@ class TemplateWriter:
                 _table_line(d.get("standings") or [], (home, away))
         elif p == "HISTORIA_DATO" and d.get("formato") == "relato":
             slides, caption, tags = relato_template(candidate)
+        elif p == "HISTORIA_DATO" and d.get("fixtures"):
+            slides = [Slide(titulo=title, cuerpo=str(d.get("bajada") or ""))]
+            caption = f"📅 {title}\n\n" + "\n".join(f"• {f}" for f in d.get("facts", [])[:12]) + \
+                ("\n…y el resto en las fotos." if len(d.get("facts", [])) > 12 else "") + "\n\n¿Cuál no te perdés? 👇"
+            if d.get("equipo"):
+                tags = [_tag(str(d["equipo"])), *tags]
         elif p == "HISTORIA_DATO" and (d.get("alerta") or {}):
             slides, caption = alerta_template(candidate, title)
             if d.get("equipo"):

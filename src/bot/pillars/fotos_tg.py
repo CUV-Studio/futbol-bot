@@ -279,6 +279,39 @@ def prepare_album(ctx: Context, folder: str) -> list[str]:
     return list(dict.fromkeys(facts))[:5]
 
 
+def read_fixture(ctx: Context, folder: str) -> tuple[list[dict[str, Any]], list[str]]:
+    """Lee con Gemini visión los partidos de las capturas del lote. Solo entran los que se leen con certeza (los dos
+    clubes y su orden); los demás se cuentan aparte para preguntarle al editor. ([partidos], [fechas dudosas])."""
+    from . import fixture
+    ai = pedido._transcriber(ctx)
+    if ai is None or not hasattr(ai, "leer_fixture"):
+        return [], []
+    rows: dict[tuple[int, str, str], dict[str, Any]] = {}
+    dudas: list[str] = []
+    for photo in own_photos.photos_in([root(ctx)], folder)[:4]:
+        data = photo.path.read_bytes()
+        try:
+            out = ai.leer_fixture(data, "image/png" if data[:4] == b"\x89PNG" else "image/jpeg")
+        except Exception as exc:  # noqa: BLE001 - sin cupo o salida inválida: se pregunta en vez de inventar
+            log.warning("fixture: no se pudo leer %s (%s)", photo.path.name, str(exc)[:100])
+            continue
+        for p in out.partidos if out.legible else []:
+            home, away = p.izquierda.strip(), p.derecha.strip()
+            if not (p.seguro and home and away):
+                dudas.append(f"fecha {p.fecha_n}" if p.fecha_n else "un partido")
+                continue
+            fecha, hora = fixture._when(f"{p.dia} {p.hora}")
+            rows.setdefault((p.fecha_n, home, away), {"n": p.fecha_n, "home": home, "away": away, "fecha": fecha,
+                                                      "hora": hora})
+    return sorted(rows.values(), key=lambda r: (r["n"] or 999)), list(dict.fromkeys(dudas))
+
+
+FIXTURE_ASK = ("📅 No pude leer con certeza los partidos de las capturas (por ejemplo, si solo se ven escudos). No los "
+               "invento: pasámelos en texto, uno por dato, así:\n\npedido: {tema} | Fecha 1: Cerro Porteño vs Libertad "
+               "(dom 25/01 16:00) | Fecha 2: Olimpia vs Cerro Porteño\nformato: fixture\nequipo: {club}\n\n"
+               "La fecha y la hora son opcionales; el local va primero.")
+
+
 def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
     """(pedido, aviso). Usa el último lote de fotos (24 h) como material; el tema sale de la frase o de la respuesta
     que dio el editor al guardarlas, y la fuente es la que indicó. Sin material ni datos no arma nada."""
@@ -311,13 +344,25 @@ def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
     if not tema:
         return None, "¿De qué es el contenido? Decime el tema, por ejemplo: «prepará el carrusel del fixture de Cerro»."
     folder = str(lote["folder"])
+    from . import alerta as alerta_mod
+    from . import fixture
+    if fixture.is_fixture_topic(tema):   # fixtures y calendarios: diseño de la agenda; las capturas no van de fondo
+        rows, dudas = read_fixture(ctx, folder)
+        if not rows:
+            return None, FIXTURE_ASK.format(tema=tema, club=equipo or "Cerro Porteño")
+        aviso = (f" No incluí {len(dudas)} partido(s) que no pude leer con certeza ({', '.join(dudas[:5])}): pasámelos "
+                 "en texto y los sumo.") if dudas else ""
+        req = {"tema": tema[:90], "texto": " | ".join(fixture.line_of(r) for r in rows), "formato": "fixture",
+               "equipo": equipo, "fuente": str(lote.get("credit") or "")}
+        return req, f"🛠️ Armo «{tema}» con {len(rows)} partido(s) leídos de tus capturas.{aviso}"
     facts = prepare_album(ctx, folder)
     credit = str(lote.get("credit") or "")
     if not facts:   # solo lo que dijo el editor: el tema y quién lo publicó
         facts = [f"{tema}: publicado por {credit or 'la fuente indicada'}."]
     req = {"tema": tema[:90], "texto": " | ".join(facts), "formato": "post" if noun == "post" else "carrusel",
-           "equipo": equipo, "fotos": folder, "fuente": credit}
-    return req, f"🛠️ Armo «{tema}» con las {lote.get('n', 1)} foto(s) que cargaste (fuente: {credit or 'sin indicar'})."
+           "equipo": equipo, "fotos": folder if alerta_mod.find_person(tema) else "", "fuente": credit}
+    usa = "con las fotos que cargaste" if req["fotos"] else "usando tus capturas solo para leer los datos"
+    return req, f"🛠️ Armo «{tema}» {usa} (fuente: {credit or 'sin indicar'})."
 
 
 def handle_reply(ctx: Context, reply_to: Any, text: str) -> bool:
