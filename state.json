@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T22:50:40Z",
+ "updated_at": "2026-12-15T23:00:45Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -180,6 +180,11 @@
    "last_attempt_at": null
   },
   "monitor_19": {
+   "last_done_date_py": "2026-12-15",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "relato_1_20": {
    "last_done_date_py": "2026-12-15",
    "attempts": 0,
    "last_attempt_at": null
@@ -3825,10 +3830,74 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 10
+   "errors": 11
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "RELATO:man-united-crisis-2026:2026-12-15",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 45,
+   "expires_at": "2026-12-16T02:00:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "RELATO:man-united-crisis-2026:2026-12-15",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 45,
+    "expires_at": "2026-12-16T02:00:00Z",
+    "title": "Manchester United, en zona de descenso",
+    "high": false,
+    "topic_key": "man-united-crisis-2026",
+    "entity": "club-manchester-united",
+    "template": "historia",
+    "data": {
+     "formato": "relato",
+     "serie": "crisis",
+     "serie_label": "Crisis",
+     "tema": "Manchester United, en zona de descenso",
+     "gancho": "De volver a la Champions a pelear abajo",
+     "pregunta": "¿Pochettino lo salva o el United desciende?",
+     "facts": [
+      "En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.",
+      "Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.",
+      "Con Carrick terminó tercero, con 71 puntos, y volvió a la Champions League.",
+      "En 2026-27 ganó 1 de sus primeros 10 partidos de liga y Carrick fue despedido en noviembre.",
+      "Mauricio Pochettino asumió el 18 de noviembre y perdió sus 3 primeros partidos de liga, algo que no pasaba desde 1921.",
+      "Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos."
+     ],
+     "titulos": [
+      "Un año para olvidar",
+      "El cambio de enero",
+      "La resurrección",
+      "El derrumbe",
+      "Un récord de 1921",
+      "Hoy, penúltimo"
+     ],
+     "fuente": "Wikipedia, Goal, Daily Jagran, ESPN",
+     "urls": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
+      "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-manager-usmnt-liverpool/bltce123719a1128621",
+      "https://www.thedailyjagran.com/sports/news/manchester-united-crisis-relegation-deepens-after-newcastle-loss-mauricio-pochettino-makes-unwanted-history-after-consecutive-defeats-10338681",
+      "https://www.espn.com/soccer/report/_/gameId/401879207"
+     ],
+     "fecha_datos": "13/12/2026",
+     "foto": null,
+     "equipo": "Manchester United",
+     "entity": "club-manchester-united",
+     "fondos": [
+      "Old Trafford",
+      "Old Trafford stadium interior",
+      "Manchester United supporters"
+     ],
+     "topic_key": "man-united-crisis-2026"
+    },
+    "n_slides": 8,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4218,19 +4287,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"45197-7VQ/0ICDmhmExe4mjW1Alb1+tXQ\"",
-   "modified": "Tue, 15 Dec 2026 22:47:12 GMT",
+   "etag": "W/\"45197-6z2sTNB0easjbgPLqM0MSEFzL4s\"",
+   "modified": "Tue, 15 Dec 2026 22:59:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"217e-I1U7+fDNtKMNjn+IqBqJFEffukY\"",
+   "etag": "W/\"2169-WOjmKaZpQZ9NMjCb3VwsRfmL2os\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -4238,15 +4307,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b976-G1jRgpDIZoFdujP6+twdPA1Mzaw\"",
+   "etag": "W/\"b9c4-07+UNXaMx/61xnJPx9YB2RXieyY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -4262,7 +4331,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "as_int": {
@@ -4270,15 +4339,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"402b5a8a58270d5c5997e49758dc7323\"",
-   "modified": "Tue, 15 Dec 2026 22:30:11 GMT",
+   "etag": "W/\"f078f496383a59d7168435139bdaf071\"",
+   "modified": "Tue, 15 Dec 2026 23:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4286,23 +4355,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ef0a-4ch0wbvYX9GblM3BH8s1FGP8UkY\"",
-   "modified": "Tue, 15 Dec 2026 22:47:29 GMT",
+   "etag": "W/\"1ef0a-RkT7MOoXuGGDi1MZ3joViN4toUA\"",
+   "modified": "Tue, 15 Dec 2026 22:57:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85911-eL0mwUFYyeIvYBBB9G43AXrdFx0\"",
-   "modified": "Tue, 15 Dec 2026 22:46:30 GMT",
+   "etag": "W/\"84cb4-TL5+dyNT78KsaQGhZWwu8ZTRJ6c\"",
+   "modified": "Tue, 15 Dec 2026 22:59:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4310,7 +4379,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:50:38Z",
+   "last_try_at": "2026-12-15T23:00:42Z",
    "alerted": false
   }
  },
@@ -9158,6 +9227,16 @@
   {
    "title": "Por qué todavía no hay acuerdo por la renovación de Kudelka en Newell's",
    "at": "2026-12-15T22:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La lista de referís internacionales argentinos para 2027",
+   "at": "2026-12-15T23:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un partido especial para Bernal: \"A mis yayos les hubiera encantado verme\"",
+   "at": "2026-12-15T23:00:45Z",
    "status": "descartada"
   }
  ],
