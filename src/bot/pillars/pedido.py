@@ -201,7 +201,7 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
     titles = [t.strip() for t in re.split(r"[\n|]", req.get("titulos", "") or "") if t.strip()]
     titles = titles if len(titles) == len(raw_facts) else []   # solo si hay uno por dato
     # una captura trae un dato por protagonista: aunque nombren al mismo club que el título, cada uno vale su slide
-    keep = [i for i, f in enumerate(raw_facts) if captura or not restates(f, tema)]
+    keep = [i for i, f in enumerate(raw_facts) if captura or origen == "album" or not restates(f, tema)]
     facts = [raw_facts[i] for i in keep]
     prot_all = _json_list(req.get("protagonistas"))
     prots = [prot_all[i] for i in keep] if len(prot_all) == len(raw_facts) else []

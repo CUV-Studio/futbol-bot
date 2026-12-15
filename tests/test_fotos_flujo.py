@@ -142,11 +142,12 @@ class _FakeVision:
 
 
 def _captura(foto: list[int], medio: str = "ABC Color", **extra: Any) -> CapturaNoticia:
-    fields: dict[str, Any] = {"protagonistas": [], "personas": []}
+    fields: dict[str, Any] = {"protagonistas": [], "personas": [], "datos": ["Cerro Porteño cerró a un delantero",
+                                                                          "Firmó por dos temporadas"]}
     fields.update(extra)
     return CapturaNoticia(legible=True, medio=medio, fecha="14/12/2026", titular="Cerro refuerza su ataque",
-                          datos=["Cerro Porteño cerró a un delantero", "Firmó por dos temporadas"], equipo="Cerro Porteño",
-                          foto=foto, logo=[], titulos=["Delantero: acuerdo", "Contrato por dos años"], **fields)
+                          equipo="Cerro Porteño", foto=foto, logo=[],
+                          titulos=["Delantero: acuerdo", "Contrato por dos años"], **fields)
 
 
 @respx.mock
@@ -343,3 +344,74 @@ def test_captura_carga_recortes_y_pregunta_solo_por_quien_no_tiene_foto(tmp_path
     assert got["captura"]["general"]["uri"] and set(got["captura"]["personas"]) == {"angel-romero"}
     assert got["captura"]["personas"]["angel-romero"]["credit"] == "Foto: ABC Color"
     assert got["sin_foto"] == ["Alan Benítez"]   # Ángel ya tiene su recorte; de Alan se le pide foto al editor
+
+
+# ---- álbum = una sola unidad, respuesta en lenguaje libre y «crea el contenido» -----------------------------
+
+def test_respuesta_libre_separa_equipo_tema_y_fuente(ctx: Context, tmp_path: Path) -> None:
+    ctx.visuals = _visuals(tmp_path, [ctx.store.root / "fotos"])
+    got = fotos_tg.parse_reply(ctx, "Cerro porteño, fixture apertura 2027. Fuente: el club mismo lo publicó en la cuenta oficial")
+    assert got == {"folder": "cerro-porteno-fixture-apertura-2027", "credit": "Cerro Porteño (cuenta oficial)",
+                   "equipo": "Cerro Porteño", "tema": "fixture apertura 2027"}
+    # el formato corto de siempre sigue andando
+    assert fotos_tg.parse_reply(ctx, "foto: olimpia | crédito: ABC Color")["folder"] == "olimpia"
+    # sin club conocido: el primer tramo es el tema/equipo
+    libre = fotos_tg.parse_reply(ctx, "Final en Asunción, goles del partido. Crédito: Tigo Sports")
+    assert libre["folder"] == "final-en-asuncion-goles-del-partido" and libre["credit"] == "Tigo Sports"
+
+
+def test_frases_de_crear_contenido() -> None:
+    for t in ("Crea el contenido", "Prepara el carrusel del fixture de cerro porteño", "armá el carrusel",
+              "hacé un post sobre el fixture", "Creá la pieza"):
+        assert fotos_tg.is_make_command(t), t
+    for t in ("fotos", "pedido: algo", "Cerro porteño, fixture apertura 2027", "hola, cómo andás"):
+        assert not fotos_tg.is_make_command(t), t
+
+
+@respx.mock
+def test_album_pregunta_una_vez_guarda_todas_y_crea_el_contenido(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.visuals = _visuals(tmp_path, [ctx.store.root / "fotos"])
+    _mock_file()
+    msgs = [{"update_id": 80 + i, "message": _photo_msg(70 + i, group="alb")} for i in range(3)]
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": msgs})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    asks = [c for c in r["msg"].calls if "álbum" in json.loads(c.request.content)["text"]]
+    assert len(asks) == 1   # una sola pregunta por álbum
+    assert set(ctx.state.fotos_pendientes) == {"70", "71", "72"}
+    # responde (con sus palabras) sobre la tercera foto
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 90, "message": {"message_id": 80, "chat": {"id": 4242}, "reply_to_message": {"message_id": 72},
+                                      "text": "Cerro porteño, fixture apertura 2027. Fuente: el club mismo lo publicó en la cuenta oficial"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    folder = ctx.store.root / "fotos" / "cerro-porteno-fixture-apertura-2027"
+    assert not ctx.state.fotos_pendientes and len(list(folder.glob("*.jpg"))) == 3
+    assert {p.read_text() for p in folder.glob("*.txt")} == {"Cerro Porteño (cuenta oficial)"}
+    # «crea el contenido» arma el pedido con esas fotos (sin Gemini: el dato sale de lo que dijo el editor)
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 91, "message": {"message_id": 81, "chat": {"id": 4242}, "text": "Prepara el carrusel del fixture de cerro porteño"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    q = pedido.queued(ctx)
+    assert len(q) == 1
+    d = q[0].candidate["data"]
+    assert d["carpeta_fotos"] == "cerro-porteno-fixture-apertura-2027" and d["equipo"] == "Cerro Porteño"
+    assert d["tema"] == "Fixture de Cerro Porteño" and d["fuente"] == "Cerro Porteño (cuenta oficial)"
+    assert d["formato_pedido"] == "carrusel"
+
+
+def test_crear_contenido_sin_fotos_recientes_explica_que_falta(ctx: Context) -> None:
+    req, msg = fotos_tg.make_request(ctx, "Crea el contenido")
+    assert req is None and "No tengo fotos recientes" in msg
+
+
+def test_prepara_album_lee_datos_de_cada_imagen_y_los_junta(ctx: Context, tmp_path: Path) -> None:
+    root = ctx.store.root / "fotos"
+    for n in ("a.jpg", "b.jpg"):
+        _put(root, "cerro-fixture", n)
+    ctx.writer = _FakeVision(_captura([], datos=["Debuta ante Libertad en la fecha 1", "Cierra en casa"]))   # type: ignore[assignment]
+    facts = fotos_tg.prepare_album(ctx, "cerro-fixture")
+    assert facts == ["Debuta ante Libertad en la fecha 1", "Cierra en casa"]   # mismos datos en 2 imágenes: una vez
+    assert len(list((root / "cerro-fixture").glob("*.jpg"))) == 2   # foto muy chica: queda sin recortar

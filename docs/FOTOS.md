@@ -55,3 +55,13 @@ La parte alta de cada slide de una captura nunca queda vacía. Para el dato de u
 3. **La foto general de la nota**, con otro encuadre en cada slide y SIN nombrar a nadie (no se afirma quién es).
 4. **Silueta «Ilustración conceptual»** sin rostro y con la camiseta en los colores del club.
 Con nombre de persona sin recorte ni foto, el bot además pregunta «¿Tenés foto de X?» y rehace la pieza al recibirla.
+
+## Álbumes y «crea el contenido»
+- Un **álbum sin pie** es una sola unidad: el bot pregunta UNA vez («¿De qué equipo o tema son estas fotos?») y la respuesta,
+  sobre cualquiera de las fotos, guarda todas juntas.
+- Se puede responder con tus palabras: «Cerro Porteño, fixture Apertura 2027. Fuente: el club mismo lo publicó en la cuenta
+  oficial». El bot separa equipo, tema y fuente (carpeta `cerro-porteno-fixture-apertura-2027`, crédito «Cerro Porteño
+  (cuenta oficial)»). El formato corto `foto: olimpia | crédito: ABC Color` sigue funcionando.
+- Después, «crea el contenido» o «prepará el carrusel del fixture de Cerro Porteño» arma un pedido con esas fotos (lote de
+  las últimas 24 h): Gemini visión lee cada imagen, recorta la foto sin la pantalla del celular y saca los datos; si no hay
+  cupo, el dato sale de lo que dijiste (tema y fuente). Te llega para ✅/❌ como todo.

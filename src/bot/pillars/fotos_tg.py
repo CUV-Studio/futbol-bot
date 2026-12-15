@@ -139,9 +139,7 @@ def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
             folder, credit = parse_caption(caption)
             req = {}
         if not folder:
-            ctx.state.fotos_pendientes[str(msg_id)] = {"file": file, "at": iso(ctx.now)}
-            pedido._send(ctx, "📷 ¿De qué equipo o tema es esta foto? Respondé deslizando sobre la foto con: "
-                              "foto: olimpia | crédito: ABC Color", msg_id)
+            _hold(ctx, m, file)
             continue
         try:
             save(ctx, file, folder, credit)
@@ -162,21 +160,178 @@ def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
     return saved
 
 
+def _hold(ctx: Context, m: dict[str, Any], file: dict[str, Any]) -> None:
+    """Foto sin pie: queda esperando la carpeta. Un álbum es UNA unidad: se pregunta una sola vez y todas sus
+    fotos se guardan con la respuesta (la respuesta puede venir sobre cualquiera de ellas)."""
+    pend = ctx.state.fotos_pendientes
+    msg_id = str(m.get("message_id"))
+    gid = str(m.get("media_group_id") or "")
+    mates = [k for k, v in pend.items() if gid and v.get("group") == gid]
+    if mates:   # otra foto del mismo álbum (puede llegar en otra tanda): se suma sin volver a preguntar
+        files = [*pend[mates[0]].get("files", []), file]
+        for k in mates:
+            pend[k]["files"] = files
+        pend[msg_id] = {"files": files, "group": gid, "at": iso(ctx.now)}
+        return
+    pend[msg_id] = {"files": [file], "file": file, "group": gid, "at": iso(ctx.now)}
+    pedido._send(ctx, ASK_ONE if not gid else ASK_ALBUM, m.get("message_id"))
+
+
+ASK_ONE = ("📷 ¿De qué equipo o tema es esta foto? Respondé deslizando sobre la foto, con tus palabras "
+           "(«Cerro Porteño, fixture Apertura 2027. Fuente: el club») o así: foto: olimpia | crédito: ABC Color")
+ASK_ALBUM = ("📷 Recibí un álbum. ¿De qué equipo o tema son estas fotos? Respondé UNA vez (sobre cualquiera), con tus "
+             "palabras («Cerro Porteño, fixture Apertura 2027. Fuente: el club») o así: foto: olimpia | crédito: ABC "
+             "Color. Se guardan todas juntas.")
+OFFICIAL_RE = re.compile(r"\b(club|cuenta oficial|perfil oficial|oficial|instagram del club)\b", re.I)
+SOURCE_RE = re.compile(r"\b(?:fuente|cr[eé]dito|autor|foto de|v[ií]a)\s*[:=\-]?\s*(.+)$", re.I | re.S)
+
+
+def _known_clubs(ctx: Context) -> list[str]:
+    v = getattr(ctx, "visuals", None)
+    if v is None:
+        return []
+    names = [*getattr(v, "club_colors", {}).keys(), *getattr(v, "aliases", {}).values()]
+    return sorted({str(n) for n in names if n}, key=len, reverse=True)
+
+
+def parse_reply(ctx: Context, text: str) -> dict[str, str]:
+    """Respuesta a «¿de qué equipo o tema?». Formato corto («foto: olimpia | crédito: X») o lenguaje libre
+    («Cerro porteño, fixture apertura 2027. Fuente: el club mismo lo publicó…») → {folder, credit, equipo, tema}."""
+    text = (text or "").strip()
+    if re.match(r"\s*(fotos?|equipo|carpeta)\s*[:=]", text, re.I) or "|" in text:
+        folder, credit = parse_caption(text)
+        return {"folder": folder, "credit": credit, "equipo": "", "tema": ""}
+    src = SOURCE_RE.search(text)
+    head = (text[: src.start()] if src else text).strip(" .,;:-–\n")
+    raw_credit = (src.group(1) if src else "").strip(" .\n")
+    fold = pedido._fold
+    equipo, tema = "", ""
+    for club in _known_clubs(ctx):   # arranca con un club conocido: ese es el equipo, el resto es el tema
+        if fold(head).startswith(fold(club)) and (len(head) == len(club) or not fold(head)[len(club)].isalnum()):
+            equipo, tema = head[: len(club)].title(), head[len(club):].strip(" .,;:-–")
+            break
+    if not equipo:
+        pieces = re.split(r"\s*[,;:]\s*|\s+-\s+", head, maxsplit=1)
+        equipo = pieces[0].strip().title()
+        tema = (pieces[1] if len(pieces) > 1 else "").strip(" .,;:-–")
+    credit = raw_credit
+    if raw_credit and equipo and OFFICIAL_RE.search(raw_credit):
+        credit = f"{equipo} (cuenta oficial)"
+    credit = re.sub(r"^(de|del|el|la|los|las)\s+", "", credit, flags=re.I)[:60].strip(" .")
+    folder = pedido.slug(f"{equipo} {tema}".strip(), 60) if equipo or tema else ""
+    return {"folder": folder, "credit": credit, "equipo": equipo, "tema": tema[:80]}
+
+
+MAKE_RE = re.compile(
+    r"^\s*(?:por favor\s*,?\s*|porfa\s*,?\s*)?(?:crea|cre[aá]|cre[aá]me|prepar[aá]|prepara|prepar[aá]me|arm[aá]|arma|arm[aá]me|"
+    r"hac[eé]|hace|haceme|gener[aá]|genera)\s+(?:el|la|un|una|los|las)?\s*"
+    r"(contenido|carrusel|pieza|post|publicaci[oó]n)\b\s*(?:(?:de la|de los|de las|del|de|sobre|con)\s+(.+?))?\s*[.!]?\s*$",
+    re.I)
+LOTE_TTL_HOURS = 24
+
+
+def is_make_command(text: str) -> bool:
+    """«Crea el contenido», «prepará el carrusel del fixture de Cerro Porteño»: pedido con las fotos recién cargadas."""
+    return bool(MAKE_RE.match(text or "")) and len((text or "").split()) <= 16
+
+
+def prepare_album(ctx: Context, folder: str) -> list[str]:
+    """Lee cada imagen del lote con Gemini visión (gratis): recorta la foto principal (sin la pantalla del celular) y
+    devuelve los datos que se leen. Sin cupo o sin clave, deja las imágenes como están y devuelve []."""
+    ai = pedido._transcriber(ctx)
+    if ai is None or not hasattr(ai, "leer_captura"):
+        return []
+    from ..media.crop import extract_photo
+    facts: list[str] = []
+    for photo in own_photos.photos_in([root(ctx)], folder)[:4]:
+        path = photo.path
+        data = path.read_bytes()
+        try:
+            out = ai.leer_captura(data, "image/png" if data[:4] == b"\x89PNG" else "image/jpeg")
+        except Exception as exc:  # noqa: BLE001 - sin cupo o salida inválida: se sigue con lo que hay
+            log.warning("álbum: no se pudo leer %s (%s)", path.name, str(exc)[:100])
+            continue
+        facts += [str(d).strip() for d in out.datos if str(d).strip()][:3]
+        crop, why = extract_photo(data, [int(v) for v in out.foto] if out.foto else None,
+                                  [int(v) for v in out.logo] if out.logo else None)
+        if crop is not None:
+            new = path.with_suffix(".jpg")
+            new.write_bytes(crop)
+            if new != path:   # era PNG: la copia recortada es JPG y hereda el crédito
+                if path.with_suffix(".txt").exists():
+                    path.with_suffix(".txt").rename(new.with_suffix(".txt"))
+                path.unlink()
+        else:
+            log.info("álbum: %s se usa sin recortar (%s)", path.name, why)
+    return list(dict.fromkeys(facts))[:5]
+
+
+def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
+    """(pedido, aviso). Usa el último lote de fotos (24 h) como material; el tema sale de la frase o de la respuesta
+    que dio el editor al guardarlas, y la fuente es la que indicó. Sin material ni datos no arma nada."""
+    m = MAKE_RE.match(text or "")
+    noun = (m.group(1) if m else "").lower()
+    tail = (m.group(2) if m else "") or ""
+    lote = dict(ctx.state.fotos_lote or {})
+    at = parse_iso(lote.get("at"))
+    if lote and (at is None or ctx.now - at > timedelta(hours=LOTE_TTL_HOURS)):
+        lote = {}
+    equipo = str(lote.get("equipo") or "")
+    tema = tail.strip(" .")
+    for club in _known_clubs(ctx):   # el club que nombra la frase, bien escrito
+        i = pedido._fold(tema).find(pedido._fold(club))
+        if i >= 0:
+            equipo = equipo or tema[i: i + len(club)].title()
+            tema = tema[:i] + tema[i: i + len(club)].title() + tema[i + len(club):]
+            break
+    tema = (tema[:1].upper() + tema[1:]) if tema else (
+        f"{lote.get('tema')} de {equipo}".strip() if lote.get("tema") and equipo else str(lote.get("tema") or ""))
+    if not lote:
+        return None, ("📷 No tengo fotos recientes para armarlo. Mandame las imágenes (sin pie) y respondé de qué son, "
+                      "o escribí: pedido: tema | dato | dato")
+    if not tema:
+        return None, "¿De qué es el contenido? Decime el tema, por ejemplo: «prepará el carrusel del fixture de Cerro»."
+    folder = str(lote["folder"])
+    facts = prepare_album(ctx, folder)
+    credit = str(lote.get("credit") or "")
+    if not facts:   # solo lo que dijo el editor: el tema y quién lo publicó
+        facts = [f"{tema}: publicado por {credit or 'la fuente indicada'}."]
+    req = {"tema": tema[:90], "texto": " | ".join(facts), "formato": "post" if noun == "post" else "carrusel",
+           "equipo": equipo, "fotos": folder, "fuente": credit}
+    return req, f"🛠️ Armo «{tema}» con las {lote.get('n', 1)} foto(s) que cargaste (fuente: {credit or 'sin indicar'})."
+
+
 def handle_reply(ctx: Context, reply_to: Any, text: str) -> bool:
-    """'foto: olimpia | crédito: X' respondiendo a una foto que llegó sin pie."""
-    p = (ctx.state.fotos_pendientes or {}).get(str(reply_to))
+    """Respuesta a una foto (o álbum) sin pie: se guardan TODAS las fotos del álbum en una carpeta."""
+    pend = ctx.state.fotos_pendientes or {}
+    p = pend.get(str(reply_to))
     if p is None:
         return False
-    folder, credit = parse_caption(text)
+    info = parse_reply(ctx, text)
+    folder, credit = info["folder"], info["credit"]
     if not folder:
         return False
-    del ctx.state.fotos_pendientes[str(reply_to)]
-    try:
-        save(ctx, p["file"], folder, credit)
-    except Exception as exc:  # noqa: BLE001
-        pedido._send(ctx, f"⚠️ No pude guardar la foto: {str(exc)[:150]}.", reply_to)
+    gid = p.get("group")
+    for k in [k for k, v in pend.items() if k == str(reply_to) or (gid and v.get("group") == gid)]:
+        del pend[k]
+    files = p.get("files") or ([p["file"]] if p.get("file") else [])
+    saved = 0
+    for f in files:
+        try:
+            save(ctx, f, folder, credit)
+            saved += 1
+        except Exception as exc:  # noqa: BLE001 - una foto rota no tumba las demás
+            pedido._send(ctx, f"⚠️ No pude guardar una de las fotos: {str(exc)[:150]}.", reply_to)
+    if not saved:
         return True
-    pedido._send(ctx, _saved_msg(folder, credit), reply_to)
+    ctx.state.fotos_lote = {"folder": folder, "credit": credit, "equipo": info["equipo"], "tema": info["tema"],
+                            "n": saved, "at": iso(ctx.now)}
+    tail = (" Decime «crea el contenido» y armo la pieza con ellas." if info["tema"] else "")
+    msg = _saved_msg(folder, credit) if saved == 1 else (
+        f"📷 Guardé las {saved} fotos en {folder}. " + (f"Crédito: {credit}." if credit else
+                                                      f"Sin crédito: van como «{own_photos.NO_CREDIT}».")
+        + " Las uso en las piezas de ese tema.")
+    pedido._send(ctx, msg + tail, reply_to)
     return True
 
 
