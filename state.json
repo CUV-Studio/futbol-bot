@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T21:20:46Z",
+ "updated_at": "2026-12-15T21:28:00Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.090391,
-  "apifootball_remaining": 97,
+  "ia_costo_lista_usd": 0.091449,
+  "apifootball_remaining": 93,
   "discarded": [
    {
     "key": "NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759",
@@ -120,7 +120,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
+  "approvals_sent": 5,
   "news_classified": 30
  },
  "tasks": {
@@ -3919,68 +3919,122 @@
     "Mamelodi Sundowns"
    ],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "PREVIA:1656654": {
    "dedupe_key": "PREVIA:1656654",
    "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-15T21:27:50Z",
+   "updated_at": "2026-12-15T21:27:55Z",
+   "title": "Talleres Córdoba Res. vs Racing Club Res.",
    "priority_score": 70,
-   "expires_at": "2026-12-15T21:45:00Z",
    "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:1656654",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-15T21:45:00Z",
-    "title": "Talleres Córdoba Res. vs Racing Club Res.",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 1656654,
-     "status": "NS",
-     "kickoff_utc": "2026-12-15T22:00:00Z",
-     "hora_py": "19:00",
-     "fecha_py": "martes 15/12",
-     "date_py": "2026-12-15",
-     "venue": null,
-     "city": null,
-     "league": {
-      "id": 906,
-      "name": "Reserve League",
-      "logo": "https://media.api-sports.io/football/leagues/906.png",
-      "round": "Final",
-      "season": 2026,
-      "country": "Argentina"
-     },
-     "home": {
-      "id": 18699,
-      "name": "Talleres Córdoba Res.",
-      "logo": "https://media.api-sports.io/football/teams/18699.png"
-     },
-     "away": {
-      "id": 18694,
-      "name": "Racing Club Res.",
-      "logo": "https://media.api-sports.io/football/teams/18694.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": {
-      "home": null,
-      "away": null
+   "expires_at": "2026-12-15T21:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Talleres Córdoba Res. vs Racing Club Res.",
+      "cuerpo": "Reserva League Final. Martes 15/12 a las 19:00 horas.",
+      "dato_destacado": "19:00"
      }
+    ],
+    "caption": "Talleres Córdoba Res. contra Racing Club Res. por la final de la Reserve League.\nEl encuentro se juega el martes 15/12 a las 19:00.",
+    "hashtags": [
+     "ReserveLeague",
+     "TalleresCórdoba",
+     "RacingClub",
+     "Argentina",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Talleres Córdoba Res. vs Racing Club Res.",
+     "Reserve League Final",
+     "martes 15/12",
+     "19:00"
+    ]
+   },
+   "data": {
+    "fixture_id": 1656654,
+    "status": "NS",
+    "kickoff_utc": "2026-12-15T22:00:00Z",
+    "hora_py": "19:00",
+    "fecha_py": "martes 15/12",
+    "date_py": "2026-12-15",
+    "venue": null,
+    "city": null,
+    "league": {
+     "id": 906,
+     "name": "Reserve League",
+     "logo": "https://media.api-sports.io/football/leagues/906.png",
+     "round": "Final",
+     "season": 2026,
+     "country": "Argentina"
     },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 1656654
+    "home": {
+     "id": 18699,
+     "name": "Talleres Córdoba Res.",
+     "logo": "https://media.api-sports.io/football/teams/18699.png"
+    },
+    "away": {
+     "id": 18694,
+     "name": "Racing Club Res.",
+     "logo": "https://media.api-sports.io/football/teams/18694.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
     }
-   }
+   },
+   "caption_ig": "Talleres Córdoba Res. contra Racing Club Res. por la final de la Reserve League.\nEl encuentro se juega el martes 15/12 a las 19:00.\n\n🔖 Guardalo para después.\n\n#ReserveLeague #TalleresCórdoba #RacingClub #Argentina #Fútbol",
+   "caption_fb": "Talleres Córdoba Res. contra Racing Club Res. por la final de la Reserve League.\nEl encuentro se juega el martes 15/12 a las 19:00.\n\n🔖 Guardalo para después.\n\n#ReserveLeague #TalleresCórdoba #RacingClub",
+   "ref": "2AE3",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_1656654/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-15/PREVIA-1656654/1-1797370076.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "2ae3b5b01cca",
+   "approval_msg_id": 707,
+   "approval_sent_at": "2026-12-15T21:28:00Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4340,19 +4394,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"48186-tZ7fkKzWab7TZH6H3G7bgF2eTQk\"",
-   "modified": "Tue, 15 Dec 2026 21:18:17 GMT",
+   "etag": "W/\"4828e-WstgSi02F3je1K+ZnbSVorOJj3A\"",
+   "modified": "Tue, 15 Dec 2026 21:23:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"237d-ojyl0Pmmku0OloIGbALYnhJtPJc\"",
+   "etag": "W/\"23e5-V5uTTbxpmXFo6bw2s8k5xk6XGd0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "marca": {
@@ -4360,15 +4414,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b780-mzN7VNiVGVlXWoFIMPAmwJWPxR8\"",
+   "etag": "W/\"b792-r76wsJ+h6ropfXRqz55jGU5plOQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "espn": {
@@ -4384,7 +4438,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "as_int": {
@@ -4392,7 +4446,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4400,7 +4454,7 @@
    "modified": "Tue, 15 Dec 2026 21:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "bbc": {
@@ -4408,23 +4462,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-8D7Zdg2vwWsPXBf2gT6/zLawcls\"",
-   "modified": "Tue, 15 Dec 2026 21:18:29 GMT",
+   "etag": "W/\"225a9-/1qTOI9HVDtAgn6iW5q94PHt1FA\"",
+   "modified": "Tue, 15 Dec 2026 21:25:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88527-ysarQAHjhBa5stQL0DHoVTFBq1g\"",
-   "modified": "Tue, 15 Dec 2026 21:16:39 GMT",
+   "etag": "W/\"88527-7sV5+3E5I0zs+tNjDHqNRVBhFQc\"",
+   "modified": "Tue, 15 Dec 2026 21:22:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -4432,7 +4486,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:20:26Z",
+   "last_try_at": "2026-12-15T21:27:41Z",
    "alerted": false
   }
  },
@@ -4770,7 +4824,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 76,
-    "redaccion": 13
+    "redaccion": 14
    },
    "gemini-3.8-flash": {
     "redaccion": 16
@@ -5305,30 +5359,37 @@
      "Su plantel es la base del seleccionado nacional de Sudáfrica"
     ]
    }
+  },
+  "86190b29f44314769b0bb3357907d5d994ef6c72": {
+   "at": "2026-12-15T21:27:50.756334+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Talleres Córdoba Res. vs Racing Club Res.",
+      "cuerpo": "Reserva League Final. Martes 15/12 a las 19:00 horas.",
+      "dato_destacado": "19:00"
+     }
+    ],
+    "caption": "Talleres Córdoba Res. contra Racing Club Res. por la final de la Reserve League.\nEl encuentro se juega el martes 15/12 a las 19:00.",
+    "hashtags": [
+     "ReserveLeague",
+     "TalleresCórdoba",
+     "RacingClub",
+     "Argentina",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Talleres Córdoba Res. vs Racing Club Res.",
+     "Reserve League Final",
+     "martes 15/12",
+     "19:00"
+    ]
+   }
   }
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "El United toca fondo",
-   "at": "2026-12-13T21:21:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Ertzaintza interviene para frenar una bronca entre miembros del Getafe",
-   "at": "2026-12-13T21:21:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los dos ex Boca que siguen en carrera por conquistar la MLS 2026",
-   "at": "2026-12-13T21:21:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
-   "at": "2026-12-13T21:21:21Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del Crystal Palace vs Manchester United, jornada 15 de Premier League",
    "at": "2026-12-13T21:30:31Z",
@@ -9583,6 +9644,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-14T15:20:31Z"
+    },
+    {
+     "key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-15T21:27:37Z"
     }
    ],
    "previa": [
