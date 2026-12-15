@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T22:20:43Z",
+ "updated_at": "2026-12-15T22:30:51Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -1440,212 +1440,6 @@
    "approval_sent_at": "2026-12-13T20:37:19Z",
    "approval_decided_at": "2026-12-14T00:10:23Z",
    "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:2514054": {
-   "dedupe_key": "POST:2514054",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-13T22:10:50Z",
-   "updated_at": "2026-12-13T22:21:23Z",
-   "title": "Moreirense 2-2 Famalicao",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-14T00:03:18Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Empate en la Primeira Liga",
-      "cuerpo": "Moreirense 2 y Famalicao 2 fue el marcador final del encuentro.",
-      "dato_destacado": "2 - 2"
-     },
-     {
-      "titulo": "Acciones del partido",
-      "cuerpo": "Repasá los goles y momentos clave que dejaron tablas en el marcador.",
-      "dato_destacado": "Fecha 14"
-     },
-     {
-      "titulo": "Así sigue la tabla",
-      "cuerpo": "El torneo continúa con la lucha en la parte alta de la clasificación.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Partidazo con emociones repartidas en Portugal. ¿Te gustó cómo se definió este encuentro? Dejanos tu opinión en los comentarios.",
-    "hashtags": [
-     "Moreirense",
-     "Famalicao",
-     "PrimeiraLiga",
-     "Portugal",
-     "Futbol"
-    ],
-    "datos_usados": [
-     "Moreirense 2 Famalicao 2",
-     "Fecha 14 de Portuguese Primeira Liga",
-     "Goles de Georgios Koutsias y Leonardo Vonic"
-    ]
-   },
-   "data": {
-    "fixture_id": 2514054,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T15:30:00Z",
-    "hora_py": "12:30",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estádio Comendador Joaquim de Almeida Freitas",
-    "city": null,
-    "league": {
-     "id": 94,
-     "name": "Portuguese Primeira Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "Portugal"
-    },
-    "home": {
-     "id": 134112,
-     "name": "Moreirense",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
-    },
-    "away": {
-     "id": 136854,
-     "name": "Famalicao",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 2
-    },
-    "penalties": null,
-    "events": [
-     {
-      "minute": "11",
-      "type": "goal",
-      "player": "Georgios Koutsias",
-      "team": "away",
-      "assist": "Pedro Bondo Francisco"
-     },
-     {
-      "minute": "45",
-      "type": "goal",
-      "player": "Leonardo Vonic",
-      "team": "home"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "19",
-      "player": "Guilherme Liberato Tomás de Aquino",
-      "team": "home"
-     },
-     {
-      "minute": "42",
-      "player": "Dinis Casals Namura Borges Pinto",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Porto",
-      "team_id": 134114,
-      "points": 37,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Benfica",
-      "team_id": 134108,
-      "points": 34,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Sporting CP",
-      "team_id": 135708,
-      "points": 27,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Santa Clara",
-      "team_id": 136192,
-      "points": 25,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Arouca",
-      "team_id": 134387,
-      "points": 22,
-      "played": 14,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Partidazo con emociones repartidas en Portugal. ¿Te gustó cómo se definió este encuentro? Dejanos tu opinión en los comentarios.\n\n🔖 Guardalo para después.\n\n#Moreirense #Famalicao #PrimeiraLiga #Portugal #Futbol · ref 27DC\n\n📷 Foto: Agencia LUSA (CC BY 3.0, Wikimedia Commons) · editadas",
-   "caption_fb": "Partidazo con emociones repartidas en Portugal. ¿Te gustó cómo se definió este encuentro? Dejanos tu opinión en los comentarios.\n\n🔖 Guardalo para después.\n\n#Moreirense #Famalicao #PrimeiraLiga\n\n📷 Foto: Agencia LUSA (CC BY 3.0, Wikimedia Commons) · editadas",
-   "ref": "27DC",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2514054/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2514054/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2514054/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2514054/1-1797199856.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2514054/2-1797199857.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2514054/3-1797199859.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136538221651712",
-    "18136538239651712",
-    "18136538257651712"
-   ],
-   "ig_container": "18136538275651712",
-   "ig_media_id": "18118176146156389",
-   "ig_permalink": "https://www.instagram.com/p/Dg58FJpD8Kq/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099714529581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-13T22:21:17Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18654183658055928",
-   "story_at": "2026-12-14T03:01:25Z",
-   "approval": "APPROVED",
-   "approval_token": "27dcaf676376",
-   "approval_msg_id": 498,
-   "approval_sent_at": "2026-12-13T22:11:03Z",
-   "approval_decided_at": "2026-12-13T22:20:41Z",
-   "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -4031,7 +3825,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 6
+   "errors": 7
   }
  },
  "queue": [],
@@ -4424,19 +4218,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"44fad-yj1/dwtBqQgRIIzXH5LQACJGIns\"",
-   "modified": "Tue, 15 Dec 2026 22:18:54 GMT",
+   "etag": "W/\"451bf-A//IKVzc2pUOLAcyDgTVHZyUnXA\"",
+   "modified": "Tue, 15 Dec 2026 22:28:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21c8-ypH8P/zwqs8Lb5mdBk2XlWwa07k\"",
+   "etag": "W/\"2150-Vonec+XFQRBGVkOb/2TZAcHnSVs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "marca": {
@@ -4444,15 +4238,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b935-Kw/7Ppsox3lQT+0g5a7qEn0YSiQ\"",
+   "etag": "W/\"ba04-wUor+kDDBEVVc3NCKh7eoOys1uQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "espn": {
@@ -4468,23 +4262,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"434d-PNDM05Oq0isbXK792fyc+7X8rrs\"",
+   "etag": "W/\"41a9-Ma8h+6wj4T97HJFMpQfT8UiuQM8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8c17a76beac5124ec246d66430dd4b5c\"",
-   "modified": "Tue, 15 Dec 2026 22:00:10 GMT",
+   "etag": "W/\"402b5a8a58270d5c5997e49758dc7323\"",
+   "modified": "Tue, 15 Dec 2026 22:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "bbc": {
@@ -4492,23 +4286,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ef0a-vKOpLK3Z22kxmI6CVC6yOzbCp80\"",
-   "modified": "Tue, 15 Dec 2026 22:19:29 GMT",
+   "etag": "W/\"1ef0a-huQWDSv/dmHiMT0D8/FN+6kLT5k\"",
+   "modified": "Tue, 15 Dec 2026 22:29:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8651e-7oxy+YeBd9XRUkZZDryz8315guk\"",
-   "modified": "Tue, 15 Dec 2026 22:16:44 GMT",
+   "etag": "W/\"8651e-TzE9B1YlijXSNVq10zyU/Fj61gw\"",
+   "modified": "Tue, 15 Dec 2026 22:28:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   },
   "apf_news": {
@@ -4516,7 +4310,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T22:20:40Z",
+   "last_try_at": "2026-12-15T22:30:47Z",
    "alerted": false
   }
  },
@@ -5421,91 +5215,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Bareiro y su mensaje para cerrar el 2026 con la gente de Boca: \"Fue un año...\"",
-   "at": "2026-12-13T22:21:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
-   "at": "2026-12-13T22:21:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "You can't beat winning feeling - Palace boss Frank",
-   "at": "2026-12-13T22:21:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Madrid - Osasuna, en imágenes",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El 1X1 del Real Madrid ante Osasuna",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos partidos cierran la jornada 16 en el grupo 2 de Primera Federación. Vencen Murcia y Hércules",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con un golazo de Vinícius, el Real Madrid goleó y quiere darle pelea al Barcelona en La Liga",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cipolletti se quedó con el segundo ascenso del Federal A y volverá al Nacional tras 25 años",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Berazategui ascendió a la Primera B tras vencer a Estrella del Sur",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Match of the Day",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El FC Barcelona y el presidente Laporta dan su pésame por la muerte de Pasqual Maragall",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos golazos de Arnu dan un sufrido triunfo al Valladolid",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carlos Espí: \"Intento estar preparado y aprovechar las oportunidades\"",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ferland Mendy vuelve a jugar después de más de siete meses",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Raúl Moro: \"Nos han sometido durante casi todo el partido\"",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gouiri lidera el triunfo del Marsella en Lyon",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El madridismo pide 'un' Vinicius por Navidad",
-   "at": "2026-12-13T22:30:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del Real Madrid vs. Osasuna, jornada 16 de LaLiga EA Sports",
    "at": "2026-12-13T22:40:27Z",
@@ -9429,6 +9138,31 @@
   {
    "title": "Redención de Cherki… y del City",
    "at": "2026-12-15T22:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Zaragoza ante el Barça",
+   "at": "2026-12-15T22:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Barça ante el Zaragoza",
+   "at": "2026-12-15T22:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Futsal, entre los candidatos para llegar a los Juegos Olímpicos de Brisbane 2032",
+   "at": "2026-12-15T22:30:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La sociedad de la niebla",
+   "at": "2026-12-15T22:30:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mapa de los técnicos de Primera: 11 equipos con nuevo entrenador, los que continúan y algunas incógnitas",
+   "at": "2026-12-15T22:30:51Z",
    "status": "descartada"
   }
  ],
