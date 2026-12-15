@@ -71,6 +71,9 @@ def run_demo(out: Path, use_ai: bool = False, telegram: bool = False) -> int:
     if use_ai and os.environ.get("ANTHROPIC_API_KEY"):
         env["ANTHROPIC_API_KEY"] = os.environ["ANTHROPIC_API_KEY"]
     settings = load_settings(env)
+    # La demo no consulta la web ni arma el «próximos partidos» (ocuparía el lugar de la historia del día).
+    if isinstance(settings.paraguay, dict):
+        settings.paraguay.setdefault("monitor", {})["activo"] = False
     out.mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix="bot-demo-"))
     store = FileStateStore(tmp / "state")
