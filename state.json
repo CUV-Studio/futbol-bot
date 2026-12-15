@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T09:50:32Z",
+ "updated_at": "2026-12-15T10:04:02Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.033804,
+  "ia_costo_lista_usd": 0.040342,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -21,6 +21,10 @@
    {
     "key": "POST:1655319",
     "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463",
+    "reason": "redacción: NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463: números que no están en los datos: 5; nombres que no están en la fuente: Victoria, Superó"
    }
   ],
   "breaker_opens": 0,
@@ -5047,48 +5051,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T12:03:28Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T12:03:28Z",
-    "title": "Quinto título de Liga del Bodo/Glimt",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Quinto título de Liga del Bodo/Glimt",
-     "summary": "El Bodo/Glimt , uno de los equipos de moda en los últimos años en el continente tras protagonizar varias hazañas en la pasada Champions League derrotando al Manchester City o al Atlético de Madrid entre otros grandes y eliminando al Inter en el playoff, ganó este fin de semana su quinto título de la Liga noruega , todos en esta década, sucediendo así en el palmarés al Viking, el último campeón.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Champions",
-      "Manchester",
-      "Atletico De Madrid",
-      "Manchester City",
-      "Inter"
-     ],
-     "published": "2026-12-15T09:03:28Z",
-     "texto_fuente": "El Bodo/Glimt, uno de los equipos de moda en los últimos años en el continente tras protagonizar varias hazañas en la pasada Champions League derrotando al Manchester\nEl Bodo/Glimt , uno de los equipos de moda en los últimos años en el continente tras protagonizar varias hazañas en la pasada Champions League derrotando al Manchester City o al Atlético de Madrid entre otros grandes y eliminando al Inter en el playoff, ganó este fin de semana su quinto título de la Liga noruega , todos en esta década, sucediendo así en el palmarés al Viking, el último campeón.\nPrecisamente el Viking y el Bodo/Glimt eran los dos equipos que llegaron a la última jornada con opciones al título. Los del círculo polar ártico, con tres puntos más, dependían de sí mismos y no fallaron en casa ante el Sarpsborg (1-0), aunque el partido no se resolvió hasta el tramo final, con un gol de Blomberg de penalti en el minuto 76.\nMás fácil lo tuvo el Viking, que pasó por encima del HamKam (3-0), presionando así al Bodo/Glimt, que ya había ganado también la Copa y acabó cumpliendo para lograr su quinto título de Liga en las últimas siete temporadas , confirmándose así como el gran dominador del fútbol noruego en los últimos años.\nEn la Champions , a falta de dos jornadas para acabar la liguilla, ambos equipos optan a lograr el billete para el playoff de dieciseisavos de final. El Viking, de hecho, ocupa la vigesimocuarta posición, la última que da acceso a la siguiente ronda con 7 puntos. Los mismos que el Bodo/Glimt, 28º, que tiene que recibir al Atlético y visitar al Brujas. El Viking, por su parte, recibirá al PSV y visitará al Nápoles.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261215/1004263262/quinto-titulo-liga-bodo-glimt.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261215/1004263262/quinto-titulo-liga-bodo-glimt.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:e7cf1890c0bff6581bf1e947b4fc21299ec186ab",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5618,19 +5580,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-7cJoIwFkbYOQIToPzO3w2rzToLY\"",
-   "modified": "Tue, 15 Dec 2026 09:46:20 GMT",
+   "etag": "W/\"3aa09-nRDjEcMRZgDa8F4WFZuDK3Yl4ko\"",
+   "modified": "Tue, 15 Dec 2026 09:57:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2254-uQSKuxXouturYqh0hUWQ/0dF9WE\"",
+   "etag": "W/\"2254-v8W16PoJrg1L0uaCHv7fZThK1Gg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "marca": {
@@ -5638,15 +5600,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c321-fbE9KrCUbesHX7odOwDZr7CRgEo\"",
+   "etag": "W/\"c23a-/AHGx4dLHTk5i4OmUP+NWGhUFTQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "espn": {
@@ -5662,15 +5624,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4492-SXc8QNcsCiW6rfi2MrPvw/WThak\"",
+   "etag": "W/\"4490-b2LgHkFwKeucqkeeXnOnNPARdpQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5678,7 +5640,7 @@
    "modified": "Tue, 15 Dec 2026 09:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5686,23 +5648,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-2dJ3+AxisUx2+gWLqAw9y38QdB0\"",
-   "modified": "Tue, 15 Dec 2026 09:45:06 GMT",
+   "etag": "W/\"1497a-7tcRpPfdrklFQo9SO6aLO3zTpFE\"",
+   "modified": "Tue, 15 Dec 2026 09:56:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"83ebe-fH9UgrvAJ5mbWcAEYYvw+E0qwAU\"",
-   "modified": "Tue, 15 Dec 2026 09:50:23 GMT",
+   "etag": "W/\"842d9-UzlALtFiakKqD9sdtzuvAVHH80o\"",
+   "modified": "Tue, 15 Dec 2026 10:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5710,7 +5672,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T09:50:28Z",
+   "last_try_at": "2026-12-15T10:00:33Z",
    "alerted": false
   }
  },
@@ -5719,7 +5681,7 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-14T03:15:55Z"
+  "breaker:NOTICIA": "2026-12-15T10:04:02Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -5747,10 +5709,10 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-14T05:15:55Z",
+   "consecutive_failures": 0,
+   "open_until": "2026-12-15T12:04:02Z",
    "opens_today": 1,
-   "opens_date_py": "2026-12-14"
+   "opens_date_py": "2026-12-15"
   },
   "AGENDA": {
    "consecutive_failures": 0,
@@ -6041,7 +6003,11 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12
+    "clasificacion": 15,
+    "redaccion": 2
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 4
    }
   },
   "agotado": {},
@@ -10456,6 +10422,26 @@
    "title": "‘Sufrió’ a Mourinho durante dos años y medio: madridistas, atentos a esto que apunta Herrera",
    "at": "2026-12-15T09:44:29Z",
    "status": "encolada"
+  },
+  {
+   "title": "Alerta en Getafe",
+   "at": "2026-12-15T10:00:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Histórico acuerdo sobre el descanso de los jugadores",
+   "at": "2026-12-15T10:00:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un 16-0 lejos del Coliseum: el Getafe, el peor visitante de LaLiga",
+   "at": "2026-12-15T10:00:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bradford expect 'world class' Man City opposition",
+   "at": "2026-12-15T10:00:33Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
