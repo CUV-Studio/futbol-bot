@@ -7,7 +7,7 @@ import re
 import unicodedata
 from typing import Any
 
-from .hooks import check_hook
+from .hooks import MAX_HOOK_CHARS, check_hook, hook_line
 from .schemas import Pieza
 
 NUM_RE = re.compile(r"\d+")
@@ -67,8 +67,44 @@ def _data_numbers(value: Any) -> set[str]:
     return nums
 
 
+def trim_hook(caption: str, max_chars: int = MAX_HOOK_CHARS) -> str:
+    """Acorta la primera línea del caption a `max_chars` sin cambiar los hechos: corta en el último fin de
+    oración que entre, o en la última palabra completa. Nunca agrega texto nuevo (salvo '…')."""
+    line = hook_line(caption)
+    if not line or len(line) <= max_chars:
+        return caption
+    cut = line[:max_chars]
+    ends = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", cut)]
+    if ends and ends[-1] >= max_chars // 2:
+        short = cut[: ends[-1]].rstrip()
+    else:
+        short = cut.rsplit(" ", 1)[0].rstrip(" ,;:-–") + "…"
+    resto = line[len(short.rstrip("…")):].strip()
+    # lo que se recortó no se pierde: pasa a la línea siguiente del caption
+    return caption.replace(line, short + ("\n" + resto if resto else ""), 1)
+
+
+def repair_piece(piece: Pieza, cfg: dict[str, Any]) -> list[str]:
+    """Arregla en el lugar los errores de forma que no tocan los hechos y devuelve qué arregló.
+
+    Solo repara forma: gancho largo y exceso de hashtags. Cifras, nombres y relleno NO se reparan: siguen
+    invalidando la pieza, porque ahí sí hay riesgo de publicar un dato inventado."""
+    fixed: list[str] = []
+    if cfg.get("reparar_forma", True):
+        new = trim_hook(piece.caption)
+        if new != piece.caption:
+            piece.caption = new
+            fixed.append("gancho recortado")
+        hmax = int(cfg.get("hashtags_max", 10))
+        if len(piece.hashtags) > hmax:
+            piece.hashtags = piece.hashtags[:hmax]
+            fixed.append("hashtags de más quitados")
+    return fixed
+
+
 def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict[str, Any], cfg: dict[str, Any]) -> None:
     errors: list[str] = []
+    repair_piece(piece, cfg)
     if len(piece.slides) not in expected_slides:
         errors.append(f"se esperaban {expected_slides} slides y llegaron {len(piece.slides)}")
     max_words = int(cfg.get("max_words_per_slide", 25))
@@ -132,6 +168,8 @@ COMMON_CAPS = {
 }
 # Verbos conjugados que abren frase ("Superó el récord…"): terminaciones inequívocas de verbo.
 _VERB_END = ("ó", "ió", "aron", "ieron", "ará", "erá", "irá", "ando", "iendo")
+# Sustantivos comunes por su terminación ("Definición", "Clasificación", "Actualidad"): abren frase con mayúscula.
+_COMMON_NOUN_END = ("ción", "sión", "miento", "idad", "ancia", "encia")
 _SENT_START_RE = re.compile(r"(?:^|[.!?¡¿:\n]\s*|[\"“«(]\s*)$")
 _CAP_RE = re.compile(r"(?<![\w@#])([A-ZÁÉÍÓÚÑÜ][\wáéíóúñü'’-]+)")
 
@@ -145,7 +183,7 @@ def unknown_proper_nouns(visible: list[str], data: dict[str, Any], extra_allowed
             word = m.group(1).strip("'’-")
             f = _fold(word)
             # palabra con mayúscula solo por abrir frase y que es un verbo conjugado: no es un nombre propio
-            if word.lower().endswith(_VERB_END) and _SENT_START_RE.search(text[: m.start(1)]):
+            if word.lower().endswith(_VERB_END + _COMMON_NOUN_END) and _SENT_START_RE.search(text[: m.start(1)]):
                 continue
             if len(f) < 3 or f in allowed or f in corpus:
                 continue

@@ -8,7 +8,7 @@ from typing import Any
 
 from .. import learning
 from ..ai.client import AIRefusal
-from ..ai.heuristics import find_similar
+from ..ai.heuristics import HeuristicClassifier, find_similar
 from ..ai.schemas import Clasificacion
 from ..ai.validators import PiezaInvalida
 from ..clock import iso, parse_iso
@@ -87,10 +87,15 @@ def news_candidates(ctx: Context) -> int:
             continue
         to_classify.append(it)
 
+    # 1b) Filtro liviano sin IA: solo gastan cupo las noticias que nombran algo nuestro (Paraguay, grandes, legionarios)
+    #     o que son hechos concretos (fichaje oficial, lesión, resultado). Entran primero las de más puntaje.
+    to_classify = _prefilter(ctx, to_classify, cfg)
+
     # 2) Clasificación en lotes (un pedido para varias noticias) con respaldo sin IA dentro del clasificador.
     recent = [str(r["title"]) for r in ctx.state.recent_titles]
     pending_titles = [str(p["title"]) for p in pending]
     results = _classify_all(ctx, to_classify, recent + pending_titles, int(cfg.get("classify_batch_size", 8)))
+    ctx.state.daily.news_classified += len(to_classify)
     for it, c in zip(to_classify, results, strict=True):
         if c is None:   # la IA no respondió: se reintenta en la próxima vuelta
             retry_later.append(it)
@@ -140,6 +145,27 @@ def news_candidates(ctx: Context) -> int:
             seen.pop(f"t:{it.title_hash}", None)
         ctx.store.save_seen(seen)
     return n
+
+
+def _prefilter(ctx: Context, items: list[NewsItem], cfg: dict[str, Any]) -> list[NewsItem]:
+    """Descarta sin IA lo que no nombra nada nuestro y respeta el tope diario de noticias que van a la IA."""
+    if not items or not cfg.get("prefilter", True):
+        return items
+    heur = getattr(ctx.classifier, "fallback_classifier", None) or HeuristicClassifier()
+    scored: list[tuple[int, NewsItem]] = []
+    for it in items:
+        h = heur.classify(it.title, it.summary, [])
+        if h.relevante or h.categoria in ("fichaje_oficial", "lesion", "resultado"):
+            scored.append((h.score, it))
+        else:
+            log.info("noticia descartada sin IA (sin palabras clave): %s", it.title[:80])
+            ctx.state.recent_titles.append({"title": it.title, "at": iso(ctx.now) or "", "status": "descartada"})
+    scored.sort(key=lambda x: -x[0])
+    cap = int(cfg.get("max_classify_per_day", 30))
+    room = max(0, cap - ctx.state.daily.news_classified)
+    if len(scored) > room:
+        log.info("tope diario de noticias a la IA (%s): quedan %s sin clasificar", cap, len(scored) - room)
+    return [it for _, it in scored[:room]]
 
 
 def _match_pending(ctx: Context, it: NewsItem, match_pending: dict[str, Any]) -> int:

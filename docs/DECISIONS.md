@@ -62,3 +62,15 @@
     - **Medición**: workflow manual `fotos-cobertura` (`python -m bot fotos-cobertura`) cuenta cuántas piezas
       recientes habrían ganado foto con las fuentes actuales.
     - El editor puede mandar fotos propias o con permiso por Telegram (pie `foto: equipo | crédito: X`).
+
+16. **Mejoras del análisis Pareto (15-dic-2026).** Tres arreglos chicos sobre fallas medidas en `bot-state`:
+    - **Validador que repara la forma** (`ai/validators.repair_piece`): un gancho de más de 120 caracteres se recorta en
+      el último fin de oración (o palabra) y lo recortado pasa a la línea siguiente; los hashtags de más se quitan; los
+      sustantivos comunes que abren frase («Definición») no cuentan como nombres. Cifras, nombres inventados y texto de
+      relleno NO se reparan: siguen invalidando la pieza. Se apaga con `ai.reparar_forma: false`.
+    - **Noticias livianas** (`news.prefilter`, `max_classify_per_day: 30`, `max_age_hours: 6`): antes de la IA, el
+      clasificador por palabras clave descarta lo que no nombra Paraguay, grandes o legionarios ni es fichaje/lesión/
+      resultado; hay un tope diario de noticias que van a la IA (antes ~70/día para 1 publicada) y la noticia vive 6 h
+      en cola (el 60 % de los descartes era «caducado en cola»).
+    - **Listas con fuente** (`pedido.build_candidate`): un pedido de lista/ranking sin `fuente:`, sin `link:` y sin
+      titulares encontrados no se arma; el bot explica cómo sumar la fuente.
