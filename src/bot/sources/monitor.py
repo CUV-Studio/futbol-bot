@@ -259,3 +259,25 @@ def enrich_name(ctx: Context, name: str, club: str = "") -> Hit | None:
 def names_in(text: str) -> list[str]:
     """Nombres propios de dos o más palabras en una indicación del editor ('agregá a Fulano Pérez')."""
     return [m.strip() for m in re.findall(r"[A-ZÁÉÍÓÚÑ][\wáéíóúñü'’-]+(?:\s+[A-ZÁÉÍÓÚÑ][\wáéíóúñü'’-]+)+", text or "")]
+
+
+_BLOCK_RE = re.compile(r"</?(?:p|li|ul|ol|br|div|h[1-6]|tr|td|section|article|blockquote)\b[^>]*>", re.I)
+_DROP_RE = re.compile(r"<(script|style|noscript|nav|footer|aside)\b.*?</\1>", re.S | re.I)
+
+
+def page_lines(ctx: Context, url: str, max_lines: int = 400) -> list[str]:
+    """Texto público de una nota, una línea por bloque (párrafo, ítem de lista, título). [] si no se puede leer.
+
+    Sirve para leer listas cortas como «Cerro Porteño vs. Libertad» que el extractor de párrafos descartaría."""
+    import html as html_lib
+    try:
+        r = _client(ctx).get(url)
+    except httpx.HTTPError as exc:
+        log.info("monitoreo: no se pudo leer la nota (%s)", type(exc).__name__)
+        return []
+    if r.status_code != 200 or "html" not in r.headers.get("content-type", "html"):
+        return []
+    body = _BLOCK_RE.sub("\n", _DROP_RE.sub(" ", r.text))
+    body = re.sub(r"<[^>]+>", " ", body)
+    lines = [" ".join(html_lib.unescape(x).split()) for x in body.split("\n")]
+    return [x for x in lines if x][:max_lines]

@@ -42,3 +42,18 @@ Todavía manual o pendiente:
 6. **Resultados de la liga paraguaya**: sin partidos hasta 2027 (receso) y plan Free de API-Football con límites.
 7. **Dominios de Portal Fútbol, 433 y BR Football** sin verificar; Google Noticias no se probó en vivo desde el entorno de desarrollo.
 8. **Aprobación humana (✅/❌)**: sigue siendo obligatoria para todo lo del monitoreo, a propósito.
+
+## Calendario de torneos (fixture) sin tipear partidos
+Cuando se publica el fixture de un torneo, el bot lo detecta solo y propone las piezas (diseño «Agenda de partidos», con
+escudos y filas por fecha), siempre con ✅/❌ y dentro del tope de 2 piezas de monitoreo por día (`pillars/calendario.py`).
+- **Cómo lo detecta:** en cada pasada del monitoreo busca notas de «fixture / fecha 1 / sorteo» de los medios paraguayos,
+  **lee el texto de la nota** (no capturas de Instagram) y suma los partidos listados bajo cada «Fecha N». Una fecha queda
+  confirmada si **2 medios distintos** listan exactamente los mismos partidos (o si TheSportsDB la trae). Si discrepan, espera.
+- **Qué propone:** un carrusel por bloque de 4 fechas de la liga (el primero apenas se conoce la fecha 1), uno por club
+  grande (Olimpia, Cerro Porteño, Libertad) cuando ya hay 3 partidos suyos conocidos, y los lunes «próximos partidos» de la
+  semana (si hay 3 o más partidos con fecha de equipos grandes).
+- **Si todavía no se publicó:** no hace nada ni te pregunta; propone apenas aparezca en 2 fuentes.
+- **Fuentes hoy para el Apertura 2027:** el fixture lo sorteó la APF el **14-dic-2026** (ABC Color y La Nación lo cubrieron);
+  empieza el **viernes 29-ene-2027** y termina el **27-jun** (22 fechas, 12 equipos). Las notas solo transcriben la **fecha 1**
+  (6 partidos); las fechas 2 a 22 no están en texto en ABC, La Nación ni D10. El resto saldrá cuando el calendario completo
+  aparezca en texto en 2 medios o en TheSportsDB. API-Football Free no sirve: solo temporadas 2021 a 2023.

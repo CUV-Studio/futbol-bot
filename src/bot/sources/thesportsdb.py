@@ -117,6 +117,15 @@ class TheSportsDB:
             out += [self._to_raw(e) for e in events]
         return out
 
+    def season_events(self, tsdb_league_id: int | str, season: str) -> list[dict[str, Any]]:
+        """Partidos de una temporada (calendario). Plan gratis: puede venir incompleto o vacío; [] si falla."""
+        try:
+            events = self._get("eventsseason.php", {"id": tsdb_league_id, "s": season}).get("events") or []
+        except ApiFootballError as exc:
+            log.warning("TheSportsDB temporada %s %s: %s", tsdb_league_id, season, exc)
+            return []
+        return [e for e in events if isinstance(e, dict)]
+
     def fixtures_by_ids(self, ids: list[int]) -> list[dict[str, Any]]:
         out = []
         for i in ids:
