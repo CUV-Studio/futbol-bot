@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T18:20:34Z",
+ "updated_at": "2026-12-15T18:31:01Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.080814,
+  "ia_costo_lista_usd": 0.082594,
   "apifootball_remaining": 97,
   "discarded": [
    {
@@ -105,11 +105,15 @@
    {
     "key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-15",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 26
+  "news_classified": 30
  },
  "tasks": {
   "maintenance": {
@@ -3959,49 +3963,43 @@
    }
   },
   {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-15",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-15T18:30:00Z",
+   "dedupe_key": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-16T00:13:46Z",
    "high": false,
    "candidate": {
-    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-15",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-15T18:30:00Z",
-    "title": "Olimpia y sus tres Libertadores",
+    "dedupe_key": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-16T00:13:46Z",
+    "title": "El detrás del Mamelodi que va por la hazaña vs. PSG: supercampeón en Sudáfrica, estadio histórico y plantel de selección",
     "high": false,
-    "topic_key": "olimpia-tres-libertadores",
-    "entity": "club-olimpia",
-    "template": "historia",
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
     "data": {
-     "tema": "Olimpia y sus tres Libertadores",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "Es el club paraguayo con más Copas Libertadores."
+     "title": "El detrás del Mamelodi que va por la hazaña vs. PSG: supercampeón en Sudáfrica, estadio histórico y plantel de selección",
+     "summary": "El equipo africano, que viene de eliminar por penales a Palmeiras en las semis, va por otro golpe ante los parisinos en la final de la Intercontinental. Acá, las claves de un grande de su país.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
      ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "dato",
-     "fondos": [
-      "Club Olimpia supporters",
-      "Estadio Manuel Ferreira",
-      "Club Olimpia 2002",
-      "Estadio Defensores del Chaco"
+     "categoria": "resultado",
+     "entidades": [
+      "Mamelodi Sundowns",
+      "PSG",
+      "Palmeiras"
      ],
-     "topic_key": "olimpia-tres-libertadores",
-     "serie": "verdad_o_mentira",
-     "etiqueta": "¿Verdad o mentira?",
-     "vom": {
-      "afirmacion": "Olimpia es el club paraguayo con más Copas Libertadores.",
-      "es_verdad": true
-     }
+     "published": "2026-12-15T18:13:46Z",
+     "texto_fuente": "El equipo africano, que viene de eliminar por penales a Palmeiras en las semis, va por otro golpe ante los parisinos en la final de la Intercontinental. Acá, las claves de un grande de su país.\nMamelodi viene de eliminar a Palmeiras por penales (REUTERS/Mohammed Salem).\n“Para todos fue una sorpresa porque el favorito era Palmeiras”. Las palabras de Luis Enrique marcan un poco la manera en la que Mamelodi Sundowns llega a la final de la Intercontinental de este miércoles frente al PSG, bicampeón de Europa: un equipo que, sin hacer mucho ruido y luego de eliminar al Verdao en las semifinales , está simplemente a un partido de lograr algo histórico, ser el primer equipo africano en ganar la Copa . Aunque en el fútbol local está lejos de ser una sombra...\nUbicado en Pretoria, capital administrativa y ejecutiva de Sudáfrica, Mamelodi hace años que pisa fuerte. Tanto en su país como en el continente: es el máximo campeón de la liga local, con 18 títulos (en la actual está puntero) y también ganó dos veces la Champions africana (2016 y 2026). Ah, y hasta jugó el Mundial de Clubes del año pasado: casi le saca un empate al Borussia Dortmund (comenzó ganando y perdió 4-3) e igualó con Fluminense en una fase de grupos en la que quedó afuera.\nTampoco se trata de un equipo de moda. Desde sus comienzos como club de fútbol, hace 56 años, creció de tal manera que se posicionó como un gigante del continente . Hay detalles que lo justifican. Juega en el estadio Loftus Versfeld (recinto histórico del rugby y sede de varios torneos internacionales) que tiene capacidad para casi 50.000 personas (entraría en un top cinco en Argentina en ese aspecto) y su plantel es la base del seleccionado nacional .\nSí, porque hay varios de los que vienen de ser titulares ante Palmeiras que disputaron la Copa del Mundo con Sudáfrica : Ronwen Williams (arquero y figura en la tanda ante el Verdao), Aubrey Modiba, Khulumani Ndamane, Teboho Mokoena y Thabang Matuludi.\nA ellos se les suman Iqraam Rayners y Themba Zwane, quienes fueron suplentes en la semi y visten la camiseta de la selección. Y hay dos casos particulares que también jugaron el Mundial : Khuliso Mudau, quien no viajó junto al plantel , y Jayden Adams, futbolista que jugaba en el Mamelodi pero pocos días después de la cita FIFA fue encontrado sin vida.\nAl toque característico africano, con apodos llamativos (Bafana ba Style -chicos con estilo- y The Brazilians -por el color amarillo de la camiseta-) y bailes, se le suma también una p",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/mamelodi-sundowns-detras-copa-intercontinental-psg-sudafrica_0_cOrDwWUBie.html"
     },
-    "n_slides": 4,
-    "meta": {}
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/mamelodi-sundowns-detras-copa-intercontinental-psg-sudafrica_0_cOrDwWUBie.html"
+    }
    }
   }
  ],
@@ -4364,19 +4362,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4e341-Hj76j43kT4RCLS/4W6jodppV6l8\"",
-   "modified": "Tue, 15 Dec 2026 18:19:40 GMT",
+   "etag": "W/\"4e341-hLhtQQ+CUzb0mxYCQmsAm+eOJks\"",
+   "modified": "Tue, 15 Dec 2026 18:27:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24af-OKATkhfNIuXjD74Bg382Kv5pudI\"",
+   "etag": "W/\"24c2-8yMB6HP9GU5aQCFmPJKKXIrPFKY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "marca": {
@@ -4384,15 +4382,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c01c-8zold8NraI+hG6N/9kfVCvoB7FU\"",
+   "etag": "W/\"bfd3-/acD2HS2PSzf+E8eZd4QmrBdTP0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "espn": {
@@ -4408,7 +4406,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4416,15 +4414,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5d510393a894d72f6a2aeeb905ca7d25\"",
-   "modified": "Tue, 15 Dec 2026 18:00:09 GMT",
+   "etag": "W/\"408e617c7b4f7f0105b70f2bb41e9b8d\"",
+   "modified": "Tue, 15 Dec 2026 18:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4432,23 +4430,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-81Ows0sp3m7yzWcW6x7o7jxQku8\"",
-   "modified": "Tue, 15 Dec 2026 18:15:24 GMT",
+   "etag": "W/\"225a9-dxTfcicnavE51ihvggWwIMykB34\"",
+   "modified": "Tue, 15 Dec 2026 18:23:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81580-bLcsndzI1vs/sBFae1YAQDgOAG0\"",
-   "modified": "Tue, 15 Dec 2026 18:17:12 GMT",
+   "etag": "W/\"7feae-J2z4mZBIn4g1C1d7NewmlfPpohg\"",
+   "modified": "Tue, 15 Dec 2026 18:29:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -4456,7 +4454,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:20:31Z",
+   "last_try_at": "2026-12-15T18:30:33Z",
    "alerted": false
   }
  },
@@ -4793,7 +4791,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 74,
+    "clasificacion": 76,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -5259,21 +5257,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "River, en familia: todos los posteos de los jugadores y dirigentes con sus seres queridos tras el título",
-   "at": "2026-12-13T18:20:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con la consagración de Italia: ¿cómo quedó la tabla de títulos en el Mundial Sub 17?",
-   "at": "2026-12-13T18:20:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con Zunino como árbitro, Italia le ganó a España y se consagró campeón del Mundial Sub 17",
-   "at": "2026-12-13T18:20:47Z",
-   "status": "descartada"
-  },
   {
    "title": "Crystal Palace - Manchester United, en directo: Premier League, hoy en vivo",
    "at": "2026-12-13T18:40:41Z",
@@ -9612,6 +9595,41 @@
   {
    "title": "Hamilton y Leclerc despidieron a Vasseur: los emotivos mensajes de los pilotos de Ferrari",
    "at": "2026-12-15T18:20:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Esto es lo que ingresa el Real Madrid en concepto de derechos audiovisuales",
+   "at": "2026-12-15T18:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Camello mantiene la incógnita sobre su futuro en el Rayo: \"La respuesta me la guardo para mí\"",
+   "at": "2026-12-15T18:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El detrás del Mamelodi que va por la hazaña vs. PSG: supercampeón en Sudáfrica, estadio histórico y plantel de selección",
+   "at": "2026-12-15T18:31:01Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El detrás del Mamelodi que va por la hazaña vs. PSG: supercampeón en Sudáfrica, estadio histórico y plantel de selección",
+   "at": "2026-12-15T18:30:33Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Gabriel Moscardo, operado con éxito en Doha por los médicos del PSG",
+   "at": "2026-12-15T18:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Enrique pone a Alcaraz como ejemplo y lanza un aviso antes de la final ante el Mamelodi",
+   "at": "2026-12-15T18:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La niebla, protagonista en la previa del Zaragoza - Barça",
+   "at": "2026-12-15T18:30:33Z",
    "status": "descartada"
   }
  ],
