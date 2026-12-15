@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T16:41:21Z",
+ "updated_at": "2026-12-15T16:50:31Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -84,6 +84,14 @@
    },
    {
     "key": "NEWS:1dbb440c22e7491ea17518c8bf66e983f699ad7f",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:dbf251a6cbd982838b61c8fac28236f6a1828c5e",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
     "reason": "caducado en cola"
    }
   ],
@@ -1293,381 +1301,6 @@
   }
  },
  "jobs": {
-  "POST:2494142": {
-   "dedupe_key": "POST:2494142",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-13T16:22:31Z",
-   "updated_at": "2026-12-13T16:41:28Z",
-   "title": "Arsenal 4-1 Bournemouth",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-13T22:10:27Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Arsenal 4-1 Bournemouth",
-      "cuerpo": "Final del partido",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Goles y hechos clave",
-      "cuerpo": "",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Estadísticas",
-      "cuerpo": "",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así está la tabla",
-      "cuerpo": "Seguinos para la previa del próximo partido",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "🔚 Final: Arsenal 4-1 Bournemouth\nEnglish Premier League\n⚽ Kai Havertz 9', James Hill 32'\n\n¿Qué te pareció el partido? 👇",
-    "hashtags": [
-     "arsenal",
-     "bournemouth",
-     "englishpremierleague",
-     "futbol",
-     "paraguay"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "fixture_id": 2494142,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T14:00:00Z",
-    "hora_py": "11:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Emirates Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133604,
-     "name": "Arsenal",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-    },
-    "away": {
-     "id": 134301,
-     "name": "Bournemouth",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
-    },
-    "goals": {
-     "home": 4,
-     "away": 1
-    },
-    "penalties": null,
-    "events": [
-     {
-      "minute": "9",
-      "type": "penalty",
-      "player": "Kai Havertz",
-      "team": "home"
-     },
-     {
-      "minute": "32",
-      "type": "goal",
-      "player": "James Hill",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 31,
-      "played": 14,
-      "highlight": true
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 28,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 26,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Brentford",
-      "team_id": 134355,
-      "points": 25,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 24,
-      "played": 14,
-      "highlight": false
-     }
-    ],
-    "next": null
-   },
-   "caption_ig": "🔚 Final: Arsenal 4-1 Bournemouth\nEnglish Premier League\n⚽ Kai Havertz 9', James Hill 32'\n\n¿Qué te pareció el partido? 👇\n\n💬 ¿Vos qué decís? Te leemos.\n\n#arsenal #bournemouth #englishpremierleague #futbol #paraguay · ref D429\n\n📷 Foto: Tomfal001 (CC0, Wikimedia Commons) · editadas",
-   "caption_fb": "🔚 Final: Arsenal 4-1 Bournemouth\nEnglish Premier League\n⚽ Kai Havertz 9', James Hill 32'\n\n¿Qué te pareció el partido? 👇\n\n💬 ¿Vos qué decís? Te leemos.\n\n#arsenal #bournemouth #englishpremierleague\n\n📷 Foto: Tomfal001 (CC0, Wikimedia Commons) · editadas",
-   "ref": "D429",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494142/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/1-1797178957.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/2-1797178959.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/3-1797178960.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494142/4-1797178962.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136473466651712",
-    "18136473493651712",
-    "18136473514651712",
-    "18136473532651712"
-   ],
-   "ig_container": "18136473550651712",
-   "ig_media_id": "17934075267436248",
-   "ig_permalink": "https://www.instagram.com/p/Dg5VK3XjAWz/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099498439581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-13T16:41:18Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17893428846475572",
-   "story_at": "2026-12-13T17:21:40Z",
-   "approval": "APPROVED",
-   "approval_token": "d4294cc42c14",
-   "approval_msg_id": 434,
-   "approval_sent_at": "2026-12-13T16:22:47Z",
-   "approval_decided_at": "2026-12-13T16:40:36Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:2494144": {
-   "dedupe_key": "POST:2494144",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-13T16:30:53Z",
-   "updated_at": "2026-12-13T16:42:09Z",
-   "title": "Brighton and Hove Albion 2-1 Everton",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-13T22:10:27Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Brighton and Hove Albion 2 - 1 Everton",
-      "cuerpo": "Final del encuentro en el American Express Stadium por la Fecha 15 de la English Premier League.",
-      "dato_destacado": "2 - 1"
-     },
-     {
-      "titulo": "Hechos clave del partido",
-      "cuerpo": "Pascal Groß anotó para el equipo local a los 21 minutos del encuentro.",
-      "dato_destacado": "Minuto 21"
-     },
-     {
-      "titulo": "Datos del partido",
-      "cuerpo": "Estadísticas generales del enfrentamiento disputado en la English Premier League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Posiciones en la tabla",
-      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 5 con 24 puntos jugados 14 partidos.",
-      "dato_destacado": "Puesto 5"
-     }
-    ],
-    "caption": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?",
-    "hashtags": [
-     "Brighton",
-     "Everton",
-     "PremierLeague",
-     "FútbolInglés",
-     "Fecha15"
-    ],
-    "datos_usados": [
-     "Brighton and Hove Albion 2 - 1 Everton",
-     "Gol de Pascal Groß en el minuto 21",
-     "Brighton en el puesto 5 con 24 puntos",
-     "Fecha 15 de la English Premier League"
-    ]
-   },
-   "data": {
-    "fixture_id": 2494144,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T14:00:00Z",
-    "hora_py": "11:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "American Express Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133619,
-     "name": "Brighton and Hove Albion",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-    },
-    "away": {
-     "id": 133615,
-     "name": "Everton",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 1
-    },
-    "penalties": null,
-    "events": [
-     {
-      "minute": "21",
-      "type": "goal",
-      "player": "Pascal Groß",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 28,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 26,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Brentford",
-      "team_id": 134355,
-      "points": 25,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 24,
-      "played": 14,
-      "highlight": true
-     }
-    ],
-    "next": null
-   },
-   "caption_ig": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?\n\n🔖 Guardalo para después.\n\n#Brighton #Everton #PremierLeague #FútbolInglés #Fecha15 · ref C69A\n\n📷 Foto: Austiñobobbiño (CC BY 4.0, Wikimedia Commons) · editadas",
-   "caption_fb": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?\n\n🔖 Guardalo para después.\n\n#Brighton #Everton #PremierLeague\n\n📷 Foto: Austiñobobbiño (CC BY 4.0, Wikimedia Commons) · editadas",
-   "ref": "C69A",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494144/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/1-1797179460.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/2-1797179462.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/3-1797179463.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494144/4-1797179465.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136473748651712",
-    "18136473880651712",
-    "18136473901651712",
-    "18136473919651712"
-   ],
-   "ig_container": "18136474024651712",
-   "ig_media_id": "18006911171808456",
-   "ig_permalink": "https://www.instagram.com/p/Dg5VQfujJJ3/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099499003581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-13T16:42:01Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18115739492221040",
-   "story_at": "2026-12-13T17:21:54Z",
-   "approval": "APPROVED",
-   "approval_token": "c69a59e5075b",
-   "approval_msg_id": 440,
-   "approval_sent_at": "2026-12-13T16:31:11Z",
-   "approval_decided_at": "2026-12-13T16:40:37Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410": {
    "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410",
    "pillar": "HISTORIA_DATO",
@@ -4679,83 +4312,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:dbf251a6cbd982838b61c8fac28236f6a1828c5e",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T16:42:46Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:dbf251a6cbd982838b61c8fac28236f6a1828c5e",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T16:42:46Z",
-    "title": "Sentido último adiós a Pablo Ornaque",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Sentido último adiós a Pablo Ornaque",
-     "summary": "Este martes Pablo Ornaque Vaquero ( 1940-2026 ), exdirectivo del RCD Espanyol y candidato a la presidencia del club perico en 1989, ha recibido el último adiós en su Barcelona natal, de la que el también coleccionista y reconocido especialista en museología deportiva se declaró siempre un profundo enamorado.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-15T13:42:46Z",
-     "texto_fuente": "Este martes Pablo Ornaque Vaquero (1940-2026), exdirectivo del RCD Espanyol y candidato a la presidencia del club perico en 1989, ha recibido el último adiós en su\nEste martes Pablo Ornaque Vaquero ( 1940-2026 ), exdirectivo del RCD Espanyol y candidato a la presidencia del club perico en 1989, ha recibido el último adiós en su Barcelona natal, de la que el también coleccionista y reconocido especialista en museología deportiva se declaró siempre un profundo enamorado.\nCristina Cubero , subdirectora de Mundo Deportivo , ha representado a este diario en el sentido velatorio que ha tenido lugar en el Tanatorio Mémora San Gervasi y en el que sus hijos, Héctor, Omar, Seida y Zusnia , han recibido el cariño de los seres más queridos de Ornaque . Entre ellos, familiares, amigos y personalidades del ámbito deportivo, con presencia de la familia Samaranch .\nPor parte del Espanyol , han estado Rafa Marañón , consejero y exfutbolista, y los también exjugadores y actuales embajadores de la entidad blanquiazul, Toni Blanch e Iñaki Pérez de Arrilucea.\nTal era la vinculación de Ornaque con el Espanyol que su ceremonia de despedida estuvo presidida por una fotografía suya en el histórico estadio de Sarrià con dos rosas, una blanca y otra azul. Incluso su familia, presente el lunes en un RCDE Stadium donde se guardó un respetuoso minuto de silencio en memoria de Pablo , recordaba con cariño cómo el equipo de sus amores lo despidió con un partido que fue pura esencia perica.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261215/1004263378/sentido-ultimo-adios-pablo-ornaque.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261215/1004263378/sentido-ultimo-adios-pablo-ornaque.html"
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T16:48:27Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T16:48:27Z",
-    "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
-     "summary": "Entrando ya en los últimos partidos del año 2026, se puede ir haciendo balance del rendimiento de algunos equipos y jugadores. Un buen medidor de cómo está yendo la campaña es la página especializada en valores de mercado, Transfermarkt, que va actualizando la cotización de los futbolistas dependiendo de sus actuaciones partido a partido.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Yamal"
-     ],
-     "published": "2026-12-15T13:48:27Z",
-     "texto_fuente": "Entrando ya en los últimos partidos del año 2026, se puede ir haciendo balance del rendimiento de algunos equipos y jugadores. Un buen medidor de cómo está yendo la\nEntrando ya en los últimos partidos del año 2026, se puede ir haciendo balance del rendimiento de algunos equipos y jugadores. Un buen medidor de cómo está yendo la campaña es la página especializada en valores de mercado, Transfermarkt, que va actualizando la cotización de los futbolistas dependiendo de sus actuaciones partido a partido.\nEn este contexto y aprovechando que la temporada está cerca de llegar al ecuador, el medio ha actualizado la cotización de los futbolistas de LaLiga y, con ello, los del FC Barcelona , donde hay una gran sorpresa. Lamine Yamal , con 19 años, se ha convertido en el jugador con mayor tasación en la historia de la página, llegando a un valor de 250 millones de euros tras revalorizarse con 30 millones más este diciembre.\nEsta cifra supera en 30 millones el valor de Haaland , que también fue actualizado recientemente con un valor de mercado de 220 millones de euros, el segundo más alto en la historia de la página. Cierra el podio Mbappé en la temporada 2018-19, en la que el francés logró una cotización de 200 millones, misma cifra que Vinicius en la campaña 2024-25 y que Michael Olise y Jude Bellingham , ambos con un valor de 200 'kilos' también.\nCon este nuevo reajuste de 'precios', Transfermark también ha variado el valor de otros futbolistas azulgranas. El temporadón de Fermín está haciendo que siga al alza en estos parámetros, teniendo ya un valor de 120 millones (10 más). Xavi Espart está ya valorado en 45 kilos (+20), Bernal , 50 millones (+10) y Brian Fariñas también ha aumentado de valor, con un precio actual de 10 millones (+5).",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263399/lamine-yamal-convierte-jugador-caro-historia.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263399/lamine-yamal-convierte-jugador-caro-historia.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5234,19 +4790,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"47b3d-nxEFrSTsvpZ2ZA0T98kIuV7afbk\"",
-   "modified": "Tue, 15 Dec 2026 16:38:52 GMT",
+   "etag": "W/\"48e38-Q/bi65b8nz8tMvNWJg1TeRO1c6U\"",
+   "modified": "Tue, 15 Dec 2026 16:49:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2499-1BQUhbWifOesvH7LcoPFfACniaU\"",
+   "etag": "W/\"243e-Pwp/MijvY++DGu01rM01EHTU7k0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "marca": {
@@ -5254,7 +4810,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "as": {
@@ -5262,7 +4818,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "espn": {
@@ -5278,15 +4834,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"443d-o2C0fGd2tHM2R3rJdafV10u+laQ\"",
+   "etag": "W/\"443a-sHNbzRWU+mhrMtqNJOawIEoaAw8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5294,7 +4850,7 @@
    "modified": "Tue, 15 Dec 2026 16:30:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "bbc": {
@@ -5302,23 +4858,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f24d-8Ks0G3RqXxAX5SlQXjn4iibiHAM\"",
-   "modified": "Tue, 15 Dec 2026 16:33:13 GMT",
+   "etag": "W/\"1f24d-ZUhyPNPhrmLKwXWwogRjYrWqmQU\"",
+   "modified": "Tue, 15 Dec 2026 16:46:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"788d1-EHC/xgXjxneTqCKeX54CN9+UHp0\"",
-   "modified": "Tue, 15 Dec 2026 16:38:20 GMT",
+   "etag": "W/\"788d1-2A6A/cOPptyUYpusTd1XJ6IOqSk\"",
+   "modified": "Tue, 15 Dec 2026 16:46:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -5326,7 +4882,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:40:36Z",
+   "last_try_at": "2026-12-15T16:50:28Z",
    "alerted": false
   }
  },
@@ -6129,71 +5685,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Córdoba - Castellón, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Sociedad - Getafe, en directo: LaLiga EA Sports hoy en vivo",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arsenal volvió al triunfo y le sacó seis de ventaja al City en la Premier",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Granada - Girona, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oblak: “Esto no puede pasar, no nos pueden meter goles así”",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carles Manso: “Si el equipo baja un poco el nivel sufre mucho”",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liga Nacional: ganaron Olímpico, Platense e Independiente Oliva",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Qué largo parece el invierno",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Más expulsiones que ocasiones entre Eibar y Sporting",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Paso gigante de la Lazio",
-   "at": "2026-12-13T16:42:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del Arsenal vs Bournemouth, jornada 15 de Premier League",
-   "at": "2026-12-13T16:46:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del Brighton vs Everton, jornada 15 de Premier League",
-   "at": "2026-12-13T16:46:51Z",
-   "status": "descartada"
-  },
   {
    "title": "Parma - Fiorentina, en directo: Serie A, hoy en vivo",
    "at": "2026-12-13T17:00:37Z",
@@ -10603,6 +10094,21 @@
    "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
    "at": "2026-12-15T16:40:36Z",
    "status": "encolada"
+  },
+  {
+   "title": "El Trofeo de Campeones se adelantó de horario: los motivos",
+   "at": "2026-12-15T16:50:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Relatora de la ONU pide a Lula “salvar la vida” de futbolista brasileña presa en Rusia",
+   "at": "2026-12-15T16:50:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "QPR boss wants VAR in Championship for specific scenarios",
+   "at": "2026-12-15T16:50:31Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
