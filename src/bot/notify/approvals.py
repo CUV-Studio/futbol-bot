@@ -327,6 +327,9 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
             feedback.record(ctx.state, job)
             status = job.approval
             applied += 1
+            if job.approval == "REJECTED":
+                from ..pillars import fotos_tg as _ft
+                _ft.rejected_note(ctx, job)
         _answer(ctx, http, base, str(cq.get("id", "")), STATUS_TEXT[status].split(":")[0])
         _edit_status(ctx, msg.get("message_id"), status, http=http)
     return applied
@@ -415,6 +418,9 @@ def _text_decision(ctx: Context, http: httpx.Client, base: str, m: dict[str, Any
     job.reject_reason = reason
     job.reject_note = note if job.approval == "REJECTED" else ""
     feedback.record(ctx.state, job)
+    if job.approval == "REJECTED":
+        from ..pillars import fotos_tg as _ft
+        _ft.rejected_note(ctx, job)
     log.info("pieza %s: %s por mensaje%s", job.dedupe_key, job.approval, f" ({reason})" if reason else "")
     # al rechazar sin motivo, se ofrece elegir uno (opcional): así el bot aprende qué imágenes no gustan
     ask = job.approval == "REJECTED" and not reason

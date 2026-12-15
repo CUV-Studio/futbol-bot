@@ -511,3 +511,27 @@ def test_foto_suelta_con_carpeta_explicita_no_se_asocia(ctx: Context, tmp_path: 
     _mock_file(_img())
     _poll(ctx, 85, _photo_msg(67, "foto: olimpia | crédito: X"))
     assert list((ctx.store.root / "fotos" / "olimpia").glob("*.jpg")) and ctx.state.fotos_pedidas
+
+
+def test_no_pide_foto_de_un_club(tmp_path: Path) -> None:
+    v = _visuals(tmp_path, [tmp_path / "fotos"])
+    assert v.missing_people(["Mamelodi Sundowns", "Boca Juniors", "Edu Nascimento"], {}) == ["Edu Nascimento"]
+
+
+@respx.mock
+def test_rechazar_una_pieza_que_espera_foto_avisa_y_la_foto_la_rearma(ctx: Context, tmp_path: Path) -> None:
+    r, job = _opened(ctx, tmp_path)
+    texts = [json.loads(c.request.content).get("text", "") for c in r["msg"].calls]
+    assert any("NO toques ❌" in t for t in texts)
+    # ❌ por texto sobre la pieza: se cancela, pero el bot avisa que con la foto se rearma
+    _poll(ctx, 90, {"message_id": 70, "chat": {"id": 4242}, "text": "No"})
+    assert job.approval == "REJECTED"
+    JobRunner(ctx).advance(job, cand(ctx, n=2))
+    assert job.state == JobState.FAILED
+    texts = [json.loads(c.request.content).get("text", "") for c in r["msg"].calls]
+    assert any("Quedó cancelada" in t for t in texts)
+    # la foto con crédito llega después: rehace la pieza rechazada
+    _mock_file(_img())
+    _poll(ctx, 91, _photo_msg(71, "Crédito: BBC"))
+    assert job.state == JobState.WRITTEN and job.approval == "" and not ctx.state.fotos_pedidas
+    assert len(list((ctx.store.root / "fotos" / "edu-nascimento").glob("*.jpg"))) == 1

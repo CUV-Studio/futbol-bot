@@ -89,3 +89,8 @@ Si el bot preguntó «¿Tenés foto de X?» y mandás la foto **sin responder** 
 - Sin crédito: pregunta «¿Es para la pieza #código de X?». Respondé con «crédito: …» (también sirve una frase como
   «para el contenido de X. Crédito: BBC»). Un texto que solo trae el crédito toma el pedido más reciente.
 - Si el pie trae carpeta explícita («foto: olimpia | crédito: …») se respeta y no se asocia.
+
+## ❌ mientras se espera una foto
+El pedido de foto avisa «NO toques ❌: cancela la pieza». Si igual se rechaza, el bot lo avisa y, dentro de las
+24 h, una foto con crédito rearma la pieza rechazada. Los nombres de clubes («Mamelodi Sundowns», «Boca Juniors»)
+no se piden como foto de persona: usan el escudo.

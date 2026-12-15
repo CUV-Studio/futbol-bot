@@ -38,7 +38,8 @@ FOOTBALL_TERMS = re.compile(r"\b(futbol|football|soccer|fussball|calcio|futebol|
 # Nombres que no son una persona (ligas, selecciones, federaciones…): no se les pide foto al editor
 ORG_WORDS = re.compile(r"\b(liga|copa|campeonato|torneo|federacion|asociacion|confederacion|conmebol|fifa|apf|uefa|"
                        r"seleccion|club|futbol|football|premier|serie|bundesliga|mundial|eliminatorias|clasico|"
-                       r"libertadores|sudamericana|champions|division|real madrid|united|city|sporting|deportivo)\b")
+                       r"libertadores|sudamericana|champions|division|real madrid|united|city|sporting|deportivo|fc|cf|sc|ac|"
+                       r"athletic|atletico|juniors|rovers|wanderers|sundowns|boys|stars|rangers)\b")
 UA = "football-news-bot/1.0 (open-source; contacto en el repositorio)"
 FOOTBALL_OCCUPATIONS = {"Q937857", "Q628099"}   # futbolista, entrenador de fútbol
 HUMAN = "Q5"
