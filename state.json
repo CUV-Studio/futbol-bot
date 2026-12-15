@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T17:50:35Z",
+ "updated_at": "2026-12-15T18:00:48Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.078496,
-  "apifootball_remaining": 98,
+  "ia_costo_lista_usd": 0.079319,
+  "apifootball_remaining": 97,
   "discarded": [
    {
     "key": "NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759",
@@ -97,11 +97,15 @@
    {
     "key": "NEWS:566daf338aeaa9e15852aefd484526bffa09e498",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:19c81491a41020bb59c66d28a21cf66a0fd047fc",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 22
+  "news_classified": 23
  },
  "tasks": {
   "maintenance": {
@@ -125,9 +129,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-14",
+   "last_done_date_py": "2026-12-15",
    "attempts": 0,
-   "last_attempt_at": "2026-12-14T18:00:49Z"
+   "last_attempt_at": "2026-12-15T18:00:40Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-14",
@@ -1208,7 +1212,7 @@
    "paraguayo": true,
    "last_poll_at": "2026-12-15T13:50:32Z",
    "kickoff_utc": "2026-12-15T11:00:00Z",
-   "status": "NS",
+   "status": "FT",
    "home": "Genoa U20",
    "away": "Cagliari U20",
    "finished_seen_at": null,
@@ -1217,7 +1221,7 @@
    "date_py": "2026-12-15",
    "data": {
     "fixture_id": 1569479,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-15T11:00:00Z",
     "hora_py": "08:00",
     "fecha_py": "martes 15/12",
@@ -1243,8 +1247,8 @@
      "logo": "https://media.api-sports.io/football/teams/24727.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 6,
+     "away": 0
     },
     "penalties": {
      "home": null,
@@ -3871,46 +3875,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:19c81491a41020bb59c66d28a21cf66a0fd047fc",
-   "pillar": "NOTICIA",
-   "priority_score": 85,
-   "expires_at": "2026-12-15T18:00:08Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:19c81491a41020bb59c66d28a21cf66a0fd047fc",
-    "pillar": "NOTICIA",
-    "priority_score": 85,
-    "expires_at": "2026-12-15T18:00:08Z",
-    "title": "Messi, MVP de la MLS por tercera vez consecutiva: otro récord, casi el 80% de los votos y \"me hubiese gustado ganar le torneo\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Messi, MVP de la MLS por tercera vez consecutiva: otro récord, casi el 80% de los votos y \"me hubiese gustado ganar le torneo\"",
-     "summary": "El capitán de Inter Miami fue elegido como el jugador más valioso de la temporada 2026 y se convirtió en el primero en ganar tres premios Landon Donovan seguidos. También se quedó con el Botín de Oro.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Lionel Messi",
-      "Inter Miami",
-      "MLS"
-     ],
-     "published": "2026-12-15T15:00:08Z",
-     "texto_fuente": "El capitán de Inter Miami fue elegido como el jugador más valioso de la temporada 2026 y se convirtió en el primero en ganar tres premios Landon Donovan seguidos. También se quedó con el Botín de Oro.\nLionel Messi no se cansa de hacer historia en Estados Unidos. El capitán de Inter Miami fue elegido como el MVP de la MLS 2026 y consiguió un récord que nadie había alcanzado: se convirtió en e l primer futbolista en ganar el Premio Landon Donovan al Jugador Más Valioso en tres temporadas consecutivas. Después de quedarse con el reconocimiento en 2024 y 2025, el argentino volvió a ser el más destacado de la liga y confirmó su dominio en el fútbol estadounidense.\nLa elección también dejó en claro la diferencia que sacó sobre el resto. Messi obtuvo el 81,58% de los votos de los medios de comunicación, el 78,33% de los jugadores y el 77,42% de los clubes. El resultado global fue del 79,11% , es decir, prácticamente ocho de cada diez votos. Una ventaja contundente para el rosarino, que terminó por delante de Hany Mukhtar (Nashville SC), Evander (FC Cincinnati), Guilherme (Houston Dynamo) y Cavan Sullivan (Philadelphia Union).\n\"Me hubiese gustado ganar la MLS como el año pasado\", arrancó diciendo Leo, todavía lemantando no poder repetir el título con su club, pero ya con el premio al MVP en sus manos. Y siguió: \"Siempre digo que los premios colectivos son mucho más importantes que los individuales, pero no quería dejar de agradecer a toda la gente que me votó, que decidió que gane el premio al mejor jugador\".\nEl capitán del Inter Miami agradeció por ganar su tercer premio consecutivo al Mejor Jugador, aunque reconoció que quedó la deuda de no haber conquistado la MLS esta temporada. (MLS)\n\"Es el tercero consecutivo y es un reconocimiento muy lindo. Les quería agradecer a todos, a mis compañeros, a la gente del club, al Inter Miami, a la familia del Inter Miami, que este año no pudimos conseguir el objetivo, que sabemos que están siempre, que estuvieron durante todo el año en los buenos y malos momentos. Sabemos que fuimos un equipo irregular este año, pero esperamos el año que viene poder hacerlo mejor y cumplir los objetivos todos juntos. Les mando un abrazo muy grande y muchas gracias\", completó el argentino de 39 años e incontables premios.\nLos números explican buena parte del reconocimiento. Durante la temporada regular 2026, Messi disputó 31 partidos, convirtió 26 goles y entregó 17 asistencias . En total, fueron 43 contribuciones de gol , la tercera cifra má",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/messi/lionel-messi-mvp-mls-2026-tercera-consecutiva-inter-miami_0_qDR0g1vok5.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/messi/lionel-messi-mvp-mls-2026-tercera-consecutiva-inter-miami_0_qDR0g1vok5.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -4395,19 +4359,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4d618-+5TwKMVW7V5BB80mwNcMqCcbHZM\"",
-   "modified": "Tue, 15 Dec 2026 17:49:01 GMT",
+   "etag": "W/\"4d618-wVYUd4sKhui7/TPwHnbjPbuJ0r0\"",
+   "modified": "Tue, 15 Dec 2026 17:59:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2391-nuBYG4/dlzRdR7E++RBith4ERLc\"",
+   "etag": "W/\"23d3-aFEbzk1HzNv471y1HLA/xOKlu0I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -4415,15 +4379,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c01b-ffVE2KuYUK4u8ohFqRvz3tZsGs0\"",
+   "etag": "W/\"c01b-MdKIDyShCpuJqKveEz1lccmHU9U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -4439,7 +4403,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "as_int": {
@@ -4447,7 +4411,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4455,7 +4419,7 @@
    "modified": "Tue, 15 Dec 2026 17:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4463,23 +4427,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-h7mR5SKh+PZajR9XHjtrFJS0fCU\"",
-   "modified": "Tue, 15 Dec 2026 17:47:23 GMT",
+   "etag": "W/\"225a9-l+aw5MCk4jklnfojJaI3b+fBlM0\"",
+   "modified": "Tue, 15 Dec 2026 17:57:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e4be-ZHO88tgl6og0GiqaF1XUuIdnNMo\"",
-   "modified": "Tue, 15 Dec 2026 17:49:40 GMT",
+   "etag": "W/\"7eed7-fRIdd0AiytAxQOM1GOa6StUhEiI\"",
+   "modified": "Tue, 15 Dec 2026 17:55:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4487,7 +4451,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:50:28Z",
+   "last_try_at": "2026-12-15T18:00:42Z",
    "alerted": false
   }
  },
@@ -4824,7 +4788,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 72,
+    "clasificacion": 73,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -9643,6 +9607,21 @@
   {
    "title": "El impactante accidente que sufrió Tiziano Gravier en un entrenamiento: \"La saqué barata\"",
    "at": "2026-12-15T17:48:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Le atajó un penal a su novia en el clásico de San Pablo, se lo gritó y dijo \"nuestra relación es fuera de la cancha\"",
+   "at": "2026-12-15T18:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "What now as Dundee search for eighth manager in eight years?",
+   "at": "2026-12-15T18:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La respuesta oficial de Talleres sobre el revés judicial por el caso Pavón-Boca",
+   "at": "2026-12-15T18:00:42Z",
    "status": "descartada"
   }
  ],
