@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T12:20:50Z",
+ "updated_at": "2026-12-15T12:30:54Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.04827,
+  "ia_costo_lista_usd": 0.053633,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -36,6 +36,10 @@
    },
    {
     "key": "NEWS:2cdcefdb5e30c574ef3e80f80dcdadd5b860e8b6",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:860e8cef95b00d79ffcb14cd704b8e52c1051d43",
     "reason": "caducado en cola"
    }
   ],
@@ -5277,44 +5281,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:860e8cef95b00d79ffcb14cd704b8e52c1051d43",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T12:29:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:860e8cef95b00d79ffcb14cd704b8e52c1051d43",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T12:29:00Z",
-    "title": "Criba en las sedes españolas… y Marruecos se ofrece para tener más",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Criba en las sedes españolas… y Marruecos se ofrece para tener más",
-     "summary": "Los países organizadores del Mundial 2030 ya saben que FIFA baraja 16 sedes como máximo. Vieron problemas con varias españolas. Marruecos ha llegado a poner sobre la mesa tener más.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Mundial"
-     ],
-     "published": "2026-12-15T09:29:00Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/mundial/criba-en-las-sedes-espanolas-y-marruecos-se-ofrece-para-tener-mas-f202612-n/"
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/mundial/criba-en-las-sedes-espanolas-y-marruecos-se-ofrece-para-tener-mas-f202612-n/"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:19dda0532afd0a2b0ea531b8e0370ff06ddd9e4f",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5701,19 +5667,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4115a-6i4z9knf+sVsIzHo7I7/Y+rukjE\"",
-   "modified": "Tue, 15 Dec 2026 12:19:04 GMT",
+   "etag": "W/\"4115a-CIn68IC5i/e3UZ7u1jWhYFCZx+o\"",
+   "modified": "Tue, 15 Dec 2026 12:30:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2373-jqOSEfMFFihS0izbRnfxLEKxxIM\"",
+   "etag": "W/\"2338-6yx/c1vwlrbrMGoNPZxF8NPACso\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "marca": {
@@ -5721,7 +5687,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "as": {
@@ -5729,7 +5695,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "espn": {
@@ -5745,23 +5711,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4654-XybMRrBHOGO2S92WYD1Mr1DGXDY\"",
+   "etag": "W/\"4657-TjDeR/ZYLjOlvc/BK3Nd7fKPCAU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8d7dbda121835a7be68047686ac28970\"",
-   "modified": "Tue, 15 Dec 2026 12:00:13 GMT",
+   "etag": "W/\"f4db52871b565a733e36d8040218b280\"",
+   "modified": "Tue, 15 Dec 2026 12:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5769,23 +5735,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19303-e+82V2Zr6oR152NqHSYMY1HLX9E\"",
-   "modified": "Tue, 15 Dec 2026 12:20:12 GMT",
+   "etag": "W/\"19303-INGIh+sQqKlR2uNG8fcA+2/wvZ8\"",
+   "modified": "Tue, 15 Dec 2026 12:29:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e9c1-eu49vuujCOPwkl6d5Xm5tJkmjM0\"",
-   "modified": "Tue, 15 Dec 2026 12:19:30 GMT",
+   "etag": "W/\"7e9c1-16l7mD/mm9PpIMQC/A0sS4cEqHM\"",
+   "modified": "Tue, 15 Dec 2026 12:25:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5793,7 +5759,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:20:44Z",
+   "last_try_at": "2026-12-15T12:30:36Z",
    "alerted": false
   }
  },
@@ -6130,7 +6096,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18,
+    "clasificacion": 20,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -6566,16 +6532,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Estiró la mala racha: Central nunca le pudo ganar una final a River ni a Boca",
-   "at": "2026-12-13T12:22:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ‘disparate’ del fútbol argentino",
-   "at": "2026-12-13T12:22:15Z",
-   "status": "descartada"
-  },
   {
    "title": "El accidente que sufrió Valentín Gómez y lo dejará afuera del Betis por varias semanas",
    "at": "2026-12-13T12:50:33Z",
@@ -10620,6 +10576,86 @@
    "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
    "at": "2026-12-15T12:20:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "River, hoy EN VIVO: el campeón vuelve al trabajo, la preventa vs. Belgrano y más noticias del martes 15 de diciembre",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"El Real Madrid tiene derecho a recomprarlo\"",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La decisión de la justicia que puede acelerar el primer refuerzo de Boca",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Unión está a un paso de tener nuevo director técnico: Diego Dabove",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca EN VIVO: el primer refuerzo, los pibes que vienen, los números de un año top y más de este martes 15 de diciembre",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Chelsea acelera por Samu tras su fulgurante vuelta y pese a su cláusula millonaria",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barça habilita la Sala París para firmar el libro de condolencias de Pasqual Maragall",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Se arrepienten\"",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La afición ya espera al Barça en Zaragoza",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Quique Álvarez: \"Tenemos la ilusión de ganar a un club de Primera\"",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Primera vez en Copa con la Real de Miguel Ángel Ortiz Arias",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Crece el lío con el Mundial 2030",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real dijo adiós a los canteranos y técnicos que abandonaron Zubieta en un bonito y completo acto",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"¿Mi renovación? Lo que le importa a la gente es que el equipo gane\"",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ya hay árbitro para el PSG-Mamelodi",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Yeray dice adiós a lo que queda de 2026",
+   "at": "2026-12-15T12:30:36Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -10790,7 +10826,31 @@
   "pausado": "",
   "hoy": {}
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Yeray dice adiós a lo que queda de 2026",
+   "at": "2026-12-15T12:30:36Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 75,
+   "categoria": "lesion",
+   "entidades": [
+    "Yeray",
+    "Athletic Club"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Yeray dice adiós a lo que queda de 2026",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261215/1004263333/yeray-dice-adios-queda-2026.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261215/1004263333/yeray-dice-adios-queda-2026.html",
+    "summary": "Yeray se pierde lo que resta de competición en 2026. El central rojiblanco sufre una lesión de carácter \"moderado\" en el sóleo de su pierna izquierda que le impedirá jugar los dos partidos que faltan este año, este jueves contra el Granada en los dieciseisavos de final de la Copa y el lunes 21 de diciembre contra el Betis en el último compromiso de Liga antes de las vacaciones navideñas.",
+    "published": "2026-12-15T11:38:27Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  }
+ ],
  "rate_limit_hits": [],
  "collab_pending": 0,
  "pedidos_voz": {},
@@ -10818,6 +10878,7 @@
   }
  },
  "fotos_pedidas": {},
+ "fotos_lote": {},
  "fotos_faltantes": {},
  "tg_update_offset": 960378508,
  "media_used": {
