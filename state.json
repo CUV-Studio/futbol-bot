@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T01:00:35Z",
+ "updated_at": "2026-12-15T01:10:33Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
@@ -121,6 +121,10 @@
    {
     "key": "POST:1575564",
     "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "NEWS:5f077d7bf7a3753021a9e8971b994b2a13700d08",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -5481,46 +5485,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:5f077d7bf7a3753021a9e8971b994b2a13700d08",
-   "pillar": "NOTICIA",
-   "priority_score": 85,
-   "expires_at": "2026-12-15T01:02:14Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:5f077d7bf7a3753021a9e8971b994b2a13700d08",
-    "pillar": "NOTICIA",
-    "priority_score": 85,
-    "expires_at": "2026-12-15T01:02:14Z",
-    "title": "Un merecido homenaje a nuestros campeones del mundo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Un merecido homenaje a nuestros campeones del mundo",
-     "summary": "La APF, encabezada por su presidente, Robert Harrison, brindó un reconocimiento a la Selección Paraguaya de Fútbol de Talla Baja por su histórica consagración en el Mundial de Marruecos 2026.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "apf_news"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Selección Paraguaya",
-      "APF",
-      "Robert Harrison"
-     ],
-     "published": "2026-12-14T22:02:14Z",
-     "texto_fuente": "La APF, encabezada por su presidente, Robert Harrison, brindó un reconocimiento a la Selección Paraguaya de Fútbol de Talla Baja por su histórica consagración en el Mundial de Marruecos 2026.\nEn una jornada marcada por la alegría y el orgullo de haber llevado la bandera paraguaya a la cima del fútbol mundial, la Asociación Paraguaya de Fútbol rindió un merecido homenaje a Los Karapé, quienes conquistaron el título mundial en Marruecos.\nEl encuentro estuvo encabezado por el presidente de la APF, Robert Harrison, acompañado por otras autoridades de la institución, quienes compartieron este momento especial con los futbolistas de la selección nacional.\nDurante el encuentro, el titular de la APF hizo entrega de una placa de reconocimiento al plantel albirrojo, en homenaje al esfuerzo y el mérito deportivo de un grupo que llenó de alegría a todo el pueblo paraguayo.\nLos Karapé alcanzaron la gloria mundial de manera invicta, ganando todos sus compromisos y coronando una gran campaña con el triunfo ante Marruecos, anfitrión de la competencia, en la final.\nLa conquista de nuestros representantes es un ejemplo de perseverancia, trabajo en equipo y amor por los colores de nuestro país, valores que nos identifican como paraguayos dentro y fuera de la cancha.\nCon este homenaje, la Asociación Paraguaya de Fútbol, bajo la gestión de su presidente, Robert Harrison, reafirma su compromiso con un fútbol inclusivo, que genere oportunidades para todos.\n¡Gracias, campeones, por esta enorme alegría y por demostrar que los sueños no tienen límites!",
-     "fuente": "APF",
-     "link": "https://www.apf.org.py/noticias/un-merecido-homenaje-a-nuestros-campeones-del-mundo"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.apf.org.py/noticias/un-merecido-homenaje-a-nuestros-campeones-del-mundo"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:82fe7a0e5d043add52557afaac78244fd9e5a05a",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5982,19 +5946,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3d270-dc0RmZCFXWef58sS2dXvs4/Znuk\"",
-   "modified": "Tue, 15 Dec 2026 00:53:52 GMT",
+   "etag": "W/\"3d270-mIYAXtOBHtRyqcBpALa3XHag5JM\"",
+   "modified": "Tue, 15 Dec 2026 01:06:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2289-92iSmgDaXbl4zTyKW2sE8Kkzvl4\"",
+   "etag": "W/\"2289-fHrbn9OVeQkJqSlobvz4jE0YVFw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "marca": {
@@ -6002,7 +5966,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "as": {
@@ -6010,7 +5974,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "espn": {
@@ -6026,7 +5990,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "as_int": {
@@ -6034,15 +5998,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e793412d63e0e7e32747e04896e89d7e\"",
-   "modified": "Tue, 15 Dec 2026 00:30:14 GMT",
+   "etag": "W/\"62ff0bc5d8fc73ad4a7b609b4577ee1a\"",
+   "modified": "Tue, 15 Dec 2026 01:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "bbc": {
@@ -6050,23 +6014,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-CWcliyDna1BR7Pl9NhV5/Nko2gU\"",
-   "modified": "Tue, 15 Dec 2026 01:00:06 GMT",
+   "etag": "W/\"1497a-McrVtuja6iYygFVKMh3x+15kwU8\"",
+   "modified": "Tue, 15 Dec 2026 01:05:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"926f1-ifF4E+F9nC6Wh7HWzE+TnaFo0P0\"",
-   "modified": "Tue, 15 Dec 2026 00:58:49 GMT",
+   "etag": "W/\"92bf9-uTbcVzX6Ehi1l1eI021JPG+2mRQ\"",
+   "modified": "Tue, 15 Dec 2026 01:10:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -6074,7 +6038,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:00:31Z",
+   "last_try_at": "2026-12-15T01:10:30Z",
    "alerted": false
   }
  },
