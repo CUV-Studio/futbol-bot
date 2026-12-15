@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T16:10:52Z",
+ "updated_at": "2026-12-15T16:20:43Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.072269,
+  "ia_costo_lista_usd": 0.073048,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -89,7 +89,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 9
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -5194,19 +5194,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"47192-SMCYYeb/uqz7YLUp8A8dRWYCsl0\"",
-   "modified": "Tue, 15 Dec 2026 16:06:38 GMT",
+   "etag": "W/\"4717d-HufT/uSEfbj6uM2TXBzeV1kmVoE\"",
+   "modified": "Tue, 15 Dec 2026 16:20:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b5-Uk8zHc7SK464tMkXbrk3d7cXkhA\"",
+   "etag": "W/\"23b5-X1OCRf9lKxary1+iN77xTSXr9pY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "marca": {
@@ -5214,7 +5214,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "as": {
@@ -5222,7 +5222,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "espn": {
@@ -5238,7 +5238,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "as_int": {
@@ -5246,7 +5246,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5254,7 +5254,7 @@
    "modified": "Tue, 15 Dec 2026 16:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "bbc": {
@@ -5262,23 +5262,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e8a4-ir3BOWq/VwPOCLpiQddtw9Ga3xg\"",
-   "modified": "Tue, 15 Dec 2026 16:02:23 GMT",
+   "etag": "W/\"1f24d-XjaxG9yIs9PODPtViKdQzRIXvIY\"",
+   "modified": "Tue, 15 Dec 2026 16:20:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"75405-u9/xhKss0PO7wsGWY3Lu3BRaSJs\"",
-   "modified": "Tue, 15 Dec 2026 16:08:09 GMT",
+   "etag": "W/\"77a71-NNLcOsxSPQHaVtZIolc4zSVj9mM\"",
+   "modified": "Tue, 15 Dec 2026 16:19:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5286,7 +5286,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T16:10:38Z",
+   "last_try_at": "2026-12-15T16:20:34Z",
    "alerted": false
   }
  },
@@ -5623,7 +5623,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 56,
+    "clasificacion": 57,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -10608,6 +10608,16 @@
    "title": "Gonza avisa al Atlético: \"Hay que jugar el partido con otras bazas que ellos no van a tener\"",
    "at": "2026-12-15T16:10:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Vozinha recordó el partido frente a Argentina: \"Todavía me duele\" y \"sentíamos que podíamos ganarlo\"",
+   "at": "2026-12-15T16:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia: Lentinelly, franjeado hasta el 2029",
+   "at": "2026-12-15T16:20:34Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -10829,6 +10839,29 @@
     "canonical": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/15/arnaldo-castillo-es-el-primer-refuerzo-de-colo-colo",
     "summary": "",
     "published": "2026-12-15T14:54:37Z",
+    "trusted": false,
+    "weight": 1.2
+   }
+  },
+  {
+   "title": "Olimpia: Lentinelly, franjeado hasta el 2029",
+   "at": "2026-12-15T16:20:34Z",
+   "feeds": [
+    "abc_futbol"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Olimpia",
+    "Lentinelly"
+   ],
+   "item": {
+    "feed": "abc_futbol",
+    "title": "Olimpia: Lentinelly, franjeado hasta el 2029",
+    "link": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/15/olimpia-lentinelly-franjeado-hasta-el-2029/",
+    "canonical": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/15/olimpia-lentinelly-franjeado-hasta-el-2029",
+    "summary": "",
+    "published": "2026-12-15T16:20:06Z",
     "trusted": false,
     "weight": 1.2
    }
