@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T18:10:42Z",
+ "updated_at": "2026-12-15T18:20:34Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -100,6 +100,10 @@
    },
    {
     "key": "NEWS:19c81491a41020bb59c66d28a21cf66a0fd047fc",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
     "reason": "caducado en cola"
    }
   ],
@@ -3915,45 +3919,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T18:13:57Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T18:13:57Z",
-    "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
-     "summary": "El entrenador argentino no logra revertir el presente de los Diablos Rojos, que pelean por la permanencia. Los medios británicos cuestionaron sus decisiones y expusieron cifras.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Manchester",
-      "Manchester United"
-     ],
-     "published": "2026-12-15T15:13:57Z",
-     "texto_fuente": "El entrenador argentino no logra revertir el presente de los Diablos Rojos, que pelean por la permanencia. Los medios británicos cuestionaron sus decisiones y expusieron cifras.\nLa llegada de Mauricio Pochettino al Manchester United despertó expectativas en medio de uno de los momentos más complicados del club en las últimas décadas. Sin embargo, a menos de un mes de su estreno en el banco de suplentes, los resultados no acompañan al entrenador argentino y la preocupación crece en Inglaterra.\nTras la derrota por 2-1 ante Crystal Palace , la prensa británica puso bajo la lupa al ex técnico de la selección de Estados Unidos. El Daily Mail publicó dos artículos en los que cuestionó tanto sus decisiones como el funcionamiento del equipo, mientras que Sky Sports y The Guardian también analizaron las dificultades del nuevo ciclo.\n\" Ha aportado encanto, amabilidad, madurez y prestigio, pero, hasta ahora, poco más \", escribió Oliver Holt, periodista del Daily Mail, quien consideró que el cambio de entrenador no generó la reacción esperada en el plantel. Incluso, utilizó una particular expresión para describirlo: \" Simplemente, un efecto de gato muerto \".\nEl columnista sostuvo que los problemas se profundizaron desde el debut de Pochettino ante Liverpool, el 22 de noviembre. Desde entonces, perdió cuatro de sus cinco encuentros de Premier League , sufrió dos goleadas por 4-0 y apenas consiguió una victoria : el 3-1 frente a Coventry City .\nHolt cuestionó la elección de Leny Yoro y Matthijs de Ligt como dupla central ante Liverpool y apuntó contra la decisión de mantener en cancha a Ayden Heaven frente al Crystal Palace tras un golpe en la cabeza. Según el periodista, el defensor \" parecía estar desorientado \" antes del segundo gol de Mateta, aunque Poch aseguró que había recibido la autorización médica para continuar.\n\" Pochettino aún no ha dado muestras de ser el hombre indicado para sacarlos de esta situación \", sostuvo el periodista, quien cerró su columna con una contundente reflexión: \" El club es un manicomio. Todos lo sabemos. Pero es hora de que Pochettino ponga orden \".\nEn otro artículo, el Daily Mail comparó el ciclo de Pochettino con el de Michael Carrick y señaló que la presión alta y el juego directo dejaron expuestas las falencias defensivas del United. En cinco fechas de Premier League , recibió 14 remates de contraataque y tres goles por esa vía , mientras que con su antecesor había concedido nueve disparos en 10 partidos , sin sufrir tantos.\nAnte e",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-fuego-prensa-inglesa-critica-manchester-united-premier-league_0_5mOmvdgsuH.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-fuego-prensa-inglesa-critica-manchester-united-premier-league_0_5mOmvdgsuH.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -4399,19 +4364,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4d618-3gay0AIsvqg2sS9s3DZ/x26SfRo\"",
-   "modified": "Tue, 15 Dec 2026 18:08:23 GMT",
+   "etag": "W/\"4e341-Hj76j43kT4RCLS/4W6jodppV6l8\"",
+   "modified": "Tue, 15 Dec 2026 18:19:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2439-NJ8Zj79RnR+0GUiitrLZGdJG1gU\"",
+   "etag": "W/\"24af-OKATkhfNIuXjD74Bg382Kv5pudI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "marca": {
@@ -4419,15 +4384,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c01e-uqOqZ5X25Hc8b9pmGRjH6i7BKdY\"",
+   "etag": "W/\"c01c-8zold8NraI+hG6N/9kfVCvoB7FU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "espn": {
@@ -4443,15 +4408,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42d1-7ow3e7P1LbWZIfLaQJAZ3F09uC8\"",
+   "etag": "W/\"42cf-t5PJZWS4iBCjMky4mXb8sPQfs6s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4459,7 +4424,7 @@
    "modified": "Tue, 15 Dec 2026 18:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "bbc": {
@@ -4467,23 +4432,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-2YyUFBPJoAt9YYoVEVH8DWqaM3I\"",
-   "modified": "Tue, 15 Dec 2026 18:07:24 GMT",
+   "etag": "W/\"225a9-81Ows0sp3m7yzWcW6x7o7jxQku8\"",
+   "modified": "Tue, 15 Dec 2026 18:15:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e97c-l3GmlBjvonQ9jNk2EYPbKIRsWG0\"",
-   "modified": "Tue, 15 Dec 2026 18:07:59 GMT",
+   "etag": "W/\"81580-bLcsndzI1vs/sBFae1YAQDgOAG0\"",
+   "modified": "Tue, 15 Dec 2026 18:17:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -4491,7 +4456,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T18:10:30Z",
+   "last_try_at": "2026-12-15T18:20:31Z",
    "alerted": false
   }
  },
@@ -5294,36 +5259,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "El error decisivo de Tunkara en el 1-2 de Italia que dejó esta espectacular reacción: honor al equipo",
-   "at": "2026-12-13T18:10:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "A la quinta tampoco fue la vencida",
-   "at": "2026-12-13T18:10:55Z",
-   "status": "encolada"
-  },
-  {
-   "title": "A la quinta tampoco fue la vencida",
-   "at": "2026-12-13T18:10:49Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Un jugador del Recre insulta al árbitro y el delegado no lo identifica",
-   "at": "2026-12-13T18:10:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Le Tissier scores at both ends as Man Utd are held by Brighton",
-   "at": "2026-12-13T18:10:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Crystal Palace hold defending champions Man City in entertaining draw",
-   "at": "2026-12-13T18:10:49Z",
-   "status": "descartada"
-  },
   {
    "title": "River, en familia: todos los posteos de los jugadores y dirigentes con sus seres queridos tras el título",
    "at": "2026-12-13T18:20:47Z",
@@ -9667,6 +9602,16 @@
   {
    "title": "Ya hay castigo para Gasperini tras hablar de \"robo\" ante la Lazio y ser sujetado",
    "at": "2026-12-15T18:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Una vergüenza”: Rooney exige una limpieza en el plantel del United",
+   "at": "2026-12-15T18:20:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hamilton y Leclerc despidieron a Vasseur: los emotivos mensajes de los pilotos de Ferrari",
+   "at": "2026-12-15T18:20:34Z",
    "status": "descartada"
   }
  ],
