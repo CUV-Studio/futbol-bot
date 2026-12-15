@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T01:40:30Z",
+ "updated_at": "2026-12-15T01:50:35Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.182879,
+  "ia_costo_lista_usd": 0.183673,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -128,6 +128,10 @@
    },
    {
     "key": "NEWS:82fe7a0e5d043add52557afaac78244fd9e5a05a",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:f24db9fa456e0ac759fbb56735853c04d16570ba",
     "reason": "caducado en cola"
    }
   ],
@@ -5489,45 +5493,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:f24db9fa456e0ac759fbb56735853c04d16570ba",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-15T01:49:52Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:f24db9fa456e0ac759fbb56735853c04d16570ba",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-15T01:49:52Z",
-    "title": "El enojo de Cristiano Ronaldo con sus compañeros en Al-Nassr: \"Estamos demasiado relajados\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El enojo de Cristiano Ronaldo con sus compañeros en Al-Nassr: \"Estamos demasiado relajados\"",
-     "summary": "El sábado, CR7 se mostró preocupado en la previa del triunfo de su equipo por la liga saudí.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Cristiano Ronaldo",
-      "Al-Nassr"
-     ],
-     "published": "2026-12-14T22:49:52Z",
-     "texto_fuente": "El sábado, CR7 se mostró preocupado en la previa del triunfo de su equipo por la liga saudí.\nLa del sábado fue una jornada muy productiva para Cristiano Ronaldo : marcó el gol número 989 de su carrera y lideró la remontada de su Al-Nassr frente al Al-Shabab por la Liga Profesional Saudí. Sin embargo, en la previa del encuentro, el crack portugués no estaba del todo contento...\nEste lunes, se difundió un video del vestuario del cuadro amarillo, en el que se vio a CR7 muy molesto con la actitud de sus compañeros en el precalentamiento. \"Chicos, hoy no me gustó mucho el calentamiento. Espero equivocarme. Si pensamos que el partido va a ser fácil, estamos completamente equivocados\", comenzó.\nEn esa línea, el Comandante reconoció que él tampoco había comenzado con el pie derecho. \"Hoy estamos demasiado relajados, chicos. Incluso yo; ahora es el momento de cambiar la mentalidad porque el partido va a empezar en 10 minutos\", señaló. Y agregó: \"En mi opinión , estamos jodidos\".\nNo obstante, el luso cerró con un mensaje de motivación a sus compañeros. \"Metamos ritmo, presión... si hacemos esa presión, estoy seguro. Vamos\" , concluyó. Y cumplió su objetivo. Pese a haber arrancado perdiendo, el Al-Nassr se impuso por 2-1 en el compromiso por la fecha 15 del torneo.\nEl tanto llegó a los 13' del segundo tiempo, luego de una habilitación de su compatriota Joao Félix. Dentro del área, sin marca, definió de derecha entre las piernas del arquero visitante para el 1-1. Ya a cinco minutos para el final, el crack portugués participó en el 2-1 convertido por Samu Costa.\nCon este resultado, su equipo está como líder junto al Al Hilal (un partido por jugar) con 37 unidades.\nPárrafo aparte con lo que sucedió en el inicio, en medio de los saludos entre los jugadores. Ali Al-Bulaihi le dio la mano a CR7 y éste le hizo enseguida un gesto, indicándole que lo mirara a la cara, a los ojos, a la hora de saludarse.\nComentar las notas de Olé es exclusivo para usuarios logueados.",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-internacional/enojo-cristiano-ronaldo-arenga-alnassr-arabia-saudita-dijo-gol_0_FUpOeDi8e4.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-internacional/enojo-cristiano-ronaldo-arenga-alnassr-arabia-saudita-dijo-gol_0_FUpOeDi8e4.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -5909,19 +5874,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3b8b3-Hx9bTl6E2HarEEVPzzRwumtlw0s\"",
-   "modified": "Tue, 15 Dec 2026 01:39:49 GMT",
+   "etag": "W/\"3b8b3-dFJCVnbvkDwGnonrldiICPEsmIU\"",
+   "modified": "Tue, 15 Dec 2026 01:49:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2289-+5SK5/Ku21ZHT9BUCaaxr0AJgl8\"",
+   "etag": "W/\"2226-CHjQ2mtVXqLDpHDXSRSlZ2sjJ2c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "marca": {
@@ -5929,7 +5894,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "as": {
@@ -5937,7 +5902,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "espn": {
@@ -5953,7 +5918,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "as_int": {
@@ -5961,7 +5926,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5969,7 +5934,7 @@
    "modified": "Tue, 15 Dec 2026 01:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "bbc": {
@@ -5977,23 +5942,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-ZEbmQMIzUoU/5fDvAWU8IS9Bkq0\"",
-   "modified": "Tue, 15 Dec 2026 01:34:06 GMT",
+   "etag": "W/\"1497a-qdc4IUg29TVvMvbrU+7qd27WsMY\"",
+   "modified": "Tue, 15 Dec 2026 01:50:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92bf9-TSmJ71YGIBtjc5BMWvefhaz5qQ8\"",
-   "modified": "Tue, 15 Dec 2026 01:38:12 GMT",
+   "etag": "W/\"92bf9-ZbH2Oe7r1Ty3j5dDrNT+ol6bo3k\"",
+   "modified": "Tue, 15 Dec 2026 01:48:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -6001,7 +5966,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T01:40:27Z",
+   "last_try_at": "2026-12-15T01:50:27Z",
    "alerted": false
   }
  },
@@ -6332,7 +6297,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 115,
+    "clasificacion": 116,
     "redaccion": 7,
     "audio": 3
    },
@@ -10429,6 +10394,11 @@
   {
    "title": "La reconstrucción de Belgrano en la era Artime y el nuevo desafío ante River",
    "at": "2026-12-15T00:54:04Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Cuando el mundo se detiene\", el documental que repasa el Mundial 2026, con la narración de Guillermo Francella",
+   "at": "2026-12-15T01:50:27Z",
    "status": "descartada"
   }
  ],
