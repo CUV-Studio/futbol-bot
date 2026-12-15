@@ -31,6 +31,7 @@ NOMBRES = {
     "pedido": "pedido del editor",
     "pedido_audio": "pedido por audio",
     "pedido_captura": "pedido por captura",
+    "pedido_fixture": "fixture por captura",
     "resultado": "resultado",
     "jornada": "resumen de jornada",
     "previa": "previa",

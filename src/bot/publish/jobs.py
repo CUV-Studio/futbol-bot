@@ -352,7 +352,8 @@ class JobRunner:
                     fotos_tg.note_missing(ctx, job, [str(x) for x in data.get("sin_foto") or []])
                     n = len((job.piece or {}).get("slides", []) or []) or 1
                     need = n - (1 if (data.get("photo") or {}).get("uri") else 0)
-                    if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0:
+                    if job.pillar in ("NOTICIA", "HISTORIA_DATO", "PREVIA", "LEGIONARIOS") and need > 0 \
+                            and not data.get("fixtures"):
                         used = ctx.state.media_used
                         data["backgrounds"] = ctx.visuals.backgrounds(job.pillar, data, need, used, ctx.today_py)
                         cutoff = sorted(used.values())[-300:] if len(used) > 300 else None

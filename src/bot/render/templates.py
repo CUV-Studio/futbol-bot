@@ -85,6 +85,12 @@ class SlideBuilder:
             return [("previa/slide_1.html", {"slide": slides[0]})]
         if pillar == "HISTORIA_DATO" and data.get("formato") == "relato":
             return [("historia/relato.html", {"slide": s}) for s in slides]
+        if pillar == "HISTORIA_DATO" and data.get("fixtures"):   # fixture: mismo diseño que la agenda de partidos
+            items = list(data["fixtures"])
+            fx_pages: list[tuple[str, dict[str, Any]]] = [("agenda/slide_1.html", {"slide": slides[0]})]
+            for i in range(0, len(items), 4):
+                fx_pages.append(("agenda/slide_list.html", {"slide": slides[0], "page_items": items[i : i + 4]}))
+            return fx_pages[:20]
         if pillar == "HISTORIA_DATO" and data.get("alerta"):
             return [("historia/alerta.html", {"slide": slides[0]})]
         if pillar in ("NOTICIA", "HISTORIA_DATO"):
@@ -145,6 +151,8 @@ class SlideBuilder:
         # una foto distinta por slide: la principal (persona o club) en la portada y los fondos en el resto.
         # Sin repetir: los slides que se quedan sin foto llevan la ilustración propia del tema (arte.html).
         photos = ([data["photo"]] if (data.get("photo") or {}).get("uri") else []) + list(data.get("backgrounds") or [])
+        if data.get("fixtures"):
+            photos = []   # el fixture no lleva fotos de fondo
         for idx, (tpl, extra) in enumerate(pages, 1):
             page_data = {**data, "photo": photos[idx - 1] if idx - 1 < len(photos) else {}}
             sp = (data.get("slide_photos") or {}).get(str(idx))

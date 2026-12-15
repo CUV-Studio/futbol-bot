@@ -25,7 +25,7 @@ from .client import AIRefusal, CostCallback, TemplateWriter, brief_for, expected
 from .heuristics import HeuristicClassifier
 from .hooks import writer_prompt
 from .quota import GeminiQuota, parse_429
-from .schemas import CapturaNoticia, Clasificacion, PedidoVoz, Pieza
+from .schemas import CapturaNoticia, Clasificacion, FixtureImagen, PedidoVoz, Pieza
 from .validators import PiezaInvalida, validate_piece
 
 log = logging.getLogger(__name__)
@@ -267,6 +267,18 @@ class GeminiAI:
                              "Leé esta captura y devolvé los datos de la noticia.", CapturaNoticia,
                              extra_parts=[part], purpose="audio")
         assert isinstance(out, CapturaNoticia)
+        return out
+
+    def leer_fixture(self, image: bytes, mime: str = "image/jpeg") -> FixtureImagen:
+        """Imagen de un fixture → partidos que se leen (Gemini visión, mismo cupo gratis). Solo lo cierto."""
+        import base64
+
+        part = {"inlineData": {"mimeType": mime, "data": base64.b64encode(image).decode()}}
+        with usage_log.pieza("pedido_fixture"):
+            out = self._call((PROMPTS / "pedido_fixture.md").read_text(encoding="utf-8"),
+                             "Leé este fixture y devolvé los partidos que se ven.", FixtureImagen,
+                             extra_parts=[part], purpose="audio")
+        assert isinstance(out, FixtureImagen)
         return out
 
     def classify(self, title: str, summary: str, recent_titles: list[str]) -> Clasificacion:
