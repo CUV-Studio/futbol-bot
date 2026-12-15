@@ -113,6 +113,10 @@
    {
     "key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
     "reason": "redacción: NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9: nombres que no están en la fuente: League"
+   },
+   {
+    "key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -1436,201 +1440,6 @@
    "approval_sent_at": "2026-12-13T20:37:19Z",
    "approval_decided_at": "2026-12-14T00:10:23Z",
    "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:2494145": {
-   "dedupe_key": "POST:2494145",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-13T21:10:50Z",
-   "updated_at": "2026-12-13T21:21:18Z",
-   "title": "Crystal Palace 2-1 Manchester United",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-14T03:00:32Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Triunfo en casa",
-      "cuerpo": "Crystal Palace venció 2 a 1 al Manchester United en la Fecha 15 de la Premier League.",
-      "dato_destacado": "Crystal Palace 2 - 1 Manchester United"
-     },
-     {
-      "titulo": "Acciones del encuentro",
-      "cuerpo": "Jean-Philippe Mateta anotó el gol para el local con asistencia de Darío Osorio.",
-      "dato_destacado": "Minuto 35"
-     },
-     {
-      "titulo": "Posiciones actuales",
-      "cuerpo": "Arsenal lidera la tabla con 31 puntos, seguido por Manchester City con 28 unidades.",
-      "dato_destacado": "Arsenal puntero"
-     }
-    ],
-    "caption": "Gran victoria del Crystal Palace en la Premier League. El equipo se quedó con los tres puntos tras un partidazo. ¿Qué te pareció el rendimiento de los equipos?",
-    "hashtags": [
-     "CrystalPalace",
-     "ManchesterUnited",
-     "PremierLeague",
-     "FutbolIngles",
-     "Fecha15"
-    ],
-    "datos_usados": [
-     "Crystal Palace 2 Manchester United 1",
-     "Gol de Jean-Philippe Mateta asistido por Darío Osorio en el minuto 35",
-     "Arsenal líder con 31 puntos y Manchester City segundo con 28"
-    ]
-   },
-   "data": {
-    "fixture_id": 2494145,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T19:00:00Z",
-    "hora_py": "16:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Selhurst Park",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133632,
-     "name": "Crystal Palace",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
-    },
-    "away": {
-     "id": 133612,
-     "name": "Manchester United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 1
-    },
-    "penalties": null,
-    "events": [
-     {
-      "minute": "35",
-      "type": "goal",
-      "player": "Jean-Philippe Mateta",
-      "team": "home",
-      "assist": "Darío Osorio"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "14",
-      "player": "Yéremy Pino",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 31,
-      "played": 14,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 28,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 26,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Brentford",
-      "team_id": 134355,
-      "points": 25,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 24,
-      "played": 14,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Gran victoria del Crystal Palace en la Premier League. El equipo se quedó con los tres puntos tras un partidazo. ¿Qué te pareció el rendimiento de los equipos?\n\n💬 ¿Vos qué decís? Te leemos.\n\n#CrystalPalace #ManchesterUnited #PremierLeague #FutbolIngles #Fecha15 · ref 497F\n\n📷 Foto: Ardfern (CC BY-SA 4.0, Wikimedia Commons) · editadas",
-   "caption_fb": "Gran victoria del Crystal Palace en la Premier League. El equipo se quedó con los tres puntos tras un partidazo. ¿Qué te pareció el rendimiento de los equipos?\n\n💬 ¿Vos qué decís? Te leemos.\n\n#CrystalPalace #ManchesterUnited #PremierLeague\n\n📷 Foto: Ardfern (CC BY-SA 4.0, Wikimedia Commons) · editadas",
-   "ref": "497F",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494145/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494145/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_2494145/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494145/1-1797196257.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494145/2-1797196258.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/POST-2494145/3-1797196260.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136529860651712",
-    "18136529902651712",
-    "18136529941651712"
-   ],
-   "ig_container": "18136529974651712",
-   "ig_media_id": "18191413186420149",
-   "ig_permalink": "https://www.instagram.com/p/Dg51M7mD1vK/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099677611581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-13T21:21:10Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18669580099007474",
-   "story_at": "2026-12-14T03:01:11Z",
-   "approval": "APPROVED",
-   "approval_token": "497f1f58e66b",
-   "approval_msg_id": 490,
-   "approval_sent_at": "2026-12-13T21:11:05Z",
-   "approval_decided_at": "2026-12-13T21:20:39Z",
-   "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -3887,9 +3696,9 @@
   "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec": {
    "dedupe_key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-15T21:02:31Z",
-   "updated_at": "2026-12-15T21:02:40Z",
+   "updated_at": "2026-12-15T21:27:39Z",
    "title": "Histórico Messi: mejor jugador de la MLS por tercera vez consecutiva",
    "priority_score": 85,
    "high": false,
@@ -3975,17 +3784,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "46a4e1669703",
    "approval_msg_id": 691,
    "approval_sent_at": "2026-12-15T21:02:47Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-15T21:27:37Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -9931,7 +9740,7 @@
    "last": "2026-12-15"
   }
  },
- "tg_update_offset": 960378519,
+ "tg_update_offset": 960378521,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10004,7 +9813,7 @@
   "bosquejo": {
    "ok": 4,
    "foto": 1,
-   "otro": 4
+   "otro": 5
   }
  },
  "first_live_date_py": "2026-12-13",
