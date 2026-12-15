@@ -1139,7 +1139,7 @@
    "home": "Genoa U20",
    "away": "Cagliari U20",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "PUBLISHED",
    "post": "PENDING",
    "date_py": "2026-12-15",
    "data": {
@@ -5153,9 +5153,9 @@
   "PREVIA:1569479": {
    "dedupe_key": "PREVIA:1569479",
    "pillar": "PREVIA",
-   "state": "PUBLISHED_IG",
+   "state": "DONE",
    "created_at": "2026-12-15T10:32:33Z",
-   "updated_at": "2026-12-15T10:51:04Z",
+   "updated_at": "2026-12-15T10:51:09Z",
    "title": "Genoa U20 vs Cagliari U20",
    "priority_score": 70,
    "high": true,
@@ -5236,13 +5236,13 @@
    "ig_children": [],
    "ig_container": "18136889128651712",
    "ig_media_id": "18659147251014478",
-   "ig_permalink": null,
+   "ig_permalink": "https://www.instagram.com/p/Dg92rsmD9Ct/",
    "ig_container_attempts": 1,
    "ig_attempts_date_py": "2026-12-15",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
+   "fb_post_id": "1435915626279603_122101136619581349",
+   "fb_attempts": 1,
+   "fb_first_attempt_at": "2026-12-15T10:51:05Z",
+   "fb_status": "DONE",
    "ig_status": "DONE",
    "last_error": null,
    "render_attempts": 0,
@@ -5929,6 +5929,12 @@
    "opens_date_py": "2026-12-15"
   },
   "AGENDA": {
+   "consecutive_failures": 0,
+   "open_until": null,
+   "opens_today": 0,
+   "opens_date_py": null
+  },
+  "PREVIA": {
    "consecutive_failures": 0,
    "open_until": null,
    "opens_today": 0,
