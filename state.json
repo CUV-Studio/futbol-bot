@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T14:20:42Z",
+ "updated_at": "2026-12-15T14:30:39Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.059951,
+  "ia_costo_lista_usd": 0.061863,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -60,6 +60,10 @@
    },
    {
     "key": "NEWS:54e15dcc39d60b48cba3958085e925fcb5c636ab",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:7ea4ea1a1c46efea4be1ff9bf59245c919d3119f",
     "reason": "caducado en cola"
    }
   ],
@@ -4842,44 +4846,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:7ea4ea1a1c46efea4be1ff9bf59245c919d3119f",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T14:21:53Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:7ea4ea1a1c46efea4be1ff9bf59245c919d3119f",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T14:21:53Z",
-    "title": "Griezmann arropa al equipo en Majadahonda",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Griezmann arropa al equipo en Majadahonda",
-     "summary": "El francés Antoine Griezmann , máximo goleador de la historia del Atlético de Madrid y ahora en las filas del Orlando City estadounidense, visitó este martes el entrenamiento del conjunto rojiblanco en Majadahonda, el último antes de visitar al Arosa SC en la Copa del Rey Mapfre.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Atletico De Madrid"
-     ],
-     "published": "2026-12-15T11:21:53Z",
-     "texto_fuente": "El francés Antoine Griezmann, máximo goleador de la historia del Atlético de Madrid y ahora en las filas del Orlando City estadounidense, visitó este martes el\nEl francés Antoine Griezmann , máximo goleador de la historia del Atlético de Madrid y ahora en las filas del Orlando City estadounidense, visitó este martes el entrenamiento del conjunto rojiblanco en Majadahonda, el último antes de visitar al Arosa SC en la Copa del Rey Mapfre.\nEl atacante francés, autor de 212 tantos en 501 partidos con el Atlético a lo largo de dos etapas, de 2014 a 2019 y de 2021 a 2026, pudo saludar a sus ex compañeros. Especialmente cariñoso fue su encuentro con Gabi .\nDespués se acercó Diego Simeone, con quien mantuvo una charla de varios minutos mientras los futbolistas colchoneros realizaban el calentamiento. Oblak se detuvo un instante antes de marcharse al otro campo para trabajar junto a Musso .\nGriezmann ha aprovechado los días de descanso que tiene con su equipo para desplazarse a Madrid. El domingo ya estuvo en la grada del Metropolitano apoyando al conjunto colchonero en su duelo contra el Valencia, que acabó con un empate a dos para prolongar la mala dinámica del Atlético en sus últimos compromisos.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263328/griezmann-arropa-equipo-majadahonda.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263328/griezmann-arropa-equipo-majadahonda.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:49ce7ab12b82e9c98176b1369ebda5fc174083d3",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5461,19 +5427,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"43af2-py7O7Flq7v0hyk8dyswZFIg1iwo\"",
-   "modified": "Tue, 15 Dec 2026 14:16:31 GMT",
+   "etag": "W/\"43f6c-pZmp7oft4dOFMYgyaSWQUB5ibPI\"",
+   "modified": "Tue, 15 Dec 2026 14:29:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"240a-gUt2EmPp11b2ZzH11auhHoG6uPQ\"",
+   "etag": "W/\"244f-tnkQgNdNddd/fF1YdVRG4NyPftA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "marca": {
@@ -5481,7 +5447,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "as": {
@@ -5489,7 +5455,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "espn": {
@@ -5505,23 +5471,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4654-ST1aMjODbCKq8CJlj4PfgTlV4lA\"",
+   "etag": "W/\"45f4-PrfwwgcLPhRXN8bQlvbqFVqSwNs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"0e659419a012660348555f0d43d3a1b3\"",
-   "modified": "Tue, 15 Dec 2026 14:00:22 GMT",
+   "etag": "W/\"0f244f10556630cf7f67349714a40d28\"",
+   "modified": "Tue, 15 Dec 2026 14:30:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "bbc": {
@@ -5529,23 +5495,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bc9b-FoXQmgJzNO2GyElraagJ7we2YvY\"",
-   "modified": "Tue, 15 Dec 2026 14:17:10 GMT",
+   "etag": "W/\"1bc9b-XZb0seO6UIxNLPYtkfWsoOitFTs\"",
+   "modified": "Tue, 15 Dec 2026 14:27:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7094d-Kg0WW7zQDRbojhhsaI7vFQzthHs\"",
-   "modified": "Tue, 15 Dec 2026 14:16:27 GMT",
+   "etag": "W/\"6d3d8-9IzOIl6ujFC661ejLjzT9EuEBho\"",
+   "modified": "Tue, 15 Dec 2026 14:29:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -5553,7 +5519,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:20:37Z",
+   "last_try_at": "2026-12-15T14:30:30Z",
    "alerted": false
   }
  },
@@ -5890,7 +5856,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 40,
+    "clasificacion": 41,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -10645,6 +10611,36 @@
    "title": "Partidazo en la NBA: fuerte pelea entre dos figuras y el récord de LeBron que rompió Cooper Flagg",
    "at": "2026-12-15T14:20:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Alerta Libertad: Católica oficializó la salida de Daniel Garnero",
+   "at": "2026-12-15T14:30:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El presidente del Como puso en duda la continuidad de Nico Paz y dejó abierta la puerta al Real Madrid: “Puede pasar de todo”",
+   "at": "2026-12-15T14:30:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los reconocimientos a Ponzio y Correa por la consagración de River en el Clausura",
+   "at": "2026-12-15T14:30:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El presidente del Atlético se confundió el nombre de Álvarez: le dijo \"Julián López\" y reconoció que \"está pasando un calvario\"",
+   "at": "2026-12-15T14:30:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paco López, nuevo entrenador del Málaga CF",
+   "at": "2026-12-15T14:30:30Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "El Atlético, listo para su estreno copero",
+   "at": "2026-12-15T14:30:30Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10835,6 +10831,29 @@
     "canonical": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261215/1004263333/yeray-dice-adios-queda-2026.html",
     "summary": "Yeray se pierde lo que resta de competición en 2026. El central rojiblanco sufre una lesión de carácter \"moderado\" en el sóleo de su pierna izquierda que le impedirá jugar los dos partidos que faltan este año, este jueves contra el Granada en los dieciseisavos de final de la Copa y el lunes 21 de diciembre contra el Betis en el último compromiso de Liga antes de las vacaciones navideñas.",
     "published": "2026-12-15T11:38:27Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  },
+  {
+   "title": "Paco López, nuevo entrenador del Málaga CF",
+   "at": "2026-12-15T14:30:30Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Málaga CF",
+    "Paco López"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Paco López, nuevo entrenador del Málaga CF",
+    "link": "https://www.mundodeportivo.com/futbol/malaga/20261215/1004263409/paco-lopez-nuevo-entrenador-malaga-cf.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/malaga/20261215/1004263409/paco-lopez-nuevo-entrenador-malaga-cf.html",
+    "summary": "El Málaga CF ya ha encontrado nuevo entrenador, tras la destitución de Juan Funes la semana pasada. Se trata de Paco López , el entrenador valenciano que ya ha dirigido distintos equipos en primera división como la UD Levante y el Granada .",
+    "published": "2026-12-15T14:22:47Z",
     "trusted": false,
     "weight": 0.9
    }
