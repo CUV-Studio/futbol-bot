@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T02:10:41Z",
+ "updated_at": "2026-12-15T02:20:47Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
@@ -132,6 +132,10 @@
    },
    {
     "key": "NEWS:f24db9fa456e0ac759fbb56735853c04d16570ba",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "LEGIONARIOS:2026-W51",
     "reason": "caducado en cola"
    }
   ],
@@ -5412,87 +5416,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "LEGIONARIOS:2026-W51",
-   "pillar": "LEGIONARIOS",
-   "priority_score": 90,
-   "expires_at": "2026-12-15T02:11:13Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "LEGIONARIOS:2026-W51",
-    "pillar": "LEGIONARIOS",
-    "priority_score": 90,
-    "expires_at": "2026-12-15T02:11:13.445300Z",
-    "title": "Legionarios del finde",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "legionarios",
-    "data": {
-     "players": [
-      {
-       "player": "Diego Gómez",
-       "team": "Brighton",
-       "rival": "Everton",
-       "score": "2-1",
-       "result": "G",
-       "goals": 0,
-       "red": false,
-       "league": "English Premier League",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-      },
-      {
-       "player": "Gustavo Gómez",
-       "team": "Palmeiras",
-       "rival": "Mamelodi Sundowns",
-       "score": "0-0",
-       "result": "E",
-       "goals": 0,
-       "red": false,
-       "league": "FIFA Intercontinental Cup",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png"
-      },
-      {
-       "player": "Julio Enciso",
-       "team": "Ipswich Town",
-       "rival": "Newcastle United",
-       "score": "0-3",
-       "result": "P",
-       "goals": 0,
-       "red": false,
-       "league": "English Premier League",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
-      },
-      {
-       "player": "Maurício",
-       "team": "Palmeiras",
-       "rival": "Mamelodi Sundowns",
-       "score": "0-0",
-       "result": "E",
-       "goals": 0,
-       "red": false,
-       "league": "FIFA Intercontinental Cup",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png"
-      },
-      {
-       "player": "Ramón Sosa",
-       "team": "Palmeiras",
-       "rival": "Mamelodi Sundowns",
-       "score": "0-0",
-       "result": "E",
-       "goals": 0,
-       "red": false,
-       "league": "FIFA Intercontinental Cup",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png"
-      }
-     ],
-     "bajada": "Así les fue a los paraguayos en el exterior",
-     "fecha_py": "14/12"
-    },
-    "n_slides": 1,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -5874,19 +5797,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3b8b3-Y2i5pnjTwL9zoA9BBMMkIIYr7dg\"",
-   "modified": "Tue, 15 Dec 2026 02:04:33 GMT",
+   "etag": "W/\"3aa09-MpmwrIM8sRuc1e5MvWUZt9sDjm4\"",
+   "modified": "Tue, 15 Dec 2026 02:16:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2237-U4gg8ro95wM6J0AqlgXxZZWOWHI\"",
+   "etag": "W/\"2237-XmWn1090OO592oxRuFxDACLWP08\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "marca": {
@@ -5894,7 +5817,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "as": {
@@ -5902,7 +5825,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "espn": {
@@ -5918,7 +5841,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "as_int": {
@@ -5926,7 +5849,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5934,7 +5857,7 @@
    "modified": "Tue, 15 Dec 2026 02:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "bbc": {
@@ -5942,31 +5865,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-QJK5OrVS3eQEfK33Rr7mr3PKrxA\"",
-   "modified": "Tue, 15 Dec 2026 02:09:07 GMT",
+   "etag": "W/\"1497a-aEG0bHc2cEQqVDz4nFi8DgDiXdw\"",
+   "modified": "Tue, 15 Dec 2026 02:18:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92bf9-oCjxdTykJUI5RVrPCpEdvtUvtPA\"",
-   "modified": "Tue, 15 Dec 2026 02:10:12 GMT",
+   "etag": "W/\"92bf9-tAyaowWuIUJajTEW360gdEeAAhA\"",
+   "modified": "Tue, 15 Dec 2026 02:16:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1cf0a-2GMk7bL6NcYLxAxJgmjDRWckX0w\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:10:36Z",
+   "last_try_at": "2026-12-15T02:20:43Z",
    "alerted": false
   }
  },
