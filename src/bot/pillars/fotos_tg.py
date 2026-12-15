@@ -35,7 +35,8 @@ PENDING_TTL_HOURS = 24
 PEDIDA_TTL_HOURS = 48
 FALTANTES_DAYS = 30
 CAPTURE_RE = re.compile(r"^\s*(captura|noticia)\b", re.I)
-KEY_RE = re.compile(r"^\s*(fotos?|equipo|carpeta|cr[eé]dito|fuente|autor)\s*[:=]\s*(.+?)\s*$", re.I)
+# «crédito: AFP», «Crédito AFP» (sin dos puntos, como se escribe en el celular), «fuente: X», «foto: olimpia»
+KEY_RE = re.compile(r"^\s*(fotos?|equipo|carpeta|cr[eé]dito|fuente|autor)(?:\s*[:=]\s*|(?<=dito)\s+(?:[-–—]\s*)?)(.+?)\s*$", re.I)
 
 
 def parse_caption(text: str) -> tuple[str, str]:
@@ -56,6 +57,8 @@ def parse_caption(text: str) -> tuple[str, str]:
             loose.append(part)
     if not folder and loose:
         folder = loose.pop(0)
+        if re.match(r"\s*cr[eé]ditos?\b", folder, re.I):   # «Créditos AFP»: nunca una carpeta, es el crédito
+            credit, folder = credit or re.sub(r"^\s*cr[eé]ditos?\s*[-–—:=]?\s*", "", folder, flags=re.I), ""
     if not credit and loose:
         credit = loose.pop(0)
     credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I).strip()[:80]
@@ -378,11 +381,12 @@ def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
 
 
 CREDIT_RE = re.compile(r"(?:cr[eé]dito|fuente|autor)\s*[:=]\s*([^\n|]+)", re.I)
+CREDIT_LINE_RE = re.compile(r"(?:^|\n)\s*cr[eé]dito\s+(?:[-–—]\s*)?([^\n|]+)", re.I)
 
 
 def explicit_credit(text: str) -> str:
     """Solo el crédito escrito como «crédito: X» (o fuente/autor), aunque vaya al final de una frase."""
-    got = CREDIT_RE.search(text or "")
+    got = CREDIT_RE.search(text or "") or CREDIT_LINE_RE.search(text or "")
     return got.group(1).strip(" .")[:80] if got else ""
 
 

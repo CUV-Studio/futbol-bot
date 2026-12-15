@@ -535,3 +535,12 @@ def test_rechazar_una_pieza_que_espera_foto_avisa_y_la_foto_la_rearma(ctx: Conte
     _poll(ctx, 91, _photo_msg(71, "Crédito: BBC"))
     assert job.state == JobState.WRITTEN and job.approval == "" and not ctx.state.fotos_pedidas
     assert len(list((ctx.store.root / "fotos" / "edu-nascimento").glob("*.jpg"))) == 1
+
+
+def test_credito_sin_dos_puntos_no_es_una_carpeta() -> None:
+    for txt in ("Crédito AFP", "crédito: AFP", "Credito AFP", "Crédito=AFP", "credito - AFP", "CRÉDITO AFP", "Crédito – AFP"):
+        assert fotos_tg.parse_caption(txt) == ("", "AFP"), txt
+        assert fotos_tg.explicit_credit(txt) == "AFP", txt
+    assert fotos_tg.parse_caption("olimpia | Crédito AFP") == ("olimpia", "AFP")
+    assert fotos_tg.parse_caption("foto: olimpia\nCrédito AFP") == ("olimpia", "AFP")
+    assert fotos_tg.parse_caption("Créditos AFP") == ("", "AFP")
