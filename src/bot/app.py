@@ -425,6 +425,14 @@ def take_pedidos(ctx: Context) -> int:
     fotos_tg.handle(ctx, ctx.stats.pop("fotos_tg", []) or [])   # antes que los pedidos: así ya las usan
     for m in ctx.stats.pop("fotos_reply", []) or []:
         fotos_tg.handle_reply(ctx, (m.get("reply_to_message") or {}).get("message_id"), str(m.get("text") or ""))
+    for text in ctx.stats.pop("crear_tg", []) or []:   # «crea el contenido»: pedido con las fotos recién cargadas
+        mreq, mmsg = fotos_tg.make_request(ctx, text)
+        if mreq is None:
+            pedido._send(ctx, mmsg, markup=pedido._keyboard(ctx))
+        else:
+            ok, msg = pedido.add(ctx, mreq, "album")
+            reply(ok, (mmsg + "\n\n" + msg) if ok else msg)
+            added += ok
     for code, text in ctx.stats.pop("captura_fuente", []) or []:
         pedido.set_captura_fuente(ctx, code, text)
     if ctx.stats.pop("fotos_lista", False):   # "fotos": qué personas y clubes tienen fotos y a quién le faltan

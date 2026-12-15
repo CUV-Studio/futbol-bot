@@ -74,6 +74,8 @@ GUIDE_TEXT = (
     "PEDIDO POR AUDIO (máx. 3 min): «Haceme un carrusel. Tema… Datos… Equipo… Fuente…» → el bot responde "
     "«Entendí» → tocá ✅ pedido #xxxx. Por voz también: alerta de mercado (jugador, fuentes y cifra). Por voz NO: link, fotos ni comandos.\n\n"
     "FOTO: mandala con el pie «foto: Nombre o equipo | crédito: ABC Color».\n"
+    "ÁLBUM de fotos: mandalo sin pie y respondé UNA vez con tus palabras («Cerro Porteño, fixture Apertura 2027. "
+    "Fuente: el club») → después escribí «crea el contenido» y armo el carrusel con esas fotos.\n"
     "CAPTURA de noticia: mandala sola → ✅ pedido #xxxx.\n\n"
     "Las respuestas tardan ~10 min. Nada sale sin tu ✅."
 )
@@ -289,6 +291,9 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                 if _relatos.is_command(text):
                     # "historias" (lista de próximos relatos) o "historia: tema" (investigar / armar con datos)
                     ctx.stats.setdefault("relatos_tg", []).append(text)
+                    continue
+                if fotos_tg.is_make_command(text):   # «crea el contenido» / «prepará el carrusel de…»
+                    ctx.stats.setdefault("crear_tg", []).append(text)
                     continue
                 if is_pedido(text):
                     # "pedido: tema | dato | dato" → lo arma app.run en esta misma corrida
