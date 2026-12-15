@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T21:28:00Z",
+ "updated_at": "2026-12-15T21:30:45Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -3923,13 +3923,13 @@
   "PREVIA:1656654": {
    "dedupe_key": "PREVIA:1656654",
    "pillar": "PREVIA",
-   "state": "RENDERED",
+   "state": "UPLOADED",
    "created_at": "2026-12-15T21:27:50Z",
-   "updated_at": "2026-12-15T21:27:55Z",
+   "updated_at": "2026-12-15T21:30:43Z",
    "title": "Talleres Córdoba Res. vs Racing Club Res.",
    "priority_score": 70,
    "high": true,
-   "expires_at": "2026-12-15T21:45:00Z",
+   "expires_at": "2026-12-16T03:30:42Z",
    "topic_key": null,
    "entity": null,
    "template": "previa",
@@ -4015,23 +4015,23 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.limit] HTTP 400 code=190 subcode=None kind=token: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "2ae3b5b01cca",
    "approval_msg_id": 707,
    "approval_sent_at": "2026-12-15T21:28:00Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-15T21:30:42Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -4389,24 +4389,42 @@
     "topic": "pedido-fixture-de-cerro-porteno",
     "motivo": "diseno",
     "nota": ""
+   },
+   {
+    "key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
+    "pilar": "NOTICIA",
+    "titulo": "Histórico Messi: mejor jugador de la MLS por tercera vez consecutiva",
+    "r": "no",
+    "at": "2026-12-15T21:27:37Z",
+    "ents": [
+     "lionel messi",
+     "inter de miami",
+     "mls"
+    ],
+    "feeds": [
+     "mundo_deportivo"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4828e-WstgSi02F3je1K+ZnbSVorOJj3A\"",
-   "modified": "Tue, 15 Dec 2026 21:23:48 GMT",
+   "etag": "W/\"4828e-o1/rWHHNOAJIJ9TySBICSCwtV7Q\"",
+   "modified": "Tue, 15 Dec 2026 21:27:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23e5-V5uTTbxpmXFo6bw2s8k5xk6XGd0\"",
+   "etag": "W/\"2366-9zJK89dN+5hId99wg495zX5phfc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "marca": {
@@ -4414,15 +4432,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b792-r76wsJ+h6ropfXRqz55jGU5plOQ\"",
+   "etag": "W/\"b790-lsS/UqOTvoypBPtDyK3hbceCWdU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "espn": {
@@ -4438,23 +4456,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4300-ovjdDrMOfDWH5QNXTqNzBQRObi0\"",
+   "etag": "W/\"431a-a8KpRAXWH6prc4YfcSM3l5NDzbA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e50e207da466ca054099baa0277d34f1\"",
-   "modified": "Tue, 15 Dec 2026 21:00:11 GMT",
+   "etag": "W/\"bc5256deca153ca6f8d49b8f4ad3bdf4\"",
+   "modified": "Tue, 15 Dec 2026 21:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "bbc": {
@@ -4462,15 +4480,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-/1qTOI9HVDtAgn6iW5q94PHt1FA\"",
-   "modified": "Tue, 15 Dec 2026 21:25:11 GMT",
+   "etag": "W/\"225a9-f11YSgH6CszNG2xLvLPFpZ5MVcI\"",
+   "modified": "Tue, 15 Dec 2026 21:29:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "lanacion": {
@@ -4478,7 +4496,7 @@
    "modified": "Tue, 15 Dec 2026 21:22:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4486,7 +4504,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:27:41Z",
+   "last_try_at": "2026-12-15T21:30:43Z",
    "alerted": false
   }
  },
@@ -4495,7 +4513,8 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-15T10:04:02Z"
+  "breaker:NOTICIA": "2026-12-15T10:04:02Z",
+  "token_invalid": "2026-12-15T21:30:43Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -5390,11 +5409,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Crystal Palace vs Manchester United, jornada 15 de Premier League",
-   "at": "2026-12-13T21:30:31Z",
-   "status": "descartada"
-  },
   {
    "title": "Arsenal thrash Bournemouth to extend lead at top of table",
    "at": "2026-12-13T21:40:25Z",
@@ -9474,6 +9488,21 @@
    "title": "Cabezazo letal de Adeyemi para el 0-2",
    "at": "2026-12-15T21:10:34Z",
    "status": "descartada"
+  },
+  {
+   "title": "Valencia y el deseo de jugar con Plata en Boca: \"Ojalá que se dé\"",
+   "at": "2026-12-15T21:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Blanco: \"Tenemos que seguir soñando\"",
+   "at": "2026-12-15T21:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Francis Bravo, técnico interino del Málaga: \"Todos tenemos que dar un paso más\"",
+   "at": "2026-12-15T21:30:45Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9807,7 +9836,7 @@
    "last": "2026-12-15"
   }
  },
- "tg_update_offset": 960378521,
+ "tg_update_offset": 960378523,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9878,7 +9907,7 @@
    "otro": 4
   },
   "bosquejo": {
-   "ok": 4,
+   "ok": 5,
    "foto": 1,
    "otro": 5
   }
