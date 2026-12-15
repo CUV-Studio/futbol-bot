@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T03:50:35Z",
+ "updated_at": "2026-12-15T04:00:35Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.009888,
+  "ia_costo_lista_usd": 0.010603,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -17,6 +17,10 @@
    {
     "key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
     "reason": "redacción: NEWS:0227430343d8280fadb13fa094c0127262cbcebb: nombres que no están en la fuente: Definición; gancho de 175 caracteres (máx 120): una sola idea, corta"
+   },
+   {
+    "key": "POST:1655319",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
   "breaker_opens": 0,
@@ -1081,7 +1085,7 @@
    "away": "Pumas UNAM W",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-14",
    "data": {
     "fixture_id": 1655319,
@@ -1122,96 +1126,6 @@
   }
  },
  "jobs": {
-  "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a": {
-   "dedupe_key": "NEWS:bf541ead6ce4da8cba3dd9d0ff483e174011ca9a",
-   "pillar": "NOTICIA",
-   "state": "DONE",
-   "created_at": "2026-12-13T03:56:40Z",
-   "updated_at": "2026-12-13T03:56:42Z",
-   "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
-   "priority_score": 75,
-   "high": false,
-   "expires_at": "2026-12-13T04:32:47Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "River Plate se consagró campeón",
-      "cuerpo": "River Plate se quedó con el torneo Clausura tras vencer a Rosario Central en la tanda de penales.",
-      "dato_destacado": "Definición por penales"
-     }
-    ],
-    "caption": "¡River Plate grita campeón del Clausura! 🏆\n\nEl equipo se impuso ante Rosario Central en la definición por penales y se quedó con el título.\n\n¿Qué te pareció este desenlace? Dejanos tu opinión en los comentarios. 👇",
-    "hashtags": [
-     "RiverPlate",
-     "RosarioCentral",
-     "TorneoClausura",
-     "Futbol",
-     "Campeon",
-     "UltimoMomento"
-    ],
-    "datos_usados": [
-     "River Plate es campeón del Clausura",
-     "Venció a Rosario Central",
-     "La victoria fue en los penales",
-     "Reporte de último momento"
-    ]
-   },
-   "data": {
-    "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
-    "summary": "",
-    "source_label": "Último momento",
-    "fuentes": [
-     "abc_deportes"
-    ],
-    "categoria": "resultado",
-    "entidades": [
-     "River Plate",
-     "Rosario Central"
-    ],
-    "published": "2026-12-13T01:32:47Z"
-   },
-   "caption_ig": "¡River Plate grita campeón del Clausura! 🏆\n\nEl equipo se impuso ante Rosario Central en la definición por penales y se quedó con el título.\n\n¿Qué te pareció este desenlace? Dejanos tu opinión en los comentarios. 👇\n\n🔖 Guardalo para después.\n\n#RiverPlate #RosarioCentral #TorneoClausura #Futbol #Campeon #UltimoMomento · ref 1ACA",
-   "caption_fb": "¡River Plate grita campeón del Clausura! 🏆\n\nEl equipo se impuso ante Rosario Central en la definición por penales y se quedó con el título.\n\n¿Qué te pareció este desenlace? Dejanos tu opinión en los comentarios. 👇\n\n🔖 Guardalo para después.\n\n#RiverPlate #RosarioCentral #TorneoClausura",
-   "ref": "1ACA",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_bf541ead6ce4da8cba3dd9d0ff483e174011ca9a/slide_1.jpg"
-   ],
-   "media_urls": [],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "SKIPPED",
-   "ig_status": "SKIPPED",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "SKIPPED",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "",
-   "approval_token": "",
-   "approval_msg_id": null,
-   "approval_sent_at": null,
-   "approval_decided_at": null,
-   "visual_source": "",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:maracanazo-1950:2026-12-13": {
    "dedupe_key": "HIST:maracanazo-1950:2026-12-13",
    "pillar": "HISTORIA_DATO",
@@ -5582,19 +5496,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-VwDVXLjm7EIULmPe/JP02uFnvFI\"",
-   "modified": "Tue, 15 Dec 2026 03:43:45 GMT",
+   "etag": "W/\"3aa09-xAWAPkM8sLJRhOBw2xvqKe0rNno\"",
+   "modified": "Tue, 15 Dec 2026 03:58:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2237-aYkhiPtj9wetdoOyLsM68oZ1k+A\"",
+   "etag": "W/\"2237-JlvS9ocGihpANA+YH/gds+z4PK8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "marca": {
@@ -5602,7 +5516,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "as": {
@@ -5610,7 +5524,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "espn": {
@@ -5626,23 +5540,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4462-m/OF2kdn6+NkoQaiYeDfpcquLgA\"",
+   "etag": "W/\"4469-HSUI9wd4QeUp4lTtw6EOK3hII98\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"bdcb64ff3abe84e309d408e82008b3e2\"",
-   "modified": "Tue, 15 Dec 2026 03:30:11 GMT",
+   "etag": "W/\"997198651ec19384a15562d08f222441\"",
+   "modified": "Tue, 15 Dec 2026 04:00:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "bbc": {
@@ -5650,23 +5564,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-3UrGJuqPE8CPp+sQoOXPHArhRPY\"",
-   "modified": "Tue, 15 Dec 2026 03:47:29 GMT",
+   "etag": "W/\"1497a-eOB6clUOBQUUNsMp6WKDvJthckg\"",
+   "modified": "Tue, 15 Dec 2026 03:59:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850bb-M2png0vHfJzpyjRTTMc0a1Km76w\"",
-   "modified": "Tue, 15 Dec 2026 03:48:40 GMT",
+   "etag": "W/\"850bb-b7XCbezvsTC8CRs0mhunNn5/hTg\"",
+   "modified": "Tue, 15 Dec 2026 03:56:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -5674,7 +5588,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T03:50:33Z",
+   "last_try_at": "2026-12-15T04:00:30Z",
    "alerted": false
   }
  },
@@ -6005,7 +5919,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 121,
+    "clasificacion": 122,
     "redaccion": 11,
     "audio": 3
    },
@@ -6399,56 +6313,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
-   "at": "2026-12-13T03:54:37Z",
-   "status": "encolada"
-  },
-  {
-   "title": "River Plate es campeón del Clausura tras vencer a Rosario Central en los penales",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Cómo recordó River a Coudet luego de ganar el Clausura",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Longoria habló por primera vez: qué dijo de Ponzio, los refuerzos y los marginados",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Correa y su final aparte: festejo medido y saludo a los jugadores de Rosario Central",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ponzio: los saludos a Arruabarrena y Gallardo y las frases más fuertes",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rivero y el emotivo respaldo para Martínez Quarta: \"Pasamos casi lo mismo...\"",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Espíndola, la figura de 18 años: los elogios de Ponzio y Almada y \"hace un año miraba los partidos desde casa\"",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El picante posteo de River con una chicana para Boca tras el título: \"Feliz día...\"",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La confesión de Gonzalo Montiel luego de ganar el título: \"Jugué desgarrado\"",
-   "at": "2026-12-13T03:54:07Z",
-   "status": "descartada"
-  },
   {
    "title": "ESPN ScoutCenter: Who is the left winger Arsenal need instead of Vinícius Júnior?",
    "at": "2026-12-13T05:59:19Z",
@@ -10167,6 +10031,11 @@
   {
    "title": "Palabra de Raphinha",
    "at": "2026-12-15T03:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Maragall, formador de equipos",
+   "at": "2026-12-15T04:00:30Z",
    "status": "descartada"
   }
  ],
