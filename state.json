@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T14:30:39Z",
+ "updated_at": "2026-12-15T14:46:19Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061863,
+  "ia_costo_lista_usd": 0.063998,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -65,10 +65,14 @@
    {
     "key": "NEWS:7ea4ea1a1c46efea4be1ff9bf59245c919d3119f",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:49ce7ab12b82e9c98176b1369ebda5fc174083d3",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1
+  "approvals_sent": 2
  },
  "tasks": {
   "maintenance": {
@@ -1272,127 +1276,6 @@
   }
  },
  "jobs": {
-  "HIST:paraguay-copa-america-1979:2026-12-13": {
-   "dedupe_key": "HIST:paraguay-copa-america-1979:2026-12-13",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-13T14:22:16Z",
-   "updated_at": "2026-12-13T14:31:18Z",
-   "title": "Paraguay campeón de América 1979",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-13T15:30:00Z",
-   "topic_key": "paraguay-copa-america-1979",
-   "entity": "seleccion-paraguay-1979",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Paraguay campeón de América 1979",
-      "cuerpo": "Una historia para recordar",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así se dio",
-      "cuerpo": "Paraguay ganó la Copa América de 1979.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El legado",
-      "cuerpo": "En la final se enfrentó a Chile.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Un capítulo único",
-      "cuerpo": "Fue el segundo título continental de la selección paraguaya, después del de 1953.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📜 Paraguay campeón de América 1979\n\n• Paraguay ganó la Copa América de 1979.\n• En la final se enfrentó a Chile.\n• Fue el segundo título continental de la selección paraguaya, después del de 1953.\n\n¿Lo recordabas? Contanos 👇\nFuente: CONMEBOL - historial de la Copa América",
-    "hashtags": [
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "tema": "Paraguay campeón de América 1979",
-    "facts": [
-     "Paraguay ganó la Copa América de 1979.",
-     "En la final se enfrentó a Chile.",
-     "Fue el segundo título continental de la selección paraguaya, después del de 1953."
-    ],
-    "fuente": "CONMEBOL - historial de la Copa América",
-    "foto": null,
-    "equipo": null,
-    "entity": "seleccion-paraguay-1979",
-    "formato": "historia",
-    "fondos": [
-     "1979 Copa América",
-     "Estadio Defensores del Chaco",
-     "Paraguay national football team 1979"
-    ],
-    "topic_key": "paraguay-copa-america-1979"
-   },
-   "caption_ig": "📜 Paraguay campeón de América 1979\n\n• Paraguay ganó la Copa América de 1979.\n• En la final se enfrentó a Chile.\n• Fue el segundo título continental de la selección paraguaya, después del de 1953.\n\n¿Lo recordabas? Contanos 👇\nFuente: CONMEBOL - historial de la Copa América\n\n📲 Mandáselo a quien tiene que verlo.\n\n#futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref 2074\n\n📷 Fotos: Juanchocarbonero (CC BY-SA 4.0, Wikimedia Commons), autor desconocido (Public domain, Wikimedia Commons), Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons) · editadas",
-   "caption_fb": "📜 Paraguay campeón de América 1979\n\n• Paraguay ganó la Copa América de 1979.\n• En la final se enfrentó a Chile.\n• Fue el segundo título continental de la selección paraguaya, después del de 1953.\n\n¿Lo recordabas? Contanos 👇\nFuente: CONMEBOL - historial de la Copa América\n\n📲 Mandáselo a quien tiene que verlo.\n\n#futbol #futbolparaguayo #paraguay\n\n📷 Fotos: Juanchocarbonero (CC BY-SA 4.0, Wikimedia Commons), autor desconocido (Public domain, Wikimedia Commons), Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons) · editadas",
-   "ref": "2074",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-copa-america-1979_2026-12-13/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/1-1797171742.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/2-1797171743.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/3-1797171745.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/HIST-paraguay-copa-america-1979-2026-12-13/4-1797171747.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136446517651712",
-    "18136446538651712",
-    "18136446559651712",
-    "18136446598651712"
-   ],
-   "ig_container": "18136446616651712",
-   "ig_media_id": "18138151795747391",
-   "ig_permalink": "https://www.instagram.com/p/Dg5GRffjW8c/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099423793581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-13T14:31:07Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17988107223066768",
-   "story_at": "2026-12-13T17:21:12Z",
-   "approval": "APPROVED",
-   "approval_token": "20744cd63c23",
-   "approval_msg_id": 415,
-   "approval_sent_at": "2026-12-13T14:22:31Z",
-   "approval_decided_at": "2026-12-13T14:30:32Z",
-   "visual_source": "",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "POST:2506319": {
    "dedupe_key": "POST:2506319",
    "pillar": "POST_PARTIDO",
@@ -4842,48 +4725,109 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PEDIDO:fixture-de-cerro-porteno:202612151140": {
+   "dedupe_key": "PEDIDO:fixture-de-cerro-porteno:202612151140",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-15T14:46:10Z",
+   "updated_at": "2026-12-15T14:46:13Z",
+   "title": "Fixture de Cerro Porteño",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-16T14:40:34Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Fixture de Cerro Porteño",
+      "cuerpo": "Fixture del Apertura 2027 publicado por la cuenta oficial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Apertura 2027",
+      "cuerpo": "Ya se puede ver el camino de Cerro Porteño en el torneo.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Fixture del Apertura 2027 publicado por la cuenta oficial. Cerro Porteño ya conoce su camino. ⚽",
+    "hashtags": [
+     "CerroPorteño",
+     "FútbolParaguayo",
+     "Apertura2027",
+     "Paraguay",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Fixture del Apertura 2027 publicado por la cuenta oficial",
+     "Cerro Porteño"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "telegram",
+    "tema": "Fixture de Cerro Porteño",
+    "facts": [
+     "Fixture del Apertura 2027 publicado por la cuenta oficial"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "cerro-porteno",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-fixture-de-cerro-porteno"
+   },
+   "caption_ig": "Fixture del Apertura 2027 publicado por la cuenta oficial. Cerro Porteño ya conoce su camino. ⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n#CerroPorteño #FútbolParaguayo #Apertura2027 #Paraguay #Fútbol\n\n📷 Fotos (editadas): cuenta oficial de Instagram del club Cerro Porteño; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
+   "caption_fb": "Fixture del Apertura 2027 publicado por la cuenta oficial. Cerro Porteño ya conoce su camino. ⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n#CerroPorteño #FútbolParaguayo #Apertura2027\n\n📷 Fotos (editadas): cuenta oficial de Instagram del club Cerro Porteño; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
+   "ref": "7F22",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_fixture-de-cerro-porteno_202612151140/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_fixture-de-cerro-porteno_202612151140/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-15/PEDIDO-fixture-de-cerro-porteno-202612151140/1-1797345974.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-15/PEDIDO-fixture-de-cerro-porteno-202612151140/2-1797345975.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "7f22eaf67765",
+   "approval_msg_id": 680,
+   "approval_sent_at": "2026-12-15T14:46:19Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:49ce7ab12b82e9c98176b1369ebda5fc174083d3",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T14:33:35Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:49ce7ab12b82e9c98176b1369ebda5fc174083d3",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T14:33:35Z",
-    "title": "Livakovic, ante su segundo partido como culé",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Livakovic, ante su segundo partido como culé",
-     "summary": "El FC Barcelona visita esta noche al Zaragoza en el primer encuentro de Copa del Rey de la temporada para los culés, un encuentro que puede servir de escaparate para algunos futbolistas azulgranas que están contando con menos oportunidades en este inicio de campaña.&nbsp;",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-15T11:33:35Z",
-     "texto_fuente": "El FC Barcelona visita esta noche al Zaragoza en el primer encuentro de Copa del Rey de la temporada para los culés, un encuentro que puede servir de escaparate para\nEl FC Barcelona visita esta noche al Zaragoza en el primer encuentro de Copa del Rey de la temporada para los culés, un encuentro que puede servir de escaparate para algunos futbolistas azulgranas que están contando con menos oportunidades en este inicio de campaña.\nUno que lo tiene especialmente para hacerse un hueco en los onces es Dominik Livakovic (31 años). El portero croata llegó el pasado verano siendo consciente que delante de él tendría a Joan Garcia , que es uno de los mejores guardametas del mundo, que es más joven que él y que teóricamente es el portero de presente y futuro del club culé.\nA pesar de ello, este martes podría tener la oportunidad de volver a enfundarse la elástica azulgrana por segunda vez esta temporada. Aprovechando unas molestias de Joan durante el duelo contra el Racing del pasado 16 de setiembre, por las que tuvo que salir sustituido en la media parte por Szczesny , Livakovic pudo debutar en el duelo del Sánchez Pizjuán contra el Sevilla (1-3).\nAunque no esté jugando muchos minutos como culé, el portero sigue siendo indiscutible en la meta de Croacia , con la que disputó los seis partidos de clasificación de la Nations League durante estos parones de competiciones de clubs por los compromisos internacionales.\nLa decisión estará ahora en manos de Hansi Flick y si tiene idea de rotar en Copa. Tradicionalmente, sobre todo en estas primeras rondas. El año pasado Ter Stegen fue el portero de dieciseisavos ante el Guadalajara, pero en octavos ante el Racing el técnico puso ya a Joan Garcia de titular.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263330/livakovic-segundo-partido-cule.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263330/livakovic-segundo-partido-cule.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:a660c2153275942f4d5be9e76d1462288898e3d5",
    "pillar": "NOTICIA",
@@ -5427,19 +5371,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"43f6c-pZmp7oft4dOFMYgyaSWQUB5ibPI\"",
-   "modified": "Tue, 15 Dec 2026 14:29:31 GMT",
+   "etag": "W/\"444d2-BoVXgsS14N32C37+rXBg3tSd0jw\"",
+   "modified": "Tue, 15 Dec 2026 14:35:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"244f-tnkQgNdNddd/fF1YdVRG4NyPftA\"",
+   "etag": "W/\"244f-NKPkDbLb8QbVBJIRE2U0twdXuBQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -5447,7 +5391,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "as": {
@@ -5455,7 +5399,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -5471,15 +5415,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"45f4-PrfwwgcLPhRXN8bQlvbqFVqSwNs\"",
+   "etag": "W/\"4654-ST1aMjODbCKq8CJlj4PfgTlV4lA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5487,7 +5431,7 @@
    "modified": "Tue, 15 Dec 2026 14:30:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -5495,23 +5439,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bc9b-XZb0seO6UIxNLPYtkfWsoOitFTs\"",
-   "modified": "Tue, 15 Dec 2026 14:27:09 GMT",
+   "etag": "W/\"1c84d-DQ+30CWBGxWFGmxGqKOosrtTLR4\"",
+   "modified": "Tue, 15 Dec 2026 14:39:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6d3d8-9IzOIl6ujFC661ejLjzT9EuEBho\"",
-   "modified": "Tue, 15 Dec 2026 14:29:31 GMT",
+   "etag": "W/\"6dcfa-7z8TRbFJ4Mi0sXcNAqHuEc0DxkE\"",
+   "modified": "Tue, 15 Dec 2026 14:39:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5519,7 +5463,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T14:30:30Z",
+   "last_try_at": "2026-12-15T14:40:34Z",
    "alerted": false
   }
  },
@@ -5857,10 +5801,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 41,
-    "redaccion": 3
+    "redaccion": 6
    },
    "gemini-3.8-flash": {
-    "redaccion": 6
+    "redaccion": 10
    }
   },
   "agotado": {},
@@ -6288,20 +6232,40 @@
      "Martes 15/12 a las 08:00"
     ]
    }
+  },
+  "9417808d7066a051e4670992744329c4c76cdea5": {
+   "at": "2026-12-15T14:46:10.385311+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Fixture de Cerro Porteño",
+      "cuerpo": "Fixture del Apertura 2027 publicado por la cuenta oficial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Apertura 2027",
+      "cuerpo": "Ya se puede ver el camino de Cerro Porteño en el torneo.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Fixture del Apertura 2027 publicado por la cuenta oficial. Cerro Porteño ya conoce su camino. ⚽",
+    "hashtags": [
+     "CerroPorteño",
+     "FútbolParaguayo",
+     "Apertura2027",
+     "Paraguay",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Fixture del Apertura 2027 publicado por la cuenta oficial",
+     "Cerro Porteño"
+    ]
+   }
   }
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Deportivo - Athletic en directo: LaLiga EA Sports hoy, en vivo",
-   "at": "2026-12-13T14:40:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Volvió el suéter rojo de D'Onofrio en la final de River en La Plata",
-   "at": "2026-12-13T14:40:30Z",
-   "status": "descartada"
-  },
   {
    "title": "España - Italia, en directo: final del Mundial Sub-17 y última hora, hoy en vivo",
    "at": "2026-12-13T16:10:29Z",
@@ -10806,6 +10770,14 @@
      "motivo": "",
      "at": "2026-12-14T15:20:31Z"
     }
+   ],
+   "previa": [
+    {
+     "key": "PREVIA:1569479",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-15T10:50:44Z"
+    }
    ]
   },
   "pausado": "",
@@ -10895,7 +10867,7 @@
   "at": "2026-12-15T14:20:37Z"
  },
  "fotos_faltantes": {},
- "tg_update_offset": 960378513,
+ "tg_update_offset": 960378515,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10949,7 +10921,10 @@
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 29.JPG": "2026-12-14",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 28.JPG": "2026-12-14",
   "River Plate 2 - Cerro Porteño 0 190822-7884-jikatu (48607075861).jpg": "2026-12-14",
-  "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14"
+  "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14",
+  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-15",
+  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-15",
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15"
  },
  "visual_feedback": {
   "partido": {
