@@ -42,6 +42,7 @@ class Daily(_M):
     discarded: list[dict[str, str]] = Field(default_factory=list)
     breaker_opens: int = 0
     approvals_sent: int = 0
+    news_classified: int = 0            # noticias enviadas a la IA hoy (tope news.max_classify_per_day)
 
 
 class TaskState(_M):

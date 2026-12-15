@@ -220,6 +220,14 @@ def build_candidate(ctx: Context, req: dict[str, str], origen: str) -> Candidate
         facts, investigado = investigate(ctx, tema, facts, str(req.get("nota") or ""), req)
         if len(facts) < 2:
             raise PedidoInvestigar(tema)
+        if (origen not in ("captura", "album") and formato not in ("fixture", "alerta")
+                and not (req.get("fuente") or "").strip() and not link and not investigado.get("fuentes")):
+            # regla "lista con datos y fuente": sin saber de dónde salen, la lista no se arma (6 rechazos con Cerro)
+            raise PedidoInvalido(
+                f"La lista «{tema}» no dice de dónde sale cada dato y no encontré titulares que la respalden. "
+                "Sumá una fuente (fuente: ABC Color) o un link (link: https://…) y la armo. Ejemplo:\n"
+                "pedido: Refuerzos de Cerro 2027 | Romero: llega libre | Benítez: préstamo\n"
+                "fuente: ABC Color")
     if not facts and not texto_fuente:
         raise PedidoInvalido("Necesito al menos un dato (separados por |) o un link a una nota: "
                              "solo uso lo que me pasás, no invento.")

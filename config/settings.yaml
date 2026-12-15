@@ -87,14 +87,16 @@ postmatch:
   jornada_window_minutes: 30
 
 news:
-  max_age_hours: 3
+  max_age_hours: 6                # vida de una noticia en cola: da tiempo a tu ✅ (antes 3 h y casi todas caducaban)
+  prefilter: true                 # sin IA: solo pasa lo que nombra Paraguay, grandes o es fichaje/lesión/resultado
+  max_classify_per_day: 30        # tope diario de noticias que van a la IA (antes ~70/día, 1 publicada)
   min_score: 75
   cross_source_hours: 6
   semantic_dedupe_hours: 48
   feed_timeout_seconds: 10
   feed_degraded_after: 5
   degraded_retry_minutes: 60
-  max_items_to_classify: 16       # por run (el resto queda para la próxima vuelta)
+  max_items_to_classify: 12       # por run (el resto queda para la próxima vuelta)
   classify_batch_size: 8          # noticias por pedido a la IA: 16 noticias = 2 pedidos en vez de 16
   similar_titles_threshold: 0.6   # titulares así de parecidos a uno ya visto se descartan sin gastar IA
 
