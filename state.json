@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T15:41:58Z",
+ "updated_at": "2026-12-15T15:51:02Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.068332,
+  "ia_costo_lista_usd": 0.070183,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -84,7 +84,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2
+  "approvals_sent": 2,
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -5228,19 +5229,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"45737-MQoJkfNK7doTbzA/FGDqEHH1KsM\"",
-   "modified": "Tue, 15 Dec 2026 15:38:07 GMT",
+   "etag": "W/\"462f4-PpJIXg/jESudwERBr/ANr2lIBf4\"",
+   "modified": "Tue, 15 Dec 2026 15:43:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2495-Vf52Cuu6pGF8cnm+IH0sYaUH3x4\"",
+   "etag": "W/\"23d8-0nie46gYWevA+WEiDMPIbLLbqzI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "marca": {
@@ -5248,15 +5249,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bfdc-0pdMbnh9wIcCzGMzyo/ayWUOkD0\"",
+   "etag": "W/\"bfdc-gAWuLa6P5SiP3w6vD5aoMDL0/Rc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "espn": {
@@ -5272,15 +5273,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"454a-P+fr6qwBxn3EObfAlYFiUhl/plQ\"",
+   "etag": "W/\"443c-HvL/vl4eTGwgmp15BPMpqtSQKyI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5288,7 +5289,7 @@
    "modified": "Tue, 15 Dec 2026 15:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "bbc": {
@@ -5296,23 +5297,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1d8e0-fnZc8fnWJY70aiHPurtt2jdWxDU\"",
-   "modified": "Tue, 15 Dec 2026 15:38:23 GMT",
+   "etag": "W/\"1e49d-8ZTbxpfqUSlQ+IXiZj/ToUoG5yw\"",
+   "modified": "Tue, 15 Dec 2026 15:50:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7277f-AbIoo5sCBhcsqv9FtPayr0NDM9I\"",
-   "modified": "Tue, 15 Dec 2026 15:36:51 GMT",
+   "etag": "W/\"72db0-8wrCmXHSxoOJpWauuZ5EJiXdqEk\"",
+   "modified": "Tue, 15 Dec 2026 15:48:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -5320,7 +5321,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T15:40:36Z",
+   "last_try_at": "2026-12-15T15:50:29Z",
    "alerted": false
   }
  },
@@ -5657,7 +5658,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 53,
+    "clasificacion": 55,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -10581,6 +10582,31 @@
   {
    "title": "De 1,5 a 20 millones de euros: Javi Hernández se dispara",
    "at": "2026-12-15T15:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lío en el Feyenoord: Van Bronckhorst deja el club",
+   "at": "2026-12-15T15:50:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cerro Porteño: Pablo Vegetti, regularidad y goles",
+   "at": "2026-12-15T15:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se retiró Luciano Lollo: el verdugo que mandó a River a la B y que ganó una Libertadores con el Millonario",
+   "at": "2026-12-15T15:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Enrique, antes de la Intercontinental contra Mamelodi Sundowns: \"Esperábamos a Palmeiras\" y \"no hay favorito\"",
+   "at": "2026-12-15T15:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Medida revolucionaria de los futbolistas con FIFA",
+   "at": "2026-12-15T15:50:29Z",
    "status": "descartada"
   }
  ],
