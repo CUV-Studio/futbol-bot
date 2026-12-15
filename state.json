@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T19:50:31Z",
+ "updated_at": "2026-12-15T20:00:41Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -142,7 +142,7 @@
    "last_attempt_at": "2026-12-15T18:00:40Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-14",
+   "last_done_date_py": "2026-12-15",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1275,7 +1275,7 @@
    "home": "Talleres Córdoba Res.",
    "away": "Racing Club Res.",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-15",
    "data": {
@@ -4001,6 +4001,64 @@
      "link": "https://www.ole.com.ar/futbol-internacional/mamelodi-sundowns-detras-copa-intercontinental-psg-sudafrica_0_cOrDwWUBie.html"
     }
    }
+  },
+  {
+   "dedupe_key": "PREVIA:1656654",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-15T21:45:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:1656654",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-15T21:45:00Z",
+    "title": "Talleres Córdoba Res. vs Racing Club Res.",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 1656654,
+     "status": "NS",
+     "kickoff_utc": "2026-12-15T22:00:00Z",
+     "hora_py": "19:00",
+     "fecha_py": "martes 15/12",
+     "date_py": "2026-12-15",
+     "venue": null,
+     "city": null,
+     "league": {
+      "id": 906,
+      "name": "Reserve League",
+      "logo": "https://media.api-sports.io/football/leagues/906.png",
+      "round": "Final",
+      "season": 2026,
+      "country": "Argentina"
+     },
+     "home": {
+      "id": 18699,
+      "name": "Talleres Córdoba Res.",
+      "logo": "https://media.api-sports.io/football/teams/18699.png"
+     },
+     "away": {
+      "id": 18694,
+      "name": "Racing Club Res.",
+      "logo": "https://media.api-sports.io/football/teams/18694.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": {
+      "home": null,
+      "away": null
+     }
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 1656654
+    }
+   }
   }
  ],
  "topics": {
@@ -4362,11 +4420,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"471e4-aymBFwQGzF8ggsSFrtHQY+txA2w\"",
-   "modified": "Tue, 15 Dec 2026 19:49:38 GMT",
+   "etag": "W/\"471e4-aDg92OzaQ3oTzjk+c0XFIWDEue8\"",
+   "modified": "Tue, 15 Dec 2026 20:00:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "ole": {
@@ -4374,7 +4432,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -4382,15 +4440,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b7b9-Tmi3mFSZ7vS2qogqCQcLQKfQeB8\"",
+   "etag": "W/\"b857-UFiTnY1yWHdXXSBcgqePAL6xG0Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -4406,15 +4464,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42f7-ovMzQq3Xk1lNRm7z4fNSks2L+ic\"",
+   "etag": "W/\"42f7-umq8TNFTT4LHQ9naWUTW2r+W/pI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4422,7 +4480,7 @@
    "modified": "Tue, 15 Dec 2026 19:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4430,23 +4488,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-velpYQLLyXahfO3GcZOkfkIW4XE\"",
-   "modified": "Tue, 15 Dec 2026 19:47:24 GMT",
+   "etag": "W/\"225a9-BXausymD+YTxt7Lxsb6p5DlT9IE\"",
+   "modified": "Tue, 15 Dec 2026 19:58:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85807-Npl/2Howo2QLlS3rjzgJW3adG+Y\"",
-   "modified": "Tue, 15 Dec 2026 19:43:47 GMT",
+   "etag": "W/\"872b5-RcxjSkDfPT5K5S3cUTrY0ksokJE\"",
+   "modified": "Tue, 15 Dec 2026 19:57:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -4454,7 +4512,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T19:50:28Z",
+   "last_try_at": "2026-12-15T20:00:38Z",
    "alerted": false
   }
  },
@@ -5257,56 +5315,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Nápoles - Milan, en directo: Serie A, hoy en vivo",
-   "at": "2026-12-13T19:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lyon - Marsella, en directo: Ligue 1, hoy en vivo",
-   "at": "2026-12-13T19:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Meli Salinas, el coraje de reinventarse",
-   "at": "2026-12-13T19:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El giro de Gio González, el héroe de River de último minuto",
-   "at": "2026-12-13T19:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "A 28 años de su debut en San Lorenzo, Leandro Romagnoli fue oficializado como DT de Gimnasia de Jujuy",
-   "at": "2026-12-13T19:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
-   "at": "2026-12-13T19:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del Córdoba CF vs. CD Castellón, jornada 18 de LaLiga Hypermotion",
-   "at": "2026-12-13T20:00:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "TC2000 en Córdoba: Ponce de León ganó de punta a punta en el cierre del año",
-   "at": "2026-12-13T20:00:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gago scores twice as West Ham win against Aston Villa",
-   "at": "2026-12-13T20:00:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Emery praises 'angry' Villa after thrashing of Coventry",
-   "at": "2026-12-13T20:00:19Z",
-   "status": "descartada"
-  },
   {
    "title": "El 1x1 de la Real Sociedad ante el Getafe",
    "at": "2026-12-13T20:00:58Z",
