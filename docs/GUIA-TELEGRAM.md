@@ -12,6 +12,7 @@ Detalle de cada tema: [PEDIDOS](PEDIDOS.md) · [FOTOS](FOTOS.md) · [ALERTA](ALE
 | `reabrir` | Recupera piezas que vencieron (12 h sin respuesta) |
 | `gasto` | Cuánto se usó de IA hoy y en 7 días (todo gratis) |
 | `monitoreo` (o `qué se dice`) | Hace ya una pasada por los medios paraguayos y propone piezas |
+| `calendario` | Te manda el calendario de contenido de los próximos 7 días (piezas, hora PY, estado, partidos y efemérides). Solo, llega cada lunes 07:30 PY |
 | `historias` | Lista los próximos relatos; `historia: tema` investiga o arma uno con tus datos |
 | `fotos` (o `qué falta`) | Qué personas y clubes tienen fotos y a quiénes les faltan |
 | `caption #abcd` | Arma la caption corregida de una pieza ya publicada (créditos y hashtags) |

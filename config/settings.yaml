@@ -51,6 +51,13 @@ schedule:
   weekly_report_weekday: 0
   weekly_report_at: "09:30"
   daily_summary_at: "23:30"
+  calendario_weekday: 0           # calendario de contenido de la semana por Telegram: lunes
+  calendario_at: "07:30"          # hora PY (después de cargar los partidos de hoy). calendario_activo: false lo apaga
+
+# Calendario de contenido semanal (calendario.py): lunes por Telegram y comando «calendario».
+calendario:
+  partidos_proximos_dias: 6        # consultas de partidos de los próximos días al armar el calendario del lunes (0 = no consultar)
+  cupo_minimo_api: 30             # con menos cupo diario de API-Football que esto, no se consultan
 
 # Series fijas (pillars/series.py). Cada serie OCUPA un slot que ya existe (historia_11, dato_14...) el día
 # indicado (0 = lunes ... 6 = domingo): no suma publicaciones, así que el tope diario y el cupo reservado para

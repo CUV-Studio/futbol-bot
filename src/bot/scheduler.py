@@ -69,6 +69,9 @@ def due_tasks(state: State, clock: Clock, now: datetime, cfg: dict[str, Any]) ->
         clock, now, cfg.get("weekly_report_at", "09:30")
     ):
         due.append("weekly_report")
+    if cfg.get("calendario_activo", True) and local.weekday() == int(cfg.get("calendario_weekday", 0)) \
+            and not_done("calendario_semanal") and _window(clock, now, cfg.get("calendario_at", "07:30")):
+        due.append("calendario_semanal")   # después de daily_fixtures (07:30): ya trae los partidos de hoy
     if not_done("daily_summary") and _window(clock, now, cfg.get("daily_summary_at", "23:30")):
         due.append("daily_summary")
     return due

@@ -68,7 +68,7 @@ GUIDE_TEXT = (
     "📌 GUÍA RÁPIDA CANCHA SUR\n\n"
     "APROBAR: ✅ #abcd = publicar · ❌ #abcd = no · o respondé sí / no. "
     "Tras ❌: 📷 foto · 🎨 diseño · ✍️ texto · 🗑 tema (y escribí qué querías).\n\n"
-    "COMANDOS (escritos): botones · reabrir · gasto · monitoreo · historias · fotos · caption #abcd · guia bot\n\n"
+    "COMANDOS (escritos): botones · reabrir · gasto · monitoreo · calendario · historias · fotos · caption #abcd · guia bot\n\n"
     "PEDIDO POR TEXTO:\npedido: tema | dato | dato\nformato: post/carrusel/dato/alerta\nequipo: Olimpia\n"
     "fuente: ABC Color\nlink: https://…\n\n"
     "PEDIDO POR AUDIO (máx. 3 min): «Haceme un carrusel. Tema… Datos… Equipo… Fuente…» → el bot responde "
@@ -283,6 +283,10 @@ def poll(ctx: Context, client: httpx.Client | None = None) -> int:
                 if by_reply and ctx.state.pedidos_voz[by_reply].get("falta_fuente") and not conf \
                         and text.lower().strip(" .!¡") not in YES | NO:
                     ctx.stats.setdefault("captura_fuente", []).append((by_reply, text))
+                    continue
+                from .. import calendario
+                if calendario.is_command(text):
+                    ctx.stats["calendario_ahora"] = True   # app.take_pedidos manda el calendario de la semana
                     continue
                 if text.lower().strip(" /.!¡¿?") in ("monitoreo", "monitor", "novedades", "que se dice", "qué se dice"):
                     ctx.stats["monitor_ahora"] = True   # app.take_pedidos hace una pasada de monitoreo ya
