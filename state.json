@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T10:20:40Z",
+ "updated_at": "2026-12-15T10:32:41Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040342,
-  "apifootball_remaining": 74,
+  "ia_costo_lista_usd": 0.041461,
+  "apifootball_remaining": 98,
   "discarded": [
    {
     "key": "NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759",
@@ -28,7 +28,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0
+  "approvals_sent": 1
  },
  "tasks": {
   "maintenance": {
@@ -37,9 +37,9 @@
    "last_attempt_at": null
   },
   "daily_fixtures": {
-   "last_done_date_py": "2026-12-14",
+   "last_done_date_py": "2026-12-15",
    "attempts": 0,
-   "last_attempt_at": "2026-12-14T10:30:27Z"
+   "last_attempt_at": "2026-12-15T10:30:33Z"
   },
   "historia_11": {
    "last_done_date_py": "2026-12-14",
@@ -1117,6 +1117,108 @@
      "id": 14870,
      "name": "Pumas UNAM W",
      "logo": "https://media.api-sports.io/football/teams/14870.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1569479": {
+   "league_id": 705,
+   "league_name": "Campionato Primavera - 1",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-15T11:00:00Z",
+   "status": "NS",
+   "home": "Genoa U20",
+   "away": "Cagliari U20",
+   "finished_seen_at": null,
+   "previa": "QUEUED",
+   "post": "PENDING",
+   "date_py": "2026-12-15",
+   "data": {
+    "fixture_id": 1569479,
+    "status": "NS",
+    "kickoff_utc": "2026-12-15T11:00:00Z",
+    "hora_py": "08:00",
+    "fecha_py": "martes 15/12",
+    "date_py": "2026-12-15",
+    "venue": null,
+    "city": null,
+    "league": {
+     "id": 705,
+     "name": "Campionato Primavera - 1",
+     "logo": "https://media.api-sports.io/football/leagues/705.png",
+     "round": "Regular Season - 15",
+     "season": 2026,
+     "country": "Italy"
+    },
+    "home": {
+     "id": 24732,
+     "name": "Genoa U20",
+     "logo": "https://media.api-sports.io/football/teams/24732.png"
+    },
+    "away": {
+     "id": 24727,
+     "name": "Cagliari U20",
+     "logo": "https://media.api-sports.io/football/teams/24727.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   }
+  },
+  "1656654": {
+   "league_id": 906,
+   "league_name": "Reserve League",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-15T22:00:00Z",
+   "status": "NS",
+   "home": "Talleres Córdoba Res.",
+   "away": "Racing Club Res.",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-15",
+   "data": {
+    "fixture_id": 1656654,
+    "status": "NS",
+    "kickoff_utc": "2026-12-15T22:00:00Z",
+    "hora_py": "19:00",
+    "fecha_py": "martes 15/12",
+    "date_py": "2026-12-15",
+    "venue": null,
+    "city": null,
+    "league": {
+     "id": 906,
+     "name": "Reserve League",
+     "logo": "https://media.api-sports.io/football/leagues/906.png",
+     "round": "Final",
+     "season": 2026,
+     "country": "Argentina"
+    },
+    "home": {
+     "id": 18699,
+     "name": "Talleres Córdoba Res.",
+     "logo": "https://media.api-sports.io/football/teams/18699.png"
+    },
+    "away": {
+     "id": 18694,
+     "name": "Racing Club Res.",
+     "logo": "https://media.api-sports.io/football/teams/18694.png"
     },
     "goals": {
      "home": null,
@@ -5047,6 +5149,118 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PREVIA:1569479": {
+   "dedupe_key": "PREVIA:1569479",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-15T10:32:33Z",
+   "updated_at": "2026-12-15T10:32:37Z",
+   "title": "Genoa U20 vs Cagliari U20",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-15T10:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Genoa U20 vs Cagliari U20",
+      "cuerpo": "Campionato Primavera - 1. Martes 15/12 a las 08:00.",
+      "dato_destacado": "Martes 15/12"
+     }
+    ],
+    "caption": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.",
+    "hashtags": [
+     "CampionatoPrimavera",
+     "GenoaU20",
+     "CagliariU20",
+     "Italia",
+     "FútbolJuvenil"
+    ],
+    "datos_usados": [
+     "Genoa U20 vs Cagliari U20",
+     "Campionato Primavera - 1",
+     "Martes 15/12 a las 08:00"
+    ]
+   },
+   "data": {
+    "fixture_id": 1569479,
+    "status": "NS",
+    "kickoff_utc": "2026-12-15T11:00:00Z",
+    "hora_py": "08:00",
+    "fecha_py": "martes 15/12",
+    "date_py": "2026-12-15",
+    "venue": null,
+    "city": null,
+    "league": {
+     "id": 705,
+     "name": "Campionato Primavera - 1",
+     "logo": "https://media.api-sports.io/football/leagues/705.png",
+     "round": "Regular Season - 15",
+     "season": 2026,
+     "country": "Italy"
+    },
+    "home": {
+     "id": 24732,
+     "name": "Genoa U20",
+     "logo": "https://media.api-sports.io/football/teams/24732.png"
+    },
+    "away": {
+     "id": 24727,
+     "name": "Cagliari U20",
+     "logo": "https://media.api-sports.io/football/teams/24727.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": {
+     "home": null,
+     "away": null
+    }
+   },
+   "caption_ig": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.\n\n🔖 Guardalo para después.\n\n#CampionatoPrimavera #GenoaU20 #CagliariU20 #Italia #FútbolJuvenil",
+   "caption_fb": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.\n\n🔖 Guardalo para después.\n\n#CampionatoPrimavera #GenoaU20 #CagliariU20",
+   "ref": "14A1",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_1569479/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-15/PREVIA-1569479/1-1797330757.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "14a132b87932",
+   "approval_msg_id": 662,
+   "approval_sent_at": "2026-12-15T10:32:41Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -6004,10 +6218,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 15,
-    "redaccion": 2
+    "redaccion": 3
    },
    "gemini-3.8-flash": {
-    "redaccion": 4
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -6407,6 +6621,32 @@
     "datos_usados": [
      "Netflix compró derechos de 2030 en EE UU y España",
      "Comunicado conjunto de repulsa de FOX y cadenas tradicionales"
+    ]
+   }
+  },
+  "19f586ac0cd48922707d1f12dd3b30f93f6775dc": {
+   "at": "2026-12-15T10:32:33.641819+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Genoa U20 vs Cagliari U20",
+      "cuerpo": "Campionato Primavera - 1. Martes 15/12 a las 08:00.",
+      "dato_destacado": "Martes 15/12"
+     }
+    ],
+    "caption": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.",
+    "hashtags": [
+     "CampionatoPrimavera",
+     "GenoaU20",
+     "CagliariU20",
+     "Italia",
+     "FútbolJuvenil"
+    ],
+    "datos_usados": [
+     "Genoa U20 vs Cagliari U20",
+     "Campionato Primavera - 1",
+     "Martes 15/12 a las 08:00"
     ]
    }
   }
@@ -10618,16 +10858,6 @@
  "pedidos_voz": {},
  "pedidos_investigar": {},
  "fotos_pendientes": {
-  "651": {
-   "file": {
-    "file_id": "AgACAgEAAxkBAAICi2shFG5IQUJEkmYX5hxuS-JO7pDIAAJfEGsbJI0IRXOAMwh4lC63AQADAgADeQADPQQ",
-    "file_unique_id": "AQADXxBrGySNCEV-",
-    "file_size": 107525,
-    "width": 590,
-    "height": 1280
-   },
-   "at": "2026-12-15T10:20:39Z"
-  },
   "652": {
    "file": {
     "file_id": "AgACAgEAAxkBAAICjGshFG7iHkOS4JpbZfs20poc7RkmAAJgEGsbJI0IRTTpSS6SrGKpAQADAgADeQADPQQ",
@@ -10651,7 +10881,7 @@
  },
  "fotos_pedidas": {},
  "fotos_faltantes": {},
- "tg_update_offset": 960378504,
+ "tg_update_offset": 960378505,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
