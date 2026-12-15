@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T17:20:31Z",
+ "updated_at": "2026-12-15T17:30:30Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.075419,
+  "ia_costo_lista_usd": 0.076235,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -93,11 +93,15 @@
    {
     "key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:566daf338aeaa9e15852aefd484526bffa09e498",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 17
+  "news_classified": 18
  },
  "tasks": {
   "maintenance": {
@@ -1301,99 +1305,6 @@
   }
  },
  "jobs": {
-  "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410": {
-   "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131410",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-13T17:10:39Z",
-   "updated_at": "2026-12-13T17:20:35Z",
-   "title": "Jugadores de Cerro Porteño que no funcionaron",
-   "priority_score": 95,
-   "high": false,
-   "expires_at": "2026-12-14T17:10:31Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Jugadores de Cerro Porteño que no funcionaron",
-      "cuerpo": "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron\n\n¿Qué opinás? Contanos 👇",
-    "hashtags": [
-     "cerroporteno",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "voz",
-    "tema": "Jugadores de Cerro Porteño que no funcionaron",
-    "facts": [
-     "Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "post",
-    "fuente": "ABC",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "",
-    "etiqueta": "Especial",
-    "topic_key": "pedido-jugadores-de-cerro-porteno-que-no-funcio"
-   },
-   "caption_ig": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC\n\n🔖 Guardalo para después.\n\n#cerroporteno #futbol #futbolparaguayo #paraguay #deportes #futbolpy · ref 6F5A\n\n📷 Foto: Frank Ballesteros (Public domain, Wikimedia Commons) · editadas",
-   "caption_fb": "⚽ Jugadores de Cerro Porteño que no funcionaron\n\n• Jugadores de Cerro Porteño que vinieron con mucha ilusión y no funcionaron\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC\n\n🔖 Guardalo para después.\n\n#cerroporteno #futbol #futbolparaguayo\n\n📷 Foto: Frank Ballesteros (Public domain, Wikimedia Commons) · editadas",
-   "ref": "6F5A",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-porteno-que-no-funcio_202612131410/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-13/PEDIDO-jugadores-de-cerro-porteno-que-no-funcio-202612131410/1-1797181842.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "6f5ac7ef348c",
-   "approval_msg_id": 459,
-   "approval_sent_at": "2026-12-13T17:10:45Z",
-   "approval_decided_at": "2026-12-13T17:20:34Z",
-   "visual_source": "club",
-   "reject_reason": "texto",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131422": {
    "dedupe_key": "PEDIDO:jugadores-de-cerro-porteno-que-no-funcio:202612131422",
    "pillar": "HISTORIA_DATO",
@@ -4391,46 +4302,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:566daf338aeaa9e15852aefd484526bffa09e498",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-15T17:22:47Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:566daf338aeaa9e15852aefd484526bffa09e498",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-15T17:22:47Z",
-    "title": "Paco López, nuevo entrenador del Málaga CF",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Paco López, nuevo entrenador del Málaga CF",
-     "summary": "El Málaga CF ya ha encontrado nuevo entrenador, tras la destitución de Juan Funes la semana pasada. Se trata de Paco López , el entrenador valenciano que ya ha dirigido distintos equipos en primera división como la UD Levante y el Granada .",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as",
-      "mundo_deportivo"
-     ],
-     "categoria": "fichaje_oficial",
-     "entidades": [
-      "Málaga CF",
-      "Paco López"
-     ],
-     "published": "2026-12-15T14:22:47Z",
-     "texto_fuente": "El Málaga CF ya ha encontrado nuevo entrenador, tras la destitución de Juan Funes la semana pasada. Se trata de Paco López, el entrenador valenciano que ya ha dirigido\nEl Málaga CF ya ha encontrado nuevo entrenador, tras la destitución de Juan Funes la semana pasada. Se trata de Paco López , el entrenador valenciano que ya ha dirigido distintos equipos en primera división como la UD Levante y el Granada .\nLos andaluces disputan este martes a las 19h el partido de Copa del Rey ante el Europa , aunque el encuentro lo dirigirá el técnico interino Francisco Bravo . La secretaría técnica malaguista ya puede respirar más tranquila, ya que Diego Martínez y Javi Gracia , rechazaron la oferta presentada por los blanquiazules.\nDe este modo, Paco López volverá a dirigir un equipo de primera división, que no lo hacía desde la temporada 23/24 con el Granada CF . El técnico cogió el conjunto nazarí en segunda división la 22/23, tras relevar a Aitor Karanka , y lo ascendió a primera, pero tan solo disputó catorce partidos porque fue destituido en noviembre de 2023.\nTras cerrar su etapa en Granada , fichó por el Cádiz , donde estuvo apenas cuatro meses en la temporada 24-25; y también dirigió al Leganés otros cuatro meses, de julio a diciembre en la siguiente campaña, ambos clubes en la división de plata. Ahora afronta un reto muy complicado, ya que el Málaga es colista y aún no ha conseguido ninguna victoria. El club, en el comunicado publicado, \"desea la mayor de las suertes para afrontar los retos deportivos que están por venir\".",
-     "fuente": "AS",
-     "link": "https://www.mundodeportivo.com/futbol/malaga/20261215/1004263409/paco-lopez-nuevo-entrenador-malaga-cf.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/malaga/20261215/1004263409/paco-lopez-nuevo-entrenador-malaga-cf.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-15",
    "pillar": "HISTORIA_DATO",
    "priority_score": 40,
@@ -4836,19 +4707,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"4cd65-uKspEuGqRzZnrQ6T5QqEmAcz/IM\"",
-   "modified": "Tue, 15 Dec 2026 17:17:37 GMT",
+   "etag": "W/\"4cd65-q03APi4/J8T+phA46MX70JqV59Y\"",
+   "modified": "Tue, 15 Dec 2026 17:23:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2481-YBR2G9+jvu52hCH/Fow0/FkApE0\"",
+   "etag": "W/\"2481-ZM5SC+tjMyPVB23bg2fZ1N4xgc0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "marca": {
@@ -4856,7 +4727,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "as": {
@@ -4864,7 +4735,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "espn": {
@@ -4880,23 +4751,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4340-sTE20Z/grpMWpNVjI7FwdA+hXGw\"",
+   "etag": "W/\"42cf-RrPGYeZXbfb+to4Y8IEm3H8Uhas\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"64d2e7f4b00a1019d16b5d1ddce7f04b\"",
-   "modified": "Tue, 15 Dec 2026 17:00:12 GMT",
+   "etag": "W/\"913717c791b638bb445445ba5f5677b8\"",
+   "modified": "Tue, 15 Dec 2026 17:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "bbc": {
@@ -4904,23 +4775,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-euT9R40R3UuVq0dG0GQzB2rjOzM\"",
-   "modified": "Tue, 15 Dec 2026 17:20:26 GMT",
+   "etag": "W/\"225a9-XJaWfM82ROyLnrBUbppKM/Fk2IM\"",
+   "modified": "Tue, 15 Dec 2026 17:30:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7aebe-HIuUSXXtZqNt8ysVWXiBSrh+9DU\"",
-   "modified": "Tue, 15 Dec 2026 17:18:04 GMT",
+   "etag": "W/\"7eb52-DbWNkPDNKy7RjmP6JFXjP6LsVyU\"",
+   "modified": "Tue, 15 Dec 2026 17:29:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   },
   "apf_news": {
@@ -4928,7 +4799,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T17:20:29Z",
+   "last_try_at": "2026-12-15T17:30:25Z",
    "alerted": false
   }
  },
@@ -5265,7 +5136,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 66,
+    "clasificacion": 67,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -5731,26 +5602,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Simeone encendió las alarmas en el Atlético de Madrid tras el empate ante el Valencia: \"Estoy preocupado, igual que la gente\"",
-   "at": "2026-12-13T17:20:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Guillermo Barros Schelotto quiere a Matías Pellegrini en Racing: negocian su llegada con el pase en su poder",
-   "at": "2026-12-13T17:20:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El posteo de Di Carlo tras su primer título en River y la \"nueva etapa\" que comienza",
-   "at": "2026-12-13T17:20:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lucas Silva: la foto con su ídolo Enzo Pérez y el final de un semestre especial",
-   "at": "2026-12-13T17:22:22Z",
-   "status": "descartada"
-  },
   {
    "title": "Mallorca - Burgos, en directo: LaLiga Hypermotion, hoy en vivo",
    "at": "2026-12-13T17:30:39Z",
@@ -10129,6 +9980,16 @@
   {
    "title": "Tobías Andrada: el \"plus\" de jugar como hincha de River y el Súper consejo que le dio Enzo Pérez",
    "at": "2026-12-15T17:20:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Europa - Málaga, en directo | Sigue el partido de la Copa del Rey, en vivo",
+   "at": "2026-12-15T17:30:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Enrique: “Jugar contra un club africano no es lo habitual”",
+   "at": "2026-12-15T17:30:25Z",
    "status": "descartada"
   }
  ],
