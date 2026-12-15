@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T12:00:35Z",
+ "updated_at": "2026-12-15T12:10:44Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041461,
+  "ia_costo_lista_usd": 0.046343,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -25,6 +25,14 @@
    {
     "key": "NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463",
     "reason": "redacción: NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463: números que no están en los datos: 5; nombres que no están en la fuente: Victoria, Superó"
+   },
+   {
+    "key": "NEWS:e7cf1890c0bff6581bf1e947b4fc21299ec186ab",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:bd4ad589dd99977739abf009db562275201d9414",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -5265,84 +5273,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:e7cf1890c0bff6581bf1e947b4fc21299ec186ab",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T12:08:17Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:e7cf1890c0bff6581bf1e947b4fc21299ec186ab",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T12:08:17Z",
-    "title": "Los precedentes de Flick en primera ronda de Copa: pocas rotaciones y asegurar el triunfo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Los precedentes de Flick en primera ronda de Copa: pocas rotaciones y asegurar el triunfo",
-     "summary": "Esta noche el FC Barcelona se estrena en Copa del Rey ante el líder del grupo 2 de Primera RFEF. Dirigido por Ibai Gómez , el equipo maño quiere resarcirse de sus cenizas esta temporada después de que el curso pasado bajaran de Segunda División a la categoría de bronce, siendo un duro varapalo para un conjunto tan&nbsp;histórico como lo es el aragonés, aunque ahora esté lejos de la élite.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-15T09:08:17Z",
-     "texto_fuente": "Esta noche el FC Barcelona se estrena en Copa del Rey ante el líder del grupo 2 de Primera RFEF. Dirigido por Ibai Gómez, el equipo maño quiere resarcirse de sus\nEsta noche el FC Barcelona se estrena en Copa del Rey ante el líder del grupo 2 de Primera RFEF. Dirigido por Ibai Gómez , el equipo maño quiere resarcirse de sus cenizas esta temporada después de que el curso pasado bajaran de Segunda División a la categoría de bronce, siendo un duro varapalo para un conjunto tan histórico como lo es el aragonés, aunque ahora esté lejos de la élite.\nA pesar de que el Zaragoza no está pasando por su mejor momento, Hansi Flick es conocedor que estos partidos son 'trampa' y no puede permitirse un tropezón en primera ronda de Copa más de 21 años después. Es por ello que, en su tercera temporada en el club culé, el alemán no es de experimentar mucho en dieciseisavos, tal y como ha mostrado en sus dos precedentes.\nEn su primer curso a las órdenes del Barça, Flick se estrenó en Copa ante el Barbastro. Los azulgranas golearon al equipo de Huesca (0-4) y Flick salió con un once muy reconocible: Szczesny , que ya era titular por la lesión de Ter Stegen; Koundé, Araujo, Iñigo Martínez, Gerard Martín; De Jong, Eric Garcia, Pedri; Pablo Torre, Lewandowski y Fermín. El polaco hizo un doblete y Eric y Torre completaron la goleada.\nLa temporada pasada no lo tuvieron tan fácil contra el Guadalajara , a pesar de que Flick volvió a salir con un equipo con bastantes titulares. Los azulgranas vencieron con dos goles en el último cuarto de hora del partido ( Christensen ,76', y Rashford , 90') en una primera eliminatoria con Ter Stegen; Casadó, Eric, Christensen, Jofre Torrents; Bernal, De Jong; Roony, Lamine Yamal, Fermín; Rashford. Ante las complicaciones en el marcador en el segundo tiempo, el alemán dio entrada a jugadores como Pedri o Cubarsí .\nLos azulgranas no regresarán a La Romareda, sino que jugarán en el Ibercaja Estadio ante las obras de la casa del Zaragoza. 20.000 aficionados empujaran a los maños, que llegaron a dieciseisavos de final después de superar con contundencia al Tudelano (0-4) y al Burgos (5-0) en las rondas previas.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263239/precedentes-flick-primera-ronda-copa-pocas-rotaciones-asegurar-triunfo.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263239/precedentes-flick-primera-ronda-copa-pocas-rotaciones-asegurar-triunfo.html"
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:bd4ad589dd99977739abf009db562275201d9414",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T12:08:51Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:bd4ad589dd99977739abf009db562275201d9414",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T12:08:51Z",
-    "title": "Oblak se vuelve transparente",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Oblak se vuelve transparente",
-     "summary": "El Atlético de Madrid vive una situación complicada. Son cuatro encuentros consecutivos sin conocer la victoria, con dos derrotas y dos empates, que han alejado al conjunto rojiblanco de la pelea por LaLiga y que también descartaron su clasificación para los octavos de la Champions, teniendo que sumar los seis puntos en juego para quedar lo más arriba posible y disputar el play-off, algo que ahora tampoco está garantizado.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Champions",
-      "Atletico De Madrid"
-     ],
-     "published": "2026-12-15T09:08:51Z",
-     "texto_fuente": "El Atlético de Madrid vive una situación complicada. Son cuatro encuentros consecutivos sin conocer la victoria, con dos derrotas y dos empates, que han alejado al\nEl Atlético de Madrid vive una situación complicada. Son cuatro encuentros consecutivos sin conocer la victoria, con dos derrotas y dos empates, que han alejado al conjunto rojiblanco de la pelea por LaLiga y que también descartaron su clasificación para los octavos de la Champions, teniendo que sumar los seis puntos en juego para quedar lo más arriba posible y disputar el play-off, algo que ahora tampoco está garantizado.\nSon muchos los problemas que ha presentado el equipo dirigido por Diego Simeone en las últimas semanas, aunque uno de los principales ha sido la fragilidad defensiva mostrada por los colchoneros, que han recibido once tantos en esta serie de cuatro partidos sin ganar.\nEn este sentido, Jan Oblak ha pasado de encabezar la lucha por el Zamora a verse superado por varios guardametas. Y el dato que afecta al portero esloveno es muy significativo. Porque de los ocho últimos remates a puerta que ha recibido, siete han sido gol. Sólo ha parado uno de los últimos siete lanzamientos y además, acabó en gol de Danjuma , que recogió el rechace para fusilar al guardameta.\nPor ponerlo en contexto, con datos de Opta, son los mismos goles encajados que en sus anteriores 33 disparos a puerta recibidos en la competición (siete goles, 26 paradas). Una circunstancia totalmente atípica que también ayuda a comprender el momento por el que está pasando el Atlético de Madrid.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263269/oblak-vuelve-transparente.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263269/oblak-vuelve-transparente.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:2cdcefdb5e30c574ef3e80f80dcdadd5b860e8b6",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5806,19 +5736,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-nRDjEcMRZgDa8F4WFZuDK3Yl4ko\"",
-   "modified": "Tue, 15 Dec 2026 09:57:47 GMT",
+   "etag": "W/\"40688-lyEMUyBXnTeMfxqJECaBjN3TTWM\"",
+   "modified": "Tue, 15 Dec 2026 12:06:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2254-v8W16PoJrg1L0uaCHv7fZThK1Gg\"",
+   "etag": "W/\"23ce-R04y6eWJeH0tUz2gGtKeTHLmV4Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "marca": {
@@ -5826,15 +5756,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c23a-/AHGx4dLHTk5i4OmUP+NWGhUFTQ\"",
+   "etag": "W/\"c0ad-EUcfDBNyZjFQJ5UPOgcemPDwNio\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "espn": {
@@ -5850,23 +5780,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4490-b2LgHkFwKeucqkeeXnOnNPARdpQ\"",
+   "etag": "W/\"4654-XybMRrBHOGO2S92WYD1Mr1DGXDY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8cf7ac05d271720297aedefcd503b4e8\"",
-   "modified": "Tue, 15 Dec 2026 09:30:17 GMT",
+   "etag": "W/\"8d7dbda121835a7be68047686ac28970\"",
+   "modified": "Tue, 15 Dec 2026 12:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5874,23 +5804,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-7tcRpPfdrklFQo9SO6aLO3zTpFE\"",
-   "modified": "Tue, 15 Dec 2026 09:56:27 GMT",
+   "etag": "W/\"1883b-vgv9+BMp3f2KBWcrxKKOTYTvJW0\"",
+   "modified": "Tue, 15 Dec 2026 12:08:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"842d9-UzlALtFiakKqD9sdtzuvAVHH80o\"",
-   "modified": "Tue, 15 Dec 2026 10:00:19 GMT",
+   "etag": "W/\"7e0e1-Mj/VSE1UM7NnO6CXgv09HF6Nec0\"",
+   "modified": "Tue, 15 Dec 2026 12:07:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5898,7 +5828,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T10:00:33Z",
+   "last_try_at": "2026-12-15T12:10:33Z",
    "alerted": false
   }
  },
@@ -6235,7 +6165,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 15,
+    "clasificacion": 17,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -6671,91 +6601,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Kang-in Lee, la gran pifia de la era Lim",
-   "at": "2026-12-13T10:59:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Funambulismo con Vinicius",
-   "at": "2026-12-13T11:09:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Ceuta, rebelde en el precipicio",
-   "at": "2026-12-13T11:09:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Trezeguet, con Olé: \"Ganar es lo que te pide River\"",
-   "at": "2026-12-13T11:14:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
-   "at": "2026-12-13T11:14:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Iraola unconcerned by Liverpool goal drought, boos after Leeds draw",
-   "at": "2026-12-13T11:14:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "North Korea's Naegohyang seal Women's Champions Cup spot vs. Club América in Miami",
-   "at": "2026-12-13T11:14:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "🎯Cristiano Ronaldo goal tracker: 989 and counting on road to 1,000 career goals",
-   "at": "2026-12-13T11:14:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Transfer rumors, news: Man United eye Verbruggen to replace Lammens",
-   "at": "2026-12-13T11:14:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El golazo de Lamine en el entrenamiento ‘destrozando’ a sus compañeros: es una absoluta barbaridad",
-   "at": "2026-12-13T11:20:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Preparen los pañuelos, aquí lo tienen: el gol de Ferran a Argentina contado por los protagonistas",
-   "at": "2026-12-13T11:44:27Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con cuatro argentinos desde el arranque, Roma quiere dar el golpe en el clásico ante el líder Lazio",
-   "at": "2026-12-13T11:44:27Z",
-   "status": "descartada"
-  },
-  {
-   "title": "VAR review: Was Chelsea's Colwill pushed before Man City equalizer?",
-   "at": "2026-12-13T11:53:13Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diferenciar entre el fútbol femenino o masculino no es tan fácil si se oculta el género",
-   "at": "2026-12-13T12:03:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "SD Eibar - Real Sporting, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-13T12:03:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Daniele Massaro, el último verdugo de Cruyff: “Le pedí un autógrafo antes de la final de Atenas”",
-   "at": "2026-12-13T12:03:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lazio - Roma, en directo: Serie A, hoy en vivo",
-   "at": "2026-12-13T12:03:04Z",
-   "status": "descartada"
-  },
   {
    "title": "Marcas en el derbi de Roma y te plantas delante de 18.000 romanistas: hay que tener agallas para hacer esto",
    "at": "2026-12-13T12:13:59Z",
@@ -10699,6 +10544,86 @@
   {
    "title": "Bradford expect 'world class' Man City opposition",
    "at": "2026-12-15T10:00:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sportivo Luqueño fútbol playa, dos goleadas en un mismo día",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mateo Gamarra, a Monterrey: acuerdo con Olimpia por el...",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Católica, sin Copa Libertadores en la partida de Daniel Garnero",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "General Caballero 2027: El 90% del plantel y “estamos bien”",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El estadio que desea Recoleta para la Copa Libertadores 2027",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sebastián Maldonado se despide del Sportivo Luqueño",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El año que el tenis aprendió a echar de menos a Alcaraz y Sinner",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia y dos nuevas inhibiciones FIFA: ¿Cuánto debe pagar?",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De ser héroe en Palmeiras a perderlo todo por el alcohol: el duro presente de Betinho",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: Neymar vio unas cabras y se acordó de Lionel Messi y Cristiano Ronaldo",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Samu mete miedo",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Novak Djokovic vuelve a la acción: cuándo reaparecerá y cómo se prepara para el Abierto de Australia",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La consigna de De la Fuente sobre Cristiano que está corriendo como la pólvora en Portugal: no dan crédito con ella",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick no reserva a nadie",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La confianza de Cerezo sobre la renovación de Simeone: \"En 24 horas se soluciona\"",
+   "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Puado encarna la ansiedad del Espanyol",
+   "at": "2026-12-15T12:10:33Z",
    "status": "descartada"
   }
  ],
