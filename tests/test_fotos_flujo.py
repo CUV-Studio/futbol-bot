@@ -362,7 +362,8 @@ def test_respuesta_libre_separa_equipo_tema_y_fuente(ctx: Context, tmp_path: Pat
 
 def test_frases_de_crear_contenido() -> None:
     for t in ("Crea el contenido", "Prepara el carrusel del fixture de cerro porteño", "armá el carrusel",
-              "hacé un post sobre el fixture", "Creá la pieza"):
+              "hacé un post sobre el fixture", "Creá la pieza", "Crea contenido, carrusel",
+              "Crea el contenido, el carrusel del fixture"):
         assert fotos_tg.is_make_command(t), t
     for t in ("fotos", "pedido: algo", "Cerro porteño, fixture apertura 2027", "hola, cómo andás"):
         assert not fotos_tg.is_make_command(t), t
@@ -415,3 +416,29 @@ def test_prepara_album_lee_datos_de_cada_imagen_y_los_junta(ctx: Context, tmp_pa
     facts = fotos_tg.prepare_album(ctx, "cerro-fixture")
     assert facts == ["Debuta ante Libertad en la fecha 1", "Cierra en casa"]   # mismos datos en 2 imágenes: una vez
     assert len(list((root / "cerro-fixture").glob("*.jpg"))) == 2   # foto muy chica: queda sin recortar
+
+
+@respx.mock
+def test_orden_antes_de_guardar_las_fotos_se_recuerda_y_se_ejecuta(ctx: Context, tmp_path: Path) -> None:
+    r = _setup(ctx, tmp_path)
+    ctx.visuals = _visuals(tmp_path, [ctx.store.root / "fotos"])
+    _mock_file()
+    updates = [{"update_id": 100 + i, "message": _photo_msg(90 + i, group="alb2")} for i in range(3)]
+    updates.append({"update_id": 110, "message": {"message_id": 99, "chat": {"id": 4242}, "text": "Crea contenido, carrusel"}})
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": updates})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    texts = [json.loads(c.request.content)["text"] for c in r["msg"].calls]
+    assert any("Anotado" in t for t in texts) and not pedido.queued(ctx)
+    assert ctx.state.fotos_orden["text"] == "Crea contenido, carrusel"
+    # al responder de qué son las fotos, se guardan y el pedido se arma solo (sin repetir la orden)
+    respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [
+        {"update_id": 111, "message": {"message_id": 100, "chat": {"id": 4242}, "reply_to_message": {"message_id": 91},
+                                       "text": "Cerro porteño | fixture 2027 | Fuente: cuenta oficial de Instagram del club Cerro Porteño"}}]})
+    approvals.poll(ctx)
+    app.take_pedidos(ctx)
+    folder = ctx.store.root / "fotos" / "cerro-porteno-fixture-2027"
+    assert len(list(folder.glob("*.jpg"))) == 3 and not ctx.state.fotos_orden
+    q = pedido.queued(ctx)
+    assert len(q) == 1 and q[0].candidate["data"]["fuente"] == "Cerro Porteño (cuenta oficial)"
+    assert q[0].candidate["data"]["carpeta_fotos"] == "cerro-porteno-fixture-2027"
