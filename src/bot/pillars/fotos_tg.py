@@ -139,6 +139,16 @@ def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
             folder, credit = parse_caption(caption)
             req = {}
         if not folder:
+            open_key = latest_request(ctx)   # hay un «¿Tenés foto de X?» abierto: la foto suelta es para esa pieza
+            if open_key is not None and not m.get("media_group_id"):
+                req = ctx.state.fotos_pedidas[open_key]
+                if explicit_credit(caption):
+                    saved += handle_requested(ctx, m, file, caption, open_key)
+                else:   # sin crédito no se asume uno: se pregunta antes de guardarla
+                    _hold(ctx, m, file, pedida=open_key)
+                    pedido._send(ctx, f"📷 ¿Es para la pieza #{_code_of(ctx, req)} de {req['persona']}? Respondé con "
+                                      "el crédito (por ejemplo «crédito: BBC») y la uso para rehacerla.", msg_id)
+                continue
             _hold(ctx, m, file)
             continue
         try:
@@ -160,7 +170,7 @@ def handle(ctx: Context, messages: list[dict[str, Any]]) -> int:
     return saved
 
 
-def _hold(ctx: Context, m: dict[str, Any], file: dict[str, Any]) -> None:
+def _hold(ctx: Context, m: dict[str, Any], file: dict[str, Any], pedida: str = "") -> None:
     """Foto sin pie: queda esperando la carpeta. Un álbum es UNA unidad: se pregunta una sola vez y todas sus
     fotos se guardan con la respuesta (la respuesta puede venir sobre cualquiera de ellas)."""
     pend = ctx.state.fotos_pendientes
@@ -173,8 +183,10 @@ def _hold(ctx: Context, m: dict[str, Any], file: dict[str, Any]) -> None:
             pend[k]["files"] = files
         pend[msg_id] = {"files": files, "group": gid, "at": iso(ctx.now)}
         return
-    pend[msg_id] = {"files": [file], "file": file, "group": gid, "at": iso(ctx.now)}
-    pedido._send(ctx, ASK_ONE if not gid else ASK_ALBUM, m.get("message_id"))
+    pend[msg_id] = {"files": [file], "file": file, "group": gid, "at": iso(ctx.now),
+                    "credit": explicit_credit(str(m.get("caption") or "")), "pedida": pedida}
+    if not pedida:
+        pedido._send(ctx, ASK_ONE if not gid else ASK_ALBUM, m.get("message_id"))
 
 
 ASK_ONE = ("📷 ¿De qué equipo o tema es esta foto? Respondé deslizando sobre la foto, con tus palabras "
@@ -365,13 +377,83 @@ def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
     return req, f"🛠️ Armo «{tema}» {usa} (fuente: {credit or 'sin indicar'})."
 
 
+CREDIT_RE = re.compile(r"(?:cr[eé]dito|fuente|autor)\s*[:=]\s*([^\n|]+)", re.I)
+
+
+def explicit_credit(text: str) -> str:
+    """Solo el crédito escrito como «crédito: X» (o fuente/autor), aunque vaya al final de una frase."""
+    got = CREDIT_RE.search(text or "")
+    return got.group(1).strip(" .")[:80] if got else ""
+
+
+def open_requests(ctx: Context) -> list[tuple[str, dict[str, Any]]]:
+    """Pedidos de foto «¿Tenés foto de X?» todavía abiertos (pieza sin cerrar), el más reciente primero. Uno por pieza."""
+    seen: set[str] = set()
+    out: list[tuple[str, dict[str, Any]]] = []
+    for k, v in sorted((ctx.state.fotos_pedidas or {}).items(), key=lambda kv: str(kv[1].get("at") or ""), reverse=True):
+        job = ctx.state.jobs.get(str(v.get("job")))
+        if job is None or str(v.get("job")) in seen or not _reopenable(ctx, job):
+            continue
+        seen.add(str(v.get("job")))
+        out.append((k, v))
+    return out
+
+
+def latest_request(ctx: Context) -> str | None:
+    got = open_requests(ctx)
+    return got[0][0] if got else None
+
+
+def _code_of(ctx: Context, req: dict[str, Any]) -> str:
+    job = ctx.state.jobs.get(str(req.get("job")))
+    return (job.approval_token or "")[:4] if job is not None else ""
+
+
+def _referenced(ctx: Context, text: str) -> str | None:
+    """Pedido de foto al que se refiere el texto («para el contenido de Messi», «#46a4»); None si no nombra ninguno."""
+    low = pedido._fold(text)
+    for k, v in open_requests(ctx):
+        code = _code_of(ctx, v)
+        words = [w for w in pedido._fold(str(v["persona"])).split() if len(w) > 3]
+        if (code and code in low) or any(re.search(rf"\b{re.escape(w)}\b", low) for w in words):
+            return k
+    return None
+
+
 def handle_reply(ctx: Context, reply_to: Any, text: str) -> bool:
     """Respuesta a una foto (o álbum) sin pie: se guardan TODAS las fotos del álbum en una carpeta."""
     pend = ctx.state.fotos_pendientes or {}
     p = pend.get(str(reply_to))
     if p is None:
         return False
+    # ¿la respuesta es para un pedido de foto abierto? (nombra a la persona/pieza, es solo un crédito, o la foto ya
+    # estaba asociada al pedido): se guarda en la carpeta de esa persona y se rehace la pieza
+    ref = str(p.get("pedida") or "") or _referenced(ctx, text)
     info = parse_reply(ctx, text)
+    if ref is None or ref == "":
+        credit_only = bool(explicit_credit(text)) and not re.match(r"\s*(fotos?|equipo|carpeta)\s*[:=]", text, re.I)
+        ref = latest_request(ctx) if (credit_only or not info["folder"]) else None
+    if ref and ref in ctx.state.fotos_pedidas:
+        credit = explicit_credit(text) or str(p.get("credit") or "")
+        if not credit:
+            req0 = ctx.state.fotos_pedidas[ref]
+            p["pedida"] = ref   # queda asociada: falta solo el crédito
+            pedido._send(ctx, f"📷 Para la pieza #{_code_of(ctx, req0)} de {req0['persona']}: ¿con qué crédito va la foto? "
+                              "Respondé, por ejemplo, «crédito: BBC».", reply_to)
+            return True
+        files = p.get("files") or ([p["file"]] if p.get("file") else [])
+        gid = p.get("group")
+        for k in [k for k, v in pend.items() if k == str(reply_to) or (gid and v.get("group") == gid)]:
+            del pend[k]
+        persona = str(ctx.state.fotos_pedidas[ref]["persona"])
+        for f in files[1:]:   # el resto del álbum va a la misma carpeta; la primera cierra el pedido y rehace la pieza
+            try:
+                save(ctx, f, own_photos.slug(persona), credit)
+            except Exception as exc:  # noqa: BLE001
+                pedido._send(ctx, f"⚠️ No pude guardar una de las fotos: {str(exc)[:150]}.", reply_to)
+        if files:
+            handle_requested(ctx, {"message_id": reply_to}, files[0], f"crédito: {credit}", ref)
+        return True
     folder, credit = info["folder"], info["credit"]
     if not folder:
         return False
@@ -390,6 +472,7 @@ def handle_reply(ctx: Context, reply_to: Any, text: str) -> bool:
         return True
     ctx.state.fotos_lote = {"folder": folder, "credit": credit, "equipo": info["equipo"], "tema": info["tema"],
                             "n": saved, "at": iso(ctx.now)}
+    _fulfil_open(ctx, folder, reply_to)
     orden = dict(ctx.state.fotos_orden or {})
     oat = parse_iso(orden.get("at"))
     queued = bool(orden.get("text")) and oat is not None and ctx.now - oat <= timedelta(hours=LOTE_TTL_HOURS)
@@ -503,6 +586,20 @@ def handle_requested(ctx: Context, m: dict[str, Any], file: dict[str, Any], capt
         pedido._send(ctx, f"📷 Guardada para {persona}. Crédito: {shown}. La pieza ya se cerró: la uso en las próximas "
                           "que nombren a esa persona.", msg_id, pedido._keyboard(ctx))
     return 1
+
+
+def _fulfil_open(ctx: Context, folder: str, msg_id: Any) -> None:
+    """Se guardó una foto en la carpeta de una persona: si había un pedido de foto abierto para ella, se rehace la pieza."""
+    for _k, v in open_requests(ctx):
+        if own_photos.slug(str(v["persona"])) != folder:
+            continue
+        for kk in [kk for kk, vv in ctx.state.fotos_pedidas.items() if vv.get("job") == v.get("job")]:
+            del ctx.state.fotos_pedidas[kk]
+        job = ctx.state.jobs.get(str(v.get("job")))
+        if job is not None and _reopenable(ctx, job):
+            reopen(ctx, job)
+            pedido._send(ctx, f"📷 Con esa foto rehago la pieza #{_code_of(ctx, v) or (job.approval_token or '')[:4]} de "
+                              f"{v['persona']} y te la mando de nuevo para ✅/❌ en la próxima corrida (≈10 min).", msg_id)
 
 
 def expire_requests(ctx: Context) -> None:

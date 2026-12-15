@@ -79,3 +79,13 @@ portada con los escudos y el título, y filas «escudo · local · hora · visit
   `pedido: Fixture de Cerro Porteño | Fecha 1: Cerro Porteño vs Libertad (dom 25/01 16:00) | Fecha 2: Olimpia vs Cerro Porteño`
   con `formato: fixture` y `equipo: Cerro Porteño`. La fecha y la hora son opcionales (sin hora la fila dice «VS»).
 - Los escudos salen de `assets/escudos/`, TheSportsDB y Wikimedia; un club sin escudo queda con el hueco, no con imagen rota.
+
+## Foto suelta cuando hay un pedido de foto abierto
+
+Si el bot preguntó «¿Tenés foto de X?» y mandás la foto **sin responder** al mensaje, el bot la asocia a ese pedido
+(el más reciente) en vez de preguntar equipo o tema:
+
+- Con el crédito en el pie («Crédito: BBC»): se guarda en la carpeta de X y se rehace la pieza.
+- Sin crédito: pregunta «¿Es para la pieza #código de X?». Respondé con «crédito: …» (también sirve una frase como
+  «para el contenido de X. Crédito: BBC»). Un texto que solo trae el crédito toma el pedido más reciente.
+- Si el pie trae carpeta explícita («foto: olimpia | crédito: …») se respeta y no se asocia.
