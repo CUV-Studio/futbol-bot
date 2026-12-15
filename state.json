@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T21:02:47Z",
+ "updated_at": "2026-12-15T21:10:44Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.08576,
+  "ia_costo_lista_usd": 0.088771,
   "apifootball_remaining": 97,
   "discarded": [
    {
@@ -109,6 +109,10 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-15",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
+    "reason": "redacción: NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9: nombres que no están en la fuente: League"
    }
   ],
   "breaker_opens": 0,
@@ -3997,46 +4001,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T22:29:07Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T22:29:07Z",
-    "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
-     "summary": "Pau Quesada cuestionó el horario del último partido de Liga F antes de cerrar la fase liga de la Champions . El Real Madrid jugó el sábado a las 20.30 horas en Mendizorroza , donde remontó ante el Alavés (2-3), y, según el técnico, regresó a las cuatro de la madrugada. Quesada explicó que un horario más temprano habría permitido a sus jugadoras entrenarse con normalidad el domingo.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Champions",
-      "Real Madrid",
-      "Real Madrid"
-     ],
-     "published": "2026-12-15T16:29:07Z",
-     "texto_fuente": "Pau Quesada cuestionó el horario del último partido de Liga F antes de cerrar la fase liga de la Champions. El Real Madrid jugó el sábado a las 20.30 horas en\nPau Quesada cuestionó el horario del último partido de Liga F antes de cerrar la fase liga de la Champions . El Real Madrid jugó el sábado a las 20.30 horas en Mendizorroza , donde remontó ante el Alavés (2-3), y, según el técnico, regresó a las cuatro de la madrugada. Quesada explicó que un horario más temprano habría permitido a sus jugadoras entrenarse con normalidad el domingo.\nEl entrenador también abordó las opciones de pasar directamente a cuartos de final. El Madrid, sexto con nueve puntos y con la repesca asegurada , necesita ganar este miércoles a la Roma (21.00 h) y que le acompañen los resultados. La diferencia de goles puede decidir la clasificación, aunque Quesada puso el foco en sumar los tres puntos ante la vigente campeona italiana. “No nos obsesionamos con el tema de los goles” , señaló.\nArianna Caruso coincidió con su entrenador al señalar que un partido más temprano en Vitoria les habría dado más margen para recuperarse física y mentalmente. La centrocampista italiana también habló de lo que supone para ella jugar en Roma . “Es muy especial para mí” , afirmó Caruso , que espera que mucha gente vaya a verla al Tre Fontane y destacó lo cómoda que se siente junto a Elisa y Andreia Jacinto en el centro del campo.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263486/pau-quesada-margen-recuperacion-han-dejado.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263486/pau-quesada-margen-recuperacion-han-dejado.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -4494,19 +4458,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"46b27-t3J9SX1tRuOQXd660GBVAxtGyfY\"",
-   "modified": "Tue, 15 Dec 2026 20:56:25 GMT",
+   "etag": "W/\"46b27-H7sbEDCuEA27r9XEBhHgHouQc8Y\"",
+   "modified": "Tue, 15 Dec 2026 21:04:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23fd-968NUllaBrEPjVwa8pLisZMIdao\"",
+   "etag": "W/\"237d-wTWEGIN2Pr4Cs1FmQvvblLv8DbQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "marca": {
@@ -4514,15 +4478,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b73e-rfs2rxSrWxlvlv0hbn8cGZNvqS0\"",
+   "etag": "W/\"b78c-OAuJk+Ln2rh6f4LZEr4Z1Nud9hc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "espn": {
@@ -4538,7 +4502,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "as_int": {
@@ -4546,15 +4510,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e021e21adb71c9563e3098fa2075ad25\"",
-   "modified": "Tue, 15 Dec 2026 20:30:12 GMT",
+   "etag": "W/\"e50e207da466ca054099baa0277d34f1\"",
+   "modified": "Tue, 15 Dec 2026 21:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "bbc": {
@@ -4562,23 +4526,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"225a9-TEmqg9yM/0yo7sRQjgb1ifXRv7o\"",
-   "modified": "Tue, 15 Dec 2026 20:59:24 GMT",
+   "etag": "W/\"225a9-8JSBeRHfwroTFS9cjPJOrv43CE0\"",
+   "modified": "Tue, 15 Dec 2026 21:08:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86b60-jCIGVFabgeyQXwGY8kzkGH/1a/8\"",
-   "modified": "Tue, 15 Dec 2026 20:59:21 GMT",
+   "etag": "W/\"86df3-DE0ofJr4qRR4p6hs9Rc2rY8qmhc\"",
+   "modified": "Tue, 15 Dec 2026 21:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -4586,7 +4550,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T21:00:35Z",
+   "last_try_at": "2026-12-15T21:10:30Z",
    "alerted": false
   }
  },
@@ -4623,7 +4587,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-15T12:04:02Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-15"
@@ -4924,7 +4888,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 76,
-    "redaccion": 10
+    "redaccion": 12
    },
    "gemini-3.8-flash": {
     "redaccion": 16
@@ -9540,6 +9504,41 @@
    "title": "Mansión de Pilar: la Justicia citó a los presuntos testaferros y a un hermano de Toviggino",
    "at": "2026-12-15T21:00:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Barça en Zaragoza al descanso",
+   "at": "2026-12-15T21:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pellegrini: \"Creo que fue todo muy positivo esta noche\"",
+   "at": "2026-12-15T21:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-3: El Betis supera al Zamora entre la niebla y pasa a octavos",
+   "at": "2026-12-15T21:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La lista de técnicos ilustres a la que se sumó Ponzio",
+   "at": "2026-12-15T21:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Colapinto no olvida a Punch: su homenaje al mono y un pedido especial para Alpine",
+   "at": "2026-12-15T21:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Álex Cano: \"No jugamos con once, jugamos con 4.000\"",
+   "at": "2026-12-15T21:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cabezazo letal de Adeyemi para el 0-2",
+   "at": "2026-12-15T21:10:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9726,29 +9725,6 @@
  },
  "news_pending": [
   {
-   "title": "Arnaldo Castillo es el primer refuerzo de Colo Colo",
-   "at": "2026-12-15T15:00:40Z",
-   "feeds": [
-    "abc_deportes"
-   ],
-   "score": 85,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Colo Colo",
-    "Arnaldo Castillo"
-   ],
-   "item": {
-    "feed": "abc_deportes",
-    "title": "Arnaldo Castillo es el primer refuerzo de Colo Colo",
-    "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/15/arnaldo-castillo-es-el-primer-refuerzo-de-colo-colo/",
-    "canonical": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/15/arnaldo-castillo-es-el-primer-refuerzo-de-colo-colo",
-    "summary": "",
-    "published": "2026-12-15T14:54:37Z",
-    "trusted": false,
-    "weight": 1.2
-   }
-  },
-  {
    "title": "Olimpia: Lentinelly, franjeado hasta el 2029",
    "at": "2026-12-15T16:20:34Z",
    "feeds": [
@@ -9819,6 +9795,26 @@
     "height": 1280
    },
    "at": "2026-12-15T10:20:40Z"
+  },
+  "693": {
+   "files": [
+    {
+     "file_id": "AgACAgEAAxkBAAICtWshq4eKqlqbGVs5iuFztkl3czvvAAIxDWsbcaMQReWqVyt61mJ8AQADAgADeAADPQQ",
+     "file_unique_id": "AQADMQ1rG3GjEEV9",
+     "file_size": 71845,
+     "width": 800,
+     "height": 450
+    }
+   ],
+   "file": {
+    "file_id": "AgACAgEAAxkBAAICtWshq4eKqlqbGVs5iuFztkl3czvvAAIxDWsbcaMQReWqVyt61mJ8AQADAgADeAADPQQ",
+    "file_unique_id": "AQADMQ1rG3GjEEV9",
+    "file_size": 71845,
+    "width": 800,
+    "height": 450
+   },
+   "group": "",
+   "at": "2026-12-15T21:10:29Z"
   }
  },
  "fotos_pedidas": {
@@ -9854,7 +9850,7 @@
    "last": "2026-12-15"
   }
  },
- "tg_update_offset": 960378517,
+ "tg_update_offset": 960378518,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
