@@ -13,7 +13,7 @@ import re
 import unicodedata
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
-from typing import Any
+from typing import Any, cast
 from urllib.parse import quote_plus
 
 import feedparser
@@ -100,8 +100,9 @@ def angle_for(ctx: Context, text: str) -> tuple[str, list[str]]:
 
 
 def _client(ctx: Context) -> httpx.Client:
-    if ctx.rss is not None:
-        return ctx.rss.client
+    client = getattr(ctx.rss, "client", None) if ctx.rss is not None else None
+    if client is not None:
+        return cast(httpx.Client, client)
     return httpx.Client(timeout=10, follow_redirects=True,
                         headers={"User-Agent": "Mozilla/5.0 (compatible; football-news-bot/1.0)"})
 
