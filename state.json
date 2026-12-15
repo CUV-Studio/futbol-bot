@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T12:10:44Z",
+ "updated_at": "2026-12-15T12:20:50Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-15T10:51:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.046343,
+  "ia_costo_lista_usd": 0.04827,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -32,6 +32,10 @@
    },
    {
     "key": "NEWS:bd4ad589dd99977739abf009db562275201d9414",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:2cdcefdb5e30c574ef3e80f80dcdadd5b860e8b6",
     "reason": "caducado en cola"
    }
   ],
@@ -5273,45 +5277,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:2cdcefdb5e30c574ef3e80f80dcdadd5b860e8b6",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-15T12:12:52Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:2cdcefdb5e30c574ef3e80f80dcdadd5b860e8b6",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-15T12:12:52Z",
-    "title": "Ojo, Barça: el Bayern tiene un arma que da miedo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Ojo, Barça: el Bayern tiene un arma que da miedo",
-     "summary": "Mañana miércoles se juega uno de los partidos más interesantes que se pueden ver hoy en la Champions League . Bayern (3º, 11 puntos) y Barça (1º, 13 puntos) se miden en Múnich en el sexto partido de la liguilla con dos estilos de fútbol contrapuestos, pero que en ambos casos les está dando muy buenos resultados. El juego del equipo azulgrana es conocido en el mundo entero: fútbol de toque. ¿Y su rival?",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Champions",
-      "Bayern"
-     ],
-     "published": "2026-12-15T09:12:52Z",
-     "texto_fuente": "Mañana miércoles se juega uno de los partidos más interesantes que se pueden ver hoy en la Champions League. Bayern (3º, 11 puntos) y Barça (1º, 13 puntos) se miden\nMañana miércoles se juega uno de los partidos más interesantes que se pueden ver hoy en la Champions League . Bayern (3º, 11 puntos) y Barça (1º, 13 puntos) se miden en Múnich en el sexto partido de la liguilla con dos estilos de fútbol contrapuestos, pero que en ambos casos les está dando muy buenos resultados. El juego del equipo azulgrana es conocido en el mundo entero: fútbol de toque. ¿Y su rival?\nEl Bayern, sin renunciar al juego constructivo, basa su fútbol en el contraataque, sobre todo en la Champions League. En su victoria por 4-0 contra el Austria de Viena, el equipo de José Barcala registró 27 disparos a puerta y un 68% de posesión. Sin embargo, su mayor fortaleza ofensiva del equipo alemán en esta temporada no reside únicamente en su juego de construcción: con 15 disparos generados al contragolpe, el Bayern ha registrado más que cualquier otro equipo. Al Barça le convendría, pues recuperar rápido el balón tras perdida para evitar esas transiciones.\nEl Bayern de Múnich y el Barcelona se han enfrentado siete veces en la competición, con un balance favorece al conjunto de Pere Romeu: cinco victorias, un empate y una derrota, con una diferencia de goles de 18-7. Sin embargo, en Múnich los enfrentamientos han sido muy parejos hasta el momento: el Bayern ha logrado una victoria, un empate y una derrota en tres partidos como local.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/femenino/20261215/1004263272/ojo-barca-bayern-arma-da-miedo.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/femenino/20261215/1004263272/ojo-barca-bayern-arma-da-miedo.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:860e8cef95b00d79ffcb14cd704b8e52c1051d43",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -5736,19 +5701,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"40688-lyEMUyBXnTeMfxqJECaBjN3TTWM\"",
-   "modified": "Tue, 15 Dec 2026 12:06:10 GMT",
+   "etag": "W/\"4115a-6i4z9knf+sVsIzHo7I7/Y+rukjE\"",
+   "modified": "Tue, 15 Dec 2026 12:19:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ce-R04y6eWJeH0tUz2gGtKeTHLmV4Y\"",
+   "etag": "W/\"2373-jqOSEfMFFihS0izbRnfxLEKxxIM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "marca": {
@@ -5756,7 +5721,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "as": {
@@ -5764,7 +5729,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "espn": {
@@ -5780,7 +5745,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "as_int": {
@@ -5788,7 +5753,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5796,7 +5761,7 @@
    "modified": "Tue, 15 Dec 2026 12:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "bbc": {
@@ -5804,23 +5769,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1883b-vgv9+BMp3f2KBWcrxKKOTYTvJW0\"",
-   "modified": "Tue, 15 Dec 2026 12:08:08 GMT",
+   "etag": "W/\"19303-e+82V2Zr6oR152NqHSYMY1HLX9E\"",
+   "modified": "Tue, 15 Dec 2026 12:20:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e0e1-Mj/VSE1UM7NnO6CXgv09HF6Nec0\"",
-   "modified": "Tue, 15 Dec 2026 12:07:34 GMT",
+   "etag": "W/\"7e9c1-eu49vuujCOPwkl6d5Xm5tJkmjM0\"",
+   "modified": "Tue, 15 Dec 2026 12:19:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -5828,7 +5793,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T12:10:33Z",
+   "last_try_at": "2026-12-15T12:20:44Z",
    "alerted": false
   }
  },
@@ -6165,7 +6130,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 17,
+    "clasificacion": 18,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -6601,11 +6566,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Marcas en el derbi de Roma y te plantas delante de 18.000 romanistas: hay que tener agallas para hacer esto",
-   "at": "2026-12-13T12:13:59Z",
-   "status": "descartada"
-  },
   {
    "title": "Estiró la mala racha: Central nunca le pudo ganar una final a River ni a Boca",
    "at": "2026-12-13T12:22:15Z",
@@ -10624,6 +10584,41 @@
   {
    "title": "Puado encarna la ansiedad del Espanyol",
    "at": "2026-12-15T12:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: la TV paraguaya se burló de la cantidad de títulos que entrega el fútbol argentino",
+   "at": "2026-12-15T12:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pablo Machín, despedido en Japón",
+   "at": "2026-12-15T12:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fernando Fernández encabeza la lista de bajas en Guaraní",
+   "at": "2026-12-15T12:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Umtiti: “Estuve dos horas llorando con Laporta”",
+   "at": "2026-12-15T12:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+   "at": "2026-12-15T12:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "European football agrees deal to protect player welfare",
+   "at": "2026-12-15T12:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ex-Scotland defender Pressley resigns as Dundee boss",
+   "at": "2026-12-15T12:20:44Z",
    "status": "descartada"
   }
  ],
