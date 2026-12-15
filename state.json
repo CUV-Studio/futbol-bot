@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-15T02:20:47Z",
+ "updated_at": "2026-12-15T02:30:54Z",
  "daily": {
   "date_py": "2026-12-14",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-14T18:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.184507,
+  "ia_costo_lista_usd": 0.185291,
   "apifootball_remaining": 74,
   "discarded": [
    {
@@ -137,6 +137,10 @@
    {
     "key": "LEGIONARIOS:2026-W51",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "MONITOR:nacional:rendimiento:20261214",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -174,7 +178,7 @@
    "last_attempt_at": null
   },
   "daily_summary": {
-   "last_done_date_py": "2026-12-13",
+   "last_done_date_py": "2026-12-14",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5414,54 +5418,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 62,
-   "expires_at": "2026-12-15T02:26:34Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "MONITOR:nacional:rendimiento:20261214",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 62,
-    "expires_at": "2026-12-15T02:26:34.581347Z",
-    "title": "Nacional: rendimiento en los medios",
-    "high": false,
-    "topic_key": "py-nacional-rendimiento",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "pedido": true,
-     "origen": "monitor",
-     "tema": "Nacional: rendimiento en los medios",
-     "facts": [
-      "El relevo femenino U18 establece un nuevo récord nacional en Cuenca - Polideportivo (ABC Color)",
-      "SYC se consagró en la Tercera Etapa del Nacional y Ale Spaini estableció récord - Polideportivo (ABC Color)"
-     ],
-     "formato": "pedido",
-     "formato_pedido": "carrusel",
-     "fuente": "ABC Color",
-     "link": "",
-     "equipo": "Nacional",
-     "carpeta_fotos": "",
-     "etiqueta": "Rendimiento",
-     "topic_key": "py-nacional-rendimiento",
-     "monitor": true,
-     "monitor_tema": "rendimiento",
-     "links": [
-      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdEtzQ1hoUC1MdDdmc082TWlGVzNiMW9VSEtvcFBVZlF3Q1pmejVfRHJ5UnYxY1VRTFY2bGtZV3RLTWJfTjlfZjQxb2tsLURPMGJOZ01wdGRIWlZ4a3otV0tNSzlYYWE4VGdQNFBQZDVZSmEwbG9felNxN0VNcDV1QUhlcGh0RFk4RnVUSFFWMWhGM0lTTjBPOTVrQlIzNFM3UmJhVHY0V3g4VlVjYkxkZkd5RHMzOVE3X3F2SHZrUENWR2M?oc=5",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYmRsWklIckI4dW1kd2I4RGFpdTd1QjZUS1dSMUlJTVB4RTJIdXI4Zzh1Rzd3ZGF1RWprZlpuSEJ1WVQxcUZ6Sk5OZlNqNkVQeTBoNG5DdHlRT0p3bXh4LXFERmI0Zm82Q3ZNMEExT01UOXY5eWRxblRWak5menZJamxyWUgxSmFuWnNuSjByZlVKa28tWE5jYjFPT0tlZmhiaUhBWnRVOUJ2YW9YTWZLWkstOEpiOVJiZ2FKOVMyTFhxc3haTkRv?oc=5"
-     ],
-     "fuentes": [
-      "ABC Color"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {}
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5797,19 +5754,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3aa09-MpmwrIM8sRuc1e5MvWUZt9sDjm4\"",
-   "modified": "Tue, 15 Dec 2026 02:16:53 GMT",
+   "etag": "W/\"3aa09-NZFU+mT6dIc0/jPy/OLS6m1maH8\"",
+   "modified": "Tue, 15 Dec 2026 02:29:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2237-XmWn1090OO592oxRuFxDACLWP08\"",
+   "etag": "W/\"2237-rjYgtkU85FchASnfGQ2fG4ARDK8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "marca": {
@@ -5817,7 +5774,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "as": {
@@ -5825,7 +5782,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "espn": {
@@ -5841,7 +5798,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "as_int": {
@@ -5849,15 +5806,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"377e007aab8b3bbf0d555700995952d4\"",
-   "modified": "Tue, 15 Dec 2026 02:00:12 GMT",
+   "etag": "W/\"72ae0b13dd2ce2fdcc7fb5b37ef4c5fc\"",
+   "modified": "Tue, 15 Dec 2026 02:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "bbc": {
@@ -5865,31 +5822,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1497a-aEG0bHc2cEQqVDz4nFi8DgDiXdw\"",
-   "modified": "Tue, 15 Dec 2026 02:18:06 GMT",
+   "etag": "W/\"1497a-4zV/g14qYfSj/B7qZ5I++PrzP6c\"",
+   "modified": "Tue, 15 Dec 2026 02:24:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"92bf9-tAyaowWuIUJajTEW360gdEeAAhA\"",
-   "modified": "Tue, 15 Dec 2026 02:16:02 GMT",
+   "etag": "W/\"92bf9-v+QY+CnkXe6Js9Bzhs+H86WO2s0\"",
+   "modified": "Tue, 15 Dec 2026 02:30:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1cf0a-2GMk7bL6NcYLxAxJgmjDRWckX0w\"",
+   "etag": "W/\"1d78a-/2vDnAAE26Qb6TecouVdVEnVhhk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-15T02:20:43Z",
+   "last_try_at": "2026-12-15T02:30:48Z",
    "alerted": false
   }
  },
@@ -6220,7 +6177,7 @@
   "dia": "2026-12-14",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 118,
+    "clasificacion": 119,
     "redaccion": 7,
     "audio": 3
    },
@@ -10328,6 +10285,11 @@
    "title": "Campaz les ofreció disculpas a los hinchas de Rosario Central",
    "at": "2026-12-15T02:00:39Z",
    "status": "descartada"
+  },
+  {
+   "title": "Doble triunfo de Luqueño en Costa Rica",
+   "at": "2026-12-15T02:30:48Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10464,6 +10426,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-14T17:09:17Z"
+    },
+    {
+     "key": "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-14T18:10:35Z"
     }
    ],
    "agenda": [
