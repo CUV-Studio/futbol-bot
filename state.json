@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T07:50:33Z",
+ "updated_at": "2026-12-16T08:00:37Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011149,
+  "ia_costo_lista_usd": 0.011846,
   "apifootball_remaining": 93,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 23
+  "news_classified": 24
  },
  "tasks": {
   "maintenance": {
@@ -3122,19 +3122,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-lyloA35RejYSfqwGwNgFlSz6ToI\"",
-   "modified": "Wed, 16 Dec 2026 07:47:52 GMT",
+   "etag": "W/\"35f1b-JpmqNFrfEMRwga97kQvmK8iai1U\"",
+   "modified": "Wed, 16 Dec 2026 07:58:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f4-46X1r0XE0wVVn+ZUuwuFTzeCJ6I\"",
+   "etag": "W/\"21f4-j2NhD7q5TDPQyUXwmTY9qdx3brU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "marca": {
@@ -3142,7 +3142,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "as": {
@@ -3150,7 +3150,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "espn": {
@@ -3166,15 +3166,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4105-EhQATQGq57xYV6e8c7B+xoo9Nqg\"",
+   "etag": "W/\"4104-imfBMyKliyUP7x8sbWISaZXHq5o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3182,7 +3182,7 @@
    "modified": "Wed, 16 Dec 2026 07:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "bbc": {
@@ -3190,23 +3190,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b7aa-eXWX4nepcS7gUTFD8r+cS1tsSIQ\"",
-   "modified": "Wed, 16 Dec 2026 07:50:30 GMT",
+   "etag": "W/\"1b7aa-eGN2FYJZMwb0OuvgXG9fWwKJ8C4\"",
+   "modified": "Wed, 16 Dec 2026 07:56:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7abd3-Mjw2y6uPBm4X/PWGwNwOLQkUZJI\"",
-   "modified": "Wed, 16 Dec 2026 07:47:27 GMT",
+   "etag": "W/\"7abd3-HRE0U4NbRkD6+XC2vSAw9bNaIUw\"",
+   "modified": "Wed, 16 Dec 2026 07:58:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -3214,7 +3214,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T07:50:30Z",
+   "last_try_at": "2026-12-16T08:00:31Z",
    "alerted": false
   }
  },
@@ -3550,20 +3550,14 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-15",
+  "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 85,
-    "redaccion": 14
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 16
+    "clasificacion": 1
    }
   },
   "agotado": {},
-  "eventos": {
-   "heuristica": 41
-  }
+  "eventos": {}
  },
  "ai_usage_history": [
   {
@@ -3601,6 +3595,22 @@
    "eventos": {
     "heuristica": 6,
     "429_dia": 1
+   }
+  },
+  {
+   "dia": "2026-12-15",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 85,
+     "redaccion": 14
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 16
+    }
+   },
+   "agotado": {},
+   "eventos": {
+    "heuristica": 41
    }
   }
  ],
@@ -8013,6 +8023,11 @@
   {
    "title": "“Gabriel Jesus lleva nueve goles, ¿te gustaría darle más minutos?“: la contestación de Flick va a salir en todos los informativos",
    "at": "2026-12-16T07:37:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "How Man Utd youngsters can help first-team situation",
+   "at": "2026-12-16T08:00:31Z",
    "status": "descartada"
   }
  ],
