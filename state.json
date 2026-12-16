@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T12:20:41Z",
+ "updated_at": "2026-12-16T12:30:44Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 0,
@@ -1384,117 +1384,6 @@
    "approval_decided_at": "2026-12-14T15:20:32Z",
    "visual_source": "club",
    "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "PEDIDO:jugadores-de-cerro-que-no-funcionaron:202612140911": {
-   "dedupe_key": "PEDIDO:jugadores-de-cerro-que-no-funcionaron:202612140911",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-14T12:13:16Z",
-   "updated_at": "2026-12-14T12:20:44Z",
-   "title": "Jugadores de Cerro que no funcionaron",
-   "priority_score": 95,
-   "high": false,
-   "expires_at": "2026-12-15T12:11:47Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Jugadores de Cerro que no funcionaron",
-      "cuerpo": "Lo que tenés que saber",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Para tener en cuenta",
-      "cuerpo": "dato",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Lo que hay que saber",
-      "cuerpo": "dato",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "⚽ Jugadores de Cerro que no funcionaron\n\n• dato\n• dato\n\n¿Qué opinás? Contanos 👇",
-    "hashtags": [
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "telegram",
-    "tema": "Jugadores de Cerro que no funcionaron",
-    "facts": [
-     "dato",
-     "dato"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "",
-    "link": "",
-    "equipo": null,
-    "carpeta_fotos": "",
-    "etiqueta": "Especial",
-    "topic_key": "pedido-jugadores-de-cerro-que-no-funcionaron",
-    "protagonistas": [
-     "",
-     ""
-    ]
-   },
-   "caption_ig": "⚽ Jugadores de Cerro que no funcionaron\n\n• dato\n• dato\n\n¿Qué opinás? Contanos 👇\n\n#futbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons), Hazaña17 (CC BY-SA 3.0, Wikimedia Commons), Jamedenp (CC BY-SA 4.0, Wikimedia Commons)",
-   "caption_fb": "⚽ Jugadores de Cerro que no funcionaron\n\n• dato\n• dato\n\n¿Qué opinás? Contanos 👇\n\n#futbol #futbolparaguayo #paraguay\n\n📷 Fotos (editadas): Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons), Hazaña17 (CC BY-SA 3.0, Wikimedia Commons), Jamedenp (CC BY-SA 4.0, Wikimedia Commons)",
-   "ref": "3AE4",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-que-no-funcionaron_202612140911/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-que-no-funcionaron_202612140911/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_jugadores-de-cerro-que-no-funcionaron_202612140911/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-jugadores-de-cerro-que-no-funcionaron-202612140911/1-1797250401.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-jugadores-de-cerro-que-no-funcionaron-202612140911/2-1797250403.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-jugadores-de-cerro-que-no-funcionaron-202612140911/3-1797250405.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "3ae4b958c92c",
-   "approval_msg_id": 570,
-   "approval_sent_at": "2026-12-14T12:13:29Z",
-   "approval_decided_at": "2026-12-14T12:20:34Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "foto",
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
@@ -3042,19 +2931,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"354bc-a788/mgAXS7fMvjjGZ5+Eg4mVMM\"",
-   "modified": "Wed, 16 Dec 2026 12:17:48 GMT",
+   "etag": "W/\"354bc-bE7y5PgkJ9/pEeh9DQfbVCbwTiE\"",
+   "modified": "Wed, 16 Dec 2026 12:27:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2366-n6CXRbGbw0KupFHsYuKq1T/kv7s\"",
+   "etag": "W/\"2366-LL7Zm9WIGQcJsIIsowQeJHvR0Kc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "marca": {
@@ -3062,7 +2951,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "as": {
@@ -3070,7 +2959,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "espn": {
@@ -3086,7 +2975,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "as_int": {
@@ -3094,7 +2983,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3102,7 +2991,7 @@
    "modified": "Wed, 16 Dec 2026 12:00:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "bbc": {
@@ -3110,23 +2999,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bea4-iHEZdTZ6gdv0Sz+q1lIM6YQp3Gk\"",
-   "modified": "Wed, 16 Dec 2026 12:17:31 GMT",
+   "etag": "W/\"1bea4-P26R9eJZfiK3rAYDky4gPkfuuuQ\"",
+   "modified": "Wed, 16 Dec 2026 12:29:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76c06-4CRR/pVtK/LkeULMAbR5f7TkjRg\"",
-   "modified": "Wed, 16 Dec 2026 12:20:04 GMT",
+   "etag": "W/\"76a69-HX6Lp1Prjevb28EdmTNOJAi9Pl0\"",
+   "modified": "Wed, 16 Dec 2026 12:28:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -3134,7 +3023,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T12:20:36Z",
+   "last_try_at": "2026-12-16T12:30:41Z",
    "alerted": false
   }
  },
@@ -4050,16 +3939,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Italia: la generación Sub-17 que ilusiona con su Mundial ganado y la obligación para la Mayor",
-   "at": "2026-12-14T12:20:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "River, hoy EN VIVO: más intimidad sobre la fiesta, cómo sigue el campeón y últimas noticias del lunes 14 de diciembre",
-   "at": "2026-12-14T12:26:24Z",
-   "status": "descartada"
-  },
   {
    "title": "La montaña rusa del Real Madrid en el Bernabéu en 2026",
    "at": "2026-12-14T12:40:43Z",
