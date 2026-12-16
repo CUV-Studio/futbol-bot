@@ -16,7 +16,7 @@ from bot.context import Context
 from bot.notify import approvals
 from bot.notify.telegram import Notifier
 from bot.scheduler import due_tasks, mark_done
-from bot.state.models import FixtureState, Job, JobState, State
+from bot.state.models import FixtureState, Job, JobState, QueueItem, State
 from bot.state.store import FileStateStore
 
 from .conftest import py
@@ -200,3 +200,47 @@ def test_envio_sin_telegram_usa_el_notificador(settings: Settings, tmp_path: Pat
     ctx = _ctx(settings, tmp_path, py(2026, 12, 14, 8, 0))
     assert calendario.send(ctx) >= 1
     assert ctx.notifier.sent and ctx.notifier.sent[0][1].startswith("🗓️ Calendario de contenido")
+
+
+def _en_cola(ctx: Context, key: str, pillar: str, prio: int, title: str, horas: float = 12) -> None:
+    from datetime import timedelta
+    ctx.state.queue.append(QueueItem(dedupe_key=key, pillar=pillar, priority_score=prio,  # type: ignore[arg-type]
+                                     expires_at=iso(ctx.now + timedelta(hours=horas)) or "",
+                                     candidate={"title": title, "data": {}}))
+
+
+def test_cola_muestra_hora_estimada_en_vez_de_guiones(settings: Settings, tmp_path: Path) -> None:
+    ctx = _ctx(settings, tmp_path, py(2026, 12, 16, 15, 0))
+    ctx.state.daily.published_count = 4
+    ctx.state.daily.last_published_at = iso(py(2026, 12, 16, 14, 30))
+    _en_cola(ctx, "NEWS:a", "NOTICIA", 80, "Cristiano lo va a conseguir")
+    _en_cola(ctx, "NEWS:b", "NOTICIA", 90, "PSG conquista la Intercontinental")
+    est = calendario.estimate_queue(ctx)
+    assert est["NEWS:b"][0] == "≈15:15" and est["NEWS:a"][0] == "≈16:00"   # prioridad + cooldown de 45 min
+    txt = calendario.build_calendar(ctx)
+    assert "--:--" not in txt.split("MARTES")[0] and "sale ≈15:15" in txt
+
+
+def test_cola_sin_cupo_o_de_noche_sale_a_la_manana(settings: Settings, tmp_path: Path) -> None:
+    ctx = _ctx(settings, tmp_path, py(2026, 12, 16, 23, 0))   # fuera del horario 08-22
+    _en_cola(ctx, "NEWS:a", "NOTICIA", 80, "Noticia normal")
+    _en_cola(ctx, "NEWS:b", "NOTICIA", 92, "Bomba", horas=3)
+    est = calendario.estimate_queue(ctx)
+    assert est["NEWS:b"][0] == "≈23:00"      # prioridad >= 85: sale también de noche (tras tu ✅)
+    assert est["NEWS:a"][0] == "≈08:00" and "mañana" in est["NEWS:a"][1]
+
+
+def test_monitor_da_de_baja_la_nota_policial_de_la_cola(ctx: Context) -> None:
+    from bot.pillars import monitor as pillar
+    _en_cola_ctx = QueueItem(dedupe_key="MONITOR:nacional:fichajes:20261216", pillar="HISTORIA_DATO", priority_score=62,
+                             expires_at=iso(ctx.now + __import__("datetime").timedelta(hours=5)) or "",
+                             candidate={"title": "AUDIO: Piquetes tras temporal: Policía Nacional promete",
+                                        "data": {"tema": "AUDIO: Piquetes tras temporal: Policía Nacional promete refuerzo",
+                                                 "facts": ["En Nacional priorizan refuerzos paraguayos (D10)"]}})
+    bueno = QueueItem(dedupe_key="MONITOR:olimpia:fichajes:20261216", pillar="HISTORIA_DATO", priority_score=62,
+                      expires_at=_en_cola_ctx.expires_at,
+                      candidate={"title": "Olimpia cierra al delantero", "data": {"tema": "Olimpia: fichaje", "facts": []}})
+    ctx.state.queue = [_en_cola_ctx, bueno]
+    assert pillar.purgar_ruido(ctx) == 1
+    assert [q.dedupe_key for q in ctx.state.queue] == ["MONITOR:olimpia:fichajes:20261216"]
+    assert ctx.state.daily.discarded[-1]["key"].startswith("MONITOR:nacional")

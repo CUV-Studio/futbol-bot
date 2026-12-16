@@ -31,6 +31,22 @@ def proposals_today(ctx: Context) -> int:
     return sum(1 for k in keys if k.startswith(PREFIX) and k.endswith(f":{day}"))
 
 
+def purgar_ruido(ctx: Context) -> int:
+    """Baja de la cola las propuestas del monitoreo que el filtro anti-ruido hoy no dejaría pasar (policía, clima…)."""
+    n = 0
+    for item in list(ctx.state.queue):
+        if not item.dedupe_key.startswith(PREFIX):
+            continue
+        d = (item.candidate or {}).get("data") or {}
+        textos = [str((item.candidate or {}).get("title", "")), str(d.get("tema", "")), *[str(f) for f in d.get("facts") or []]]
+        if any(monitor.es_ruido(ctx, t) for t in textos):
+            ctx.state.queue.remove(item)
+            ctx.discard(item.dedupe_key, "no es fútbol (filtro anti-ruido)")
+            log.info("monitoreo: %s dado de baja de la cola (no es fútbol)", item.dedupe_key)
+            n += 1
+    return n
+
+
 def hot_clusters(ctx: Context) -> list[dict[str, Any]]:
     """[{club, tema, hits, fuentes}] ordenado por calor (medios distintos, cantidad, frescura)."""
     c = monitor.cfg(ctx)

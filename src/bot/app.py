@@ -559,6 +559,7 @@ def run(settings: Settings | None = None, *, resume_only: bool = False, ctx: Con
             if q not in forced and exp is not None and exp > ctx.now and q.dedupe_key not in ctx.state.jobs:
                 forced.append(q)
 
+        monitor.purgar_ruido(ctx)   # propuestas del monitoreo que no son fútbol salen de la cola
         blocked = blocked_keys(ctx)
         blocked_pillars = {p for p in ("NOTICIA", "PREVIA", "POST_PARTIDO", "HISTORIA_DATO", "AGENDA", "JORNADA",
                                        "LEGIONARIOS")
