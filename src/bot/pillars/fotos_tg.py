@@ -35,7 +35,8 @@ PENDING_TTL_HOURS = 24
 PEDIDA_TTL_HOURS = 48
 FALTANTES_DAYS = 30
 CAPTURE_RE = re.compile(r"^\s*(captura|noticia)\b", re.I)
-KEY_RE = re.compile(r"^\s*(fotos?|equipo|carpeta|cr[eé]dito|fuente|autor)\s*[:=]\s*(.+?)\s*$", re.I)
+# «crédito: AFP», «Crédito AFP» (sin dos puntos, como se escribe en el celular), «fuente: X», «foto: olimpia»
+KEY_RE = re.compile(r"^\s*(fotos?|equipo|carpeta|cr[eé]dito|fuente|autor)(?:\s*[:=]\s*|(?<=dito)\s+(?:[-–—]\s*)?)(.+?)\s*$", re.I)
 
 
 def parse_caption(text: str) -> tuple[str, str]:
@@ -56,6 +57,8 @@ def parse_caption(text: str) -> tuple[str, str]:
             loose.append(part)
     if not folder and loose:
         folder = loose.pop(0)
+        if re.match(r"\s*cr[eé]ditos?\b", folder, re.I):   # «Créditos AFP»: nunca una carpeta, es el crédito
+            credit, folder = credit or re.sub(r"^\s*cr[eé]ditos?\s*[-–—:=]?\s*", "", folder, flags=re.I), ""
     if not credit and loose:
         credit = loose.pop(0)
     credit = re.sub(r"^fotos?:\s*", "", credit, flags=re.I).strip()[:80]
@@ -378,11 +381,12 @@ def make_request(ctx: Context, text: str) -> tuple[dict[str, str] | None, str]:
 
 
 CREDIT_RE = re.compile(r"(?:cr[eé]dito|fuente|autor)\s*[:=]\s*([^\n|]+)", re.I)
+CREDIT_LINE_RE = re.compile(r"(?:^|\n)\s*cr[eé]dito\s+(?:[-–—]\s*)?([^\n|]+)", re.I)
 
 
 def explicit_credit(text: str) -> str:
     """Solo el crédito escrito como «crédito: X» (o fuente/autor), aunque vaya al final de una frase."""
-    got = CREDIT_RE.search(text or "")
+    got = CREDIT_RE.search(text or "") or CREDIT_LINE_RE.search(text or "")
     return got.group(1).strip(" .")[:80] if got else ""
 
 
@@ -533,7 +537,7 @@ def ask_for_photo(ctx: Context, job: Job) -> None:
     name = names[0]
     code = (job.approval_token or "")[:4]
     text = (f"📷 ¿Tenés foto de {name}? Respondé a este mensaje con la foto y el crédito (por ejemplo «crédito: ABC "
-            f"Color») y rehago la pieza #{code}. Si no, tocá ✅ o ❌ como siempre: sale con la ilustración.")
+            f"Color») y rehago la pieza #{code}. NO toques ❌: cancela la pieza. Si no tenés la foto, tocá ✅ y sale con la ilustración.")
     msg = pedido._send(ctx, text, job.approval_msg_id)
     if not msg:
         return
@@ -544,10 +548,29 @@ def ask_for_photo(ctx: Context, job: Job) -> None:
         ctx.state.fotos_pedidas.setdefault(str(job.approval_msg_id), entry)
 
 
+def _rejected_by_user(ctx: Context, job: Job) -> bool:
+    """Pieza que el editor rechazó con ❌ hace poco (sin saber que esperaba la foto): con la foto se puede rearmar."""
+    at = parse_iso(job.approval_decided_at)
+    return bool(job.state == JobState.FAILED and job.approval == "REJECTED" and at is not None
+                and ctx.now - at <= timedelta(hours=PEDIDA_TTL_HOURS))
+
+
 def _reopenable(ctx: Context, job: Job) -> bool:
+    if _rejected_by_user(ctx, job):
+        return True
     if job.state not in TERMINAL:
         return job.approval in ("", "PENDING")
     return bool(ctx.settings.dry_run and job.state == JobState.DONE and job.ig_status == "SKIPPED")
+
+
+def rejected_note(ctx: Context, job: Job) -> None:
+    """❌ sobre una pieza que esperaba una foto: se avisa que no hace falta rechazar y que todavía se puede rearmar."""
+    for v in (ctx.state.fotos_pedidas or {}).values():
+        if v.get("job") == job.dedupe_key:
+            pedido._send(ctx, f"ℹ️ Rechazaste la pieza #{(job.approval_token or '')[:4]} mientras esperaba la foto de "
+                              f"{v['persona']}. Quedó cancelada. Si igual la querés, mandame esa foto con el crédito "
+                              "(«crédito: …») y la rearmo.", job.approval_msg_id)
+            return
 
 
 def reopen(ctx: Context, job: Job) -> None:
@@ -555,7 +578,7 @@ def reopen(ctx: Context, job: Job) -> None:
     from ..notify import approvals
     old = job.approval_msg_id
     job.state = JobState.WRITTEN
-    job.approval, job.approval_msg_id, job.last_error = "", None, ""
+    job.approval, job.approval_msg_id, job.last_error, job.approval_decided_at = "", None, "", None
     job.media_urls, job.local_files, job.render_attempts = [], [], 0
     job.ig_status = job.fb_status = "PENDING"
     job.caption_ig = re.sub(r"\n\n📷 [^\n]*$", "", job.caption_ig)
