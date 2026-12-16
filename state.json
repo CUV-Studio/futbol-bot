@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T22:52:44Z",
+ "updated_at": "2026-12-16T22:53:37Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066922,
+  "ia_costo_lista_usd": 0.069967,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -60,7 +60,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 7,
+  "approvals_sent": 8,
   "news_classified": 86
  },
  "tasks": {
@@ -2298,50 +2298,123 @@
     "Cristiano Ronaldo"
    ],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3": {
    "dedupe_key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
    "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-16T22:53:23Z",
+   "updated_at": "2026-12-16T22:53:29Z",
+   "title": "El Barça naufraga en Múnich",
    "priority_score": 75,
-   "expires_at": "2026-12-17T03:53:17Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-17T03:53:17Z",
+   "expires_at": "2026-12-17T03:53:17Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Goleada y caída en Múnich",
+      "cuerpo": "El Barcelona cayó ante el Bayern en un partido donde las alemanas marcaron la diferencia en la primera parte.",
+      "dato_destacado": "Derrota"
+     },
+     {
+      "titulo": "Dos goles de Bühl",
+      "cuerpo": "El Bayern impuso condiciones con goles tempraneros y una gran presión que complicó al conjunto azulgrana.",
+      "dato_destacado": "2 goles"
+     },
+     {
+      "titulo": "Cuartas en la tabla",
+      "cuerpo": "Esta derrota deja al Barcelona en la cuarta posición de la clasificación tras la fase de grupos.",
+      "dato_destacado": "Cuartas"
+     }
+    ],
+    "caption": "El Bayern goleó al Barcelona con dos tantos de Bühl en la primera mitad y dejó a las azulgranas en la cuarta posición…\nde la tabla tras la fase de grupos.",
+    "hashtags": [
+     "Barcelona",
+     "BayernMúnich",
+     "FútbolFemenino",
+     "ChampionsLeague",
+     "Bühl",
+     "Alemania",
+     "Deportes"
+    ],
+    "datos_usados": [
+     "El Bayern goleó al Barcelona",
+     "Dos goles de Bühl",
+     "El Barcelona queda cuarto en la clasificación"
+    ]
+   },
+   "data": {
     "title": "El Barça naufraga en Múnich",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El Barça naufraga en Múnich",
-     "summary": "El Bayern goleó a las azulgranas en una gran primera parte con dos goles de Bühl. Las azulgranas mejoraron en la segunda mitad.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Barcelona",
-      "Bayern Múnich",
-      "Bühl"
-     ],
-     "published": "2026-12-16T21:53:17Z",
-     "texto_fuente": "El Bayern goleó a las azulgranas en una gran primera parte con dos goles de Bühl. Las azulgranas mejoraron en la segunda mitad.\nEl Barcelona naufragó en Múnich . Las azulgranas cayeron goleadas ante el Bayern en un encuentro en el que las bávaras fueron muy superiores en la primera parte y una segunda en la que les supo aguantar. Una derrota que deja a las azulgranas cuartas en la clasificación tras dejarse cuatro puntos en la fase de grupos en su peor actuación con este nuevo formato. Un golpe de realidad para un equipo que no está acostumbrado a estos resbalones.\nEl Bayern salió enchufadísimo . No querían las bávaras perder ese puesto de privilegio entre los cuatro primeros y para ello debían ganar nada menos que al actual campeón. Y sorprendieron. Con una alta presión y llegando. Nada más empezar, Tanikawa avisó de las intenciones alemanas con un tiro fácil para Cata. Y en el minuto 3, Harder arrancó hacia la portería y metió un pase filtrado a Dallmann, que no pudo superar a Coll. Sin embargo, el rechace cayó a la japonesa, que a la primera se estrelló en el travesaño, pero en la segunda la mandó para dentro.\nEl Barça no estaba cómodo . Sin encontrar espacios ni líneas de pase, sufría para sacar el balón y en largo no encontraba a Pajor ante la ordenada y orquestada defensa bávara . Las azulgranas no se habían repuesto del primer golpe cuando Tanikawa robó otro balón arriba que pasó por Harder antes de llegar a Bühl en el área y ahí la alemana no falló ante Cata Coll. Un 2-0 en seis minutos que ponía muy cuesta arriba el partido al Barça.\nPero la reacción no llegaba. Tuvo otra Bühl antes del primer tímido acercamiento de las azulgranas. Intentaban crecer a través del balón, haciendo lo que mejor saben hacer: asociarse y mover el balón . Pero el Bayern quería más y cada robo era sinónimo de peligro. Y llegó. Porque a los 20 minutos, Dallmann llegó a línea de fondo y centró para que Bühl subiera el tercero al marcador . El Barça estaba en la lona.\nTocado, pero no hundido. Las azulgranas trataron de dejar de mandar balones largos y buscar posesiones, mover el esférico y hacer el campo muy ancho. Así, empezaron a asomar por el área de Mahmutovic. Eran Graham y Patri las que más luz arrojaban en el ataque del Barcelona, que, en cada salida del Bayern, temblaba con una Bühl desatada . El Barça merodeaba y, en el minuto 39, llegó el primer tiro azulgrana . Síntoma de que algo no iba bien. Bühl, con otra llegada, contestó de inmediato.\nRomeu quería despertar a",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/el-barca-naufraga-en-munich-f202612-n/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://as.com/futbol/el-barca-naufraga-en-munich-f202612-n/"
-    }
-   }
+    "summary": "El Bayern goleó a las azulgranas en una gran primera parte con dos goles de Bühl. Las azulgranas mejoraron en la segunda mitad.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "as"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Barcelona",
+     "Bayern Múnich",
+     "Bühl"
+    ],
+    "published": "2026-12-16T21:53:17Z",
+    "texto_fuente": "El Bayern goleó a las azulgranas en una gran primera parte con dos goles de Bühl. Las azulgranas mejoraron en la segunda mitad.\nEl Barcelona naufragó en Múnich . Las azulgranas cayeron goleadas ante el Bayern en un encuentro en el que las bávaras fueron muy superiores en la primera parte y una segunda en la que les supo aguantar. Una derrota que deja a las azulgranas cuartas en la clasificación tras dejarse cuatro puntos en la fase de grupos en su peor actuación con este nuevo formato. Un golpe de realidad para un equipo que no está acostumbrado a estos resbalones.\nEl Bayern salió enchufadísimo . No querían las bávaras perder ese puesto de privilegio entre los cuatro primeros y para ello debían ganar nada menos que al actual campeón. Y sorprendieron. Con una alta presión y llegando. Nada más empezar, Tanikawa avisó de las intenciones alemanas con un tiro fácil para Cata. Y en el minuto 3, Harder arrancó hacia la portería y metió un pase filtrado a Dallmann, que no pudo superar a Coll. Sin embargo, el rechace cayó a la japonesa, que a la primera se estrelló en el travesaño, pero en la segunda la mandó para dentro.\nEl Barça no estaba cómodo . Sin encontrar espacios ni líneas de pase, sufría para sacar el balón y en largo no encontraba a Pajor ante la ordenada y orquestada defensa bávara . Las azulgranas no se habían repuesto del primer golpe cuando Tanikawa robó otro balón arriba que pasó por Harder antes de llegar a Bühl en el área y ahí la alemana no falló ante Cata Coll. Un 2-0 en seis minutos que ponía muy cuesta arriba el partido al Barça.\nPero la reacción no llegaba. Tuvo otra Bühl antes del primer tímido acercamiento de las azulgranas. Intentaban crecer a través del balón, haciendo lo que mejor saben hacer: asociarse y mover el balón . Pero el Bayern quería más y cada robo era sinónimo de peligro. Y llegó. Porque a los 20 minutos, Dallmann llegó a línea de fondo y centró para que Bühl subiera el tercero al marcador . El Barça estaba en la lona.\nTocado, pero no hundido. Las azulgranas trataron de dejar de mandar balones largos y buscar posesiones, mover el esférico y hacer el campo muy ancho. Así, empezaron a asomar por el área de Mahmutovic. Eran Graham y Patri las que más luz arrojaban en el ataque del Barcelona, que, en cada salida del Bayern, temblaba con una Bühl desatada . El Barça merodeaba y, en el minuto 39, llegó el primer tiro azulgrana . Síntoma de que algo no iba bien. Bühl, con otra llegada, contestó de inmediato.\nRomeu quería despertar a",
+    "fuente": "AS",
+    "link": "https://as.com/futbol/el-barca-naufraga-en-munich-f202612-n/"
+   },
+   "caption_ig": "El Bayern goleó al Barcelona con dos tantos de Bühl en la primera mitad y dejó a las azulgranas en la cuarta posición…\nde la tabla tras la fase de grupos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Barcelona #BayernMúnich #FútbolFemenino #ChampionsLeague #Bühl #Alemania #Deportes",
+   "caption_fb": "El Bayern goleó al Barcelona con dos tantos de Bühl en la primera mitad y dejó a las azulgranas en la cuarta posición…\nde la tabla tras la fase de grupos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Barcelona #BayernMúnich #FútbolFemenino",
+   "ref": "8EB2",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_515a57e63fa8c1691bc1e5547ae2a81953ee66f3/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_515a57e63fa8c1691bc1e5547ae2a81953ee66f3/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_515a57e63fa8c1691bc1e5547ae2a81953ee66f3/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-515a57e63fa8c1691bc1e5547ae2a81953ee66f3/1-1797461610.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-515a57e63fa8c1691bc1e5547ae2a81953ee66f3/2-1797461611.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-515a57e63fa8c1691bc1e5547ae2a81953ee66f3/3-1797461613.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "8eb247670199",
+   "approval_msg_id": 789,
+   "approval_sent_at": "2026-12-16T22:53:37Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Bayern Múnich"
+   ],
+   "fotos_preguntadas": [
+    "Bayern Múnich"
+   ],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2798,24 +2871,40 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+    "pilar": "NOTICIA",
+    "titulo": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+    "r": "no",
+    "at": "2026-12-16T22:49:04Z",
+    "ents": [
+     "paris saint-germain"
+    ],
+    "feeds": [
+     "abc_deportes"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29998-tHoxBjKK0ZrNa395RQC2LKpPM5o\"",
-   "modified": "Wed, 16 Dec 2026 22:46:07 GMT",
+   "etag": "W/\"29998-HZpHttZbJOCuhOMHfp59wPWuTiE\"",
+   "modified": "Wed, 16 Dec 2026 22:51:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"218c-iVan9J5uMg5dH9XZvzmkgDkC6BE\"",
+   "etag": "W/\"218c-5fotQJxWUzBkLYMvHS2wFkazl3o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "marca": {
@@ -2823,15 +2912,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a35a-uw8AZZJuUdmbKFo+a/kUnzC7dBA\"",
+   "etag": "W/\"a35a-zFntE1kyArK6JpUL17PIQ5BdFpA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "espn": {
@@ -2847,7 +2936,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "as_int": {
@@ -2855,7 +2944,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2863,7 +2952,7 @@
    "modified": "Wed, 16 Dec 2026 22:30:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "bbc": {
@@ -2871,31 +2960,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-rk2lvXa+wk0yvcHyfW4xYCRk/68\"",
-   "modified": "Wed, 16 Dec 2026 22:46:32 GMT",
+   "etag": "W/\"15fdb-2Ft+Y2VElDB72VNdzxlJfAN5C4k\"",
+   "modified": "Wed, 16 Dec 2026 22:51:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"815eb-+ZspWL2gVRNPQ5tln29UzGFlgWQ\"",
-   "modified": "Wed, 16 Dec 2026 22:48:57 GMT",
+   "etag": "W/\"815eb-inFAQ8uZvuBcLWB7/FFJXA50s0A\"",
+   "modified": "Wed, 16 Dec 2026 22:48:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d6dd-azX1lp76NaVyzOFFibR/jnCfRRs\"",
+   "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 2,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:49:06Z",
+   "last_try_at": "2026-12-16T22:53:13Z",
    "alerted": false
   }
  },
@@ -3237,7 +3326,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 34,
-    "redaccion": 5
+    "redaccion": 7
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -4014,6 +4103,44 @@
      "Partido jugado en Buraidah",
      "Le quedan 3 partidos antes de fin de año",
      "Posible fecha para los 1.000 goles: 1 de enero ante Al Hilal"
+    ]
+   }
+  },
+  "dc23da569697fecab4de81464c7acd60ebe37c53": {
+   "at": "2026-12-16T22:53:23.673398+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Goleada y caída en Múnich",
+      "cuerpo": "El Barcelona cayó ante el Bayern en un partido donde las alemanas marcaron la diferencia en la primera parte.",
+      "dato_destacado": "Derrota"
+     },
+     {
+      "titulo": "Dos goles de Bühl",
+      "cuerpo": "El Bayern impuso condiciones con goles tempraneros y una gran presión que complicó al conjunto azulgrana.",
+      "dato_destacado": "2 goles"
+     },
+     {
+      "titulo": "Cuartas en la tabla",
+      "cuerpo": "Esta derrota deja al Barcelona en la cuarta posición de la clasificación tras la fase de grupos.",
+      "dato_destacado": "Cuartas"
+     }
+    ],
+    "caption": "El Bayern goleó al Barcelona con dos tantos de Bühl en la primera mitad y dejó a las azulgranas en la cuarta posición…\nde la tabla tras la fase de grupos.",
+    "hashtags": [
+     "Barcelona",
+     "BayernMúnich",
+     "FútbolFemenino",
+     "ChampionsLeague",
+     "Bühl",
+     "Alemania",
+     "Deportes"
+    ],
+    "datos_usados": [
+     "El Bayern goleó al Barcelona",
+     "Dos goles de Bühl",
+     "El Barcelona queda cuarto en la clasificación"
     ]
    }
   }
@@ -7855,6 +7982,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-16T21:20:48Z"
+    },
+    {
+     "key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-16T22:49:04Z"
     }
    ],
    "previa": [
@@ -7960,6 +8093,16 @@
    "job": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
    "persona": "Cristiano Ronaldo",
    "at": "2026-12-16T22:44:58Z"
+  },
+  "790": {
+   "job": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
+   "persona": "Bayern Múnich",
+   "at": "2026-12-16T22:53:37Z"
+  },
+  "789": {
+   "job": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
+   "persona": "Bayern Múnich",
+   "at": "2026-12-16T22:53:37Z"
   }
  },
  "fotos_orden": {},
@@ -8004,6 +8147,11 @@
   },
   "al-nassr": {
    "name": "Al Nassr",
+   "count": 1,
+   "last": "2026-12-16"
+  },
+  "bayern-munich": {
+   "name": "Bayern Múnich",
    "count": 1,
    "last": "2026-12-16"
   }
