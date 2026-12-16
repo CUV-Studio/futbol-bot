@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T08:00:37Z",
+ "updated_at": "2026-12-16T08:11:03Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011846,
+  "ia_costo_lista_usd": 0.013056,
   "apifootball_remaining": 93,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 24
+  "news_classified": 26
  },
  "tasks": {
   "maintenance": {
@@ -3122,19 +3122,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-JpmqNFrfEMRwga97kQvmK8iai1U\"",
-   "modified": "Wed, 16 Dec 2026 07:58:26 GMT",
+   "etag": "W/\"35f1b-9hqzpYBPrmUyZl8VMTJXAmjSfNg\"",
+   "modified": "Wed, 16 Dec 2026 08:09:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f4-j2NhD7q5TDPQyUXwmTY9qdx3brU\"",
+   "etag": "W/\"21f4-pnH7nKQxnst5Dlgkf2y/BDyh0Wk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "marca": {
@@ -3142,7 +3142,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "as": {
@@ -3150,7 +3150,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "espn": {
@@ -3166,7 +3166,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "as_int": {
@@ -3174,15 +3174,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"838797dd96a25c50542e5c8ce84cfaf0\"",
-   "modified": "Wed, 16 Dec 2026 07:30:08 GMT",
+   "etag": "W/\"0147a520f64002b18c07f3253fe2439d\"",
+   "modified": "Wed, 16 Dec 2026 08:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "bbc": {
@@ -3190,23 +3190,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b7aa-eGN2FYJZMwb0OuvgXG9fWwKJ8C4\"",
-   "modified": "Wed, 16 Dec 2026 07:56:30 GMT",
+   "etag": "W/\"1b7aa-RczcHDPthshen42ePr74IHA6J2Y\"",
+   "modified": "Wed, 16 Dec 2026 08:08:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7abd3-HRE0U4NbRkD6+XC2vSAw9bNaIUw\"",
-   "modified": "Wed, 16 Dec 2026 07:58:55 GMT",
+   "etag": "W/\"7abd3-I350VSpZ+TvBJ3SPQVAB53xA2DQ\"",
+   "modified": "Wed, 16 Dec 2026 08:06:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   },
   "apf_news": {
@@ -3214,7 +3214,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T08:00:31Z",
+   "last_try_at": "2026-12-16T08:10:53Z",
    "alerted": false
   }
  },
@@ -3553,7 +3553,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 1
+    "clasificacion": 2
    }
   },
   "agotado": {},
@@ -4130,41 +4130,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Allegri, a gritos antes de la entrevista en DAZN y rajada: “No puedo esperar 16 minutos...”",
-   "at": "2026-12-14T08:00:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“João Félix me llamó enano de m...”",
-   "at": "2026-12-14T08:00:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Bernabéu aprueba a su equipo antes de Navidad",
-   "at": "2026-12-14T08:00:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El palmarés del Golden Boy, con dominio del Barça",
-   "at": "2026-12-14T08:00:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mourinho no se muerde la lengua: \"Ya no se usa ni VHS ni Betamax\"",
-   "at": "2026-12-14T08:00:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Güler es un ejemplo de todo y un líder en el vestuario: vean la secuencia de cuánto hizo tras el pitido final",
-   "at": "2026-12-14T08:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "The English coaches set to battle the Lionesses in Brazil",
-   "at": "2026-12-14T08:10:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Colocan al Barça tras los pasos del crack de Senegal Sub-17",
    "at": "2026-12-14T08:40:31Z",
@@ -8028,6 +7993,21 @@
   {
    "title": "How Man Utd youngsters can help first-team situation",
    "at": "2026-12-16T08:00:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Liverpool, al acecho de un Balde que no cierra la puerta a una salida",
+   "at": "2026-12-16T08:10:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cucurella desvela su charla con Messi cuando pidió su expulsión en la final del Mundial",
+   "at": "2026-12-16T08:10:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic es el cuarto club con más ingresos audiovisuales de LaLiga",
+   "at": "2026-12-16T08:10:53Z",
    "status": "descartada"
   }
  ],
