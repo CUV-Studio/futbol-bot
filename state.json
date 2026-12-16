@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T22:10:52Z",
+ "updated_at": "2026-12-16T22:14:10Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.05402,
+  "ia_costo_lista_usd": 0.055483,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 81
+  "news_classified": 84
  },
  "tasks": {
   "maintenance": {
@@ -844,7 +844,7 @@
    "league_name": "League Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T22:00:44Z",
+   "last_poll_at": "2026-12-16T22:14:03Z",
    "kickoff_utc": "2026-12-16T19:30:00Z",
    "status": "NS",
    "home": "Crystal Palace",
@@ -2749,11 +2749,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29a2b-dVCD+73fR/jFcZT/S4YkdsiaD80\"",
-   "modified": "Wed, 16 Dec 2026 22:07:04 GMT",
+   "etag": "W/\"29a2b-kNV4Im30odO1/jVG/YSYKrGC9hg\"",
+   "modified": "Wed, 16 Dec 2026 22:10:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "ole": {
@@ -2761,7 +2761,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "marca": {
@@ -2769,15 +2769,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a320-LpkPbG//qgjtqnvZTurdz/YhWjw\"",
+   "etag": "W/\"a45c-Yky5s3XfE6teYtodqtTqMbjsumY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "espn": {
@@ -2793,15 +2793,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"494f-owArbF5dBq6ptoH0LmwP67ZRHGo\"",
+   "etag": "W/\"4947-FWiy0l+0EILGvW3RCJIMNXIARkk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2809,7 +2809,7 @@
    "modified": "Wed, 16 Dec 2026 22:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "bbc": {
@@ -2817,7 +2817,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -2825,7 +2825,7 @@
    "modified": "Wed, 16 Dec 2026 22:09:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "lanacion": {
@@ -2833,15 +2833,15 @@
    "modified": "Wed, 16 Dec 2026 22:10:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
+   "etag": "W/\"1d6dd-azX1lp76NaVyzOFFibR/jnCfRRs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:10:40Z",
+   "last_try_at": "2026-12-16T22:14:03Z",
    "alerted": false
   }
  },
@@ -3181,7 +3181,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31,
+    "clasificacion": 32,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -7588,6 +7588,31 @@
    "title": "El Barça naufraga en Múnich",
    "at": "2026-12-16T22:10:40Z",
    "status": "encolada"
+  },
+  {
+   "title": "El santo fue Hugo Duro",
+   "at": "2026-12-16T22:14:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Al mal césped, buena cantera",
+   "at": "2026-12-16T22:14:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Respira Jorginho: cuatro meses de sanción por dopaje",
+   "at": "2026-12-16T22:14:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Muñoz devuelve la sonrisa a Iraola",
+   "at": "2026-12-16T22:14:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Athenea rinde Roma, pero el Madrid se queda sin carambola",
+   "at": "2026-12-16T22:14:03Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
