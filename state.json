@@ -31,7 +31,7 @@
    "last_attempt_at": "2026-12-16T10:30:37Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-15",
+   "last_done_date_py": "2026-12-16",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2671,7 +2671,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -2687,7 +2687,49 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-16",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-16T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-16",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-16T15:30:00Z",
+    "title": "Olimpia, primer campeón paraguayo de América",
+    "high": false,
+    "topic_key": "olimpia-libertadores-1979",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia, primer campeón paraguayo de América",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores de 1979.",
+      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "historia",
+     "fondos": [
+      "Club Olimpia 1979",
+      "Estadio Manuel Ferreira",
+      "Estadio Defensores del Chaco",
+      "Club Olimpia supporters"
+     ],
+     "topic_key": "olimpia-libertadores-1979"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3119,19 +3161,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34b3b-3uaWn/hBx3CJdl7vCijBZpUM7HQ\"",
-   "modified": "Wed, 16 Dec 2026 13:50:25 GMT",
+   "etag": "W/\"34b3b-jgqyd8oCchHtMLnN6yFad4TK8Fo\"",
+   "modified": "Wed, 16 Dec 2026 13:57:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24cc-Clv23ySosw/CqwqeyCw9JpIBh0Q\"",
+   "etag": "W/\"24cc-6J+IjnQfSLyXLQOlClEhH8pK9o0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "marca": {
@@ -3139,15 +3181,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ba4b-k2/43xHMPsNEr5fcOhC8I5QprkQ\"",
+   "etag": "W/\"ba82-Rn/Ce/qSo+AHqw+KOTy8mouUBww\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "espn": {
@@ -3163,23 +3205,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"43ac-Ogsb2EmqG+ZYLjAnaPYiimvnN+I\"",
+   "etag": "W/\"4475-njMboVOjoGb2V0FWJiPpHfr6Usk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"120f2184925138d582b59ef2ee5f5cf7\"",
-   "modified": "Wed, 16 Dec 2026 13:30:08 GMT",
+   "etag": "W/\"275cb98fa1dfb6f38c4c31927df4dcc4\"",
+   "modified": "Wed, 16 Dec 2026 14:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "bbc": {
@@ -3187,23 +3229,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b523-mVNH0wyn5cCGzSTpVaNbHFqPUBs\"",
-   "modified": "Wed, 16 Dec 2026 13:48:32 GMT",
+   "etag": "W/\"1b523-Jnjy8Hhf6OTJHAu1JaArjRRCgTs\"",
+   "modified": "Wed, 16 Dec 2026 13:54:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7665a-PfjJkRmM9BpkQo+DzpPkj5v5weo\"",
-   "modified": "Wed, 16 Dec 2026 13:46:39 GMT",
+   "etag": "W/\"75edc-N0gMfWZhpctSBP69iDHaOGCUdRk\"",
+   "modified": "Wed, 16 Dec 2026 13:59:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   },
   "apf_news": {
@@ -3211,7 +3253,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:50:29Z",
+   "last_try_at": "2026-12-16T14:01:50Z",
    "alerted": false
   }
  },
@@ -4226,36 +4268,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Elegí al Futbolista Paraguayo del 2026",
-   "at": "2026-12-14T13:50:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se traza la hoja de ruta del fútbol paraguayo 2027",
-   "at": "2026-12-14T13:50:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Real Madrid acabará el año con un entrenamiento abierto a los socios",
-   "at": "2026-12-14T14:00:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Nakis: \"Bochini va a estar en mi gestión\", \"la miseria humana se vio mucho en esta campaña\" y el rol de Agüero",
-   "at": "2026-12-14T14:00:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Regional Amateur: confirmados los cuatro cruces por los ascensos al Federal A",
-   "at": "2026-12-14T14:00:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Málaga tiene hasta el 3 de enero para encontrar entrenador",
-   "at": "2026-12-14T14:00:49Z",
-   "status": "descartada"
-  },
   {
    "title": "Nacional: Larralde, ¿de la V azulada a la Academia?",
    "at": "2026-12-14T14:10:40Z",
@@ -7919,6 +7931,26 @@
   {
    "title": "Radu comparte una foto del atraco en su casa: “Vaya finde”",
    "at": "2026-12-16T13:50:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rueda de prensa de Mourinho, en directo | Previa del Real Ávila - Real Madrid",
+   "at": "2026-12-16T14:01:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La solicitud de acreditaciones desborda al Real Ávila en el partido de Copa ante el Madrid",
+   "at": "2026-12-16T14:01:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuando Bordalás se hizo leyenda",
+   "at": "2026-12-16T14:01:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marta Segú: \"El Barça es magia para los niños y niñas que están enfermos\"",
+   "at": "2026-12-16T14:01:54Z",
    "status": "descartada"
   }
  ],
