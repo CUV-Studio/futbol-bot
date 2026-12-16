@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T01:10:34Z",
+ "updated_at": "2026-12-16T01:20:33Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -1334,213 +1334,6 @@
   }
  },
  "jobs": {
-  "PEDIDO:POST:2506324": {
-   "dedupe_key": "PEDIDO:POST:2506324",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-14T01:00:51Z",
-   "updated_at": "2026-12-14T01:11:08Z",
-   "title": "Real Madrid 5-0 Osasuna",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-14T04:10:30Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Goleada en el Bernabéu",
-      "cuerpo": "Real Madrid 5 - 0 Osasuna",
-      "dato_destacado": "5 - 0"
-     },
-     {
-      "titulo": "Los goles del encuentro",
-      "cuerpo": "Kylian Mbappé y Bernardo Silva marcaron en la victoria.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así quedó la tabla",
-      "cuerpo": "Real Madrid se ubica segundo con 37 puntos en la Fecha 16.",
-      "dato_destacado": "2"
-     }
-    ],
-    "caption": "Gran victoria del Real Madrid en casa. El equipo sumó tres puntos importantes para seguir peleando arriba. ¿Qué te pareció el rendimiento del equipo?",
-    "hashtags": [
-     "RealMadrid",
-     "Osasuna",
-     "LaLiga",
-     "FutbolEspañol",
-     "Espana"
-    ],
-    "datos_usados": [
-     "Real Madrid 5 Osasuna 0",
-     "Estadio Santiago Bernabéu",
-     "Goles de Kylian Mbappé y Bernardo Silva",
-     "Real Madrid segundo con 37 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 2506324,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estadio Santiago Bernabéu",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133738,
-     "name": "Real Madrid",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
-    },
-    "away": {
-     "id": 133730,
-     "name": "Osasuna",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
-    },
-    "goals": {
-     "home": 5,
-     "away": 0
-    },
-    "penalties": null,
-    "events": [
-     {
-      "minute": "23",
-      "type": "penalty",
-      "player": "Kylian Mbappé",
-      "team": "home"
-     },
-     {
-      "minute": "51",
-      "type": "goal",
-      "player": "Bernardo Silva",
-      "team": "home",
-      "assist": "Arda Güler"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "20",
-      "player": "Raul Moro",
-      "team": "away"
-     },
-     {
-      "minute": "27",
-      "player": "Valentin Rosier",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Barcelona",
-      "team_id": 133739,
-      "points": 48,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Real Madrid",
-      "team_id": 133738,
-      "points": 37,
-      "played": 16,
-      "highlight": true
-     },
-     {
-      "rank": 3,
-      "team": "Atlético Madrid",
-      "team_id": 133729,
-      "points": 35,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Real Betis",
-      "team_id": 133722,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Sevilla",
-      "team_id": 133735,
-      "points": 26,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Gran victoria del Real Madrid en casa. El equipo sumó tres puntos importantes para seguir peleando arriba. ¿Qué te pareció el rendimiento del equipo?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#RealMadrid #Osasuna #LaLiga #FutbolEspañol #Espana · ref EFEA\n\n📷 Foto: Jan S0L0 (CC BY-SA 2.0, Wikimedia Commons) · editadas",
-   "caption_fb": "Gran victoria del Real Madrid en casa. El equipo sumó tres puntos importantes para seguir peleando arriba. ¿Qué te pareció el rendimiento del equipo?\n\n📲 Mandáselo a quien tiene que verlo.\n\n#RealMadrid #Osasuna #LaLiga\n\n📷 Foto: Jan S0L0 (CC BY-SA 2.0, Wikimedia Commons) · editadas",
-   "ref": "EFEA",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_POST_2506324/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_POST_2506324/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_POST_2506324/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-POST-2506324/1-1797210057.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-POST-2506324/2-1797210059.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-POST-2506324/3-1797210060.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136562200651712",
-    "18136562224651712",
-    "18136562314651712"
-   ],
-   "ig_container": "18136562332651712",
-   "ig_media_id": "18133131850798560",
-   "ig_permalink": "https://www.instagram.com/p/Dg6PgarjPoF/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-13",
-   "fb_post_id": "1435915626279603_122099794635581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-14T01:11:01Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18034780799875440",
-   "story_at": "2026-12-14T03:01:41Z",
-   "approval": "APPROVED",
-   "approval_token": "efea5ec81f88",
-   "approval_msg_id": 526,
-   "approval_sent_at": "2026-12-14T01:01:05Z",
-   "approval_decided_at": "2026-12-14T01:10:32Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd": {
    "dedupe_key": "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd",
    "pillar": "NOTICIA",
@@ -3620,7 +3413,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 26
+   "errors": 27
   }
  },
  "queue": [
@@ -4077,19 +3870,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-JxY0vWFYyokGLoZX5XrAROveRrw\"",
-   "modified": "Wed, 16 Dec 2026 01:10:00 GMT",
+   "etag": "W/\"35f1b-MQuVa7UsILHYzEXYIFgGF1Omnsk\"",
+   "modified": "Wed, 16 Dec 2026 01:18:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2306-36dBZySL40AQ9R2INLCf9fXqQT8\"",
+   "etag": "W/\"21d4-gshwuQ6QoHt/u94tJCklmV41pBc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "marca": {
@@ -4097,7 +3890,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "as": {
@@ -4105,7 +3898,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "espn": {
@@ -4121,7 +3914,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "as_int": {
@@ -4129,7 +3922,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4137,7 +3930,7 @@
    "modified": "Wed, 16 Dec 2026 01:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "bbc": {
@@ -4145,23 +3938,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c3e2-k0hGSP5Tl20eNywCwEt3OJ6lG2o\"",
-   "modified": "Wed, 16 Dec 2026 01:07:30 GMT",
+   "etag": "W/\"1b7aa-GeZjQAsfwSWdHswDOg3QzFfmUR0\"",
+   "modified": "Wed, 16 Dec 2026 01:17:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85ef7-i/M/WeKDx/wdFGr547BfPBYXdhE\"",
-   "modified": "Wed, 16 Dec 2026 01:05:50 GMT",
+   "etag": "W/\"8479d-xc/HB+3bceFu3H6rdMPeayXWPPM\"",
+   "modified": "Wed, 16 Dec 2026 01:18:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -4169,7 +3962,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T01:10:30Z",
+   "last_try_at": "2026-12-16T01:20:29Z",
    "alerted": false
   }
  },
@@ -5074,26 +4867,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
-   "at": "2026-12-14T01:11:21Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Gustavo Gómez y el balance de un 2026 dorado con Palmeiras: “Todo esfuerzo valió la pena”",
-   "at": "2026-12-14T01:11:10Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Vídeo: el golazo de Cosi para empatar la ida ante Colón",
-   "at": "2026-12-14T01:11:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Muslera ganó un ascenso a dos semanas de retirarse",
-   "at": "2026-12-14T01:11:10Z",
-   "status": "descartada"
-  },
   {
    "title": "Cuándo se juega la vuelta entre Deportivo Madryn y Colón, por la final del reducido de la Primera Nacional",
    "at": "2026-12-14T01:30:33Z",
@@ -8957,6 +8730,11 @@
   {
    "title": "Marcos Moneta corrió los 100 metros llanos: ¿a cuánto quedó del récord de Usain Bolt?",
    "at": "2026-12-16T01:05:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Día, hora, invitados y TV de la despedida de Carlos Tevez",
+   "at": "2026-12-16T01:20:33Z",
    "status": "descartada"
   }
  ],
