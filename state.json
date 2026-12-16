@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T19:50:35Z",
+ "updated_at": "2026-12-16T20:00:58Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -58,7 +58,7 @@
    "last_attempt_at": "2026-12-16T18:00:48Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-15",
+   "last_done_date_py": "2026-12-16",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -98,6 +98,11 @@
    "last_attempt_at": null
   },
   "monitor_14": {
+   "last_done_date_py": "2026-12-16",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "monitor_17": {
    "last_done_date_py": "2026-12-16",
    "attempts": 0,
    "last_attempt_at": null
@@ -2092,6 +2097,47 @@
      "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263918/ferran.html"
     }
    }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-16",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-16T21:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-16",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-16T21:30:00Z",
+    "title": "Olimpia, primer campeón paraguayo de América",
+    "high": false,
+    "topic_key": "olimpia-libertadores-1979",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia, primer campeón paraguayo de América",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores de 1979.",
+      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "historia",
+     "fondos": [
+      "Club Olimpia 1979",
+      "Estadio Manuel Ferreira",
+      "Estadio Defensores del Chaco",
+      "Club Olimpia supporters"
+     ],
+     "topic_key": "olimpia-libertadores-1979"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -2538,19 +2584,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29989-99cbj6bkFT1Xil8gniW3iH25mT8\"",
-   "modified": "Wed, 16 Dec 2026 19:47:54 GMT",
+   "etag": "W/\"29989-U7Dvnh5aEnv5iJpJD5b+JB0B0IY\"",
+   "modified": "Wed, 16 Dec 2026 19:55:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2208-eQgDdh9okjqw07YYDI6NDO71+6Q\"",
+   "etag": "W/\"2208-MP++0GhqnR+A3kbubWjGbjeuZaA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -2558,15 +2604,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a5ac-K8JB1ghuaKGZ/yba5py7mey1Ipo\"",
+   "etag": "W/\"9d77-NI+9H3hbVyrG29Ub8oEwApEQQjw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -2582,15 +2628,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"439e-S1Tu6RzJTXtnrsJoeRzooI/nglY\"",
+   "etag": "W/\"439f-aSu2Lz1IH9ZZOYftsWl+YnG2zaM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2598,7 +2644,7 @@
    "modified": "Wed, 16 Dec 2026 19:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -2606,23 +2652,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-ijW7uEIa/ryzxfdZXRaxvtp/QPU\"",
-   "modified": "Wed, 16 Dec 2026 19:48:32 GMT",
+   "etag": "W/\"15fdb-T3Z9ZzVmYxod2MfBpBE7v92786E\"",
+   "modified": "Wed, 16 Dec 2026 19:59:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f49e-dnmEEqRmBYLB/7RceeffIW1EJeQ\"",
-   "modified": "Wed, 16 Dec 2026 19:49:11 GMT",
+   "etag": "W/\"7ecf5-2+b7OuDfd7DLjAT+Pp+hjcjz9n4\"",
+   "modified": "Wed, 16 Dec 2026 19:59:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -2630,7 +2676,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:50:28Z",
+   "last_try_at": "2026-12-16T20:00:43Z",
    "alerted": false
   }
  },
@@ -3645,61 +3691,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Juventus - Monza, en directo: Serie A, hoy en vivo",
-   "at": "2026-12-14T19:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jorge Mendes: “Balde no tiene nada que demostrar”",
-   "at": "2026-12-14T19:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Camello, una escuela de valores",
-   "at": "2026-12-14T19:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Palmeiras sigue la estela de Mourinho",
-   "at": "2026-12-14T19:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El título de Cruz Azul también fue para ella: el conmovedor recuerdo de una aficionada a su madre",
-   "at": "2026-12-14T19:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hull - Tottenham, en directo: Premier League, hoy en vivo",
-   "at": "2026-12-14T20:00:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Boca recordó la histórica Intercontinental ante Milan y sacó chapa en el fútbol argentino",
-   "at": "2026-12-14T20:00:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El quinteto ideal de la semana en la Liga Nacional",
-   "at": "2026-12-14T20:00:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manchester United, al rojo vivo: el informe que pronostica un posible descenso",
-   "at": "2026-12-14T20:00:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Conflicto en Francia: el hijo de Ancelotti sancionó al hermano de Mbappé por motivos disciplinarios",
-   "at": "2026-12-14T20:00:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tras su salida de Central Córdoba, Sebastián Domínguez ya tiene nuevo club",
-   "at": "2026-12-14T20:00:03Z",
-   "status": "descartada"
-  },
   {
    "title": "Cubarsí recibe el Golden Boy y agranda su leyenda con solo 19 años",
    "at": "2026-12-14T20:10:30Z",
@@ -7263,6 +7254,26 @@
   {
    "title": "Arosa vs. Atlético de Madrid, EN VIVO, por la Copa del Rey: ¡Cuti Romero titular!",
    "at": "2026-12-16T19:50:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rayo Majadahonda - Osasuna, en directo: Copa del Rey, hoy en vivo",
+   "at": "2026-12-16T20:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
+   "at": "2026-12-16T20:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
+   "at": "2026-12-16T20:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Batalla, más cerca de dar batalla",
+   "at": "2026-12-16T20:00:48Z",
    "status": "descartada"
   }
  ],
