@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T21:30:40Z",
+ "updated_at": "2026-12-16T21:36:46Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.048418,
+  "ia_costo_lista_usd": 0.049833,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 71
+  "news_classified": 74
  },
  "tasks": {
   "maintenance": {
@@ -679,7 +679,7 @@
    "league_name": "WSL Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T21:21:19Z",
+   "last_poll_at": "2026-12-16T21:36:37Z",
    "kickoff_utc": "2026-12-16T19:00:00Z",
    "status": "NS",
    "home": "Ipswich Town W",
@@ -730,7 +730,7 @@
    "league_name": "WSL Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T21:21:19Z",
+   "last_poll_at": "2026-12-16T21:36:37Z",
    "kickoff_utc": "2026-12-16T19:00:00Z",
    "status": "NS",
    "home": "Southampton W",
@@ -781,7 +781,7 @@
    "league_name": "WSL Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T21:21:19Z",
+   "last_poll_at": "2026-12-16T21:36:37Z",
    "kickoff_utc": "2026-12-16T19:00:00Z",
    "status": "NS",
    "home": "Sunderland W",
@@ -832,7 +832,7 @@
    "league_name": "League Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T21:21:19Z",
+   "last_poll_at": "2026-12-16T21:36:37Z",
    "kickoff_utc": "2026-12-16T19:30:00Z",
    "status": "NS",
    "home": "Crystal Palace",
@@ -2152,7 +2152,7 @@
    "fotos_preguntadas": [
     "París Saint-Germain"
    ],
-   "errors": 1
+   "errors": 2
   }
  },
  "queue": [
@@ -2697,11 +2697,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28b17-BT+Zna+wZ3MLZIPEjwpsXdCgvfs\"",
-   "modified": "Wed, 16 Dec 2026 21:30:36 GMT",
+   "etag": "W/\"28b17-V2r+XwO+JMNIZ/0uF7F9ipmLBcI\"",
+   "modified": "Wed, 16 Dec 2026 21:33:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "ole": {
@@ -2709,7 +2709,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "marca": {
@@ -2717,15 +2717,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a06e-U1i6UMhVlg5vqFLv0LIiePBYVUw\"",
+   "etag": "W/\"a197-nZiza+5IbFz9jDuAKeDVNazBfvM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "espn": {
@@ -2741,7 +2741,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "as_int": {
@@ -2749,15 +2749,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3797eba33a09d8a478f7ff8d1b035fbc\"",
-   "modified": "Wed, 16 Dec 2026 21:00:13 GMT",
+   "etag": "W/\"0a79724c9f9abbe978a8c048636e699e\"",
+   "modified": "Wed, 16 Dec 2026 21:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "bbc": {
@@ -2765,31 +2765,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-znbCb6j1rHxioS59AuMt7HxI89Q\"",
-   "modified": "Wed, 16 Dec 2026 21:27:33 GMT",
+   "etag": "W/\"15fdb-avE3ezgA/Mb+VsCgfakDrblntik\"",
+   "modified": "Wed, 16 Dec 2026 21:33:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8084f-VbBxag/W/ErvxGew48VKB9Nkqw4\"",
-   "modified": "Wed, 16 Dec 2026 21:30:08 GMT",
+   "etag": "W/\"82168-ZjwQ0sM/ARWnaDv7HXViSXT8afY\"",
+   "modified": "Wed, 16 Dec 2026 21:33:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d520-mhJ6xA8ftF7M6WoWG1vlkQ4Gz4I\"",
+   "etag": "W/\"1d6dd-azX1lp76NaVyzOFFibR/jnCfRRs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:30:35Z",
+   "last_try_at": "2026-12-16T21:36:37Z",
    "alerted": false
   }
  },
@@ -3129,7 +3129,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 26,
+    "clasificacion": 27,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -3870,28 +3870,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-16T21:31:18Z",
+ "publish_blocked_until": "2026-12-16T22:36:37Z",
  "recent_titles": [
-  {
-   "title": "¡Para qué te traje!: los dos bloopers del Tottenham contra el Hull City",
-   "at": "2026-12-14T21:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "No lo dice un cualquiera: el mensaje de Mijatovic que todo madridista necesita escuchar",
-   "at": "2026-12-14T21:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los candidatos de Nakis para ser el primer entrenador de su gestión en Independiente",
-   "at": "2026-12-14T21:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Conmebol actualizó el ranking de clubes: los argentinos que integran el Top 30 y cómo influye para la Copa Libertadores y la Sudamericana 2027",
-   "at": "2026-12-14T21:30:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Estrenado el esperado documental del título de Copa del Rey de la Real Sociedad",
    "at": "2026-12-14T21:40:44Z",
@@ -7546,6 +7526,26 @@
    "title": "Matarazzo: “Los jugadores han mostrado mucho carácter”",
    "at": "2026-12-16T21:30:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "La Real no es diferente",
+   "at": "2026-12-16T21:36:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-0: El Crystal Palace, colista de la Premier y en 'semis' de la Copa de la Liga",
+   "at": "2026-12-16T21:36:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otra baja más: Hjulmand se rompe",
+   "at": "2026-12-16T21:36:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-1: Derrota sobre la bocina de la Real en Inglaterra",
+   "at": "2026-12-16T21:36:37Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7799,7 +7799,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-16T21:21:18Z"
+  "2026-12-16T21:21:18Z",
+  "2026-12-16T21:36:37Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
