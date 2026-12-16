@@ -142,7 +142,7 @@ def test_audio_se_confirma_antes_de_armar(ctx: Context, tmp_path: Path) -> None:
     code = next(iter(ctx.state.pedidos_voz))
     body = json.loads(r["msg"].calls.last.request.content)
     assert "Entendí" in body["text"] and "Cerro Porteño fue fundado en 1912" in body["text"]
-    assert body["reply_markup"]["keyboard"][-1][0]["text"] == f"✅ pedido #{code}"
+    assert body["reply_markup"]["keyboard"][-2][0]["text"] == f"✅ pedido #{code}"
     assert ctx.state.pedidos_voz[code]["msg_id"] == 501
     # responde "sí" deslizando sobre el mensaje de "Entendí"
     respx.get(f"{TG}/getUpdates").respond(json={"ok": True, "result": [

@@ -174,7 +174,8 @@ def test_poco_cupo_no_consulta(settings: Settings, tmp_path: Path) -> None:
 
 # ---- comando «calendario» -------------------------------------------------------------------
 def test_reconoce_el_comando() -> None:
-    for t in ("calendario", "Calendario!", "/calendario", "calendario semana", "plan de la semana"):
+    for t in ("calendario", "Calendario!", "/calendario", "calendario semana", "plan de la semana",
+              "calendario de posteo", "🗓️ calendario de posteo", "🗓 Calendario de posteo"):
         assert calendario.is_command(t), t
     for t in ("calendario de partidos de hoy", "agenda", ""):
         assert not calendario.is_command(t), t

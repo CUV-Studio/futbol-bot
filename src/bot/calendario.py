@@ -27,7 +27,8 @@ from .state.models import TERMINAL, Job
 log = logging.getLogger(__name__)
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
-CMDS = {"calendario", "calendario semana", "calendario de la semana", "calendario de contenido",
+BUTTON = "🗓️ calendario de posteo"   # botón fijo del teclado de Telegram
+CMDS = {"calendario", "calendario de posteo", "calendario de posteos", "calendario posteo", "calendario semana", "calendario de la semana", "calendario de contenido",
         "plan de la semana", "contenido de la semana"}
 PILLAR_LABELS = {"NOTICIA": "Noticia", "PREVIA": "Previa", "POST_PARTIDO": "Resultado", "AGENDA": "Agenda del día",
                  "JORNADA": "Jornada", "LEGIONARIOS": "Legionarios del finde", "HISTORIA_DATO": "Historia"}
@@ -36,7 +37,8 @@ MAX_CHARS = 3800
 
 
 def is_command(text: str) -> bool:
-    return (text or "").lower().strip(" /.!¡¿?") in CMDS
+    t = (text or "").lower().replace("🗓️", "").replace("🗓", "").replace("\ufe0f", "")
+    return t.strip(" /.!¡¿?") in CMDS
 
 
 @dataclass
