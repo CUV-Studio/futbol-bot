@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T18:10:56Z",
+ "updated_at": "2026-12-16T18:20:33Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.021073,
+  "ia_costo_lista_usd": 0.022798,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 34
+  "news_classified": 38
  },
  "tasks": {
   "maintenance": {
@@ -864,140 +864,6 @@
   }
  },
  "jobs": {
-  "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450": {
-   "dedupe_key": "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-14T17:50:45Z",
-   "updated_at": "2026-12-14T18:11:22Z",
-   "title": "Cerro Porteño busca fichar a Romero y Benítez",
-   "priority_score": 95,
-   "high": false,
-   "expires_at": "2026-12-15T17:50:26Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Cerro Porteño busca fichar a Romero y Benítez",
-      "cuerpo": "Lo que tenés que saber",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Óscar Romero: acuerdo cerrado",
-      "cuerpo": "Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Ángel Romero: acuerdo cerrado",
-      "cuerpo": "El club también tiene un acuerdo con Ángel Romero.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Alan Benítez: acuerdo cerrado",
-      "cuerpo": "Alan Benítez es otro de los jugadores con acuerdo cerrado.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "¿Qué te parece?",
-      "cuerpo": "Contanos en los comentarios qué opinás.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "⚽ Cerro Porteño busca fichar a Romero y Benítez\n\n• Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.\n• El club también tiene un acuerdo con Ángel Romero.\n• Alan Benítez es otro de los jugadores con acuerdo cerrado.\n\n¿Qué opinás? Contanos 👇",
-    "hashtags": [
-     "cerroporteno",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "captura",
-    "tema": "Cerro Porteño busca fichar a Romero y Benítez",
-    "facts": [
-     "Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.",
-     "El club también tiene un acuerdo con Ángel Romero.",
-     "Alan Benítez es otro de los jugadores con acuerdo cerrado."
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "abcdeportespy",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "captura-2415",
-    "etiqueta": "Especial",
-    "topic_key": "pedido-cerro-porteno-busca-fichar-a-romero-y-be",
-    "fact_titles": [
-     "Óscar Romero: acuerdo cerrado",
-     "Ángel Romero: acuerdo cerrado",
-     "Alan Benítez: acuerdo cerrado"
-    ]
-   },
-   "caption_ig": "⚽ Cerro Porteño busca fichar a Romero y Benítez\n\n• Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.\n• El club también tiene un acuerdo con Ángel Romero.\n• Alan Benítez es otro de los jugadores con acuerdo cerrado.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): abcdeportespy, Jimmy Baikovicius from Montevideo; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons); Uruguay (CC BY-SA 2.0, Wikimedia Commons); Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons)",
-   "caption_fb": "⚽ Cerro Porteño busca fichar a Romero y Benítez\n\n• Cerro Porteño tiene un acuerdo cerrado con Óscar Romero.\n• El club también tiene un acuerdo con Ángel Romero.\n• Alan Benítez es otro de los jugadores con acuerdo cerrado.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): abcdeportespy, Jimmy Baikovicius from Montevideo; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons); Uruguay (CC BY-SA 2.0, Wikimedia Commons); Gabrielbernalv (CC BY-SA 4.0, Wikimedia Commons)",
-   "ref": "5B35",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_cerro-porteno-busca-fichar-a-romero-y-be_202612141450/slide_5.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/1-1797270650.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/2-1797270652.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/3-1797270653.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/4-1797270655.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-cerro-porteno-busca-fichar-a-romero-y-be-202612141450/5-1797270656.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18136749694651712",
-    "18136749715651712",
-    "18136749742651712",
-    "18136749781651712",
-    "18136749799651712"
-   ],
-   "ig_container": "18136749853651712",
-   "ig_media_id": "18147873817612695",
-   "ig_permalink": "https://www.instagram.com/p/Dg8EQZuDbf3/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-14",
-   "fb_post_id": "1435915626279603_122100520701581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-14T18:11:11Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "SKIPPED",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "5b359caed84e",
-   "approval_msg_id": 643,
-   "approval_sent_at": "2026-12-14T17:51:00Z",
-   "approval_decided_at": "2026-12-14T18:10:35Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PREVIA:1569479": {
    "dedupe_key": "PREVIA:1569479",
    "pillar": "PREVIA",
@@ -2064,6 +1930,122 @@
  },
  "queue": [
   {
+   "dedupe_key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+   "pillar": "NOTICIA",
+   "priority_score": 85,
+   "expires_at": "2026-12-17T00:10:29Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+    "pillar": "NOTICIA",
+    "priority_score": 85,
+    "expires_at": "2026-12-17T00:10:29Z",
+    "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+     "summary": "",
+     "source_label": "Último momento",
+     "fuentes": [
+      "abc_deportes"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "París Saint-Germain"
+     ],
+     "published": "2026-12-16T18:10:29Z",
+     "texto_fuente": "El París Saint-Germain conquistó su segunda Copa Intercontinental seguida al derrotar este miércoles en la final al Mamelomi Sundowns sudafricano por 2-0.\nEl PSG derrotó al Mamelomi Sundowns en Qatar 2-0, gracias a un tanto conseguido por el español Ferran Torres al borde del descanso y otro de Quentin Ndjantou al borde del tiempo reglamentario.\nLea más : Sudamérica podría tener ocho selecciones en el Mundial 2030\nLos campeones de Europa, entrenados por el español Luis Enrique, fueron muy superiores a los de África, pero carecieron de puntería ante la bien armada defensa del equipo, que jugó su primera final de esta competición tras haber derrotado en la tanda de penales al Palmeiras brasileño.\nEl París Saint-Germain de Luis Enrique no tiene fin. Los franceses encadenaron su segunda victoria en la Copa Intercontinental, conseguida con mucho esfuerzo ante un voluntarioso Mamelodi Sundowns sudafricano, víctima del apetito irrefrenable de los franceses.\nMamelodi no pudo convertirse en el primer equipo africano en ganar esta competición, tras haber dado la sorpresa derrotando en semifinales al Palmeiras brasileño.\nUn año después de haber batido en la tanda de penales al Flamengo, el dominio de los galos le coloca en la estela de equipos que han dejado huella.\nSolo dos formaciones habían conseguido en el pasado revalidar la Copa Intercontinental, el Real Madrid y el Milan.\nLa victoria, más sudada de lo que hacía prever la diferencia de nivel entre ambos equipos, se asentó en dos goles conseguidos en el tramo final de cada una de las dos mitades.\nFerran Torres abrió la lata en el minuto 44 y Quentin Ndjantou remató la faena en el 87, símbolos de una formación que nunca baja los brazos, que aprieta hasta el último aliento y que acaba asfixiando a sus presas. Aunque estas sean tan rebeldes como el campeón de África, que con mucho orden y pundonor obligó al PSG a buscar su versión más obstinada para apuntarse otra final victoriosa.\nLos franceses jugaron en Al Rayyan como en casa, apoyados por el público del país de sus propietarios y por un millar de aficionados que hicieron el viaje.\nEl PSG prosiguió su serie gloriosa, sumó el décimo cuarto título de la era Luis Enrique, el 63 de sus vitrinas, una gloria que ofrece más prestigio por el nombre que por la dificultad, sobre todo cuando la diferencia entre ambos rivales es tan abisal como la que se puso de manifiesto en el Ahmad bin Ali de Al Rayyan.\nLevantar el trofeo era un paso obligado para los franceses en su mis",
+     "fuente": "ABC Color",
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/16/el-paris-saint-germain-conquista-su-segunda-copa-intercontinental/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/16/el-paris-saint-germain-conquista-su-segunda-copa-intercontinental/"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+   "pillar": "NOTICIA",
+   "priority_score": 80,
+   "expires_at": "2026-12-17T00:05:08Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+    "pillar": "NOTICIA",
+    "priority_score": 80,
+    "expires_at": "2026-12-17T00:05:08Z",
+    "title": "Histórico Ferran",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Histórico Ferran",
+     "summary": "El de Foios guía al PSG hacia el título de la Intercontinental y se convierte en el primer jugador que marca en un mismo año en la final del Mundial y la Intercontinental.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Ferran Torres",
+      "París Saint-Germain"
+     ],
+     "published": "2026-12-16T18:05:08Z",
+     "texto_fuente": "",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/historico-ferran-f202612-n/"
+    },
+    "n_slides": 1,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/historico-ferran-f202612-n/"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
+   "pillar": "NOTICIA",
+   "priority_score": 80,
+   "expires_at": "2026-12-17T00:12:20Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
+    "pillar": "NOTICIA",
+    "priority_score": 80,
+    "expires_at": "2026-12-17T00:12:20Z",
+    "title": "Cristiano lo va a conseguir",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Cristiano lo va a conseguir",
+     "summary": "El luso anotó un doblete y ya son 991. Quedan nueve para el histórico objetivo. Además, su contribución sirvió para que Al Nassr se coloque líder y sueñe en grande.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Cristiano Ronaldo",
+      "Al Nassr"
+     ],
+     "published": "2026-12-16T18:12:20Z",
+     "texto_fuente": "El luso anotó un doblete y son 991. Quedan nueve para el histórico objetivo. Además, su contribución sirvió para que Al Nassr se coloque líder y sueñe en gr\nEl luso anotó un doblete y ya son 991. Quedan nueve para el histórico objetivo. Además, su contribución sirvió para que Al Nassr se coloque líder y sueñe en grande.\nLa vida es buena para Al Nassr: Victoria, líderes y el 990 de Cristiano. El conjunto de la capital se sirvió de la pegada para batir a un aguerrido Al Fayha. El doblete del luso no sorprende a nadie y le pone a nueve del millar, que podría llegar en los primeros días de 2027.\nSin Coman e Iñigo Martínez, Postecoglu sacó todo el arsenal disponible en su visita a la ciudad de Buraidah . Desde el inicio, el bombardeo al área rival fue el principal recurso y las torres de Al Nassr sacaron partido. Primero Simakan y luego Samú Costa perforaron la malla con sendos cabezazos para abrir distancias. Justo al filo del descanso, Lazaro recortó con un tanto esperanzador para los locales.\nEn la segunda parte, se sumó a la fiesta el de siempre, el que nunca falta: Cristiano. Pasada la hora, se quedó suspendido en el aire para anotar con un cabezazo en una acción ‘marca de la casa’ para anotar un tanto que necesitó de la revisión del VAR.\nCristiano ya tenía su premio, pero es insaciable. Con el hambre de un juvenil, se movió mejor que nadie en el caos para rebañar el rechace de un córner y hacer el cuarto del equipo, el segundo en su cuenta particular. Solo quedan 9 para los 1.000.\nAntes del final, Cristiano tuvo muy cerca el hat-trick. En esta ocasión, el luso remató demasiado cruzado en un mano a mano clarísimo. A pesar de no conseguir la guinda, Cristiano y Al Nassr celebraron otra actuación sobresaliente que los coloca como líderes y lanzados al final de año.\nLas cuentas pueden salirle a Cristiano. El Bicho tiene aún por delante 3 partidos antes de que acabe el año. Si consigue una cadencia goleadora potente en estos días, hay una fecha clara en el horizonte para los 1.000: el 1 de enero , ante un rival directo como Al Hilal.\n¡Lleva el deporte contigo! Descarga la App de AS para recibir alertas al instante y configura en MiZona qué quieres leer, sigue a tus equipos y consulta sus partidos. Descárgala aquí. ¿Además buscas licenciar contenido? Haz clic aquí\nAiman Yahya (35', Nader Al Sharari), Abdullah Al Hamddan (77', Ângelo), Nawaf Al Harthi (80', Al Hussain Boulahrech), Sami Al Naji (85', João Félix), Abdullah Al Khaibari (85', Samú Costa), Abdulrahma",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/cristiano-lo-va-a-conseguir-f202612-n/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/cristiano-lo-va-a-conseguir-f202612-n/"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:nacional:fichajes:20261216",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -2608,19 +2590,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"295db-bNH/gVcNdLKi+Aa+lHbqS+OTj+Q\"",
-   "modified": "Wed, 16 Dec 2026 18:08:54 GMT",
+   "etag": "W/\"2ad6c-BYLwTcKNddCR8e9xFCkogbNATA0\"",
+   "modified": "Wed, 16 Dec 2026 18:16:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2202-cMnkcKriHFCEu/EzeBfQbPoGqgk\"",
+   "etag": "W/\"2234-8UURbSZuQbcqRHtMktZpOV53qoU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "marca": {
@@ -2628,15 +2610,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b6c2-aIzPiP4ziY8X9hfEwkyhVa/Do/M\"",
+   "etag": "W/\"b671-maaDNGXzIclQa6TkkeFfUx9bXRw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "espn": {
@@ -2652,15 +2634,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4448-FrvWOK+crXx5lSaw3HncAjHqjkU\"",
+   "etag": "W/\"45e8-R4N1hd/ER7fuNkxzfTxaLKXTjPQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2668,7 +2650,7 @@
    "modified": "Wed, 16 Dec 2026 18:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "bbc": {
@@ -2676,31 +2658,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"16fdb-fQc/xgpIVCrM6Klq4DAX5imwlXw\"",
-   "modified": "Wed, 16 Dec 2026 18:07:11 GMT",
+   "etag": "W/\"16fdb-SDoLj2JOityWq6QseQV/39NLVws\"",
+   "modified": "Wed, 16 Dec 2026 18:13:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"80ff2-3cxrTjpNq7IxTOC8A5z2ImJwJ7E\"",
-   "modified": "Wed, 16 Dec 2026 18:08:36 GMT",
+   "etag": "W/\"80295-lUl8o+se8GVBuVYepYkbhvDN+FM\"",
+   "modified": "Wed, 16 Dec 2026 18:19:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d520-mhJ6xA8ftF7M6WoWG1vlkQ4Gz4I\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T18:10:42Z",
+   "last_try_at": "2026-12-16T18:20:15Z",
    "alerted": false
   }
  },
@@ -3039,7 +3021,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5,
+    "clasificacion": 7,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -3715,11 +3697,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Racing vs. Talleres, por el Trofeo de Campeones de Reserva: día, horario, sede y TV",
-   "at": "2026-12-14T18:11:24Z",
-   "status": "descartada"
-  },
   {
    "title": "Santos aseguró a Cuca para la Libertadores y apunta a renovar a Neymar",
    "at": "2026-12-14T18:20:48Z",
@@ -7259,6 +7236,71 @@
    "title": "Messi vs Cristiano Ronaldo: ¿cómo está la pelea por llegar a los 1.000 goles?",
    "at": "2026-12-16T18:10:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "Arosa - Atlético de Madrid, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
+   "at": "2026-12-16T18:20:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho: “Endrick jugaría más si su agente le diese tranquilidad”",
+   "at": "2026-12-16T18:20:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bordalás, sobre el incidente de Anoeta: “Ya está solucionado”",
+   "at": "2026-12-16T18:20:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Giovanni González, sobre el duro presente de Arambarri en River: \"Frustado por no tener minutos\"",
+   "at": "2026-12-16T18:20:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Rayo habilita la plataforma para la devolución del dinero del exilio",
+   "at": "2026-12-16T18:20:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Espí es único",
+   "at": "2026-12-16T18:20:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+   "at": "2026-12-16T18:20:33Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+   "at": "2026-12-16T18:20:15Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cristiano lo va a conseguir",
+   "at": "2026-12-16T18:20:33Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cristiano lo va a conseguir",
+   "at": "2026-12-16T18:20:15Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cubarsí: “No nos hace falta Haaland…”",
+   "at": "2026-12-16T18:20:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Histórico Ferran",
+   "at": "2026-12-16T18:20:33Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Histórico Ferran",
+   "at": "2026-12-16T18:20:15Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
