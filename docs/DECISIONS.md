@@ -74,3 +74,11 @@
       en cola (el 60 % de los descartes era «caducado en cola»).
     - **Listas con fuente** (`pedido.build_candidate`): un pedido de lista/ranking sin `fuente:`, sin `link:` y sin
       titulares encontrados no se arma; el bot explica cómo sumar la fuente.
+
+## 16-dic-2026: ritmo, horario y monitoreo
+- Cuenta activa de 08:00 a 22:00 (planner.active_hours_py). Fuera de ese horario, incluida la madrugada, solo salen piezas de
+  prioridad >= 85 (noticias grandes, resultados, pedidos) y siempre con tu ✅ por Telegram.
+- Tope diario 6 (días 0-13) → 8 (desde el día 14) → 10 en días de partido grande. Antes era 3, pero los pedidos lo saltaban.
+- Tope de noticias a la IA: 120/día (antes 30) repartido: hasta el 20 % de 00:00 a 08:00. Con 30 se agotaba de madrugada.
+- Monitoreo PY: 5 pasadas (08, 11, 14, 17, 20) y hasta 3 propuestas/día. Filtro anti-ruido en config/paraguay.yaml (`filtro`):
+  titulares de policía, clima o política se descartan; clubes con nombre ambiguo (Nacional, Libertad…) piden contexto de fútbol.

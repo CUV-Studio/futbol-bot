@@ -84,11 +84,12 @@ def test_rechazo_y_vencimiento_no_publican(ctx: Context, tmp_path: Path) -> None
 def test_tope_de_piezas_pendientes(ctx: Context, tmp_path: Path) -> None:
     _setup(ctx, tmp_path)
     runner = JobRunner(ctx)
-    for i in range(4):
+    tope = int(approvals.cfg(ctx).get("max_pending", 6))
+    for i in range(tope):
         c = cand(ctx, n=2)
         c.dedupe_key = f"POST:{i}"
         runner.advance(new_job(ctx, c, PIECE), c)
-    assert len(approvals.pending_jobs(ctx)) == 4
+    assert len(approvals.pending_jobs(ctx)) == tope
     assert not approvals.can_request_more(ctx)
 
 

@@ -209,6 +209,7 @@ def test_monitor_sin_jugador_identificado_sale_carrusel(ctx: Context) -> None:
 
 @respx.mock
 def test_tope_de_dos_piezas_de_monitoreo_por_dia(ctx: Context) -> None:
+    ctx.settings.paraguay["monitor"]["max_propuestas_por_dia"] = 2
     ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"]
                                        if c["nombre"] in ("Olimpia", "Cerro Porteño", "Libertad")]
     def reply(request: httpx.Request) -> httpx.Response:
@@ -220,3 +221,28 @@ def test_tope_de_dos_piezas_de_monitoreo_por_dia(ctx: Context) -> None:
     respx.get(GN).mock(side_effect=reply)
     assert pillar.scan(ctx) == 2
     assert pillar.scan(ctx) == 0   # ya están las 2 del día
+
+
+@respx.mock
+def test_titular_de_policia_no_es_fichaje_de_nacional(ctx: Context) -> None:
+    """16-dic: «Piquetes tras temporal: Policía Nacional promete refuerzo de calles» se coló como fichaje de Nacional."""
+    ctx.settings.paraguay["clubes"] = [c for c in ctx.settings.paraguay["clubes"] if c["nombre"] == "Nacional"]
+    rows = [("AUDIO: Piquetes tras temporal: Policía Nacional promete refuerzo de calles", "abc.com.py", "https://abc/p", 2),
+            ("Nacional refuerzo de calles tras el temporal en Asunción", "D10", "https://d10/p", 3),
+            ("Nacional prioriza refuerzos paraguayos para 2027", "D10", "https://d10/n", 4)]
+    respx.get(GN).mock(return_value=httpx.Response(200, text=feed(rows)))
+    hits = monitor.club_hits(ctx, ctx.settings.paraguay["clubes"][0])
+    assert [h.title for h in hits] == ["Nacional prioriza refuerzos paraguayos para 2027"]
+    assert pillar.scan(ctx) == 0   # un solo medio con nota de fútbol: no es tema caliente
+
+
+def test_nombre_ambiguo_pide_contexto_de_futbol(ctx: Context) -> None:
+    assert monitor.es_ruido(ctx, "Piquetes en Asunción: la Policía pide calma")
+    assert not monitor.es_ruido(ctx, "Nacional presentó a su nuevo delantero")
+    assert monitor.tiene_contexto_futbol(ctx, "Nacional ganó 2-0 en Barrio Obrero")
+    assert not monitor.tiene_contexto_futbol(ctx, "Nacional lanza campaña de vacunación")
+
+
+def test_monitoreo_cubre_el_dia_de_8_a_22(ctx: Context) -> None:
+    slots = ctx.settings.get("schedule", "monitor_slots")
+    assert slots[0] == "08:00" and slots[-1] >= "20:00" and len(slots) >= 5

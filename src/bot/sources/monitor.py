@@ -71,6 +71,20 @@ def temas(ctx: Context) -> dict[str, dict[str, Any]]:
     return dict((ctx.settings.paraguay or {}).get("temas", {}) or {})
 
 
+def filtro(ctx: Context) -> dict[str, Any]:
+    return dict((ctx.settings.paraguay or {}).get("filtro", {}) or {})
+
+
+def es_ruido(ctx: Context, title: str) -> bool:
+    """Titular que nunca es fútbol (policía, temporal, política...) aunque nombre un club."""
+    return any(has_word(title, w) for w in filtro(ctx).get("excluir_global", []) or [])
+
+
+def tiene_contexto_futbol(ctx: Context, text: str) -> bool:
+    words = filtro(ctx).get("contexto_futbol", []) or []
+    return not words or any(has_word(text, w) for w in words)
+
+
 def find_club(ctx: Context, text: str) -> dict[str, Any] | None:
     """Club paraguayo nombrado en el texto (el alias más largo gana; respeta 'excluir')."""
     best: tuple[int, dict[str, Any]] | None = None
@@ -146,6 +160,9 @@ def search(ctx: Context, query: str, hours: float | None = None, club: str = "",
         pub = _published(e)
         if not title or not link or (pub and now - pub > timedelta(hours=hours)):
             continue
+        if es_ruido(ctx, title):
+            log.info("monitoreo: titular descartado por no ser fútbol: %s", title[:80])
+            continue
         summary = " ".join(re.sub(r"<[^>]+>", " ", str(e.get("summary") or "")).split())[:300]
         out.append(Hit(club=club, title=title, source=src, link=link, published=pub, summary=summary))
     return dedupe(out)
@@ -170,8 +187,13 @@ def club_hits(ctx: Context, club: dict[str, Any], hours: float | None = None, ex
     keep = []
     for h in hits:
         blob = f"{h.title} {h.summary}"
-        if any(has_word(h.title, a) for a in aliases) and not any(has_word(blob, x) for x in ex):
-            keep.append(h)
+        if not any(has_word(h.title, a) for a in aliases) or any(has_word(blob, x) for x in ex):
+            continue
+        nombre_completo = any(" " in a and has_word(h.title, a) for a in aliases)   # «Club Nacional», «Cerro Porteño»
+        if club.get("ambiguo") and not nombre_completo and not tiene_contexto_futbol(ctx, blob):   # «Nacional», «Libertad»…: pide contexto de fútbol
+            log.info("monitoreo: «%s» descartado (nombre ambiguo sin contexto de fútbol): %s", club["nombre"], h.title[:80])
+            continue
+        keep.append(h)
     return keep
 
 

@@ -11,6 +11,8 @@ from bot.context import Context
 from bot.pillars import news, pedido
 from bot.sources.rss import NewsItem
 
+from .conftest import py
+
 CFG = {"hashtags_min": 1, "hashtags_max": 5, "allowed_names": ["Cancha", "Sur"]}
 DATA = {"title": "Olimpia ganó 2-1", "summary": "Olimpia venció 2-1 a Cerro con goles al 10 y al 81."}
 
@@ -76,6 +78,7 @@ def test_prefiltro_descarta_sin_ia_lo_que_no_nombra_nada_nuestro(ctx: Context) -
 
 def test_prefiltro_respeta_tope_diario(ctx: Context) -> None:
     items = [_item(f"Cerro Porteño ganó partido {n}") for n in range(5)]
+    ctx.clock.set(py(2026, 12, 13, 23, 30))   # a esta hora ya se puede gastar todo el tope diario
     ctx.state.daily.news_classified = 28
     assert len(news._prefilter(ctx, items, {"max_classify_per_day": 30})) == 2
     ctx.state.daily.news_classified = 30
@@ -99,3 +102,22 @@ def test_lista_sin_fuente_no_se_arma(ctx: Context) -> None:
 def test_lista_con_fuente_si_se_arma(ctx: Context) -> None:
     c = pedido.build_candidate(ctx, {**LISTA, "fuente": "ABC Color"}, "telegram")
     assert c.data["fuente"] == "ABC Color"
+
+
+def test_tope_de_noticias_a_la_ia_se_reparte_en_el_dia(ctx: Context) -> None:
+    """16-dic: el tope de 30 se agotaba de madrugada (feeds europeos) y de 07:00 a 22:00 no se clasificaba nada."""
+    ctx.clock.set(py(2026, 12, 13, 6, 40))
+    madrugada = news.allowed_today(ctx, 120, 0.2)
+    assert madrugada <= 24   # nunca más del 20 % antes de las 08:00
+    ctx.clock.set(py(2026, 12, 13, 8, 5))
+    assert 24 <= news.allowed_today(ctx, 120, 0.2) <= 30
+    ctx.clock.set(py(2026, 12, 13, 15, 0))
+    assert 60 <= news.allowed_today(ctx, 120, 0.2) <= 80
+    ctx.clock.set(py(2026, 12, 13, 23, 59))
+    assert news.allowed_today(ctx, 120, 0.2) >= 120
+    items = [_item(f"Cerro Porteño ganó partido {n}") for n in range(12)]
+    ctx.clock.set(py(2026, 12, 13, 6, 40))
+    ctx.state.daily.news_classified = 24   # lo permitido de madrugada ya se gastó
+    assert news._prefilter(ctx, items, {"max_classify_per_day": 120, "night_share": 0.2}) == []
+    ctx.clock.set(py(2026, 12, 13, 12, 0))   # a mediodía vuelve a haber cupo
+    assert len(news._prefilter(ctx, items, {"max_classify_per_day": 120, "night_share": 0.2})) == 12

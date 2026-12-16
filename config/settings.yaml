@@ -4,19 +4,23 @@ timezone: America/Asuncion
 planner:
   cooldown_minutes: 45
   cooldown_minutes_post_high: 10
-  daily_cap: 8                    # tope "maduro" (días de partido). Ver cap_ramp
-  # Calentamiento de cuenta nueva (estrategia 100k): días 0-13 => 3/día, desde el día 14 => 5/día,
-  # y `daily_cap` (8) solo en días con partidos importantes una vez pasado el calentamiento.
+  daily_cap: 10                   # tope "maduro" (días de partido). Ver cap_ramp
+  # Ritmo de la cuenta (16-dic: el usuario quiere actividad de 08:00 a 21-22 h): días 0-13 => 6/día,
+  # desde el día 14 => 8/día, y `daily_cap` (10) solo en días con partidos importantes. Todo pasa por tu ✅.
   cap_ramp:
-    - {from_day: 0, cap: 3}
-    - {from_day: 14, cap: 5}
+    - {from_day: 0, cap: 6}
+    - {from_day: 14, cap: 8}
   match_day_cap_after_day: 14
   extra_post_high: 2              # POST_PARTIDO high puede pasar el tope diario hasta en 2 (ej. Real Madrid de noche)
   reserve_post_high: 2            # cupos reservados para POST_PARTIDO high...
   reserve_until_hour_py: 18       # ...hasta esta hora PY
   max_per_run: 1
   max_per_run_post_high: 2
-  quiet_hours_py: [2, 7]          # [inicio, fin) solo POST_PARTIDO high. null para desactivar
+  quiet_hours_py: null            # horas de silencio total (solo POST_PARTIDO high). null = sin silencio total
+  # Horario activo [inicio, fin) hora PY: dentro salen todas las piezas; fuera (incluida la madrugada) solo las de
+  # prioridad >= off_hours_min_priority (noticias grandes, resultados, pedidos). null = sin restricción horaria.
+  active_hours_py: [8, 22]
+  off_hours_min_priority: 85
   priority:
     POST_PARTIDO_high: 100
     NOTICIA_min: 75
@@ -33,7 +37,7 @@ schedule:
   fixtures_refresh_at: "15:00"
   fixtures_refresh_until: "20:00"
   historia_slots: ["11:00", "17:00"]
-  dato_slots: ["14:00"]            # datos curiosos: números de la jornada o config/curiosidades.yaml
+  dato_slots: ["14:00", "21:00"]  # datos curiosos: números de la jornada o config/curiosidades.yaml
   historia_window_minutes: 90
   # Relatos (config/relatos.yaml): carruseles largos que cuentan una historia. dia: 0 = lunes … 6 = domingo.
   # Coordinado con las series propias (que usan los slots de 09:00, 11:00 y 14:00): no se pisan.
@@ -42,8 +46,8 @@ schedule:
     - {dia: 3, hora: "20:00"}     # jueves
     - {dia: 5, hora: "16:00"}     # sábado
   relato_window_minutes: 180      # si el tope o el cooldown lo frenan, tiene 3 h para salir
-  # Monitoreo del fútbol paraguayo (config/paraguay.yaml): 3 pasadas por día, propone hasta 2 piezas con ✅/❌
-  monitor_slots: ["08:00", "13:00", "19:00"]
+  # Monitoreo del fútbol paraguayo (config/paraguay.yaml): 5 pasadas por día (08-22 h), propone hasta 3 piezas con ✅/❌
+  monitor_slots: ["08:00", "11:00", "14:00", "17:00", "20:00"]
   monitor_window_minutes: 120
   legionarios_weekday: 0          # 0 = lunes
   legionarios_at: "09:00"
@@ -89,7 +93,8 @@ postmatch:
 news:
   max_age_hours: 6                # vida de una noticia en cola: da tiempo a tu ✅ (antes 3 h y casi todas caducaban)
   prefilter: true                 # sin IA: solo pasa lo que nombra Paraguay, grandes o es fichaje/lesión/resultado
-  max_classify_per_day: 30        # tope diario de noticias que van a la IA (antes ~70/día, 1 publicada)
+  max_classify_per_day: 120       # tope diario de noticias que van a la IA (cupo Gemini lite: 250 pedidos/día; lotes de 8)
+  night_share: 0.2                # del tope, hasta el 20 % se puede gastar de 00:00 a 08:00 (antes se agotaba de madrugada)
   min_score: 75
   cross_source_hours: 6
   semantic_dedupe_hours: 48
@@ -316,7 +321,7 @@ aprobacion_mixta:
 approval:
   ttl_hours: 24        # si no respondés en este tiempo desde que se mandó la pieza, no se publica (la caducidad de la noticia no cuenta)
   publish_grace_hours: 6  # al aprobar, la pieza tiene al menos este margen para salir aunque la noticia ya hubiera caducado
-  max_pending: 4       # piezas esperando respuesta a la vez; mientras tanto no se generan más
+  max_pending: 6       # piezas esperando respuesta a la vez; mientras tanto no se generan más
   max_per_day: 14      # pedidos de aprobación por día como máximo
 
 # Pedidos a demanda (workflow "pedido" o mensaje "pedido: tema | dato" al bot de Telegram).

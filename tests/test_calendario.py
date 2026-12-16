@@ -73,7 +73,7 @@ def test_semana_con_slots_series_y_efemerides(settings: Settings, tmp_path: Path
     assert "¿Verdad o mentira?" in txt                     # martes y domingo
     assert "Tal día como hoy" in txt                       # jueves a sábado
     assert txt.count("El Inter de Porto Alegre sorprendió al Barcelona") == 1   # sin repetir la efeméride
-    assert "Tope de hoy:" in txt and "esperando tu respuesta: 0 de 4" in txt
+    assert "Tope de hoy:" in txt and "esperando tu respuesta: 0 de 6" in txt
     assert calendario.LEYENDA in txt
 
 
@@ -91,7 +91,7 @@ def test_estado_de_las_piezas_de_hoy(settings: Settings, tmp_path: Path) -> None
     assert "⌛" in txt and "reabrir" in txt
     assert "No me gustó" not in txt                      # lo rechazado no es parte del plan
     assert "✅ 12:00 Dato curioso: El Maracanazo · publicada" in txt
-    assert "esperando tu respuesta: 1 de 4" in txt
+    assert "esperando tu respuesta: 1 de 6" in txt
 
 
 def test_slot_ya_generado_hoy_no_se_repite_como_planificado(settings: Settings, tmp_path: Path) -> None:

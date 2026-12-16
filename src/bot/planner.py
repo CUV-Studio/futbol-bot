@@ -58,12 +58,15 @@ def plan(
     max_run = int(cfg.get("max_per_run", 1))
     max_run_high = int(cfg.get("max_per_run_post_high", 2))
     quiet = cfg.get("quiet_hours_py")
+    active = cfg.get("active_hours_py")   # [inicio, fin): fuera de ese horario solo salen piezas de prioridad alta
+    off_min = int(cfg.get("off_hours_min_priority", 85))
 
     local = clock.to_local(now)
     count = state.daily.published_count
     high_done = state.daily.published_high_post
     last = parse_iso(state.daily.last_published_at)
     in_quiet = quiet is not None and len(quiet) == 2 and int(quiet[0]) <= local.hour < int(quiet[1])
+    in_off_hours = active is not None and len(active) == 2 and not int(active[0]) <= local.hour < int(active[1])
     reserve_left = max(0, reserve - high_done) if local.hour < reserve_until else 0
 
     for item in live:
@@ -77,6 +80,8 @@ def plan(
             reason = "cupo reservado para POST_PARTIDO high"
         elif in_quiet and not high:
             reason = "horas de silencio"
+        elif in_off_hours and not high and item.priority_score < off_min:
+            reason = "fuera del horario activo (solo noticias grandes)"
         elif len(res.selected) >= max_run and not (
             high and all(is_post_high(s) for s in res.selected) and len(res.selected) < max_run_high
         ):
@@ -91,5 +96,6 @@ def plan(
         count += 1
         if high:
             high_done += 1
-            reserve_left = max(0, reserve_left - 1)
+            in_off_hours = active is not None and len(active) == 2 and not int(active[0]) <= local.hour < int(active[1])
+    reserve_left = max(0, reserve_left - 1)
     return res
