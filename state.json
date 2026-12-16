@@ -2411,9 +2411,9 @@
   "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039": {
    "dedupe_key": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-16T13:43:09Z",
-   "updated_at": "2026-12-16T13:43:22Z",
+   "updated_at": "2026-12-16T13:44:44Z",
    "title": "Racing campeón de la Reserva: la final que dejó",
    "priority_score": 95,
    "high": false,
@@ -2521,12 +2521,19 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18137201530651712",
+    "18137201551651712",
+    "18137201584651712",
+    "18137201629651712",
+    "18137201656651712",
+    "18137201704651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-16",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2538,11 +2545,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "09a437534210",
    "approval_msg_id": 736,
    "approval_sent_at": "2026-12-16T13:43:36Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-16T13:44:20Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -2935,6 +2942,36 @@
     "titulo": "Talleres Córdoba Res. vs Racing Club Res.",
     "r": "ok",
     "at": "2026-12-15T21:30:42Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
+    "pilar": "NOTICIA",
+    "titulo": "El detrás del Mamelodi que va por la hazaña vs. PSG: supercampeón en Sudáfrica, ",
+    "r": "ok",
+    "at": "2026-12-16T13:39:04Z",
+    "ents": [
+     "mamelodi sundowns",
+     "psg",
+     "palmeiras"
+    ],
+    "feeds": [
+     "ole"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "AGENDA:2026-12-16",
+    "pilar": "AGENDA",
+    "titulo": "Agenda del día",
+    "r": "ok",
+    "at": "2026-12-16T13:39:05Z",
     "ents": [],
     "feeds": [],
     "topic": "",
@@ -8016,7 +8053,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378525,
+ "tg_update_offset": 960378526,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8093,7 +8130,7 @@
    "otro": 4
   },
   "bosquejo": {
-   "ok": 7,
+   "ok": 8,
    "foto": 1,
    "otro": 5
   }
