@@ -68,7 +68,7 @@ GUIDE_TEXT = (
     "📌 GUÍA RÁPIDA CANCHA SUR\n\n"
     "APROBAR: ✅ #abcd = publicar · ❌ #abcd = no · o respondé sí / no. "
     "Tras ❌: 📷 foto · 🎨 diseño · ✍️ texto · 🗑 tema (y escribí qué querías).\n\n"
-    "COMANDOS (escritos): botones · reabrir · gasto · monitoreo · calendario · historias · fotos · caption #abcd · guia bot\n\n"
+    "COMANDOS (escritos): botones · reabrir · gasto · monitoreo · calendario de posteo (botón 🗓️) · historias · fotos · caption #abcd · guia bot\n\n"
     "PEDIDO POR TEXTO:\npedido: tema | dato | dato\nformato: post/carrusel/dato/alerta\nequipo: Olimpia\n"
     "fuente: ABC Color\nlink: https://…\n\n"
     "PEDIDO POR AUDIO (máx. 3 min): «Haceme un carrusel. Tema… Datos… Equipo… Fuente…» → el bot responde "
@@ -127,11 +127,16 @@ def keyboard(jobs: list[Job], pedidos: list[str] | None = None,
              investigar: list[str] | None = None) -> dict[str, object]:
     """Teclado de respuesta con un par de botones por pieza pendiente (los toques llegan como mensajes).
     `pedidos`: códigos de pedidos por audio esperando confirmación ("✅ pedido #abcd")."""
+    from .. import calendario
+    menu = [{"text": calendario.BUTTON}]
     if not jobs and not pedidos and not investigar:
-        return {"remove_keyboard": True}
+        # sin piezas esperando queda un teclado fijo con el botón del calendario de posteo
+        return {"keyboard": [menu], "resize_keyboard": True, "is_persistent": True,
+                "input_field_placeholder": "Escribí un comando o un pedido"}
     rows = [[{"text": f"✅ #{code(j)} {j.title[:24]}"}, {"text": f"❌ #{code(j)}"}] for j in jobs[-4:]]
     rows += [[{"text": f"✅ pedido #{c}"}, {"text": f"❌ pedido #{c}"}] for c in (pedidos or [])[-2:]]
     rows += [[{"text": f"✅ investigar #{c}"}, {"text": f"❌ investigar #{c}"}] for c in (investigar or [])[-2:]]
+    rows.append(menu)
     # one_time_keyboard: el teclado se esconde apenas tocás una opción (en el celular, al instante). Si quedan otras
     # piezas pendientes, el bot lo vuelve a mostrar solo con esas cuando registra tu respuesta.
     return {"keyboard": rows, "resize_keyboard": True, "one_time_keyboard": True,

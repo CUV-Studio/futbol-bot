@@ -46,4 +46,5 @@ def test_teclado_se_esconde_al_tocar() -> None:
     job = SimpleNamespace(approval_token="efea1234", title="Real Madrid 5-0 Osasuna", dedupe_key="k")
     kb = keyboard([job])  # type: ignore[list-item]
     assert kb["one_time_keyboard"] is True and "is_persistent" not in kb
-    assert keyboard([]) == {"remove_keyboard": True}
+    kb = keyboard([])
+    assert kb["keyboard"] == [[{"text": "🗓️ calendario de posteo"}]] and kb["is_persistent"]
