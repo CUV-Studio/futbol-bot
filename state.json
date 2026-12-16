@@ -49,6 +49,10 @@
    {
     "key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -1967,9 +1971,9 @@
   "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb": {
    "dedupe_key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-16T21:02:06Z",
-   "updated_at": "2026-12-16T21:20:53Z",
+   "updated_at": "2026-12-16T22:49:04Z",
    "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
    "priority_score": 85,
    "high": false,
@@ -2056,17 +2060,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "",
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "35232e9c33d7",
    "approval_msg_id": 776,
    "approval_sent_at": "2026-12-16T21:21:02Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-16T22:49:04Z",
    "visual_source": "propia",
    "reject_reason": "",
    "reject_note": "",
@@ -8035,7 +8039,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378534,
+ "tg_update_offset": 960378535,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8123,6 +8127,11 @@
    "ok": 1,
    "foto": 0,
    "otro": 0
+  },
+  "propia": {
+   "ok": 0,
+   "foto": 0,
+   "otro": 1
   }
  },
  "first_live_date_py": "2026-12-13",
