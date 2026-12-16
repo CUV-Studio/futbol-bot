@@ -244,9 +244,13 @@ class JobRunner:
             if job.state in TERMINAL:
                 break
             before = job.state
+            attempts_before = job.ig_container_attempts
             try:
                 self._step(job, writer_candidate)
             except MetaError as exc:
+                if exc.kind in (ErrorKind.RATE_LIMIT, ErrorKind.TRANSIENT, ErrorKind.TOKEN, ErrorKind.PERMISSION):
+                    # el intento no llegó a ejecutarse por culpa de Meta (límite, caída, token): no se cuenta
+                    job.ig_container_attempts = attempts_before
                 target = "fb" if job.state == JobState.PUBLISHED_IG else "ig"
                 self._handle_meta(job, exc, target)
                 break
@@ -456,7 +460,8 @@ class JobRunner:
                               state=ctx.state, alert_key="ig_quota", now=ctx.now)
             raise PublishBlocked("cupo IG")
         if not self._ig_attempt_allowed(job):
-            self._fail(job, "se alcanzó el máximo de 2 intentos de creación de contenedores hoy")
+            self._fail(job, f"se alcanzó el máximo de {int(self.cfg.get('max_container_attempts_per_day', 2))} "
+                             "intentos de creación de contenedores hoy")
             return
         job.ig_container_attempts += 1
         if len(job.media_urls) > 1:

@@ -24,7 +24,7 @@ from typing import Any
 
 from ..clock import iso, parse_iso
 from ..context import Context
-from ..media import own_photos
+from ..media import own_photos, screenshot
 from ..state.models import TERMINAL, Job, JobState
 from . import pedido
 
@@ -94,6 +94,13 @@ def save(ctx: Context, file: dict[str, Any], folder: str, credit: str) -> Path:
         ext = ".png"
     else:
         raise ValueError("solo acepto fotos JPEG o PNG")
+    if screenshot.looks_like_screenshot(data):   # captura de una nota: solo la fotografía, nunca la captura entera
+        crop, motivo = screenshot.isolate_photo(data)
+        if crop is None:
+            raise ValueError(f"parece una captura de pantalla y no pude aislar la foto ({motivo}). Mandame la foto sola "
+                             "(guardala o recortala) para no publicar la captura entera")
+        data, ext = crop, ".jpg"
+        log.info("captura de pantalla recortada a la foto principal (%d bytes)", len(data))
     dest = root(ctx) / folder
     dest.mkdir(parents=True, exist_ok=True)
     stamp = ctx.clock.to_local(ctx.now).strftime("%Y%m%d-%H%M%S")
