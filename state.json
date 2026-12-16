@@ -2185,13 +2185,13 @@
   "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": {
    "dedupe_key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-16T22:44:41Z",
-   "updated_at": "2026-12-16T22:44:50Z",
+   "updated_at": "2026-12-16T23:00:48Z",
    "title": "Cristiano lo va a conseguir",
    "priority_score": 80,
    "high": false,
-   "expires_at": "2026-12-17T00:12:20Z",
+   "expires_at": "2026-12-17T05:00:35Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -2265,12 +2265,16 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18137311039651712",
+    "18137311057651712",
+    "18137311081651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-16",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2282,11 +2286,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "67f6cb52a8ef",
    "approval_msg_id": 783,
    "approval_sent_at": "2026-12-16T22:44:58Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-16T23:00:35Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -8156,7 +8160,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378535,
+ "tg_update_offset": 960378538,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8236,7 +8240,7 @@
    "otro": 4
   },
   "bosquejo": {
-   "ok": 9,
+   "ok": 10,
    "foto": 1,
    "otro": 5
   },
