@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T19:00:38Z",
+ "updated_at": "2026-12-16T19:03:33Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.025772,
+  "ia_costo_lista_usd": 0.026887,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 44
+  "news_classified": 46
  },
  "tasks": {
   "maintenance": {
@@ -2050,6 +2050,46 @@
    }
   },
   {
+   "dedupe_key": "NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-17T00:31:31Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-17T00:31:31Z",
+    "title": "Este es el gol con que Ferran Torres culmina su gran año",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Este es el gol con que Ferran Torres culmina su gran año",
+     "summary": "Ferran Torres está tocado por una varita mágica en este 2026 que acaba. El delantero valenciano pasó a los anales del fútbol el pasado 19 de julio al marcar el gol que dio a la selección española el segundo Mundial de su historia ante Argentina (1-0) en la segunda parte de la final disputada en el MetLife Stadium de Nueva Jersey.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Ferran Torres",
+      "Selección Española",
+      "Selección Argentina"
+     ],
+     "published": "2026-12-16T18:31:31Z",
+     "texto_fuente": "Ferran Torres está tocado por una varita mágica en este 2026 que acaba. El delantero valenciano pasó a los anales del fútbol el pasado 19 de julio al marcar el gol\nFerran Torres está tocado por una varita mágica en este 2026 que acaba. El delantero valenciano pasó a los anales del fútbol el pasado 19 de julio al marcar el gol que dio a la selección española el segundo Mundial de su historia ante Argentina (1-0) en la segunda parte de la final disputada en el MetLife Stadium de Nueva Jersey.\nHoy, cinco meses después, en otra final, la Copa Intercontinental, Ferran Torres ha vuelto a ser clave con otro gol, el que abrió el triunfo del PSG de Luis Enrique por 2-0 ante el Mamelodi Sundowns sudafricano en el Ahmad bin Ali Stadiun de Al Rayyan (Qatar).\nLe estaba costando al PSG superar el entramado defensivo de su rival cuando la final se encaminaba al descanso. Pero entonces apareció Ferran Torres, a quien Luis Enrique había situado a la banda izquierda, para empujar a la red a boca de gol un pase de la muerte de Nuno Mendes desde la izquierda.\nEs el décimo gol de la temporada de Ferran Torres desde que en agosto dejó el FC Barcelona tras los seis que lleva en la Ligue 1 y tres en la Champions League. La Copa Intercontinental es su primer título como jugador del PSG.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263918/ferran.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263918/ferran.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:nacional:fichajes:20261216",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -2558,7 +2598,7 @@
    "modified": "Wed, 16 Dec 2026 18:59:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "ole": {
@@ -2566,7 +2606,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "marca": {
@@ -2574,15 +2614,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b7c6-HtmWYemWh3EsWTHke27wZdPaTGc\"",
+   "etag": "W/\"b7c8-4TrZVOJsQTVtn3uWgBjypGbv5io\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "espn": {
@@ -2598,7 +2638,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "as_int": {
@@ -2606,15 +2646,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"14fe4740b2b702e17db40e0cd76ea54c\"",
-   "modified": "Wed, 16 Dec 2026 18:30:12 GMT",
+   "etag": "W/\"3d08ff6190903bc3699516ab57472f30\"",
+   "modified": "Wed, 16 Dec 2026 19:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "bbc": {
@@ -2622,31 +2662,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"16fdb-awX1begqprXTPHlNPRzLAclV6VY\"",
-   "modified": "Wed, 16 Dec 2026 19:00:12 GMT",
+   "etag": "W/\"16fdb-B49aEgN0jyNPShHeIdQ8LbrgITI\"",
+   "modified": "Wed, 16 Dec 2026 19:02:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"80746-teK+AuR2Lq8+DpL1K6jDDUhjwn0\"",
-   "modified": "Wed, 16 Dec 2026 18:58:27 GMT",
+   "etag": "W/\"80746-1/fKb53uiyoZ1wLkTIdorcf8QWo\"",
+   "modified": "Wed, 16 Dec 2026 19:01:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d7bd-lMSIvDhitygZB6v5zGlW/Ou6p6I\"",
    "modified": null,
-   "fail_count": 2,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:00:37Z",
+   "last_try_at": "2026-12-16T19:03:28Z",
    "alerted": false
   }
  },
@@ -2985,7 +3025,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 11,
+    "clasificacion": 12,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -3661,66 +3701,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "CD Eldense - FC Andorra, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El comunicado de Bochini tras el \"va a estar en mi gestión\" de Nakis",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Eldense - FC Andorra, en directo | LaLiga Hypermotion: Segunda división",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cazorla y el gol de sus 144 que le dolió en lo más profundo del corazón marcar: es único",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: el insólito lateral que terminó en un golazo del rival en la Serie A",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Curvas peligrosas en el Bayern",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ibai Gómez: “Seré un iluso o pensarán que estoy loco, pero creo en pasar la eliminatoria. Claro que creo”",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hull City - Tottenham Hotspur, en directo | Premier League",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Grave crisis en el Feyenoord: la afición estalla y Van Bronckhorst peligra",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Juventus - Monza, en directo | Serie A",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La convocatoria del Sevilla para el partido de Copa ante el Cartagena",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Copa, una oportunidad para los 'gregarios'",
-   "at": "2026-12-14T19:00:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Espanyol - Celta, en directo: LaLiga EA Sports hoy en vivo",
    "at": "2026-12-14T19:10:36Z",
@@ -7260,6 +7240,36 @@
    "title": "2-0: El PSG completa otro año espectacular con la Copa Intercontinental",
    "at": "2026-12-16T18:40:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Rayo Majadahonda - Osasuna, en directo | Copa del Rey",
+   "at": "2026-12-16T19:03:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arosa - Atlético de Madrid, en directo | Copa del Rey",
+   "at": "2026-12-16T19:03:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mirandés - Deportivo de A Coruña, en directo | Copa del Rey",
+   "at": "2026-12-16T19:03:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La suculenta prima del Arosa por eliminar al Atlético",
+   "at": "2026-12-16T19:03:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Este es el gol con que Ferran Torres culmina su gran año",
+   "at": "2026-12-16T19:03:33Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Este es el gol con que Ferran Torres culmina su gran año",
+   "at": "2026-12-16T19:03:28Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
