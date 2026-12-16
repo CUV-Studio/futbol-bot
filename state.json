@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T15:55:24Z",
+ "updated_at": "2026-12-16T16:00:49Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -75,7 +75,7 @@
    "last_attempt_at": null
   },
   "monitor_13": {
-   "last_done_date_py": "2026-12-15",
+   "last_done_date_py": "2026-12-16",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2156,12 +2156,74 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "MONITOR:nacional:fichajes:20261216",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 62,
+   "expires_at": "2026-12-17T06:00:49Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "MONITOR:nacional:fichajes:20261216",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 62,
+    "expires_at": "2026-12-17T06:00:49.957027Z",
+    "title": "AUDIO: Piquetes tras temporal: Policía Nacional promete",
+    "high": false,
+    "topic_key": "py-nacional-fichajes",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "pedido": true,
+     "origen": "monitor",
+     "tema": "AUDIO: Piquetes tras temporal: Policía Nacional promete refuerzo de calles - La Primera",
+     "facts": [
+      "En Nacional priorizan refuerzos paraguayos (D10)"
+     ],
+     "formato": "pedido",
+     "formato_pedido": "alerta",
+     "fuente": "D10 y abc.com.py",
+     "link": "",
+     "equipo": "Nacional",
+     "carpeta_fotos": "",
+     "etiqueta": "Alerta de mercado",
+     "topic_key": "py-nacional-fichajes",
+     "alerta": {
+      "estado": "rumor",
+      "cifra": "",
+      "fuentes": [
+       "D10",
+       "abc.com.py"
+      ],
+      "protagonista": "La Primera Mañana",
+      "clave": ""
+     },
+     "rumor": true,
+     "protagonistas": [
+      "La Primera Mañana"
+     ],
+     "monitor": true,
+     "monitor_tema": "fichajes",
+     "links": [
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxObEZyMmJnVkQ0bDZfOE5lN1VtUDliZHcxMXZ3dndyLWc2M2h4aU1XRjcxV1Rnc0ZrT3NCNmFsTmozb1pWT0o0cEpkNlQ5ZVc3Z2ZWZlNuZW8zOElLbC05aG93clV2T242c1ZyRk9nQ1F4OTR1ME5RSTNJSVU4eE1lT2ZwMks4YzduVUdPaDJBM2tQcmwzSVlYeTZISU1DYWhyQ0JRZVhMRW43aWZPVWw5V0RBU0FIdzBidVNhcHd5azIxTGE0WHlJZVR2dw?oc=5",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Vd1d6dUd2V3hUU2dhUEdMb25Oak9mR3pLWHBNcWJSWHRLX2ZzTkVycHM3cEhGQTRHOHdwRzlZSExWdWpmUjd5Sm5KT0FSQ28wYjZtS2pTZVZYUDcxYm1pWkd1VzhMTDdXWEFuVzl4cHAyVzZfSFFNetIBhgFBVV95cUxPQzVoaWdhMHF4N3Z4Q0pMYnV4TTJ3ZGRLRTNqX3pLMVFZbW1vM2R1OF8zRndrQXBpMG9tSEpGTC05VXRtWDZOM2VucG52aDlvdHVaRkJLcGRJME45MHQ2S1JVYXJiclB6UzdPZHdHM2NQMFFRYWdoM0pHRDk0YUZnbkpPd2tBZw?oc=5"
+     ],
+     "fuentes": [
+      "D10",
+      "abc.com.py"
+     ]
+    },
+    "n_slides": 1,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
-  "py-nacional-rendimiento": "2026-12-14"
+  "py-nacional-rendimiento": "2026-12-14",
+  "py-nacional-fichajes": "2026-12-16"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -2600,19 +2662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a421-ExpX6sOCsSTA/fcdPmQtd5sAXJw\"",
-   "modified": "Wed, 16 Dec 2026 15:53:02 GMT",
+   "etag": "W/\"2ac8c-69IpGWM8/6J60TlP4j9vAQxDY3g\"",
+   "modified": "Wed, 16 Dec 2026 15:58:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2597-LJ/n2sK/Oa67rfuuX19RSX8nw5s\"",
+   "etag": "W/\"2597-w2pAoZ+rqqrHOk2yvbWQleDKs6U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -2620,7 +2682,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "as": {
@@ -2628,7 +2690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -2644,23 +2706,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"446f-3T8B0hJQr4zNrz1/objAm2+kQ3o\"",
+   "etag": "W/\"4487-qYGCi9p8ifOE5vS1hnHP1bILjZQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"efbb7d87a2f3fbcd5b162c2df70869a2\"",
-   "modified": "Wed, 16 Dec 2026 15:30:16 GMT",
+   "etag": "W/\"c9d7d4307155e1e8ed1e1b0987e14e13\"",
+   "modified": "Wed, 16 Dec 2026 16:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -2668,31 +2730,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bf93-q2ImTsstI9jQcpiy+DUJWPG4IbY\"",
-   "modified": "Wed, 16 Dec 2026 15:54:31 GMT",
+   "etag": "W/\"182ba-TSkdLtKh4Sd/5T6j9KI8Heo2OvU\"",
+   "modified": "Wed, 16 Dec 2026 15:56:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ce74-G4YsJ+9/U4865I6O2VLG9ymRC/4\"",
-   "modified": "Wed, 16 Dec 2026 15:51:47 GMT",
+   "etag": "W/\"7ce74-MD8fWKedtncaGR0psQBHbG68W+s\"",
+   "modified": "Wed, 16 Dec 2026 15:57:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d520-mhJ6xA8ftF7M6WoWG1vlkQ4Gz4I\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T15:55:23Z",
+   "last_try_at": "2026-12-16T16:00:35Z",
    "alerted": false
   }
  },
@@ -3707,21 +3769,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Olimpia: detalles de la transferencia de Mateo Gamarra",
-   "at": "2026-12-14T15:55:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El elegante gesto de Courtois con un joven madridista: lo que hace habla muy bien de él",
-   "at": "2026-12-14T15:55:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El clásico de Roma, bajo la sombra del fascismo: gritos por Mussolini y ataques antisemitas",
-   "at": "2026-12-14T15:55:28Z",
-   "status": "descartada"
-  },
   {
    "title": "Torres encuentra motivos para creer pese al tropiezo",
    "at": "2026-12-14T16:00:51Z",
@@ -7345,6 +7392,21 @@
   {
    "title": "\"¿El Getafe? No voy mucho al dentista, así que no sé si es peor\"",
    "at": "2026-12-16T15:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "PSG - Mamelodi Sundowns, en directo | Final Copa Intercontinental 2026",
+   "at": "2026-12-16T16:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las grandes ausencias del Real Madrid en Ávila",
+   "at": "2026-12-16T16:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Míchel, sorprendido con el Getafe",
+   "at": "2026-12-16T16:00:40Z",
    "status": "descartada"
   }
  ],
