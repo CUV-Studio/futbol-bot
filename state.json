@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T00:50:40Z",
+ "updated_at": "2026-12-16T01:00:45Z",
  "daily": {
   "date_py": "2026-12-15",
   "published_count": 1,
@@ -117,6 +117,10 @@
    {
     "key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "POST:1656654",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
   "breaker_opens": 0,
@@ -1289,7 +1293,7 @@
    "away": "Racing Club Res.",
    "finished_seen_at": null,
    "previa": "QUEUED",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-15",
    "data": {
     "fixture_id": 1656654,
@@ -3616,7 +3620,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 23
+   "errors": 24
   }
  },
  "queue": [
@@ -4073,19 +4077,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3bc3b-kML4fKHYAQSnkKyHYlBmNOsQMj0\"",
-   "modified": "Wed, 16 Dec 2026 00:47:43 GMT",
+   "etag": "W/\"3bc3b-azHqDQnxYbJdtf4J4rE/ZSbR64Q\"",
+   "modified": "Wed, 16 Dec 2026 00:59:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"230c-BQNr4B/1+Fi6jrKTtjn17XqaT04\"",
+   "etag": "W/\"230c-aPddmEJbCOhBSVuHKU1/ixlxTQI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -4093,7 +4097,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "as": {
@@ -4101,7 +4105,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -4117,7 +4121,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -4125,7 +4129,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4133,7 +4137,7 @@
    "modified": "Wed, 16 Dec 2026 00:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4141,23 +4145,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ef0a-yQh4nlLG+DsLsy2u8rqeW5Ktv6A\"",
-   "modified": "Wed, 16 Dec 2026 00:50:29 GMT",
+   "etag": "W/\"1ef0a-r3niQZ5SseqtbY6LEBYt5IXrSlY\"",
+   "modified": "Wed, 16 Dec 2026 00:57:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85ef7-rFlrGsQ18Lqr9rhBm2Fx2fV0lWI\"",
-   "modified": "Wed, 16 Dec 2026 00:46:23 GMT",
+   "etag": "W/\"85ef7-tIgwKYODeZnHHEbFXZsk/R2RgKk\"",
+   "modified": "Wed, 16 Dec 2026 00:59:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -4165,7 +4169,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T00:50:38Z",
+   "last_try_at": "2026-12-16T01:00:40Z",
    "alerted": false
   }
  },
