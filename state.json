@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T23:10:32Z",
+ "updated_at": "2026-12-16T23:15:30Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -2913,24 +2913,42 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
+    "pilar": "NOTICIA",
+    "titulo": "El Barça naufraga en Múnich",
+    "r": "ok",
+    "at": "2026-12-16T23:10:28Z",
+    "ents": [
+     "barcelona",
+     "bayern munich",
+     "buhl"
+    ],
+    "feeds": [
+     "as"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29814-0a2ieoHaHPYM4Sp+Ih0nbqWh8l0\"",
-   "modified": "Wed, 16 Dec 2026 23:08:58 GMT",
+   "etag": "W/\"29814-yEMEN1guCOUd0hlCDE21IIE1mxY\"",
+   "modified": "Wed, 16 Dec 2026 23:14:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"218c-rMZWEqJ/t3fDfSj2uuD7qj/wWkU\"",
+   "etag": "W/\"218c-WuTn+yfUvkF6ynP25WLt0NeKP5Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "marca": {
@@ -2938,15 +2956,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a063-aOs8x3dfSdmkk1H+NIaNCMdoBFo\"",
+   "etag": "W/\"a2d8-BbQRd5z+/3FIweTZcmyEbcSU0JE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "espn": {
@@ -2962,7 +2980,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "as_int": {
@@ -2970,7 +2988,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2978,7 +2996,7 @@
    "modified": "Wed, 16 Dec 2026 23:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "bbc": {
@@ -2986,23 +3004,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-N2qtJwWZkgXzlFQ/1m8LCZQbHi8\"",
-   "modified": "Wed, 16 Dec 2026 23:09:32 GMT",
+   "etag": "W/\"15fdb-ancVxyrXdN/7usTZOA1jQvCY/LY\"",
+   "modified": "Wed, 16 Dec 2026 23:13:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81f03-fo1nH3DHwnZ9g/cQdB/az6kZzjk\"",
-   "modified": "Wed, 16 Dec 2026 23:02:48 GMT",
+   "etag": "W/\"81a2a-1PrCCOJlcTtzg6BUDxb0icD26/U\"",
+   "modified": "Wed, 16 Dec 2026 23:11:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -3010,7 +3028,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T23:10:28Z",
+   "last_try_at": "2026-12-16T23:15:28Z",
    "alerted": false
   }
  },
@@ -4173,36 +4191,6 @@
  },
  "publish_blocked_until": "2026-12-17T00:01:06Z",
  "recent_titles": [
-  {
-   "title": "Promesas del Jiu Jitsu se destacan en certámenes nacionales e internacionales",
-   "at": "2026-12-14T23:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El enojo de Cristiano Ronaldo con sus compañeros en Al-Nassr: \"Estamos demasiado relajados\"",
-   "at": "2026-12-14T23:10:46Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El enojo de Cristiano Ronaldo con sus compañeros en Al-Nassr: \"Estamos demasiado relajados\"",
-   "at": "2026-12-14T23:10:38Z",
-   "status": "encolada"
-  },
-  {
-   "title": "'Two big mistakes' cost Spurs in defeat to Hull - De Zerbi",
-   "at": "2026-12-14T23:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "at": "2026-12-14T23:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-   "at": "2026-12-14T23:10:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Dani Vallejo debuta en el Road to Australia en Buenos Aires",
    "at": "2026-12-14T23:20:32Z",
@@ -7836,6 +7824,11 @@
   {
    "title": "Representación guaraní en cita de artes marciales en Garupá, Provincia de Misiones",
    "at": "2026-12-16T23:10:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas...",
+   "at": "2026-12-16T23:15:30Z",
    "status": "descartada"
   }
  ],
