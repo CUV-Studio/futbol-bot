@@ -4,7 +4,7 @@
 # (@ccg.py, etc.) son solo inspiración de formato. Todo gratis, sin claves.
 monitor:
   activo: true
-  max_propuestas_por_dia: 2
+  max_propuestas_por_dia: 3
   ventana_horas: 48                    # solo titulares de las últimas 48 h
   min_fuentes: 2                       # un tema es "caliente" con 2 medios distintos
   prioridad: 62                        # normal: no pisa resultados ni pedidos; siempre pide ✅/❌
@@ -30,21 +30,36 @@ monitor:
 # Clubes monitoreados (alias = como los nombran los medios). Se consulta un club por vez, rotando.
 clubes:
   - {nombre: "Olimpia", alias: ["Olimpia"]}
-  - {nombre: "Cerro Porteño", alias: ["Cerro Porteño", "Cerro Porteno", "Cerro"]}
-  - {nombre: "Libertad", alias: ["Libertad"], excluir: ["Libertad de Expresión"]}
-  - {nombre: "Guaraní", alias: ["Guaraní", "Guarani"]}
-  - {nombre: "Nacional", alias: ["Club Nacional", "Nacional"], excluir: ["Atlético Nacional", "Atletico Nacional", "Nacional de Uruguay", "Nacional de Potosí"]}
+  - {nombre: "Cerro Porteño", alias: ["Cerro Porteño", "Cerro Porteno", "Cerro"], ambiguo: true}
+  - {nombre: "Libertad", alias: ["Libertad"], ambiguo: true, excluir: ["Libertad de Expresión"]}
+  - {nombre: "Guaraní", alias: ["Guaraní", "Guarani"], ambiguo: true}
+  - {nombre: "Nacional", alias: ["Club Nacional", "Nacional"], ambiguo: true, excluir: ["Atlético Nacional", "Atletico Nacional", "Nacional de Uruguay", "Nacional de Potosí", "Policía Nacional", "Policia Nacional", "Guardia Nacional", "Universidad Nacional", "Congreso Nacional", "Dirección Nacional", "Direccion Nacional", "Parque Nacional", "Gobierno Nacional", "Himno Nacional"]}
   - {nombre: "Sol de América", alias: ["Sol de América", "Sol de America"]}
   - {nombre: "Sportivo Luqueño", alias: ["Sportivo Luqueño", "Luqueño", "Luqueno"]}
   - {nombre: "2 de Mayo", alias: ["2 de Mayo", "Dos de Mayo"]}
   - {nombre: "Sportivo Ameliano", alias: ["Ameliano", "Sportivo Ameliano"]}
   - {nombre: "Trinidense", alias: ["Trinidense", "Sportivo Trinidense"]}
-  - {nombre: "Recoleta", alias: ["Recoleta"]}
+  - {nombre: "Recoleta", alias: ["Recoleta"], ambiguo: true}
   - {nombre: "Tacuary", alias: ["Tacuary"]}
   - {nombre: "General Caballero JLM", alias: ["General Caballero", "Caballero JLM", "Juan León Mallorquín", "Mallorquín"]}
   - {nombre: "Deportivo Santaní", alias: ["Deportivo Santaní", "Santaní", "Santani"]}
-  - {nombre: "Resistencia", alias: ["Resistencia SC", "Resistencia"]}
+  - {nombre: "Resistencia", alias: ["Resistencia SC", "Resistencia"], ambiguo: true}
   - {nombre: "Selección paraguaya", alias: ["Albirroja", "Selección paraguaya", "Seleccion paraguaya"]}
+
+# Filtro anti-ruido (16-dic: «Policía Nacional promete refuerzo de calles» se coló como «fichaje de Nacional»).
+# 1) Un titular con una de estas palabras NUNCA es fútbol aunque nombre un club.
+# 2) Clubes marcados `ambiguo: true` (su nombre también es una palabra común o una institución) solo cuentan si el
+#    titular/resumen trae además alguna palabra de fútbol de `contexto_futbol`.
+filtro:
+  excluir_global: [policía, policia, policial, piquete, piquetes, temporal, tormenta, lluvia, inundación, inundacion,
+                   accidente, crimen, asesinato, detenido, detenida, imputado, fiscalía, fiscalia, narcotráfico,
+                   narcotrafico, senado, diputados, intendente, gobernador, ministerio, impuesto, dengue, elecciones municipales]
+  contexto_futbol: [fútbol, futbol, club, jugador, jugadores, dt, técnico, tecnico, entrenador, gol, goles, plantel,
+                    apertura, clausura, libertadores, sudamericana, conmebol, apf, copa, división, division, liga,
+                    partido, torneo, fichaje, fichó, delantero, volante, arquero, defensor, mediocampista,
+                    hinchada, hinchas, estadio, albirroja, decano, gumarelo, ciclón, ciclon, tricolor, azulgrana,
+                    mercado de pases, mercado, refuerzo, refuerzos, pretemporada, selección, seleccion, ganó, gano, perdió, perdio, empató, empato, victoria,
+                    derrota, goleó, goleo, goleada, campeón, campeon, descenso, ascenso, tabla, fecha, jornada, árbitro, arbitro]
 
 # Ángulos: palabras que deben aparecer en el titular o resumen. "tema" decide cómo se rotula la pieza.
 temas:

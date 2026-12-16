@@ -147,6 +147,17 @@ def news_candidates(ctx: Context) -> int:
     return n
 
 
+def allowed_today(ctx: Context, cap: int, night_share: float = 0.2) -> int:
+    """Noticias a la IA permitidas HASTA ahora: de 00:00 a 08:00 solo `night_share` del tope diario, el resto se
+    reparte de 08:00 a 24:00. Antes el tope de 30 se agotaba con los feeds europeos de madrugada y el día quedaba ciego."""
+    local = ctx.clock.to_local(ctx.now)
+    h = local.hour + local.minute / 60
+    night = cap * night_share
+    if h < 8:
+        return int(night * (h + 1) / 9) + 1   # un poco desde la hora 0, nunca más que `night` al llegar a las 8
+    return int(night + (cap - night) * (h - 8) / 16) + 1
+
+
 def _prefilter(ctx: Context, items: list[NewsItem], cfg: dict[str, Any]) -> list[NewsItem]:
     """Descarta sin IA lo que no nombra nada nuestro y respeta el tope diario de noticias que van a la IA."""
     if not items or not cfg.get("prefilter", True):
@@ -161,8 +172,8 @@ def _prefilter(ctx: Context, items: list[NewsItem], cfg: dict[str, Any]) -> list
             log.info("noticia descartada sin IA (sin palabras clave): %s", it.title[:80])
             ctx.state.recent_titles.append({"title": it.title, "at": iso(ctx.now) or "", "status": "descartada"})
     scored.sort(key=lambda x: -x[0])
-    cap = int(cfg.get("max_classify_per_day", 30))
-    room = max(0, cap - ctx.state.daily.news_classified)
+    cap = int(cfg.get("max_classify_per_day", 120))
+    room = max(0, min(cap, allowed_today(ctx, cap, float(cfg.get("night_share", 0.2)))) - ctx.state.daily.news_classified)
     if len(scored) > room:
         log.info("tope diario de noticias a la IA (%s): quedan %s sin clasificar", cap, len(scored) - room)
     return [it for _, it in scored[:room]]

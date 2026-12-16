@@ -120,7 +120,7 @@ def test_semanal_sin_partidos_no_propone(ctx: Context) -> None:
 
 
 def test_el_monitor_incluye_el_calendario_en_el_tope(ctx: Context) -> None:
-    assert monitor.cfg(ctx)["max_propuestas_por_dia"] == 2
+    assert monitor.cfg(ctx)["max_propuestas_por_dia"] == 3
 
 
 @respx.mock

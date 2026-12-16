@@ -92,3 +92,25 @@ def test_calentamiento_del_tope(ctx) -> None:  # type: ignore[no-untyped-def]
     ctx.state.fixtures["1"] = FixtureState(league_id=250, priority="high", kickoff_utc="2026-12-13T23:00:00Z",
                                            date_py=ctx.today_py)
     assert effective_cap(ctx, cfg) == 8                       # día de partido
+
+
+def test_horario_activo_deja_salir_solo_noticias_grandes_de_madrugada() -> None:
+    cfg = {**CFG, "quiet_hours_py": None, "active_hours_py": [8, 22], "off_hours_min_priority": 85}
+    c = FixedClock(py(2026, 12, 13, 3))   # madrugada
+    r = plan([item("normal", score=78, clock=c), item("hist", "HISTORIA_DATO", 40, clock=c)], State(), c.now(), c, cfg,
+             set())
+    assert not r.selected and "fuera del horario activo" in r.reasons["normal"]
+    r = plan([item("bomba", score=92, clock=c)], State(), c.now(), c, cfg, set())
+    assert [i.dedupe_key for i in r.selected] == ["bomba"]
+    c.set(py(2026, 12, 13, 8, 30))   # dentro del horario sale todo
+    r = plan([item("normal", score=78, clock=c)], State(), c.now(), c, cfg, set())
+    assert [i.dedupe_key for i in r.selected] == ["normal"]
+    c.set(py(2026, 12, 13, 22, 15))   # pasadas las 22 vuelve a regir el corte
+    r = plan([item("normal", score=78, clock=c)], State(), c.now(), c, cfg, set())
+    assert not r.selected
+
+
+def test_configuracion_real_tiene_horario_de_8_a_22(ctx) -> None:   # type: ignore[no-untyped-def]
+    p = ctx.settings.section("planner")
+    assert p["active_hours_py"] == [8, 22] and p["quiet_hours_py"] is None
+    assert {s["from_day"]: s["cap"] for s in p["cap_ramp"]} == {0: 6, 14: 8}
