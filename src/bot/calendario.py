@@ -66,6 +66,49 @@ def week_start(today: date) -> date:
     return today - timedelta(days=today.weekday())
 
 
+def estimate_queue(ctx: Context) -> dict[str, tuple[str, str]]:
+    """Hora estimada de salida de cada pieza en cola: {dedupe_key: ("HH:MM", texto)}.
+
+    Imita al planificador (prioridad, cooldown entre piezas, horario activo, tope diario). Es una estimación: antes de
+    publicarse, la pieza todavía pasa por tu ✅/❌ en Telegram."""
+    from .insights import effective_cap
+    cfg = dict(ctx.settings.section("planner"))
+    cooldown = timedelta(minutes=float(cfg.get("cooldown_minutes", 45)))
+    active = cfg.get("active_hours_py")
+    off_min = int(cfg.get("off_hours_min_priority", 85))
+    cap = effective_cap(ctx, cfg)
+    count = ctx.state.daily.published_count
+    last = parse_iso(ctx.state.daily.last_published_at)
+    t = max(ctx.now, last + cooldown) if last else ctx.now
+    today = ctx.clock.today_local()
+    out: dict[str, tuple[str, str]] = {}
+    items = [i for i in ctx.state.queue if (e := parse_iso(i.expires_at)) is not None and e > ctx.now]
+    for item in sorted(items, key=lambda i: -i.priority_score):
+        local = ctx.clock.to_local(t)
+        slot = t
+        if active and len(active) == 2 and item.priority_score < off_min:
+            start, end = int(active[0]), int(active[1])
+            if local.hour < start:
+                slot = ctx.clock.local_at(local.date(), f"{start:02d}:00")
+            elif local.hour >= end:
+                slot = ctx.clock.local_at(local.date() + timedelta(days=1), f"{start:02d}:00")
+        if count >= cap:   # tope diario: mañana desde que abre el horario
+            nxt = ctx.clock.local_at(today + timedelta(days=1), f"{int(active[0]) if active else 8:02d}:00")
+            slot = max(slot, nxt)
+        exp = parse_iso(item.expires_at)
+        local_slot = ctx.clock.to_local(slot)
+        if exp is not None and slot >= exp:
+            out[item.dedupe_key] = ("--:--", "en cola, vence antes de su turno")
+            continue
+        manana = local_slot.date() > today
+        hh = local_slot.strftime("%H:%M")
+        out[item.dedupe_key] = (f"≈{hh}", ("mañana " if manana else "") + "en cola: sale ≈" + hh
+                                + " si hay cupo (antes te pide ✅)")
+        t = max(t, slot) + cooldown
+        count += 1
+    return out
+
+
 # ---- lo que ya existe hoy (piezas reales) ---------------------------------------------------
 def _job_label(job: Job) -> str:
     d = job.data or {}
@@ -126,14 +169,15 @@ def real_entries_today(ctx: Context) -> list[Entry]:
         out.append(Entry(today, ctx.clock.to_local(t).strftime("%H:%M"),
                          PILLAR_LABELS.get(str(rec.get("pillar")), str(rec.get("pillar"))),
                          f"{str(rec.get('title', ''))[:60]} · publicada", "✅"))
-    for item in ctx.state.queue:
+    estimates = estimate_queue(ctx)
+    for item in sorted(ctx.state.queue, key=lambda i: -i.priority_score):
         exp = parse_iso(item.expires_at)
         if exp is None or exp <= ctx.now or item.dedupe_key in seen:
             continue
         cand = item.candidate or {}
-        out.append(Entry(today, "--:--", PILLAR_LABELS.get(str(item.pillar), str(item.pillar)),
-                         f"{str(cand.get('title', ''))[:60]} · en cola, sale cuando el planificador la toma".strip(),
-                         "📥"))
+        when, texto = estimates.get(item.dedupe_key, ("--:--", "en cola"))
+        out.append(Entry(today, when, PILLAR_LABELS.get(str(item.pillar), str(item.pillar)),
+                         f"{str(cand.get('title', ''))[:60]} · {texto}".strip(), "📥"))
     return out
 
 
