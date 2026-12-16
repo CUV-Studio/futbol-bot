@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T06:30:38Z",
+ "updated_at": "2026-12-16T06:40:49Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.007439,
+  "ia_costo_lista_usd": 0.008595,
   "apifootball_remaining": 93,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 16
+  "news_classified": 18
  },
  "tasks": {
   "maintenance": {
@@ -3122,19 +3122,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-LLVqb/0uUcsohynYxyT3+JVPtrQ\"",
-   "modified": "Wed, 16 Dec 2026 06:29:55 GMT",
+   "etag": "W/\"35f1b-+ifiHpboL78l8Aax/er1/QDXFS0\"",
+   "modified": "Wed, 16 Dec 2026 06:38:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f4-OXM+x90SJ2kU5FtNFY+b9rtOF1k\"",
+   "etag": "W/\"21f4-5v12wApioR726hN81JUrwS7L5QU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "marca": {
@@ -3142,7 +3142,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "as": {
@@ -3150,7 +3150,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "espn": {
@@ -3166,7 +3166,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "as_int": {
@@ -3174,15 +3174,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e67e40509b7398fc98d5dd8b919a7c2e\"",
-   "modified": "Wed, 16 Dec 2026 06:00:12 GMT",
+   "etag": "W/\"53e4b412824bafdf2f734ddc275081a0\"",
+   "modified": "Wed, 16 Dec 2026 06:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "bbc": {
@@ -3190,23 +3190,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b7aa-n7GVzwOTiEfJkDL485/4GUzc/LQ\"",
-   "modified": "Wed, 16 Dec 2026 06:26:30 GMT",
+   "etag": "W/\"1b7aa-Z3qg5+XAqfjPntbgiF2QmVaOWgw\"",
+   "modified": "Wed, 16 Dec 2026 06:39:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7abd3-ufhA2aNdulFkuJ+jreIUk3kTauo\"",
-   "modified": "Wed, 16 Dec 2026 06:28:55 GMT",
+   "etag": "W/\"7abd3-Np+p0osYOpciRT6HbmFPI8VA9is\"",
+   "modified": "Wed, 16 Dec 2026 06:37:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -3214,7 +3214,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T06:30:29Z",
+   "last_try_at": "2026-12-16T06:40:44Z",
    "alerted": false
   }
  },
@@ -3553,7 +3553,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 81,
+    "clasificacion": 82,
     "redaccion": 14
    },
    "gemini-3.8-flash": {
@@ -4120,11 +4120,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "El Athletic apela a la lógica en Riazor",
-   "at": "2026-12-14T06:40:33Z",
-   "status": "descartada"
-  },
   {
    "title": "'Brain team & the professor' - how Hull City are defying the odds",
    "at": "2026-12-14T06:50:42Z",
@@ -7973,6 +7968,46 @@
   {
    "title": "El PSG se multiplica en Qatar",
    "at": "2026-12-16T06:30:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"El Cartagena nos puso contra las cuerdas y Fran González... ¡qué manera de parar!\"",
+   "at": "2026-12-16T06:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fariñas, Gavi y Bernal, los cracks silenciosos de la Copa",
+   "at": "2026-12-16T06:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Areso advierte de la visita copera de mañana al Granada: \"Es un partido de Primera\"",
+   "at": "2026-12-16T06:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real empieza a defender su trono en una Reus conocida, con la obligación de ganar",
+   "at": "2026-12-16T06:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fichaje al cuadrado",
+   "at": "2026-12-16T06:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Copa abre la puerta a un derbi sevillano por Reyes",
+   "at": "2026-12-16T06:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Ojalá me equivoque, pero tiene mala pinta\"",
+   "at": "2026-12-16T06:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Iñigo Pérez, duro tras una nueva eliminación del Villarreal en la Copa: \"Este club tiene un patrón de conducta\"",
+   "at": "2026-12-16T06:40:44Z",
    "status": "descartada"
   }
  ],
