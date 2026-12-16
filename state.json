@@ -9,7 +9,12 @@
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.001331,
   "apifootball_remaining": 93,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "PREVIA:1656654",
+    "reason": "caducó antes de publicarse en Instagram"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0,
   "news_classified": 3
@@ -603,7 +608,7 @@
    "home": "Talleres Córdoba Res.",
    "away": "Racing Club Res.",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "EXPIRED",
    "date_py": "2026-12-15",
    "data": {
@@ -2616,9 +2621,9 @@
   "PREVIA:1656654": {
    "dedupe_key": "PREVIA:1656654",
    "pillar": "PREVIA",
-   "state": "UPLOADED",
+   "state": "FAILED",
    "created_at": "2026-12-15T21:27:50Z",
-   "updated_at": "2026-12-15T21:30:43Z",
+   "updated_at": "2026-12-16T03:40:29Z",
    "title": "Talleres Córdoba Res. vs Racing Club Res.",
    "priority_score": 70,
    "high": true,
@@ -2708,7 +2713,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.limit] HTTP 400 code=190 subcode=None kind=token: Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.",
+   "last_error": "caducó antes de publicarse en Instagram",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3259,7 +3264,7 @@
    "opens_date_py": null
   },
   "PREVIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
