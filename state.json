@@ -1,135 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T02:50:45Z",
+ "updated_at": "2026-12-16T03:00:47Z",
  "daily": {
-  "date_py": "2026-12-15",
-  "published_count": 1,
+  "date_py": "2026-12-16",
+  "published_count": 0,
   "published_high_post": 0,
-  "last_published_at": "2026-12-15T10:51:04Z",
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.091449,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 93,
-  "discarded": [
-   {
-    "key": "NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759",
-    "reason": "redacción: NEWS:647b6aa0e5855eb7e3099fff32f416edefb0f759: números que no están en los datos: 1; gancho de 248 caracteres (máx 120): una sola idea, corta"
-   },
-   {
-    "key": "NEWS:0227430343d8280fadb13fa094c0127262cbcebb",
-    "reason": "redacción: NEWS:0227430343d8280fadb13fa094c0127262cbcebb: nombres que no están en la fuente: Definición; gancho de 175 caracteres (máx 120): una sola idea, corta"
-   },
-   {
-    "key": "POST:1655319",
-    "reason": "sin resultado final dentro de la ventana de sondeo"
-   },
-   {
-    "key": "NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463",
-    "reason": "redacción: NEWS:1abda44fbc5fff17b0e728cd561f9fe9b844e463: números que no están en los datos: 5; nombres que no están en la fuente: Victoria, Superó"
-   },
-   {
-    "key": "NEWS:e7cf1890c0bff6581bf1e947b4fc21299ec186ab",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:bd4ad589dd99977739abf009db562275201d9414",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:2cdcefdb5e30c574ef3e80f80dcdadd5b860e8b6",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:860e8cef95b00d79ffcb14cd704b8e52c1051d43",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:19dda0532afd0a2b0ea531b8e0370ff06ddd9e4f",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "POST:1569479",
-    "reason": "sin resultado final dentro de la ventana de sondeo"
-   },
-   {
-    "key": "NEWS:33b69ae167a39ee80de78ee99d23168c5018fce8",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:8b04e583d51e3ed69c7de83a3e25eab9fd05b6bb",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:54e15dcc39d60b48cba3958085e925fcb5c636ab",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:7ea4ea1a1c46efea4be1ff9bf59245c919d3119f",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:49ce7ab12b82e9c98176b1369ebda5fc174083d3",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "PEDIDO:fixture-de-cerro-porteno:202612151140",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:olimpia-libertadores-1979:2026-12-15",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:a660c2153275942f4d5be9e76d1462288898e3d5",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:1dbb440c22e7491ea17518c8bf66e983f699ad7f",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:dbf251a6cbd982838b61c8fac28236f6a1828c5e",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:8cc334377da65c1e41852988f2628fad23483e41",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:566daf338aeaa9e15852aefd484526bffa09e498",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:19c81491a41020bb59c66d28a21cf66a0fd047fc",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:f67bba9c0e9ba58930a874e1162d4448191e5af1",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "HIST:olimpia-tres-libertadores:2026-12-15",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9",
-    "reason": "redacción: NEWS:2357a7fb11bb953bcf2f9fc8636aa3c823bfa3c9: nombres que no están en la fuente: League"
-   },
-   {
-    "key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "POST:1656654",
-    "reason": "sin resultado final dentro de la ventana de sondeo"
-   },
-   {
-    "key": "RELATO:man-united-crisis-2026:2026-12-15",
-    "reason": "caducado en cola"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 5,
-  "news_classified": 30
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -199,582 +82,6 @@
   }
  },
  "fixtures": {
-  "2494142": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": null,
-   "kickoff_utc": "2026-12-13T14:00:00Z",
-   "status": "FT",
-   "home": "Arsenal",
-   "away": "Bournemouth",
-   "finished_seen_at": "2026-12-13T16:10:27Z",
-   "previa": "EXPIRED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2494142,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T14:00:00Z",
-    "hora_py": "11:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Emirates Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133604,
-     "name": "Arsenal",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-    },
-    "away": {
-     "id": 134301,
-     "name": "Bournemouth",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
-    },
-    "goals": {
-     "home": 4,
-     "away": 1
-    },
-    "penalties": null
-   }
-  },
-  "2494144": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "normal",
-   "paraguayo": true,
-   "last_poll_at": null,
-   "kickoff_utc": "2026-12-13T14:00:00Z",
-   "status": "FT",
-   "home": "Brighton and Hove Albion",
-   "away": "Everton",
-   "finished_seen_at": "2026-12-13T16:10:27Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2494144,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T14:00:00Z",
-    "hora_py": "11:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "American Express Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133619,
-     "name": "Brighton and Hove Albion",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-    },
-    "away": {
-     "id": 133615,
-     "name": "Everton",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 1
-    },
-    "penalties": null
-   }
-  },
-  "2494145": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T21:10:29Z",
-   "kickoff_utc": "2026-12-13T19:00:00Z",
-   "status": "FT",
-   "home": "Crystal Palace",
-   "away": "Manchester United",
-   "finished_seen_at": "2026-12-13T21:00:32Z",
-   "previa": "EXPIRED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2494145,
-    "status": "NS",
-    "kickoff_utc": "2026-12-13T19:00:00Z",
-    "hora_py": "16:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Selhurst Park",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133632,
-     "name": "Crystal Palace",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
-    },
-    "away": {
-     "id": 133612,
-     "name": "Manchester United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null
-   }
-  },
-  "2506319": {
-   "league_id": 140,
-   "league_name": "Spanish La Liga",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": null,
-   "kickoff_utc": "2026-12-13T13:00:00Z",
-   "status": "FT",
-   "home": "Atlético Madrid",
-   "away": "Valencia",
-   "finished_seen_at": "2026-12-13T15:10:22Z",
-   "previa": "EXPIRED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2506319,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T13:00:00Z",
-    "hora_py": "10:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Riyadh Air Metropolitano",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133729,
-     "name": "Atlético Madrid",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
-    },
-    "away": {
-     "id": 133725,
-     "name": "Valencia",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 2
-    },
-    "penalties": null
-   }
-  },
-  "2506324": {
-   "league_id": 140,
-   "league_name": "Spanish La Liga",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T22:21:26Z",
-   "kickoff_utc": "2026-12-13T20:00:00Z",
-   "status": "FT",
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "finished_seen_at": "2026-12-13T22:10:30Z",
-   "previa": "EXPIRED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2506324,
-    "status": "NS",
-    "kickoff_utc": "2026-12-13T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estadio Santiago Bernabéu",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133738,
-     "name": "Real Madrid",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
-    },
-    "away": {
-     "id": 133730,
-     "name": "Osasuna",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null
-   }
-  },
-  "2506326": {
-   "league_id": 140,
-   "league_name": "Spanish La Liga",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T17:30:32Z",
-   "kickoff_utc": "2026-12-13T15:15:00Z",
-   "status": "FT",
-   "home": "Deportivo de A Coruña",
-   "away": "Athletic Bilbao",
-   "finished_seen_at": "2026-12-13T17:20:37Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2506326,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T15:15:00Z",
-    "hora_py": "12:15",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estadio Abanca-Riazor",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133816,
-     "name": "Deportivo de A Coruña",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
-    },
-    "away": {
-     "id": 133727,
-     "name": "Athletic Bilbao",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
-    },
-    "goals": {
-     "home": 1,
-     "away": 1
-    },
-    "penalties": null
-   }
-  },
-  "2489582": {
-   "league_id": 61,
-   "league_name": "French Ligue 1",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T18:50:45Z",
-   "kickoff_utc": "2026-12-13T16:15:00Z",
-   "status": "FT",
-   "home": "Rennes",
-   "away": "Monaco",
-   "finished_seen_at": "2026-12-13T18:40:41Z",
-   "previa": "PENDING",
-   "post": "EXPIRED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2489582,
-    "status": "2H",
-    "kickoff_utc": "2026-12-13T16:15:00Z",
-    "hora_py": "13:15",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Roazhon Park",
-    "city": null,
-    "league": {
-     "id": 61,
-     "name": "French Ligue 1",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "France"
-    },
-    "home": {
-     "id": 133719,
-     "name": "Rennes",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png"
-    },
-    "away": {
-     "id": 133823,
-     "name": "Monaco",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png"
-    },
-    "goals": {
-     "home": 4,
-     "away": 2
-    },
-    "penalties": null
-   }
-  },
-  "2489583": {
-   "league_id": 61,
-   "league_name": "French Ligue 1",
-   "priority": "normal",
-   "paraguayo": true,
-   "last_poll_at": null,
-   "kickoff_utc": "2026-12-13T14:00:00Z",
-   "status": "FT",
-   "home": "Lorient",
-   "away": "Lille",
-   "finished_seen_at": null,
-   "previa": "PENDING",
-   "post": "EXPIRED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2489583,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T14:00:00Z",
-    "hora_py": "11:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Stade du Moustoir",
-    "city": null,
-    "league": {
-     "id": 61,
-     "name": "French Ligue 1",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "France"
-    },
-    "home": {
-     "id": 133715,
-     "name": "Lorient",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png"
-    },
-    "away": {
-     "id": 133711,
-     "name": "Lille",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 0
-    },
-    "penalties": null
-   }
-  },
-  "2489587": {
-   "league_id": 61,
-   "league_name": "French Ligue 1",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T22:10:30Z",
-   "kickoff_utc": "2026-12-13T19:45:00Z",
-   "status": "FT",
-   "home": "Lyon",
-   "away": "Marseille",
-   "finished_seen_at": "2026-12-13T22:00:06Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2489587,
-    "status": "NS",
-    "kickoff_utc": "2026-12-13T19:45:00Z",
-    "hora_py": "16:45",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Groupama Stadium",
-    "city": null,
-    "league": {
-     "id": 61,
-     "name": "French Ligue 1",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "France"
-    },
-    "home": {
-     "id": 133713,
-     "name": "Lyon",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png"
-    },
-    "away": {
-     "id": 133707,
-     "name": "Marseille",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null
-   }
-  },
-  "2514052": {
-   "league_id": 94,
-   "league_name": "Portuguese Primeira Liga",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T23:00:39Z",
-   "kickoff_utc": "2026-12-13T20:30:00Z",
-   "status": "FT",
-   "home": "Porto",
-   "away": "Estrela Amadora",
-   "finished_seen_at": "2026-12-13T22:50:32Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2514052,
-    "status": "NS",
-    "kickoff_utc": "2026-12-13T20:30:00Z",
-    "hora_py": "17:30",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estádio do Dragão",
-    "city": null,
-    "league": {
-     "id": 94,
-     "name": "Portuguese Primeira Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "Portugal"
-    },
-    "home": {
-     "id": 134114,
-     "name": "Porto",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png"
-    },
-    "away": {
-     "id": 140008,
-     "name": "Estrela Amadora",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null
-   }
-  },
-  "2514054": {
-   "league_id": 94,
-   "league_name": "Portuguese Primeira Liga",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T18:10:40Z",
-   "kickoff_utc": "2026-12-13T15:30:00Z",
-   "status": "FT",
-   "home": "Moreirense",
-   "away": "Famalicao",
-   "finished_seen_at": "2026-12-13T18:03:18Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2514054,
-    "status": "FT",
-    "kickoff_utc": "2026-12-13T15:30:00Z",
-    "hora_py": "12:30",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estádio Comendador Joaquim de Almeida Freitas",
-    "city": null,
-    "league": {
-     "id": 94,
-     "name": "Portuguese Primeira Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "Portugal"
-    },
-    "home": {
-     "id": 134112,
-     "name": "Moreirense",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
-    },
-    "away": {
-     "id": 136854,
-     "name": "Famalicao",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 2
-    },
-    "penalties": null
-   }
-  },
-  "2514055": {
-   "league_id": 94,
-   "league_name": "Portuguese Primeira Liga",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-13T20:30:39Z",
-   "kickoff_utc": "2026-12-13T18:00:00Z",
-   "status": "FT",
-   "home": "Vitória de Guimarães",
-   "away": "Alverca",
-   "finished_seen_at": "2026-12-13T20:20:27Z",
-   "previa": "PENDING",
-   "post": "EXPIRED",
-   "date_py": "2026-12-13",
-   "data": {
-    "fixture_id": 2514055,
-    "status": "1H",
-    "kickoff_utc": "2026-12-13T18:00:00Z",
-    "hora_py": "15:00",
-    "fecha_py": "domingo 13/12",
-    "date_py": "2026-12-13",
-    "venue": "Estádio D. Afonso Henriques",
-    "city": null,
-    "league": {
-     "id": 94,
-     "name": "Portuguese Primeira Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "Portugal"
-    },
-    "home": {
-     "id": 134115,
-     "name": "Vitória de Guimarães",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
-    },
-    "away": {
-     "id": 143704,
-     "name": "Alverca",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
-    },
-    "goals": {
-     "home": 0,
-     "away": 0
-    },
-    "penalties": null
-   }
-  },
   "1643151": {
    "league_id": 1218,
    "league_name": "Pro League U23",
@@ -3417,7 +2724,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 38
+   "errors": 39
   }
  },
  "queue": [],
@@ -3810,19 +3117,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-5V4j3BiaedLCMw/gTvyH3Vq8CrY\"",
-   "modified": "Wed, 16 Dec 2026 02:47:07 GMT",
+   "etag": "W/\"35f1b-X3FsZVRBZ964ijYL7JRBBXhy2jA\"",
+   "modified": "Wed, 16 Dec 2026 02:55:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f4-kDdj0zyFmQY4EFvXn/C9AENdMbg\"",
+   "etag": "W/\"21f4-MdZRGz63xbp9OEzTye/HBjIQzCU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -3830,7 +3137,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "as": {
@@ -3838,7 +3145,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -3854,15 +3161,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41a9-Ma8h+6wj4T97HJFMpQfT8UiuQM8\"",
+   "etag": "W/\"434d-PNDM05Oq0isbXK792fyc+7X8rrs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3870,7 +3177,7 @@
    "modified": "Wed, 16 Dec 2026 02:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3878,23 +3185,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b7aa-5nyyIJECctsxuGjh87bCKMx9/+w\"",
-   "modified": "Wed, 16 Dec 2026 02:48:12 GMT",
+   "etag": "W/\"1b7aa-98jQylbYvOc9hDtxQspnWMEUZPs\"",
+   "modified": "Wed, 16 Dec 2026 02:57:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8479d-ahJnduHUlfYiJIP/RliFZUKBcwg\"",
-   "modified": "Wed, 16 Dec 2026 02:47:02 GMT",
+   "etag": "W/\"8479d-6DpJeNm5Ojsk7CawJd0QWF6XtZg\"",
+   "modified": "Wed, 16 Dec 2026 02:58:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -3902,7 +3209,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T02:50:42Z",
+   "last_try_at": "2026-12-16T03:00:43Z",
    "alerted": false
   }
  },
