@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T17:00:38Z",
+ "updated_at": "2026-12-16T17:10:40Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -858,106 +858,6 @@
   }
  },
  "jobs": {
-  "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350": {
-   "dedupe_key": "PEDIDO:acuerdo-cerrado-de-cerro-porteno-con-osc:202612141350",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-14T16:51:01Z",
-   "updated_at": "2026-12-14T17:09:17Z",
-   "title": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom",
-   "priority_score": 95,
-   "high": false,
-   "expires_at": "2026-12-15T16:50:45Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom",
-      "cuerpo": "Lo que tenés que saber",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Lo que hay que saber",
-      "cuerpo": "El club también acordó la llegada de Ángel Romero.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "⚽ Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom\n\n• El club también acordó la llegada de Ángel Romero.\n\n¿Qué opinás? Contanos 👇",
-    "hashtags": [
-     "cerroporteno",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "captura",
-    "tema": "Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Romero y Alan Benítez",
-    "facts": [
-     "El club también acordó la llegada de Ángel Romero."
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "abcdeportespy",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "captura-fcbd",
-    "etiqueta": "Especial",
-    "topic_key": "pedido-acuerdo-cerrado-de-cerro-porteno-con-osc"
-   },
-   "caption_ig": "⚽ Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom\n\n• El club también acordó la llegada de Ángel Romero.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): abcdeportespy; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
-   "caption_fb": "⚽ Acuerdo cerrado de Cerro Porteño con Óscar Romero, Ángel Rom\n\n• El club también acordó la llegada de Ángel Romero.\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: abcdeportespy\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): abcdeportespy; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
-   "ref": "4EFD",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_acuerdo-cerrado-de-cerro-porteno-con-osc_202612141350/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_acuerdo-cerrado-de-cerro-porteno-con-osc_202612141350/slide_2.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-acuerdo-cerrado-de-cerro-porteno-con-osc-202612141350/1-1797267064.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-14/PEDIDO-acuerdo-cerrado-de-cerro-porteno-con-osc-202612141350/2-1797267066.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "4efd67a618b2",
-   "approval_msg_id": 631,
-   "approval_sent_at": "2026-12-14T16:51:10Z",
-   "approval_decided_at": "2026-12-14T17:09:17Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450": {
    "dedupe_key": "PEDIDO:cerro-porteno-busca-fichar-a-romero-y-be:202612141450",
    "pillar": "HISTORIA_DATO",
@@ -2702,19 +2602,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29e8a-vvCnOL3WyVvrIqmHZK8TKWRzEUw\"",
-   "modified": "Wed, 16 Dec 2026 16:53:07 GMT",
+   "etag": "W/\"29af0-2Q7Bt100qG7Hnmc9So4Rk0umRRQ\"",
+   "modified": "Wed, 16 Dec 2026 17:09:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2419-xiJW+PXa7xyAp9G/dgrpJv2p0vc\"",
+   "etag": "W/\"2419-zvSzI5lLp62RAlg/hLz+F1A/KME\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -2722,7 +2622,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "as": {
@@ -2730,7 +2630,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -2746,7 +2646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -2754,15 +2654,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"41afead491c753cb52e577ba63103131\"",
-   "modified": "Wed, 16 Dec 2026 16:30:27 GMT",
+   "etag": "W/\"f64b3bf10ad6c72c2e03ef41a01e8fda\"",
+   "modified": "Wed, 16 Dec 2026 17:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2770,23 +2670,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"17d23-ojeUsldAvt5Sd0Gykg3wAA1XLJw\"",
-   "modified": "Wed, 16 Dec 2026 17:00:13 GMT",
+   "etag": "W/\"16fdb-HwxpgfpoEn2xdTkl/EMyTVXfZSk\"",
+   "modified": "Wed, 16 Dec 2026 17:10:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e9f6-RMjw2ICBulWldzG8SylkdMylRuA\"",
-   "modified": "Wed, 16 Dec 2026 17:00:04 GMT",
+   "etag": "W/\"7ebc5-zSQrIzjDyr6fCyNxBKvVMRAAv/o\"",
+   "modified": "Wed, 16 Dec 2026 17:08:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -2794,7 +2694,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:00:35Z",
+   "last_try_at": "2026-12-16T17:10:38Z",
    "alerted": false
   }
  },
@@ -3809,16 +3709,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Fixture de la Intermedia 2027, que va del 26 de marzo al 30 de octubre",
-   "at": "2026-12-14T17:09:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Libertadores 2027: los rivales más difíciles y más amenos que pueden tocarles a Boca, River y los demás argentinos",
-   "at": "2026-12-14T17:09:19Z",
-   "status": "descartada"
-  },
   {
    "title": "Nelson Vivas es nuevo entrenador de Tigre: firmó contrato y pone primera en la pretemporada",
    "at": "2026-12-14T17:20:36Z",
@@ -7382,6 +7272,21 @@
   {
    "title": "Alerta en San Lorenzo: Facundo Farías intimó al club",
    "at": "2026-12-16T17:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Reus FCR - Real Sociedad, en directo | Copa del Rey",
+   "at": "2026-12-16T17:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Castellón - Albacete, en directo | Copa del Rey",
+   "at": "2026-12-16T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dani Díaz estrena titularidad en una Real en la que 'Rino' aumenta el número de cambios hasta 9",
+   "at": "2026-12-16T17:10:40Z",
    "status": "descartada"
   }
  ],
