@@ -45,6 +45,10 @@
    {
     "key": "POST:1647901",
     "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -2075,9 +2079,9 @@
   "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": {
    "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-16T21:11:44Z",
-   "updated_at": "2026-12-16T21:36:32Z",
+   "updated_at": "2026-12-16T22:40:38Z",
    "title": "Histórico Ferran",
    "priority_score": 80,
    "high": false,
@@ -2138,7 +2142,7 @@
    "collaborators": [],
    "collab_dropped": false,
    "ig_children": [],
-   "ig_container": "18137302075651712",
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -2148,7 +2152,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2857,7 +2861,8 @@
   "breaker:NOTICIA": "2026-12-15T10:04:02Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-16T21:21:18Z"
+  "meta_rate_limit": "2026-12-16T21:21:18Z",
+  "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -2885,7 +2890,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-15T12:04:02Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-15"
