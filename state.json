@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T05:50:33Z",
+ "updated_at": "2026-12-16T06:00:51Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002783,
+  "ia_costo_lista_usd": 0.006716,
   "apifootball_remaining": 93,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 6
+  "news_classified": 15
  },
  "tasks": {
   "maintenance": {
@@ -3122,19 +3122,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-uHLxwCmbvtfxZY87cAwiJVUiuUM\"",
-   "modified": "Wed, 16 Dec 2026 05:46:04 GMT",
+   "etag": "W/\"35f1b-pNkfJMGoKX1itjt8u5G9KfowP4Q\"",
+   "modified": "Wed, 16 Dec 2026 05:59:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f4-DPmXhA6ineLj0rXhrzjGJcYNewU\"",
+   "etag": "W/\"21f4-voRvKO4Xk242qPUaJpA28N6futw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -3142,7 +3142,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "as": {
@@ -3150,7 +3150,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -3166,7 +3166,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -3174,15 +3174,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"57f42e6aa2cec3149ae2e482427ed5d8\"",
-   "modified": "Wed, 16 Dec 2026 05:30:12 GMT",
+   "etag": "W/\"e67e40509b7398fc98d5dd8b919a7c2e\"",
+   "modified": "Wed, 16 Dec 2026 06:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3190,23 +3190,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b7aa-a28pj9kY6cMud9AYOP/SeVRNmG4\"",
-   "modified": "Wed, 16 Dec 2026 05:45:30 GMT",
+   "etag": "W/\"1b7aa-i5yjB2Ct1ONwJhCuBUyD293yMIM\"",
+   "modified": "Wed, 16 Dec 2026 05:56:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7abd3-7MkE9lADnMdIbZy0cl/XW5kMcYQ\"",
-   "modified": "Wed, 16 Dec 2026 05:45:49 GMT",
+   "etag": "W/\"7abd3-fqm/NAALYisJlTFavwlz/XvBMAs\"",
+   "modified": "Wed, 16 Dec 2026 05:57:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -3214,7 +3214,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T05:50:28Z",
+   "last_try_at": "2026-12-16T06:00:40Z",
    "alerted": false
   }
  },
@@ -3553,7 +3553,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 78,
+    "clasificacion": 80,
     "redaccion": 14
    },
    "gemini-3.8-flash": {
@@ -7953,6 +7953,66 @@
   {
    "title": "Pues no pinta mal del todo",
    "at": "2026-12-16T05:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cancelo las pone",
+   "at": "2026-12-16T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Sant Andreu pone a prueba el buen momento del Valencia y busca otra noche mágica",
+   "at": "2026-12-16T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Copa pone a prueba el fondo de armario del Girona frente al Alavés",
+   "at": "2026-12-16T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Espí, ante su primera titularidad",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bayern-Barça: partidazo con liderato europeo en juego",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lorenzo Aguado, jugador del Albacete: \"Hice las pruebas para entrar en la cantera del Real Madrid sin saberlo\"",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Chelsea tiene los cuartos a tiro y el PSG se juega seguir en la Champions",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Aún queda Areso por demostrar\"",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid busca en Roma el pase directo a cuartos de la Champions",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Rayo Majadahonda quiere hacer historia ante Osasuna",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"En el Narcís Sala les cuesta a todos y al Valencia se le va a complicar\"",
+   "at": "2026-12-16T06:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La diferencia por ser 1º o 2º de la Champions femenina es económica y no deportiva",
+   "at": "2026-12-16T06:00:40Z",
    "status": "descartada"
   }
  ],
