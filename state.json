@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T19:40:32Z",
+ "updated_at": "2026-12-16T19:50:35Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -21,6 +21,10 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-16",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "MONITOR:nacional:fichajes:20261216",
+    "reason": "no es fútbol (filtro anti-ruido)"
    }
   ],
   "breaker_opens": 0,
@@ -2088,66 +2092,6 @@
      "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263918/ferran.html"
     }
    }
-  },
-  {
-   "dedupe_key": "MONITOR:nacional:fichajes:20261216",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 62,
-   "expires_at": "2026-12-17T06:00:49Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "MONITOR:nacional:fichajes:20261216",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 62,
-    "expires_at": "2026-12-17T06:00:49.957027Z",
-    "title": "AUDIO: Piquetes tras temporal: Policía Nacional promete",
-    "high": false,
-    "topic_key": "py-nacional-fichajes",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "pedido": true,
-     "origen": "monitor",
-     "tema": "AUDIO: Piquetes tras temporal: Policía Nacional promete refuerzo de calles - La Primera",
-     "facts": [
-      "En Nacional priorizan refuerzos paraguayos (D10)"
-     ],
-     "formato": "pedido",
-     "formato_pedido": "alerta",
-     "fuente": "D10 y abc.com.py",
-     "link": "",
-     "equipo": "Nacional",
-     "carpeta_fotos": "",
-     "etiqueta": "Alerta de mercado",
-     "topic_key": "py-nacional-fichajes",
-     "alerta": {
-      "estado": "rumor",
-      "cifra": "",
-      "fuentes": [
-       "D10",
-       "abc.com.py"
-      ],
-      "protagonista": "La Primera Mañana",
-      "clave": ""
-     },
-     "rumor": true,
-     "protagonistas": [
-      "La Primera Mañana"
-     ],
-     "monitor": true,
-     "monitor_tema": "fichajes",
-     "links": [
-      "https://news.google.com/rss/articles/CBMiywFBVV95cUxObEZyMmJnVkQ0bDZfOE5lN1VtUDliZHcxMXZ3dndyLWc2M2h4aU1XRjcxV1Rnc0ZrT3NCNmFsTmozb1pWT0o0cEpkNlQ5ZVc3Z2ZWZlNuZW8zOElLbC05aG93clV2T242c1ZyRk9nQ1F4OTR1ME5RSTNJSVU4eE1lT2ZwMks4YzduVUdPaDJBM2tQcmwzSVlYeTZISU1DYWhyQ0JRZVhMRW43aWZPVWw5V0RBU0FIdzBidVNhcHd5azIxTGE0WHlJZVR2dw?oc=5",
-      "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Vd1d6dUd2V3hUU2dhUEdMb25Oak9mR3pLWHBNcWJSWHRLX2ZzTkVycHM3cEhGQTRHOHdwRzlZSExWdWpmUjd5Sm5KT0FSQ28wYjZtS2pTZVZYUDcxYm1pWkd1VzhMTDdXWEFuVzl4cHAyVzZfSFFNetIBhgFBVV95cUxPQzVoaWdhMHF4N3Z4Q0pMYnV4TTJ3ZGRLRTNqX3pLMVFZbW1vM2R1OF8zRndrQXBpMG9tSEpGTC05VXRtWDZOM2VucG52aDlvdHVaRkJLcGRJME45MHQ2S1JVYXJiclB6UzdPZHdHM2NQMFFRYWdoM0pHRDk0YUZnbkpPd2tBZw?oc=5"
-     ],
-     "fuentes": [
-      "D10",
-      "abc.com.py"
-     ]
-    },
-    "n_slides": 1,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -2594,19 +2538,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29989-QJeFxJgILGhhSTmwoM4ioCFuIiw\"",
-   "modified": "Wed, 16 Dec 2026 19:39:07 GMT",
+   "etag": "W/\"29989-99cbj6bkFT1Xil8gniW3iH25mT8\"",
+   "modified": "Wed, 16 Dec 2026 19:47:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2242-3w81plaijwYXk9ZyydOiowbY56k\"",
+   "etag": "W/\"2208-eQgDdh9okjqw07YYDI6NDO71+6Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "marca": {
@@ -2614,15 +2558,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a617-R4RmU1ZfZsY+CKi2FhEFJ5fSWKM\"",
+   "etag": "W/\"a5ac-K8JB1ghuaKGZ/yba5py7mey1Ipo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "espn": {
@@ -2638,15 +2582,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"439e-VGHZFWaGWlsc2kL1FUIUnjB7W2s\"",
+   "etag": "W/\"439e-S1Tu6RzJTXtnrsJoeRzooI/nglY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2654,7 +2598,7 @@
    "modified": "Wed, 16 Dec 2026 19:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "bbc": {
@@ -2662,23 +2606,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-bIw+3goM34ukgJaLltR1oerVFeE\"",
-   "modified": "Wed, 16 Dec 2026 19:38:54 GMT",
+   "etag": "W/\"15fdb-ijW7uEIa/ryzxfdZXRaxvtp/QPU\"",
+   "modified": "Wed, 16 Dec 2026 19:48:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f76b-i9PTqfjYP9dovmTgvjUVYWH90Io\"",
-   "modified": "Wed, 16 Dec 2026 19:37:38 GMT",
+   "etag": "W/\"7f49e-dnmEEqRmBYLB/7RceeffIW1EJeQ\"",
+   "modified": "Wed, 16 Dec 2026 19:49:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -2686,7 +2630,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:40:30Z",
+   "last_try_at": "2026-12-16T19:50:28Z",
    "alerted": false
   }
  },
@@ -3701,21 +3645,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "El DT argentino que es candidato para dirigir a Peñarol",
-   "at": "2026-12-14T19:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La millonaria deuda que confirmó Independiente antes de la asunción de Nakis",
-   "at": "2026-12-14T19:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Palmeiras rechazó una oferta millonaria por el Flaco López: cuánto pide para dejarlo salir",
-   "at": "2026-12-14T19:40:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Juventus - Monza, en directo: Serie A, hoy en vivo",
    "at": "2026-12-14T19:50:35Z",
@@ -7329,6 +7258,11 @@
   {
    "title": "Once de gala azulgrana para sellar el liderato ante el Bayern",
    "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arosa vs. Atlético de Madrid, EN VIVO, por la Copa del Rey: ¡Cuti Romero titular!",
+   "at": "2026-12-16T19:50:28Z",
    "status": "descartada"
   }
  ],
