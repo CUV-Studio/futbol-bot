@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T20:55:48Z",
+ "updated_at": "2026-12-16T21:02:22Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.036802,
+  "ia_costo_lista_usd": 0.043933,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -28,7 +28,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
+  "approvals_sent": 4,
   "news_classified": 66
  },
  "tasks": {
@@ -1939,47 +1939,123 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb": {
+   "dedupe_key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-16T21:02:06Z",
+   "updated_at": "2026-12-16T21:02:13Z",
+   "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+   "priority_score": 85,
+   "high": false,
+   "expires_at": "2026-12-17T00:10:29Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "PSG bicampeón de la Copa Intercontinental",
+      "cuerpo": "El equipo francés venció 2-0 a Mamelodi Sundowns en Qatar y levantó el trofeo por segundo año consecutivo.",
+      "dato_destacado": "2-0"
+     },
+     {
+      "titulo": "Goles de Torres y Ndjantou",
+      "cuerpo": "Ferran Torres anotó al minuto 44 y Quentin Ndjantou cerró la victoria en el 87 ante el club sudafricano.",
+      "dato_destacado": "Minuto 44 y 87"
+     },
+     {
+      "titulo": "Nuevo título para el ciclo de Luis Enrique",
+      "cuerpo": "El conjunto parisino sumó el décimo cuarto título bajo el mando del DT español y el 63 de su historia.",
+      "dato_destacado": "Título 63"
+     }
+    ],
+    "caption": "El París Saint-Germain venció 2-0 a Mamelodi Sundowns y alzó su segunda Copa Intercontinental consecutiva.\nLos goles en Qatar llegaron por medio de Ferran Torres en el minuto 44 y Quentin Ndjantou en el 87.\nEl equipo de Luis Enrique conquistó el décimo cuarto título de su ciclo y el trofeo 63 en sus vitrinas.",
+    "hashtags": [
+     "PSG",
+     "ParisSaintGermain",
+     "CopaIntercontinental",
+     "LuisEnrique",
+     "FerranTorres",
+     "MamelodiSundowns"
+    ],
+    "datos_usados": [
+     "PSG derrotó 2-0 a Mamelodi Sundowns en Qatar",
+     "Segunda Copa Intercontinental seguida para el PSG",
+     "Gol de Ferran Torres en el minuto 44",
+     "Gol de Quentin Ndjantou en el minuto 87",
+     "Décimo cuarto título de la era Luis Enrique",
+     "Título 63 en las vitrinas del club"
+    ]
+   },
+   "data": {
+    "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "París Saint-Germain"
+    ],
+    "published": "2026-12-16T18:10:29Z",
+    "texto_fuente": "El París Saint-Germain conquistó su segunda Copa Intercontinental seguida al derrotar este miércoles en la final al Mamelomi Sundowns sudafricano por 2-0.\nEl PSG derrotó al Mamelomi Sundowns en Qatar 2-0, gracias a un tanto conseguido por el español Ferran Torres al borde del descanso y otro de Quentin Ndjantou al borde del tiempo reglamentario.\nLea más : Sudamérica podría tener ocho selecciones en el Mundial 2030\nLos campeones de Europa, entrenados por el español Luis Enrique, fueron muy superiores a los de África, pero carecieron de puntería ante la bien armada defensa del equipo, que jugó su primera final de esta competición tras haber derrotado en la tanda de penales al Palmeiras brasileño.\nEl París Saint-Germain de Luis Enrique no tiene fin. Los franceses encadenaron su segunda victoria en la Copa Intercontinental, conseguida con mucho esfuerzo ante un voluntarioso Mamelodi Sundowns sudafricano, víctima del apetito irrefrenable de los franceses.\nMamelodi no pudo convertirse en el primer equipo africano en ganar esta competición, tras haber dado la sorpresa derrotando en semifinales al Palmeiras brasileño.\nUn año después de haber batido en la tanda de penales al Flamengo, el dominio de los galos le coloca en la estela de equipos que han dejado huella.\nSolo dos formaciones habían conseguido en el pasado revalidar la Copa Intercontinental, el Real Madrid y el Milan.\nLa victoria, más sudada de lo que hacía prever la diferencia de nivel entre ambos equipos, se asentó en dos goles conseguidos en el tramo final de cada una de las dos mitades.\nFerran Torres abrió la lata en el minuto 44 y Quentin Ndjantou remató la faena en el 87, símbolos de una formación que nunca baja los brazos, que aprieta hasta el último aliento y que acaba asfixiando a sus presas. Aunque estas sean tan rebeldes como el campeón de África, que con mucho orden y pundonor obligó al PSG a buscar su versión más obstinada para apuntarse otra final victoriosa.\nLos franceses jugaron en Al Rayyan como en casa, apoyados por el público del país de sus propietarios y por un millar de aficionados que hicieron el viaje.\nEl PSG prosiguió su serie gloriosa, sumó el décimo cuarto título de la era Luis Enrique, el 63 de sus vitrinas, una gloria que ofrece más prestigio por el nombre que por la dificultad, sobre todo cuando la diferencia entre ambos rivales es tan abisal como la que se puso de manifiesto en el Ahmad bin Ali de Al Rayyan.\nLevantar el trofeo era un paso obligado para los franceses en su mis",
+    "fuente": "ABC Color",
+    "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/16/el-paris-saint-germain-conquista-su-segunda-copa-intercontinental/"
+   },
+   "caption_ig": "El París Saint-Germain venció 2-0 a Mamelodi Sundowns y alzó su segunda Copa Intercontinental consecutiva.\nLos goles en Qatar llegaron por medio de Ferran Torres en el minuto 44 y Quentin Ndjantou en el 87.\nEl equipo de Luis Enrique conquistó el décimo cuarto título de su ciclo y el trofeo 63 en sus vitrinas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color\n\n#PSG #ParísSaintGermain #CopaIntercontinental #LuisEnrique #FerranTorres #MamelodiSundowns",
+   "caption_fb": "El París Saint-Germain venció 2-0 a Mamelodi Sundowns y alzó su segunda Copa Intercontinental consecutiva.\nLos goles en Qatar llegaron por medio de Ferran Torres en el minuto 44 y Quentin Ndjantou en el 87.\nEl equipo de Luis Enrique conquistó el décimo cuarto título de su ciclo y el trofeo 63 en sus vitrinas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color\n\n#PSG #ParísSaintGermain #CopaIntercontinental",
+   "ref": "3523",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb/1-1797454934.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb/2-1797454935.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb/3-1797454937.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "35232e9c33d7",
+   "approval_msg_id": 763,
+   "approval_sent_at": "2026-12-16T21:02:22Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "París Saint-Germain"
+   ],
+   "fotos_preguntadas": [
+    "París Saint-Germain"
+   ],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
-   "pillar": "NOTICIA",
-   "priority_score": 85,
-   "expires_at": "2026-12-17T00:10:29Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
-    "pillar": "NOTICIA",
-    "priority_score": 85,
-    "expires_at": "2026-12-17T00:10:29Z",
-    "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "París Saint-Germain"
-     ],
-     "published": "2026-12-16T18:10:29Z",
-     "texto_fuente": "El París Saint-Germain conquistó su segunda Copa Intercontinental seguida al derrotar este miércoles en la final al Mamelomi Sundowns sudafricano por 2-0.\nEl PSG derrotó al Mamelomi Sundowns en Qatar 2-0, gracias a un tanto conseguido por el español Ferran Torres al borde del descanso y otro de Quentin Ndjantou al borde del tiempo reglamentario.\nLea más : Sudamérica podría tener ocho selecciones en el Mundial 2030\nLos campeones de Europa, entrenados por el español Luis Enrique, fueron muy superiores a los de África, pero carecieron de puntería ante la bien armada defensa del equipo, que jugó su primera final de esta competición tras haber derrotado en la tanda de penales al Palmeiras brasileño.\nEl París Saint-Germain de Luis Enrique no tiene fin. Los franceses encadenaron su segunda victoria en la Copa Intercontinental, conseguida con mucho esfuerzo ante un voluntarioso Mamelodi Sundowns sudafricano, víctima del apetito irrefrenable de los franceses.\nMamelodi no pudo convertirse en el primer equipo africano en ganar esta competición, tras haber dado la sorpresa derrotando en semifinales al Palmeiras brasileño.\nUn año después de haber batido en la tanda de penales al Flamengo, el dominio de los galos le coloca en la estela de equipos que han dejado huella.\nSolo dos formaciones habían conseguido en el pasado revalidar la Copa Intercontinental, el Real Madrid y el Milan.\nLa victoria, más sudada de lo que hacía prever la diferencia de nivel entre ambos equipos, se asentó en dos goles conseguidos en el tramo final de cada una de las dos mitades.\nFerran Torres abrió la lata en el minuto 44 y Quentin Ndjantou remató la faena en el 87, símbolos de una formación que nunca baja los brazos, que aprieta hasta el último aliento y que acaba asfixiando a sus presas. Aunque estas sean tan rebeldes como el campeón de África, que con mucho orden y pundonor obligó al PSG a buscar su versión más obstinada para apuntarse otra final victoriosa.\nLos franceses jugaron en Al Rayyan como en casa, apoyados por el público del país de sus propietarios y por un millar de aficionados que hicieron el viaje.\nEl PSG prosiguió su serie gloriosa, sumó el décimo cuarto título de la era Luis Enrique, el 63 de sus vitrinas, una gloria que ofrece más prestigio por el nombre que por la dificultad, sobre todo cuando la diferencia entre ambos rivales es tan abisal como la que se puso de manifiesto en el Ahmad bin Ali de Al Rayyan.\nLevantar el trofeo era un paso obligado para los franceses en su mis",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/16/el-paris-saint-germain-conquista-su-segunda-copa-intercontinental/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/16/el-paris-saint-germain-conquista-su-segunda-copa-intercontinental/"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
    "pillar": "NOTICIA",
@@ -2584,19 +2660,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29989-H4lqV+MqgrQMoWTEYCMAf5Fk9vA\"",
-   "modified": "Wed, 16 Dec 2026 20:52:14 GMT",
+   "etag": "W/\"29989-nkDdcvJi4Q7ZCFNd7WZTxMF7GBM\"",
+   "modified": "Wed, 16 Dec 2026 20:58:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d5-Q//fL/ohU0qvAM17KKetDKtyx3I\"",
+   "etag": "W/\"22d5-8BZdsRSoBJbkOGabVMgNBrrlwcw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -2604,15 +2680,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9f34-oHpSW9ZnlUh4zOBdXw+UPIdJFMg\"",
+   "etag": "W/\"a08d-t6bZ2Pyl//22AK7AiVGx5feBd+o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -2628,15 +2704,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4524-AlSfXNMhN0TUjmdCq52d4zma3zE\"",
+   "etag": "W/\"44f8-zNOCu9/9U75lx4HOr+txX48+G28\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2644,7 +2720,7 @@
    "modified": "Wed, 16 Dec 2026 20:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2652,23 +2728,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-JqM0Ma77Ve++qP8rqDJt6OAWrz4\"",
-   "modified": "Wed, 16 Dec 2026 20:54:58 GMT",
+   "etag": "W/\"15fdb-bUKy4Jsd3jN1JZyerNrAY/GdkQQ\"",
+   "modified": "Wed, 16 Dec 2026 20:57:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81a0e-5j4vbmcckd1xRpQqYeayNhBDZQg\"",
-   "modified": "Wed, 16 Dec 2026 20:54:19 GMT",
+   "etag": "W/\"80e6e-eR49fd6S4MvYWuS6LLYsz0O0Y38\"",
+   "modified": "Wed, 16 Dec 2026 21:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -2676,7 +2752,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T20:55:43Z",
+   "last_try_at": "2026-12-16T21:00:38Z",
    "alerted": false
   }
  },
@@ -3019,7 +3095,7 @@
     "redaccion": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 5
+    "redaccion": 7
    }
   },
   "agotado": {},
@@ -3685,6 +3761,46 @@
      "Messi declaró que piensa año a año para volver a disfrutar y prepararse de la mejor manera",
      "Elegido por tercera vez consecutiva como mejor jugador de la Major League Soccer",
      "Primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas"
+    ]
+   }
+  },
+  "de1a28ebe4b552337d0e5f04ac30cb7333a04f77": {
+   "at": "2026-12-16T21:02:06.307561+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "PSG bicampeón de la Copa Intercontinental",
+      "cuerpo": "El equipo francés venció 2-0 a Mamelodi Sundowns en Qatar y levantó el trofeo por segundo año consecutivo.",
+      "dato_destacado": "2-0"
+     },
+     {
+      "titulo": "Goles de Torres y Ndjantou",
+      "cuerpo": "Ferran Torres anotó al minuto 44 y Quentin Ndjantou cerró la victoria en el 87 ante el club sudafricano.",
+      "dato_destacado": "Minuto 44 y 87"
+     },
+     {
+      "titulo": "Nuevo título para el ciclo de Luis Enrique",
+      "cuerpo": "El conjunto parisino sumó el décimo cuarto título bajo el mando del DT español y el 63 de su historia.",
+      "dato_destacado": "Título 63"
+     }
+    ],
+    "caption": "El París Saint-Germain venció 2-0 a Mamelodi Sundowns y alzó su segunda Copa Intercontinental consecutiva.\nLos goles en Qatar llegaron por medio de Ferran Torres en el minuto 44 y Quentin Ndjantou en el 87.\nEl equipo de Luis Enrique conquistó el décimo cuarto título de su ciclo y el trofeo 63 en sus vitrinas.",
+    "hashtags": [
+     "PSG",
+     "ParisSaintGermain",
+     "CopaIntercontinental",
+     "LuisEnrique",
+     "FerranTorres",
+     "MamelodiSundowns"
+    ],
+    "datos_usados": [
+     "PSG derrotó 2-0 a Mamelodi Sundowns en Qatar",
+     "Segunda Copa Intercontinental seguida para el PSG",
+     "Gol de Ferran Torres en el minuto 44",
+     "Gol de Quentin Ndjantou en el minuto 87",
+     "Décimo cuarto título de la era Luis Enrique",
+     "Título 63 en las vitrinas del club"
     ]
    }
   }
@@ -7325,6 +7441,11 @@
    "title": "Banfield presentó oficialmente a Carlos Matheu como nuevo DT",
    "at": "2026-12-16T20:55:43Z",
    "status": "pendiente"
+  },
+  {
+   "title": "El Castellón vuelve a pasar el rodillo en Copa",
+   "at": "2026-12-16T21:00:42Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7479,6 +7600,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-16T13:44:20Z"
+    },
+    {
+     "key": "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-16T14:00:50Z"
     }
    ],
    "agenda": [
@@ -7623,6 +7750,16 @@
    "job": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
    "persona": "Benjamín González",
    "at": "2026-12-16T13:43:36Z"
+  },
+  "764": {
+   "job": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+   "persona": "París Saint-Germain",
+   "at": "2026-12-16T21:02:22Z"
+  },
+  "763": {
+   "job": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
+   "persona": "París Saint-Germain",
+   "at": "2026-12-16T21:02:22Z"
   }
  },
  "fotos_orden": {},
@@ -7652,6 +7789,11 @@
   },
   "benjamin-gonzalez": {
    "name": "Benjamín González",
+   "count": 1,
+   "last": "2026-12-16"
+  },
+  "paris-saint-germain": {
+   "name": "París Saint-Germain",
    "count": 1,
    "last": "2026-12-16"
   }
