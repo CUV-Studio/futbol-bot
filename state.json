@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T21:02:22Z",
+ "updated_at": "2026-12-16T21:11:53Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.043933,
+  "ia_costo_lista_usd": 0.047691,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -28,8 +28,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 66
+  "approvals_sent": 5,
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -675,7 +675,7 @@
    "league_name": "WSL Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T20:55:42Z",
+   "last_poll_at": "2026-12-16T21:10:52Z",
    "kickoff_utc": "2026-12-16T19:00:00Z",
    "status": "NS",
    "home": "Ipswich Town W",
@@ -726,7 +726,7 @@
    "league_name": "WSL Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T20:55:42Z",
+   "last_poll_at": "2026-12-16T21:10:52Z",
    "kickoff_utc": "2026-12-16T19:00:00Z",
    "status": "NS",
    "home": "Southampton W",
@@ -777,7 +777,7 @@
    "league_name": "WSL Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T20:55:42Z",
+   "last_poll_at": "2026-12-16T21:10:52Z",
    "kickoff_utc": "2026-12-16T19:00:00Z",
    "status": "NS",
    "home": "Sunderland W",
@@ -828,7 +828,7 @@
    "league_name": "League Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-16T21:10:52Z",
    "kickoff_utc": "2026-12-16T19:30:00Z",
    "status": "NS",
    "home": "Crystal Palace",
@@ -2053,48 +2053,107 @@
     "París Saint-Germain"
    ],
    "errors": 0
+  },
+  "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": {
+   "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-16T21:11:44Z",
+   "updated_at": "2026-12-16T21:11:48Z",
+   "title": "Histórico Ferran",
+   "priority_score": 80,
+   "high": false,
+   "expires_at": "2026-12-17T00:05:08Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Histórico récord de Ferran",
+      "cuerpo": "El de Foios guió al PSG al título de la Intercontinental con una marca única.",
+      "dato_destacado": "PSG campeón"
+     }
+    ],
+    "caption": "Ferran Torres logró una marca histórica al guiar al PSG hacia el título de la Intercontinental.\nSe convirtió en el primer jugador en anotar en un mismo año en la final del Mundial y en la de la Intercontinental.",
+    "hashtags": [
+     "FerranTorres",
+     "PSG",
+     "Intercontinental",
+     "Mundial",
+     "FútbolInternacional"
+    ],
+    "datos_usados": [
+     "Título: Histórico Ferran",
+     "El de Foios guía al PSG hacia el título de la Intercontinental",
+     "Primer jugador que marca en un mismo año en la final del Mundial y la Intercontinental",
+     "Entidades: Ferran Torres, París Saint-Germain"
+    ]
+   },
+   "data": {
+    "title": "Histórico Ferran",
+    "summary": "El de Foios guía al PSG hacia el título de la Intercontinental y se convierte en el primer jugador que marca en un mismo año en la final del Mundial y la Intercontinental.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "as"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Ferran Torres",
+     "París Saint-Germain"
+    ],
+    "published": "2026-12-16T18:05:08Z",
+    "texto_fuente": "",
+    "fuente": "AS",
+    "link": "https://as.com/futbol/internacional/historico-ferran-f202612-n/"
+   },
+   "caption_ig": "Ferran Torres logró una marca histórica al guiar al PSG hacia el título de la Intercontinental.\nSe convirtió en el primer jugador en anotar en un mismo año en la final del Mundial y en la de la Intercontinental.\n\n🔖 Guardalo para después.\n\n📰 Fuente: AS\n\n#FerranTorres #PSG #Intercontinental #Mundial #FútbolInternacional\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Ferran Torres logró una marca histórica al guiar al PSG hacia el título de la Intercontinental.\nSe convirtió en el primer jugador en anotar en un mismo año en la final del Mundial y en la de la Intercontinental.\n\n🔖 Guardalo para después.\n\n📰 Fuente: AS\n\n#FerranTorres #PSG #Intercontinental\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "BB22",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_e3cf6fd3d95bf20550689361e445806d697f36c0/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/NEWS-e3cf6fd3d95bf20550689361e445806d697f36c0/1-1797455508.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "bb228c4846fa",
+   "approval_msg_id": 766,
+   "approval_sent_at": "2026-12-16T21:11:53Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "París Saint-Germain"
+   ],
+   "fotos_preguntadas": [
+    "París Saint-Germain"
+   ],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
-   "pillar": "NOTICIA",
-   "priority_score": 80,
-   "expires_at": "2026-12-17T00:05:08Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
-    "pillar": "NOTICIA",
-    "priority_score": 80,
-    "expires_at": "2026-12-17T00:05:08Z",
-    "title": "Histórico Ferran",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Histórico Ferran",
-     "summary": "El de Foios guía al PSG hacia el título de la Intercontinental y se convierte en el primer jugador que marca en un mismo año en la final del Mundial y la Intercontinental.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Ferran Torres",
-      "París Saint-Germain"
-     ],
-     "published": "2026-12-16T18:05:08Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/historico-ferran-f202612-n/"
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/historico-ferran-f202612-n/"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
    "pillar": "NOTICIA",
@@ -2660,19 +2719,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29989-nkDdcvJi4Q7ZCFNd7WZTxMF7GBM\"",
-   "modified": "Wed, 16 Dec 2026 20:58:54 GMT",
+   "etag": "W/\"29989-C2Xdq5MVewinrGPbeCWDjHnzl3I\"",
+   "modified": "Wed, 16 Dec 2026 21:04:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d5-8BZdsRSoBJbkOGabVMgNBrrlwcw\"",
+   "etag": "W/\"235a-eOnnJE/Bxz4nMjIn6QUB9wag8Kc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "marca": {
@@ -2680,15 +2739,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a08d-t6bZ2Pyl//22AK7AiVGx5feBd+o\"",
+   "etag": "W/\"a071-3CSjyFkt8YXTbYiy8mkvn04Rf0k\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "espn": {
@@ -2704,7 +2763,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "as_int": {
@@ -2712,15 +2771,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"51e2483200423a6a6a5bf1bd8784b0c5\"",
-   "modified": "Wed, 16 Dec 2026 20:30:16 GMT",
+   "etag": "W/\"3797eba33a09d8a478f7ff8d1b035fbc\"",
+   "modified": "Wed, 16 Dec 2026 21:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "bbc": {
@@ -2728,31 +2787,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-bUKy4Jsd3jN1JZyerNrAY/GdkQQ\"",
-   "modified": "Wed, 16 Dec 2026 20:57:32 GMT",
+   "etag": "W/\"15fdb-YXcC60R2kACnR+VZRGZy1/N4z0g\"",
+   "modified": "Wed, 16 Dec 2026 21:09:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"80e6e-eR49fd6S4MvYWuS6LLYsz0O0Y38\"",
-   "modified": "Wed, 16 Dec 2026 21:00:09 GMT",
+   "etag": "W/\"80f2b-S6VQg4dtN1NrnhyG5/LoJHeOGC0\"",
+   "modified": "Wed, 16 Dec 2026 21:06:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   },
   "apf_news": {
-   "etag": "W/\"1d520-mhJ6xA8ftF7M6WoWG1vlkQ4Gz4I\"",
+   "etag": "W/\"1d6dd-azX1lp76NaVyzOFFibR/jnCfRRs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:00:38Z",
+   "last_try_at": "2026-12-16T21:10:52Z",
    "alerted": false
   }
  },
@@ -3091,11 +3150,11 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 22,
+    "clasificacion": 25,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 7
+    "redaccion": 8
    }
   },
   "agotado": {},
@@ -3803,65 +3862,37 @@
      "Título 63 en las vitrinas del club"
     ]
    }
+  },
+  "902bf0e4f73875211676e728fc9fbedde77cd944": {
+   "at": "2026-12-16T21:11:44.593930+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Histórico récord de Ferran",
+      "cuerpo": "El de Foios guió al PSG al título de la Intercontinental con una marca única.",
+      "dato_destacado": "PSG campeón"
+     }
+    ],
+    "caption": "Ferran Torres logró una marca histórica al guiar al PSG hacia el título de la Intercontinental.\nSe convirtió en el primer jugador en anotar en un mismo año en la final del Mundial y en la de la Intercontinental.",
+    "hashtags": [
+     "FerranTorres",
+     "PSG",
+     "Intercontinental",
+     "Mundial",
+     "FútbolInternacional"
+    ],
+    "datos_usados": [
+     "Título: Histórico Ferran",
+     "El de Foios guía al PSG hacia el título de la Intercontinental",
+     "Primer jugador que marca en un mismo año en la final del Mundial y la Intercontinental",
+     "Entidades: Ferran Torres, París Saint-Germain"
+    ]
+   }
   }
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Salió campeón cuatro veces en Boca y ganó el torneo con Alianza Lima frente a su clásico: \"Es el título más importante de mi carrera\"",
-   "at": "2026-12-14T21:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "BCLA: Gimnasia arrancó con el pie derecho y volverá a la acción de inmediato",
-   "at": "2026-12-14T21:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Selección de nuestras vidas",
-   "at": "2026-12-14T21:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sergio Pellicer, cerca de firmar con el Universidad Católica de Ecuador",
-   "at": "2026-12-14T21:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Míchel pide a la directiva del Rayo que \"escuche un poco más a la gente\"",
-   "at": "2026-12-14T21:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-   "at": "2026-12-14T21:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Asunción recibirá el Mundial Juvenil de Tenis de Mesa 2027",
-   "at": "2026-12-14T21:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Paranaense y Ñemby llegan al frente en el cuadrangular final C17 de salonismo",
-   "at": "2026-12-14T21:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: Allegri no quiso esperar a Amorim y se fue de la entrevista",
-   "at": "2026-12-14T21:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Boca avanza por su primer refuerzo en una negociación múltiple",
-   "at": "2026-12-14T21:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Matías Caruzzo regresa a San Lorenzo: volverá a cumplir el rol de manager y deberá rearmar el plantel que tendrá muchas salidas",
-   "at": "2026-12-14T21:10:34Z",
-   "status": "descartada"
-  },
   {
    "title": "¡Para qué te traje!: los dos bloopers del Tottenham contra el Hull City",
    "at": "2026-12-14T21:30:37Z",
@@ -7446,6 +7477,61 @@
    "title": "El Castellón vuelve a pasar el rodillo en Copa",
    "at": "2026-12-16T21:00:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Castellón vs Albacete, dieciseisavos de final Copa del Rey 24-25",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así ha sido el descomunal golazo de Alexis Garcia para adelantar al Sant Andreu ante el Valencia",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Cuti Romero eleva al Atlético en A Lomba",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Di Lollo, un año inolvidable y el desafío 2027 para Boca: “Vamos por mucho más\"",
+   "at": "2026-12-16T21:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ramírez: “La guerra híbrida que nos ha querido montar algunos aficionados va en detrimento de nuestra masa salarial”",
+   "at": "2026-12-16T21:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Príncipe Guillermo, rotundo: \"Las normas son frustrantes, espero que las revisen\"",
+   "at": "2026-12-16T21:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pacheco, un centenario eterno y sufrido",
+   "at": "2026-12-16T21:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Victoria y clasificación a cuartos",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La estrella emergente que tiene muy harto al Bayern",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A Lomba colapsa: más de cien aficionados se quedan fuera en el Arosa-Atlético",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La FIFA reformulará el polémico Premio de la Paz",
+   "at": "2026-12-16T21:10:52Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7697,29 +7783,7 @@
  "pedidos_voz": {},
  "calendarios": {},
  "pedidos_investigar": {},
- "fotos_pendientes": {
-  "693": {
-   "files": [
-    {
-     "file_id": "AgACAgEAAxkBAAICtWshq4eKqlqbGVs5iuFztkl3czvvAAIxDWsbcaMQReWqVyt61mJ8AQADAgADeAADPQQ",
-     "file_unique_id": "AQADMQ1rG3GjEEV9",
-     "file_size": 71845,
-     "width": 800,
-     "height": 450
-    }
-   ],
-   "file": {
-    "file_id": "AgACAgEAAxkBAAICtWshq4eKqlqbGVs5iuFztkl3czvvAAIxDWsbcaMQReWqVyt61mJ8AQADAgADeAADPQQ",
-    "file_unique_id": "AQADMQ1rG3GjEEV9",
-    "file_size": 71845,
-    "width": 800,
-    "height": 450
-   },
-   "group": "",
-   "at": "2026-12-15T21:10:29Z",
-   "pedida": "692"
-  }
- },
+ "fotos_pendientes": {},
  "fotos_pedidas": {
   "692": {
    "job": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
@@ -7760,6 +7824,16 @@
    "job": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
    "persona": "París Saint-Germain",
    "at": "2026-12-16T21:02:22Z"
+  },
+  "767": {
+   "job": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+   "persona": "París Saint-Germain",
+   "at": "2026-12-16T21:11:53Z"
+  },
+  "766": {
+   "job": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+   "persona": "París Saint-Germain",
+   "at": "2026-12-16T21:11:53Z"
   }
  },
  "fotos_orden": {},
@@ -7794,7 +7868,7 @@
   },
   "paris-saint-germain": {
    "name": "París Saint-Germain",
-   "count": 1,
+   "count": 2,
    "last": "2026-12-16"
   }
  },
