@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T22:20:33Z",
+ "updated_at": "2026-12-16T22:30:34Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -40,6 +40,10 @@
    },
    {
     "key": "POST:1612699",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "POST:1647901",
     "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
@@ -851,7 +855,7 @@
    "away": "Sunderland",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-16",
    "data": {
     "fixture_id": 1647901,
@@ -2749,19 +2753,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29a2b-nbCJp+wNQu9Su9hLeNm6gb16PTg\"",
-   "modified": "Wed, 16 Dec 2026 22:19:58 GMT",
+   "etag": "W/\"29a2b-OjX+6Dgb7eM4pTNYpEvp1vpn6mA\"",
+   "modified": "Wed, 16 Dec 2026 22:27:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2135-E//c3WhjXEIgwGD2g5FWMTogrtQ\"",
+   "etag": "W/\"2108-iG4IjE/lgYGw2agCBoY/KjR3+CQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "marca": {
@@ -2769,15 +2773,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a44f-9/FfXUQEoJk4dOiQC3ZqRA7I2M4\"",
+   "etag": "W/\"a42e-mC5w5HosxkkXur8cIGN/SYU4i2U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "espn": {
@@ -2793,15 +2797,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4947-FWiy0l+0EILGvW3RCJIMNXIARkk\"",
+   "etag": "W/\"4950-5bR5aCVHGwHvB1Fxc4wHuBIeyrM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2809,7 +2813,7 @@
    "modified": "Wed, 16 Dec 2026 22:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "bbc": {
@@ -2817,23 +2821,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-lPcBIUn8FLh759AO406z7a+4Qw8\"",
-   "modified": "Wed, 16 Dec 2026 22:19:32 GMT",
+   "etag": "W/\"15fdb-Ahl1jUxk0591OPM5DnAgtKi7vxY\"",
+   "modified": "Wed, 16 Dec 2026 22:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"82711-eWWVv08CfkGZgUpX3xa/xJ9TwwE\"",
-   "modified": "Wed, 16 Dec 2026 22:16:07 GMT",
+   "etag": "W/\"82418-jUD+LnV8lM/BrnyYbVj4O5q4RCI\"",
+   "modified": "Wed, 16 Dec 2026 22:29:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -2841,7 +2845,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:20:28Z",
+   "last_try_at": "2026-12-16T22:30:30Z",
    "alerted": false
   }
  },
@@ -3924,76 +3928,6 @@
  },
  "publish_blocked_until": "2026-12-16T22:36:37Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Hull City vs Tottenham, jornada 15 de Premier League",
-   "at": "2026-12-14T22:20:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un merecido homenaje a nuestros campeones del mundo",
-   "at": "2026-12-14T22:21:16Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Un merecido homenaje a nuestros campeones del mundo",
-   "at": "2026-12-14T22:20:34Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Puado, pesadilla antes de Navidad",
-   "at": "2026-12-14T22:20:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "McBurnie quiere jugar en Europa",
-   "at": "2026-12-14T22:20:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un club de Primera confirmó a Mariano Andújar como director deportivo",
-   "at": "2026-12-14T22:20:34Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Aprobados y suspensos de un Espanyol que tropieza dos veces en la misma piedra",
-   "at": "2026-12-14T22:20:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Campeonato Nacional de Rally ya tiene calendario para la temporada 2027",
-   "at": "2026-12-14T22:29:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cuándo asumirá Luciano Nakis en Independiente",
-   "at": "2026-12-14T22:29:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Argentina acelera por el Mundial de rugby 2035: reunión clave entre la UAR, World Rugby y el Gobierno",
-   "at": "2026-12-14T22:29:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vídeo: la tierna salida a la cancha del Espanyol junto a perros abandonado para buscarles un hogar",
-   "at": "2026-12-14T22:29:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Central Córdoba ratificó sus autoridades y está cerca de abrochar su nuevo DT",
-   "at": "2026-12-14T22:29:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Monza del Changuito Zeballos se le dio vuelta a la Juve de Nico González y respira en la Serie A",
-   "at": "2026-12-14T22:29:50Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Monza del Changuito Zeballos se le dio vuelta a la Juve de Nico González y respira en la Serie A",
-   "at": "2026-12-14T22:29:43Z",
-   "status": "encolada"
-  },
   {
    "title": "El 1x1 del Espanyol ante el Celta",
    "at": "2026-12-14T22:30:38Z",
@@ -7632,6 +7566,11 @@
   {
    "title": "Luis Enrique, el técnico que revolucionó al PSG y lo hizo rey de Europa",
    "at": "2026-12-16T22:20:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De Gea es leyenda",
+   "at": "2026-12-16T22:30:30Z",
    "status": "descartada"
   }
  ],
