@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T13:45:38Z",
+ "updated_at": "2026-12-16T13:47:17Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T13:45:01Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.017206,
+  "ia_costo_lista_usd": 0.019268,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
+  "approvals_sent": 3,
   "news_classified": 30
  },
  "tasks": {
@@ -2560,6 +2560,126 @@
     "Benjamín González"
    ],
    "errors": 0
+  },
+  "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046": {
+   "dedupe_key": "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-16T13:46:58Z",
+   "updated_at": "2026-12-16T13:47:08Z",
+   "title": "Histórico Messi: mejor jugador de la MLS por tercera vez",
+   "priority_score": 95,
+   "high": false,
+   "expires_at": "2026-12-17T13:46:08Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Histórico Messi en la MLS",
+      "cuerpo": "El capitán del Inter de Miami fue elegido por tercera vez consecutiva como el mejor jugador de la liga estadounidense.",
+      "dato_destacado": "Tercera vez consecutiva"
+     },
+     {
+      "titulo": "Botín de Oro y números",
+      "cuerpo": "A sus 39 años sumó 26 goles y 17 asistencias, quedándose con el Botín de Oro de la temporada.",
+      "dato_destacado": "26 goles y 17 asistencias"
+     },
+     {
+      "titulo": "Récords en la liga",
+      "cuerpo": "Es el primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas.",
+      "dato_destacado": "40 contribuciones de gol"
+     },
+     {
+      "titulo": "El futuro del diez",
+      "cuerpo": "Declaró que a estas alturas tiene que pensar año a año para volver a disfrutar y prepararse de la mejor manera.",
+      "dato_destacado": "Pensar año a año"
+     }
+    ],
+    "caption": "Lionel Messi fue elegido mejor jugador de la MLS por tercera vez consecutiva.\nA sus 39 años, el capitán del Inter de Miami sumó 26 goles y 17 asistencias para quedarse con el Botín de Oro. El argentino además se convirtió en el primer futbolista de la historia en lograr al menos 40 contribuciones de gol en sus primeras tres temporadas.",
+    "hashtags": [
+     "LionelMessi",
+     "MLS",
+     "InterMiami",
+     "FútbolEstadounidense",
+     "BotínDeOro"
+    ],
+    "datos_usados": [
+     "El capitán del Inter de Miami sumó 26 goles y 17 asistencias en la temporada",
+     "A sus 39 años se quedó con el Botín de Oro de la liga estadounidense",
+     "Messi declaró que piensa año a año para volver a disfrutar y prepararse de la mejor manera",
+     "Elegido por tercera vez consecutiva como mejor jugador de la Major League Soccer",
+     "Primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "workflow",
+    "tema": "Histórico Messi: mejor jugador de la MLS por tercera vez consecutiva",
+    "facts": [
+     "El capitán del Inter de Miami sumó 26 goles y 17 asistencias en la temporada",
+     "A sus 39 años se quedó con el Botín de Oro de la liga estadounidense",
+     "Messi declaró que piensa año a año para volver a disfrutar y prepararse de la mejor manera"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/major-league-soccer/20261215/1004263503/historico-messi-mejor-jugador-mls-tercera-vez-consecutiva.html",
+    "equipo": "Inter Miami",
+    "carpeta_fotos": "",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-historico-messi-mejor-jugador-de-la-mls",
+    "texto_fuente": "Lionel Messi no se cansa de batir récords y de seguir demostrando quién es el rey. El líder y capitán del Inter de Miami ha sido elegido por tercera vez consecutiva\nLionel Messi no se cansa de batir récords y de seguir demostrando quién es el rey. El líder y capitán del Inter de Miami ha sido elegido por tercera vez consecutiva como mejor jugador de la Major League Soccer , algo que nunca había ocurrido desde la creación de la liga estadounidense en 1996.\nPese a tener 39 años, Messi ha vuelto a firmar una campaña al alcance de muy pocos futbolistas en la historia del fútbol. El trofeo como MVP no ha sido el único que ha ganado esta temporada, ya que también se hizo con el Botín de Oro , ya que anotó 26 goles y asistió hasta en 17 ocasiones, convirtiéndose en la tercera mayor cifra de la historia de la MLS . La diferencia con su máximo perseguidor es abismal, puesto que le ha sacado 12 contribuciones de gol.\nAunque esta temporada el Inter de Miami no ha podido volver a hacerse con el título liguero, como sí hizo en 2025, ya que cayó eliminado en los play-off ante el Columbus , Messi anotó o asistió en el 74% de sus partidos durante la temporada regular 2026, promediando 0.84 goles por partido. De hecho, también se ha convertido en el primer futbolista de la historia en conseguir, durante sus primeras tres temporadas, al menos 40 contribuciones de gol.\nEl G.O.A.T. del fútbol, como muchos consideran, contó recientemente en una entrevista con ESPN que, pese a haber hecho estos grandes números, no ha terminado de ser feliz desde su vuelta del Mundial . Según contó él: “Fue muy difícil el segundo semestre y no encontré mi mejor versión. Tuve que viajar a Argentina un par de veces por mi papá. Y bueno, nunca pude estar 100% en condiciones. Pero sinceramente era una cuestión que iba mucho más allá del fútbol. Obviamente, y como es normal, me pasó factura en lo personal”, declaró el ‘diez’ de Miami .\nDe este modo, cuando fue preguntado por la próxima temporada, Messi también añadió que “por eso intentaré arrancar el año y prepararme lo mejor posible. Aunque, a estas alturas, la verdad que tengo que pensar año a año y tratar de volver a disfrutar, de volver a encontrar esas ganas y esos desafíos que siempre tuve”, dejando claro que ahora mismo no quiere hablar de una posible renovación y que se centra en volver a ser feliz en un terreno de juego, como queremos todos los aficionados al fútbol, ya que eso provocará volver a ver su mejor versión, si es que es posible m"
+   },
+   "caption_ig": "Lionel Messi fue elegido mejor jugador de la MLS por tercera vez consecutiva.\nA sus 39 años, el capitán del Inter de Miami sumó 26 goles y 17 asistencias para quedarse con el Botín de Oro. El argentino además se convirtió en el primer futbolista de la historia en lograr al menos 40 contribuciones de gol en sus primeras tres temporadas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#LionelMessi #MLS #InterMiami #FútbolEstadounidense #BotínDeOro\n\n📷 Fotos (editadas): Hazaña17, Markpy90 (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Lionel Messi fue elegido mejor jugador de la MLS por tercera vez consecutiva.\nA sus 39 años, el capitán del Inter de Miami sumó 26 goles y 17 asistencias para quedarse con el Botín de Oro. El argentino además se convirtió en el primer futbolista de la historia en lograr al menos 40 contribuciones de gol en sus primeras tres temporadas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#LionelMessi #MLS #InterMiami\n\n📷 Fotos (editadas): Hazaña17, Markpy90 (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "C535",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_historico-messi-mejor-jugador-de-la-mls_202612161046/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_historico-messi-mejor-jugador-de-la-mls_202612161046/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_historico-messi-mejor-jugador-de-la-mls_202612161046/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_historico-messi-mejor-jugador-de-la-mls_202612161046/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-historico-messi-mejor-jugador-de-la-mls-202612161046/1-1797428828.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-historico-messi-mejor-jugador-de-la-mls-202612161046/2-1797428830.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-historico-messi-mejor-jugador-de-la-mls-202612161046/3-1797428831.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-historico-messi-mejor-jugador-de-la-mls-202612161046/4-1797428833.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "c535036894b6",
+   "approval_msg_id": 747,
+   "approval_sent_at": "2026-12-16T13:47:17Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -2977,6 +3097,18 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Racing campeón de la Reserva: la final que dejó",
+    "r": "ok",
+    "at": "2026-12-16T13:44:20Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "pedido-racing-campeon-de-la-reserva-la-final-qu",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
@@ -2986,7 +3118,7 @@
    "modified": "Wed, 16 Dec 2026 13:44:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "ole": {
@@ -2994,7 +3126,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "marca": {
@@ -3002,7 +3134,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "as": {
@@ -3010,7 +3142,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "espn": {
@@ -3026,7 +3158,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "as_int": {
@@ -3034,7 +3166,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3042,7 +3174,7 @@
    "modified": "Wed, 16 Dec 2026 13:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "bbc": {
@@ -3050,23 +3182,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c044-BFzdbwUbM4K+Pu7KI+IF/sd4wyc\"",
-   "modified": "Wed, 16 Dec 2026 13:36:32 GMT",
+   "etag": "W/\"1b523-B24S5/AAFwzwE58j4pDvz3OzFLI\"",
+   "modified": "Wed, 16 Dec 2026 13:45:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7665a-PRfNKwE+hLS2YEBBkdLf7L0OSgU\"",
-   "modified": "Wed, 16 Dec 2026 13:41:00 GMT",
+   "etag": "W/\"7665a-QMaDWbpEyqE3DEfdMQo+sj5RwtM\"",
+   "modified": "Wed, 16 Dec 2026 13:44:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   },
   "apf_news": {
@@ -3074,7 +3206,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:45:17Z",
+   "last_try_at": "2026-12-16T13:46:08Z",
    "alerted": false
   }
  },
@@ -3414,10 +3546,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 4,
-    "redaccion": 1
+    "redaccion": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 5
    }
   },
   "agotado": {},
@@ -4040,6 +4172,49 @@
      "Racing ganó 4-2 por penales",
      "Se jugó el 15 de diciembre en el Florencio Sola de Banfield",
      "Racing campeón del Apertura y Talleres del Clausura"
+    ]
+   }
+  },
+  "8c5ed807b25f56216b6f5ed5ce5a4483e484adf7": {
+   "at": "2026-12-16T13:46:58.853797+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Histórico Messi en la MLS",
+      "cuerpo": "El capitán del Inter de Miami fue elegido por tercera vez consecutiva como el mejor jugador de la liga estadounidense.",
+      "dato_destacado": "Tercera vez consecutiva"
+     },
+     {
+      "titulo": "Botín de Oro y números",
+      "cuerpo": "A sus 39 años sumó 26 goles y 17 asistencias, quedándose con el Botín de Oro de la temporada.",
+      "dato_destacado": "26 goles y 17 asistencias"
+     },
+     {
+      "titulo": "Récords en la liga",
+      "cuerpo": "Es el primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas.",
+      "dato_destacado": "40 contribuciones de gol"
+     },
+     {
+      "titulo": "El futuro del diez",
+      "cuerpo": "Declaró que a estas alturas tiene que pensar año a año para volver a disfrutar y prepararse de la mejor manera.",
+      "dato_destacado": "Pensar año a año"
+     }
+    ],
+    "caption": "Lionel Messi fue elegido mejor jugador de la MLS por tercera vez consecutiva.\nA sus 39 años, el capitán del Inter de Miami sumó 26 goles y 17 asistencias para quedarse con el Botín de Oro. El argentino además se convirtió en el primer futbolista de la historia en lograr al menos 40 contribuciones de gol en sus primeras tres temporadas.",
+    "hashtags": [
+     "LionelMessi",
+     "MLS",
+     "InterMiami",
+     "FútbolEstadounidense",
+     "BotínDeOro"
+    ],
+    "datos_usados": [
+     "El capitán del Inter de Miami sumó 26 goles y 17 asistencias en la temporada",
+     "A sus 39 años se quedó con el Botín de Oro de la liga estadounidense",
+     "Messi declaró que piensa año a año para volver a disfrutar y prepararse de la mejor manera",
+     "Elegido por tercera vez consecutiva como mejor jugador de la Major League Soccer",
+     "Primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas"
     ]
    }
   }
@@ -7853,6 +8028,12 @@
      "r": "no",
      "motivo": "diseno",
      "at": "2026-12-15T15:00:38Z"
+    },
+    {
+     "key": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-16T13:44:20Z"
     }
    ],
    "agenda": [
@@ -8091,7 +8272,9 @@
   "Cerro12345.png": "2026-12-16",
   "Defensores del Chaco 6-10-2016 1.jpg": "2026-12-16",
   "Defensores del Chaco.JPG": "2026-12-16",
-  "Estadio defensores.JPG": "2026-12-16"
+  "Estadio defensores.JPG": "2026-12-16",
+  "Paraguay - Honduras - Amistoso junio2015 2.jpg": "2026-12-16",
+  "Nueva Olla azulgrana.jpg": "2026-12-16"
  },
  "visual_feedback": {
   "partido": {
