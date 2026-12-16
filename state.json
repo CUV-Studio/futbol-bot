@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T19:30:56Z",
+ "updated_at": "2026-12-16T19:38:46Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.029367,
+  "ia_costo_lista_usd": 0.031121,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 51
+  "news_classified": 55
  },
  "tasks": {
   "maintenance": {
@@ -2598,15 +2598,15 @@
    "modified": "Wed, 16 Dec 2026 19:30:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2253-OLtcMq6eZDimzx8Yz2FQnYG0+MI\"",
+   "etag": "W/\"2242-C2kUe8ejnuAG0b4U3J3kqb/oKfc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "marca": {
@@ -2614,15 +2614,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a60a-Fi+pyTIALlzv9fU4JMVnAQkigjU\"",
+   "etag": "W/\"a617-R4RmU1ZfZsY+CKi2FhEFJ5fSWKM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "espn": {
@@ -2638,7 +2638,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "as_int": {
@@ -2646,15 +2646,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3d08ff6190903bc3699516ab57472f30\"",
-   "modified": "Wed, 16 Dec 2026 19:00:13 GMT",
+   "etag": "W/\"d9f6c4c0ae16506732f21b80319b1e87\"",
+   "modified": "Wed, 16 Dec 2026 19:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "bbc": {
@@ -2662,31 +2662,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"16fdb-1qPq6ieaTnqJAPyN9OpnapK1TDw\"",
-   "modified": "Wed, 16 Dec 2026 19:27:32 GMT",
+   "etag": "W/\"15fdb-TFJGE3L3bhJxJ1Q5ehSHBGcB6Hs\"",
+   "modified": "Wed, 16 Dec 2026 19:35:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"800d0-luUz08vRJey5kay9tiMJVHcJqJo\"",
-   "modified": "Wed, 16 Dec 2026 19:27:57 GMT",
+   "etag": "W/\"7f76b-nhtlNCq51ivOfG+yua1eIR53CEs\"",
+   "modified": "Wed, 16 Dec 2026 19:33:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d7bd-lMSIvDhitygZB6v5zGlW/Ou6p6I\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-16T19:30:34Z",
+   "last_try_at": "2026-12-16T19:38:10Z",
    "alerted": false
   }
  },
@@ -3025,7 +3025,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 15,
+    "clasificacion": 18,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -3701,31 +3701,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Espanyol - Celta, en directo",
-   "at": "2026-12-14T19:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sarabia va con todo ante el Celta",
-   "at": "2026-12-14T19:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Schröder, elegida Golden Girl 2026",
-   "at": "2026-12-14T19:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Getafe pendiente de Terrats para viajar a Ámsterdam",
-   "at": "2026-12-14T19:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético obliga al Arosa a exprimir hasta el último rincón de A Lomba",
-   "at": "2026-12-14T19:30:42Z",
-   "status": "descartada"
-  },
   {
    "title": "El DT argentino que es candidato para dirigir a Peñarol",
    "at": "2026-12-14T19:40:37Z",
@@ -7299,6 +7274,61 @@
   {
    "title": "Mundial M20 2027: nuevo formato y camino definido para Los Pumitas",
    "at": "2026-12-16T19:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Roma - Real Madrid, en directo",
+   "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La plantilla del Málaga se enteró del fichaje de Paco López “por redes sociales”",
+   "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bayern - Barça, Champions League, en directo",
+   "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El espaldarazo de Tevez a uno de los nombres que Boca tiene en carpeta: \"Calidad y personalidad\"",
+   "at": "2026-12-16T19:38:12Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El jugador que se fue hace poco de Independiente y volvería como DT",
+   "at": "2026-12-16T19:38:12Z",
+   "status": "descartada"
+  },
+  {
+   "title": "David Soria: \"Los refuerzos los está pidiendo la propia competición\"",
+   "at": "2026-12-16T19:38:12Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bordalás: \"No estoy arrepentido, está todo hablado y solucionado\"",
+   "at": "2026-12-16T19:38:12Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marquinhos fue campeón con PSG y acecha el récord histórico de Lionel Messi: quedó a solo tres títulos",
+   "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estos son los 14 títulos que lleva ganados Luis Enrique con el PSG",
+   "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético, con un once muy reconocible en A Lomba",
+   "at": "2026-12-16T19:38:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Once de gala azulgrana para sellar el liderato ante el Bayern",
+   "at": "2026-12-16T19:38:10Z",
    "status": "descartada"
   }
  ],
