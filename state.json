@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T21:50:34Z",
+ "updated_at": "2026-12-16T22:00:51Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.051743,
+  "ia_costo_lista_usd": 0.053252,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -29,11 +29,23 @@
    {
     "key": "HIST:olimpia-libertadores-1979:2026-12-16",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "POST:1612694",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "POST:1612698",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
+   },
+   {
+    "key": "POST:1612699",
+    "reason": "sin resultado final dentro de la ventana de sondeo"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 77
+  "news_classified": 80
  },
  "tasks": {
   "maintenance": {
@@ -686,7 +698,7 @@
    "away": "Tottenham Hotspur W",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-16",
    "data": {
     "fixture_id": 1612694,
@@ -737,7 +749,7 @@
    "away": "Brighton W",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-16",
    "data": {
     "fixture_id": 1612698,
@@ -788,7 +800,7 @@
    "away": "Everton W",
    "finished_seen_at": null,
    "previa": "IN_AGENDA",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-16",
    "data": {
     "fixture_id": 1612699,
@@ -832,7 +844,7 @@
    "league_name": "League Cup",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-16T21:50:25Z",
+   "last_poll_at": "2026-12-16T22:00:44Z",
    "kickoff_utc": "2026-12-16T19:30:00Z",
    "status": "NS",
    "home": "Crystal Palace",
@@ -2697,19 +2709,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28db1-dK364GBiQPzieCBjnslxBzQYxFI\"",
-   "modified": "Wed, 16 Dec 2026 21:46:44 GMT",
+   "etag": "W/\"28db1-OtVzlbQMUCuVw0ySuFFG4gkSN2g\"",
+   "modified": "Wed, 16 Dec 2026 21:59:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2462-t4VaWgT1EesyFNrot76s+sXOjAc\"",
+   "etag": "W/\"228a-CXZXjd90qoaK1nhDY8uLAy1HxAA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -2717,15 +2729,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9fc1-9LpE9zybSl2KwnHk1+/iHeOXEBM\"",
+   "etag": "W/\"a2d7-2J4vgL1v3TAP9lTWiWoLV6oRLbA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -2741,23 +2753,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44d9-NOFWNXTXmLkJvdkvV4/M9JQZ1a0\"",
+   "etag": "W/\"494f-owArbF5dBq6ptoH0LmwP67ZRHGo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"0a79724c9f9abbe978a8c048636e699e\"",
-   "modified": "Wed, 16 Dec 2026 21:30:13 GMT",
+   "etag": "W/\"ad9d56f1688c5adba1b9b166e75815e9\"",
+   "modified": "Wed, 16 Dec 2026 22:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -2765,23 +2777,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-Euuwffz1V70cxDf3mAwxGoR0rEo\"",
-   "modified": "Wed, 16 Dec 2026 21:48:33 GMT",
+   "etag": "W/\"15fdb-WDlo2Zd8hH0k2EtF/sS9p/O/43E\"",
+   "modified": "Wed, 16 Dec 2026 22:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8210f-w7P6+srHQbKEgCy61IlkNo2dJhY\"",
-   "modified": "Wed, 16 Dec 2026 21:48:03 GMT",
+   "etag": "W/\"82c29-Vst4tHjcSxJCnYTuwRyodtyTevc\"",
+   "modified": "Wed, 16 Dec 2026 22:00:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -2789,7 +2801,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:50:25Z",
+   "last_try_at": "2026-12-16T22:00:45Z",
    "alerted": false
   }
  },
@@ -3129,7 +3141,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29,
+    "clasificacion": 30,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -3872,71 +3884,6 @@
  },
  "publish_blocked_until": "2026-12-16T22:36:37Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Eldense vs. Andorra de LaLiga Hypermotion",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bellingham, reconocido en los Premios AS del Deporte 2026",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los López del Andorra encuentran petróleo en Elda",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fabrício Bruno: “Cruzeiro puede competir de tú a tú con Flamengo y Palmeiras”",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La afición del Espanyol ya prepara el derbi: “El día 2 de enero, culé prepárate”",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mbappé, reconocido en los Premios AS del Deporte 2026",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pubill: “Ganar el Mundial es el sueño de todo futbolista”",
-   "at": "2026-12-14T21:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La MLS come terreno a Sudamérica",
-   "at": "2026-12-14T22:00:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fiasco de la Juve",
-   "at": "2026-12-14T22:00:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Así era la vida a.C. (antes de Canapino): qué pasaba en el mundo antes del primero de los 20 títulos que ganó el Titán",
-   "at": "2026-12-14T22:00:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El histórico goleador que vuelve a Quilmes luego de 13 años y fue confirmado por su mujer antes que por el club",
-   "at": "2026-12-14T22:00:36Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Garnero se va de la Católica",
-   "at": "2026-12-14T22:00:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Getafe puntúa siempre que marca",
-   "at": "2026-12-14T22:00:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Tras su presentación en Tigre: los dos momentos más picantes de Nelson Vivas en el fútbol argentino",
    "at": "2026-12-14T22:10:28Z",
@@ -7535,6 +7482,66 @@
   {
    "title": "Comienza la era Nakis en Independiente: las urgencias y los desafíos que tiene por delante",
    "at": "2026-12-16T21:50:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone encuentra a Arnau",
+   "at": "2026-12-16T22:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Posible alineación del Real Madrid contra el Real Ávila en Copa del Rey",
+   "at": "2026-12-16T22:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hjulmand se rompe",
+   "at": "2026-12-16T22:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Surrealista vídeo de Ibrahimovic: las redes, alucinando",
+   "at": "2026-12-16T22:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Escándalo en la NBA: Jokic pateó a un rival en los testículos y ambos fueron expulsados tras una pelea",
+   "at": "2026-12-16T22:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Riquelme desde la Bombonera: los refuerzos, la AFA Bostera, \"Tapia es mi amigo\" y su relación con Di Carlo",
+   "at": "2026-12-16T22:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1x1 del Atlético: Arnau Ortiz aprovecha la noche gallega",
+   "at": "2026-12-16T22:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pino, a un paso de Wembley",
+   "at": "2026-12-16T22:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tensión y problemas de acceso en A Lomba por sobreaforo",
+   "at": "2026-12-16T22:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Sergio Pellicer, nuevo entrenador de Universidad Católica de Ecuador",
+   "at": "2026-12-16T22:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arnau pone en un brete a Simeone",
+   "at": "2026-12-16T22:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así queda el sorteo de la Champions femenina, más dura para el Barça",
+   "at": "2026-12-16T22:00:45Z",
    "status": "descartada"
   }
  ],
