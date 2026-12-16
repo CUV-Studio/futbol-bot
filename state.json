@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T17:50:29Z",
+ "updated_at": "2026-12-16T18:00:53Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -8,7 +8,7 @@
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.019268,
-  "apifootball_remaining": 99,
+  "apifootball_remaining": 98,
   "discarded": [
    {
     "key": "PREVIA:1656654",
@@ -45,9 +45,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-15",
+   "last_done_date_py": "2026-12-16",
    "attempts": 0,
-   "last_attempt_at": "2026-12-15T18:00:40Z"
+   "last_attempt_at": "2026-12-16T18:00:48Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-15",
@@ -853,7 +853,8 @@
     "penalties": {
      "home": null,
      "away": null
-    }
+    },
+    "women": false
    }
   }
  },
@@ -2602,19 +2603,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28d3d-RK/o6docl3W4YiWGnqkxLk9Xrw4\"",
-   "modified": "Wed, 16 Dec 2026 17:48:49 GMT",
+   "etag": "W/\"2953b-07lFoUxhk4sthLcZhOEng+H51PQ\"",
+   "modified": "Wed, 16 Dec 2026 17:57:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22ed-UoNoLEP9LlpjB0uLrgOclbSfy+k\"",
+   "etag": "W/\"2321-Qu1GX+b9PyG3V0PU0sNEbhc7HWo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "marca": {
@@ -2622,15 +2623,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b6c7-ioUVYh7b2bjN3rslpV8ek+8NGho\"",
+   "etag": "W/\"b6ab-OTOKP0v811u9wZUOt/nqYgzmMAg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "espn": {
@@ -2646,23 +2647,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4460-5EHqHCqj6Tv9ctmcUDrgdl9oiK0\"",
+   "etag": "W/\"4448-FrvWOK+crXx5lSaw3HncAjHqjkU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"980eb503bd258d0a2d70b875c9e1e5f0\"",
-   "modified": "Wed, 16 Dec 2026 17:30:17 GMT",
+   "etag": "W/\"108922a4572f890d97f77ef63b904599\"",
+   "modified": "Wed, 16 Dec 2026 18:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "bbc": {
@@ -2670,23 +2671,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"16fdb-97m8tgfdB3HQW4pqH4FgTiJB0Dw\"",
-   "modified": "Wed, 16 Dec 2026 17:42:32 GMT",
+   "etag": "W/\"16fdb-y2no09YS9mL4WzYX/AVS+GfENlo\"",
+   "modified": "Wed, 16 Dec 2026 18:00:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e996-zIt9XtayeqtQ+tt12gcGoNDepF0\"",
-   "modified": "Wed, 16 Dec 2026 17:49:18 GMT",
+   "etag": "W/\"7ec48-UWAOktvHyUQp1XvJRi6EKmZs0pU\"",
+   "modified": "Wed, 16 Dec 2026 17:57:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -2694,7 +2695,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T17:50:26Z",
+   "last_try_at": "2026-12-16T18:00:49Z",
    "alerted": false
   }
  },
@@ -3709,11 +3710,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Fue técnico campeón y clasificó a su equipo para la Libertadores, pero debió bajarse del barco 2027 por una operación",
-   "at": "2026-12-14T17:50:27Z",
-   "status": "descartada"
-  },
   {
    "title": "Racing felicitó a Independiente por las elecciones",
    "at": "2026-12-14T18:00:51Z",
@@ -7252,6 +7248,21 @@
   {
    "title": "El Corinthians paga deuda que lo amenazaba con el descenso",
    "at": "2026-12-16T17:48:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estreno victorioso de Dani Vallejo en el Road to Australia",
+   "at": "2026-12-16T18:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luifa Artime palpitó la final del Trofeo de Campeones con River: \"Belgrano ya olfateó sangre\"",
+   "at": "2026-12-16T18:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gustavo Álvarez cargó contra la CD de San Lorenzo: \"El tiempo me dio la razón\"",
+   "at": "2026-12-16T18:00:53Z",
    "status": "descartada"
   }
  ],
