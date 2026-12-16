@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T22:53:37Z",
+ "updated_at": "2026-12-16T23:01:24Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.069967,
+  "ia_costo_lista_usd": 0.07169,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -61,7 +61,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 86
+  "news_classified": 90
  },
  "tasks": {
   "maintenance": {
@@ -135,6 +135,11 @@
    "last_attempt_at": null
   },
   "monitor_17": {
+   "last_done_date_py": "2026-12-16",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "monitor_20": {
    "last_done_date_py": "2026-12-16",
    "attempts": 0,
    "last_attempt_at": null
@@ -2280,7 +2285,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2301,7 +2306,7 @@
    "fotos_preguntadas": [
     "Cristiano Ronaldo"
    ],
-   "errors": 0
+   "errors": 1
   },
   "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3": {
    "dedupe_key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
@@ -2896,19 +2901,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29998-HZpHttZbJOCuhOMHfp59wPWuTiE\"",
-   "modified": "Wed, 16 Dec 2026 22:51:28 GMT",
+   "etag": "W/\"29998-qZxQdLibvouxI/+URflUkbi5lhw\"",
+   "modified": "Wed, 16 Dec 2026 22:58:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"218c-5fotQJxWUzBkLYMvHS2wFkazl3o\"",
+   "etag": "W/\"218c-m3ere+eZ38MgBVjCkiLjwnj5d78\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "marca": {
@@ -2916,7 +2921,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "as": {
@@ -2924,7 +2929,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "espn": {
@@ -2940,23 +2945,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4950-vegcJ/CK1KQRUZUmn12UOHuvnCc\"",
+   "etag": "W/\"4a1a-ah3QQnhEwuYh8j0YPiTTasIcATk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3ec735506872418959fb7ca30028ed92\"",
-   "modified": "Wed, 16 Dec 2026 22:30:35 GMT",
+   "etag": "W/\"9e500bb2c955d2654513d186d16e03a2\"",
+   "modified": "Wed, 16 Dec 2026 23:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "bbc": {
@@ -2964,23 +2969,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-2Ft+Y2VElDB72VNdzxlJfAN5C4k\"",
-   "modified": "Wed, 16 Dec 2026 22:51:32 GMT",
+   "etag": "W/\"15fdb-Bov7QoF4jGiz2X3TTDw8w/Nv4lU\"",
+   "modified": "Wed, 16 Dec 2026 22:57:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"815eb-inFAQ8uZvuBcLWB7/FFJXA50s0A\"",
-   "modified": "Wed, 16 Dec 2026 22:48:56 GMT",
+   "etag": "W/\"815eb-CmFoBGjA9XjozZ+4zmUXKFkEaNs\"",
+   "modified": "Wed, 16 Dec 2026 22:57:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   },
   "apf_news": {
@@ -2988,7 +2993,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:53:13Z",
+   "last_try_at": "2026-12-16T23:01:06Z",
    "alerted": false
   }
  },
@@ -3329,7 +3334,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 34,
+    "clasificacion": 35,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -4149,58 +4154,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-16T22:36:37Z",
+ "publish_blocked_until": "2026-12-17T00:01:06Z",
  "recent_titles": [
-  {
-   "title": "RCD Espanyol - Celta, en imágenes",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pablo Longoria: un español en el River campeón al que ahora valoran",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Amaia Gorostiza, diez años de pasión armera",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "San Martín de Tucumán se refuerza de cara al 2027",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sarabia: “¿El penalti? Ahora todos diremos que debía tirarlo Roberto”",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“Lo de Radu ha sido poético”",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jesús de Miguel, siempre en nuestro recuerdo",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "3-2: Palhinha da el triunfo al Benfica en el último suspiro",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Claudio Giráldez: \"Los últimos minutos dan para una novela\"",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carreira: \"Tenemos que apretar\"",
-   "at": "2026-12-14T23:00:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Promesas del Jiu Jitsu se destacan en certámenes nacionales e internacionales",
    "at": "2026-12-14T23:10:38Z",
@@ -7780,6 +7735,66 @@
    "title": "Zuqui se despidió de la Católica y habló con Oldrá: ¿vuelve a Godoy Cruz?",
    "at": "2026-12-16T22:49:06Z",
    "status": "descartada"
+  },
+  {
+   "title": "Simeone: \"Arnau tiene gol, eso está clarísimo\"",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Barça en Munich",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arosa - Atlético: el duelo copero, foto a foto",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-1: El Rayo Majadahonda hace historia y se carga a Osasuna",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arnau entra en una lista de leyenda: Luis, Escudero, Pantic...",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Athletico Paranaense, revelación desde la base",
+   "at": "2026-12-16T23:01:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Castellón supera una temprana expulsión para alcanzar los octavos de final",
+   "at": "2026-12-16T23:01:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "4-2: El Liverpool de Iraola, a 'semis' en la gran noche de Víctor Muñoz",
+   "at": "2026-12-16T23:01:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bayern - FC Barcelona: las fotos de la derrota azulgrana en Múnich",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pere Romeu: \"Entramos mal al partido, nos pasaron por encima\"",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El OL Lyonnes no falla y asalta el liderato de la Champions femenina",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"La pegada del Atlético marcó la diferencia\"",
+   "at": "2026-12-16T23:01:06Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8040,7 +8055,8 @@
  ],
  "rate_limit_hits": [
   "2026-12-16T21:21:18Z",
-  "2026-12-16T21:36:37Z"
+  "2026-12-16T21:36:37Z",
+  "2026-12-16T23:01:06Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
