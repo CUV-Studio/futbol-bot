@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T21:21:23Z",
+ "updated_at": "2026-12-16T21:30:40Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.047691,
+  "ia_costo_lista_usd": 0.048418,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -25,11 +25,15 @@
    {
     "key": "MONITOR:nacional:fichajes:20261216",
     "reason": "no es fútbol (filtro anti-ruido)"
+   },
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-16",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 70
+  "news_classified": 71
  },
  "tasks": {
   "maintenance": {
@@ -2193,47 +2197,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-16",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-16T21:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-16",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-16T21:30:00Z",
-    "title": "Olimpia, primer campeón paraguayo de América",
-    "high": false,
-    "topic_key": "olimpia-libertadores-1979",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia, primer campeón paraguayo de América",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores de 1979.",
-      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
-      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
-      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "historia",
-     "fondos": [
-      "Club Olimpia 1979",
-      "Estadio Manuel Ferreira",
-      "Estadio Defensores del Chaco",
-      "Club Olimpia supporters"
-     ],
-     "topic_key": "olimpia-libertadores-1979"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
    "pillar": "NOTICIA",
    "priority_score": 80,
@@ -2712,24 +2675,41 @@
     "topic": "pedido-historico-messi-mejor-jugador-de-la-mls",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
+    "pilar": "NOTICIA",
+    "titulo": "Histórico Ferran",
+    "r": "ok",
+    "at": "2026-12-16T21:20:48Z",
+    "ents": [
+     "ferran torres",
+     "paris saint-germain"
+    ],
+    "feeds": [
+     "as"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28af8-BjCqC0Ah0TET2iEyi4J3ke7kIFQ\"",
-   "modified": "Wed, 16 Dec 2026 21:18:25 GMT",
+   "etag": "W/\"28b17-BT+Zna+wZ3MLZIPEjwpsXdCgvfs\"",
+   "modified": "Wed, 16 Dec 2026 21:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"235a-/nCtZM1AA5hgWUTExGgZOoGUNbo\"",
+   "etag": "W/\"24fa-rB8OrWFjoqRaR3faI3S6+NIDiiY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "marca": {
@@ -2737,15 +2717,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a11f-Gzr8bxE2ts3I8PwD+vifRqBA7yw\"",
+   "etag": "W/\"a06e-U1i6UMhVlg5vqFLv0LIiePBYVUw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "espn": {
@@ -2761,15 +2741,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44de-2NpC+lpxFZPdqPPwWVgSzkowow4\"",
+   "etag": "W/\"44e0-5/MmiokHsFDxFui033pxz0EaJ/A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2777,7 +2757,7 @@
    "modified": "Wed, 16 Dec 2026 21:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "bbc": {
@@ -2785,23 +2765,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-PLHp23YTRu322P2ZiXDB/FoS/fU\"",
-   "modified": "Wed, 16 Dec 2026 21:19:32 GMT",
+   "etag": "W/\"15fdb-znbCb6j1rHxioS59AuMt7HxI89Q\"",
+   "modified": "Wed, 16 Dec 2026 21:27:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8084f-9bbt4lfCJOPq26z76bftGcsVtfg\"",
-   "modified": "Wed, 16 Dec 2026 21:20:08 GMT",
+   "etag": "W/\"8084f-VbBxag/W/ErvxGew48VKB9Nkqw4\"",
+   "modified": "Wed, 16 Dec 2026 21:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -2809,7 +2789,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T21:21:19Z",
+   "last_try_at": "2026-12-16T21:30:35Z",
    "alerted": false
   }
  },
@@ -3149,7 +3129,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 25,
+    "clasificacion": 26,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -7535,6 +7515,36 @@
   {
    "title": "Muy feo y totalmente innecesario: eres de Primera y celebras así el gol que elimina a un equipo de Primera RFEF",
    "at": "2026-12-16T21:21:23Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Senado homenajeó a Marko Kaethler por su histórico oro en Dakar 2026",
+   "at": "2026-12-16T21:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La única duda de Ponzio para la final ante Belgrano",
+   "at": "2026-12-16T21:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Belgrano de los hijos pródigos: las vueltas soñadas de Zelarayán, Vázquez y Rigoni",
+   "at": "2026-12-16T21:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A un mes y medio del fallecimiento de Jesús de Miguel, Andorra y Tenerife vuelven a verse las caras",
+   "at": "2026-12-16T21:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Asamblea en Banfield: balance anual, pasivo del club y deudas acumuladas",
+   "at": "2026-12-16T21:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Matarazzo: “Los jugadores han mostrado mucho carácter”",
+   "at": "2026-12-16T21:30:35Z",
    "status": "descartada"
   }
  ],
