@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-16T13:40:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.015192,
+  "ia_costo_lista_usd": 0.017206,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1,
+  "approvals_sent": 2,
   "news_classified": 30
  },
  "tasks": {
@@ -2047,7 +2047,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -2407,58 +2407,155 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039": {
    "dedupe_key": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-16T13:43:09Z",
+   "updated_at": "2026-12-16T13:43:22Z",
+   "title": "Racing campeón de la Reserva: la final que dejó",
    "priority_score": 95,
-   "expires_at": "2026-12-17T13:39:06Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 95,
-    "expires_at": "2026-12-17T13:39:06.070473Z",
-    "title": "Racing campeón de la Reserva: la final que dejó",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "pedido": true,
-     "origen": "workflow",
-     "tema": "Racing campeón de la Reserva: la final que dejó a los futuros cracks del fútbol argentino",
-     "facts": [
-      "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva",
-      "Racing ganó 4-2 por penales: convirtieron Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros",
-      "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González",
-      "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada",
-      "Se jugó el 15 de diciembre en el Florencio Sola de Banfield; Racing, campeón del Apertura, dirigido por Sebastián Romero",
-      "Nombres para seguir: la nueva camada de juveniles que busca meterse en Primera"
-     ],
-     "formato": "pedido",
-     "formato_pedido": "carrusel",
-     "fuente": "Cadena 3 / Noticias Argentinas",
-     "link": "",
-     "equipo": "Racing",
-     "carpeta_fotos": "",
-     "etiqueta": "Especial",
-     "topic_key": "pedido-racing-campeon-de-la-reserva-la-final-qu",
-     "protagonistas": [
-      "",
-      "",
-      "",
-      "Benjamín González",
-      ""
-     ]
-    },
-    "n_slides": 6,
-    "meta": {}
-   }
+   "expires_at": "2026-12-17T13:39:06Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Racing campeón de Reserva",
+      "cuerpo": "El título de la Reserva se definió en una sufrida final en el Florencio Sola de Banfield.",
+      "dato_destacado": "Racing campeón"
+     },
+     {
+      "titulo": "Empate sin goles",
+      "cuerpo": "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva.",
+      "dato_destacado": "0-0"
+     },
+     {
+      "titulo": "Definición por penales",
+      "cuerpo": "Racing ganó 4-2 por penales con los goles de Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros.",
+      "dato_destacado": "4-2"
+     },
+     {
+      "titulo": "El camino de Talleres",
+      "cuerpo": "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González.",
+      "dato_destacado": "Talleres"
+     },
+     {
+      "titulo": "Gol anulado",
+      "cuerpo": "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada.",
+      "dato_destacado": "Anulado"
+     },
+     {
+      "titulo": "Nuevos talentos",
+      "cuerpo": "La nueva camada de juveniles busca meterse en Primera tras este torneo dirigido por Sebastián Romero.",
+      "dato_destacado": "Juveniles"
+     }
+    ],
+    "caption": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.",
+    "hashtags": [
+     "Racing",
+     "Talleres",
+     "FútbolArgentino",
+     "Reserva",
+     "Banfield"
+    ],
+    "datos_usados": [
+     "Racing y Talleres igualaron 0-0 en los 120 minutos",
+     "Racing ganó 4-2 por penales",
+     "Se jugó el 15 de diciembre en el Florencio Sola de Banfield",
+     "Racing campeón del Apertura y Talleres del Clausura"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "workflow",
+    "tema": "Racing campeón de la Reserva: la final que dejó a los futuros cracks del fútbol argentino",
+    "facts": [
+     "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva",
+     "Racing ganó 4-2 por penales: convirtieron Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros",
+     "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González",
+     "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada",
+     "Se jugó el 15 de diciembre en el Florencio Sola de Banfield; Racing, campeón del Apertura, dirigido por Sebastián Romero",
+     "Nombres para seguir: la nueva camada de juveniles que busca meterse en Primera"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "Cadena 3 / Noticias Argentinas",
+    "link": "",
+    "equipo": "Racing",
+    "carpeta_fotos": "",
+    "etiqueta": "Especial",
+    "topic_key": "pedido-racing-campeon-de-la-reserva-la-final-qu",
+    "protagonistas": [
+     "",
+     "",
+     "",
+     "Benjamín González",
+     ""
+    ]
+   },
+   "caption_ig": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Cadena 3 / Noticias Argentinas\n\n#Racing #Talleres #FútbolArgentino #Reserva #Banfield\n\n📷 Fotos (editadas): Hazaña17, Ferdinand2914 (CC BY-SA 4.0); Luis206py (Public domain) · Wikimedia Commons",
+   "caption_fb": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Cadena 3 / Noticias Argentinas\n\n#Racing #Talleres #FútbolArgentino\n\n📷 Fotos (editadas): Hazaña17, Ferdinand2914 (CC BY-SA 4.0); Luis206py (Public domain) · Wikimedia Commons",
+   "ref": "09A4",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_5.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_6.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/1-1797428602.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/2-1797428604.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/3-1797428606.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/4-1797428607.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/5-1797428609.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/6-1797428611.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "09a437534210",
+   "approval_msg_id": 736,
+   "approval_sent_at": "2026-12-16T13:43:36Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Benjamín González"
+   ],
+   "fotos_preguntadas": [
+    "Benjamín González"
+   ],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2848,19 +2945,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3565c-Gn+Kv5g0aKgV8pzyUy66qJjgH+4\"",
-   "modified": "Wed, 16 Dec 2026 13:29:56 GMT",
+   "etag": "W/\"3565c-UhhjLznUEQjtB62bDIUJbDE3g58\"",
+   "modified": "Wed, 16 Dec 2026 13:33:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24b5-TktNkQTeC+oSe3GmMcmiAmM3eUM\"",
+   "etag": "W/\"252d-4VJfrxmw8x/i/wJ0VS5Zkg62f20\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "marca": {
@@ -2868,7 +2965,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "as": {
@@ -2876,7 +2973,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "espn": {
@@ -2892,7 +2989,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "as_int": {
@@ -2900,15 +2997,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3fb2d3a143551accf88dd8507b25bc07\"",
-   "modified": "Wed, 16 Dec 2026 13:00:20 GMT",
+   "etag": "W/\"120f2184925138d582b59ef2ee5f5cf7\"",
+   "modified": "Wed, 16 Dec 2026 13:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "bbc": {
@@ -2916,23 +3013,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c042-YILYeMyDlg7mPCJOVN+D2TdVKrk\"",
-   "modified": "Wed, 16 Dec 2026 13:23:33 GMT",
+   "etag": "W/\"1c044-BFzdbwUbM4K+Pu7KI+IF/sd4wyc\"",
+   "modified": "Wed, 16 Dec 2026 13:36:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"77371-GAZHy9BYn/61Wl/ZsWAN4vLOkt4\"",
-   "modified": "Wed, 16 Dec 2026 13:27:04 GMT",
+   "etag": "W/\"7662e-SYvlEh8HcnQMyc9tOtfrtLP3wAw\"",
+   "modified": "Wed, 16 Dec 2026 13:33:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -2940,7 +3037,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T13:30:35Z",
+   "last_try_at": "2026-12-16T13:40:30Z",
    "alerted": false
   }
  },
@@ -3279,7 +3376,11 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 4
+    "clasificacion": 4,
+    "redaccion": 1
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 2
    }
   },
   "agotado": {},
@@ -3850,6 +3951,58 @@
      "Reserve League Final",
      "martes 15/12",
      "19:00"
+    ]
+   }
+  },
+  "68bf512ef0845b2bccdcbc5698993e336943f6f5": {
+   "at": "2026-12-16T13:43:09.283652+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Racing campeón de Reserva",
+      "cuerpo": "El título de la Reserva se definió en una sufrida final en el Florencio Sola de Banfield.",
+      "dato_destacado": "Racing campeón"
+     },
+     {
+      "titulo": "Empate sin goles",
+      "cuerpo": "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva.",
+      "dato_destacado": "0-0"
+     },
+     {
+      "titulo": "Definición por penales",
+      "cuerpo": "Racing ganó 4-2 por penales con los goles de Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros.",
+      "dato_destacado": "4-2"
+     },
+     {
+      "titulo": "El camino de Talleres",
+      "cuerpo": "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González.",
+      "dato_destacado": "Talleres"
+     },
+     {
+      "titulo": "Gol anulado",
+      "cuerpo": "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada.",
+      "dato_destacado": "Anulado"
+     },
+     {
+      "titulo": "Nuevos talentos",
+      "cuerpo": "La nueva camada de juveniles busca meterse en Primera tras este torneo dirigido por Sebastián Romero.",
+      "dato_destacado": "Juveniles"
+     }
+    ],
+    "caption": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.",
+    "hashtags": [
+     "Racing",
+     "Talleres",
+     "FútbolArgentino",
+     "Reserva",
+     "Banfield"
+    ],
+    "datos_usados": [
+     "Racing y Talleres igualaron 0-0 en los 120 minutos",
+     "Racing ganó 4-2 por penales",
+     "Se jugó el 15 de diciembre en el Florencio Sola de Banfield",
+     "Racing campeón del Apertura y Talleres del Clausura"
     ]
    }
   }
@@ -7520,6 +7673,26 @@
    "title": "Boca EN VIVO: las perlitas de Riquelme, un nombre bomba en el mercado y más de este miércoles 16 de diciembre",
    "at": "2026-12-16T13:30:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Jaime Tobajas quiere ser Cani: la promesa del Real Zaragoza que se descubrió ante el Barça",
+   "at": "2026-12-16T13:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así es Orian Goren: el canterano número 16 que debuta con Hansi Flick",
+   "at": "2026-12-16T13:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorrow & joy - why Notts' new badge ideas are causing a stir",
+   "at": "2026-12-16T13:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Asamblea da luz verde de la RFEF al presupuesto de 433 millones de euros",
+   "at": "2026-12-16T13:40:33Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7676,6 +7849,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-14T11:10:43Z"
+    },
+    {
+     "key": "AGENDA:2026-12-16",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-16T13:39:05Z"
     }
    ],
    "noticia": [
@@ -7696,6 +7875,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-15T21:27:37Z"
+    },
+    {
+     "key": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-16T13:39:04Z"
     }
    ],
    "previa": [
@@ -7788,6 +7973,16 @@
    "job": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
    "persona": "Mamelodi Sundowns",
    "at": "2026-12-15T21:20:46Z"
+  },
+  "737": {
+   "job": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
+   "persona": "Benjamín González",
+   "at": "2026-12-16T13:43:36Z"
+  },
+  "736": {
+   "job": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
+   "persona": "Benjamín González",
+   "at": "2026-12-16T13:43:36Z"
   }
  },
  "fotos_orden": {},
@@ -7814,6 +8009,11 @@
    "name": "Mamelodi Sundowns",
    "count": 1,
    "last": "2026-12-15"
+  },
+  "benjamin-gonzalez": {
+   "name": "Benjamín González",
+   "count": 1,
+   "last": "2026-12-16"
   }
  },
  "tg_update_offset": 960378525,
@@ -7873,7 +8073,13 @@
   "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14",
   "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-15",
   "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-15",
-  "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15"
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15",
+  "Defensores del Chaco 6-10-2016 2.jpg": "2026-12-16",
+  "Paraguay - Honduras - Amistoso junio2015 1.jpg": "2026-12-16",
+  "Cerro12345.png": "2026-12-16",
+  "Defensores del Chaco 6-10-2016 1.jpg": "2026-12-16",
+  "Defensores del Chaco.JPG": "2026-12-16",
+  "Estadio defensores.JPG": "2026-12-16"
  },
  "visual_feedback": {
   "partido": {
