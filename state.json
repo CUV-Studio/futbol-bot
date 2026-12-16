@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T16:50:44Z",
+ "updated_at": "2026-12-16T17:00:38Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -40,7 +40,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-15",
+   "last_done_date_py": "2026-12-16",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2216,6 +2216,46 @@
     "n_slides": 1,
     "meta": {}
    }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-16",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-16T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-16",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-16T18:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -2662,19 +2702,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29e8a-wXV3/U4BPqBaauX6zeTQFnjcclo\"",
-   "modified": "Wed, 16 Dec 2026 16:49:16 GMT",
+   "etag": "W/\"29e8a-vvCnOL3WyVvrIqmHZK8TKWRzEUw\"",
+   "modified": "Wed, 16 Dec 2026 16:53:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2437-Oyp740DwUEpB7+ynsRDy6RCUg+E\"",
+   "etag": "W/\"2419-xiJW+PXa7xyAp9G/dgrpJv2p0vc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -2682,15 +2722,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bf7e-0ufDq5XSlnCjOLtc9uyRfMB3hSM\"",
+   "etag": "W/\"bedc-6hwEjUresWpPhAthgIXEfu7Z4+A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -2706,15 +2746,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44c8-oyNzh+e0T0T8HRe28SurjhfGv1o\"",
+   "etag": "W/\"4493-0qeKrxpvbZsUZ9+1FGP2bFoWSHA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2722,7 +2762,7 @@
    "modified": "Wed, 16 Dec 2026 16:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -2730,23 +2770,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"17d23-Z8U4P7mb6/MRUXfFAcwU51EtjbM\"",
-   "modified": "Wed, 16 Dec 2026 16:49:32 GMT",
+   "etag": "W/\"17d23-ojeUsldAvt5Sd0Gykg3wAA1XLJw\"",
+   "modified": "Wed, 16 Dec 2026 17:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e9dd-TcMXSJ8cBsYNnILJXKZMSube2eM\"",
-   "modified": "Wed, 16 Dec 2026 16:49:42 GMT",
+   "etag": "W/\"7e9f6-RMjw2ICBulWldzG8SylkdMylRuA\"",
+   "modified": "Wed, 16 Dec 2026 17:00:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -2754,7 +2794,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T16:50:41Z",
+   "last_try_at": "2026-12-16T17:00:35Z",
    "alerted": false
   }
  },
@@ -3769,61 +3809,6 @@
  },
  "publish_blocked_until": null,
  "recent_titles": [
-  {
-   "title": "Liga Nacional: Atenas sigue en racha y Oberá se impuso en Mar del Plata",
-   "at": "2026-12-14T16:50:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El primer mensaje del Kun Agüero tras la victoria de Luciano Nakis en las elecciones de Independiente",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Buena noticia para el Bayer Leverkusen, segundo en la Bundesliga",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ángel Torres, tras el incidente en Anoeta: \"Tengo más culpa que nadie\"",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las críticas a Vozinha por su actuación en la final de la Copa Chile",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Di Carlo, post campeonato: \"El año de River fue muy bueno\" y la trama de Ponzio DT",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético se queda sin poder de reacción",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Íñigo: Nuestra preparación mental debe ser la misma que cuando fuimos a Dortmund o Anfield",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las imágenes de la comida de Navidad del Atlético con los medios",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cerezo: \"Seguiremos peleando por LaLiga, digan lo que digan\"",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Atalanta - Genoa, en directo | Serie A",
-   "at": "2026-12-14T17:00:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Fixture de la Intermedia 2027, que va del 26 de marzo al 30 de octubre",
    "at": "2026-12-14T17:09:19Z",
@@ -7388,6 +7373,16 @@
    "title": "Watford owner Pozzo in talks to sell Championship club",
    "at": "2026-12-16T16:50:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "¡Otro de Ferran para ser Campeón del Mundo: golazo!",
+   "at": "2026-12-16T17:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alerta en San Lorenzo: Facundo Farías intimó al club",
+   "at": "2026-12-16T17:00:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7694,7 +7689,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378527,
+ "tg_update_offset": 960378528,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
