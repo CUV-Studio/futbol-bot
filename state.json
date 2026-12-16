@@ -2564,9 +2564,9 @@
   "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046": {
    "dedupe_key": "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-16T13:46:58Z",
-   "updated_at": "2026-12-16T13:47:08Z",
+   "updated_at": "2026-12-16T14:01:09Z",
    "title": "Histórico Messi: mejor jugador de la MLS por tercera vez",
    "priority_score": 95,
    "high": false,
@@ -2652,12 +2652,17 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18137208157651712",
+    "18137208181651712",
+    "18137208205651712",
+    "18137208229651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-16",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2669,11 +2674,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "c535036894b6",
    "approval_msg_id": 747,
    "approval_sent_at": "2026-12-16T13:47:17Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-16T14:00:50Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -8244,7 +8249,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378526,
+ "tg_update_offset": 960378527,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8323,7 +8328,7 @@
    "otro": 4
   },
   "bosquejo": {
-   "ok": 8,
+   "ok": 9,
    "foto": 1,
    "otro": 5
   }
