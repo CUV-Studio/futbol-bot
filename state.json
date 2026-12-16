@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T22:44:58Z",
+ "updated_at": "2026-12-16T22:52:44Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061384,
+  "ia_costo_lista_usd": 0.066922,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -53,11 +53,15 @@
    {
     "key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d",
+    "reason": "redacción: NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d: nombres que no están en la fuente: Diez, Francia, Suma"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 85
+  "news_classified": 86
  },
  "tasks": {
   "maintenance": {
@@ -2298,46 +2302,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-17T00:31:31Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-17T00:31:31Z",
-    "title": "Este es el gol con que Ferran Torres culmina su gran año",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Este es el gol con que Ferran Torres culmina su gran año",
-     "summary": "Ferran Torres está tocado por una varita mágica en este 2026 que acaba. El delantero valenciano pasó a los anales del fútbol el pasado 19 de julio al marcar el gol que dio a la selección española el segundo Mundial de su historia ante Argentina (1-0) en la segunda parte de la final disputada en el MetLife Stadium de Nueva Jersey.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Ferran Torres",
-      "Selección Española",
-      "Selección Argentina"
-     ],
-     "published": "2026-12-16T18:31:31Z",
-     "texto_fuente": "Ferran Torres está tocado por una varita mágica en este 2026 que acaba. El delantero valenciano pasó a los anales del fútbol el pasado 19 de julio al marcar el gol\nFerran Torres está tocado por una varita mágica en este 2026 que acaba. El delantero valenciano pasó a los anales del fútbol el pasado 19 de julio al marcar el gol que dio a la selección española el segundo Mundial de su historia ante Argentina (1-0) en la segunda parte de la final disputada en el MetLife Stadium de Nueva Jersey.\nHoy, cinco meses después, en otra final, la Copa Intercontinental, Ferran Torres ha vuelto a ser clave con otro gol, el que abrió el triunfo del PSG de Luis Enrique por 2-0 ante el Mamelodi Sundowns sudafricano en el Ahmad bin Ali Stadiun de Al Rayyan (Qatar).\nLe estaba costando al PSG superar el entramado defensivo de su rival cuando la final se encaminaba al descanso. Pero entonces apareció Ferran Torres, a quien Luis Enrique había situado a la banda izquierda, para empujar a la red a boca de gol un pase de la muerte de Nuno Mendes desde la izquierda.\nEs el décimo gol de la temporada de Ferran Torres desde que en agosto dejó el FC Barcelona tras los seis que lleva en la Ligue 1 y tres en la Champions League. La Copa Intercontinental es su primer título como jugador del PSG.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263918/ferran.html"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263918/ferran.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -2839,19 +2803,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29998-sfKWludjKA8zPN/ayZNXJLX1wYE\"",
-   "modified": "Wed, 16 Dec 2026 22:38:38 GMT",
+   "etag": "W/\"29998-tHoxBjKK0ZrNa395RQC2LKpPM5o\"",
+   "modified": "Wed, 16 Dec 2026 22:46:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a8-46eZkNLwtxuOAo/7w6g60SoygXs\"",
+   "etag": "W/\"218c-iVan9J5uMg5dH9XZvzmkgDkC6BE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "marca": {
@@ -2859,15 +2823,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a432-omS+tjXYKrwV2M0frhSxd9fIGoM\"",
+   "etag": "W/\"a35a-uw8AZZJuUdmbKFo+a/kUnzC7dBA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "espn": {
@@ -2883,15 +2847,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4950-5bR5aCVHGwHvB1Fxc4wHuBIeyrM\"",
+   "etag": "W/\"4950-vegcJ/CK1KQRUZUmn12UOHuvnCc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2899,7 +2863,7 @@
    "modified": "Wed, 16 Dec 2026 22:30:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "bbc": {
@@ -2907,31 +2871,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15fdb-3I6WboZwaqaKmC/Cg+FaIly0Mqo\"",
-   "modified": "Wed, 16 Dec 2026 22:33:32 GMT",
+   "etag": "W/\"15fdb-rk2lvXa+wk0yvcHyfW4xYCRk/68\"",
+   "modified": "Wed, 16 Dec 2026 22:46:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81642-fW3By/phBSjtCO2dbp+bgXzUmDY\"",
-   "modified": "Wed, 16 Dec 2026 22:39:38 GMT",
+   "etag": "W/\"815eb-+ZspWL2gVRNPQ5tln29UzGFlgWQ\"",
+   "modified": "Wed, 16 Dec 2026 22:48:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d6dd-azX1lp76NaVyzOFFibR/jnCfRRs\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 2,
    "status": "ok",
-   "last_try_at": "2026-12-16T22:40:40Z",
+   "last_try_at": "2026-12-16T22:49:06Z",
    "alerted": false
   }
  },
@@ -2972,7 +2936,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-15T12:04:02Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-15"
@@ -3272,11 +3236,11 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
-    "redaccion": 4
+    "clasificacion": 34,
+    "redaccion": 5
    },
    "gemini-3.8-flash": {
-    "redaccion": 10
+    "redaccion": 14
    }
   },
   "agotado": {},
@@ -7679,6 +7643,11 @@
   {
    "title": "4-2: El Bayern y Bühl atropellan a un Barça de dos caras",
    "at": "2026-12-16T22:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Zuqui se despidió de la Católica y habló con Oldrá: ¿vuelve a Godoy Cruz?",
+   "at": "2026-12-16T22:49:06Z",
    "status": "descartada"
   }
  ],
