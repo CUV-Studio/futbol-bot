@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-16T03:00:47Z",
+ "updated_at": "2026-12-16T03:10:41Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.001331,
   "apifootball_remaining": 93,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 3
  },
  "tasks": {
   "maintenance": {
@@ -2724,7 +2724,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 39
+   "errors": 40
   }
  },
  "queue": [],
@@ -3117,19 +3117,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35f1b-X3FsZVRBZ964ijYL7JRBBXhy2jA\"",
-   "modified": "Wed, 16 Dec 2026 02:55:12 GMT",
+   "etag": "W/\"35f1b-u7nOERnZ/UBCWmiFbT/S3rlvu9Q\"",
+   "modified": "Wed, 16 Dec 2026 03:09:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f4-MdZRGz63xbp9OEzTye/HBjIQzCU\"",
+   "etag": "W/\"21f4-MzeHxzDdw8EoaC/mYEEf4up+N48\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -3137,7 +3137,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "as": {
@@ -3145,7 +3145,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -3161,15 +3161,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"434d-PNDM05Oq0isbXK792fyc+7X8rrs\"",
+   "etag": "W/\"41a9-Ma8h+6wj4T97HJFMpQfT8UiuQM8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3177,7 +3177,7 @@
    "modified": "Wed, 16 Dec 2026 02:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -3185,23 +3185,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b7aa-98jQylbYvOc9hDtxQspnWMEUZPs\"",
-   "modified": "Wed, 16 Dec 2026 02:57:30 GMT",
+   "etag": "W/\"1b7aa-+kd3t0jzk4UIGjqjpRKFH+ckbrg\"",
+   "modified": "Wed, 16 Dec 2026 03:10:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8479d-6DpJeNm5Ojsk7CawJd0QWF6XtZg\"",
-   "modified": "Wed, 16 Dec 2026 02:58:27 GMT",
+   "etag": "W/\"7abd3-VbQ505fXDD+6WJzuCL6ofr4IqpM\"",
+   "modified": "Wed, 16 Dec 2026 03:06:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -3209,7 +3209,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-16T03:00:43Z",
+   "last_try_at": "2026-12-16T03:10:35Z",
    "alerted": false
   }
  },
@@ -3547,7 +3547,7 @@
   "dia": "2026-12-15",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 76,
+    "clasificacion": 77,
     "redaccion": 14
    },
    "gemini-3.8-flash": {
@@ -4115,49 +4115,14 @@
  "publish_blocked_until": null,
  "recent_titles": [
   {
-   "title": "River Plate, campeón",
-   "at": "2026-12-14T03:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Habría otra inhibición",
-   "at": "2026-12-14T03:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los fixtures, desde hoy",
-   "at": "2026-12-14T03:10:32Z",
-   "status": "descartada"
-  },
-  {
    "title": "Cubas, bicampeón",
    "at": "2026-12-14T03:10:39Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Cubas, bicampeón",
-   "at": "2026-12-14T03:10:32Z",
    "status": "encolada"
   },
   {
    "title": "Diego Gómez: show, asistencias y partidazo",
    "at": "2026-12-14T03:10:39Z",
    "status": "encolada"
-  },
-  {
-   "title": "Diego Gómez: show, asistencias y partidazo",
-   "at": "2026-12-14T03:10:32Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El caso del techo infinito",
-   "at": "2026-12-14T03:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Portada de hoy de la Edición Bizkaia-Araba de Mundo Deportivo",
-   "at": "2026-12-14T03:10:32Z",
-   "status": "descartada"
   },
   {
    "title": "La confianza de Romario",
@@ -7957,6 +7922,36 @@
   {
    "title": "Mundial 2030: España pierde terreno, suma dudas con sus estadios y Marruecos gana margen",
    "at": "2026-12-16T02:40:26Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se confirma otra intimación",
+   "at": "2026-12-16T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Influencia de Gómez en el Brighton es mayor",
+   "at": "2026-12-16T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Retener más tiempo a Delmás será difícil",
+   "at": "2026-12-16T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Mao agradece a Pepe y al Decano",
+   "at": "2026-12-16T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Messi es el MVP 2026 de la MLS",
+   "at": "2026-12-16T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ñemby es campeón nacional invicto",
+   "at": "2026-12-16T03:10:35Z",
    "status": "descartada"
   }
  ],
