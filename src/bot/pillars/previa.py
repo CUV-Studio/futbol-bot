@@ -11,6 +11,7 @@ from ..clock import parse_iso
 from ..context import Context
 from ..sources.apifootball import DISCARD_STATUSES, ApiFootballError, normalize_fixture
 from ..state.models import FixtureState
+from ..women import WOMEN_PENALTY, title_prefix
 from .base import Candidate
 from .common import enqueue
 
@@ -22,6 +23,8 @@ def has_paraguayo(ctx: Context, data: dict[str, Any]) -> bool:
     from .legionarios import load_players
     from .match_facts import _same_team
 
+    if data.get("women"):
+        return False   # el club de un legionario varón no hace «paraguayo» al partido femenino
     if str(data["league"].get("country", "")).lower() == "paraguay":
         return True
     names = [str(data["home"].get("name", "")), str(data["away"].get("name", ""))]
@@ -32,6 +35,12 @@ def has_paraguayo(ctx: Context, data: dict[str, Any]) -> bool:
 
 
 def _priority(ctx: Context, data: dict[str, Any]) -> Literal["high", "normal"] | None:
+    prio = _priority_base(ctx, data)
+    # Femenino: nunca «high» (el masculino va primero); entra como «normal» solo si hay lugar.
+    return "normal" if prio and data.get("women") else prio
+
+
+def _priority_base(ctx: Context, data: dict[str, Any]) -> Literal["high", "normal"] | None:
     league = ctx.settings.league(int(data["league"]["id"]))
     if league is None:
         # Liga fuera de config/leagues.yaml: entra solo si juega un paraguayo (gratis: viene en la misma consulta del día).
@@ -95,7 +104,7 @@ def _maybe_agenda(ctx: Context) -> None:
     if len(todays) <= int(cfg.get("agenda_threshold", 3)):
         return
     # primero los de prioridad alta, después por horario; la cartelera muestra hasta 12
-    todays.sort(key=lambda x: (x[1].priority != "high", x[1].kickoff_utc))
+    todays.sort(key=lambda x: (bool(x[1].data.get("women")), x[1].priority != "high", x[1].kickoff_utc))
     todays = sorted(todays[:12], key=lambda x: x[1].kickoff_utc)
     first_kick = parse_iso(todays[0][1].kickoff_utc)
     assert first_kick is not None
@@ -141,9 +150,10 @@ def previa_candidates(ctx: Context) -> int:
         cand = Candidate(
             dedupe_key=f"PREVIA:{fid}",
             pillar="PREVIA",
-            priority_score=int(ctx.settings.get("planner", "priority", {}).get("PREVIA", 70)),
+            priority_score=int(ctx.settings.get("planner", "priority", {}).get("PREVIA", 70))
+            - (WOMEN_PENALTY if f.data.get("women") else 0),
             expires_at=kick - exp,
-            title=f"{f.home} vs {f.away}",
+            title=f"{title_prefix(f.data)}{f.home} vs {f.away}",
             high=f.priority == "high",
             template="previa",
             data=f.data,

@@ -20,6 +20,7 @@ from ..sources.apifootball import (
     standings_rows,
 )
 from ..state.models import FixtureState
+from ..women import WOMEN_PENALTY, title_prefix
 from . import match_facts
 from .base import Candidate
 from .common import enqueue
@@ -185,7 +186,8 @@ def _enqueue_results(ctx: Context, ready: list[tuple[str, dict[str, Any]]]) -> i
     n = 0
     threshold = int(cfg.get("jornada_threshold", 2))
     for league_id, items in by_league.items():
-        items.sort(key=lambda x: (ctx.state.fixtures[x[0]].priority != "high", x[0]))
+        items.sort(key=lambda x: (bool(ctx.state.fixtures[x[0]].data.get("women")),
+                                  ctx.state.fixtures[x[0]].priority != "high", x[0]))
         individual = items if len(items) <= threshold else items[:1]
         grouped = [] if len(items) <= threshold else items[1:]
         for fid, raw in individual:
@@ -196,9 +198,10 @@ def _enqueue_results(ctx: Context, ready: list[tuple[str, dict[str, Any]]]) -> i
             cand = Candidate(
                 dedupe_key=f"POST:{fid}",
                 pillar="POST_PARTIDO",
-                priority_score=int(prio_cfg.get("POST_PARTIDO_high" if high else "POST_PARTIDO_normal", 60)),
+                priority_score=int(prio_cfg.get("POST_PARTIDO_high" if high else "POST_PARTIDO_normal", 60))
+                - (WOMEN_PENALTY if data.get("women") else 0),
                 expires_at=seen + expire,
-                title=f"{data['home']['name']} {data['goals']['home']}-{data['goals']['away']} {data['away']['name']}",
+                title=f"{title_prefix(data)}{data['home']['name']} {data['goals']['home']}-{data['goals']['away']} {data['away']['name']}",
                 high=high,
                 template="post_partido",
                 data=data,
@@ -218,7 +221,7 @@ def _enqueue_results(ctx: Context, ready: list[tuple[str, dict[str, Any]]]) -> i
                 pillar="JORNADA",
                 priority_score=int(prio_cfg.get("JORNADA", 65)),
                 expires_at=ctx.now + expire,
-                title=f"Resultados · {fixtures[0]['league']['name']}",
+                title=f"Resultados · {fixtures[0]['league']['name']}",   # ya dice «Femenino · …» si lo es
                 template="jornada",
                 data={"fecha_py": fixtures[0]["fecha_py"], "fixtures": fixtures,
                       "league": fixtures[0]["league"], "bajada": "Así terminaron los partidos"},
