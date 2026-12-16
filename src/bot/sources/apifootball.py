@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 import httpx
 
 from ..clock import iso, parse_iso
+from ..women import apply_women
 
 log = logging.getLogger(__name__)
 
@@ -107,7 +108,7 @@ def normalize_fixture(raw: dict[str, Any], tz: ZoneInfo) -> dict[str, Any]:
     teams = raw.get("teams", {})
     kickoff = parse_iso(fx.get("date")) or datetime.fromtimestamp(int(fx.get("timestamp", 0)), tz=ZoneInfo("UTC"))
     venue = fx.get("venue") or {}
-    return {
+    return apply_women({
         "fixture_id": int(fx.get("id", 0)),
         "status": (fx.get("status") or {}).get("short", "NS"),
         "kickoff_utc": iso(kickoff),
@@ -130,7 +131,7 @@ def normalize_fixture(raw: dict[str, Any], tz: ZoneInfo) -> dict[str, Any]:
                  "logo": (teams.get("away") or {}).get("logo")},
         "goals": raw.get("goals") or {"home": None, "away": None},
         "penalties": ((raw.get("score") or {}).get("penalty") or None),
-    }
+    })
 
 
 def _num(value: Any) -> float:
