@@ -195,3 +195,39 @@ def test_publicado_sin_registrar_se_recupera_por_caption(ctx: Context, tmp_path:
     JobRunner(ctx).advance(job, c)
     assert r["publish"].call_count == 0
     assert job.ig_media_id == "M1" and job.state == JobState.DONE
+
+
+@respx.mock
+def test_rate_limit_no_consume_intentos_ni_descarta(ctx: Context, tmp_path: Path) -> None:
+    """Un código 4 de Meta no cuenta como intento de creación: la pieza no se descarta por reintentos."""
+    wire(ctx, tmp_path, 4)
+    r = mock_happy(respx.mock)
+    r["media"].respond(429, json={"error": {"code": 4, "message": "Application request limit reached"}})
+    c = cand(ctx)
+    job = new_job(ctx, c, PIECE)
+    runner = JobRunner(ctx)
+    for _ in range(4):   # cuatro corridas seguidas con rate limit (más que el tope de 2 intentos)
+        ctx.publish_blocked = False
+        ctx.state.publish_blocked_until = None
+        with pytest.raises(PublishBlocked):
+            runner.advance(job, c)
+        assert job.state != JobState.FAILED
+    assert job.ig_container_attempts == 0
+    # pasa el rate limit: la misma pieza sale
+    respx.reset()
+    mock_happy(respx.mock)
+    ctx.publish_blocked = False
+    ctx.state.publish_blocked_until = None
+    runner.advance(job, c)
+    assert job.state == JobState.DONE
+
+
+@respx.mock
+def test_error_real_de_contenedor_si_cuenta_el_intento(ctx: Context, tmp_path: Path) -> None:
+    wire(ctx, tmp_path, 1)
+    mock_happy(respx.mock)
+    c = cand(ctx, n=1)
+    job = new_job(ctx, c, PIECE)
+    job.ig_container_attempts, job.ig_attempts_date_py = 2, ctx.today_py
+    JobRunner(ctx).advance(job, c)
+    assert job.state == JobState.FAILED
