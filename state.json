@@ -9,7 +9,12 @@
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.002919,
   "apifootball_remaining": 98,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
+    "reason": "caducó antes de publicarse en Instagram"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0,
   "news_classified": 5
@@ -1804,9 +1809,9 @@
   "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3": {
    "dedupe_key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-16T22:53:23Z",
-   "updated_at": "2026-12-17T04:30:49Z",
+   "updated_at": "2026-12-17T05:40:29Z",
    "title": "El Barça naufraga en Múnich",
    "priority_score": 75,
    "high": false,
@@ -1882,12 +1887,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18137361223651712",
-    "18137361241651712",
-    "18137361283651712"
-   ],
-   "ig_container": "18137361313651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -1897,7 +1898,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "caducó antes de publicarse en Instagram",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2647,7 +2648,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-17T03:18:00Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-16"
