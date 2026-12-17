@@ -57,6 +57,10 @@
    {
     "key": "NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d",
     "reason": "redacción: NEWS:bc7f3b7d0b4fc509b9fda63abba2f3a6d15d274d: nombres que no están en la fuente: Diez, Francia, Suma"
+   },
+   {
+    "key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -2195,9 +2199,9 @@
   "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": {
    "dedupe_key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-16T22:44:41Z",
-   "updated_at": "2026-12-17T00:11:23Z",
+   "updated_at": "2026-12-17T01:18:00Z",
    "title": "Cristiano lo va a conseguir",
    "priority_score": 80,
    "high": false,
@@ -2275,12 +2279,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18137319064651712",
-    "18137319088651712",
-    "18137319109651712"
-   ],
-   "ig_container": "18137319127651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -2290,7 +2290,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3122,11 +3122,12 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-15T10:04:02Z",
+  "breaker:NOTICIA": "2026-12-17T01:18:00Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
   "meta_rate_limit": "2026-12-16T21:21:18Z",
-  "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z"
+  "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
+  "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -3154,10 +3155,10 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-15T12:04:02Z",
+   "consecutive_failures": 0,
+   "open_until": "2026-12-17T03:18:00Z",
    "opens_today": 1,
-   "opens_date_py": "2026-12-15"
+   "opens_date_py": "2026-12-16"
   },
   "AGENDA": {
    "consecutive_failures": 0,
