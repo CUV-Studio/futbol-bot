@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T01:00:48Z",
+ "updated_at": "2026-12-17T01:10:35Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.07825,
+  "ia_costo_lista_usd": 0.079062,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -61,7 +61,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 101
+  "news_classified": 102
  },
  "tasks": {
   "maintenance": {
@@ -3021,19 +3021,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-ptalpvL6dDgCQzM+BBcM/6hHu9M\"",
-   "modified": "Thu, 17 Dec 2026 01:00:08 GMT",
+   "etag": "W/\"298e8-myVrMrpxX5dlwVy6M5U/ApG1qT0\"",
+   "modified": "Thu, 17 Dec 2026 01:08:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-RS8YrfHUNdpf+36xFq6KqBVAsYo\"",
+   "etag": "W/\"2282-71FbAny4L3yN+9cxP8nVyWcWeMA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "marca": {
@@ -3041,7 +3041,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "as": {
@@ -3049,7 +3049,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "espn": {
@@ -3065,7 +3065,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "as_int": {
@@ -3073,7 +3073,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3081,7 +3081,7 @@
    "modified": "Thu, 17 Dec 2026 01:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "bbc": {
@@ -3089,23 +3089,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-UycSPT6kD79o3wW1TRqDNB1iFjQ\"",
-   "modified": "Thu, 17 Dec 2026 00:56:32 GMT",
+   "etag": "W/\"152d1-htHS+oVcNnQOp1BCYlzpQXa6T+w\"",
+   "modified": "Thu, 17 Dec 2026 01:09:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"83fe8-6+IXU/I0ox6F0QoRZPN0/w1/1Gw\"",
-   "modified": "Thu, 17 Dec 2026 00:56:11 GMT",
+   "etag": "W/\"82aa0-9cY+7HhVP7LbicGSAUY56PnRuQM\"",
+   "modified": "Thu, 17 Dec 2026 01:08:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -3113,7 +3113,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:00:44Z",
+   "last_try_at": "2026-12-17T01:10:27Z",
    "alerted": false
   }
  },
@@ -3454,7 +3454,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 42,
+    "clasificacion": 43,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -7929,6 +7929,11 @@
   {
    "title": "Paraguay será cabeza de serie en la Copa América de Fútbol Playa 2027",
    "at": "2026-12-17T00:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El jugador de Flamengo que fue suspendido por doping y estará fuera cuatro meses",
+   "at": "2026-12-17T01:10:27Z",
    "status": "descartada"
   }
  ],
