@@ -25,6 +25,10 @@
    {
     "key": "NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb",
     "reason": "redacción: NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb: se esperaban 5-10 hashtags y llegaron 4"
+   },
+   {
+    "key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -1823,9 +1827,9 @@
   "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704": {
    "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-17T11:02:56Z",
-   "updated_at": "2026-12-17T11:03:04Z",
+   "updated_at": "2026-12-17T11:20:38Z",
    "title": "Le Tissier dreaming of World Cup with England",
    "priority_score": 77,
    "high": false,
@@ -1909,17 +1913,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "d1b2bed9272e",
    "approval_msg_id": 809,
    "approval_sent_at": "2026-12-17T11:03:12Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-17T11:20:38Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -7714,7 +7718,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378541,
+ "tg_update_offset": 960378542,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -7793,7 +7797,7 @@
   "club": {
    "ok": 2,
    "foto": 0,
-   "otro": 4
+   "otro": 5
   },
   "bosquejo": {
    "ok": 11,
