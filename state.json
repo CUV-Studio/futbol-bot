@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T14:18:26Z",
+ "updated_at": "2026-12-17T14:21:13Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -2031,7 +2031,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2047,7 +2047,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   },
   "NEWS:c78fa91a413f6413a8d57114b817935ed081b129": {
    "dedupe_key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
@@ -2159,45 +2159,6 @@
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T19:49:09Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T19:49:09Z",
-    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Bayern"
-     ],
-     "published": "2026-12-17T13:49:09Z",
-     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
    "pillar": "NOTICIA",
@@ -2338,6 +2299,45 @@
     },
     "n_slides": 4,
     "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T19:49:09Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T19:49:09Z",
+    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Bayern"
+     ],
+     "published": "2026-12-17T13:49:09Z",
+     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
+    }
    }
   }
  ],
@@ -2870,19 +2870,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3149d-SwP+BbfFuytqv6KTM03K9UK+SZM\"",
-   "modified": "Thu, 17 Dec 2026 14:03:05 GMT",
+   "etag": "W/\"3149d-AdQ4paNMT5RCLfLMAlt5n3THozg\"",
+   "modified": "Thu, 17 Dec 2026 14:18:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22be-FaDrLTuuAboW+oexcpqhB7s7jJo\"",
+   "etag": "W/\"2320-PGxvM+8cipcGZ6X61hXFsA1/148\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "marca": {
@@ -2890,7 +2890,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "as": {
@@ -2898,7 +2898,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "espn": {
@@ -2914,15 +2914,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"495f-a03ieI213bBOGzqEDUrpRkaDhoA\"",
+   "etag": "W/\"495f-jjr2PsIB5O86WGQRF/6rs0UrcJ8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2930,7 +2930,7 @@
    "modified": "Thu, 17 Dec 2026 14:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "bbc": {
@@ -2938,23 +2938,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"17b63-ZpGe/gniHXvNBEV4BlYWTAe5F8A\"",
-   "modified": "Thu, 17 Dec 2026 14:02:34 GMT",
+   "etag": "W/\"17b63-I/a5s5PKWpTVRGyfK/dR1RSfTVw\"",
+   "modified": "Thu, 17 Dec 2026 14:15:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"694fc-0vckP4qQX7wjHbejNaNJsGR/Hpo\"",
-   "modified": "Thu, 17 Dec 2026 14:05:54 GMT",
+   "etag": "W/\"6acad-bOIyMuzTuiLMZdKOdfHM0sYvTqU\"",
+   "modified": "Thu, 17 Dec 2026 14:19:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   },
   "apf_news": {
@@ -2962,7 +2962,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:10:43Z",
+   "last_try_at": "2026-12-17T14:21:09Z",
    "alerted": false
   }
  },
@@ -2974,7 +2974,7 @@
   "breaker:NOTICIA": "2026-12-17T01:18:00Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-17T03:24:29Z",
+  "meta_rate_limit": "2026-12-17T14:21:09Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z"
  },
@@ -4216,23 +4216,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T05:30:55Z",
+ "publish_blocked_until": "2026-12-17T14:31:09Z",
  "recent_titles": [
-  {
-   "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
-   "at": "2026-12-15T14:11:10Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Sentido último adiós a Pablo Ornaque",
-   "at": "2026-12-15T14:11:10Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Partidazo en la NBA: fuerte pelea entre dos figuras y el récord de LeBron que rompió Cooper Flagg",
-   "at": "2026-12-15T14:20:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Alerta Libertad: Católica oficializó la salida de Daniel Garnero",
    "at": "2026-12-15T14:30:30Z",
@@ -7737,6 +7722,11 @@
    "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
    "at": "2026-12-17T14:10:43Z",
    "status": "encolada"
+  },
+  {
+   "title": "El mensaje de la madre de Arruabarrena que le sacó una sonrisa al DT de Boca",
+   "at": "2026-12-17T14:21:13Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8013,8 +8003,7 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-17T03:24:29Z",
-  "2026-12-17T04:30:55Z"
+  "2026-12-17T14:21:09Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
