@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T19:28:00Z",
+ "updated_at": "2026-12-17T19:30:56Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.047583,
+  "ia_costo_lista_usd": 0.048973,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,7 +49,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 73
+  "news_classified": 76
  },
  "tasks": {
   "maintenance": {
@@ -3029,11 +3029,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34d5c-OKtsA0H22584yXwM4wpWfk1Juwc\"",
-   "modified": "Thu, 17 Dec 2026 19:20:47 GMT",
+   "etag": "W/\"36093-sKRIPeth/bT7SGeaCeDfQA6vGDE\"",
+   "modified": "Thu, 17 Dec 2026 19:28:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "ole": {
@@ -3041,7 +3041,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "marca": {
@@ -3049,15 +3049,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd13-HC3zDqODwucdgOerZP5Q97diuRU\"",
+   "etag": "W/\"bd13-sW50oBNg064Y3HSIhVUgy7pKD3I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "espn": {
@@ -3073,7 +3073,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "as_int": {
@@ -3081,15 +3081,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"795dfa610ef10d0ec0efb2060c69a777\"",
-   "modified": "Thu, 17 Dec 2026 19:00:15 GMT",
+   "etag": "W/\"e4434f9fb6aa36f4b5fd340e0245d1e2\"",
+   "modified": "Thu, 17 Dec 2026 19:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3097,15 +3097,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b71c-/Ji51qfttcTAh/7fimNcZXb+sRM\"",
-   "modified": "Thu, 17 Dec 2026 19:27:40 GMT",
+   "etag": "W/\"1ca53-7LCvjk82Yt3g6KLTXchbtHXUvTo\"",
+   "modified": "Thu, 17 Dec 2026 19:29:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "lanacion": {
@@ -3113,15 +3113,15 @@
    "modified": "Thu, 17 Dec 2026 19:27:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-17T19:27:54Z",
+   "last_try_at": "2026-12-17T19:30:45Z",
    "alerted": false
   }
  },
@@ -3465,7 +3465,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -4420,16 +4420,6 @@
  },
  "publish_blocked_until": "2026-12-17T20:20:56Z",
  "recent_titles": [
-  {
-   "title": "Real Zaragoza - Barcelona, en directo",
-   "at": "2026-12-15T19:30:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El representante de Hamza Abdelkarim admite el interés de varios clubes",
-   "at": "2026-12-15T19:30:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Gastón Granados con Olé: de \"el que putea a Milito putea a Racing\" a \"me voy a matar para que le vaya bien a Diego y al club\"",
    "at": "2026-12-15T19:40:32Z",
@@ -7903,6 +7893,51 @@
   {
    "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
    "at": "2026-12-17T19:28:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ajax - Getafe, en directo | Sigue el partido de la Conference League, en vivo",
+   "at": "2026-12-17T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estos son los clubes que más dinero deben a la Real Sociedad: el Arsenal, a la cabeza",
+   "at": "2026-12-17T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bordalás cambia tres piezas en el once del Getafe para medirse al Ajax",
+   "at": "2026-12-17T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El once del Real Madrid ante el Ávila: con Vinicius y cambios de posiciones",
+   "at": "2026-12-17T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mensaje de Asencio tras su recaída: \"Son momentos difíciles de aceptar\"",
+   "at": "2026-12-17T19:30:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los hermanos Williams y Yuri son titulares hoy con el Athletic frente al Granada",
+   "at": "2026-12-17T19:30:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los cambios en la Copa Libertadores 2027: La nueva regla en octavos, el VAR y los estadios",
+   "at": "2026-12-17T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paul Ince, exinternacional con Inglaterra, acusado de agredir a un policía",
+   "at": "2026-12-17T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético tiene a dos de los jugadores más devaluados de LaLiga",
+   "at": "2026-12-17T19:30:45Z",
    "status": "descartada"
   }
  ],
