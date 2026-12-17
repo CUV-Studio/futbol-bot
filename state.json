@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T14:41:10Z",
+ "updated_at": "2026-12-17T14:50:52Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.033126,
+  "ia_costo_lista_usd": 0.033785,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 46
+  "news_classified": 47
  },
  "tasks": {
   "maintenance": {
@@ -2902,19 +2902,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32746-yr95YJ8D7sir6dSuhz0RUtxhM30\"",
-   "modified": "Thu, 17 Dec 2026 14:40:35 GMT",
+   "etag": "W/\"336f6-m+veCqFq3LC+kfteABoip7iQoR0\"",
+   "modified": "Thu, 17 Dec 2026 14:47:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2374-ZkwKST6gy/wcRPKGTIr1p5JjTuA\"",
+   "etag": "W/\"2374-zFi0sfAEUIh+cgJv1P3An5gJ+Lw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "marca": {
@@ -2922,15 +2922,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8aa-NKtoJ7oqHkpcf7MLfCX5VZfnh1E\"",
+   "etag": "W/\"bbf4-LumkiDAgVRXz2q3CqbtcKcb8tQ8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "espn": {
@@ -2946,7 +2946,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "as_int": {
@@ -2954,7 +2954,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2962,7 +2962,7 @@
    "modified": "Thu, 17 Dec 2026 14:30:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "bbc": {
@@ -2970,23 +2970,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"18405-M4MjQHIchHz4/dopbqpI48CjBSQ\"",
-   "modified": "Thu, 17 Dec 2026 14:40:34 GMT",
+   "etag": "W/\"1864a-ypCinJPji6lt4BwVsMvHaKgM7q0\"",
+   "modified": "Thu, 17 Dec 2026 14:48:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6acc0-Ai+Xvbs3KYRCABR1z94tAe2vVVM\"",
-   "modified": "Thu, 17 Dec 2026 14:39:01 GMT",
+   "etag": "W/\"696d0-8rxZ2KkdBQRNogn70WWI+cLGLaU\"",
+   "modified": "Thu, 17 Dec 2026 14:49:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -2994,7 +2994,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:40:59Z",
+   "last_try_at": "2026-12-17T14:50:29Z",
    "alerted": false
   }
  },
@@ -3336,7 +3336,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29,
+    "clasificacion": 30,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -7768,6 +7768,56 @@
   {
    "title": "Thiago Servín a Universidad Católica: ¿por cuánto tiempo firmó?",
    "at": "2026-12-17T14:40:59Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Santa Fe se consagra campeón de Colombia con una reacción épica",
+   "at": "2026-12-17T14:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nuevo robo en la casa de Koundé",
+   "at": "2026-12-17T14:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Gobierno responde a Tebas",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Un año de crecimiento y sacrificio”",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Asencio recae de la fisura de tibia y vuelve a ser operado",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paco López: “No hay fórmulas mágicas, pero creo en los jugadores”",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "CVC avisa a clubes y LaLiga: “No puede haber un modelo con más distancia entre grandes y pequeños”",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La autocrítica de Fuster: “Me hubiese gustado ayudar con más números para conseguir puntos”",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Manu Bueno: “Queremos cerrar el año como se merece”",
+   "at": "2026-12-17T14:50:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Susto en el Bayern: un encapuchado escala un mástil en pleno entrenamiento",
+   "at": "2026-12-17T14:50:29Z",
    "status": "descartada"
   }
  ],
