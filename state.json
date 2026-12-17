@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T15:20:34Z",
+ "updated_at": "2026-12-17T15:30:34Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -29,6 +29,10 @@
    {
     "key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:internacional-barcelona-2006:2026-12-17",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -2238,48 +2242,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:internacional-barcelona-2006:2026-12-17",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-17T15:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:internacional-barcelona-2006:2026-12-17",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-17T15:30:00Z",
-    "title": "El Inter de Porto Alegre sorprendió al Barcelona",
-    "high": false,
-    "topic_key": "internacional-barcelona-2006",
-    "entity": "club-internacional",
-    "template": "historia",
-    "data": {
-     "tema": "El Inter de Porto Alegre sorprendió al Barcelona",
-     "facts": [
-      "El 17 de diciembre de 2006, Internacional de Porto Alegre le ganó 1-0 a Barcelona.",
-      "Fue la final del Mundial de Clubes de la FIFA, jugada en Yokohama, Japón.",
-      "El gol del título lo hizo Adriano Gabiru."
-     ],
-     "fuente": "FIFA / Wikipedia: final del Mundial de Clubes 2006",
-     "foto": null,
-     "equipo": "Internacional",
-     "entity": "club-internacional",
-     "formato": "historia",
-     "fondos": [
-      "International Stadium Yokohama",
-      "Sport Club Internacional supporters",
-      "Estádio Beira-Rio"
-     ],
-     "topic_key": "internacional-barcelona-2006",
-     "serie": "tal_dia_como_hoy",
-     "etiqueta": "Tal día como hoy",
-     "fecha_larga": "17 de diciembre"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -2880,19 +2842,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34947-93cLxamh744nII65ovqL4GXo0hE\"",
-   "modified": "Thu, 17 Dec 2026 15:19:04 GMT",
+   "etag": "W/\"3607c-6c1P7L6f0rKGrC9a2HWdbovlF9A\"",
+   "modified": "Thu, 17 Dec 2026 15:28:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2335-slqkXAZI3vE4XQkTP26XVYpm3LE\"",
+   "etag": "W/\"23ec-Ydd3BOrIs94pq2ZCwTcRXyYK/BU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "marca": {
@@ -2900,7 +2862,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "as": {
@@ -2908,7 +2870,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "espn": {
@@ -2924,7 +2886,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "as_int": {
@@ -2932,7 +2894,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2940,7 +2902,7 @@
    "modified": "Thu, 17 Dec 2026 15:00:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "bbc": {
@@ -2948,23 +2910,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"18f84-X/zzQrCqc5aGpWC5SwT4aCzzOgY\"",
-   "modified": "Thu, 17 Dec 2026 15:17:34 GMT",
+   "etag": "W/\"1a1cf-HzM+KP+LXJ6oxnPRCXc8HxhAE28\"",
+   "modified": "Thu, 17 Dec 2026 15:30:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"68fb2-BmwY11YLmCO4SGGN1JZ8OtBFq0E\"",
-   "modified": "Thu, 17 Dec 2026 15:18:53 GMT",
+   "etag": "W/\"68efd-54pkBykHPMaNeCPeu+Q+gIoUJb8\"",
+   "modified": "Thu, 17 Dec 2026 15:28:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -2972,7 +2934,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:20:31Z",
+   "last_try_at": "2026-12-17T15:30:30Z",
    "alerted": false
   }
  },
@@ -4228,11 +4190,6 @@
  },
  "publish_blocked_until": "2026-12-17T15:40:59Z",
  "recent_titles": [
-  {
-   "title": "Gimnasia, cerca de acordar la renovación de una de sus figuras de cara al 2027 y la Sudamericana",
-   "at": "2026-12-15T15:20:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Brahian Ferreira, el primer refuerzo de Daniel Garnero...",
    "at": "2026-12-15T15:30:34Z",
@@ -7807,6 +7764,26 @@
    "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
    "at": "2026-12-17T15:10:37Z",
    "status": "encolada"
+  },
+  {
+   "title": "El capitán Nani Santander se despide del Quinceno FC",
+   "at": "2026-12-17T15:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
+   "at": "2026-12-17T15:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A la espera de Guillermo, el plantel de Racing se reencontró en el Cilindro y volvió a los entrenamientos",
+   "at": "2026-12-17T15:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"",
+   "at": "2026-12-17T15:30:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
