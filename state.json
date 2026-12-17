@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T04:58:57Z",
+ "updated_at": "2026-12-17T05:00:52Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002152,
+  "ia_costo_lista_usd": 0.002919,
   "apifootball_remaining": 98,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 4
+  "news_classified": 5
  },
  "tasks": {
   "maintenance": {
@@ -2513,19 +2513,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-mFTqsnOp4bCZz0YdGf+6pjmD7jM\"",
-   "modified": "Thu, 17 Dec 2026 04:57:03 GMT",
+   "etag": "W/\"298e8-ZFUKdzJpuExKcm9sNUFd2LVL8nc\"",
+   "modified": "Thu, 17 Dec 2026 04:59:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"224a-Na9nicN9woRWInv5oPMVwRm0hi0\"",
+   "etag": "W/\"224a-SNoWub66kRRhb/WcnL0tqsWc8+c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "marca": {
@@ -2533,7 +2533,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "as": {
@@ -2541,7 +2541,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "espn": {
@@ -2557,7 +2557,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "as_int": {
@@ -2565,15 +2565,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a0645291501efac666f968f4651bd500\"",
-   "modified": "Thu, 17 Dec 2026 04:30:21 GMT",
+   "etag": "W/\"c5f3b5e85218f52603ab03e763ace1df\"",
+   "modified": "Thu, 17 Dec 2026 05:00:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "bbc": {
@@ -2581,7 +2581,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -2589,23 +2589,23 @@
    "modified": "Thu, 17 Dec 2026 04:57:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d6ea-KdmEYQ929lbgADZYnRzX65YC/d0\"",
-   "modified": "Thu, 17 Dec 2026 04:55:09 GMT",
+   "etag": "W/\"7d6ea-dpAwkcPK7vC8diCCSabX68pM0w0\"",
+   "modified": "Thu, 17 Dec 2026 04:59:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-17T04:58:55Z",
+   "last_try_at": "2026-12-17T05:00:48Z",
    "alerted": false
   }
  },
@@ -2947,7 +2947,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -3769,21 +3769,6 @@
  },
  "publish_blocked_until": "2026-12-17T05:30:55Z",
  "recent_titles": [
-  {
-   "title": "Cubarsí: por encima de todo, un gran futbolista",
-   "at": "2026-12-15T05:00:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La mezcla entre Piqué y Puyol",
-   "at": "2026-12-15T05:00:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ibai, un 'bielsista' en Zaragoza: \"Le gusta más entrenar que jugar\"",
-   "at": "2026-12-15T05:00:44Z",
-   "status": "descartada"
-  },
   {
    "title": "El Barça recibe hoy al Jaén tras el KO en Palma",
    "at": "2026-12-15T05:40:28Z",
@@ -7402,6 +7387,11 @@
   {
    "title": "UPCN San Juan venció a Ciudad y se convirtió en el máximo ganador de la Copa ACLAV",
    "at": "2026-12-17T04:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Con Haaland, como con Rodri",
+   "at": "2026-12-17T05:00:48Z",
    "status": "descartada"
   }
  ],
