@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T17:40:28Z",
+ "updated_at": "2026-12-17T17:50:52Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.033785,
+  "ia_costo_lista_usd": 0.034933,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -41,7 +41,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 50
+  "news_classified": 52
  },
  "tasks": {
   "maintenance": {
@@ -2068,45 +2068,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T19:49:09Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T19:49:09Z",
-    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Bayern"
-     ],
-     "published": "2026-12-17T13:49:09Z",
-     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -2225,46 +2186,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-17T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-17T18:30:00Z",
-    "title": "Olimpia y sus tres Libertadores",
-    "high": false,
-    "topic_key": "olimpia-tres-libertadores",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia y sus tres Libertadores",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "Es el club paraguayo con más Copas Libertadores."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "dato",
-     "fondos": [
-      "Club Olimpia supporters",
-      "Estadio Manuel Ferreira",
-      "Club Olimpia 2002",
-      "Estadio Defensores del Chaco"
-     ],
-     "topic_key": "olimpia-tres-libertadores"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261217",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -2322,6 +2243,85 @@
     },
     "n_slides": 1,
     "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-17T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-17T18:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T19:49:09Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T19:49:09Z",
+    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Bayern"
+     ],
+     "published": "2026-12-17T13:49:09Z",
+     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
+    }
    }
   }
  ],
@@ -2886,19 +2886,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3607c-6c1P7L6f0rKGrC9a2HWdbovlF9A\"",
-   "modified": "Thu, 17 Dec 2026 15:28:24 GMT",
+   "etag": "W/\"345c5-lLwRkMRHsRBYdr2F6YbiVp8LC4E\"",
+   "modified": "Thu, 17 Dec 2026 17:47:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ec-Ydd3BOrIs94pq2ZCwTcRXyYK/BU\"",
+   "etag": "W/\"23e2-bbjFYZRQRuSe2KuDM9SLU+YpHHI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "marca": {
@@ -2906,15 +2906,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bbc2-lLa89r34PO57M1ewgxu05AVwGEU\"",
+   "etag": "W/\"bc6c-VjuT4WNV0+pdwySJxpAZIf9+Asc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "espn": {
@@ -2930,23 +2930,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"495f-jjr2PsIB5O86WGQRF/6rs0UrcJ8\"",
+   "etag": "W/\"49c9-rzrzTSGkjU1nVKggs/1r6jbZZRo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"19fe1d52f51450f0a8e815f04f317f61\"",
-   "modified": "Thu, 17 Dec 2026 15:00:18 GMT",
+   "etag": "W/\"0fa2b6f4ef4a9f6c9b2ffb78e50dc220\"",
+   "modified": "Thu, 17 Dec 2026 17:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2954,23 +2954,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1a1cf-HzM+KP+LXJ6oxnPRCXc8HxhAE28\"",
-   "modified": "Thu, 17 Dec 2026 15:30:00 GMT",
+   "etag": "W/\"1a25c-pbWXRK0YnFs8q1cE2zZbADyomHc\"",
+   "modified": "Thu, 17 Dec 2026 17:49:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"68efd-54pkBykHPMaNeCPeu+Q+gIoUJb8\"",
-   "modified": "Thu, 17 Dec 2026 15:28:53 GMT",
+   "etag": "W/\"7223c-IZma1LXmDCKW8ClpDysKJ6P7Ojo\"",
+   "modified": "Thu, 17 Dec 2026 17:47:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -2978,7 +2978,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T15:30:30Z",
+   "last_try_at": "2026-12-17T17:50:38Z",
    "alerted": false
   }
  },
@@ -3321,7 +3321,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 34,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -4235,311 +4235,6 @@
  },
  "publish_blocked_until": "2026-12-17T17:50:57Z",
  "recent_titles": [
-  {
-   "title": "Brahian Ferreira, el primer refuerzo de Daniel Garnero...",
-   "at": "2026-12-15T15:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La contundente definición de Ander Herrera para los hinchas de Boca: \"No están locos, yo los llamo dementes...\"",
-   "at": "2026-12-15T15:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ponzio, íntimo: del \"los cagones no hacen historia\" al \"puteame por dentro\" a Borré y la banca a Martínez Quarta",
-   "at": "2026-12-15T15:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
-   "at": "2026-12-15T15:31:11Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Pochettino, bajo fuego: las duras críticas de la prensa inglesa al DT del Manchester United",
-   "at": "2026-12-15T15:30:34Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Paco López, nuevo entrenador del Málaga CF",
-   "at": "2026-12-15T15:40:40Z",
-   "status": "encolada"
-  },
-  {
-   "title": "La Comisión Europea estudia investigar al Real Madrid por posibles ayudas públicas ilegales",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Valverde: decisión definitiva",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Piqué, Busquets y Javi Martínez aprenden del Espanyol",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis refuerza la seguridad en las casas de sus futbolistas",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Matarazzo: “En la Copa, cada partido es como una final”",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Borja Iglesias, el problema interminable",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De 1,5 a 20 millones de euros: Javi Hernández se dispara",
-   "at": "2026-12-15T15:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lío en el Feyenoord: Van Bronckhorst deja el club",
-   "at": "2026-12-15T15:50:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cerro Porteño: Pablo Vegetti, regularidad y goles",
-   "at": "2026-12-15T15:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se retiró Luciano Lollo: el verdugo que mandó a River a la B y que ganó una Libertadores con el Millonario",
-   "at": "2026-12-15T15:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Enrique, antes de la Intercontinental contra Mamelodi Sundowns: \"Esperábamos a Palmeiras\" y \"no hay favorito\"",
-   "at": "2026-12-15T15:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Medida revolucionaria de los futbolistas con FIFA",
-   "at": "2026-12-15T15:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Esto es la Premier y esto es el Real Madrid: tremendo alegato de Neville con un final apoteósico",
-   "at": "2026-12-15T16:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hamilton agradece a Vasseur que “siempre” creyera en él",
-   "at": "2026-12-15T16:10:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La corrección de la Liga Profesional sobre el gol anulado a Central en la final contra River",
-   "at": "2026-12-15T16:10:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lopetegui no olvida al Sevilla: “Es el primer equipo que veo”",
-   "at": "2026-12-15T16:10:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Nosotros vamos sin presión, igual que el día del Celta\"",
-   "at": "2026-12-15T16:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Seguro que Balaídos será una caldera y va a ser un gran partido\"",
-   "at": "2026-12-15T16:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El posible motivo por el cual Xabi Alonso no cuenta con Estevao",
-   "at": "2026-12-15T16:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Es un orgullo enfrentarte al equipo con el que juegas en el FIFA\"",
-   "at": "2026-12-15T16:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gonza avisa al Atlético: \"Hay que jugar el partido con otras bazas que ellos no van a tener\"",
-   "at": "2026-12-15T16:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vozinha recordó el partido frente a Argentina: \"Todavía me duele\" y \"sentíamos que podíamos ganarlo\"",
-   "at": "2026-12-15T16:20:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia: Lentinelly, franjeado hasta el 2029",
-   "at": "2026-12-15T16:20:34Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Qué dijo Simeone sobre el presente del Atlético de Madrid y los rumores sobre su futuro: del \"hicimos autocrítica\" a \"lo único que le importa a la gente es que el equipo gane\"",
-   "at": "2026-12-15T16:30:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Facundo Medina: \"Contento por River\", las apuestas con Equi y Balerdi por Boca y el guiño a Demichelis",
-   "at": "2026-12-15T16:30:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diego Martínez ya tiene equipo tras su paso por Huracán: dirigirá a un campeón que jugará la Libertadores",
-   "at": "2026-12-15T16:40:36Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
-   "at": "2026-12-15T16:41:20Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Pau Quesada: \"El margen de recuperación es el que nos han dejado\"",
-   "at": "2026-12-15T16:40:36Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Trofeo de Campeones se adelantó de horario: los motivos",
-   "at": "2026-12-15T16:50:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Relatora de la ONU pide a Lula “salvar la vida” de futbolista brasileña presa en Rusia",
-   "at": "2026-12-15T16:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "QPR boss wants VAR in Championship for specific scenarios",
-   "at": "2026-12-15T16:50:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ‘sueño prohibido’ de Arbeloa deslumbra",
-   "at": "2026-12-15T17:00:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Elegí a la Futbolista Paraguaya del año",
-   "at": "2026-12-15T17:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Zamora CF - Real Betis, en directo | Copa del Rey",
-   "at": "2026-12-15T17:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Renato Gaúcho renueva con Gremio tras evitar descenso en el Brasileirão",
-   "at": "2026-12-15T17:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tati Buljubasich fue presentado como nuevo Director Deportivo de Central y habló sobre su DT para el 2027",
-   "at": "2026-12-15T17:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "CE Europa - Málaga, en directo | Copa del Rey",
-   "at": "2026-12-15T17:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Durísima propuesta de sanción para el Betis",
-   "at": "2026-12-15T17:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mensaje desde Italia: \"Y ahora construyamos a nuestro Cubarsí\"",
-   "at": "2026-12-15T17:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Why Liverpool and Iraola must restore Anfield fear factor",
-   "at": "2026-12-15T17:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Getafe utilizará la lesión de larga duración de Juanmi para fichar",
-   "at": "2026-12-15T17:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tobías Andrada: el \"plus\" de jugar como hincha de River y el Súper consejo que le dio Enzo Pérez",
-   "at": "2026-12-15T17:20:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Europa - Málaga, en directo | Sigue el partido de la Copa del Rey, en vivo",
-   "at": "2026-12-15T17:30:25Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Enrique: “Jugar contra un club africano no es lo habitual”",
-   "at": "2026-12-15T17:30:25Z",
-   "status": "descartada"
-  },
-  {
-   "title": "CE Europa - Málaga CF, en directo: tercera ronda de Copa del Rey, hoy en vivo",
-   "at": "2026-12-15T17:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Zamora - Betis, hoy en directo: última hora de la Copa del Rey en vivo",
-   "at": "2026-12-15T17:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Guillermo Barros Schelotto no llegaría a estar en el regreso del plantel de Racing al trabajo",
-   "at": "2026-12-15T17:40:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ander y Giménez, sois muy grandes",
-   "at": "2026-12-15T17:40:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Antiviolencia propone el cierre de La Cartuja durante un mes",
-   "at": "2026-12-15T17:40:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La RefCam saca a la luz la toma definitiva del penalti a Mbappé",
-   "at": "2026-12-15T17:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tomás Galván se sumó al debate: ¿vale más el Torneo Clausura o la Copa Sudamericana?",
-   "at": "2026-12-15T17:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético ya sabe el precio de Gustavo Varela: 40 millones",
-   "at": "2026-12-15T17:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "México jugará contra Uruguay su primer partido del 2027",
-   "at": "2026-12-15T17:48:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mayweather, contra las cuerdas: piden forzar su bancarrota por 15 millones",
-   "at": "2026-12-15T17:48:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El impactante accidente que sufrió Tiziano Gravier en un entrenamiento: \"La saqué barata\"",
-   "at": "2026-12-15T17:48:39Z",
-   "status": "descartada"
-  },
   {
    "title": "Le atajó un penal a su novia en el clásico de San Pablo, se lo gritó y dijo \"nuestra relación es fuera de la cancha\"",
    "at": "2026-12-15T18:00:45Z",
@@ -7829,6 +7524,66 @@
    "title": "La Fórmula 1 compartió las salvadas más espectaculares de Franco Colapinto en el 2026 y hasta le puso un nuevo apodo: \"El nuevo maestro...\"",
    "at": "2026-12-17T15:30:34Z",
    "status": "descartada"
+  },
+  {
+   "title": "Sportivo Luqueño presenta su primera incorporación",
+   "at": "2026-12-17T17:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorteo Copa Libertadores 2027: El rival de Recoleta FC en Fase 1",
+   "at": "2026-12-17T17:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Ávila-Real Madrid hoy, en directo: previa de la Copa del Rey, en vivo",
+   "at": "2026-12-17T17:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Andorra - Tenerife, en directo: Copa del Rey, en vivo hoy",
+   "at": "2026-12-17T17:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vondrousova estalla por no poder asistir al Abierto de Australia como espectadora",
+   "at": "2026-12-17T17:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Programa de los cuartos de final del Nacional Interligas",
+   "at": "2026-12-17T17:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "MotoGP: Raúl Fernández reemplaza a Marc Márquez en Ducati",
+   "at": "2026-12-17T17:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Recoleta FC anuncia el fichaje de Diego Churín",
+   "at": "2026-12-17T17:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ex Boca que lamentó su salida del club: \"Hoy hubiera buscado que sea de otra manera\"",
+   "at": "2026-12-17T17:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El emotivo fin de ciclo en el River Camp después de más de dos décadas",
+   "at": "2026-12-17T17:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorteo Copa Libertadores 2027: Libertad, ¿vs. Recoleta FC en...?",
+   "at": "2026-12-17T17:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia llega a un acuerdo con Fernando Cardozo",
+   "at": "2026-12-17T17:50:38Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -8123,6 +7878,29 @@
     "published": "2026-12-17T14:55:37Z",
     "trusted": false,
     "weight": 0.9
+   }
+  },
+  {
+   "title": "Olimpia llega a un acuerdo con Fernando Cardozo",
+   "at": "2026-12-17T17:50:38Z",
+   "feeds": [
+    "abc_deportes"
+   ],
+   "score": 80,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Olimpia",
+    "Fernando Cardozo"
+   ],
+   "item": {
+    "feed": "abc_deportes",
+    "title": "Olimpia llega a un acuerdo con Fernando Cardozo",
+    "link": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/17/olimpia-llega-a-un-acuerdo-con-fernando-cardozo/",
+    "canonical": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/17/olimpia-llega-a-un-acuerdo-con-fernando-cardozo",
+    "summary": "",
+    "published": "2026-12-17T16:23:00Z",
+    "trusted": false,
+    "weight": 1.2
    }
   }
  ],
