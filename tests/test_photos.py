@@ -477,3 +477,29 @@ def test_ilustracion_conceptual_con_colores_del_club_y_sin_foto() -> None:
     html = b.build("NOTICIA", {"slides": [{"titulo": "Cerro ficha", "cuerpo": "x", "dato_destacado": None}]},
                    {"tema_visual": "fichaje", **extra}, key="k")
     assert "ill-protagonista" in html[0] and "ILUSTRACIÓN CONCEPTUAL" in html[0] and "#1E3A8A" in html[0]
+
+
+def _homonimos_ronaldo(sitelinks_hijo: int) -> httpx.MockTransport:
+    base = _handler()
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "www.wikidata.org" and p.get("action") == "wbsearchentities":
+            return httpx.Response(200, json={"search": [{"id": "Q1"}, {"id": "Q2"}]})
+        if req.url.host == "www.wikidata.org":
+            padre, hijo = _human("Q1", "Cristiano Ronaldo"), _human("Q2", "Cristiano Ronaldo")
+            padre["sitelinks"] = {f"w{i}": {} for i in range(150)}
+            hijo["sitelinks"] = {f"w{i}": {} for i in range(sitelinks_hijo)}
+            return httpx.Response(200, json={"entities": {"Q1": padre, "Q2": hijo}})
+        return base.handler(req)
+    return httpx.MockTransport(handle)
+
+
+def test_homonimos_ronaldo_elige_al_claramente_mas_conocido(tmp_path: Path) -> None:
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=_homonimos_ronaldo(3)))
+    assert pf.find("Cristiano Ronaldo") is not None
+
+
+def test_homonimos_ronaldo_parejos_sigue_sin_foto(tmp_path: Path) -> None:
+    pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=_homonimos_ronaldo(120)))
+    assert pf.find("Cristiano Ronaldo") is None

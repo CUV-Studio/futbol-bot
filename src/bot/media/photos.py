@@ -152,6 +152,19 @@ def sketch_effect(img: Any, style: str) -> Any:
     return Image.composite(ink, tone, edges)
 
 
+def _status(exc: Exception) -> str:
+    resp = getattr(exc, "response", None)
+    return str(resp.status_code) if resp is not None else ""
+
+
+def _dominant(matches: list[dict[str, Any]], weights: dict[int, int]) -> list[dict[str, Any]]:
+    """Entre homónimos (p. ej. Cristiano Ronaldo y su hijo) devuelve solo al claramente más conocido:
+    al menos 20 artículos de Wikipedia y 4 veces más que el segundo. Si no, no resuelve nada."""
+    ranked = sorted(matches, key=lambda c: weights.get(id(c), 0), reverse=True)
+    top, second = weights.get(id(ranked[0]), 0), weights.get(id(ranked[1]), 0)
+    return [ranked[0]] if top >= 20 and top >= 4 * max(second, 1) else []
+
+
 class PhotoFinder:
     def __init__(self, index_path: Path, image_dir: Path, client: httpx.Client | None = None,
                  offline: bool = False, colors: tuple[str, str, str] = ("#03160D", "#1C6B43", "#C8F7A0")) -> None:
@@ -210,9 +223,10 @@ class PhotoFinder:
         if not ids:
             return None
         ents = self._get(WIKIDATA, {"action": "wbgetentities", "ids": "|".join(ids),
-                                    "props": "claims|labels|aliases", "languages": "es|en"}).get("entities", {})
+                                    "props": "claims|labels|aliases|sitelinks", "languages": "es|en"}).get("entities", {})
         want = set(fold(name).split())
         matches: list[dict[str, Any]] = []
+        weights: dict[int, int] = {}
         for qid in ids:
             ent = ents.get(qid) or {}
             claims = ent.get("claims") or {}
@@ -223,6 +237,9 @@ class PhotoFinder:
             if not any(want <= set(fold(n).split()) for n in names if n):
                 continue
             matches.append(claims)
+            weights[id(claims)] = len(ent.get("sitelinks") or {})
+        if len(matches) > 1:
+            matches = _dominant(matches, weights) or matches
         if team_qid:
             in_team = [c for c in matches if team_qid in _ids(c, "P54")]
             matches = in_team or matches
@@ -316,7 +333,7 @@ class PhotoFinder:
         if not ids:
             return none
         ents = self._get(WIKIDATA, {"action": "wbgetentities", "ids": "|".join(ids[:50]),
-                                    "props": "claims|labels|aliases", "languages": "es|en"}).get("entities", {})
+                                    "props": "claims|labels|aliases|sitelinks", "languages": "es|en"}).get("entities", {})
         want = set(fold(name).split())
         matches = []
         for qid in ids:
@@ -437,7 +454,7 @@ class PhotoFinder:
                 "q": query, "license": ",".join(OPENVERSE_LICENSES), "source": OPENVERSE_SOURCES,
                 "category": "photograph", "page_size": 30, "mature": "false", "extension": "jpg"})
         except (httpx.HTTPError, ValueError) as exc:
-            log.info("openverse '%s': falló (%s)", query, type(exc).__name__)
+            log.info("openverse '%s': falló (%s %s)", query, type(exc).__name__, _status(exc))
             return []
         out: list[Photo] = []
         for r in data.get("results", []) or []:
