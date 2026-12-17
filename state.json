@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T13:10:29Z",
+ "updated_at": "2026-12-17T13:20:43Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022792,
+  "ia_costo_lista_usd": 0.023926,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 36
+  "news_classified": 38
  },
  "tasks": {
   "maintenance": {
@@ -2461,19 +2461,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32e77-+Z4gXUZkaHVRz1ihuPEIDxceDMo\"",
-   "modified": "Thu, 17 Dec 2026 13:10:04 GMT",
+   "etag": "W/\"32e77-EUQ4wToSUL1MxqhnRPXcY5fxNCc\"",
+   "modified": "Thu, 17 Dec 2026 13:17:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d4-L+kLHl8GOF/Y4BRnExxjVWDaqnA\"",
+   "etag": "W/\"2296-5eJofOPTKQBHgYb3HRrn+40FGKg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "marca": {
@@ -2481,15 +2481,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8b7-FM70eCrRxQfT0BzPBYpir9psKEQ\"",
+   "etag": "W/\"b8ab-OcsFdm4sGYxWvtQJumqGr8aC4Lk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "espn": {
@@ -2505,7 +2505,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "as_int": {
@@ -2513,7 +2513,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2521,7 +2521,7 @@
    "modified": "Thu, 17 Dec 2026 13:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "bbc": {
@@ -2529,23 +2529,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1953d-zmOamWIEo3rf+n+uoam0xHnnEo0\"",
-   "modified": "Thu, 17 Dec 2026 13:08:35 GMT",
+   "etag": "W/\"1953d-5ULTatynmfzvgm/n1SatltvQ/RE\"",
+   "modified": "Thu, 17 Dec 2026 13:19:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6d9ad-tZizBnIrhpRoh1zoK3GByO01KeE\"",
-   "modified": "Thu, 17 Dec 2026 13:10:09 GMT",
+   "etag": "W/\"69e8b-23XuJIkVLTVDA+UlvDQOuy8dYXQ\"",
+   "modified": "Thu, 17 Dec 2026 13:17:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -2553,7 +2553,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T13:10:27Z",
+   "last_try_at": "2026-12-17T13:20:36Z",
    "alerted": false
   }
  },
@@ -2895,7 +2895,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 19,
+    "clasificacion": 20,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -3734,11 +3734,6 @@
  },
  "publish_blocked_until": "2026-12-17T05:30:55Z",
  "recent_titles": [
-  {
-   "title": "La ‘reprimenda’ de Cristiano a sus compañeros antes de un partido por el calentamiento",
-   "at": "2026-12-15T13:20:36Z",
-   "status": "descartada"
-  },
   {
    "title": "El día que Piqué le metió un gol al Barça con el Zaragoza y en Copa del Rey",
    "at": "2026-12-15T13:30:45Z",
@@ -7247,6 +7242,26 @@
   {
    "title": "England's World Cup group stage TV picks revealed",
    "at": "2026-12-17T13:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En medio del litigio, Pavón quedó muy cerca de volver a Talleres",
+   "at": "2026-12-17T13:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gustavo Quinteros, a detalles de cerrar su regreso a Vélez",
+   "at": "2026-12-17T13:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La condición de Tebas para que España le gane el pulso del Mundial a Marruecos: juzguen ustedes mismos",
+   "at": "2026-12-17T13:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fue campeón con Racing, sufrió ludopatía y vuelve al fútbol en Brasil",
+   "at": "2026-12-17T13:20:36Z",
    "status": "descartada"
   }
  ],
