@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T14:31:05Z",
+ "updated_at": "2026-12-17T14:41:10Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.032429,
+  "ia_costo_lista_usd": 0.033126,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 45
+  "news_classified": 46
  },
  "tasks": {
   "maintenance": {
@@ -2047,7 +2047,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 1
+   "errors": 2
   },
   "NEWS:c78fa91a413f6413a8d57114b817935ed081b129": {
    "dedupe_key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
@@ -2902,19 +2902,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3149d-WU3cK45qgzYvKHOiM0NysxD40Jo\"",
-   "modified": "Thu, 17 Dec 2026 14:28:14 GMT",
+   "etag": "W/\"32746-yr95YJ8D7sir6dSuhz0RUtxhM30\"",
+   "modified": "Thu, 17 Dec 2026 14:40:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"239a-R1g2u7NcXxIJfRJAgMq7/U17z/U\"",
+   "etag": "W/\"2374-ZkwKST6gy/wcRPKGTIr1p5JjTuA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "marca": {
@@ -2922,7 +2922,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "as": {
@@ -2930,7 +2930,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "espn": {
@@ -2946,7 +2946,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "as_int": {
@@ -2954,7 +2954,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2962,7 +2962,7 @@
    "modified": "Thu, 17 Dec 2026 14:30:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "bbc": {
@@ -2970,23 +2970,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"17b63-YQpRR0Xoqy2aFHQDlufw+BzYUWg\"",
-   "modified": "Thu, 17 Dec 2026 14:29:12 GMT",
+   "etag": "W/\"18405-M4MjQHIchHz4/dopbqpI48CjBSQ\"",
+   "modified": "Thu, 17 Dec 2026 14:40:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6acc0-ip8PDvEpogY3sgpToQsEn2QJTXo\"",
-   "modified": "Thu, 17 Dec 2026 14:27:32 GMT",
+   "etag": "W/\"6acc0-Ai+Xvbs3KYRCABR1z94tAe2vVVM\"",
+   "modified": "Thu, 17 Dec 2026 14:39:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   },
   "apf_news": {
@@ -2994,7 +2994,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:31:02Z",
+   "last_try_at": "2026-12-17T14:40:59Z",
    "alerted": false
   }
  },
@@ -3336,7 +3336,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 28,
+    "clasificacion": 29,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -4248,7 +4248,7 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T14:31:09Z",
+ "publish_blocked_until": "2026-12-17T15:40:59Z",
  "recent_titles": [
   {
    "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
@@ -7749,6 +7749,26 @@
    "title": "Paco López: \"Entiendo y sé que ahora mismo reina el pesimismo y la negatividad\"",
    "at": "2026-12-17T14:31:05Z",
    "status": "descartada"
+  },
+  {
+   "title": "Jódar, Davidovich y Etcheverry, protagonistas de las mejores remontadas de 2026",
+   "at": "2026-12-17T14:41:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Con River y Boca protagonistas, cuáles son los jugadores más valiosos del fútbol argentino",
+   "at": "2026-12-17T14:41:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rangers' Neil out for two months after operation",
+   "at": "2026-12-17T14:41:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Thiago Servín a Universidad Católica: ¿por cuánto tiempo firmó?",
+   "at": "2026-12-17T14:40:59Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8025,7 +8045,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-17T14:21:09Z"
+  "2026-12-17T14:21:09Z",
+  "2026-12-17T14:40:59Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
