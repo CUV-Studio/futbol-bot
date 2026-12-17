@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T14:04:55Z",
+ "updated_at": "2026-12-17T14:18:26Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.028204,
+  "ia_costo_lista_usd": 0.031271,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
-  "news_classified": 40
+  "approvals_sent": 3,
+  "news_classified": 43
  },
  "tasks": {
   "maintenance": {
@@ -2044,9 +2044,196 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:c78fa91a413f6413a8d57114b817935ed081b129": {
+   "dedupe_key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-17T14:18:09Z",
+   "updated_at": "2026-12-17T14:18:18Z",
+   "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
+   "priority_score": 77,
+   "high": false,
+   "expires_at": "2026-12-17T19:34:25Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Cerveza en los estadios",
+      "cuerpo": "Javier Tebas habló sobre la venta de cerveza de cara al Mundial de 2030.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El debate por la venta",
+      "cuerpo": "El presidente de LaLiga afirmó que están en desventaja y se necesita una excepción para el torneo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Ingresos millonarios",
+      "cuerpo": "La FIFA busca mantener las ventas como ocurrió en la edición de 2026.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.",
+    "hashtags": [
+     "Mundial2030",
+     "JavierTebas",
+     "LaLiga",
+     "España",
+     "FútbolInternacional",
+     "FIFA"
+    ],
+    "datos_usados": [
+     "Declaraciones de Javier Tebas sobre la venta de cerveza",
+     "Mundial de 2030 organizado por España, Portugal y Marruecos",
+     "Datos de ingresos por cerveza en el Mundial de 2026"
+    ]
+   },
+   "data": {
+    "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
+    "summary": "El Mundial de 2030 que organizan España , Portugal y Marruecos está a la vuelta de la esquina y la FIFA ya va dando pasos adelante en las sedes para confirmar que todo va en el punto en el que debe ir.&nbsp;",
+    "source_label": "Último momento",
+    "fuentes": [
+     "mundo_deportivo"
+    ],
+    "categoria": "otro",
+    "entidades": [
+     "Mundial"
+    ],
+    "published": "2026-12-17T13:34:25Z",
+    "texto_fuente": "El Mundial de 2030 que organizan España, Portugal y Marruecos está a la vuelta de la esquina y la FIFA ya va dando pasos adelante en las sedes para confirmar que todo\nEl Mundial de 2030 que organizan España , Portugal y Marruecos está a la vuelta de la esquina y la FIFA ya va dando pasos adelante en las sedes para confirmar que todo va en el punto en el que debe ir.\nActualmente el gran debate es donde se jugará la final. Marruecos está haciendo una fuerte presión a la FIFA para que sea en el estadio Hassan II que se está construyendo en Casablanca, que será el que tendrá más capacidad del mundo con 120.000 asientos , más que el Santiago Bernabéu (84.000) y el Spotify Camp Nou una vez esté terminado (105.000) .\nMientras se da este debate, hay otro menor que ocupa casi en exclusiva al fútbol español: el consumo de cervezas en los estadios. Una norma que se retoma a octubre de 1990, cuando en la Ley 10/1990 del 15 de octubre se prohibió la venta y consumo de alcohol en instalaciones donde se llevaba a cabo prácticas deportivas. Algo que se reforzó en julio del 2007 en el BOE.\nUna norma que parece que deberá quedar en suspense durante el Mundial, que obliga al país organizador a vender cerveza con graduación y que cuenta con el visto bueno de personalidades como Javier Tebas.\n\"Hombre claro. Es verdad, es una de las condiciones para tener el Mundial. Tendrá que haber una excepción o hacer algo. Queremos que se venda como sucede en la mayoría de espectáculos deportivos de Europa. Estamos en una franca desventaja\" , declaró el presidente de LaLiga en unas declaraciones que recogió El Chiringuito.\nLa venta de cerveza no es un tema menor para la FIFA, que es consciente que es una gran fuente de ingresos en una competición como el Mundial, como se refleja en los datos que se manejan de la edición de este 2026 de Estados Unidos, México y Canadá.\nSegún las estadísticas, se vendieron un total de 5,5 millones de cervezas , una media de 52.000 por encuentro y a un precio de entre 16-18$. Eso se traduce en unos ingresos por la venta de cerveza de unos 82 millones de euros , cifra a la que no va a renunciar la FIFA en el Mundial de 2030.",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/mundial/20261217/1004264240/javier-tebas-presidente-laliga-claro-quiero-venda-cerveza-estadios-unica-liga-europa-no-desventaja.html",
+    "women": false
+   },
+   "caption_ig": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Mundial2030 #JavierTebas #LaLiga #España #FútbolInternacional #FIFA\n\n📷 Fotos (editadas): autor desconocido (Public domain); Josepabloply (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Mundial2030 #JavierTebas #LaLiga\n\n📷 Fotos (editadas): autor desconocido (Public domain); Josepabloply (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "D4CF",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_c78fa91a413f6413a8d57114b817935ed081b129/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_c78fa91a413f6413a8d57114b817935ed081b129/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_c78fa91a413f6413a8d57114b817935ed081b129/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-c78fa91a413f6413a8d57114b817935ed081b129/1-1797517098.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-c78fa91a413f6413a8d57114b817935ed081b129/2-1797517100.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-c78fa91a413f6413a8d57114b817935ed081b129/3-1797517102.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "d4cf574ac258",
+   "approval_msg_id": 819,
+   "approval_sent_at": "2026-12-17T14:18:26Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
+  {
+   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T19:49:09Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T19:49:09Z",
+    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Bayern"
+     ],
+     "published": "2026-12-17T13:49:09Z",
+     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T20:00:42Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T20:00:42Z",
+    "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+     "summary": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Bayern",
+      "Bayern Munich"
+     ],
+     "published": "2026-12-17T14:00:42Z",
+     "texto_fuente": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.\nLewandowski, actual Chicago Fire, se mostró optimista ante un hipotético regreso al Bayern Munich. (REUTERS)\nMientras Vincent Kompany se las ingenia para armar el ataque del Bayern Munich ante la cantidad de bajas que sufrió en las últimas semanas, desde Polonia apareció una alternativa que ilusiona a más de un hincha bávaro. En pleno receso de la MLS, Robert Lewandowski manifestó públicamente su predisposición a regresar al club en el que brilló durante casi una década.\nDurante un evento realizado en Varsovia, en el que se inauguró un mural en su honor, el actual delantero del Chicago Fire fue consultado sobre las dificultades que atraviesa su ex equipo. \"Mi primera reacción fue: claro, ¿por qué no ayudar? Tengo muy buenos recuerdos del Bayern y le debo mucho a ese club\" , reconoció.\nLewandowski on a possible return to Bayern: “I knew from the outset what the situation was. On the other hand, I made it clear that if they needed me, I was available and would be more than happy to help. Obviously, I was aware of the circumstances and understood what the… pic.twitter.com/6vsfog3Op1\nNo obstante, Max Eberl, director deportivo del elenco bávaro, había descartado esa posibilidad : \"Robert es un delantero excepcional que ha hecho cosas fantásticas por el Bayern. Pero no tenemos intención de incluirlo en la plantilla \", sostuvo en diálogo con Welt am Sonntag.\nEl principal dolor de cabeza de Kompany es la ausencia de Harry Kane , actual Balón de Oro, quien sufrió una rotura de los ligamentos de la sindesmosis de su tobillo izquierdo en el empate por 1-1 ante el Colonia, el pasado 20 de noviembre. El ex Tottenham recién estaría en condiciones de reaparecer entre febrero y marzo del próximo año .\nA esa baja se sumaron las de Jamal Musiala e Ismael Saibari, mientras que Serge Gnabry, Luis Díaz y Michael Olise también arrastraron problemas físicos en las últimas semanas . La buena noticia es que Saibari dejó atrás las muletas y comenzó a realizar ejercicios de recuperación , aunque todavía deberá esperar para entrenarse con normalidad junto a sus compañeros.\n𝑮𝒐𝒐𝒅 𝒏𝒆𝒘𝒔 von der Säbener Straße 😊 Ismael Saibari konnte am Donnerstagvormittag erstmals nach seinem Syndesmosebandriss wieder ein Lauftraining absolvieren 💪 Schön dich wieder auf dem Rasen zu sehen, Isi! 🥰 pic.twitter.com/S5iLj",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/robert-lewandowski-vuelta-bayern-munich-lesiones-delanteros_0_9KfQb5Mj8u.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/robert-lewandowski-vuelta-bayern-munich-lesiones-delanteros_0_9KfQb5Mj8u.html"
+    }
+   }
+  },
   {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261217",
    "pillar": "HISTORIA_DATO",
@@ -2679,19 +2866,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32289-LbqUwSu8BlfUaPgwZb75oNne7IM\"",
-   "modified": "Thu, 17 Dec 2026 13:57:25 GMT",
+   "etag": "W/\"3149d-SwP+BbfFuytqv6KTM03K9UK+SZM\"",
+   "modified": "Thu, 17 Dec 2026 14:03:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d9-ZdNSzsKGgye1a6V49I5mD0tgm30\"",
+   "etag": "W/\"22be-FaDrLTuuAboW+oexcpqhB7s7jJo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "marca": {
@@ -2699,7 +2886,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "as": {
@@ -2707,7 +2894,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "espn": {
@@ -2723,7 +2910,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "as_int": {
@@ -2731,15 +2918,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"62afe389af7ba4e17b98953eafcf27c3\"",
-   "modified": "Thu, 17 Dec 2026 13:31:05 GMT",
+   "etag": "W/\"6b74b0e5eaa7d9d2c5ddf4c9a8fa9e12\"",
+   "modified": "Thu, 17 Dec 2026 14:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "bbc": {
@@ -2747,31 +2934,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1894f-DyIWOBNNS8jTAVYD8IX9uLqhA84\"",
-   "modified": "Thu, 17 Dec 2026 14:00:15 GMT",
+   "etag": "W/\"17b63-ZpGe/gniHXvNBEV4BlYWTAe5F8A\"",
+   "modified": "Thu, 17 Dec 2026 14:02:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"68f9d-weSsNl5g8VYZqCEXQtU8r6/AD2A\"",
-   "modified": "Thu, 17 Dec 2026 13:58:36 GMT",
+   "etag": "W/\"694fc-0vckP4qQX7wjHbejNaNJsGR/Hpo\"",
+   "modified": "Thu, 17 Dec 2026 14:05:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T14:00:35Z",
+   "last_try_at": "2026-12-17T14:10:43Z",
    "alerted": false
   }
  },
@@ -3113,16 +3300,16 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 24,
-    "redaccion": 7
+    "clasificacion": 27,
+    "redaccion": 11
    },
    "gemini-3.8-flash": {
-    "redaccion": 8
+    "redaccion": 11
    }
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 2,
+   "heuristica": 5,
    "plantilla": 1
   }
  },
@@ -3986,53 +4173,55 @@
      "Declaración de Sakala señalando que Cristiano Ronaldo es el mejor jugador de todos los tiempos y que creció mirando sus videos"
     ]
    }
+  },
+  "14281ecfdf98d1fd5bf05f1b1f33d19dde14202c": {
+   "at": "2026-12-17T14:18:09.524682+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Cerveza en los estadios",
+      "cuerpo": "Javier Tebas habló sobre la venta de cerveza de cara al Mundial de 2030.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El debate por la venta",
+      "cuerpo": "El presidente de LaLiga afirmó que están en desventaja y se necesita una excepción para el torneo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Ingresos millonarios",
+      "cuerpo": "La FIFA busca mantener las ventas como ocurrió en la edición de 2026.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.",
+    "hashtags": [
+     "Mundial2030",
+     "JavierTebas",
+     "LaLiga",
+     "España",
+     "FútbolInternacional",
+     "FIFA"
+    ],
+    "datos_usados": [
+     "Declaraciones de Javier Tebas sobre la venta de cerveza",
+     "Mundial de 2030 organizado por España, Portugal y Marruecos",
+     "Datos de ingresos por cerveza en el Mundial de 2026"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-17T05:30:55Z",
  "recent_titles": [
   {
-   "title": "Calendario de la Primera B 2027, el tercer nivel de nuestro fútbol",
-   "at": "2026-12-15T14:00:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Refuerzos y más: los pibes de Boca Predio que se sumarán al plantel del Vasco en 2027",
-   "at": "2026-12-15T14:00:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Es una de las joyas de Racing y fue consolado tras perder una una final... ¡contra su propio club!",
-   "at": "2026-12-15T14:10:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "The clubs that have never been relegated from Premier League",
-   "at": "2026-12-15T14:10:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un 2026 horribilis en el RCDE Stadium",
-   "at": "2026-12-15T14:10:29Z",
-   "status": "descartada"
-  },
-  {
    "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
    "at": "2026-12-15T14:11:10Z",
    "status": "encolada"
   },
   {
-   "title": "Lamine Yamal se convierte en el jugador más caro de la historia",
-   "at": "2026-12-15T14:10:29Z",
-   "status": "encolada"
-  },
-  {
    "title": "Sentido último adiós a Pablo Ornaque",
    "at": "2026-12-15T14:11:10Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Sentido último adiós a Pablo Ornaque",
-   "at": "2026-12-15T14:10:29Z",
    "status": "encolada"
   },
   {
@@ -7494,6 +7683,56 @@
    "title": "Perdió contra Cristiano Ronaldo, pero se llevó el regalo que siempre soñó: la reacción de Fashion Sakala",
    "at": "2026-12-17T14:00:35Z",
    "status": "encolada"
+  },
+  {
+   "title": "Mercado: Racing busca alternativas tras el no de Pavón",
+   "at": "2026-12-17T14:10:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Edgar: \"Estamos mucho más cerca de ganar que de no hacerlo\"",
+   "at": "2026-12-17T14:10:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ya hay decisión en el Nápoles sobre Allegri",
+   "at": "2026-12-17T14:10:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis traslada a La Cartuja su tradicional fiesta navideña con la cantera",
+   "at": "2026-12-17T14:10:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+   "at": "2026-12-17T14:11:47Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+   "at": "2026-12-17T14:10:43Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+   "at": "2026-12-17T14:11:47Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+   "at": "2026-12-17T14:10:43Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
+   "at": "2026-12-17T14:11:47Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
+   "at": "2026-12-17T14:10:43Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -7959,7 +8198,10 @@
   "Nueva Olla azulgrana.jpg": "2026-12-16",
   "propia:paris-saint-germain/20261216-182049-AQADuQ1r.jpg": "2026-12-16",
   "Avropa Liqası Muzeyi Bakıda 39.jpg": "2026-12-17",
-  "Pages artwork - Bearwood School - 2015-08-17 - Andy Mabbett - 220.JPG": "2026-12-17"
+  "Pages artwork - Bearwood School - 2015-08-17 - Andy Mabbett - 220.JPG": "2026-12-17",
+  "Brasil campeón en el Mundial 1962, Estadio, 1962-07-05 (997).jpg": "2026-12-17",
+  "Afiche Concurso Estadio Único Sede Mundial 1978 - Diario El Día 1978.jpg": "2026-12-17",
+  "Estadio Atanasio Girardot en la Copa Mundial de la FIFA sub 20.jpg": "2026-12-17"
  },
  "visual_feedback": {
   "partido": {
