@@ -7,6 +7,8 @@ import re
 import unicodedata
 from typing import Any
 
+from ..lang import english_fragments
+from ..women import mentions_women
 from .hooks import MAX_HOOK_CHARS, check_hook, hook_line
 from .schemas import Pieza
 
@@ -129,6 +131,11 @@ def validate_piece(piece: Pieza, *, expected_slides: tuple[int, ...], data: dict
     filler = placeholder_text(visible)
     if filler:
         errors.append(f"texto de relleno prohibido: «{filler}» (si falta un dato, no se menciona)")
+    ingles = english_fragments(visible)
+    if ingles:
+        errors.append(f"texto en inglés: «{ingles[0][:60]}». Traducí TODO al español rioplatense (titular, cuerpo y caption)")
+    if data.get("women") and piece.slides and not mentions_women(piece.slides[0].titulo + " " + piece.caption):
+        errors.append("es fútbol femenino y el titular o el gancho no lo dicen: empezá el titular con «Femenino:»")
     unknown = sorted({n for n in _numbers(visible) if n not in allowed})
     if unknown:
         errors.append(f"números que no están en los datos: {', '.join(unknown[:10])}")
@@ -159,7 +166,7 @@ COMMON_CAPS = {
     "este", "esta", "estos", "estas", "ese", "esa", "qué", "quién", "cómo", "cuándo", "dónde", "cuál", "así",
     "final", "gol", "goles", "partido", "fútbol", "futbol", "último", "ultimo", "momento", "más", "mas",
     "contexto", "fuente", "seguinos", "comentá", "comenta", "contanos", "opinás", "opinas", "atención",
-    "oficial", "confirmado", "urgente", "dt", "var", "copa", "liga", "torneo", "campeón", "campeon", "técnico",
+    "femenino", "femenina", "oficial", "confirmado", "urgente", "dt", "var", "copa", "liga", "torneo", "campeón", "campeon", "técnico",
     # sustantivos comunes que abren frase ("Victoria ante…", "Derrota en…")
     "victoria", "derrota", "empate", "triunfo", "goleada", "clasico", "clásico", "histórico", "historico",
     "gran", "nuevo", "nueva", "otra", "otro", "doble", "triple", "primer", "primera", "segunda", "tercera",

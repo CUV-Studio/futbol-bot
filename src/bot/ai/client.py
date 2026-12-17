@@ -11,6 +11,7 @@ from typing import Any, Protocol
 
 import anthropic
 
+from ..lang import check_spanish
 from ..pillars.base import Candidate
 from . import usage as usage_log
 from .hooks import rotate, writer_prompt
@@ -519,6 +520,8 @@ class TemplateWriter:
                 f"{CIERRE_NOTICIA[(pick // 7) % len(CIERRE_NOTICIA)]}"
             ents = [_tag(str(e))[:30] for e in d.get("entidades", []) or []]
             tags = [*[e for e in ents if e][:4], "futbol", "noticias", "ultimomomento", "deportes", "futbolpy"]
-        return Pieza(pilar=p, slides=slides, caption=caption[:2000],
-                     hashtags=[t for t in dict.fromkeys(tags) if t][:10] or ["futbol"] * 5,
-                     datos_usados=["plantilla sin IA"])
+        piece = Pieza(pilar=p, slides=slides, caption=caption[:2000],
+                      hashtags=[t for t in dict.fromkeys(tags) if t][:10] or ["futbol"] * 5,
+                      datos_usados=["plantilla sin IA"])
+        check_spanish(piece)   # la plantilla copia la fuente: si está en inglés, no sale (PiezaEnIngles)
+        return piece
