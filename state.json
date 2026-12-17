@@ -144,7 +144,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-16",
+   "last_done_date_py": "2026-12-17",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -154,6 +154,11 @@
    "last_attempt_at": null
   },
   "monitor_11": {
+   "last_done_date_py": "2026-12-17",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "relato_3_20": {
    "last_done_date_py": "2026-12-17",
    "attempts": 0,
    "last_attempt_at": null
@@ -2294,7 +2299,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -2310,7 +2315,71 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "RELATO:man-united-crisis-2026:2026-12-17",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 45,
+   "expires_at": "2026-12-18T02:00:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "RELATO:man-united-crisis-2026:2026-12-17",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 45,
+    "expires_at": "2026-12-18T02:00:00Z",
+    "title": "Manchester United, en zona de descenso",
+    "high": false,
+    "topic_key": "man-united-crisis-2026",
+    "entity": "club-manchester-united",
+    "template": "historia",
+    "data": {
+     "formato": "relato",
+     "serie": "crisis",
+     "serie_label": "Crisis",
+     "tema": "Manchester United, en zona de descenso",
+     "gancho": "De volver a la Champions a pelear abajo",
+     "pregunta": "¿Pochettino lo salva o el United desciende?",
+     "facts": [
+      "En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.",
+      "Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.",
+      "Con Carrick terminó tercero, con 71 puntos, y volvió a la Champions League.",
+      "En 2026-27 ganó 1 de sus primeros 10 partidos de liga y Carrick fue despedido en noviembre.",
+      "Mauricio Pochettino asumió el 18 de noviembre y perdió sus 3 primeros partidos de liga, algo que no pasaba desde 1921.",
+      "Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos."
+     ],
+     "titulos": [
+      "Un año para olvidar",
+      "El cambio de enero",
+      "La resurrección",
+      "El derrumbe",
+      "Un récord de 1921",
+      "Hoy, penúltimo"
+     ],
+     "fuente": "Wikipedia, Goal, Daily Jagran, ESPN",
+     "urls": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
+      "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-manager-usmnt-liverpool/bltce123719a1128621",
+      "https://www.thedailyjagran.com/sports/news/manchester-united-crisis-relegation-deepens-after-newcastle-loss-mauricio-pochettino-makes-unwanted-history-after-consecutive-defeats-10338681",
+      "https://www.espn.com/soccer/report/_/gameId/401879207"
+     ],
+     "fecha_datos": "13/12/2026",
+     "foto": null,
+     "equipo": "Manchester United",
+     "entity": "club-manchester-united",
+     "fondos": [
+      "Old Trafford",
+      "Old Trafford stadium interior",
+      "Manchester United supporters"
+     ],
+     "topic_key": "man-united-crisis-2026"
+    },
+    "n_slides": 8,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
