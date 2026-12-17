@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T20:50:41Z",
+ "updated_at": "2026-12-17T21:00:45Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -52,6 +52,10 @@
    },
    {
     "key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
     "reason": "caducado en cola"
    }
   ],
@@ -2363,45 +2367,6 @@
     "n_slides": 1,
     "meta": {}
    }
-  },
-  {
-   "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T20:52:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T20:52:00Z",
-    "title": "Susto en el entreno del Bayern: un enmascarado trepa una torre de 10 metros y exige hablar",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Susto en el entreno del Bayern: un enmascarado trepa una torre de 10 metros y exige hablar",
-     "summary": "El Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre completamente encapuchado escaló una torre de iluminación de unos diez metros de altura y exigió hablar con Joshua Kimmich y Vincent Kompany, provocando un amplio despliegue de los servicios de emergencia.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Bayern"
-     ],
-     "published": "2026-12-17T14:52:00Z",
-     "texto_fuente": "El Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre\nEl Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre completamente encapuchado escaló una torre de iluminación de unos diez metros de altura y exigió hablar con Joshua Kimmich y Vincent Kompany, provocando un amplio despliegue de los servicios de emergencia.\nTanto el capitán como el entrenador del conjunto bávaro accedieron a su petición y se acercaron para hablar con él. La escena obligó a movilizar a la policía, los bomberos y agentes de la policía judicial, además de un equipo especializado en rescates en altura y una unidad especial de intervención (SEK).\nLa situación generó una importante preocupación por la integridad del individuo. Según publica 'Bild', el hombre se habría vertido un líquido de una botella sobre uno de sus brazos y habría amenazado con prenderse fuego utilizando un mechero. Ante el riesgo de que pudiera precipitarse desde la torre, los bomberos instalaron un colchón hinchable en la zona inferior como medida preventiva.\nPor el momento, se desconocen los motivos que llevaron al hombre a protagonizar este episodio y qué pretendía conseguir con su encuentro con Kimmich y Kompany. El incidente alteró el inicio de la sesión del Bayern, que se encontraba preparando su último compromiso del año en la Bundesliga, este viernes ante el Werder Bremen.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html"
-    }
-   }
   }
  ],
  "topics": {
@@ -2998,19 +2963,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"382cb-VSxBS7/RtTD43+rlRsfQ0sAOgko\"",
-   "modified": "Thu, 17 Dec 2026 20:48:47 GMT",
+   "etag": "W/\"38c6c-xfeR/fLBmYChZNB51/ERcvcjPk4\"",
+   "modified": "Thu, 17 Dec 2026 21:00:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2415-repYRq3Z0bhqsMp2UpUkX0U4ILQ\"",
+   "etag": "W/\"23f0-N3EPWSIOHtPY/UodN2ovGXxkS0I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "marca": {
@@ -3018,15 +2983,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bc89-SnlEJ+vXhO8dQeXxsuvfvPGcsXY\"",
+   "etag": "W/\"bced-eG39cOEH/JTN577tKlvV8hOD83o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "espn": {
@@ -3042,23 +3007,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4a49-P9e/pTqU2j8FYdwqTT9KKi1wCYY\"",
+   "etag": "W/\"4ab2-Agxvy8Ct9iGeY5YEw+rTu+q0GQk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ad7a93085fa7919da25a67d69f498e94\"",
-   "modified": "Thu, 17 Dec 2026 20:30:15 GMT",
+   "etag": "W/\"bd1b18c66786e64248ea5147d5d022e5\"",
+   "modified": "Thu, 17 Dec 2026 21:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "bbc": {
@@ -3066,23 +3031,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e49e-/hJcUQhsrdFbIFGRbf+cgJ2DleI\"",
-   "modified": "Thu, 17 Dec 2026 20:49:41 GMT",
+   "etag": "W/\"1e49e-sorDcRu7QEvmFS4Yqc+JElJk5AY\"",
+   "modified": "Thu, 17 Dec 2026 20:59:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"774ff-hrlPBHvpt2zNtdOn8OIihgD1Gmo\"",
-   "modified": "Thu, 17 Dec 2026 20:47:09 GMT",
+   "etag": "W/\"78f4d-Eadefi1pgh9y3odbZEysY3qMFtE\"",
+   "modified": "Thu, 17 Dec 2026 20:59:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -3090,7 +3055,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:50:35Z",
+   "last_try_at": "2026-12-17T21:00:41Z",
    "alerted": false
   }
  },
@@ -4390,16 +4355,6 @@
  },
  "publish_blocked_until": "2026-12-17T21:31:06Z",
  "recent_titles": [
-  {
-   "title": "Guerra de bolas de nieve: el insólito festejo del FC Kosice",
-   "at": "2026-12-15T21:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mansión de Pilar: la Justicia citó a los presuntos testaferros y a un hermano de Toviggino",
-   "at": "2026-12-15T21:00:38Z",
-   "status": "descartada"
-  },
   {
    "title": "El 1x1 del Barça en Zaragoza al descanso",
    "at": "2026-12-15T21:10:30Z",
@@ -7938,6 +7893,46 @@
   {
    "title": "El cambio de look de Aranda en sus vacaciones",
    "at": "2026-12-17T20:50:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorteo ante notario de las entradas para el entrenamiento a puerta abierta del Real Madrid",
+   "at": "2026-12-17T21:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La NBA impone multas a Jokic y Morant tras su altercado",
+   "at": "2026-12-17T21:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cristian Tarragona cruzó con dureza a Luis Spahn en Unión: \"Si me ofrecía lo que dice, ¿no hubiera firmado ya?\"",
+   "at": "2026-12-17T21:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nakis lanzó una fuerte acusación tras asumir en Independiente",
+   "at": "2026-12-17T21:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic abre brecha en el marcador con dos buenas jugadas colectivas",
+   "at": "2026-12-17T21:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-4: El Sporting resuelve en la prórroga ante un Cádiz con diez",
+   "at": "2026-12-17T21:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aperribay niega de forma rotunda la 'Superliga española': \"No existe, cero\"",
+   "at": "2026-12-17T21:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aperribay bate el récord y roza el 100% de apoyo en la Junta General",
+   "at": "2026-12-17T21:00:45Z",
    "status": "descartada"
   }
  ],
