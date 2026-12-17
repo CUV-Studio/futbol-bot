@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T17:57:07Z",
+ "updated_at": "2026-12-17T18:05:49Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.038606,
+  "ia_costo_lista_usd": 0.039782,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -44,8 +44,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 57
+  "approvals_sent": 5,
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -69,9 +69,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-16",
+   "last_done_date_py": "2026-12-17",
    "attempts": 0,
-   "last_attempt_at": "2026-12-16T18:00:48Z"
+   "last_attempt_at": "2026-12-17T18:00:36Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-16",
@@ -2173,49 +2173,121 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": {
+   "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-17T18:05:35Z",
+   "updated_at": "2026-12-17T18:05:40Z",
+   "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+   "priority_score": 77,
+   "high": false,
+   "expires_at": "2026-12-17T20:00:42Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Mu",
+      "cuerpo": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El detalle",
+      "cuerpo": "Lewandowski, actual Chicago Fire, se mostró optimista ante un hipotético regreso al Bayern Munich.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Para tener en cuenta",
+      "cuerpo": "(REUTERS) Mientras Vincent Kompany se las ingenia para armar el ataque del Bayern Munich ante la cantidad de bajas que sufrió en las últimas semanas,",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🚨 Lewandowski dejó abierta la puerta a una vuelta al Bayern Mu\n\nEl polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.\n\n¿Cómo lo ves? Contanos 👇",
+    "hashtags": [
+     "bayern",
+     "bayernmunich",
+     "futbol",
+     "noticias",
+     "ultimomomento",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
+    "summary": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "ole"
+    ],
+    "categoria": "otro",
+    "entidades": [
+     "Bayern",
+     "Bayern Munich"
+    ],
+    "published": "2026-12-17T14:00:42Z",
+    "texto_fuente": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.\nLewandowski, actual Chicago Fire, se mostró optimista ante un hipotético regreso al Bayern Munich. (REUTERS)\nMientras Vincent Kompany se las ingenia para armar el ataque del Bayern Munich ante la cantidad de bajas que sufrió en las últimas semanas, desde Polonia apareció una alternativa que ilusiona a más de un hincha bávaro. En pleno receso de la MLS, Robert Lewandowski manifestó públicamente su predisposición a regresar al club en el que brilló durante casi una década.\nDurante un evento realizado en Varsovia, en el que se inauguró un mural en su honor, el actual delantero del Chicago Fire fue consultado sobre las dificultades que atraviesa su ex equipo. \"Mi primera reacción fue: claro, ¿por qué no ayudar? Tengo muy buenos recuerdos del Bayern y le debo mucho a ese club\" , reconoció.\nLewandowski on a possible return to Bayern: “I knew from the outset what the situation was. On the other hand, I made it clear that if they needed me, I was available and would be more than happy to help. Obviously, I was aware of the circumstances and understood what the… pic.twitter.com/6vsfog3Op1\nNo obstante, Max Eberl, director deportivo del elenco bávaro, había descartado esa posibilidad : \"Robert es un delantero excepcional que ha hecho cosas fantásticas por el Bayern. Pero no tenemos intención de incluirlo en la plantilla \", sostuvo en diálogo con Welt am Sonntag.\nEl principal dolor de cabeza de Kompany es la ausencia de Harry Kane , actual Balón de Oro, quien sufrió una rotura de los ligamentos de la sindesmosis de su tobillo izquierdo en el empate por 1-1 ante el Colonia, el pasado 20 de noviembre. El ex Tottenham recién estaría en condiciones de reaparecer entre febrero y marzo del próximo año .\nA esa baja se sumaron las de Jamal Musiala e Ismael Saibari, mientras que Serge Gnabry, Luis Díaz y Michael Olise también arrastraron problemas físicos en las últimas semanas . La buena noticia es que Saibari dejó atrás las muletas y comenzó a realizar ejercicios de recuperación , aunque todavía deberá esperar para entrenarse con normalidad junto a sus compañeros.\n𝑮𝒐𝒐𝒅 𝒏𝒆𝒘𝒔 von der Säbener Straße 😊 Ismael Saibari konnte am Donnerstagvormittag erstmals nach seinem Syndesmosebandriss wieder ein Lauftraining absolvieren 💪 Schön dich wieder auf dem Rasen zu sehen, Isi! 🥰 pic.twitter.com/S5iLj",
+    "fuente": "Olé",
+    "link": "https://www.ole.com.ar/futbol-internacional/robert-lewandowski-vuelta-bayern-munich-lesiones-delanteros_0_9KfQb5Mj8u.html",
+    "women": false
+   },
+   "caption_ig": "🚨 Lewandowski dejó abierta la puerta a una vuelta al Bayern Mu\n\nEl polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.\n\n¿Cómo lo ves? Contanos 👇\n\n📰 Fuente: Olé\n\n#bayern #bayernmunich #fútbol #noticias #ultimomomento #deportes #futbolpy\n\n📷 Fotos (editadas): Chumwa ) (CC BY-SA 2.5); Chainwit. (CC BY 4.0) · Wikimedia Commons",
+   "caption_fb": "🚨 Lewandowski dejó abierta la puerta a una vuelta al Bayern Mu\n\nEl polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.\n\n¿Cómo lo ves? Contanos 👇\n\n📰 Fuente: Olé\n\n#bayern #bayernmunich #fútbol\n\n📷 Fotos (editadas): Chumwa ) (CC BY-SA 2.5); Chainwit. (CC BY 4.0) · Wikimedia Commons",
+   "ref": "C73A",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7465cfab1dd676de39654fb2a259e4f4d9bf2ec9/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7465cfab1dd676de39654fb2a259e4f4d9bf2ec9/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7465cfab1dd676de39654fb2a259e4f4d9bf2ec9/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-7465cfab1dd676de39654fb2a259e4f4d9bf2ec9/1-1797530740.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-7465cfab1dd676de39654fb2a259e4f4d9bf2ec9/2-1797530742.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-7465cfab1dd676de39654fb2a259e4f4d9bf2ec9/3-1797530744.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "c73a34d28785",
+   "approval_msg_id": 1207,
+   "approval_sent_at": "2026-12-17T18:05:48Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Bayern Munich"
+   ],
+   "fotos_preguntadas": [
+    "Bayern Munich"
+   ],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T20:00:42Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T20:00:42Z",
-    "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
-     "summary": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Bayern",
-      "Bayern Munich"
-     ],
-     "published": "2026-12-17T14:00:42Z",
-     "texto_fuente": "El polaco, que terminó su primera temporada en la MLS, se refirió a la posibilidad de regresar al club en el que brilló durante ocho años. Conocé cuál es la postura de la dirigencia bávara.\nLewandowski, actual Chicago Fire, se mostró optimista ante un hipotético regreso al Bayern Munich. (REUTERS)\nMientras Vincent Kompany se las ingenia para armar el ataque del Bayern Munich ante la cantidad de bajas que sufrió en las últimas semanas, desde Polonia apareció una alternativa que ilusiona a más de un hincha bávaro. En pleno receso de la MLS, Robert Lewandowski manifestó públicamente su predisposición a regresar al club en el que brilló durante casi una década.\nDurante un evento realizado en Varsovia, en el que se inauguró un mural en su honor, el actual delantero del Chicago Fire fue consultado sobre las dificultades que atraviesa su ex equipo. \"Mi primera reacción fue: claro, ¿por qué no ayudar? Tengo muy buenos recuerdos del Bayern y le debo mucho a ese club\" , reconoció.\nLewandowski on a possible return to Bayern: “I knew from the outset what the situation was. On the other hand, I made it clear that if they needed me, I was available and would be more than happy to help. Obviously, I was aware of the circumstances and understood what the… pic.twitter.com/6vsfog3Op1\nNo obstante, Max Eberl, director deportivo del elenco bávaro, había descartado esa posibilidad : \"Robert es un delantero excepcional que ha hecho cosas fantásticas por el Bayern. Pero no tenemos intención de incluirlo en la plantilla \", sostuvo en diálogo con Welt am Sonntag.\nEl principal dolor de cabeza de Kompany es la ausencia de Harry Kane , actual Balón de Oro, quien sufrió una rotura de los ligamentos de la sindesmosis de su tobillo izquierdo en el empate por 1-1 ante el Colonia, el pasado 20 de noviembre. El ex Tottenham recién estaría en condiciones de reaparecer entre febrero y marzo del próximo año .\nA esa baja se sumaron las de Jamal Musiala e Ismael Saibari, mientras que Serge Gnabry, Luis Díaz y Michael Olise también arrastraron problemas físicos en las últimas semanas . La buena noticia es que Saibari dejó atrás las muletas y comenzó a realizar ejercicios de recuperación , aunque todavía deberá esperar para entrenarse con normalidad junto a sus compañeros.\n𝑮𝒐𝒐𝒅 𝒏𝒆𝒘𝒔 von der Säbener Straße 😊 Ismael Saibari konnte am Donnerstagvormittag erstmals nach seinem Syndesmosebandriss wieder ein Lauftraining absolvieren 💪 Schön dich wieder auf dem Rasen zu sehen, Isi! 🥰 pic.twitter.com/S5iLj",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-internacional/robert-lewandowski-vuelta-bayern-munich-lesiones-delanteros_0_9KfQb5Mj8u.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-internacional/robert-lewandowski-vuelta-bayern-munich-lesiones-delanteros_0_9KfQb5Mj8u.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
    "pillar": "NOTICIA",
@@ -2956,19 +3028,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"345c5-lLwRkMRHsRBYdr2F6YbiVp8LC4E\"",
-   "modified": "Thu, 17 Dec 2026 17:47:06 GMT",
+   "etag": "W/\"34ff5-NEBGxGMWmd1M0jdz08daevyASJ8\"",
+   "modified": "Thu, 17 Dec 2026 18:00:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2351-lvoM89tVNEIEv7Jy5GRs7RV8vvM\"",
+   "etag": "W/\"2351-y+ku6wZaRrKRjn0CWE0VCJJcLBs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "marca": {
@@ -2976,15 +3048,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bc71-TmRZ6gWFVNDlOZ8WhwhqI7mdCJY\"",
+   "etag": "W/\"bcec-9QW7BQfgBKbDNOxmBwhN87Fu8kw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "espn": {
@@ -3000,7 +3072,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "as_int": {
@@ -3008,15 +3080,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"0fa2b6f4ef4a9f6c9b2ffb78e50dc220\"",
-   "modified": "Thu, 17 Dec 2026 17:30:10 GMT",
+   "etag": "W/\"d571f7a90326c2d71eaa32ff231bb4ab\"",
+   "modified": "Thu, 17 Dec 2026 18:00:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "bbc": {
@@ -3024,23 +3096,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1a25c-pbWXRK0YnFs8q1cE2zZbADyomHc\"",
-   "modified": "Thu, 17 Dec 2026 17:49:48 GMT",
+   "etag": "W/\"1ac8c-qv9rWcuZt5s4Si942+lzIOMedh8\"",
+   "modified": "Thu, 17 Dec 2026 18:01:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7223c-WCCrOlski+WMghBvCAyTmBN2zOY\"",
-   "modified": "Thu, 17 Dec 2026 17:51:52 GMT",
+   "etag": "W/\"72440-33U2gzlfOc1qzZKNODao9TpbdjE\"",
+   "modified": "Thu, 17 Dec 2026 17:59:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   },
   "apf_news": {
@@ -3048,7 +3120,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T17:53:12Z",
+   "last_try_at": "2026-12-17T18:03:14Z",
    "alerted": false
   }
  },
@@ -3392,17 +3464,20 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
-    "redaccion": 12
+    "clasificacion": 37,
+    "redaccion": 15
    },
    "gemini-3.8-flash": {
     "redaccion": 12
    }
   },
-  "agotado": {},
+  "agotado": {
+   "gemini-3.8-flash": "cupo diario"
+  },
   "eventos": {
    "heuristica": 8,
-   "plantilla": 1
+   "plantilla": 2,
+   "429_dia": 1
   }
  },
  "ai_usage_history": [
@@ -4344,21 +4419,6 @@
  },
  "publish_blocked_until": "2026-12-17T17:50:57Z",
  "recent_titles": [
-  {
-   "title": "Le atajó un penal a su novia en el clásico de San Pablo, se lo gritó y dijo \"nuestra relación es fuera de la cancha\"",
-   "at": "2026-12-15T18:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "What now as Dundee search for eighth manager in eight years?",
-   "at": "2026-12-15T18:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La respuesta oficial de Talleres sobre el revés judicial por el caso Pavón-Boca",
-   "at": "2026-12-15T18:00:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Histórico acuerdo en el fútbol europeo: buscan garantizar el descanso de los jugadores y ponerle un freno a la sobrecarga",
    "at": "2026-12-15T18:10:30Z",
@@ -7753,6 +7813,66 @@
    "title": "¡Mamma mia, Salma Paralluelo! El golazo de la española que se cuela entre los mejores del año",
    "at": "2026-12-17T17:53:12Z",
    "status": "descartada"
+  },
+  {
+   "title": "Arnau Ortiz, rival y futurible",
+   "at": "2026-12-17T18:03:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dos jugadoras del Bayern y una del Real Madrid, en el once de la jornada de Champions",
+   "at": "2026-12-17T18:03:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El vídeo del Real Ávila para jugar contra el Real Madrid",
+   "at": "2026-12-17T18:03:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un apellido histórico del Getafe viaja a Ámsterdam para medirse al Ajax de Míchel",
+   "at": "2026-12-17T18:03:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Santaní cumple su novena jornada de preparación",
+   "at": "2026-12-17T18:03:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Inquietud en Independiente: deuda millonaria, cambio de presidente...",
+   "at": "2026-12-17T18:03:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arbeloa ve peligrar su cabeza",
+   "at": "2026-12-17T18:03:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+   "at": "2026-12-17T18:03:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ferran Torres, más tiburón que nunca: alcanza una cifra redonda e iguala un hito de Ronaldo",
+   "at": "2026-12-17T18:03:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis busca su segunda victoria en el nuevo San Mamés",
+   "at": "2026-12-17T18:03:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Manchester United busca reforzarse con un compañero de Cristiano en el Al Nassr",
+   "at": "2026-12-17T18:03:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bache para Demichelis",
+   "at": "2026-12-17T18:03:14Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8154,6 +8274,16 @@
    "job": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
    "persona": "Bayern Múnich",
    "at": "2026-12-16T22:53:37Z"
+  },
+  "1208": {
+   "job": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+   "persona": "Bayern Munich",
+   "at": "2026-12-17T18:05:49Z"
+  },
+  "1207": {
+   "job": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+   "persona": "Bayern Munich",
+   "at": "2026-12-17T18:05:49Z"
   }
  },
  "fotos_orden": {},
@@ -8203,8 +8333,8 @@
   },
   "bayern-munich": {
    "name": "Bayern Múnich",
-   "count": 1,
-   "last": "2026-12-16"
+   "count": 2,
+   "last": "2026-12-17"
   }
  },
  "tg_update_offset": 960378548,
@@ -8280,7 +8410,9 @@
   "Afiche Concurso Estadio Único Sede Mundial 1978 - Diario El Día 1978.jpg": "2026-12-17",
   "Estadio Atanasio Girardot en la Copa Mundial de la FIFA sub 20.jpg": "2026-12-17",
   "FC Bayern Store in der Neuhauser Straße 7 München 2025-06-08.jpg": "2026-12-17",
-  "GER München, Weinstraße 0001.jpg": "2026-12-17"
+  "GER München, Weinstraße 0001.jpg": "2026-12-17",
+  "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 02.jpg": "2026-12-17",
+  "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 01.jpg": "2026-12-17"
  },
  "visual_feedback": {
   "partido": {
