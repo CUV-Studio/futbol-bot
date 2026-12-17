@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T10:50:42Z",
+ "updated_at": "2026-12-17T11:03:12Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011716,
+  "ia_costo_lista_usd": 0.012506,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,8 +24,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0,
-  "news_classified": 23
+  "approvals_sent": 1,
+  "news_classified": 24
  },
  "tasks": {
   "maintenance": {
@@ -69,7 +69,7 @@
    "last_attempt_at": null
   },
   "monitor_08": {
-   "last_done_date_py": "2026-12-16",
+   "last_done_date_py": "2026-12-17",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -424,118 +424,6 @@
   }
  },
  "jobs": {
-  "PREVIA:1569479": {
-   "dedupe_key": "PREVIA:1569479",
-   "pillar": "PREVIA",
-   "state": "DONE",
-   "created_at": "2026-12-15T10:32:33Z",
-   "updated_at": "2026-12-15T10:51:09Z",
-   "title": "Genoa U20 vs Cagliari U20",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-15T16:50:44Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Genoa U20 vs Cagliari U20",
-      "cuerpo": "Campionato Primavera - 1. Martes 15/12 a las 08:00.",
-      "dato_destacado": "Martes 15/12"
-     }
-    ],
-    "caption": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.",
-    "hashtags": [
-     "CampionatoPrimavera",
-     "GenoaU20",
-     "CagliariU20",
-     "Italia",
-     "FútbolJuvenil"
-    ],
-    "datos_usados": [
-     "Genoa U20 vs Cagliari U20",
-     "Campionato Primavera - 1",
-     "Martes 15/12 a las 08:00"
-    ]
-   },
-   "data": {
-    "fixture_id": 1569479,
-    "status": "NS",
-    "kickoff_utc": "2026-12-15T11:00:00Z",
-    "hora_py": "08:00",
-    "fecha_py": "martes 15/12",
-    "date_py": "2026-12-15",
-    "venue": null,
-    "city": null,
-    "league": {
-     "id": 705,
-     "name": "Campionato Primavera - 1",
-     "logo": "https://media.api-sports.io/football/leagues/705.png",
-     "round": "Regular Season - 15",
-     "season": 2026,
-     "country": "Italy"
-    },
-    "home": {
-     "id": 24732,
-     "name": "Genoa U20",
-     "logo": "https://media.api-sports.io/football/teams/24732.png"
-    },
-    "away": {
-     "id": 24727,
-     "name": "Cagliari U20",
-     "logo": "https://media.api-sports.io/football/teams/24727.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": {
-     "home": null,
-     "away": null
-    }
-   },
-   "caption_ig": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.\n\n🔖 Guardalo para después.\n\n#CampionatoPrimavera #GenoaU20 #CagliariU20 #Italia #FútbolJuvenil",
-   "caption_fb": "Genoa U20 y Cagliari U20 se enfrentan este martes 15/12 a las 08:00 por el Campionato Primavera - 1.\n\n🔖 Guardalo para después.\n\n#CampionatoPrimavera #GenoaU20 #CagliariU20",
-   "ref": "14A1",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_1569479/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-15/PREVIA-1569479/1-1797330757.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18136889128651712",
-   "ig_media_id": "18659147251014478",
-   "ig_permalink": "https://www.instagram.com/p/Dg92rsmD9Ct/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-15",
-   "fb_post_id": "1435915626279603_122101136619581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-15T10:51:05Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18082294991782977",
-   "story_at": "2026-12-15T10:51:27Z",
-   "approval": "APPROVED",
-   "approval_token": "14a132b87932",
-   "approval_msg_id": 662,
-   "approval_sent_at": "2026-12-15T10:32:41Z",
-   "approval_decided_at": "2026-12-15T10:50:44Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PEDIDO:fixture-de-cerro-porteno:202612151140": {
    "dedupe_key": "PEDIDO:fixture-de-cerro-porteno:202612151140",
    "pillar": "HISTORIA_DATO",
@@ -1927,48 +1815,116 @@
     "Bayern Múnich"
    ],
    "errors": 4
+  },
+  "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704": {
+   "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-17T11:02:56Z",
+   "updated_at": "2026-12-17T11:03:04Z",
+   "title": "Le Tissier dreaming of World Cup with England",
+   "priority_score": 77,
+   "high": false,
+   "expires_at": "2026-12-17T14:14:46Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Le Tissier dreaming of World Cup with England",
+      "cuerpo": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Para tener en cuenta",
+      "cuerpo": "The 24-year-old was named WSL Player of the Month for November as she led her club side to four successive wins in all competitions.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Lo que se sabe",
+      "cuerpo": "She started both of England's World Cup qualifying play-off legs against Ukraine as England won 7-0 on aggregate.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📰 Le Tissier dreaming of World Cup with England\n\nManchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.\n\nDejá tu opinión 👇",
+    "hashtags": [
+     "manchester",
+     "manchesterunited",
+     "futbol",
+     "noticias",
+     "ultimomomento",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "title": "Le Tissier dreaming of World Cup with England",
+    "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "bbc"
+    ],
+    "categoria": "otro",
+    "entidades": [
+     "Manchester",
+     "Manchester United"
+    ],
+    "published": "2026-12-17T08:14:46Z",
+    "texto_fuente": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.\nManchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup for England.\nThe 24-year-old was named WSL Player of the Month for November as she led her club side to four successive wins in all competitions.\nShe started both of England's World Cup qualifying play-off legs against Ukraine as England won 7-0 on aggregate.\nEngland have been drawn to face Morocco, Colombia and Denmark at next summer's World Cup in Brazil.\n\"It's obviously nice to finally know that we've got a spot at the World Cup, which is definitely something that we were aiming towards,\" Le Tissier told BBC Radio Guernsey.\n\"I don't know if I'm going, so I just need to keep on playing well and hopefully get the call-up.\"\nNormally a central defender at Manchester United, Le Tissier has played at right wing-back for England.\nShe has lined up in the past five matches in that role and is hopeful of being called up to a second major tournament, having been an unused member of the squad that won the European Championship in 2025.\n\"I've been in the squad for quite a long time now, getting a few opportunities here and there,\" she added.\n\"I think recently I've played a little bit more which has been really enjoyable, in a slightly different position as well which has been fun.\n\"I feel like it's positive, but of course whatever I do at club level sort of helps me in that situation as well, so as long as I'm playing well for United then hopefully more England opportunities will come as well.\"\nThe Guernsey native says she still takes a keen interest in how teams from her Channel Island home fare.\nShe and step-brother Alex Scott, who won his first cap for England's men earlier this year, have proved to be inspirations for players on the island with a population of about 65,000 people.\n\"It's always been really positive and it's really nice to go back home as well whenever I can and see everyone again.\n\"It was different for me growing up, I was just playing boys' football. I really enjoyed that, it was great for me and for my development as well.\n\"Now there's a women's team over there which is amazing and hopefully there's going to be a lot more players that come through the ranks and even just get into a team in England or hopefully play for England as well which would be amazing.\"",
+    "fuente": "BBC Sport",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss"
+   },
+   "caption_ig": "📰 Le Tissier dreaming of World Cup with England\n\nManchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.\n\nDejá tu opinión 👇\n\n📰 Fuente: BBC Sport\n\n#manchester #manchesterunited #fútbol #noticias #ultimomomento #deportes #futbolpy\n\n📷 Fotos (editadas): Ardfern, Tərxan Paşazadə, Andy Mabbett (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "📰 Le Tissier dreaming of World Cup with England\n\nManchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.\n\nDejá tu opinión 👇\n\n📰 Fuente: BBC Sport\n\n#manchester #manchesterunited #fútbol\n\n📷 Fotos (editadas): Ardfern, Tərxan Paşazadə, Andy Mabbett (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "D1B2",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_ff6664bc75e465a6b2a6109b35414919846cd704/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_ff6664bc75e465a6b2a6109b35414919846cd704/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_ff6664bc75e465a6b2a6109b35414919846cd704/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-ff6664bc75e465a6b2a6109b35414919846cd704/1-1797505384.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-ff6664bc75e465a6b2a6109b35414919846cd704/2-1797505386.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-ff6664bc75e465a6b2a6109b35414919846cd704/3-1797505388.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "d1b2bed9272e",
+   "approval_msg_id": 809,
+   "approval_sent_at": "2026-12-17T11:03:12Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T14:14:46Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T14:14:46Z",
-    "title": "Le Tissier dreaming of World Cup with England",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Le Tissier dreaming of World Cup with England",
-     "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "bbc"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Manchester",
-      "Manchester United"
-     ],
-     "published": "2026-12-17T08:14:46Z",
-     "texto_fuente": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.\nManchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup for England.\nThe 24-year-old was named WSL Player of the Month for November as she led her club side to four successive wins in all competitions.\nShe started both of England's World Cup qualifying play-off legs against Ukraine as England won 7-0 on aggregate.\nEngland have been drawn to face Morocco, Colombia and Denmark at next summer's World Cup in Brazil.\n\"It's obviously nice to finally know that we've got a spot at the World Cup, which is definitely something that we were aiming towards,\" Le Tissier told BBC Radio Guernsey.\n\"I don't know if I'm going, so I just need to keep on playing well and hopefully get the call-up.\"\nNormally a central defender at Manchester United, Le Tissier has played at right wing-back for England.\nShe has lined up in the past five matches in that role and is hopeful of being called up to a second major tournament, having been an unused member of the squad that won the European Championship in 2025.\n\"I've been in the squad for quite a long time now, getting a few opportunities here and there,\" she added.\n\"I think recently I've played a little bit more which has been really enjoyable, in a slightly different position as well which has been fun.\n\"I feel like it's positive, but of course whatever I do at club level sort of helps me in that situation as well, so as long as I'm playing well for United then hopefully more England opportunities will come as well.\"\nThe Guernsey native says she still takes a keen interest in how teams from her Channel Island home fare.\nShe and step-brother Alex Scott, who won his first cap for England's men earlier this year, have proved to be inspirations for players on the island with a population of about 65,000 people.\n\"It's always been really positive and it's really nice to go back home as well whenever I can and see everyone again.\n\"It was different for me growing up, I was just playing boys' football. I really enjoyed that, it was great for me and for my development as well.\n\"Now there's a women's team over there which is amazing and hopefully there's going to be a lot more players that come through the ranks and even just get into a team in England or hopefully play for England as well which would be amazing.\"",
-     "fuente": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb",
    "pillar": "NOTICIA",
@@ -2014,7 +1970,6 @@
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
-  "py-nacional-rendimiento": "2026-12-14",
   "py-nacional-fichajes": "2026-12-16"
  },
  "entities": {
@@ -2522,19 +2477,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-zfuO+lxqv0dqvzwYYWjuU6No25s\"",
-   "modified": "Thu, 17 Dec 2026 10:47:25 GMT",
+   "etag": "W/\"28593-/SAy4ndViF654RTMErjdujbySEQ\"",
+   "modified": "Thu, 17 Dec 2026 10:58:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"227b-nPwQ+YOocYvhTQTUnWdmWzKj//U\"",
+   "etag": "W/\"227b-UgDlx0jhpSvEtdDobkYgjdMLopQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "marca": {
@@ -2542,15 +2497,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"aa63-YgW6iDnlZic2u+gXfTsyk9DB3xg\"",
+   "etag": "W/\"aa45-v24u8y/hO68fPC7pJh9r9C5iPs8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "espn": {
@@ -2566,23 +2521,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"48b1-8zR1qtyEs9kkapiSDXjjLAINSeA\"",
+   "etag": "W/\"48a2-DSPj0Hf9fltZq5TYgA9Qu2/8SHA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"25947400717b16bcaaa7b71ba073f787\"",
-   "modified": "Thu, 17 Dec 2026 10:30:24 GMT",
+   "etag": "W/\"db38fad721707dacb38add017c7bd36e\"",
+   "modified": "Thu, 17 Dec 2026 11:00:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "bbc": {
@@ -2590,23 +2545,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-cluvfTLgpYa/jPY+TkPsvk1TRUw\"",
-   "modified": "Thu, 17 Dec 2026 10:49:34 GMT",
+   "etag": "W/\"152d1-c4NoQ2mFYL1ISbUQYYlHuQn9BHc\"",
+   "modified": "Thu, 17 Dec 2026 11:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"718de-vwf8xhdxoKAxclUFfT9vWAC8DsI\"",
-   "modified": "Thu, 17 Dec 2026 10:42:31 GMT",
+   "etag": "W/\"70622-Hlear2yT8qRwyNntTVQyga9LM/w\"",
+   "modified": "Thu, 17 Dec 2026 10:58:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -2614,7 +2569,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T10:50:37Z",
+   "last_try_at": "2026-12-17T11:00:44Z",
    "alerted": false
   }
  },
@@ -2956,12 +2911,17 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 8
+    "clasificacion": 11,
+    "redaccion": 3
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 3
    }
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 1
+   "heuristica": 1,
+   "plantilla": 1
   }
  },
  "ai_usage_history": [
@@ -7384,6 +7344,36 @@
    "title": "Sarr, la perla del Real Ávila que desafía al Madrid",
    "at": "2026-12-17T10:50:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Antonio Pérez, elegido mejor jugador del mundo de fútbol sala",
+   "at": "2026-12-17T11:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "How to follow the Premier League on the BBC this weekend",
+   "at": "2026-12-17T11:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Buenas noticias para Flick con Pedri y Espart",
+   "at": "2026-12-17T11:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La UEFA crea los primeros premios a los árbitros",
+   "at": "2026-12-17T11:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Manu Fuster: \"Queremos ser los primeros en ganar en la Nova Creu Alta\"",
+   "at": "2026-12-17T11:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Augusto Batalla inicia, sobre el césped, la última fase de recuperación de su lesión",
+   "at": "2026-12-17T11:00:44Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7817,7 +7807,9 @@
   "Estadio defensores.JPG": "2026-12-16",
   "Paraguay - Honduras - Amistoso junio2015 2.jpg": "2026-12-16",
   "Nueva Olla azulgrana.jpg": "2026-12-16",
-  "propia:paris-saint-germain/20261216-182049-AQADuQ1r.jpg": "2026-12-16"
+  "propia:paris-saint-germain/20261216-182049-AQADuQ1r.jpg": "2026-12-16",
+  "Avropa Liqası Muzeyi Bakıda 39.jpg": "2026-12-17",
+  "Pages artwork - Bearwood School - 2015-08-17 - Andy Mabbett - 220.JPG": "2026-12-17"
  },
  "visual_feedback": {
   "partido": {
