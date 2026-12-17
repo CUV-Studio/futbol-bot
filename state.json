@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T03:50:39Z",
+ "updated_at": "2026-12-17T04:00:45Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001416,
+  "ia_costo_lista_usd": 0.002152,
   "apifootball_remaining": 98,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 3
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -2513,19 +2513,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-3klfbzuggIG1p4B0w3Ta+E1I+AU\"",
-   "modified": "Thu, 17 Dec 2026 03:49:18 GMT",
+   "etag": "W/\"298e8-pDmGjOrngkZI/UOWtnmBmVfnSow\"",
+   "modified": "Thu, 17 Dec 2026 03:56:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d0-eKUGQ9iRmJrFJm95NGEIwMFgAN8\"",
+   "etag": "W/\"224a-CV0QdGnmm3RKdpVxmKirfJDCpOc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -2533,7 +2533,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "as": {
@@ -2541,7 +2541,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -2557,7 +2557,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -2565,15 +2565,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
    "etag": "W/\"a0645291501efac666f968f4651bd500\"",
-   "modified": "Thu, 17 Dec 2026 03:30:15 GMT",
+   "modified": "Thu, 17 Dec 2026 04:00:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -2581,23 +2581,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-Rrgsq/u86/j6GdjvksgEEBQ9TTc\"",
-   "modified": "Thu, 17 Dec 2026 03:47:32 GMT",
+   "etag": "W/\"152d1-hQ7I3hpTFA8l6doN+OPWXMo73uA\"",
+   "modified": "Thu, 17 Dec 2026 03:55:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d6ea-bBqEyGH/pyjSdTzEjMSaJgnjL9I\"",
-   "modified": "Thu, 17 Dec 2026 03:48:48 GMT",
+   "etag": "W/\"7d6ea-w4J9ZlW9TNyCGLZrsOf0rWWe5tM\"",
+   "modified": "Thu, 17 Dec 2026 03:56:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -2605,7 +2605,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T03:50:35Z",
+   "last_try_at": "2026-12-17T04:00:40Z",
    "alerted": false
   }
  },
@@ -2947,7 +2947,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 44,
+    "clasificacion": 45,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -3769,11 +3769,6 @@
  },
  "publish_blocked_until": "2026-12-17T04:24:29Z",
  "recent_titles": [
-  {
-   "title": "Maragall, formador de equipos",
-   "at": "2026-12-15T04:00:30Z",
-   "status": "descartada"
-  },
   {
    "title": "Cubarsí: por encima de todo, un gran futbolista",
    "at": "2026-12-15T05:00:44Z",
@@ -7402,6 +7397,11 @@
   {
    "title": "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
    "at": "2026-12-17T03:20:24Z",
+   "status": "descartada"
+  },
+  {
+   "title": "UPCN San Juan venció a Ciudad y se convirtió en el máximo ganador de la Copa ACLAV",
+   "at": "2026-12-17T04:00:40Z",
    "status": "descartada"
   }
  ],
