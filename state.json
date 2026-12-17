@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T08:20:29Z",
+ "updated_at": "2026-12-17T08:31:22Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 17
+  "news_classified": 18
  },
  "tasks": {
   "maintenance": {
@@ -1967,6 +1967,45 @@
    }
   },
   {
+   "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T14:14:46Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T14:14:46Z",
+    "title": "Le Tissier dreaming of World Cup with England",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Le Tissier dreaming of World Cup with England",
+     "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "bbc"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Manchester",
+      "Manchester United"
+     ],
+     "published": "2026-12-17T08:14:46Z",
+     "texto_fuente": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.\nManchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup for England.\nThe 24-year-old was named WSL Player of the Month for November as she led her club side to four successive wins in all competitions.\nShe started both of England's World Cup qualifying play-off legs against Ukraine as England won 7-0 on aggregate.\nEngland have been drawn to face Morocco, Colombia and Denmark at next summer's World Cup in Brazil.\n\"It's obviously nice to finally know that we've got a spot at the World Cup, which is definitely something that we were aiming towards,\" Le Tissier told BBC Radio Guernsey.\n\"I don't know if I'm going, so I just need to keep on playing well and hopefully get the call-up.\"\nNormally a central defender at Manchester United, Le Tissier has played at right wing-back for England.\nShe has lined up in the past five matches in that role and is hopeful of being called up to a second major tournament, having been an unused member of the squad that won the European Championship in 2025.\n\"I've been in the squad for quite a long time now, getting a few opportunities here and there,\" she added.\n\"I think recently I've played a little bit more which has been really enjoyable, in a slightly different position as well which has been fun.\n\"I feel like it's positive, but of course whatever I do at club level sort of helps me in that situation as well, so as long as I'm playing well for United then hopefully more England opportunities will come as well.\"\nThe Guernsey native says she still takes a keen interest in how teams from her Channel Island home fare.\nShe and step-brother Alex Scott, who won his first cap for England's men earlier this year, have proved to be inspirations for players on the island with a population of about 65,000 people.\n\"It's always been really positive and it's really nice to go back home as well whenever I can and see everyone again.\n\"It was different for me growing up, I was just playing boys' football. I really enjoyed that, it was great for me and for my development as well.\n\"Now there's a women's team over there which is amazing and hopefully there's going to be a lot more players that come through the ranks and even just get into a team in England or hopefully play for England as well which would be amazing.\"",
+     "fuente": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  },
+  {
    "dedupe_key": "NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -2519,19 +2558,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-sBCiFfE++fpWzU3ykpmiSoDJoO8\"",
-   "modified": "Thu, 17 Dec 2026 08:15:34 GMT",
+   "etag": "W/\"298e8-lPoxcHlb+v9i+Or3KFY8GtVwWiI\"",
+   "modified": "Thu, 17 Dec 2026 08:26:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"224a-PT36+EK9WWvhLKYk9e83bJivfYI\"",
+   "etag": "W/\"224a-IRMSC8qu6wLy4CzzztuR/a6SufM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "marca": {
@@ -2539,15 +2578,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a7ea-ogPdRH4FRgnziSySittJ2/OOD4M\"",
+   "etag": "W/\"a7ea-qXdEV1N/x9C5FzX58UPyfu/mp5A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "espn": {
@@ -2563,15 +2602,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"48d7-JRIvCEdGbOsYaQsQbuIVWS0zPWA\"",
+   "etag": "W/\"48d5-/hd2FkhQG0hIfPePMbZeVRyZzaw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2579,7 +2618,7 @@
    "modified": "Thu, 17 Dec 2026 08:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "bbc": {
@@ -2587,23 +2626,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-dVXDV5S7AFNDYRywbj3mHTIrJDE\"",
-   "modified": "Thu, 17 Dec 2026 08:14:33 GMT",
+   "etag": "W/\"152d1-ThmQFOLOv5SuoNhAbzroCWsCCT0\"",
+   "modified": "Thu, 17 Dec 2026 08:28:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d5e6-ZkEUPLouGqVNiJeW6ff5y9Kv9tI\"",
-   "modified": "Thu, 17 Dec 2026 08:17:07 GMT",
+   "etag": "W/\"7d752-2ceyka0eCNjdF8jjc7i0JKhzvo0\"",
+   "modified": "Thu, 17 Dec 2026 08:29:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -2611,7 +2650,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T08:20:26Z",
+   "last_try_at": "2026-12-17T08:30:45Z",
    "alerted": false
   }
  },
@@ -2953,11 +2992,13 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 1
+    "clasificacion": 4
    }
   },
   "agotado": {},
-  "eventos": {}
+  "eventos": {
+   "heuristica": 1
+  }
  },
  "ai_usage_history": [
   {
@@ -3785,21 +3826,6 @@
  },
  "publish_blocked_until": "2026-12-17T05:30:55Z",
  "recent_titles": [
-  {
-   "title": "Mourinho esquiva la sanción",
-   "at": "2026-12-15T08:20:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El cuatro por cuatro de Terzic con el Athletic",
-   "at": "2026-12-15T08:30:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Lo tira del brazo lo suficiente para que no pueda rematar\"",
-   "at": "2026-12-15T08:30:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Partidos de hoy, martes 15 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
    "at": "2026-12-15T09:10:35Z",
@@ -7359,6 +7385,16 @@
    "title": "De Cestero a Liberto: los canteranos que pueden jugar con el Real Madrid en la Copa del Rey frente al Ávila",
    "at": "2026-12-17T08:20:26Z",
    "status": "descartada"
+  },
+  {
+   "title": "Le Tissier dreaming of World Cup with England",
+   "at": "2026-12-17T08:31:22Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Le Tissier dreaming of World Cup with England",
+   "at": "2026-12-17T08:30:45Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
