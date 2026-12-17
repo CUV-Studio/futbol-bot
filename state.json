@@ -37,6 +37,10 @@
    {
     "key": "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -1956,9 +1960,9 @@
   "NEWS:c78fa91a413f6413a8d57114b817935ed081b129": {
    "dedupe_key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-17T14:18:09Z",
-   "updated_at": "2026-12-17T16:50:51Z",
+   "updated_at": "2026-12-17T17:53:10Z",
    "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
    "priority_score": 77,
    "high": false,
@@ -2032,12 +2036,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18137510665651712",
-    "18137510683651712",
-    "18137510701651712"
-   ],
-   "ig_container": "18137510719651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -2047,7 +2047,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2993,7 +2993,8 @@
   "meta_rate_limit": "2026-12-17T14:21:09Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
-  "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z"
+  "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
+  "fail:NEWS:c78fa91a413f6413a8d57114b817935ed081b129": "2026-12-17T17:53:10Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -3021,7 +3022,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-17T17:41:01Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-17"
