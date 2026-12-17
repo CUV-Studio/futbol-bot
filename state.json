@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T01:10:35Z",
+ "updated_at": "2026-12-17T01:18:32Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
@@ -2409,7 +2409,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2429,7 +2429,7 @@
    "fotos_preguntadas": [
     "Bayern Múnich"
    ],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [
@@ -4279,7 +4279,7 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T01:11:29Z",
+ "publish_blocked_until": "2026-12-17T02:18:32Z",
  "recent_titles": [
   {
    "title": "\"Cuando el mundo se detiene\", el documental que repasa el Mundial 2026, con la narración de Guillermo Francella",
@@ -8199,8 +8199,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-16T23:01:06Z",
-  "2026-12-17T00:11:29Z"
+  "2026-12-17T00:11:29Z",
+  "2026-12-17T01:18:32Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
