@@ -66,6 +66,14 @@ body { font-family: "Inter", sans-serif; color: var(--text); background: var(--d
 .has-ill .art .word { opacity: .22; }
 .has-ill .art .pitch { display: none; }
 .has-ill .crest-hero { width: 230px; height: 230px; top: 120px; right: 56px; }
+/* ---------- zona de rostro (portadas con foto) ----------
+   Regla de diseño: en una portada con foto, número, titular, etiquetas, escudos y marcador viven SOLO en la mitad
+   baja (desde --face-safe-bottom hacia abajo). La parte alta queda libre para el rostro: solo van el logo y el
+   contador de arriba, en las esquinas. Si el texto no entra, __fit() lo achica en vez de subirlo. */
+:root { --face-safe-bottom: 640px; }
+.has-photo.cover main { padding-top: calc(var(--face-safe-bottom) - 124px); }
+.has-portrait main { padding-top: 360px; }   /* el retrato circular (y el escudo) ocupan hasta y≈475: la caja de texto no los tapa */
+.has-photo.cover .hook-big, .has-photo.cover .art .word { display: none; }   /* el número ya está en el titular: con foto no se pone gigante sobre la cara */
 .art .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: linear-gradient(90deg, var(--accent), var(--highlight)); }
 
 /* ---------- textura y capas (que no se vea plano ni "hecho por IA") ---------- */
@@ -166,7 +174,7 @@ footer .handle { opacity: .85; letter-spacing: .5px; }
 </head>
 <body>
 {% set con_foto = data.photo and data.photo.uri %}
-<div class="slide p-{{ pattern }}{% if con_foto %} has-photo{% else %} has-ill{% endif %}{% if data.crest_logo and index == 1 %} has-crest{% endif %}{% if data.hero %} has-hero{% endif %}">
+<div class="slide p-{{ pattern }}{% if con_foto %} has-photo{% else %} has-ill{% endif %}{% if index == 1 %} cover{% endif %}{% if data.crest_logo and index == 1 %} has-crest{% endif %}{% if data.hero %} has-hero{% endif %}{% if index > 1 and data.portrait and data.portrait.uri and not con_foto %} has-portrait{% endif %}">
   <div class="art">
     <svg class="pitch" viewBox="0 0 1000 700" fill="none" stroke="#fff" stroke-width="5">
       <rect x="20" y="20" width="960" height="660"/><line x1="500" y1="20" x2="500" y2="680"/>
@@ -221,12 +229,24 @@ window.__fit = function () {
   };
   els.forEach((el) => { while (over(el) && shrink(el)) {} });
   const main = document.querySelector('main');
+  // Portada con foto: el contenido no puede subir a la zona del rostro (el padding-top de <main>). Como main
+  // alinea abajo, el exceso se va hacia arriba y scrollHeight no lo ve: se mide el contenido contra el espacio libre.
+  const guarded = !!document.querySelector('.slide.has-photo.cover, .slide.has-portrait, .slide.has-hero');
+  const tooTall = () => {
+    if (main.scrollHeight > main.clientHeight + 2) return true;
+    if (!guarded || !main.children.length) return false;
+    const cs = getComputedStyle(main);
+    const room = main.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const first = main.children[0].getBoundingClientRect().top;
+    const last = main.children[main.children.length - 1].getBoundingClientRect().bottom;
+    return last - first > room + 2;
+  };
   let guard = 0;
-  while (main.scrollHeight > main.clientHeight + 2 && guard++ < 200) {
+  while (tooTall() && guard++ < 200) {
     if (!els.map(shrink).some(Boolean)) break;
   }
   const bad = els.filter(over).map((el) => el.dataset.field || el.className);
-  if (main.scrollHeight > main.clientHeight + 2) bad.push('layout');
+  if (tooTall()) bad.push('layout');
   return bad;
 };
 </script>

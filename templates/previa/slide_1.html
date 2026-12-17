@@ -12,6 +12,16 @@
 .venue { font-size: 34px; opacity: .85; margin-top: 14px; max-height: 90px; }
 .tagline { margin-top: 40px; text-align: center; max-height: 130px; }
 .team-name { max-height: 120px; width: 100%; }
+/* con foto en la portada el rostro manda: todo el bloque se compacta en la mitad baja (ver --face-safe-bottom) */
+.has-photo.cover .versus { margin: 22px 0 20px; }
+.has-photo.cover .crest { width: 124px; height: 124px; }
+.has-photo.cover .vs { font-size: 66px; }
+.has-photo.cover .team-name { font-size: 40px; margin-top: 8px; max-height: 60px; }
+.has-photo.cover .hour { font-size: 100px; }
+.has-photo.cover .date { font-size: 32px; margin-top: 4px; }
+.has-photo.cover .venue { font-size: 28px; margin-top: 6px; max-height: 40px; }
+.has-photo.cover .tagline { font-size: 34px; margin-top: 18px; max-height: 100px; }
+.has-photo.cover .comp { font-size: 34px; }
 {% endblock %}
 {% block content %}
   <div class="comp">{% if data.league.logo %}<img src="{{ data.league.logo }}">{% endif %}<span>{{ data.league.name }}{% if data.league.round %} · {{ data.league.round }}{% endif %}</span></div>
