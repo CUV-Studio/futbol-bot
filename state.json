@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T22:41:03Z",
+ "updated_at": "2026-12-17T22:51:11Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -64,7 +64,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
+  "approvals_sent": 6,
   "news_classified": 90
  },
  "tasks": {
@@ -2191,70 +2191,126 @@
     "Bayern Munich"
    ],
    "errors": 2
-  }
- },
- "queue": [
-  {
+  },
+  "MONITOR:cerro-porteno:fichajes:20261217": {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261217",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-17T22:50:59Z",
+   "updated_at": "2026-12-17T22:51:04Z",
+   "title": "Inter fue sancionado a causa de un jugador que vuelve",
    "priority_score": 62,
-   "expires_at": "2026-12-18T04:01:21Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261217",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 62,
-    "expires_at": "2026-12-18T04:01:21.081468Z",
-    "title": "Inter fue sancionado a causa de un jugador que vuelve",
-    "high": false,
+   "expires_at": "2026-12-18T04:01:21Z",
+   "topic_key": "py-cerro-porteno-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Inter fue sancionado a causa de un jugador que vuelve",
+      "cuerpo": "Alexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🚨 INTER FUE SANCIONADO A CAUSA DE UN JUGADOR QUE VUELVE\n⚠️ RUMOR, SIN CONFIRMAR\n\nAlexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Inter fue sancionado a causa de un jugador que vuelve a Cerro - Fútbol Internacional",
+    "facts": [
+     "Alexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "alerta",
+    "fuente": "ABC Color y D10",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "cerro-porteno",
+    "etiqueta": "Alerta de mercado",
     "topic_key": "py-cerro-porteno-fichajes",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "pedido": true,
-     "origen": "monitor",
-     "tema": "Inter fue sancionado a causa de un jugador que vuelve a Cerro - Fútbol Internacional",
-     "facts": [
-      "Alexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)"
-     ],
-     "formato": "pedido",
-     "formato_pedido": "alerta",
-     "fuente": "ABC Color y D10",
-     "link": "",
-     "equipo": "Cerro Porteño",
-     "carpeta_fotos": "cerro-porteno",
-     "etiqueta": "Alerta de mercado",
-     "topic_key": "py-cerro-porteno-fichajes",
-     "alerta": {
-      "estado": "rumor",
-      "cifra": "",
-      "fuentes": [
-       "ABC Color",
-       "D10"
-      ],
-      "protagonista": "Fútbol Internacional",
-      "clave": ""
-     },
-     "rumor": true,
-     "protagonistas": [
-      "Fútbol Internacional"
-     ],
-     "monitor": true,
-     "monitor_tema": "fichajes",
-     "links": [
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFpXZXp1RVJiTkFzNGxzZ1FDXzAxOExXSlQ1UWVneGwwM1JkMkNsTXh2WjJOMGhQY1pmQk1oY2gzaFZIc29ZcndCUHA4UlFlRmdNajZNaEZFVUJWMUZ4MWttSXlrOFJQdnNXcFNwVG5uaFNzNkJleW5tQk9oV0tvWjhEQkdyOG1ETVh0MzFZRnhOX2Nzc2ltck5qTTF0LVItQ0lmRVhvM3I3dm42Q2FLNTRqZXY3azJNclFWbEQzZjZQR1JNQnc?oc=5",
-      "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWE5XZ0JlSGdGZHUyYTNzUmhyRjhWUmkwUlFwWWliTjlrSVBMU2NrZk84MjAzdnVLajY3Y0p3QkVFOVExYmNRZDlacmZsYWJRQk5xUzVmRlFDcVNwSExSQW9Eb05XazAtMGVPQ09ZUlJmcTJrT0gtTzk3V3dTQ2YwVThyQ2JLY0ExbThUWTFR0gGbAUFVX3lxTE9VREc3bzI4NkNVVjFZeGdwVXcyY3Zka1AtUm95Y2R3UnVDejdpNGIyWFlVRFRKRGRCSFFHUVJ2NzNla0FZc1U5Q28xT25kMDFwdWRsaUxvMEsyZm10OG5JSjJIYVFyVjA0Uks5QWhBbzlGZUw4TThTdlNjMEhwYTVPa3hNd2t4eE1uVW9qSmNjazBWT1VuTmxpYzlB?oc=5"
-     ],
+    "alerta": {
+     "estado": "rumor",
+     "cifra": "",
      "fuentes": [
       "ABC Color",
       "D10"
-     ]
+     ],
+     "protagonista": "Fútbol Internacional",
+     "clave": ""
     },
-    "n_slides": 1,
-    "meta": {}
-   }
+    "rumor": true,
+    "protagonistas": [
+     "Fútbol Internacional"
+    ],
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFpXZXp1RVJiTkFzNGxzZ1FDXzAxOExXSlQ1UWVneGwwM1JkMkNsTXh2WjJOMGhQY1pmQk1oY2gzaFZIc29ZcndCUHA4UlFlRmdNajZNaEZFVUJWMUZ4MWttSXlrOFJQdnNXcFNwVG5uaFNzNkJleW5tQk9oV0tvWjhEQkdyOG1ETVh0MzFZRnhOX2Nzc2ltck5qTTF0LVItQ0lmRVhvM3I3dm42Q2FLNTRqZXY3azJNclFWbEQzZjZQR1JNQnc?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWE5XZ0JlSGdGZHUyYTNzUmhyRjhWUmkwUlFwWWliTjlrSVBMU2NrZk84MjAzdnVLajY3Y0p3QkVFOVExYmNRZDlacmZsYWJRQk5xUzVmRlFDcVNwSExSQW9Eb05XazAtMGVPQ09ZUlJmcTJrT0gtTzk3V3dTQ2YwVThyQ2JLY0ExbThUWTFR0gGbAUFVX3lxTE9VREc3bzI4NkNVVjFZeGdwVXcyY3Zka1AtUm95Y2R3UnVDejdpNGIyWFlVRFRKRGRCSFFHUVJ2NzNla0FZc1U5Q28xT25kMDFwdWRsaUxvMEsyZm10OG5JSjJIYVFyVjA0Uks5QWhBbzlGZUw4TThTdlNjMEhwYTVPa3hNd2t4eE1uVW9qSmNjazBWT1VuTmxpYzlB?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "D10"
+    ]
+   },
+   "caption_ig": "🚨 INTER FUE SANCIONADO A CAUSA DE UN JUGADOR QUE VUELVE\n⚠️ RUMOR, SIN CONFIRMAR\n\nAlexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n📲 Mandáselo a quien tiene que verlo.\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): cuenta oficial de Instagram del club Cerro Porteño; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
+   "caption_fb": "🚨 INTER FUE SANCIONADO A CAUSA DE UN JUGADOR QUE VUELVE\n⚠️ RUMOR, SIN CONFIRMAR\n\nAlexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n📲 Mandáselo a quien tiene que verlo.\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): cuenta oficial de Instagram del club Cerro Porteño; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
+   "ref": "3E6D",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261217/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/MONITOR-cerro-porteno-fichajes-20261217/1-1797547864.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "3e6d4cc46e02",
+   "approval_msg_id": 1216,
+   "approval_sent_at": "2026-12-17T22:51:11Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -8138,6 +8194,18 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-17T14:30:33Z"
+    },
+    {
+     "key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-17T18:10:48Z"
+    },
+    {
+     "key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-17T18:10:49Z"
     }
    ],
    "previa": [
@@ -8370,7 +8438,9 @@
   "FC Bayern Store in der Neuhauser Straße 7 München 2025-06-08.jpg": "2026-12-17",
   "GER München, Weinstraße 0001.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 02.jpg": "2026-12-17",
-  "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 01.jpg": "2026-12-17"
+  "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 01.jpg": "2026-12-17",
+  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-17",
+  "Copa Libertadores Deportivo Cali vs Cerro Porteño 26.JPG": "2026-12-17"
  },
  "visual_feedback": {
   "partido": {
