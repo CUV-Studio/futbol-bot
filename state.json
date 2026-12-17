@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T05:50:50Z",
+ "updated_at": "2026-12-17T06:00:42Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -13,6 +13,10 @@
    {
     "key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
     "reason": "caducó antes de publicarse en Instagram"
+   },
+   {
+    "key": "NEWS:3f0cca0e6c2fb77432cde9f1daff42f9d16ce7b6",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -1961,45 +1965,6 @@
      "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/psg-campeon-intercontinental/"
     }
    }
-  },
-  {
-   "dedupe_key": "NEWS:3f0cca0e6c2fb77432cde9f1daff42f9d16ce7b6",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-17T05:56:54Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:3f0cca0e6c2fb77432cde9f1daff42f9d16ce7b6",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-17T05:56:54Z",
-    "title": "'Special' Nyoni thrills Kop as youngsters bring excitement back to Anfield",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "'Special' Nyoni thrills Kop as youngsters bring excitement back to Anfield",
-     "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "bbc"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Trey Nyoni",
-      "Liverpool"
-     ],
-     "published": "2026-12-16T23:56:54Z",
-     "texto_fuente": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.\nIt was the kind of goal that most Liverpool players dream of - dancing past three players before finding the back of the net in front of the Kop.\nTrey Nyoni is having a breakout season at Liverpool but, under the lights, the 19-year-old had his first real Anfield moment as the rampant Reds powered past Bournemouth and into the Carabao Cup semi-finals.\nWith Liverpool leading 3-0, Nyoni picked up the ball on the edge of the box. His first touch saw him go past Rayan and then Ryan Christie and Tyler Adams, before side-footing the ball into the bottom corner to the acclaim of the Kop.\nThe cameras panned to Florian Wirtz, who stood from the bench applauding, and when Nyoni was replaced in the 66th minute, the reception he got from the home fans told you all you needed to know. Nyoni is one for the present and the future.\n\"I've seen a lot of really good play in red tonight. That by some distance is the best piece of football we've seen,\" said Pat Nevin on BBC 5 Live.\n\"He (Nyoni) can do things very few players can do. Dancing feet. To do that at 19, I really think he's going to be one of the special players of Liverpool 's future. That's a training ground goal.\"\nAndoni Iraola, the Liverpool head coach, added: \"It is a very, very good goal. I think it shows his level and his quality. Trey is playing very well. This is basically his first pro season so sometimes you want to be careful not to overplay him but also he is playing so well that it's difficult.\"\nFor Nyoni, who recently signed a new contract at Liverpool until 2032 and cites Thiago Alcantara as his inspiration, this was a goal that even Liverpool 's former Spaniard would have been proud of. It was certainly a moment all those inside Anfield on Wednesday will remember.\nAsked if he has aspirations of playing for England at the 2028 Euros, Nyoni, who made his England U21s debut earlier this season, said: \"I think there are always aspirations.\n\"But the main thing at the minute is focusing on what I can do for the club, and I try not to get too far ahead of myself and think about these things.\n\"Obviously, it would be great if I could go [to the Euros], but I think at the same time I have to be consistent as well. It is not about one game, it is about doing it on a regular basis.\"\nMunoz scores twice as Liverpool beat Bournemouth to reach semis\nPre-match, Andoni Iraola's team sele",
-     "fuente": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss"
-    }
-   }
   }
  ],
  "topics": {
@@ -2514,19 +2479,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-VCqHIqKw2sfHnAk9UdWBd4U8Kmw\"",
-   "modified": "Thu, 17 Dec 2026 05:49:34 GMT",
+   "etag": "W/\"298e8-5wfiVjhcAxPpFQ7nsRAQOjUxwDc\"",
+   "modified": "Thu, 17 Dec 2026 05:59:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"224a-aq3ktOaPjMEoyP+wudDeBR7gTpY\"",
+   "etag": "W/\"224a-MFUNdn427JWbXayJKdR3Efc3Wog\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "marca": {
@@ -2534,7 +2499,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "as": {
@@ -2542,7 +2507,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "espn": {
@@ -2558,7 +2523,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "as_int": {
@@ -2566,7 +2531,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2574,7 +2539,7 @@
    "modified": "Thu, 17 Dec 2026 05:00:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "bbc": {
@@ -2582,23 +2547,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-O+WF5xUtQkGT8xiu9c42c4ewEFI\"",
-   "modified": "Thu, 17 Dec 2026 05:45:33 GMT",
+   "etag": "W/\"152d1-R9wNO8DsjiSxQslgFxIToQUO9Io\"",
+   "modified": "Thu, 17 Dec 2026 05:58:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d6ea-2/qSCP16uDosbwVNL924RLOmimw\"",
-   "modified": "Thu, 17 Dec 2026 05:47:16 GMT",
+   "etag": "W/\"7d6ea-0+Os1esgWytT9uUtogwicsMa0tw\"",
+   "modified": "Thu, 17 Dec 2026 05:53:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -2606,7 +2571,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T05:50:47Z",
+   "last_try_at": "2026-12-17T06:00:37Z",
    "alerted": false
   }
  },
