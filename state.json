@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T15:30:34Z",
+ "updated_at": "2026-12-17T15:41:32Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -2047,7 +2047,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2063,10 +2063,49 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [
+  {
+   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T19:49:09Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T19:49:09Z",
+    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
+     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Bayern"
+     ],
+     "published": "2026-12-17T13:49:09Z",
+     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
+    }
+   }
+  },
   {
    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
    "pillar": "NOTICIA",
@@ -2243,45 +2282,6 @@
     },
     "n_slides": 1,
     "meta": {}
-   }
-  },
-  {
-   "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T19:49:09Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T19:49:09Z",
-    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-     "summary": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Bayern"
-     ],
-     "published": "2026-12-17T13:49:09Z",
-     "texto_fuente": "No son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo\nNo son tiempos fáciles en el Bayern de Múnich. El club bávaro vive sumergido en una crisis institucional, de lesiones y de resultados en el que cada semana pasa algo nuevo. En el capítulo de hoy, previa del partido del campeón alemán contra el Werder Bremen , el entrenador Vincent Kompany ha hablado de algunos de los nombres envueltos en polémica , entre ellos, los de Jamal Musiala y Manuel Neuer .\nKompany ha anunciado que la baja de Jamal Musiala será más prolongada de lo que inicialmente creían. El Bayern esperaba recuperarle para justo antes de fin de año, pero el técnico belga ha reconocido en rueda de prensa que \"Jamal tardará un poco más en recuperarse\". En cambio recupera a Saibari .\nMusiala, de 23 años, sufrió una rotura muscular en su muslo derecho en la derrota del Bayern ante el Lille (2-1) en Champions League el pasado 25 de noviembre. Aunque para una recuperación de este tipo se necesitan normalmente cuatro semanas, hace tres meses Musiala necesitó ocho para recuperarse de una lesión similar. El Bild especula con que su vuelta se retrasará seis semanas y se producirá a finales de enero o principios de febrero. Pero el del delantero, aquejado también de un trastorno neurológico que llegó a provocar una e norme polémica con los dirigentes del Bayern , no es el único misterio alrededor del equipo.\nEl capitán, Manuel Neuer , sigue sin plazo de vuelta después de verse envuelto en otra controversia al dejar a su mujer pocas semanas de dar a luz a su segundo hijo e irse de vacaciones a Brasil con una fisioterapeuta. Anika , con la que se casó en 2023, compartió en su Instagram un mensaje que ponía que \"engañar a una mujer embarazada es otro nivel de maldad\". En todo caso, en lo que deportivamente atañe al Bayern, el propio Bild asegura que existe un \"misterio absoluto\" sobre su vuelta a los terrenos de juego.\nNeuer lleva sin jugar desde el 7 de noviembre ante el Mainz, cuando se lesionó. El tiempo de recuperación inicial estaba previsto en dos meses pero se fue a Brasil a recuperarse. Su vuelta para el 9 de enero, en la reanudación de la Bundesliga, es \"improbable\" según el medio alemán. Por suerte su suplente, Urbig , está recuperado tras perderse algunos partidos por una contusión. El tercer portero, Ulreich , también está disponible.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261217/1004264244/musiala-estara-aun-baja-bayern-sigue-misterio-neuer.html"
-    }
    }
   }
  ],
@@ -4193,7 +4193,7 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T15:40:59Z",
+ "publish_blocked_until": "2026-12-17T16:41:32Z",
  "recent_titles": [
   {
    "title": "Brahian Ferreira, el primer refuerzo de Daniel Garnero...",
@@ -8088,7 +8088,8 @@
  ],
  "rate_limit_hits": [
   "2026-12-17T14:21:09Z",
-  "2026-12-17T14:40:59Z"
+  "2026-12-17T14:40:59Z",
+  "2026-12-17T15:41:32Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
