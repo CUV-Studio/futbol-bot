@@ -45,6 +45,10 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-17",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -2072,9 +2076,9 @@
   "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": {
    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-17T17:56:54Z",
-   "updated_at": "2026-12-17T19:20:51Z",
+   "updated_at": "2026-12-17T20:30:35Z",
    "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
    "priority_score": 77,
    "high": false,
@@ -2149,12 +2153,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18137537857651712",
-    "18137537875651712",
-    "18137537893651712"
-   ],
-   "ig_container": "18137537914651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -2164,7 +2164,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3137,7 +3137,8 @@
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
-  "fail:NEWS:c78fa91a413f6413a8d57114b817935ed081b129": "2026-12-17T17:53:10Z"
+  "fail:NEWS:c78fa91a413f6413a8d57114b817935ed081b129": "2026-12-17T17:53:10Z",
+  "fail:NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": "2026-12-17T20:30:35Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -3165,7 +3166,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-17T17:41:01Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-17"
