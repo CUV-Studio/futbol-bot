@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T00:30:38Z",
+ "updated_at": "2026-12-17T00:40:39Z",
  "daily": {
   "date_py": "2026-12-16",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-16T14:01:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.077485,
+  "ia_costo_lista_usd": 0.07825,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -61,7 +61,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 100
+  "news_classified": 101
  },
  "tasks": {
   "maintenance": {
@@ -3021,19 +3021,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28e74-H7N0jRl2yMKp395n+en3fAm/0bI\"",
-   "modified": "Thu, 17 Dec 2026 00:30:28 GMT",
+   "etag": "W/\"298e8-Azle/RqDLYW83DWxxhbnYDMOO68\"",
+   "modified": "Thu, 17 Dec 2026 00:35:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-1fOINVXzzC62NokCZmWCeJgE2hs\"",
+   "etag": "W/\"2249-7iwjBZ4P6qbBNJASxC/C2JU0YDo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -3041,7 +3041,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "as": {
@@ -3049,7 +3049,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -3065,7 +3065,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3073,15 +3073,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"578da0580a1ee652d5c68eca0bbf3c85\"",
-   "modified": "Thu, 17 Dec 2026 00:00:25 GMT",
+   "etag": "W/\"a0645291501efac666f968f4651bd500\"",
+   "modified": "Thu, 17 Dec 2026 00:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3089,23 +3089,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-ooCiRAXa9iFNfJdor2aqSbQM10o\"",
-   "modified": "Thu, 17 Dec 2026 00:25:32 GMT",
+   "etag": "W/\"152d1-DN9ivYV6e23htz15snvO7wthyP0\"",
+   "modified": "Thu, 17 Dec 2026 00:39:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"84a48-HwRJVAHHKIixq3vYTutwtLVRGQo\"",
-   "modified": "Thu, 17 Dec 2026 00:28:27 GMT",
+   "etag": "W/\"841db-iv/5ObD+ZaJyYSl9Ex8SvgfInlg\"",
+   "modified": "Thu, 17 Dec 2026 00:36:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -3113,7 +3113,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T00:30:33Z",
+   "last_try_at": "2026-12-17T00:40:34Z",
    "alerted": false
   }
  },
@@ -3454,7 +3454,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 41,
+    "clasificacion": 42,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -4276,11 +4276,6 @@
  },
  "publish_blocked_until": "2026-12-17T01:11:29Z",
  "recent_titles": [
-  {
-   "title": "Zielinski, a detalles de renovar con Belgrano en vísperas del Trofeo de Campeones ante River",
-   "at": "2026-12-15T00:40:28Z",
-   "status": "descartada"
-  },
   {
    "title": "De juntarse a ver los partidos a competir en el fútbol español: la increíble historia de San Lorenzo de Catalunya",
    "at": "2026-12-15T00:50:34Z",
@@ -7950,6 +7945,11 @@
    "title": "Why Arsenal & Man City enter play-offs without fear",
    "at": "2026-12-17T00:30:33Z",
    "status": "descartada"
+  },
+  {
+   "title": "Paraguay será cabeza de serie en la Copa América de Fútbol Playa 2027",
+   "at": "2026-12-17T00:40:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8330,7 +8330,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378539,
+ "tg_update_offset": 960378541,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
