@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T20:20:34Z",
+ "updated_at": "2026-12-17T20:31:31Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.050408,
+  "ia_costo_lista_usd": 0.051597,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -53,7 +53,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 78
+  "news_classified": 80
  },
  "tasks": {
   "maintenance": {
@@ -2276,7 +2276,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2296,7 +2296,7 @@
    "fotos_preguntadas": [
     "Bayern Munich"
    ],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [
@@ -3033,19 +3033,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"37ade-zzqFXdB98czprw+N8gXawEJMKJU\"",
-   "modified": "Thu, 17 Dec 2026 20:19:57 GMT",
+   "etag": "W/\"37ade-D1G7UzY2TPiqJDnrsHcIiflVBk4\"",
+   "modified": "Thu, 17 Dec 2026 20:29:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2333-XcIHYfkRTUeAIDFlhkw9nsbtvLc\"",
+   "etag": "W/\"23d3-ho2ZQvi6f/+Cf1uZy2Fz+q9wAM4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "marca": {
@@ -3053,15 +3053,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b95f-tG5XPFs0xJtl+OZ+u76rehFWBL8\"",
+   "etag": "W/\"b94e-38NGNcM8s9wSpaUVivXIPcs6GZA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "espn": {
@@ -3077,23 +3077,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4a24-eVzND7gVR1gBQrRlj8qidFJcm1A\"",
+   "etag": "W/\"4a3c-nIuahLRwwCqLIJ4srNJpKIDvjWg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b6c84396d547d0e4daaa4fff47664e35\"",
-   "modified": "Thu, 17 Dec 2026 20:00:24 GMT",
+   "etag": "W/\"ad7a93085fa7919da25a67d69f498e94\"",
+   "modified": "Thu, 17 Dec 2026 20:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "bbc": {
@@ -3101,23 +3101,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e49e-qaxF7Y1VU5CErEvoQqoCbQfUdO4\"",
-   "modified": "Thu, 17 Dec 2026 20:16:41 GMT",
+   "etag": "W/\"1e49e-Hks5YjLmenWX7LbhaEKUUAqolDQ\"",
+   "modified": "Thu, 17 Dec 2026 20:28:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"77124-fGaEFOW06VcvnfVdZJpaHNz8OfE\"",
-   "modified": "Thu, 17 Dec 2026 20:19:50 GMT",
+   "etag": "W/\"7469e-rPoSxVGrBwRcDUQGo1Yj/sN2K1Y\"",
+   "modified": "Thu, 17 Dec 2026 20:27:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   },
   "apf_news": {
@@ -3125,7 +3125,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:20:31Z",
+   "last_try_at": "2026-12-17T20:31:07Z",
    "alerted": false
   }
  },
@@ -3137,7 +3137,7 @@
   "breaker:NOTICIA": "2026-12-17T15:41:01Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-17T14:21:09Z",
+  "meta_rate_limit": "2026-12-17T20:31:06Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -3470,7 +3470,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
+    "clasificacion": 52,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -4423,18 +4423,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T20:20:56Z",
+ "publish_blocked_until": "2026-12-17T21:31:06Z",
  "recent_titles": [
-  {
-   "title": "Lucas Beltrán: \"Ponzio nos dijo que debemos cambiar el chip ya para volver a ser campeones\"",
-   "at": "2026-12-15T20:20:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Boca pasó a River y quedó como el plantel más caro del fútbol argentino: las claves del boom",
-   "at": "2026-12-15T20:20:40Z",
-   "status": "descartada"
-  },
   {
    "title": "Europa - Málaga, en imágenes",
    "at": "2026-12-15T20:40:35Z",
@@ -7964,6 +7954,41 @@
    "title": "Yuri recuerda el gol que dio el pase a la final en 2020: \"Tenía claro que iba a tirar\"",
    "at": "2026-12-17T20:03:09Z",
    "status": "descartada"
+  },
+  {
+   "title": "Dumfries adelanta al Madrid tras un serio aviso del Ávila",
+   "at": "2026-12-17T20:31:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todos los detalles de la renovación de Tu Lugar en el Momumental para los socios de River en 2027",
+   "at": "2026-12-17T20:31:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ‘muro’ español que vuela en Portugal",
+   "at": "2026-12-17T20:31:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El partido no puede empezar mejor para el Athletic",
+   "at": "2026-12-17T20:31:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gerard Moreno se pronuncia tras el adiós del Villarreal a la Copa: “Asumo la responsabilidad”",
+   "at": "2026-12-17T20:31:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: día y horario para la Recopa Sudamericana 2027 entre Boca y Palmeiras",
+   "at": "2026-12-17T20:31:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"El documental de la Copa es una porra, solo podemos pedir perdón\"",
+   "at": "2026-12-17T20:31:07Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8274,8 +8299,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-17T18:11:19Z",
-  "2026-12-17T19:20:56Z"
+  "2026-12-17T19:20:56Z",
+  "2026-12-17T20:31:06Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
