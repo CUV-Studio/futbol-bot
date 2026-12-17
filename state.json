@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T16:50:57Z",
+ "updated_at": "2026-12-17T17:00:50Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -60,7 +60,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-16",
+   "last_done_date_py": "2026-12-17",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -110,7 +110,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-16",
+   "last_done_date_py": "2026-12-17",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2222,6 +2222,46 @@
     "meta": {
      "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html"
     }
+   }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-17T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-17T18:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores"
+    },
+    "n_slides": 4,
+    "meta": {}
    }
   },
   {
