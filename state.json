@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T18:05:49Z",
+ "updated_at": "2026-12-17T18:11:38Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.039782,
+  "ia_costo_lista_usd": 0.040528,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 59
+  "news_classified": 60
  },
  "tasks": {
   "maintenance": {
@@ -2160,7 +2160,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2176,7 +2176,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   },
   "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": {
    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
@@ -2292,45 +2292,6 @@
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T20:43:12Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T20:43:12Z",
-    "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
-     "summary": "La Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA sobre el caso Balogun , el jugador estadounidense (actualmente en el Mónaco ) al que se le suspendió una tarjeta roja durante el Mundial 2026 tras una llamada de Donald Trump a Gianni Infantino antes de su partido de octavos contra Bélgica . Los 'diablos rojos' vencieron por 1-4.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Mundial"
-     ],
-     "published": "2026-12-17T14:43:12Z",
-     "texto_fuente": "La Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA\nLa Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA sobre el caso Balogun , el jugador estadounidense (actualmente en el Mónaco ) al que se le suspendió una tarjeta roja durante el Mundial 2026 tras una llamada de Donald Trump a Gianni Infantino antes de su partido de octavos contra Bélgica . Los 'diablos rojos' vencieron por 1-4.\nEn un comunicado, la RFBA explicó que la FIFA se había comprometido en octubre a examinar una enmienda a su código disciplinario y a aclarar las circunstancias que llevaron a la suspensión en periodo de prueba durante un año la sanción de un partido a Folarin Balogun , que había sido expulsado en el encuentro de Estados Unidos frente a Bosnia en treintaidosavos (2-0 para la selección entonces dirigida por Mauricio Pochettino ).\nSin embargo, \"dos meses más tarde estos compromisos no han resultado aún en respuestas satisfactorias o una enmienda concreta a las regulaciones\" , señala la RFBA, que tampoco ha recibido ninguna garantía de que vaya a haber \"avances en el corto plazo\".\n\"Ante la falta de progreso concreto, la RFBA ha decidido buscar asesoría legal externa para examinar posibles medidas legales. La RFBA quiere obtener las respuestas y garantías necesarias y las enmiendas regulatorias requeridas para asegurar el respecto a los principios generales de la ley durante las fases finales de futuras competiciones internacionales\", añadieron.\nLa presidenta de la RFBA, Pascale Van Damme , aseguró que las posibles medidas legales por parte de la Federación belga \"no son sólo por el interés del fútbol belga, sino por el del fútbol internacional en su conjunto\".\n\"Ahora esperamos respuestas y decisiones concretas. Queremos asegurar transparencia, certidumbre legal y un tratamiento igualitario\", añadió Van Damme , que había llevado la cuestión a la agenda de la reunión de la FIFA en octubre.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264269/belgica-estudia-acciones-legales-fifa-caso-balogun.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264269/belgica-estudia-acciones-legales-fifa-caso-balogun.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
    "pillar": "NOTICIA",
@@ -2468,6 +2429,45 @@
     },
     "n_slides": 4,
     "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-17T20:43:12Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-17T20:43:12Z",
+    "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
+     "summary": "La Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA sobre el caso Balogun , el jugador estadounidense (actualmente en el Mónaco ) al que se le suspendió una tarjeta roja durante el Mundial 2026 tras una llamada de Donald Trump a Gianni Infantino antes de su partido de octavos contra Bélgica . Los 'diablos rojos' vencieron por 1-4.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Mundial"
+     ],
+     "published": "2026-12-17T14:43:12Z",
+     "texto_fuente": "La Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA\nLa Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA sobre el caso Balogun , el jugador estadounidense (actualmente en el Mónaco ) al que se le suspendió una tarjeta roja durante el Mundial 2026 tras una llamada de Donald Trump a Gianni Infantino antes de su partido de octavos contra Bélgica . Los 'diablos rojos' vencieron por 1-4.\nEn un comunicado, la RFBA explicó que la FIFA se había comprometido en octubre a examinar una enmienda a su código disciplinario y a aclarar las circunstancias que llevaron a la suspensión en periodo de prueba durante un año la sanción de un partido a Folarin Balogun , que había sido expulsado en el encuentro de Estados Unidos frente a Bosnia en treintaidosavos (2-0 para la selección entonces dirigida por Mauricio Pochettino ).\nSin embargo, \"dos meses más tarde estos compromisos no han resultado aún en respuestas satisfactorias o una enmienda concreta a las regulaciones\" , señala la RFBA, que tampoco ha recibido ninguna garantía de que vaya a haber \"avances en el corto plazo\".\n\"Ante la falta de progreso concreto, la RFBA ha decidido buscar asesoría legal externa para examinar posibles medidas legales. La RFBA quiere obtener las respuestas y garantías necesarias y las enmiendas regulatorias requeridas para asegurar el respecto a los principios generales de la ley durante las fases finales de futuras competiciones internacionales\", añadieron.\nLa presidenta de la RFBA, Pascale Van Damme , aseguró que las posibles medidas legales por parte de la Federación belga \"no son sólo por el interés del fútbol belga, sino por el del fútbol internacional en su conjunto\".\n\"Ahora esperamos respuestas y decisiones concretas. Queremos asegurar transparencia, certidumbre legal y un tratamiento igualitario\", añadió Van Damme , que había llevado la cuestión a la agenda de la reunión de la FIFA en octubre.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264269/belgica-estudia-acciones-legales-fifa-caso-balogun.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264269/belgica-estudia-acciones-legales-fifa-caso-balogun.html"
+    }
    }
   }
  ],
@@ -3032,19 +3032,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34ff5-NEBGxGMWmd1M0jdz08daevyASJ8\"",
-   "modified": "Thu, 17 Dec 2026 18:00:57 GMT",
+   "etag": "W/\"34ff5-XHnghWjKz20n1Rn9OBkHEmY/IX8\"",
+   "modified": "Thu, 17 Dec 2026 18:06:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2351-y+ku6wZaRrKRjn0CWE0VCJJcLBs\"",
+   "etag": "W/\"2351-MDsiUjBAb2Ig32KnaOjXjBwVUdI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "marca": {
@@ -3052,15 +3052,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bcec-9QW7BQfgBKbDNOxmBwhN87Fu8kw\"",
+   "etag": "W/\"bceb-mqadTwX52L8yb/qnHZZfJxFnKWE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "espn": {
@@ -3076,7 +3076,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "as_int": {
@@ -3084,7 +3084,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3092,7 +3092,7 @@
    "modified": "Thu, 17 Dec 2026 18:00:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "bbc": {
@@ -3100,23 +3100,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ac8c-qv9rWcuZt5s4Si942+lzIOMedh8\"",
-   "modified": "Thu, 17 Dec 2026 18:01:35 GMT",
+   "etag": "W/\"1ac8c-z2Jw8uAiYRLuv3kF5sLP4uOXVuc\"",
+   "modified": "Thu, 17 Dec 2026 18:07:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"72440-33U2gzlfOc1qzZKNODao9TpbdjE\"",
-   "modified": "Thu, 17 Dec 2026 17:59:57 GMT",
+   "etag": "W/\"7223c-RqryH9lYtvq9BJ4y4ym7YSDUM44\"",
+   "modified": "Thu, 17 Dec 2026 18:09:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   },
   "apf_news": {
@@ -3124,7 +3124,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:03:14Z",
+   "last_try_at": "2026-12-17T18:11:19Z",
    "alerted": false
   }
  },
@@ -3468,7 +3468,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 37,
+    "clasificacion": 39,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -4421,48 +4421,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T17:50:57Z",
+ "publish_blocked_until": "2026-12-17T19:11:19Z",
  "recent_titles": [
-  {
-   "title": "Histórico acuerdo en el fútbol europeo: buscan garantizar el descanso de los jugadores y ponerle un freno a la sobrecarga",
-   "at": "2026-12-15T18:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Copa del Rey, en directo | Tercera ronda",
-   "at": "2026-12-15T18:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Presencia mayoritaria del 'C' en la lista de la Real para retomar la Premier League International Cup",
-   "at": "2026-12-15T18:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Barça - Jaén Paraíso Interior, en directo",
-   "at": "2026-12-15T18:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Histórico Messi: mejor jugador de la MLS por tercera vez consecutiva",
-   "at": "2026-12-15T18:10:42Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Histórico Messi: mejor jugador de la MLS por tercera vez consecutiva",
-   "at": "2026-12-15T18:10:30Z",
-   "status": "encolada"
-  },
-  {
-   "title": "\"Rashford, Bruno Fernandes, Maguire y Shaw no deberían estar ya en el Manchester United\"",
-   "at": "2026-12-15T18:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ya hay castigo para Gasperini tras hablar de \"robo\" ante la Lazio y ser sujetado",
-   "at": "2026-12-15T18:10:30Z",
-   "status": "descartada"
-  },
   {
    "title": "“Una vergüenza”: Rooney exige una limpieza en el plantel del United",
    "at": "2026-12-15T18:20:34Z",
@@ -7877,6 +7837,31 @@
    "title": "Bache para Demichelis",
    "at": "2026-12-17T18:03:14Z",
    "status": "descartada"
+  },
+  {
+   "title": "Football Daily",
+   "at": "2026-12-17T18:11:21Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+   "at": "2026-12-17T18:11:21Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Moore not concerned by Wrexham goal drought",
+   "at": "2026-12-17T18:11:21Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Euro Leagues",
+   "at": "2026-12-17T18:11:21Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ex-England star Ince charged with assaulting police officer",
+   "at": "2026-12-17T18:11:19Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8210,8 +8195,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-17T15:41:32Z",
-  "2026-12-17T16:50:57Z"
+  "2026-12-17T16:50:57Z",
+  "2026-12-17T18:11:19Z"
  ],
  "collab_pending": 0,
  "pedidos_voz": {},
