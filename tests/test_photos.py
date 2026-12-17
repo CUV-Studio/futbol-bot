@@ -503,3 +503,28 @@ def test_homonimos_ronaldo_elige_al_claramente_mas_conocido(tmp_path: Path) -> N
 def test_homonimos_ronaldo_parejos_sigue_sin_foto(tmp_path: Path) -> None:
     pf = PhotoFinder(tmp_path / "i.json", tmp_path / "img", client=httpx.Client(transport=_homonimos_ronaldo(120)))
     assert pf.find("Cristiano Ronaldo") is None
+
+
+def test_historia_con_dos_clubes_resuelve_los_dos_escudos(tmp_path: Path, monkeypatch: Any) -> None:
+    import bot.media.photos as ph
+
+    monkeypatch.setattr(ph, "CREST_DIR", tmp_path)
+    (tmp_path / "ajax.png").write_bytes(_jpeg())
+    (tmp_path / "milan.png").write_bytes(_jpeg())
+    v = Visuals(None, None)
+    data = {"tema": "Ajax 6, Milan 0", "equipo": "Ajax", "equipos": ["Ajax", "Milan"], "facts": ["x"]}
+    assert v.subjects("HISTORIA_DATO", data)[1] == ["Ajax", "Milan"]
+    got = v.resolve("HISTORIA_DATO", data)
+    assert [c["name"] for c in got["crest_logos"]] == ["Ajax", "Milan"]
+    assert got["crest_logo"] == got["crest_logos"][0]["uri"]
+    # si falta el escudo de uno, se usa el que haya (nunca un hueco)
+    (tmp_path / "milan.png").unlink()
+    got = v.resolve("HISTORIA_DATO", data)
+    assert [c["name"] for c in got["crest_logos"]] == ["Ajax"]
+
+
+def test_plantilla_historia_muestra_los_dos_escudos() -> None:
+    templates = Path(__file__).resolve().parents[1] / "templates"
+    for name in ("slide.html", "relato.html"):
+        src = (templates / "historia" / name).read_text()
+        assert "crest_logos" in src and "crest-badges" in src and "crest-hero duo" in src

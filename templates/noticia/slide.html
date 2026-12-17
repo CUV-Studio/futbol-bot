@@ -8,8 +8,8 @@
 {% endblock %}
 {% block content %}
 {% if index == 1 %}
-  {% if data.crest_logo and not (data.photo and data.photo.uri) %}<img class="crest-hero" src="{{ data.crest_logo }}">{% endif %}
-  <div style="display:flex;align-items:center;gap:18px;margin-bottom:22px"><div class="pill" style="margin-bottom:0">{{ data.source_label or "Último momento" }}</div>{% if data.crest_logo and data.photo and data.photo.uri %}<img class="crest-badge" src="{{ data.crest_logo }}">{% endif %}</div>
+  {% if data.crest_logos and data.crest_logos|length > 1 and not (data.photo and data.photo.uri) %}<div class="crest-hero duo">{% for c in data.crest_logos %}<img src="{{ c.uri }}" alt="{{ c.name }}">{% endfor %}</div>{% elif data.crest_logo and not (data.photo and data.photo.uri) %}<img class="crest-hero" src="{{ data.crest_logo }}">{% endif %}
+  <div style="display:flex;align-items:center;gap:18px;margin-bottom:22px"><div class="pill" style="margin-bottom:0">{{ data.source_label or "Último momento" }}</div>{% if data.crest_logos and data.crest_logos|length > 1 and data.photo and data.photo.uri %}<div class="crest-badges">{% for c in data.crest_logos %}<img class="crest-badge" src="{{ c.uri }}" alt="{{ c.name }}">{% endfor %}</div>{% elif data.crest_logo and data.photo and data.photo.uri %}<img class="crest-badge" src="{{ data.crest_logo }}">{% endif %}</div>
   <div class="headline fit h-wrap" data-field="titulo">{{ slide.titulo|hl }}</div>
   {% if slide.cuerpo %}<div class="body fit s-wrap" style="font-size:38px;margin-top:22px;opacity:.92" data-field="cuerpo">{{ slide.cuerpo }}</div>{% endif %}
   {% if slide.dato_destacado %}<div><span class="chip">{{ slide.dato_destacado }}</span></div>{% endif %}
