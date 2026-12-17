@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T03:10:35Z",
+ "updated_at": "2026-12-17T03:20:31Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.001416,
   "apifootball_remaining": 98,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 3
  },
  "tasks": {
   "maintenance": {
@@ -1922,6 +1922,46 @@
  },
  "queue": [
   {
+   "dedupe_key": "NEWS:6ce920cd6196297d473b002026d7ba7253cc29bd",
+   "pillar": "NOTICIA",
+   "priority_score": 80,
+   "expires_at": "2026-12-17T09:02:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:6ce920cd6196297d473b002026d7ba7253cc29bd",
+    "pillar": "NOTICIA",
+    "priority_score": 80,
+    "expires_at": "2026-12-17T09:02:00Z",
+    "title": "PSG, campeón Intercontinental",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "PSG, campeón Intercontinental",
+     "summary": "Ferrán Torres y Quentin Ndjantou convirtieron los tantos para el 2-0.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "lanacion"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "PSG",
+      "Ferrán Torres",
+      "Quentin Ndjantou"
+     ],
+     "published": "2026-12-17T03:02:00Z",
+     "texto_fuente": "Ferrán Torres y Quentin Ndjantou convirtieron los tantos para el 2-0.\nEl Paris Saint-Germain, campeón de Europa y gran favorito, evitó cualquier sorpresa y revalidó su título en la Copa Intercontinental de la FIFA al derrotar 2-0 al Mamelodi Sundowns sudafricano, en el partido jugado ayer en Al Rayyan, Catar.\nEl español Ferran Torres (44’) y el joven francés de 19 años Quentin Ndjantou (87’) consiguieron los tantos en este partido, que dio al PSG su cuarto trofeo de 2026, después de la Ligue 1 francesa, la Liga de Campeones europea y la Supercopa de Europa.\nA los 17 minutos, Mamelodi Sundowns tuvo una oportunidad inmejorable para dar la sorpresa. El arquero Matvey Safonov cometió un error garrafal en la salida ante la presión del delantero Percy Tau, quien posteriormente tuvo que abandonar el campo por lesión.\nSuperado el susto, el equipo de Luis Enrique tomó el control del balón y buscó hacer daño con paciencia ante un conjunto sudafricano que se replegaba bien en defensa y cerraba los espacios.\nEn la edición anterior, el conjunto parisino había derrotado a Flamengo en la definición por penales, luego de igualar 1-1 en el tiempo reglamentario. Esta vez, en Doha, celebró con una victoria por 2-0 para ratificar su condición de campeón.",
+     "fuente": "La Nación",
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/psg-campeon-intercontinental/"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/psg-campeon-intercontinental/"
+    }
+   }
+  },
+  {
    "dedupe_key": "NEWS:3f0cca0e6c2fb77432cde9f1daff42f9d16ce7b6",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -2473,19 +2513,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-myVrMrpxX5dlwVy6M5U/ApG1qT0\"",
-   "modified": "Thu, 17 Dec 2026 01:08:08 GMT",
+   "etag": "W/\"298e8-QoMJKVNDwhtkaHIe+35Wnaq27Zo\"",
+   "modified": "Thu, 17 Dec 2026 03:13:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2282-71FbAny4L3yN+9cxP8nVyWcWeMA\"",
+   "etag": "W/\"22d0-AO/kL6Txo6/GOccY22dP2+m2fJc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "marca": {
@@ -2493,15 +2533,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a2ed-SeaHzRJODItbX0lUqS1GyguQ1Xg\"",
+   "etag": "W/\"a2ef-MurxbLq1itMV6FlszP4u+TCqy34\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "espn": {
@@ -2517,7 +2557,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "as_int": {
@@ -2525,7 +2565,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2533,7 +2573,7 @@
    "modified": "Thu, 17 Dec 2026 01:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "bbc": {
@@ -2541,23 +2581,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-htHS+oVcNnQOp1BCYlzpQXa6T+w\"",
-   "modified": "Thu, 17 Dec 2026 01:09:32 GMT",
+   "etag": "W/\"152d1-MjfzEI1kB52ehA0n5Ssef/cq+2Y\"",
+   "modified": "Thu, 17 Dec 2026 03:20:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"82aa0-9cY+7HhVP7LbicGSAUY56PnRuQM\"",
-   "modified": "Thu, 17 Dec 2026 01:08:08 GMT",
+   "etag": "W/\"7d6ea-YpoG+TU9O54uQvWYSpKfwmS1MBM\"",
+   "modified": "Thu, 17 Dec 2026 03:20:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   },
   "apf_news": {
@@ -2565,7 +2605,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T01:10:27Z",
+   "last_try_at": "2026-12-17T03:20:24Z",
    "alerted": false
   }
  },
@@ -2907,7 +2947,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 43,
+    "clasificacion": 44,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -3729,66 +3769,6 @@
  },
  "publish_blocked_until": "2026-12-17T03:21:02Z",
  "recent_titles": [
-  {
-   "title": "\"Cuando el mundo se detiene\", el documental que repasa el Mundial 2026, con la narración de Guillermo Francella",
-   "at": "2026-12-15T01:50:27Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Campaz les ofreció disculpas a los hinchas de Rosario Central",
-   "at": "2026-12-15T02:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Doble triunfo de Luqueño en Costa Rica",
-   "at": "2026-12-15T02:30:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manchester City expresa “confianza” en audiencia",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Libertad despidió al entrenador Galeano",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "El fixture ya fue elaborado",
-   "at": "2026-12-15T03:10:37Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El fixture ya fue elaborado",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Gustavo Gómez exhibió sus trofeos",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Always Ready se consagra con Godoy",
-   "at": "2026-12-15T03:10:38Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Always Ready se consagra con Godoy",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Pretemporada definida",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Interligas definió a sus clasificados",
-   "at": "2026-12-15T03:10:29Z",
-   "status": "descartada"
-  },
   {
    "title": "Palabra de Raphinha",
    "at": "2026-12-15T03:40:34Z",
@@ -7388,6 +7368,46 @@
    "title": "El jugador de Flamengo que fue suspendido por doping y estará fuera cuatro meses",
    "at": "2026-12-17T01:10:27Z",
    "status": "descartada"
+  },
+  {
+   "title": "Más plazas para Sudamérica",
+   "at": "2026-12-17T03:20:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rodrigo Rojas anuncia su retiro profesional",
+   "at": "2026-12-17T03:20:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gatito ya no sigue en el plantel",
+   "at": "2026-12-17T03:20:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tras poner su futuro en duda, Vozinha extendió su contrato con Colo Colo",
+   "at": "2026-12-17T03:20:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todo listo para los sorteos",
+   "at": "2026-12-17T03:20:24Z",
+   "status": "descartada"
+  },
+  {
+   "title": "PSG, campeón Intercontinental",
+   "at": "2026-12-17T03:20:30Z",
+   "status": "encolada"
+  },
+  {
+   "title": "PSG, campeón Intercontinental",
+   "at": "2026-12-17T03:20:24Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
+   "at": "2026-12-17T03:20:24Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7632,32 +7652,7 @@
   "pausado": "",
   "hoy": {}
  },
- "news_pending": [
-  {
-   "title": "Banfield presentó oficialmente a Carlos Matheu como nuevo DT",
-   "at": "2026-12-16T20:55:43Z",
-   "feeds": [
-    "ole"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Banfield",
-    "Carlos Matheu",
-    "Independiente"
-   ],
-   "item": {
-    "feed": "ole",
-    "title": "Banfield presentó oficialmente a Carlos Matheu como nuevo DT",
-    "link": "https://www.ole.com.ar/banfield/carlosmatheu-banfield-pedrotroglio-independiente-matiasmariotto-renatocivelli-lucianonakis-nicolasbertolo-cristianlucchetti-dariocvitanich-alejandrokohan-tobiaskohan-fifa-taladro_0_uSZV1nNyhz.html",
-    "canonical": "https://www.ole.com.ar/banfield/carlosmatheu-banfield-pedrotroglio-independiente-matiasmariotto-renatocivelli-lucianonakis-nicolasbertolo-cristianlucchetti-dariocvitanich-alejandrokohan-tobiaskohan-fifa-taladro_0_uSZV1nNyhz.html",
-    "summary": "El ex defensor asumirá por una temporada tras desvincularse de Independiente. La misión es dura: mantener la categoría en la máxima división.",
-    "published": "2026-12-16T20:48:21Z",
-    "trusted": false,
-    "weight": 1.0
-   }
-  }
- ],
+ "news_pending": [],
  "rate_limit_hits": [
   "2026-12-17T01:18:32Z",
   "2026-12-17T02:21:02Z"
