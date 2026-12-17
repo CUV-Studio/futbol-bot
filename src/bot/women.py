@@ -45,5 +45,19 @@ def apply_women(data: dict[str, Any]) -> dict[str, Any]:
     return data
 
 
+NEWS_RE = re.compile(r"\b(wsl|nwsl|women'?s|womens|lionesses|matildas|femenin\w*|feminin\w*|liga\s*f|"
+                     r"fútbol\s+femenino|futbol\s+femenino|seleção\s+feminina)\b", re.I)
+
+
+def is_women_news(title: str, summary: str = "", texto: str = "") -> bool:
+    """Noticia de fútbol femenino: la señal está en el titular o el resumen (el texto largo solo suma si repite señal)."""
+    head = f"{title} {summary}"
+    return bool(NEWS_RE.search(head)) or len(NEWS_RE.findall(texto or "")) >= 3
+
+
+def mentions_women(text: str) -> bool:
+    return bool(re.search(r"femenin|\bellas\b|\bmujeres\b|\bwsl\b", text or "", re.I))
+
+
 def title_prefix(data: dict[str, Any]) -> str:
     return f"{TAG}: " if data.get("women") else ""

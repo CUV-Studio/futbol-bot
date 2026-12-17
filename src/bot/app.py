@@ -15,6 +15,7 @@ from .clock import Clock, iso, parse_iso
 from .config import ROOT, TEMPLATES_DIR, Settings, load_settings
 from .context import Context
 from .insights import effective_cap, weekly_report
+from .lang import PiezaEnIngles, check_spanish
 from .logging_setup import setup_logging
 from .notify import approvals, heartbeat
 from .notify.telegram import Notifier
@@ -499,6 +500,12 @@ def produce(ctx: Context, runner: JobRunner, item: QueueItem) -> bool:
         writer = TemplateWriter()   # series fijas: solo hechos verificados, sin IA (gratis y sin inventar)
     try:
         piece = writer.write(cand)
+        check_spanish(piece)   # última barrera: ninguna pieza en inglés llega a aprobación ni a publicarse
+    except PiezaEnIngles as exc:
+        # no es una falla del pilar (no frena el circuito): la fuente está en inglés y no hubo cupo para traducirla
+        log.warning("pieza en inglés descartada: %s (%s)", cand.dedupe_key, exc)
+        ctx.discard(cand.dedupe_key, f"en inglés: {exc}")
+        return False
     except PiezaInvalida as exc:
         # Si la IA no responde, los formatos con datos estructurados se arman con plantilla (sin inventar nada).
         transient = any(k in str(exc) for k in ("sin respuesta", "HTTP 5", "HTTP 429", "no respondió"))

@@ -14,6 +14,7 @@ from ..ai.validators import PiezaInvalida
 from ..clock import iso, parse_iso
 from ..context import Context
 from ..sources.rss import NewsItem
+from ..women import TAG, is_women_news
 from .base import Candidate
 from .common import enqueue
 
@@ -250,18 +251,19 @@ def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entida
     body_len = len(texto) + len(it.summary)
     n_slides = 3 if body_len >= 900 else 2 if body_len >= 300 else 1
     label = ctx.rss.label(sources[0]) if ctx.rss is not None and sources else ""
+    women = is_women_news(it.title, it.summary, texto)
     cand = Candidate(
         dedupe_key=f"NEWS:{it.url_hash}",
         pillar="NOTICIA",
         priority_score=max(75, min(99, score)),
         expires_at=expires,
-        title=it.title,
+        title=f"{TAG}: {it.title}" if women else it.title,
         template="noticia",
         data={
             "title": it.title, "summary": it.summary, "source_label": "Último momento",
             "fuentes": sources, "categoria": categoria, "entidades": entidades,
             "published": iso(it.published) if it.published and not isinstance(it.published, str) else it.published,
-            "texto_fuente": texto, "fuente": label, "link": it.link,
+            "texto_fuente": texto, "fuente": label, "link": it.link, "women": women,
         },
         n_slides=n_slides,
         meta={"link": it.link},
