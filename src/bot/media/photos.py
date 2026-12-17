@@ -16,6 +16,7 @@ import io
 import json
 import logging
 import re
+import time
 import unicodedata
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -40,7 +41,7 @@ ORG_WORDS = re.compile(r"\b(liga|copa|campeonato|torneo|federacion|asociacion|co
                        r"seleccion|club|futbol|football|premier|serie|bundesliga|mundial|eliminatorias|clasico|"
                        r"libertadores|sudamericana|champions|division|real madrid|united|city|sporting|deportivo|fc|cf|sc|ac|"
                        r"athletic|atletico|juniors|rovers|wanderers|sundowns|boys|stars|rangers)\b")
-UA = "football-news-bot/1.0 (open-source; contacto en el repositorio)"
+UA = "football-news-bot/1.0 (https://github.com/CUV-Studio/futbol-bot; open-source) httpx"
 FOOTBALL_OCCUPATIONS = {"Q937857", "Q628099"}   # futbolista, entrenador de fútbol
 HUMAN = "Q5"
 # club de fútbol, club deportivo, selección nacional de fútbol
@@ -185,10 +186,28 @@ class PhotoFinder:
         self.index_path.write_text(json.dumps(self.index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
     def _get(self, url: str, params: dict[str, Any]) -> dict[str, Any]:
-        r = self.client.get(url, params={**params, "format": "json"})
-        r.raise_for_status()
+        r = self._get_retry(url, {**params, "format": "json"})
         data = r.json()
         return data if isinstance(data, dict) else {}
+
+    def _get_retry(self, url: str, params: dict[str, Any]) -> httpx.Response:
+        """GET con reintentos ante 429/5xx (Wikimedia limita los pedidos desde IPs de Actions): espera Retry-After o
+        2, 5 y 10 s. Deja el código HTTP en el log para saber por qué falló."""
+        waits = (2.0, 5.0, 10.0)
+        for i in range(len(waits) + 1):
+            r = self.client.get(url, params=params)
+            if r.status_code not in (429, 500, 502, 503, 504) or i == len(waits):
+                if r.status_code >= 400:
+                    log.info("HTTP %s en %s", r.status_code, url.split("/")[2])
+                r.raise_for_status()
+                return r
+            try:
+                wait = min(20.0, float(r.headers.get("Retry-After", waits[i])))
+            except ValueError:
+                wait = waits[i]
+            log.info("HTTP %s en %s: reintento %s en %.0fs", r.status_code, url.split("/")[2], i + 1, wait)
+            time.sleep(wait)
+        raise httpx.HTTPError("sin respuesta")   # inalcanzable
 
     # ---- búsqueda ---------------------------------------------------------------------
     def find(self, name: str, team_qid: str = "") -> Photo | None:
