@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T20:40:38Z",
+ "updated_at": "2026-12-17T20:50:41Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -49,6 +49,10 @@
    {
     "key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -2301,45 +2305,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-17T20:52:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-17T20:52:00Z",
-    "title": "Susto en el entreno del Bayern: un enmascarado trepa una torre de 10 metros y exige hablar",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Susto en el entreno del Bayern: un enmascarado trepa una torre de 10 metros y exige hablar",
-     "summary": "El Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre completamente encapuchado escaló una torre de iluminación de unos diez metros de altura y exigió hablar con Joshua Kimmich y Vincent Kompany, provocando un amplio despliegue de los servicios de emergencia.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Bayern"
-     ],
-     "published": "2026-12-17T14:52:00Z",
-     "texto_fuente": "El Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre\nEl Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre completamente encapuchado escaló una torre de iluminación de unos diez metros de altura y exigió hablar con Joshua Kimmich y Vincent Kompany, provocando un amplio despliegue de los servicios de emergencia.\nTanto el capitán como el entrenador del conjunto bávaro accedieron a su petición y se acercaron para hablar con él. La escena obligó a movilizar a la policía, los bomberos y agentes de la policía judicial, además de un equipo especializado en rescates en altura y una unidad especial de intervención (SEK).\nLa situación generó una importante preocupación por la integridad del individuo. Según publica 'Bild', el hombre se habría vertido un líquido de una botella sobre uno de sus brazos y habría amenazado con prenderse fuego utilizando un mechero. Ante el riesgo de que pudiera precipitarse desde la torre, los bomberos instalaron un colchón hinchable en la zona inferior como medida preventiva.\nPor el momento, se desconocen los motivos que llevaron al hombre a protagonizar este episodio y qué pretendía conseguir con su encuentro con Kimmich y Kompany. El incidente alteró el inicio de la sesión del Bayern, que se encontraba preparando su último compromiso del año en la Bundesliga, este viernes ante el Werder Bremen.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261217",
    "pillar": "HISTORIA_DATO",
    "priority_score": 62,
@@ -2400,41 +2365,41 @@
    }
   },
   {
-   "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
+   "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
    "pillar": "NOTICIA",
    "priority_score": 77,
-   "expires_at": "2026-12-17T20:43:12Z",
+   "expires_at": "2026-12-17T20:52:00Z",
    "high": false,
    "candidate": {
-    "dedupe_key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
+    "dedupe_key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
     "pillar": "NOTICIA",
     "priority_score": 77,
-    "expires_at": "2026-12-17T20:43:12Z",
-    "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
+    "expires_at": "2026-12-17T20:52:00Z",
+    "title": "Susto en el entreno del Bayern: un enmascarado trepa una torre de 10 metros y exige hablar",
     "high": false,
     "topic_key": null,
     "entity": null,
     "template": "noticia",
     "data": {
-     "title": "Bélgica estudia acciones legales contra la FIFA por el 'caso Balogun'",
-     "summary": "La Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA sobre el caso Balogun , el jugador estadounidense (actualmente en el Mónaco ) al que se le suspendió una tarjeta roja durante el Mundial 2026 tras una llamada de Donald Trump a Gianni Infantino antes de su partido de octavos contra Bélgica . Los 'diablos rojos' vencieron por 1-4.",
+     "title": "Susto en el entreno del Bayern: un enmascarado trepa una torre de 10 metros y exige hablar",
+     "summary": "El Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre completamente encapuchado escaló una torre de iluminación de unos diez metros de altura y exigió hablar con Joshua Kimmich y Vincent Kompany, provocando un amplio despliegue de los servicios de emergencia.",
      "source_label": "Último momento",
      "fuentes": [
       "mundo_deportivo"
      ],
      "categoria": "otro",
      "entidades": [
-      "Mundial"
+      "Bayern"
      ],
-     "published": "2026-12-17T14:43:12Z",
-     "texto_fuente": "La Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA\nLa Federación de Fútbol de Bélgica (RFBA) ha anunciado que estudiará la posibilidad de emprender acciones legales ante la ausencia de respuestas por parte de la FIFA sobre el caso Balogun , el jugador estadounidense (actualmente en el Mónaco ) al que se le suspendió una tarjeta roja durante el Mundial 2026 tras una llamada de Donald Trump a Gianni Infantino antes de su partido de octavos contra Bélgica . Los 'diablos rojos' vencieron por 1-4.\nEn un comunicado, la RFBA explicó que la FIFA se había comprometido en octubre a examinar una enmienda a su código disciplinario y a aclarar las circunstancias que llevaron a la suspensión en periodo de prueba durante un año la sanción de un partido a Folarin Balogun , que había sido expulsado en el encuentro de Estados Unidos frente a Bosnia en treintaidosavos (2-0 para la selección entonces dirigida por Mauricio Pochettino ).\nSin embargo, \"dos meses más tarde estos compromisos no han resultado aún en respuestas satisfactorias o una enmienda concreta a las regulaciones\" , señala la RFBA, que tampoco ha recibido ninguna garantía de que vaya a haber \"avances en el corto plazo\".\n\"Ante la falta de progreso concreto, la RFBA ha decidido buscar asesoría legal externa para examinar posibles medidas legales. La RFBA quiere obtener las respuestas y garantías necesarias y las enmiendas regulatorias requeridas para asegurar el respecto a los principios generales de la ley durante las fases finales de futuras competiciones internacionales\", añadieron.\nLa presidenta de la RFBA, Pascale Van Damme , aseguró que las posibles medidas legales por parte de la Federación belga \"no son sólo por el interés del fútbol belga, sino por el del fútbol internacional en su conjunto\".\n\"Ahora esperamos respuestas y decisiones concretas. Queremos asegurar transparencia, certidumbre legal y un tratamiento igualitario\", añadió Van Damme , que había llevado la cuestión a la agenda de la reunión de la FIFA en octubre.",
+     "published": "2026-12-17T14:52:00Z",
+     "texto_fuente": "El Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre\nEl Bayern de Múnich vivió este jueves una situación de lo más surrealista durante el inicio de su entrenamiento. Según informa la prensa alemana, un hombre completamente encapuchado escaló una torre de iluminación de unos diez metros de altura y exigió hablar con Joshua Kimmich y Vincent Kompany, provocando un amplio despliegue de los servicios de emergencia.\nTanto el capitán como el entrenador del conjunto bávaro accedieron a su petición y se acercaron para hablar con él. La escena obligó a movilizar a la policía, los bomberos y agentes de la policía judicial, además de un equipo especializado en rescates en altura y una unidad especial de intervención (SEK).\nLa situación generó una importante preocupación por la integridad del individuo. Según publica 'Bild', el hombre se habría vertido un líquido de una botella sobre uno de sus brazos y habría amenazado con prenderse fuego utilizando un mechero. Ante el riesgo de que pudiera precipitarse desde la torre, los bomberos instalaron un colchón hinchable en la zona inferior como medida preventiva.\nPor el momento, se desconocen los motivos que llevaron al hombre a protagonizar este episodio y qué pretendía conseguir con su encuentro con Kimmich y Kompany. El incidente alteró el inicio de la sesión del Bayern, que se encontraba preparando su último compromiso del año en la Bundesliga, este viernes ante el Werder Bremen.",
      "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264269/belgica-estudia-acciones-legales-fifa-caso-balogun.html",
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html",
      "women": false
     },
     "n_slides": 3,
     "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264269/belgica-estudia-acciones-legales-fifa-caso-balogun.html"
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261217/1004264273/susto-entreno-bayern-enmascarado-trepa-torre-10-metros-exige-hablar.html"
     }
    }
   }
@@ -3033,19 +2998,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"37ade-bgwFyvElVaPrxVRq1kikcxknP4Q\"",
-   "modified": "Thu, 17 Dec 2026 20:37:27 GMT",
+   "etag": "W/\"382cb-VSxBS7/RtTD43+rlRsfQ0sAOgko\"",
+   "modified": "Thu, 17 Dec 2026 20:48:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23d3-ho2ZQvi6f/+Cf1uZy2Fz+q9wAM4\"",
+   "etag": "W/\"2415-repYRq3Z0bhqsMp2UpUkX0U4ILQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "marca": {
@@ -3053,15 +3018,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b949-Bl0EmAJi+5/2wChZ+Ih0+XG38jk\"",
+   "etag": "W/\"bc89-SnlEJ+vXhO8dQeXxsuvfvPGcsXY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "espn": {
@@ -3077,15 +3042,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4a3c-nIuahLRwwCqLIJ4srNJpKIDvjWg\"",
+   "etag": "W/\"4a49-P9e/pTqU2j8FYdwqTT9KKi1wCYY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3093,7 +3058,7 @@
    "modified": "Thu, 17 Dec 2026 20:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "bbc": {
@@ -3101,23 +3066,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e49e-UXWiWNwplo1XugruDA6SnykwkVA\"",
-   "modified": "Thu, 17 Dec 2026 20:36:57 GMT",
+   "etag": "W/\"1e49e-/hJcUQhsrdFbIFGRbf+cgJ2DleI\"",
+   "modified": "Thu, 17 Dec 2026 20:49:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"751da-0LriOrVImqpbUZlFaV+EvTx+xQ8\"",
-   "modified": "Thu, 17 Dec 2026 20:39:35 GMT",
+   "etag": "W/\"774ff-hrlPBHvpt2zNtdOn8OIihgD1Gmo\"",
+   "modified": "Thu, 17 Dec 2026 20:47:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -3125,7 +3090,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T20:40:34Z",
+   "last_try_at": "2026-12-17T20:50:35Z",
    "alerted": false
   }
  },
@@ -4425,51 +4390,6 @@
  },
  "publish_blocked_until": "2026-12-17T21:31:06Z",
  "recent_titles": [
-  {
-   "title": "Europa - Málaga, en imágenes",
-   "at": "2026-12-15T20:40:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Histórico Europa: Se carga al Málaga y ya está en octavos de final de la Copa del Rey (1-0)",
-   "at": "2026-12-15T20:40:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Por qué Nico Diez empieza a ganar terreno en Independiente",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pellegrini: “Todo fue positivo”",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Detuvieron a un ex futbolista de la selección belga en una investigación por apuestas deportivas",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Europa en estado de Gràcia, el Málaga en desgracia",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con Devecchi y Altamirano de salida, Insua quiere a un arquero que no tiene minutos en Brasil",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Prince William criticises football finance regulations",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Tona destituye a su entrenador",
-   "at": "2026-12-15T20:40:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Guerra de bolas de nieve: el insólito festejo del FC Kosice",
    "at": "2026-12-15T21:00:38Z",
@@ -7988,6 +7908,36 @@
   {
    "title": "\"El documental de la Copa es una porra, solo podemos pedir perdón\"",
    "at": "2026-12-17T20:31:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad aprueba sus cuentas y su gestión con holgada mayoría",
+   "at": "2026-12-17T20:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mundialista con Inglaterra que fue detenido por agredir a un policía",
+   "at": "2026-12-17T20:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Elche brinda un homenaje al “Cavernícola” Franco",
+   "at": "2026-12-17T20:50:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gelabert y Casas resucitan al Sporting y le mandan a octavos",
+   "at": "2026-12-17T20:50:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La deuda millonaria de Banfield con Necaxa por Milton Giménez",
+   "at": "2026-12-17T20:50:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El cambio de look de Aranda en sus vacaciones",
+   "at": "2026-12-17T20:50:41Z",
    "status": "descartada"
   }
  ],
