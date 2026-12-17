@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T09:00:52Z",
+ "updated_at": "2026-12-17T09:10:31Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
@@ -16,6 +16,10 @@
    },
    {
     "key": "NEWS:3f0cca0e6c2fb77432cde9f1daff42f9d16ce7b6",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:6ce920cd6196297d473b002026d7ba7253cc29bd",
     "reason": "caducado en cola"
    }
   ],
@@ -1927,46 +1931,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:6ce920cd6196297d473b002026d7ba7253cc29bd",
-   "pillar": "NOTICIA",
-   "priority_score": 80,
-   "expires_at": "2026-12-17T09:02:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:6ce920cd6196297d473b002026d7ba7253cc29bd",
-    "pillar": "NOTICIA",
-    "priority_score": 80,
-    "expires_at": "2026-12-17T09:02:00Z",
-    "title": "PSG, campeón Intercontinental",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "PSG, campeón Intercontinental",
-     "summary": "Ferrán Torres y Quentin Ndjantou convirtieron los tantos para el 2-0.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "lanacion"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "PSG",
-      "Ferrán Torres",
-      "Quentin Ndjantou"
-     ],
-     "published": "2026-12-17T03:02:00Z",
-     "texto_fuente": "Ferrán Torres y Quentin Ndjantou convirtieron los tantos para el 2-0.\nEl Paris Saint-Germain, campeón de Europa y gran favorito, evitó cualquier sorpresa y revalidó su título en la Copa Intercontinental de la FIFA al derrotar 2-0 al Mamelodi Sundowns sudafricano, en el partido jugado ayer en Al Rayyan, Catar.\nEl español Ferran Torres (44’) y el joven francés de 19 años Quentin Ndjantou (87’) consiguieron los tantos en este partido, que dio al PSG su cuarto trofeo de 2026, después de la Ligue 1 francesa, la Liga de Campeones europea y la Supercopa de Europa.\nA los 17 minutos, Mamelodi Sundowns tuvo una oportunidad inmejorable para dar la sorpresa. El arquero Matvey Safonov cometió un error garrafal en la salida ante la presión del delantero Percy Tau, quien posteriormente tuvo que abandonar el campo por lesión.\nSuperado el susto, el equipo de Luis Enrique tomó el control del balón y buscó hacer daño con paciencia ante un conjunto sudafricano que se replegaba bien en defensa y cerraba los espacios.\nEn la edición anterior, el conjunto parisino había derrotado a Flamengo en la definición por penales, luego de igualar 1-1 en el tiempo reglamentario. Esta vez, en Doha, celebró con una victoria por 2-0 para ratificar su condición de campeón.",
-     "fuente": "La Nación",
-     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/psg-campeon-intercontinental/"
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/psg-campeon-intercontinental/"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -2558,19 +2522,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-88gaNC1ZAUpt5ntkRD79SfkafjE\"",
-   "modified": "Thu, 17 Dec 2026 08:57:05 GMT",
+   "etag": "W/\"298e8-qedC4q4W+68qEDND6J78OefsuYg\"",
+   "modified": "Thu, 17 Dec 2026 09:06:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"224a-QKBEZrZMrGvuHQxS/Hm9Z3MUDOs\"",
+   "etag": "W/\"224a-baVPmvf+7dNK/+9Yv7X+k/vqnbk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "marca": {
@@ -2578,15 +2542,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a6ea-79K+LCmooVdSXhfWO+YWJJrz+d4\"",
+   "etag": "W/\"a6ea-GO4j5tDaj14cvTFhNiDpWcS5Q1M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "espn": {
@@ -2602,7 +2566,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "as_int": {
@@ -2610,7 +2574,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2618,7 +2582,7 @@
    "modified": "Thu, 17 Dec 2026 09:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "bbc": {
@@ -2626,23 +2590,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-rfSSpTO6JrqJc1CcrpR2Ip1EA0g\"",
-   "modified": "Thu, 17 Dec 2026 08:56:33 GMT",
+   "etag": "W/\"152d1-kvmV+SCb7aBUyuPU9YE2rIeGJDc\"",
+   "modified": "Thu, 17 Dec 2026 09:02:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d2db-e9eLJC+FH90TPIeDLIuUpgqsyJg\"",
-   "modified": "Thu, 17 Dec 2026 08:58:13 GMT",
+   "etag": "W/\"79a8b-IK5U18nvDqKb7Yz3hKmZAkl+v5o\"",
+   "modified": "Thu, 17 Dec 2026 09:08:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -2650,7 +2614,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T09:00:50Z",
+   "last_try_at": "2026-12-17T09:10:28Z",
    "alerted": false
   }
  },
