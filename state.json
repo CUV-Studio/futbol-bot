@@ -57,6 +57,10 @@
    {
     "key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -2079,9 +2083,9 @@
   "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": {
    "dedupe_key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-17T18:05:35Z",
-   "updated_at": "2026-12-17T21:41:22Z",
+   "updated_at": "2026-12-17T22:50:57Z",
    "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
    "priority_score": 77,
    "high": false,
@@ -2155,12 +2159,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18137559238651712",
-    "18137559256651712",
-    "18137559274651712"
-   ],
-   "ig_container": "18137559346651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -2170,7 +2170,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2950,7 +2950,7 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-17T15:41:01Z",
+  "breaker:NOTICIA": "2026-12-17T22:50:57Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
   "meta_rate_limit": "2026-12-17T20:31:06Z",
@@ -2958,7 +2958,8 @@
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
   "fail:NEWS:c78fa91a413f6413a8d57114b817935ed081b129": "2026-12-17T17:53:10Z",
-  "fail:NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": "2026-12-17T20:30:35Z"
+  "fail:NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": "2026-12-17T20:30:35Z",
+  "fail:NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": "2026-12-17T22:50:57Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -2986,9 +2987,9 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-17T17:41:01Z",
-   "opens_today": 1,
+   "consecutive_failures": 0,
+   "open_until": "2026-12-18T00:50:57Z",
+   "opens_today": 2,
    "opens_date_py": "2026-12-17"
   },
   "AGENDA": {
