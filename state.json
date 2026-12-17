@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T18:11:38Z",
+ "updated_at": "2026-12-17T18:20:40Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040528,
+  "ia_costo_lista_usd": 0.041199,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 60
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -3027,24 +3027,57 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
+    "pilar": "NOTICIA",
+    "titulo": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neue",
+    "r": "ok",
+    "at": "2026-12-17T18:10:48Z",
+    "ents": [
+     "bayern"
+    ],
+    "feeds": [
+     "mundo_deportivo"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
+    "pilar": "NOTICIA",
+    "titulo": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispues",
+    "r": "ok",
+    "at": "2026-12-17T18:10:49Z",
+    "ents": [
+     "bayern",
+     "bayern munich"
+    ],
+    "feeds": [
+     "ole"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34ff5-XHnghWjKz20n1Rn9OBkHEmY/IX8\"",
-   "modified": "Thu, 17 Dec 2026 18:06:46 GMT",
+   "etag": "W/\"34d5c-qAMoqCtW/pW9A0Q1s8OfzvVZW58\"",
+   "modified": "Thu, 17 Dec 2026 18:19:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2351-MDsiUjBAb2Ig32KnaOjXjBwVUdI\"",
+   "etag": "W/\"2351-i7Vzgz75M3A5kLeteC7CUVGLZmE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "marca": {
@@ -3052,15 +3085,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bceb-mqadTwX52L8yb/qnHZZfJxFnKWE\"",
+   "etag": "W/\"bcec-hTcL6fEXRqhJeVh2TpOgI82od+U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "espn": {
@@ -3076,7 +3109,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "as_int": {
@@ -3084,7 +3117,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3092,7 +3125,7 @@
    "modified": "Thu, 17 Dec 2026 18:00:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "bbc": {
@@ -3100,23 +3133,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ac8c-z2Jw8uAiYRLuv3kF5sLP4uOXVuc\"",
-   "modified": "Thu, 17 Dec 2026 18:07:35 GMT",
+   "etag": "W/\"1ac8c-uuFP6x2t28Pp72kzBeLZxKJnOac\"",
+   "modified": "Thu, 17 Dec 2026 18:18:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7223c-RqryH9lYtvq9BJ4y4ym7YSDUM44\"",
-   "modified": "Thu, 17 Dec 2026 18:09:43 GMT",
+   "etag": "W/\"71b88-EM/BnFrFlDSaPsnxC+ujwigDv30\"",
+   "modified": "Thu, 17 Dec 2026 18:17:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -3124,7 +3157,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T18:11:19Z",
+   "last_try_at": "2026-12-17T18:20:31Z",
    "alerted": false
   }
  },
@@ -3468,7 +3501,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 39,
+    "clasificacion": 40,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -7861,6 +7894,11 @@
   {
    "title": "Ex-England star Ince charged with assaulting police officer",
    "at": "2026-12-17T18:11:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los futbolistas que no continúan en Libertad",
+   "at": "2026-12-17T18:20:31Z",
    "status": "descartada"
   }
  ],
