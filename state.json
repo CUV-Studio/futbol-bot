@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-17T06:00:42Z",
+ "updated_at": "2026-12-17T06:10:36Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002919,
+  "ia_costo_lista_usd": 0.005699,
   "apifootball_remaining": 98,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 5
+  "news_classified": 12
  },
  "tasks": {
   "maintenance": {
@@ -1965,6 +1965,46 @@
      "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/psg-campeon-intercontinental/"
     }
    }
+  },
+  {
+   "dedupe_key": "NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-17T11:58:45Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-17T11:58:45Z",
+    "title": "1-3: Independiente Santa Fe, campeón en Colombia",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "1-3: Independiente Santa Fe, campeón en Colombia",
+     "summary": "El Independiente Santa Fe ganó su undécima liga colombiana tras vencer 1-3 a Atlético Bucaramanga en el partido de vuelta de la final, con lo que remontó el 0-2 de la ida, y se impuso en la tanda de penaltis por 3-4 gracias al portero Andrés Mosquera Marmolejo, que atajó tres remates.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Independiente Santa Fe",
+      "Atlético Bucaramanga",
+      "Andrés Mosquera Marmolejo"
+     ],
+     "published": "2026-12-17T05:58:45Z",
+     "texto_fuente": "El Independiente Santa Fe ganó su undécima liga colombiana tras vencer 1-3 a Atlético Bucaramanga en el partido de vuelta de la final, con lo que remontó el 0-2 de la\nEl Independiente Santa Fe ganó su undécima liga colombiana tras vencer 1-3 a Atlético Bucaramanga en el partido de vuelta de la final, con lo que remontó el 0-2 de la ida, y se impuso en la tanda de penaltis por 3-4 gracias al portero Andrés Mosquera Marmolejo, que atajó tres remates.\nLos 'cardenales' consiguieron ganar un partido difícil disputado en el estadio Américo Montanini de Bucaramanga, donde los locales abrieron el marcador con una anotación del centrocampista Fabry Castro y los bogotanos remontaron con anotaciones del argentino Nahuel Bustos, del uruguayo Franco Fagúndez y del experimentado Hugo Rodallega.\nEn la serie de penaltis, los goles de Santa Fe fueron obra de Nahuel Bustos, Jhojan Torres, Franco Fagúndez y Helibelton Palacios y fallaron Jader Obrián y Hugo Rodallega. Mientras, por el Bucaramanga convirtieron Emerson Batalla, Fabry Castro, Carlos Romaña y erraron Aldair Zárate, Fabián Sambueza y Félix Charrupí, a quienes Mosquera Marmolejo les atajó sus remates.\nEl partido arrancó enredado para los visitantes, que estaban remando contracorriente, y eso lo estaban aprovechando los anfitriones para hacer daño con el argentino Luciano Pons y Emerson Batalla, un dolor de cabeza constante para los centrales Emanuel Olivera y Víctor Moreno.\nSin embargo, el partido cambió en el minuto 24 cuando el volante Freddy Hinestroza, del Bucaramanga, cometió una falta fortísima en la mitad de la cancha sobre el veterano Daniel Torres y fue expulsado con una tarjeta roja directa. Santa Fe no supo aprovechar eso en el primer tiempo y apenas tuvo una llegada al minuto 41 con un remate de larga distancia que atajó sin problema el guardameta uruguayo Cristopher Fiermarín.\nEn ese contexto, el Bucaramanga encontró el 1-0 en el minuto 44 cuando Castro, al aprovechar un mal despeje de Bustos, sacó un remate de larga distancia que se clavó en el fondo de la esquina superior izquierda de la portería de Andrés Mosquera Marmolejo.\nEn el segundo tiempo, el entrenador de Santa Fe, Pablo Repetto, envió a la cancha al creativo Alexis Zapata y al veterano goleador Hugo Rodallega. Esas modificaciones cambiaron el curso del partido para los bogotanos, que metieron en su propio terreno a los anfitriones. El propio Rodallega estrelló un balón en el palo en la primera jugada tras el descanso.\nEl gol llegó en el 48",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/america/20261217/1004264070/1-3-independiente-santa-fe-campeon-colombia.html"
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/america/20261217/1004264070/1-3-independiente-santa-fe-campeon-colombia.html"
+    }
+   }
   }
  ],
  "topics": {
@@ -2479,19 +2519,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"298e8-5wfiVjhcAxPpFQ7nsRAQOjUxwDc\"",
-   "modified": "Thu, 17 Dec 2026 05:59:14 GMT",
+   "etag": "W/\"298e8-qSDLPWfB1kh8siZoeatX6+Rx0W4\"",
+   "modified": "Thu, 17 Dec 2026 06:07:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"224a-MFUNdn427JWbXayJKdR3Efc3Wog\"",
+   "etag": "W/\"224a-WVW2BUfWDMhR4g4KVjFKBpbRP2M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "marca": {
@@ -2499,7 +2539,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "as": {
@@ -2507,7 +2547,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "espn": {
@@ -2523,7 +2563,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "as_int": {
@@ -2531,15 +2571,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"c5f3b5e85218f52603ab03e763ace1df\"",
-   "modified": "Thu, 17 Dec 2026 05:00:21 GMT",
+   "etag": "W/\"eb6fd92e8899e6dc5c88795241ed5912\"",
+   "modified": "Thu, 17 Dec 2026 06:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "bbc": {
@@ -2547,23 +2587,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"152d1-R9wNO8DsjiSxQslgFxIToQUO9Io\"",
-   "modified": "Thu, 17 Dec 2026 05:58:34 GMT",
+   "etag": "W/\"152d1-WghbzEq9cLoaImVy/+FNDMeajyA\"",
+   "modified": "Thu, 17 Dec 2026 06:10:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d6ea-0+Os1esgWytT9uUtogwicsMa0tw\"",
-   "modified": "Thu, 17 Dec 2026 05:53:15 GMT",
+   "etag": "W/\"7d6ea-ytooz4B0VyTWald7IPCk3mW4RB8\"",
+   "modified": "Thu, 17 Dec 2026 06:07:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -2571,7 +2611,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-17T06:00:37Z",
+   "last_try_at": "2026-12-17T06:10:31Z",
    "alerted": false
   }
  },
@@ -2913,7 +2953,7 @@
   "dia": "2026-12-16",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 47,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -7344,6 +7384,71 @@
    "title": "Míchel: “No motivaré a mis jugadores hablándoles mal del Getafe”",
    "at": "2026-12-17T05:40:31Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Ajax de Míchel, último tren para el Getafe",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sexta derrota europea seguida con un Sekulic muy perdido",
+   "at": "2026-12-17T06:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Operación retorno de Unai Nuñez",
+   "at": "2026-12-17T06:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Andorra quiere alargar su buena racha y colarse en octavos",
+   "at": "2026-12-17T06:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Demasiadas piedras en los buses y el agravio de las gafas",
+   "at": "2026-12-17T06:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Gabriel Jesus del Barça mejora al de City y Arsenal",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barça de Flick, a una victoria del récord",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Este partido tiene un pase",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un 9 llamado Espí",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic quiere dar otro sorbo copero en Granada",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Adeyemi toma el testigo del lesionado Lamine",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-3: Independiente Santa Fe, campeón en Colombia",
+   "at": "2026-12-17T06:10:36Z",
+   "status": "encolada"
+  },
+  {
+   "title": "1-3: Independiente Santa Fe, campeón en Colombia",
+   "at": "2026-12-17T06:10:31Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
