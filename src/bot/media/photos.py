@@ -920,7 +920,9 @@ class Visuals:
             people, teams = ents, ents
         elif pillar == "HISTORIA_DATO":
             people = [str(data["foto"])] if data.get("foto") else []
-            teams = [str(data["equipo"])] if data.get("equipo") else []
+            teams = [str(t) for t in (data.get("equipos") or []) if t]   # historias con dos clubes: «equipos: [A, B]»
+            if data.get("equipo") and fold(str(data["equipo"])) not in {fold(t) for t in teams}:
+                teams.insert(0, str(data["equipo"]))
             ent = str(data.get("entity") or "")
             if not teams and ent.startswith(("club-", "seleccion-")):
                 teams = [re.sub(r"\s+\d{4}$", "", ent.split("-", 1)[1].replace("-", " ")).title()]
@@ -1090,29 +1092,26 @@ class Visuals:
                     continue
                 clubs[name] = self.photos.find_club(name)
         if not data.get("crest_logo"):
+            # hasta dos escudos (historias con dos clubes): propio > fuente de escudos > Wikimedia; el que falte se
+            # omite y la plantilla usa el que haya (o la ilustración), nunca un hueco vacío.
+            crest_list: list[dict[str, str]] = []
             for name in teams:
-                own = self.own_crest(name)
-                if own:
-                    extra["crest_logo"] = own
-                    extra["crest_team"] = name
+                if len(crest_list) >= 2:
                     break
-        if self.crests is not None and not data.get("crest_logo") and "crest_logo" not in extra:
-            for name in teams:
-                if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
-                    continue
-                badge = self.crests.find(name)
-                if badge:
-                    extra["crest_logo"] = badge
-                    log.info("escudo para %s", name)
-                    break
-        if self.photos is not None and "crest_logo" not in extra and not data.get("crest_logo"):
-            for name, club in clubs.items():
-                logo = club.get("logo")
-                uri = self.photos.logo_uri(logo) if logo else None
+                uri = self.own_crest(name)
+                if not uri and self.crests is not None:
+                    uri = self.crests.find(name)
+                if not uri and self.photos is not None:
+                    club = clubs.get(name) or self.photos.find_club(name)
+                    logo = club.get("logo")
+                    uri = self.photos.logo_uri(logo) if logo else None
                 if uri:
-                    extra["crest_logo"] = uri
-                    log.info("escudo libre (Wikimedia) para %s", name)
-                    break
+                    crest_list.append({"uri": uri, "name": name})
+                    log.info("escudo para %s", name)
+            if crest_list:
+                extra["crest_logo"] = crest_list[0]["uri"]
+                extra["crest_team"] = crest_list[0]["name"]
+                extra["crest_logos"] = crest_list
         if self.photos is not None and "photo" not in extra and not has_photo and not own_folder:
             tiers = [[own_photos.slug(self.aliases.get(fold(t), t))] for t in teams]
             for club_ph in own_photos.choose(self.own_roots, tiers, used, 1):
