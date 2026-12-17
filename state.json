@@ -1939,13 +1939,13 @@
   "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": {
    "dedupe_key": "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-17T14:04:43Z",
-   "updated_at": "2026-12-17T14:04:48Z",
+   "updated_at": "2026-12-17T14:20:53Z",
    "title": "Perdió contra Cristiano Ronaldo, pero se llevó el regalo que siempre soñó: la reacción de Fashion Sakala",
    "priority_score": 77,
    "high": false,
-   "expires_at": "2026-12-17T19:41:40Z",
+   "expires_at": "2026-12-17T20:20:40Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -2016,12 +2016,16 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18137469976651712",
+    "18137469994651712",
+    "18137470015651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-17",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2033,11 +2037,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "b0ac9b3a7dd2",
    "approval_msg_id": 815,
    "approval_sent_at": "2026-12-17T14:04:55Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-17T14:20:40Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -8130,7 +8134,7 @@
    "last": "2026-12-16"
   }
  },
- "tg_update_offset": 960378542,
+ "tg_update_offset": 960378544,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8220,7 +8224,7 @@
    "otro": 5
   },
   "persona": {
-   "ok": 1,
+   "ok": 2,
    "foto": 0,
    "otro": 0
   },
