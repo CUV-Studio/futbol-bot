@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T17:20:53Z",
+ "updated_at": "2026-12-18T17:31:15Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.04094,
+  "ia_costo_lista_usd": 0.042437,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 60
+  "news_classified": 63
  },
  "tasks": {
   "maintenance": {
@@ -2889,19 +2889,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f1cd-2HTyd9y2U14p3/DvvV2f8UoTK6E\"",
-   "modified": "Fri, 18 Dec 2026 17:18:00 GMT",
+   "etag": "W/\"2e801-UeTHMUYbsX/SQ1c7o6ndrRqa1D4\"",
+   "modified": "Fri, 18 Dec 2026 17:22:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21d0-p+eGuvw0C4yDcw05RD9WW/tB1/8\"",
+   "etag": "W/\"21b9-KQ8WRwBl2DDNPVdWuxrUWTBG4vA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "marca": {
@@ -2909,7 +2909,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "as": {
@@ -2917,7 +2917,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "espn": {
@@ -2933,7 +2933,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "as_int": {
@@ -2941,15 +2941,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"456c051d0b93b44b37fd099e429b5d2f\"",
-   "modified": "Fri, 18 Dec 2026 17:00:10 GMT",
+   "etag": "W/\"7606132ed717a901c94098537ef2f872\"",
+   "modified": "Fri, 18 Dec 2026 17:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "bbc": {
@@ -2957,23 +2957,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"18d31-PlIBJm2pdGGSy2zt2FqvD6abojE\"",
-   "modified": "Fri, 18 Dec 2026 17:18:54 GMT",
+   "etag": "W/\"18d31-s8ORvrlrD+23zs5CJmw9q/LyRso\"",
+   "modified": "Fri, 18 Dec 2026 17:26:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"748d3-a5fTeoGXJXXj2nxTc7myObFEn30\"",
-   "modified": "Fri, 18 Dec 2026 17:20:25 GMT",
+   "etag": "W/\"73373-5TeqUng7t/2d8lANwIHrb8bvBHY\"",
+   "modified": "Fri, 18 Dec 2026 17:27:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -2981,7 +2981,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:20:35Z",
+   "last_try_at": "2026-12-18T17:30:34Z",
    "alerted": false
   }
  },
@@ -3328,7 +3328,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48,
+    "clasificacion": 51,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -4450,16 +4450,6 @@
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Copa del Rey, en directo | Tercera ronda con Girona y Real Sociedad, en vivo",
-   "at": "2026-12-16T17:30:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Girona - Alavés, en directo | Sigue en directo, el partido de la Copa del Rey de fútbol",
-   "at": "2026-12-16T17:30:33Z",
-   "status": "descartada"
-  },
   {
    "title": "Castellón - Albacete, en directo: Copa del Rey, hoy en vivo",
    "at": "2026-12-16T17:40:31Z",
@@ -8593,6 +8583,41 @@
   {
    "title": "¿Sudamericana o Clausura? La picante respuesta de Tevez con palito para River",
    "at": "2026-12-18T17:20:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A cuatro años de la consagración en Qatar, los recuerdos de los argentinos campeones del Mundial 2022",
+   "at": "2026-12-18T17:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gerard Piqué vuelve a ser sancionado",
+   "at": "2026-12-18T17:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La primera victoria del Barça con manita en feudo perico",
+   "at": "2026-12-18T17:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aimar Oroz, duda hasta última hora",
+   "at": "2026-12-18T17:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+   "at": "2026-12-18T17:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick recupera a Pedri, pone nota al Barça y el club conoce a sus rivales en Copa y Champions",
+   "at": "2026-12-18T17:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Joao Cancelo, sancionado dos partidos",
+   "at": "2026-12-18T17:30:34Z",
    "status": "descartada"
   }
  ],
