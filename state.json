@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T20:14:39Z",
+ "updated_at": "2026-12-18T20:19:53Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.049266,
+  "ia_costo_lista_usd": 0.051714,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,8 +36,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
-  "news_classified": 71
+  "approvals_sent": 6,
+  "news_classified": 72
  },
  "tasks": {
   "maintenance": {
@@ -2306,50 +2306,136 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:argentina-campeon-qatar-2022:2026-12-18": {
    "dedupe_key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-18T20:19:35Z",
+   "updated_at": "2026-12-18T20:19:42Z",
+   "title": "Argentina, campeona del mundo en Qatar",
    "priority_score": 40,
-   "expires_at": "2026-12-18T21:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-18T21:30:00Z",
-    "title": "Argentina, campeona del mundo en Qatar",
-    "high": false,
-    "topic_key": "argentina-campeon-qatar-2022",
+   "expires_at": "2026-12-18T21:30:00Z",
+   "topic_key": "argentina-campeon-qatar-2022",
+   "entity": "seleccion-argentina",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tercera Copa del Mundo",
+      "cuerpo": "El 18 de diciembre de 2022, Argentina se consagró campeona en Qatar.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Empate en Lusail",
+      "cuerpo": "La final contra Francia en el Estadio de Lusail terminó 3-3 tras los minutos de juego.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Definición por penales",
+      "cuerpo": "En la tanda desde los doce pasos, Argentina se impuso por 4-2 para lograr el título.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El antecedente histórico",
+      "cuerpo": "De esta manera, la albiceleste sumó su tercera estrella mundial tras los títulos de 1978 y 1986.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Cierre en Qatar",
+      "cuerpo": "Una definición inolvidable en suelo qatarí que quedó grabada en la historia del fútbol.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "3-3 en la final y 4-2 por penales ante Francia para alzar la Copa del Mundo el 18 de diciembre de 2022.\nLa tercera consagración de Argentina tras los títulos de 1978 y 1986 en una definición inolvidable en el Estadio de Lusail.",
+    "hashtags": [
+     "Argentina",
+     "CopaDelMundo",
+     "Qatar2022",
+     "Francia",
+     "FútbolInternacional"
+    ],
+    "datos_usados": [
+     "18 de diciembre de 2022 Argentina campeona del mundo en Qatar",
+     "Final ante Francia en el Estadio de Lusail terminó 3-3",
+     "Argentina ganó 4-2 en penales",
+     "Tercera Copa del Mundo después de 1978 y 1986"
+    ]
+   },
+   "data": {
+    "tema": "Argentina, campeona del mundo en Qatar",
+    "facts": [
+     "El 18 de diciembre de 2022, Argentina fue campeona de la Copa del Mundo en Qatar.",
+     "La final ante Francia, en el Estadio de Lusail, terminó 3-3.",
+     "Argentina ganó 4-2 en la definición por penales.",
+     "Fue la tercera Copa del Mundo de Argentina, después de 1978 y 1986."
+    ],
+    "fuente": "FIFA / ABC Color: final de la Copa del Mundo 2022 (18-dic-2022)",
+    "foto": null,
+    "equipo": "Argentina",
     "entity": "seleccion-argentina",
-    "template": "historia",
-    "data": {
-     "tema": "Argentina, campeona del mundo en Qatar",
-     "facts": [
-      "El 18 de diciembre de 2022, Argentina fue campeona de la Copa del Mundo en Qatar.",
-      "La final ante Francia, en el Estadio de Lusail, terminó 3-3.",
-      "Argentina ganó 4-2 en la definición por penales.",
-      "Fue la tercera Copa del Mundo de Argentina, después de 1978 y 1986."
-     ],
-     "fuente": "FIFA / ABC Color: final de la Copa del Mundo 2022 (18-dic-2022)",
-     "foto": null,
-     "equipo": "Argentina",
-     "entity": "seleccion-argentina",
-     "formato": "historia",
-     "fondos": [
-      "Lusail Stadium",
-      "2022 FIFA World Cup final",
-      "Argentina national football team 2022"
-     ],
-     "topic_key": "argentina-campeon-qatar-2022"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
+    "formato": "historia",
+    "fondos": [
+     "Lusail Stadium",
+     "2022 FIFA World Cup final",
+     "Argentina national football team 2022"
+    ],
+    "topic_key": "argentina-campeon-qatar-2022"
+   },
+   "caption_ig": "3-3 en la final y 4-2 por penales ante Francia para alzar la Copa del Mundo el 18 de diciembre de 2022.\nLa tercera consagración de Argentina tras los títulos de 1978 y 1986 en una definición inolvidable en el Estadio de Lusail.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Argentina #CopaDelMundo #Qatar2022 #Francia #FútbolInternacional\n\n📷 Fotos (editadas): bobbyqat @ Mapillary.com (CC BY-SA 4.0); AFL Architects on Vimeo.com (CC BY 3.0); Argentina.gob.ar (CC BY 4.0); Mark Bess (CC BY-SA 2.0); Dr.Haus (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "3-3 en la final y 4-2 por penales ante Francia para alzar la Copa del Mundo el 18 de diciembre de 2022.\nLa tercera consagración de Argentina tras los títulos de 1978 y 1986 en una definición inolvidable en el Estadio de Lusail.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Argentina #CopaDelMundo #Qatar2022\n\n📷 Fotos (editadas): bobbyqat @ Mapillary.com (CC BY-SA 4.0); AFL Architects on Vimeo.com (CC BY 3.0); Argentina.gob.ar (CC BY 4.0); Mark Bess (CC BY-SA 2.0); Dr.Haus (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "3C50",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_argentina-campeon-qatar-2022_2026-12-18/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_argentina-campeon-qatar-2022_2026-12-18/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_argentina-campeon-qatar-2022_2026-12-18/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_argentina-campeon-qatar-2022_2026-12-18/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_argentina-campeon-qatar-2022_2026-12-18/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-argentina-campeon-qatar-2022-2026-12-18/1-1797625182.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-argentina-campeon-qatar-2022-2026-12-18/2-1797625184.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-argentina-campeon-qatar-2022-2026-12-18/3-1797625185.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-argentina-campeon-qatar-2022-2026-12-18/4-1797625187.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-argentina-campeon-qatar-2022-2026-12-18/5-1797625189.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "3c50caa8930d",
+   "approval_msg_id": 1290,
+   "approval_sent_at": "2026-12-18T20:19:53Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3054,19 +3140,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f5ed-6yVPPtrkjIpQcryBI4mC1xzrJMU\"",
-   "modified": "Fri, 18 Dec 2026 20:08:53 GMT",
+   "etag": "W/\"2f5ed-lWnOHrjuP+PDLQ69+jZ55t1dDbg\"",
+   "modified": "Fri, 18 Dec 2026 20:18:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"236d-zUtFTgUFkkLHYoUKJZMpCq9b8HY\"",
+   "etag": "W/\"236d-nHZU4fJkDBtLhWrE0FLot0o/018\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "marca": {
@@ -3074,7 +3160,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "as": {
@@ -3082,7 +3168,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "espn": {
@@ -3098,15 +3184,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ded-YlpL6PBYKiGeqRnuIV2DH2c/o7M\"",
+   "etag": "W/\"3def-zh3rp28hnpx+2uSZIgZnDrdVtY4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3114,7 +3200,7 @@
    "modified": "Fri, 18 Dec 2026 20:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3122,31 +3208,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1aed2-nnh/XvI9iMyg9oYi/deB9nHNUOs\"",
-   "modified": "Fri, 18 Dec 2026 20:10:00 GMT",
+   "etag": "W/\"1aed2-yfVNRfwtkhf+GPy3gmzSxZLB+2s\"",
+   "modified": "Fri, 18 Dec 2026 20:16:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7fabe-RrePCHO+7XuaPUr/hnSRzidAPig\"",
-   "modified": "Fri, 18 Dec 2026 20:08:27 GMT",
+   "etag": "W/\"7fd54-15CEJWZVd3fDJuIH1Td/zEnTG4c\"",
+   "modified": "Fri, 18 Dec 2026 20:14:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T20:10:57Z",
+   "last_try_at": "2026-12-18T20:18:43Z",
    "alerted": false
   }
  },
@@ -3494,11 +3580,11 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 54,
-    "redaccion": 2
+    "clasificacion": 55,
+    "redaccion": 3
    },
    "gemini-3.8-flash": {
-    "redaccion": 4
+    "redaccion": 7
    }
   },
   "agotado": {},
@@ -4647,40 +4733,57 @@
      "Luqueño anuncia su segundo refuerzo"
     ]
    }
+  },
+  "e87562eae7054bcd8651d4c12ff0261f300d6cb9": {
+   "at": "2026-12-18T20:19:35.011977+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tercera Copa del Mundo",
+      "cuerpo": "El 18 de diciembre de 2022, Argentina se consagró campeona en Qatar.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Empate en Lusail",
+      "cuerpo": "La final contra Francia en el Estadio de Lusail terminó 3-3 tras los minutos de juego.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Definición por penales",
+      "cuerpo": "En la tanda desde los doce pasos, Argentina se impuso por 4-2 para lograr el título.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El antecedente histórico",
+      "cuerpo": "De esta manera, la albiceleste sumó su tercera estrella mundial tras los títulos de 1978 y 1986.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Cierre en Qatar",
+      "cuerpo": "Una definición inolvidable en suelo qatarí que quedó grabada en la historia del fútbol.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "3-3 en la final y 4-2 por penales ante Francia para alzar la Copa del Mundo el 18 de diciembre de 2022.\nLa tercera consagración de Argentina tras los títulos de 1978 y 1986 en una definición inolvidable en el Estadio de Lusail.",
+    "hashtags": [
+     "Argentina",
+     "CopaDelMundo",
+     "Qatar2022",
+     "Francia",
+     "FútbolInternacional"
+    ],
+    "datos_usados": [
+     "18 de diciembre de 2022 Argentina campeona del mundo en Qatar",
+     "Final ante Francia en el Estadio de Lusail terminó 3-3",
+     "Argentina ganó 4-2 en penales",
+     "Tercera Copa del Mundo después de 1978 y 1986"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
-   "at": "2026-12-16T20:17:55Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del PSG vs. Mamelodi Sundowns, final de la Copa Intercontinental de la FIFA",
-   "at": "2026-12-16T20:17:55Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cambio de formato: así será el Repechaje para el Mundial 2030",
-   "at": "2026-12-16T20:17:55Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aleñá se gusta en Montilivi",
-   "at": "2026-12-16T20:17:56Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Malestar en la Premier League porque el Manchester City puede fichar en enero",
-   "at": "2026-12-16T20:17:55Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El vigente campeón de Copa impone su ley en Reus",
-   "at": "2026-12-16T20:17:55Z",
-   "status": "descartada"
-  },
   {
    "title": "1-2: El Reus no protagoniza otra sorpresa pese a tutear a la Real Sociedad",
    "at": "2026-12-16T20:30:34Z",
@@ -8550,6 +8653,41 @@
    "title": "La imagen que publicó Cóccaro para despedirse de Newell's",
    "at": "2026-12-18T20:10:57Z",
    "status": "descartada"
+  },
+  {
+   "title": "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila",
+   "at": "2026-12-18T20:18:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Más lío: Marruecos enreda con el sorteo",
+   "at": "2026-12-18T20:18:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca apuesta al futuro: dos juveniles firmaron su primer contrato",
+   "at": "2026-12-18T20:18:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dolor por la muerte de Néstor López, experiodista de Olé",
+   "at": "2026-12-18T20:18:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River replica el ‘movimiento Scaloni’",
+   "at": "2026-12-18T20:18:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+   "at": "2026-12-18T20:18:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atención, Independiente Rivadavia: ya hay días y horarios para la serie contra The Strongest por la Libertadores",
+   "at": "2026-12-18T20:18:43Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9070,7 +9208,12 @@
   "Finalísima Olimpia-Cerro - Entretiempo.jpg": "2026-12-18",
   "Patinhas esteve aqui - Estadio do Olimpia 3 - panoramio.jpg": "2026-12-18",
   "Hinchada Olimpia 27-3-2011.jpg": "2026-12-18",
-  "Luqueño Luque 02.png": "2026-12-18"
+  "Luqueño Luque 02.png": "2026-12-18",
+  "Lusail metro station and Lusail Stadium construction in October 2020.jpg": "2026-12-18",
+  "Rendering of Lusail Stadium upon completion.jpg": "2026-12-18",
+  "Argentina national football team - 1 - 2022.jpg": "2026-12-18",
+  "AEROLÍNEAS ARGENTINAS A330-202 LV-FVH with Argentina National Football Team Colors.png": "2026-12-18",
+  "Estadio Malvinas Argentinas.JPG": "2026-12-18"
  },
  "visual_feedback": {
   "partido": {
