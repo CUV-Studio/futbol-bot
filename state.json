@@ -1,79 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T02:50:35Z",
+ "updated_at": "2026-12-18T03:00:47Z",
  "daily": {
-  "date_py": "2026-12-17",
-  "published_count": 2,
+  "date_py": "2026-12-18",
+  "published_count": 0,
   "published_high_post": 0,
-  "last_published_at": "2026-12-18T00:01:33Z",
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066417,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [
-   {
-    "key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
-    "reason": "caducó antes de publicarse en Instagram"
-   },
-   {
-    "key": "NEWS:3f0cca0e6c2fb77432cde9f1daff42f9d16ce7b6",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:6ce920cd6196297d473b002026d7ba7253cc29bd",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb",
-    "reason": "redacción: NEWS:6cfe35c711e7ba415a54af3ed3b566a931f4e8bb: se esperaban 5-10 hashtags y llegaron 4"
-   },
-   {
-    "key": "NEWS:ff6664bc75e465a6b2a6109b35414919846cd704",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:internacional-barcelona-2006:2026-12-17",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "HIST:olimpia-tres-libertadores:2026-12-17",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "NEWS:8b9fc89997a21421bf5972a8344a3110433508c5",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:158ff27fa72fbee9cde880291ef82b88c43d0be8",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "HIST:olimpia-tres-libertadores:2026-12-17",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "NEWS:34c6df519cfe82b929ad5bf0291728708eb71a44",
-    "reason": "redacción: NEWS:34c6df519cfe82b929ad5bf0291728708eb71a44: se esperaban 5-10 hashtags y llegaron 3; nombres que no están en la fuente: Mundiales, Estados, Unidos, Sedes, Marruecos, España"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 8,
-  "news_classified": 99
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -173,108 +112,6 @@
   }
  },
  "fixtures": {
-  "1569479": {
-   "league_id": 705,
-   "league_name": "Campionato Primavera - 1",
-   "priority": "high",
-   "paraguayo": true,
-   "last_poll_at": "2026-12-15T13:50:32Z",
-   "kickoff_utc": "2026-12-15T11:00:00Z",
-   "status": "FT",
-   "home": "Genoa U20",
-   "away": "Cagliari U20",
-   "finished_seen_at": null,
-   "previa": "PUBLISHED",
-   "post": "EXPIRED",
-   "date_py": "2026-12-15",
-   "data": {
-    "fixture_id": 1569479,
-    "status": "FT",
-    "kickoff_utc": "2026-12-15T11:00:00Z",
-    "hora_py": "08:00",
-    "fecha_py": "martes 15/12",
-    "date_py": "2026-12-15",
-    "venue": null,
-    "city": null,
-    "league": {
-     "id": 705,
-     "name": "Campionato Primavera - 1",
-     "logo": "https://media.api-sports.io/football/leagues/705.png",
-     "round": "Regular Season - 15",
-     "season": 2026,
-     "country": "Italy"
-    },
-    "home": {
-     "id": 24732,
-     "name": "Genoa U20",
-     "logo": "https://media.api-sports.io/football/teams/24732.png"
-    },
-    "away": {
-     "id": 24727,
-     "name": "Cagliari U20",
-     "logo": "https://media.api-sports.io/football/teams/24727.png"
-    },
-    "goals": {
-     "home": 6,
-     "away": 0
-    },
-    "penalties": {
-     "home": null,
-     "away": null
-    }
-   }
-  },
-  "1656654": {
-   "league_id": 906,
-   "league_name": "Reserve League",
-   "priority": "high",
-   "paraguayo": true,
-   "last_poll_at": "2026-12-16T00:50:37Z",
-   "kickoff_utc": "2026-12-15T22:00:00Z",
-   "status": "NS",
-   "home": "Talleres Córdoba Res.",
-   "away": "Racing Club Res.",
-   "finished_seen_at": null,
-   "previa": "FAILED",
-   "post": "EXPIRED",
-   "date_py": "2026-12-15",
-   "data": {
-    "fixture_id": 1656654,
-    "status": "NS",
-    "kickoff_utc": "2026-12-15T22:00:00Z",
-    "hora_py": "19:00",
-    "fecha_py": "martes 15/12",
-    "date_py": "2026-12-15",
-    "venue": null,
-    "city": null,
-    "league": {
-     "id": 906,
-     "name": "Reserve League",
-     "logo": "https://media.api-sports.io/football/leagues/906.png",
-     "round": "Final",
-     "season": 2026,
-     "country": "Argentina"
-    },
-    "home": {
-     "id": 18699,
-     "name": "Talleres Córdoba Res.",
-     "logo": "https://media.api-sports.io/football/teams/18699.png"
-    },
-    "away": {
-     "id": 18694,
-     "name": "Racing Club Res.",
-     "logo": "https://media.api-sports.io/football/teams/18694.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": {
-     "home": null,
-     "away": null
-    }
-   }
-  },
   "1612694": {
    "league_id": 697,
    "league_name": "WSL Cup",
@@ -3301,19 +3138,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3900f-Zi1kQN5K6PnWRMsQk0X8EuWR9mc\"",
-   "modified": "Fri, 18 Dec 2026 02:50:20 GMT",
+   "etag": "W/\"3900f-Kpx/O3120hV7wi0G95vNfOs4BuM\"",
+   "modified": "Fri, 18 Dec 2026 02:57:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22bd-TbZlHoc/5fFtNfOQpfnBEw7+JxU\"",
+   "etag": "W/\"22bd-0Hylc5YgP3VlJRjiaDywk/YgPsI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -3321,7 +3158,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "as": {
@@ -3329,7 +3166,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -3345,7 +3182,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "as_int": {
@@ -3353,7 +3190,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3361,7 +3198,7 @@
    "modified": "Fri, 18 Dec 2026 02:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3369,23 +3206,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-J0AYS2w2pFyswaF/6RFQNmMHYG4\"",
-   "modified": "Fri, 18 Dec 2026 02:46:43 GMT",
+   "etag": "W/\"1f27f-rAgZ/pMLVEBeP0j3ZQLKuUD63eo\"",
+   "modified": "Fri, 18 Dec 2026 02:57:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e82d-++oU1EG7GAdexC9gOeF3oIhr84Y\"",
-   "modified": "Fri, 18 Dec 2026 02:47:25 GMT",
+   "etag": "W/\"7e82d-gIJOAnhCv+I1Xnc26f1SbkEljL8\"",
+   "modified": "Fri, 18 Dec 2026 02:58:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -3393,7 +3230,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T02:50:32Z",
+   "last_try_at": "2026-12-18T03:00:43Z",
    "alerted": false
   }
  },
