@@ -21,6 +21,10 @@
    {
     "key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:fbba8241dceee1492e1e02e48166829703a40e43",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -1845,9 +1849,9 @@
   "NEWS:fbba8241dceee1492e1e02e48166829703a40e43": {
    "dedupe_key": "NEWS:fbba8241dceee1492e1e02e48166829703a40e43",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-18T14:06:27Z",
-   "updated_at": "2026-12-18T14:30:47Z",
+   "updated_at": "2026-12-18T15:40:35Z",
    "title": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
    "priority_score": 77,
    "high": false,
@@ -1920,12 +1924,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18137750515651712",
-    "18137750533651712",
-    "18137750551651712"
-   ],
-   "ig_container": "18137750599651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -1935,7 +1935,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2778,7 +2778,8 @@
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
   "fail:NEWS:c78fa91a413f6413a8d57114b817935ed081b129": "2026-12-17T17:53:10Z",
   "fail:NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": "2026-12-17T20:30:35Z",
-  "fail:NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": "2026-12-17T22:50:57Z"
+  "fail:NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": "2026-12-17T22:50:57Z",
+  "fail:NEWS:fbba8241dceee1492e1e02e48166829703a40e43": "2026-12-18T15:40:35Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -2806,7 +2807,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-18T00:50:57Z",
    "opens_today": 2,
    "opens_date_py": "2026-12-17"
