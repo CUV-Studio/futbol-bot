@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T12:10:51Z",
+ "updated_at": "2026-12-18T12:20:40Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.021987,
+  "ia_costo_lista_usd": 0.023152,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 31
+  "news_classified": 33
  },
  "tasks": {
   "maintenance": {
@@ -3121,19 +3121,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35526-PL0GABELWUOMRJF5fMa9PrJqaUo\"",
-   "modified": "Fri, 18 Dec 2026 12:07:20 GMT",
+   "etag": "W/\"34af6-7MV9wShTqmvaqqCKv+jgSeOoRVI\"",
+   "modified": "Fri, 18 Dec 2026 12:18:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"237a-pYHt3XKZBSgNCMDpytTJ1Eg4kEw\"",
+   "etag": "W/\"2364-ZsozmkGkYpIf5ECMM9GDWavq3dE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "marca": {
@@ -3141,7 +3141,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "as": {
@@ -3149,7 +3149,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "espn": {
@@ -3165,7 +3165,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3173,7 +3173,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3181,7 +3181,7 @@
    "modified": "Fri, 18 Dec 2026 12:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3189,23 +3189,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e4b8-pWZPdGV7XalzMJXxmWHDscqjxeE\"",
-   "modified": "Fri, 18 Dec 2026 12:08:49 GMT",
+   "etag": "W/\"1e4b8-vauWIr/RRofSI6VT64cmWPbWR8Q\"",
+   "modified": "Fri, 18 Dec 2026 12:14:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"78d12-y2CJ96yU+tF/dVytIwutsxNmT+4\"",
-   "modified": "Fri, 18 Dec 2026 12:07:18 GMT",
+   "etag": "W/\"78d12-wgi3A0igvQEeBrnNKBhjtDN1d38\"",
+   "modified": "Fri, 18 Dec 2026 12:19:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -3213,7 +3213,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:10:47Z",
+   "last_try_at": "2026-12-18T12:20:34Z",
    "alerted": false
   }
  },
@@ -3559,7 +3559,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 15
+    "clasificacion": 16
    }
   },
   "agotado": {},
@@ -8479,6 +8479,21 @@
   {
    "title": "Fue campeón del fútbol argentino y quedó libre tras dos años en Chile",
    "at": "2026-12-18T12:10:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River, hoy EN VIVO: última práctica, viaje a Córdoba para el Trofeo de Campeones y más...",
+   "at": "2026-12-18T12:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las felicitaciones de Messi al equipo uruguayo que comparte con Luis Suárez",
+   "at": "2026-12-18T12:20:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Con varias promesas de peso, Brasil dio a conocer su lista de convocados para el Sudamericano Sub 20",
+   "at": "2026-12-18T12:20:34Z",
    "status": "descartada"
   }
  ],
