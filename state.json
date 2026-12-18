@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T11:57:15Z",
+ "updated_at": "2026-12-18T12:01:16Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.020003,
+  "ia_costo_lista_usd": 0.021175,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 28
+  "news_classified": 30
  },
  "tasks": {
   "maintenance": {
@@ -3121,11 +3121,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3645f-+46Jb6S5SbaUKcnG8OP2PA3/5fE\"",
-   "modified": "Fri, 18 Dec 2026 11:54:10 GMT",
+   "etag": "W/\"3645f-rL1JLho01l7Yod96innSexWfets\"",
+   "modified": "Fri, 18 Dec 2026 11:58:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "ole": {
@@ -3133,7 +3133,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "marca": {
@@ -3141,7 +3141,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "as": {
@@ -3149,7 +3149,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "espn": {
@@ -3165,23 +3165,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"431a-z+lQKh3Co8hqkkRJ5jb3ypWwhR4\"",
+   "etag": "W/\"4306-wwh1MnHzWQ6vjpZ0wVWDwwwmKJ0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4b8779f35f7284affb69679dd8fab556\"",
-   "modified": "Fri, 18 Dec 2026 11:30:10 GMT",
+   "etag": "W/\"7b2f0b7c1ae24d50505ee0a4bec19d6c\"",
+   "modified": "Fri, 18 Dec 2026 12:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "bbc": {
@@ -3189,15 +3189,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e4b8-GwoP2NHp0YpfTxzwuI37mXyGaHc\"",
-   "modified": "Fri, 18 Dec 2026 11:54:49 GMT",
+   "etag": "W/\"1e4b8-Zc4jnh0oZkuwLV+yGnRa2YwSPtU\"",
+   "modified": "Fri, 18 Dec 2026 12:00:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "lanacion": {
@@ -3205,7 +3205,7 @@
    "modified": "Fri, 18 Dec 2026 11:53:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   },
   "apf_news": {
@@ -3213,7 +3213,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T11:57:12Z",
+   "last_try_at": "2026-12-18T12:01:11Z",
    "alerted": false
   }
  },
@@ -3559,7 +3559,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 13
+    "clasificacion": 14
    }
   },
   "agotado": {},
@@ -4601,11 +4601,6 @@
  },
  "publish_blocked_until": "2026-12-17T22:41:27Z",
  "recent_titles": [
-  {
-   "title": "Sin Julián Álvarez y con el Cuti Romero, los convocados del Atlético de Madrid para la Copa del Rey",
-   "at": "2026-12-16T12:00:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Sudamérica podría tener hasta ocho selecciones en el Mundial 2030",
    "at": "2026-12-16T12:01:18Z",
@@ -8484,6 +8479,41 @@
   {
    "title": "Jugó la Liga Nacional de Básquet, se declaró culpable de fraude y enfrenta otra causa por más de 177 millones de dólares",
    "at": "2026-12-18T11:57:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La rueda de prensa de Flick, en directo",
+   "at": "2026-12-18T12:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorteo de la Champions League femenina, en directo",
+   "at": "2026-12-18T12:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El sorteo de los octavos de final, en directo",
+   "at": "2026-12-18T12:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Raúl ve \"ilógico\" que el Tenerife juegue la Copa el jueves y la liga el domingo",
+   "at": "2026-12-18T12:01:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El posible once del Betis en San Mamés con importantes bajas",
+   "at": "2026-12-18T12:01:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La imagen de Carreras con el árbitro del partido de Copa que está generando polémica",
+   "at": "2026-12-18T12:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cambio de fecha para el entrenamiento de puertas abiertas",
+   "at": "2026-12-18T12:01:11Z",
    "status": "descartada"
   }
  ],
