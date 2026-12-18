@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T07:50:35Z",
+ "updated_at": "2026-12-18T08:00:48Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
@@ -3121,19 +3121,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3900f-cPU6bHAVq8om4WaiP2rsJmi+cO4\"",
-   "modified": "Fri, 18 Dec 2026 07:49:20 GMT",
+   "etag": "W/\"3900f-pFQuH4MtnUSz5mrlh0W8gwzhRAI\"",
+   "modified": "Fri, 18 Dec 2026 07:59:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"226b-WvLG8iNh2LGcpOPCrawOlE2bCCU\"",
+   "etag": "W/\"226b-ZCP5YP8M6tQ2g5qTGeU5iF+gaGE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -3141,7 +3141,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "as": {
@@ -3149,7 +3149,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -3165,15 +3165,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4654-ekXymBnTlwPEkKuu5nBK//tv3Ow\"",
+   "etag": "W/\"4654-NwHt91zBvp9xhIct6fO5hIi+mAc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3181,7 +3181,7 @@
    "modified": "Fri, 18 Dec 2026 07:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3189,23 +3189,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-e4MTJOH2EBHwA5DqzQX28kb1TrU\"",
-   "modified": "Fri, 18 Dec 2026 07:49:43 GMT",
+   "etag": "W/\"1f27f-RUbsjrnhsx5NmS+5wQexZseHrGw\"",
+   "modified": "Fri, 18 Dec 2026 07:59:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c520-PHWlTiAmyJi4A7qeQPPTNErb4bw\"",
-   "modified": "Fri, 18 Dec 2026 07:45:44 GMT",
+   "etag": "W/\"7c520-L5tVpT7ImnnlSwL/a8qbTqbmI8U\"",
+   "modified": "Fri, 18 Dec 2026 08:00:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -3213,7 +3213,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:50:32Z",
+   "last_try_at": "2026-12-18T08:00:45Z",
    "alerted": false
   }
  },
@@ -3556,24 +3556,10 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-17",
-  "usado": {
-   "gemini-3.5-flash-lite": {
-    "clasificacion": 69,
-    "redaccion": 20
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 12
-   }
-  },
-  "agotado": {
-   "gemini-3.8-flash": "cupo diario"
-  },
-  "eventos": {
-   "heuristica": 8,
-   "plantilla": 2,
-   "429_dia": 1
-  }
+  "dia": "2026-12-18",
+  "usado": {},
+  "agotado": {},
+  "eventos": {}
  },
  "ai_usage_history": [
   {
@@ -3642,6 +3628,26 @@
    },
    "agotado": {},
    "eventos": {}
+  },
+  {
+   "dia": "2026-12-17",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 69,
+     "redaccion": 20
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 12
+    }
+   },
+   "agotado": {
+    "gemini-3.8-flash": "cupo diario"
+   },
+   "eventos": {
+    "heuristica": 8,
+    "plantilla": 2,
+    "429_dia": 1
+   }
   }
  ],
  "ai_cache": {
@@ -4591,11 +4597,6 @@
  },
  "publish_blocked_until": "2026-12-17T22:41:27Z",
  "recent_titles": [
-  {
-   "title": "How Man Utd youngsters can help first-team situation",
-   "at": "2026-12-16T08:00:31Z",
-   "status": "descartada"
-  },
   {
    "title": "El Liverpool, al acecho de un Balde que no cierra la puerta a una salida",
    "at": "2026-12-16T08:10:53Z",
