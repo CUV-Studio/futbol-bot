@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T14:51:20Z",
+ "updated_at": "2026-12-18T15:01:46Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 47
+  "news_classified": 49
  },
  "tasks": {
   "maintenance": {
@@ -1993,6 +1993,45 @@
     "n_slides": 5,
     "meta": {}
    }
+  },
+  {
+   "dedupe_key": "NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-18T20:43:50Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-18T20:43:50Z",
+    "title": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
+     "summary": "Riquelme y el Vasco anoltaron en la carpeta a un jugador de selección con experiencia mundialista y pasado en el país. Su situación contractual y las chances de sumarlo para la Libertadores.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Libertadores"
+     ],
+     "published": "2026-12-18T14:43:50Z",
+     "texto_fuente": "Riquelme y el Vasco anotaron en la carpeta a un jugador de selección con experiencia mundialista y pasado en el país. Su situación contractual y las chances de sumarlo para la Libertadores.\nFoto: Fernando de la Orden / Enviado Especial - Juan Román Riquelme. El plantel Boca campeón Copa Sudamericana 2026 parte rumbo a Buenos Aires desde Barranquilla Colombia 22-11-2026 FTP CLARIN _FER6244_1.JPG Z DelaOrden\nMientras Juan Román Riquelme avanza en las negociaciones por Francisco Álvarez y Matías Galarza, las prioridades de Rodolfo Arruabarrena para este mercado de pases de cara a la temporada 2027 con Copa Libertadores incluida, Boca sumó otro nombre a la lista de posibles refuerzos . Y tiene una particularidad: se perdió por suspensión la final de la Copa Sudamericana que el Xeneize le ganó a Atlético Mineiro en Barranquilla. Se trata de Alan Franco , futbolista de la selección de Ecuador .\nEl ecuatoriano de 28 años es el apuntado por el cuerpo técnico para sumar una alternativa a Leandro Lozano y Dylan Gorosito en el lateral derecho . Si bien es volante central de origen, Eduardo Domínguez lo utilizó en diferentes oportunidades como marcador de punta, incluso en los dos partidos de la semifinal de la Sudamericana ante Montevideo City Torque. Fue expulsado por doble amonestación en la revancha y no pudo disputar la final ante Boca en Barranquilla.\nSurgido de Independiente del Valle, Franco llegó a Atlético Mineiro en 2020, tuvo pasos a préstamo por Charlotte FC, de la MLS, y Talleres de Córdoba, y regresó al conjunto brasileño a mediados de 2023. Con seis títulos en el Galo y experiencia mundialista con la selección de Ecuador, donde fue compañero de nada menos que Enner Valencia, su polifuncionalidad y su conocimiento del fútbol argentino seducen al Vasco .\nAhora bien, ¿cómo es su situación contractual en Brasil? Franco entra en el último año de su contrato con Mineiro , que vence el 31 de diciembre de 2027. Según informan algunos medios brasileños, la intención del club es retenerlo por la importancia que tiene para el Barba Domínguez, aunque no descarta negociarlo ante una oferta atractiva , que en este caso podría ser de Boca.\nEso sí, por el momento, todavía no hubo conversaciones formales ni se conoce una cotización por el ecuatoriano. Con Álvarez y Galarza como prioridades, Franco es el nombre que tiene en carpeta Arruabarrena para reforzar el lateral derecho .\nEl Mineiro quedó con 10 a los 75 minutos de la semifinal frente al City Torque.\nComentar las",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/boca-juniors/alan-franco-ecuatoriano-atletico-mineiro-refuerzo-boca-copa-libertadores-2027_0_rgc0c5PABZ.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/boca-juniors/alan-franco-ecuatoriano-atletico-mineiro-refuerzo-boca-copa-libertadores-2027_0_rgc0c5PABZ.html"
+    }
+   }
   }
  ],
  "topics": {
@@ -2668,19 +2707,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"317bf-uTk4KIw29C6ZG9onRY3n1b20R8M\"",
-   "modified": "Fri, 18 Dec 2026 14:50:30 GMT",
+   "etag": "W/\"317bf-uiyZG2QvkDfNz6EY9I+R9YRXlbw\"",
+   "modified": "Fri, 18 Dec 2026 14:58:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"231d-u1gzP/uRHT3GHN+pLHUNFLy/0qM\"",
+   "etag": "W/\"233a-h2HBTRrqLaHO1a+20FhJuwhDp6Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "marca": {
@@ -2688,7 +2727,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "as": {
@@ -2696,7 +2735,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "espn": {
@@ -2712,7 +2751,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "as_int": {
@@ -2720,7 +2759,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2728,7 +2767,7 @@
    "modified": "Fri, 18 Dec 2026 14:30:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "bbc": {
@@ -2736,23 +2775,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b323-1WQYU3CtnW36rJleBxX4bP165ac\"",
-   "modified": "Fri, 18 Dec 2026 14:49:50 GMT",
+   "etag": "W/\"1b323-fVb1MHhNLTtDXLzaIgJqWFeDxYM\"",
+   "modified": "Fri, 18 Dec 2026 14:59:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"71a0e-HNNUfAogBxFTxIXI3CU2XFD17Ck\"",
-   "modified": "Fri, 18 Dec 2026 14:47:36 GMT",
+   "etag": "W/\"71d74-Zv7Wof2doPdihQY9qHDJa22anU4\"",
+   "modified": "Fri, 18 Dec 2026 14:57:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -2760,7 +2799,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:50:39Z",
+   "last_try_at": "2026-12-18T15:00:44Z",
    "alerted": false
   }
  },
@@ -3106,13 +3145,13 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 37,
+    "clasificacion": 40,
     "redaccion": 1
    }
   },
   "agotado": {},
   "eventos": {
-   "heuristica": 1
+   "heuristica": 3
   }
  },
  "ai_usage_history": [
@@ -4187,16 +4226,6 @@
  },
  "publish_blocked_until": "2026-12-18T15:30:52Z",
  "recent_titles": [
-  {
-   "title": "Massimo Rivola, el nombre que suena para tomar el mando de Ferrari en la Fórmula 1",
-   "at": "2026-12-16T14:50:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mourinho pasa al ataque contra el agente de Endrick",
-   "at": "2026-12-16T15:00:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Riquelme y el final abrupto de una nota en vivo: los avisos previos y la respuesta implícita",
    "at": "2026-12-16T15:20:31Z",
@@ -8260,6 +8289,21 @@
   {
    "title": "Pochettino y la crisis del Manchester United: del \"los resultados van a llegar\" al \"¿qué hago acá?\"",
    "at": "2026-12-18T14:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
+   "at": "2026-12-18T15:01:45Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
+   "at": "2026-12-18T15:00:44Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El inesperado destino del piloto al que Colapinto le ganó el lugar",
+   "at": "2026-12-18T15:00:44Z",
    "status": "descartada"
   }
  ],
