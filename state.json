@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T01:00:49Z",
+ "updated_at": "2026-12-18T01:10:41Z",
  "daily": {
   "date_py": "2026-12-17",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-18T00:01:33Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.06007,
+  "ia_costo_lista_usd": 0.064497,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -65,11 +65,15 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-17",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:34c6df519cfe82b929ad5bf0291728708eb71a44",
+    "reason": "redacción: NEWS:34c6df519cfe82b929ad5bf0291728708eb71a44: se esperaban 5-10 hashtags y llegaron 3; nombres que no están en la fuente: Mundiales, Estados, Unidos, Sedes, Marruecos, España"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 93
+  "news_classified": 95
  },
  "tasks": {
   "maintenance": {
@@ -2617,7 +2621,47 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:9770abb1ca9b98ab004bd7219ce1d0acd047245a",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-18T03:36:42Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:9770abb1ca9b98ab004bd7219ce1d0acd047245a",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-18T03:36:42Z",
+    "title": "Samu es imparable",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Samu es imparable",
+     "summary": "El delantero español volvió a ser decisivo para su equipo, al que clasificó para los cuartos de final de la Copa.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as_int"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Samu"
+     ],
+     "published": "2026-12-17T21:36:42Z",
+     "texto_fuente": "",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/samu-heroe-de-oporto-f202612-n/",
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/samu-heroe-de-oporto-f202612-n/"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3238,24 +3282,38 @@
     "topic": "man-united-crisis-2026",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-17",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Olimpia y sus tres Libertadores",
+    "r": "no",
+    "at": "2026-12-18T01:00:40Z",
+    "ents": [
+     "club-olimpia"
+    ],
+    "feeds": [],
+    "topic": "olimpia-tres-libertadores",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38466-B3qKZJ8796uHOvtyku862o39Grc\"",
-   "modified": "Fri, 18 Dec 2026 00:54:30 GMT",
+   "etag": "W/\"38466-D7w1Di6NeICXO7xGKQFSevIQqcI\"",
+   "modified": "Fri, 18 Dec 2026 01:06:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ea-UkV/6HuWM3pRKaVRPfVb4cofjpE\"",
+   "etag": "W/\"23ea-KHLckbvdeb7fLug8t2zfHL3jG94\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "marca": {
@@ -3263,7 +3321,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "as": {
@@ -3271,7 +3329,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "espn": {
@@ -3287,15 +3345,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"471e-2Ey5RjRODn28VLp/gtKkSte65aI\"",
+   "etag": "W/\"471f-l58svNlcDWRsBw90PLSTmWGNEGU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3303,7 +3361,7 @@
    "modified": "Fri, 18 Dec 2026 00:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "bbc": {
@@ -3311,23 +3369,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-h0PgKEghTj8hKBRld+TYEkYnKN8\"",
-   "modified": "Fri, 18 Dec 2026 01:00:43 GMT",
+   "etag": "W/\"1f27f-USj44Gg088ZNkvIsFoGQc024Q1E\"",
+   "modified": "Fri, 18 Dec 2026 01:10:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e82d-5nWi5QFzUSEAjjl5+GijHkpukBU\"",
-   "modified": "Fri, 18 Dec 2026 01:00:05 GMT",
+   "etag": "W/\"7e82d-bk9aZpTWMziB4rZwa88vFiB2n/U\"",
+   "modified": "Fri, 18 Dec 2026 01:09:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   },
   "apf_news": {
@@ -3335,7 +3393,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T01:00:42Z",
+   "last_try_at": "2026-12-18T01:10:26Z",
    "alerted": false
   }
  },
@@ -3381,7 +3439,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-18T00:50:57Z",
    "opens_today": 2,
    "opens_date_py": "2026-12-17"
@@ -3681,8 +3739,8 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59,
-    "redaccion": 16
+    "clasificacion": 60,
+    "redaccion": 18
    },
    "gemini-3.8-flash": {
     "redaccion": 12
@@ -4677,11 +4735,6 @@
  },
  "publish_blocked_until": "2026-12-17T22:41:27Z",
  "recent_titles": [
-  {
-   "title": "Marcos Moneta corrió los 100 metros llanos: ¿a cuánto quedó del récord de Usain Bolt?",
-   "at": "2026-12-16T01:05:31Z",
-   "status": "descartada"
-  },
   {
    "title": "Día, hora, invitados y TV de la despedida de Carlos Tevez",
    "at": "2026-12-16T01:20:33Z",
@@ -8321,6 +8374,46 @@
    "title": "Tirante avanzó a las semis del Road to Australia tras el retiro por lesión de Juanma Cerúndolo",
    "at": "2026-12-18T01:00:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "Sorteo de Copa del Rey 2026-27, octavos de final: equipos, normas, formato, condicionantes y cómo funciona",
+   "at": "2026-12-18T01:10:26Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tevez con Olé: el sueño de dirigir Boca, el fútbol potrero, “el tiempo de Román”, Maradona y los secretos de un carrerón",
+   "at": "2026-12-18T01:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Matías Vargas, el jugador a recuperar por Gimnasia de Mendoza",
+   "at": "2026-12-18T01:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vrancken's Hearts keep believing to secure landmark win",
+   "at": "2026-12-18T01:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Samu es imparable",
+   "at": "2026-12-18T01:10:31Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Samu es imparable",
+   "at": "2026-12-18T01:10:26Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+   "at": "2026-12-18T01:10:31Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+   "at": "2026-12-18T01:10:26Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
