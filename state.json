@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T17:10:42Z",
+ "updated_at": "2026-12-18T17:20:53Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.039907,
+  "ia_costo_lista_usd": 0.04094,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 58
+  "news_classified": 60
  },
  "tasks": {
   "maintenance": {
@@ -2889,19 +2889,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2fb88-d/zpsV6ddcjw3kSA/z2bXHtxvE4\"",
-   "modified": "Fri, 18 Dec 2026 17:05:20 GMT",
+   "etag": "W/\"2f1cd-2HTyd9y2U14p3/DvvV2f8UoTK6E\"",
+   "modified": "Fri, 18 Dec 2026 17:18:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21a0-1cmJ7gdW3ER1LiGjegyJILInfRk\"",
+   "etag": "W/\"21d0-p+eGuvw0C4yDcw05RD9WW/tB1/8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "marca": {
@@ -2909,7 +2909,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "as": {
@@ -2917,7 +2917,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "espn": {
@@ -2933,7 +2933,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "as_int": {
@@ -2941,7 +2941,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2949,7 +2949,7 @@
    "modified": "Fri, 18 Dec 2026 17:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "bbc": {
@@ -2957,23 +2957,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"196ec-7Bh+a1gTHU6zbUeQo4B1sHY5rdU\"",
-   "modified": "Fri, 18 Dec 2026 17:07:53 GMT",
+   "etag": "W/\"18d31-PlIBJm2pdGGSy2zt2FqvD6abojE\"",
+   "modified": "Fri, 18 Dec 2026 17:18:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"748d3-uFq3B1P+PxIDKqiir66CQj5v2YE\"",
-   "modified": "Fri, 18 Dec 2026 17:06:26 GMT",
+   "etag": "W/\"748d3-a5fTeoGXJXXj2nxTc7myObFEn30\"",
+   "modified": "Fri, 18 Dec 2026 17:20:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -2981,7 +2981,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T17:10:39Z",
+   "last_try_at": "2026-12-18T17:20:35Z",
    "alerted": false
   }
  },
@@ -3328,7 +3328,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 48,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -4450,21 +4450,6 @@
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Castellón - Albacete, en directo | Copa del Rey",
-   "at": "2026-12-16T17:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dani Díaz estrena titularidad en una Real en la que 'Rino' aumenta el número de cambios hasta 9",
-   "at": "2026-12-16T17:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las duras críticas de D'Onofrio luego del título de River",
-   "at": "2026-12-16T17:15:18Z",
-   "status": "descartada"
-  },
   {
    "title": "Copa del Rey, en directo | Tercera ronda con Girona y Real Sociedad, en vivo",
    "at": "2026-12-16T17:30:30Z",
@@ -8593,6 +8578,21 @@
   {
    "title": "River recordó Qatar y sacó chapa con sus campeones",
    "at": "2026-12-18T17:08:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Franco Colapinto y el cariño a Fernando Belasteguín: \"Uno de mis ídolos más grandes en el deporte\"",
+   "at": "2026-12-18T17:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El caso Medina: por qué es difícil que llegue a River, las propuestas del exterior y el pedido de Arruabarrena",
+   "at": "2026-12-18T17:20:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Sudamericana o Clausura? La picante respuesta de Tevez con palito para River",
+   "at": "2026-12-18T17:20:35Z",
    "status": "descartada"
   }
  ],
