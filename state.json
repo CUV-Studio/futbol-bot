@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T07:10:45Z",
+ "updated_at": "2026-12-18T07:21:05Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008867,
+  "ia_costo_lista_usd": 0.0095,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 10
+  "news_classified": 11
  },
  "tasks": {
   "maintenance": {
@@ -3121,19 +3121,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3900f-kGVY6lU4FLcKKX+I46+/EyVO9tc\"",
-   "modified": "Fri, 18 Dec 2026 07:04:20 GMT",
+   "etag": "W/\"3900f-YmGS/us5d9OhOVT0Sh5O3X3OxlI\"",
+   "modified": "Fri, 18 Dec 2026 07:19:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"226b-iFqLXkt7P7jTlUZ8ATEijt4uFeU\"",
+   "etag": "W/\"226b-e4PQncWnjQnED23j89jenIS8wGQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "marca": {
@@ -3141,15 +3141,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bce4-DJDcKYcuHAGgn9wmUQEsVhGBtNw\"",
+   "etag": "W/\"bd4d-W+xlxaFDNtD2xBMt0IhQIyiwNmA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "espn": {
@@ -3165,15 +3165,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"471e-2Ey5RjRODn28VLp/gtKkSte65aI\"",
+   "etag": "W/\"4654-NwHt91zBvp9xhIct6fO5hIi+mAc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3181,7 +3181,7 @@
    "modified": "Fri, 18 Dec 2026 07:00:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "bbc": {
@@ -3189,31 +3189,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-xfAGB7PE90JfhrZ8rDUxEzqCXC4\"",
-   "modified": "Fri, 18 Dec 2026 07:08:41 GMT",
+   "etag": "W/\"1f27f-Z8jm+MkIY9rd/i9OnIkk8LVOACg\"",
+   "modified": "Fri, 18 Dec 2026 07:20:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c520-o2W9wxADQLCpUGjm1+EtZL0i4zI\"",
-   "modified": "Fri, 18 Dec 2026 07:08:56 GMT",
+   "etag": "W/\"7c520-XD7GJyDOysQ6hfsYfG4VkuTD0q4\"",
+   "modified": "Fri, 18 Dec 2026 07:20:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-18T07:10:41Z",
+   "last_try_at": "2026-12-18T07:21:00Z",
    "alerted": false
   }
  },
@@ -3559,7 +3559,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 67,
+    "clasificacion": 68,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -4591,11 +4591,6 @@
  },
  "publish_blocked_until": "2026-12-17T22:41:27Z",
  "recent_titles": [
-  {
-   "title": "\"Lo ha incendiado todo y algunos piden su dimisión\"",
-   "at": "2026-12-16T07:10:44Z",
-   "status": "descartada"
-  },
   {
    "title": "El Athletic se prepara para la visita copera al Granada",
    "at": "2026-12-16T07:30:31Z",
@@ -8369,6 +8364,16 @@
   {
    "title": "El Madrileño cierra el año en casa ante un rival directo",
    "at": "2026-12-18T07:10:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“¿Olise? Está el club más prestigioso del mundo, el Real Madrid”",
+   "at": "2026-12-18T07:21:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+   "at": "2026-12-18T07:21:00Z",
    "status": "descartada"
   }
  ],
