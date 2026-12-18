@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T13:40:36Z",
+ "updated_at": "2026-12-18T13:50:49Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.027731,
+  "ia_costo_lista_usd": 0.028503,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 40
+  "news_classified": 41
  },
  "tasks": {
   "maintenance": {
@@ -328,159 +328,6 @@
   }
  },
  "jobs": {
-  "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039": {
-   "dedupe_key": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-16T13:43:09Z",
-   "updated_at": "2026-12-16T13:45:15Z",
-   "title": "Racing campeón de la Reserva: la final que dejó",
-   "priority_score": 95,
-   "high": false,
-   "expires_at": "2026-12-17T13:39:06Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Racing campeón de Reserva",
-      "cuerpo": "El título de la Reserva se definió en una sufrida final en el Florencio Sola de Banfield.",
-      "dato_destacado": "Racing campeón"
-     },
-     {
-      "titulo": "Empate sin goles",
-      "cuerpo": "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva.",
-      "dato_destacado": "0-0"
-     },
-     {
-      "titulo": "Definición por penales",
-      "cuerpo": "Racing ganó 4-2 por penales con los goles de Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros.",
-      "dato_destacado": "4-2"
-     },
-     {
-      "titulo": "El camino de Talleres",
-      "cuerpo": "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González.",
-      "dato_destacado": "Talleres"
-     },
-     {
-      "titulo": "Gol anulado",
-      "cuerpo": "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada.",
-      "dato_destacado": "Anulado"
-     },
-     {
-      "titulo": "Nuevos talentos",
-      "cuerpo": "La nueva camada de juveniles busca meterse en Primera tras este torneo dirigido por Sebastián Romero.",
-      "dato_destacado": "Juveniles"
-     }
-    ],
-    "caption": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.",
-    "hashtags": [
-     "Racing",
-     "Talleres",
-     "FútbolArgentino",
-     "Reserva",
-     "Banfield"
-    ],
-    "datos_usados": [
-     "Racing y Talleres igualaron 0-0 en los 120 minutos",
-     "Racing ganó 4-2 por penales",
-     "Se jugó el 15 de diciembre en el Florencio Sola de Banfield",
-     "Racing campeón del Apertura y Talleres del Clausura"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "workflow",
-    "tema": "Racing campeón de la Reserva: la final que dejó a los futuros cracks del fútbol argentino",
-    "facts": [
-     "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva",
-     "Racing ganó 4-2 por penales: convirtieron Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros",
-     "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González",
-     "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada",
-     "Se jugó el 15 de diciembre en el Florencio Sola de Banfield; Racing, campeón del Apertura, dirigido por Sebastián Romero",
-     "Nombres para seguir: la nueva camada de juveniles que busca meterse en Primera"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "Cadena 3 / Noticias Argentinas",
-    "link": "",
-    "equipo": "Racing",
-    "carpeta_fotos": "",
-    "etiqueta": "Especial",
-    "topic_key": "pedido-racing-campeon-de-la-reserva-la-final-qu",
-    "protagonistas": [
-     "",
-     "",
-     "",
-     "Benjamín González",
-     ""
-    ]
-   },
-   "caption_ig": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Cadena 3 / Noticias Argentinas\n\n#Racing #Talleres #FútbolArgentino #Reserva #Banfield\n\n📷 Fotos (editadas): Hazaña17, Ferdinand2914 (CC BY-SA 4.0); Luis206py (Public domain) · Wikimedia Commons",
-   "caption_fb": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Cadena 3 / Noticias Argentinas\n\n#Racing #Talleres #FútbolArgentino\n\n📷 Fotos (editadas): Hazaña17, Ferdinand2914 (CC BY-SA 4.0); Luis206py (Public domain) · Wikimedia Commons",
-   "ref": "09A4",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_5.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PEDIDO_racing-campeon-de-la-reserva-la-final-qu_202612161039/slide_6.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/1-1797428602.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/2-1797428604.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/3-1797428606.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/4-1797428607.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/5-1797428609.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-16/PEDIDO-racing-campeon-de-la-reserva-la-final-qu-202612161039/6-1797428611.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18137201530651712",
-    "18137201551651712",
-    "18137201584651712",
-    "18137201629651712",
-    "18137201656651712",
-    "18137201704651712"
-   ],
-   "ig_container": "18137201761651712",
-   "ig_media_id": "18115100834257974",
-   "ig_permalink": "https://www.instagram.com/p/DhAvYw3EWzR/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-16",
-   "fb_post_id": "1435915626279603_122102275989581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-16T13:45:03Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18179945152459068",
-   "story_at": "2026-12-16T13:45:38Z",
-   "approval": "APPROVED",
-   "approval_token": "09a437534210",
-   "approval_msg_id": 736,
-   "approval_sent_at": "2026-12-16T13:43:36Z",
-   "approval_decided_at": "2026-12-16T13:44:20Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [
-    "Benjamín González"
-   ],
-   "fotos_preguntadas": [
-    "Benjamín González"
-   ],
-   "errors": 0
-  },
   "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046": {
    "dedupe_key": "PEDIDO:historico-messi-mejor-jugador-de-la-mls:202612161046",
    "pillar": "HISTORIA_DATO",
@@ -2775,19 +2622,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32fdd-iwWLizYddo2dqXg/7kbPXp9Ydkk\"",
-   "modified": "Fri, 18 Dec 2026 13:37:58 GMT",
+   "etag": "W/\"32fdd-MvEvnWnAssivRNUh7VwjEfT9iLA\"",
+   "modified": "Fri, 18 Dec 2026 13:43:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"230d-j7JK7Kscs1mZQXiaeMrh7ClCjfc\"",
+   "etag": "W/\"2384-mwRTcEQTRpi5vfQmZhOMWPrXOjg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "marca": {
@@ -2795,7 +2642,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "as": {
@@ -2803,7 +2650,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "espn": {
@@ -2819,7 +2666,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "as_int": {
@@ -2827,7 +2674,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2835,7 +2682,7 @@
    "modified": "Fri, 18 Dec 2026 13:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "bbc": {
@@ -2843,23 +2690,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bf6f-fqvb6mwqqRwUm/y0XOZodt2Cjmk\"",
-   "modified": "Fri, 18 Dec 2026 13:36:50 GMT",
+   "etag": "W/\"1bf6f-Ln3qPsfZizmxOQwCxMEP6mFR0UE\"",
+   "modified": "Fri, 18 Dec 2026 13:49:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"77054-n0Qkqig8RB7GRYocYUu0Km8Sseo\"",
-   "modified": "Fri, 18 Dec 2026 13:40:15 GMT",
+   "etag": "W/\"73a61-IVTdsabHBoeZuLnNOsmj0jEu1rM\"",
+   "modified": "Fri, 18 Dec 2026 13:48:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -2867,7 +2714,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T13:40:33Z",
+   "last_try_at": "2026-12-18T13:50:46Z",
    "alerted": false
   }
  },
@@ -3213,7 +3060,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 24
+    "clasificacion": 25
    }
   },
   "agotado": {},
@@ -4255,41 +4102,6 @@
  },
  "publish_blocked_until": "2026-12-17T22:41:27Z",
  "recent_titles": [
-  {
-   "title": "Sigue en directo la rueda de prensa de Mourinho antes del Ávila-Real Madrid",
-   "at": "2026-12-16T13:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Paco López, el entrenador que impulsa proyectos y hace crecer talento",
-   "at": "2026-12-16T13:50:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cancelo, para lo bueno y para lo malo",
-   "at": "2026-12-16T13:50:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El agente de Endrick: “Si al menos le dejaran jugar...”",
-   "at": "2026-12-16T13:50:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Óscar Sánchez amplía un año más",
-   "at": "2026-12-16T13:50:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Peque, otro mártir para el Sevilla",
-   "at": "2026-12-16T13:50:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Radu comparte una foto del atraco en su casa: “Vaya finde”",
-   "at": "2026-12-16T13:50:32Z",
-   "status": "descartada"
-  },
   {
    "title": "Rueda de prensa de Mourinho, en directo | Previa del Real Ávila - Real Madrid",
    "at": "2026-12-16T14:01:50Z",
@@ -8284,6 +8096,11 @@
    "title": "Dani Ramos, capitán del Rayo Majadahonda: \"Nos vamos a enfrentar a nuestros vecinos\"",
    "at": "2026-12-18T13:30:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Del Mundial de Messi a la NBA: Qatar y su apuesta por el deporte",
+   "at": "2026-12-18T13:50:46Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8589,16 +8406,6 @@
  "pedidos_investigar": {},
  "fotos_pendientes": {},
  "fotos_pedidas": {
-  "737": {
-   "job": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
-   "persona": "Benjamín González",
-   "at": "2026-12-16T13:43:36Z"
-  },
-  "736": {
-   "job": "PEDIDO:racing-campeon-de-la-reserva-la-final-qu:202612161039",
-   "persona": "Benjamín González",
-   "at": "2026-12-16T13:43:36Z"
-  },
   "767": {
    "job": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
    "persona": "París Saint-Germain",
