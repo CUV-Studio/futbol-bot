@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T03:30:39Z",
+ "updated_at": "2026-12-18T03:40:29Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
@@ -13,6 +13,10 @@
    {
     "key": "NEWS:e7d3cbf2dc5d707107f2e779ad80de5a48b53112",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:9770abb1ca9b98ab004bd7219ce1d0acd047245a",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -2572,47 +2576,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:9770abb1ca9b98ab004bd7219ce1d0acd047245a",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-18T03:36:42Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:9770abb1ca9b98ab004bd7219ce1d0acd047245a",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-18T03:36:42Z",
-    "title": "Samu es imparable",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Samu es imparable",
-     "summary": "El delantero español volvió a ser decisivo para su equipo, al que clasificó para los cuartos de final de la Copa.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as_int"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Samu"
-     ],
-     "published": "2026-12-17T21:36:42Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/samu-heroe-de-oporto-f202612-n/",
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/samu-heroe-de-oporto-f202612-n/"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3270,19 +3234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3900f-vnCfreTWq5mfYowSGPvE8GNzbIM\"",
-   "modified": "Fri, 18 Dec 2026 03:27:02 GMT",
+   "etag": "W/\"3900f-NMz7GnyBrlxAZehUMyNlYrYOEok\"",
+   "modified": "Fri, 18 Dec 2026 03:38:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"226b-liAfjnmGIjXLac+OjvlwtUsDMyw\"",
+   "etag": "W/\"226b-ZccGOH5xNRVyMyNipaSaC5ES+CI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "marca": {
@@ -3290,7 +3254,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "as": {
@@ -3298,7 +3262,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "espn": {
@@ -3314,7 +3278,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "as_int": {
@@ -3322,7 +3286,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3330,7 +3294,7 @@
    "modified": "Fri, 18 Dec 2026 03:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "bbc": {
@@ -3338,23 +3302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-+PRKBFv1vw5CY8kon9DN7+YMqPg\"",
-   "modified": "Fri, 18 Dec 2026 03:26:38 GMT",
+   "etag": "W/\"1f27f-+FASS+nwObQ5x7Ocmt8mWcunl38\"",
+   "modified": "Fri, 18 Dec 2026 03:38:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c520-zZR1BfSaYYHELV7ZqI38zSzao2g\"",
-   "modified": "Fri, 18 Dec 2026 03:27:35 GMT",
+   "etag": "W/\"7c520-Qv9I/w8RtmjxL3dYfichw5TdQro\"",
+   "modified": "Fri, 18 Dec 2026 03:39:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   },
   "apf_news": {
@@ -3362,7 +3326,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:30:34Z",
+   "last_try_at": "2026-12-18T03:40:26Z",
    "alerted": false
   }
  },
