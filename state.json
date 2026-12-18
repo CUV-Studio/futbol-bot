@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T22:04:01Z",
+ "updated_at": "2026-12-18T22:10:44Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-18T20:51:23Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061171,
+  "ia_costo_lista_usd": 0.061968,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 91
+  "news_classified": 92
  },
  "tasks": {
   "maintenance": {
@@ -3159,19 +3159,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31960-0RRxxzsQoyvLbdZ/s4th9sAbaPc\"",
-   "modified": "Fri, 18 Dec 2026 22:02:18 GMT",
+   "etag": "W/\"3257f-j+5MeDgVFcLnLf9uEtyu9Os6R1Q\"",
+   "modified": "Fri, 18 Dec 2026 22:09:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24ee-70wcq4/QvGQyvf9cmQhdz95YpcU\"",
+   "etag": "W/\"2451-amW28IyK1x9YRBRntk7Zwvju0FQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -3179,7 +3179,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "as": {
@@ -3187,7 +3187,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -3203,7 +3203,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -3211,7 +3211,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3219,7 +3219,7 @@
    "modified": "Fri, 18 Dec 2026 22:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -3227,31 +3227,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-mk6TxPAo4nrx1d7GloWpqGOqbFc\"",
-   "modified": "Fri, 18 Dec 2026 21:56:00 GMT",
+   "etag": "W/\"1c6ae-PKSsuqH86/b3I5IrObv94rZTow4\"",
+   "modified": "Fri, 18 Dec 2026 22:10:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88f80-MCGFr+Ul8tcUfxrgsmfRtR6qxjI\"",
-   "modified": "Fri, 18 Dec 2026 22:03:23 GMT",
+   "etag": "W/\"88f80-jzXIJCdH+gbUM1+aVNYm0oQRtUc\"",
+   "modified": "Fri, 18 Dec 2026 22:09:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T22:03:59Z",
+   "last_try_at": "2026-12-18T22:10:36Z",
    "alerted": false
   }
  },
@@ -3599,7 +3599,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 64,
+    "clasificacion": 65,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -8676,6 +8676,16 @@
   {
    "title": "1-5: Manita del Inter en Lecce para no perder de vista a la Lazio",
    "at": "2026-12-18T22:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las chicas del Deportivo Colón celebran el título en el vóleibol de Primera",
+   "at": "2026-12-18T22:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dos años de suspensión por doping para un jugador de Palmeiras",
+   "at": "2026-12-18T22:10:36Z",
    "status": "descartada"
   }
  ],
