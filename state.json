@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T19:41:20Z",
+ "updated_at": "2026-12-18T20:14:39Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044725,
+  "ia_costo_lista_usd": 0.049266,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,8 +36,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 67
+  "approvals_sent": 5,
+  "news_classified": 71
  },
  "tasks": {
   "maintenance": {
@@ -66,7 +66,7 @@
    "last_attempt_at": "2026-12-18T18:00:45Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-17",
+   "last_done_date_py": "2026-12-18",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -111,7 +111,7 @@
    "last_attempt_at": null
   },
   "monitor_17": {
-   "last_done_date_py": "2026-12-17",
+   "last_done_date_py": "2026-12-18",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2187,16 +2187,177 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "MONITOR:sportivo-luqueno:fichajes:20261218": {
+   "dedupe_key": "MONITOR:sportivo-luqueno:fichajes:20261218",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-18T20:14:19Z",
+   "updated_at": "2026-12-18T20:14:26Z",
+   "title": "Sportivo Luqueño: mercado de pases en los medios",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-19T10:11:11Z",
+   "topic_key": "py-sportivo-luqueno-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Sportivo Luqueño en el mercado",
+      "cuerpo": "El movimiento del plantel auriazul con sus incorporaciones para la temporada.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Primera incorporación",
+      "cuerpo": "Sportivo Luqueño presentó a su primer refuerzo para encarar la competencia.",
+      "dato_destacado": "1° refuerzo"
+     },
+     {
+      "titulo": "Segundo refuerzo confirmado",
+      "cuerpo": "El club anunció la llegada de su segunda cara nueva en este periodo.",
+      "dato_destacado": "2° refuerzo"
+     }
+    ],
+    "caption": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.",
+    "hashtags": [
+     "SportivoLuqueño",
+     "Luqueño",
+     "FútbolParaguayo",
+     "MercadoDePases",
+     "Fichajes"
+    ],
+    "datos_usados": [
+     "Sportivo Luqueño presenta su primera incorporación",
+     "Luqueño anuncia su segundo refuerzo"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Sportivo Luqueño: mercado de pases en los medios",
+    "facts": [
+     "Luqueño anuncia su segundo refuerzo (D10)",
+     "Sportivo Luqueño presenta su primera incorporación (ABC Color)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "ABC Color, D10",
+    "link": "",
+    "equipo": "Sportivo Luqueño",
+    "carpeta_fotos": "",
+    "etiqueta": "Mercado de pases",
+    "topic_key": "py-sportivo-luqueno-fichajes",
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbkdrUFI4TlJpRUFCU1V3S0FOWXVGMU9jSHZ1TTRGazZMOE10YzQ2X3JUVkNMdDVJcm8yOTFGNDZaX2dfUzVnQXVNUm5rLVp5R3E3V0sxajZEdU4ySHJYRFVUdHpYdHNLWHlMLXBfb9IBfEFVX3lxTFBKb1JHVy13SGU5VUVESS0teE1hQVNMb3dCaG4waEI3Wm40MTl2TTFSNVhtZmxuTGVGN3NTTDV6Nk1xTEYzSVl2QTRJRUJ3dXNpb2NlQzdxTmtEVlU5NTNVNmY1cVFiWXZ4TDJBd1BEZFA0RzY2VDBOZmlsdUg?oc=5",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcGJfSmlucUdwbzdPbkdHVktWX1hNd3hXSGZYLWRaV3B3aEd2c2NpNnBBdjdZWUNwVkswOFNzWndBUktwSnloaHJ0aWRHa0ZzRUNoZ2lHU3JrRUhBcTF2cGlUc0M1VGxsenF0NzJhbzNHTnhPcVotb3d1MTVlc1JaR2ZYMzdTMWlXY3BldGlURFpyX29yNWhydkNQU0w1Tmg3Z0M5Y3dxTEx1a1hLdkRPeA?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "D10"
+    ],
+    "rumor": false
+   },
+   "caption_ig": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#SportivoLuqueño #Luqueño #FútbolParaguayo #MercadoDePases #Fichajes\n\n📷 Fotos (editadas): Gabrielbernalv, BruDalessan (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#SportivoLuqueño #Luqueño #FútbolParaguayo\n\n📷 Fotos (editadas): Gabrielbernalv, BruDalessan (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "E503",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_sportivo-luqueno_fichajes_20261218/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_sportivo-luqueno_fichajes_20261218/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_sportivo-luqueno_fichajes_20261218/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/MONITOR-sportivo-luqueno-fichajes-20261218/1-1797624866.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/MONITOR-sportivo-luqueno-fichajes-20261218/2-1797624868.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/MONITOR-sportivo-luqueno-fichajes-20261218/3-1797624870.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e503a3cec288",
+   "approval_msg_id": 1284,
+   "approval_sent_at": "2026-12-18T20:14:39Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-18T21:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-18T21:30:00Z",
+    "title": "Argentina, campeona del mundo en Qatar",
+    "high": false,
+    "topic_key": "argentina-campeon-qatar-2022",
+    "entity": "seleccion-argentina",
+    "template": "historia",
+    "data": {
+     "tema": "Argentina, campeona del mundo en Qatar",
+     "facts": [
+      "El 18 de diciembre de 2022, Argentina fue campeona de la Copa del Mundo en Qatar.",
+      "La final ante Francia, en el Estadio de Lusail, terminó 3-3.",
+      "Argentina ganó 4-2 en la definición por penales.",
+      "Fue la tercera Copa del Mundo de Argentina, después de 1978 y 1986."
+     ],
+     "fuente": "FIFA / ABC Color: final de la Copa del Mundo 2022 (18-dic-2022)",
+     "foto": null,
+     "equipo": "Argentina",
+     "entity": "seleccion-argentina",
+     "formato": "historia",
+     "fondos": [
+      "Lusail Stadium",
+      "2022 FIFA World Cup final",
+      "Argentina national football team 2022"
+     ],
+     "topic_key": "argentina-campeon-qatar-2022"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
   "py-nacional-fichajes": "2026-12-16",
   "py-cerro-porteno-fichajes": "2026-12-17",
-  "man-united-crisis-2026": "2026-12-17"
+  "man-united-crisis-2026": "2026-12-17",
+  "py-sportivo-luqueno-fichajes": "2026-12-18"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -2893,19 +3054,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2ddf3-M/BlgTcRREDjVNpsL2SBvjK9TW4\"",
-   "modified": "Fri, 18 Dec 2026 17:54:50 GMT",
+   "etag": "W/\"2f5ed-6yVPPtrkjIpQcryBI4mC1xzrJMU\"",
+   "modified": "Fri, 18 Dec 2026 20:08:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"219c-dTH1cFRU+N530vlAi84sINCz208\"",
+   "etag": "W/\"236d-zUtFTgUFkkLHYoUKJZMpCq9b8HY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "marca": {
@@ -2913,15 +3074,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c5f4-S4ZuKrFK4tug+4BS4TVoP0lf+Yg\"",
+   "etag": "W/\"c4bd-xzE3xhHYuYnq+UuyubRPbAtRZPU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "espn": {
@@ -2937,23 +3098,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"418c-9R7mqWxIb5im31XbiIurubVsm5Q\"",
+   "etag": "W/\"3ded-YlpL6PBYKiGeqRnuIV2DH2c/o7M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1795b1ea38f5f04fd8082359d9c7e942\"",
-   "modified": "Fri, 18 Dec 2026 18:00:54 GMT",
+   "etag": "W/\"a441db35d42abd26d72c56205da1c55d\"",
+   "modified": "Fri, 18 Dec 2026 20:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "bbc": {
@@ -2961,31 +3122,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"18d31-7ctnPUIO8PwC3SRKeRBcA9Ib02s\"",
-   "modified": "Fri, 18 Dec 2026 18:00:00 GMT",
+   "etag": "W/\"1aed2-nnh/XvI9iMyg9oYi/deB9nHNUOs\"",
+   "modified": "Fri, 18 Dec 2026 20:10:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"73ac2-YG/cVEThsoAfm/ny9vrATwiBofc\"",
-   "modified": "Fri, 18 Dec 2026 18:00:24 GMT",
+   "etag": "W/\"7fabe-RrePCHO+7XuaPUr/hnSRzidAPig\"",
+   "modified": "Fri, 18 Dec 2026 20:08:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-18T18:03:23Z",
+   "last_try_at": "2026-12-18T20:10:57Z",
    "alerted": false
   }
  },
@@ -3333,11 +3494,11 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 53,
+    "clasificacion": 54,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 4
    }
   },
   "agotado": {},
@@ -4451,345 +4612,45 @@
      "Aún no hubo conversaciones formales ni cotización"
     ]
    }
+  },
+  "ed0b6fdefdab2e2f371e54009fc88a2237d8604b": {
+   "at": "2026-12-18T20:14:19.494951+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Sportivo Luqueño en el mercado",
+      "cuerpo": "El movimiento del plantel auriazul con sus incorporaciones para la temporada.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Primera incorporación",
+      "cuerpo": "Sportivo Luqueño presentó a su primer refuerzo para encarar la competencia.",
+      "dato_destacado": "1° refuerzo"
+     },
+     {
+      "titulo": "Segundo refuerzo confirmado",
+      "cuerpo": "El club anunció la llegada de su segunda cara nueva en este periodo.",
+      "dato_destacado": "2° refuerzo"
+     }
+    ],
+    "caption": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.",
+    "hashtags": [
+     "SportivoLuqueño",
+     "Luqueño",
+     "FútbolParaguayo",
+     "MercadoDePases",
+     "Fichajes"
+    ],
+    "datos_usados": [
+     "Sportivo Luqueño presenta su primera incorporación",
+     "Luqueño anuncia su segundo refuerzo"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Ayrton Costa pasó por el quirófano: cuándo volverá a entrenarse con normalidad",
-   "at": "2026-12-16T18:10:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El doblete al más puro estilo Cristiano de CR7 para quedarse a 9 de los mil: el primero es una maravilla",
-   "at": "2026-12-16T18:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: Cristiano Ronaldo metió un doblete y quedó a nueve goles de los 1.000",
-   "at": "2026-12-16T18:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tras la consagración del PSG, así quedó el ranking de campeones del mundo a nivel clubes",
-   "at": "2026-12-16T18:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Messi vs Cristiano Ronaldo: ¿cómo está la pelea por llegar a los 1.000 goles?",
-   "at": "2026-12-16T18:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arosa - Atlético de Madrid, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
-   "at": "2026-12-16T18:20:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mourinho: “Endrick jugaría más si su agente le diese tranquilidad”",
-   "at": "2026-12-16T18:20:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bordalás, sobre el incidente de Anoeta: “Ya está solucionado”",
-   "at": "2026-12-16T18:20:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Giovanni González, sobre el duro presente de Arambarri en River: \"Frustado por no tener minutos\"",
-   "at": "2026-12-16T18:20:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Rayo habilita la plataforma para la devolución del dinero del exilio",
-   "at": "2026-12-16T18:20:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Espí es único",
-   "at": "2026-12-16T18:20:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
-   "at": "2026-12-16T18:20:33Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El París Saint-Germain conquista su segunda Copa Intercontinental",
-   "at": "2026-12-16T18:20:15Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Cristiano lo va a conseguir",
-   "at": "2026-12-16T18:20:33Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Cristiano lo va a conseguir",
-   "at": "2026-12-16T18:20:15Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Cubarsí: “No nos hace falta Haaland…”",
-   "at": "2026-12-16T18:20:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Histórico Ferran",
-   "at": "2026-12-16T18:20:33Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Histórico Ferran",
-   "at": "2026-12-16T18:20:15Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El VAR alcanza un nuevo estándar de agilidad en la APF",
-   "at": "2026-12-16T18:30:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se confirma lo peor con Peque",
-   "at": "2026-12-16T18:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-   "at": "2026-12-16T18:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Así luce el estadio del Ávila a 24 horas de recibir al Madrid",
-   "at": "2026-12-16T18:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ex compañero de Lautaro que pasó de héroe ante el Barcelona a anunciar su retiro",
-   "at": "2026-12-16T18:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cubarsí: \"Haaland es top, encajaría en el Barça\"",
-   "at": "2026-12-16T18:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tebas se pone del lado del Athletic en su polémica con el Real Madrid",
-   "at": "2026-12-16T18:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "2-0: El PSG completa otro año espectacular con la Copa Intercontinental",
-   "at": "2026-12-16T18:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rayo Majadahonda - Osasuna, en directo | Copa del Rey",
-   "at": "2026-12-16T19:03:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arosa - Atlético de Madrid, en directo | Copa del Rey",
-   "at": "2026-12-16T19:03:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mirandés - Deportivo de A Coruña, en directo | Copa del Rey",
-   "at": "2026-12-16T19:03:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La suculenta prima del Arosa por eliminar al Atlético",
-   "at": "2026-12-16T19:03:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Este es el gol con que Ferran Torres culmina su gran año",
-   "at": "2026-12-16T19:03:33Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Este es el gol con que Ferran Torres culmina su gran año",
-   "at": "2026-12-16T19:03:28Z",
-   "status": "encolada"
-  },
-  {
-   "title": "¿Jubilación para los jugadores? La innovadora propuesta que impulsa la FIFPRO",
-   "at": "2026-12-16T19:11:11Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liverpool vs Bournemouth, por la Carabao Cup, EN VIVO: Mac Allister es titular",
-   "at": "2026-12-16T19:11:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Enrique, tras consagrarse bicampeón de la Copa Intercontinental con el PSG: \"No nos sentimos cómodos hasta lo último\"",
-   "at": "2026-12-16T19:11:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Andrada, el pibe con corazón gallina que revolucionó a River en sólo seis meses",
-   "at": "2026-12-16T19:11:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Deportivo Riestra presentó otros tres refuerzos de cara al 2027",
-   "at": "2026-12-16T19:11:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿Por qué no jugó Julián Álvarez en el Atlético de Madrid por la Copa del Rey?",
-   "at": "2026-12-16T19:20:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liverpool - Bournemouth, en directo: Carabao Cup hoy, en vivo hoy",
-   "at": "2026-12-16T19:20:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Argentina jugará el repechaje ante una selección asiática por un lugar en Los Ángeles 2028",
-   "at": "2026-12-16T19:20:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Solo tardaron siete segundos: insólito blooper en la Copa de Portugal",
-   "at": "2026-12-16T19:20:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Nápoles - Fiorentina en directo: Coppa Italia hoy, en vivo",
-   "at": "2026-12-16T19:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mundial M20 2027: nuevo formato y camino definido para Los Pumitas",
-   "at": "2026-12-16T19:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Roma - Real Madrid, en directo",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La plantilla del Málaga se enteró del fichaje de Paco López “por redes sociales”",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bayern - Barça, Champions League, en directo",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El espaldarazo de Tevez a uno de los nombres que Boca tiene en carpeta: \"Calidad y personalidad\"",
-   "at": "2026-12-16T19:38:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El jugador que se fue hace poco de Independiente y volvería como DT",
-   "at": "2026-12-16T19:38:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "David Soria: \"Los refuerzos los está pidiendo la propia competición\"",
-   "at": "2026-12-16T19:38:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bordalás: \"No estoy arrepentido, está todo hablado y solucionado\"",
-   "at": "2026-12-16T19:38:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Marquinhos fue campeón con PSG y acecha el récord histórico de Lionel Messi: quedó a solo tres títulos",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Estos son los 14 títulos que lleva ganados Luis Enrique con el PSG",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético, con un once muy reconocible en A Lomba",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Once de gala azulgrana para sellar el liderato ante el Bayern",
-   "at": "2026-12-16T19:38:10Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arosa vs. Atlético de Madrid, EN VIVO, por la Copa del Rey: ¡Cuti Romero titular!",
-   "at": "2026-12-16T19:50:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rayo Majadahonda - Osasuna, en directo: Copa del Rey, hoy en vivo",
-   "at": "2026-12-16T20:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
-   "at": "2026-12-16T20:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
-   "at": "2026-12-16T20:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Batalla, más cerca de dar batalla",
-   "at": "2026-12-16T20:00:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sant Andreu - Valencia, en directo",
-   "at": "2026-12-16T20:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿Medina sí o Medina no? La encuesta Olé para los hinchas de Boca",
-   "at": "2026-12-16T20:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El dato que tira a favor de Deportivo Madryn y desafía a Colón en la previa de la final",
-   "at": "2026-12-16T20:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-   "at": "2026-12-16T20:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "A la altura del Virrey: Luis Enrique igualó una marca top de Carlos Bianchi",
-   "at": "2026-12-16T20:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Space Fútbol regresa con su edición Champions",
-   "at": "2026-12-16T20:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Comunicado de Real Madrid para felicitar a Galliani",
-   "at": "2026-12-16T20:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-2: El campeón remonta con apuros en Reus y avanza en su estreno copero",
-   "at": "2026-12-16T20:10:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
    "at": "2026-12-16T20:17:55Z",
@@ -8629,6 +8490,66 @@
    "title": "Mbappé es un animal: vean la última salvajada rompiendo a sus compañeros en el entrenamiento",
    "at": "2026-12-18T18:03:23Z",
    "status": "descartada"
+  },
+  {
+   "title": "Recoleta y Libertad ya conocen su calendario en la Copa Libertadores 2027",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ameliano-Trinidense y Guaraní-Cerro: fechas y horarios de la Sudamericana",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Brindis albiceleste en Madrid: el Atlético celebro su cena de Navidad con presencia argentina",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lazio aplastó 6-2 al Frosinone y sigue puntero e invicto en la Serie A de Italia",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carlos Alcaraz, premio a la deportividad 2026",
+   "at": "2026-12-18T20:11:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fórmula 1: “Kimi no se mete en política”, defiende Wolff tras un video polémico",
+   "at": "2026-12-18T20:11:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El emotivo reencuentro de Bilardo con los campeones de México 1986 y el mensaje de Ruggeri",
+   "at": "2026-12-18T20:11:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gianluca Prestianni habló sobre sus referentes en el fútbol: \"Otamendi y Di María me ayudaron mucho\"",
+   "at": "2026-12-18T20:11:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia suma siete inhibiciones en la FIFA y no puede inscribir refuerzos",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fue parte de los Pumas de Bronce y ahora asumirá como presidente de la URBA",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lecce - Inter, en directo: Serie A, hoy en vivo",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La imagen que publicó Cóccaro para despedirse de Newell's",
+   "at": "2026-12-18T20:10:57Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8671,6 +8592,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-18T01:00:40Z"
+    },
+    {
+     "key": "HIST:olimpia-tres-libertadores:2026-12-18",
+     "r": "no",
+     "motivo": "diseno",
+     "at": "2026-12-18T17:07:55Z"
     }
    ],
    "resultado": [
@@ -9142,7 +9069,8 @@
   "Norberto Menéndez (Boca) - El Gráfico 2271.jpg": "2026-12-18",
   "Finalísima Olimpia-Cerro - Entretiempo.jpg": "2026-12-18",
   "Patinhas esteve aqui - Estadio do Olimpia 3 - panoramio.jpg": "2026-12-18",
-  "Hinchada Olimpia 27-3-2011.jpg": "2026-12-18"
+  "Hinchada Olimpia 27-3-2011.jpg": "2026-12-18",
+  "Luqueño Luque 02.png": "2026-12-18"
  },
  "visual_feedback": {
   "partido": {
