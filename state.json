@@ -9,7 +9,12 @@
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.004544,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:e7d3cbf2dc5d707107f2e779ad80de5a48b53112",
+    "reason": "rechazado por el usuario"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 1,
   "news_classified": 2
@@ -2460,9 +2465,9 @@
   "NEWS:e7d3cbf2dc5d707107f2e779ad80de5a48b53112": {
    "dedupe_key": "NEWS:e7d3cbf2dc5d707107f2e779ad80de5a48b53112",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-18T03:11:00Z",
-   "updated_at": "2026-12-18T03:11:05Z",
+   "updated_at": "2026-12-18T03:20:27Z",
    "title": "Cerro ante Guaraní, partidazo",
    "priority_score": 85,
    "high": false,
@@ -2548,17 +2553,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "8fd0f10216bb",
    "approval_msg_id": 1245,
    "approval_sent_at": "2026-12-18T03:11:12Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-18T03:20:27Z",
    "visual_source": "propia",
    "reject_reason": "",
    "reject_note": "",
@@ -8878,7 +8883,7 @@
    "last": "2026-12-17"
   }
  },
- "tg_update_offset": 960378553,
+ "tg_update_offset": 960378554,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8992,7 +8997,7 @@
   "propia": {
    "ok": 0,
    "foto": 0,
-   "otro": 1
+   "otro": 2
   }
  },
  "first_live_date_py": "2026-12-13",
