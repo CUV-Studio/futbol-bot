@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T03:11:12Z",
+ "updated_at": "2026-12-18T03:20:35Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.004544,
+  "ia_costo_lista_usd": 0.005259,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 2
+  "news_classified": 3
  },
  "tasks": {
   "maintenance": {
@@ -3252,19 +3252,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3900f-het/OCUcaoT5FjZ3gTK1GM5V2nk\"",
-   "modified": "Fri, 18 Dec 2026 03:07:20 GMT",
+   "etag": "W/\"3900f-hg/pN8u80CD26JcJmIIk+mV9u3w\"",
+   "modified": "Fri, 18 Dec 2026 03:20:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22bd-g6wJ+MFUlTiYA9JWZWQW0ggOxL0\"",
+   "etag": "W/\"226b-D5z8Bf1p8JsBUxTxSxnizqf5EUU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "marca": {
@@ -3272,7 +3272,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "as": {
@@ -3280,7 +3280,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "espn": {
@@ -3296,7 +3296,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "as_int": {
@@ -3304,7 +3304,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3312,7 +3312,7 @@
    "modified": "Fri, 18 Dec 2026 02:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "bbc": {
@@ -3320,31 +3320,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-LeJ5I1JzxmBHV8QQV+GqhKLZItg\"",
-   "modified": "Fri, 18 Dec 2026 03:10:43 GMT",
+   "etag": "W/\"1f27f-4AZk+JLMbUZyrQrN1KcEdxyaD8E\"",
+   "modified": "Fri, 18 Dec 2026 03:18:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c520-TVhOdNTO3UuGpwtHcIo9NwIPe0k\"",
-   "modified": "Fri, 18 Dec 2026 03:10:02 GMT",
+   "etag": "W/\"7c520-05F0CF9P3tNsTM3i8ZVaP9v8mOU\"",
+   "modified": "Fri, 18 Dec 2026 03:20:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:10:44Z",
+   "last_try_at": "2026-12-18T03:20:29Z",
    "alerted": false
   }
  },
@@ -3690,7 +3690,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 62,
+    "clasificacion": 63,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -8475,6 +8475,11 @@
   {
    "title": "Palmeiras y Boca jugarán en febrero",
    "at": "2026-12-18T03:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuatro años de la tercera estrella: el Mundial que nos cambió para siempre",
+   "at": "2026-12-18T03:20:29Z",
    "status": "descartada"
   }
  ],
