@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T23:50:39Z",
+ "updated_at": "2026-12-18T23:58:53Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-18T20:51:23Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.065558,
+  "ia_costo_lista_usd": 0.066284,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 97
+  "news_classified": 98
  },
  "tasks": {
   "maintenance": {
@@ -2949,19 +2949,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"30189-PrvcgmsjKkedPWt8HfWEjtcP+9Y\"",
-   "modified": "Fri, 18 Dec 2026 23:49:10 GMT",
+   "etag": "W/\"30189-hNtpYmZRJuUm/k/rC/JY/Q9WFDo\"",
+   "modified": "Fri, 18 Dec 2026 23:56:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2256-hCeFUxJouBalaD5U+2fZ89MvBGI\"",
+   "etag": "W/\"2236-Z8AJXe80J01HgZ1rFEkfFLLKuH0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "marca": {
@@ -2969,7 +2969,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "as": {
@@ -2977,7 +2977,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "espn": {
@@ -2993,15 +2993,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42f8-BQOiGvLHjuo0RyAHOclWrfpA8fU\"",
+   "etag": "W/\"4312-m8wxElqA+UtTKau/IyGAfLpVAUY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3009,7 +3009,7 @@
    "modified": "Fri, 18 Dec 2026 23:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "bbc": {
@@ -3017,23 +3017,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-H4ynzFeZoYyjf7YiUA29qNheIkM\"",
-   "modified": "Fri, 18 Dec 2026 23:44:00 GMT",
+   "etag": "W/\"1c6ae-MU0skusXKuukUaSMnqxg7NPnRDM\"",
+   "modified": "Fri, 18 Dec 2026 23:57:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8afd0-jMLdxtYCf4W3LZjmXe60CVscCW4\"",
-   "modified": "Fri, 18 Dec 2026 23:46:47 GMT",
+   "etag": "W/\"8afd0-TOuuLgjZyykIv7FAhIX7jIwbuTk\"",
+   "modified": "Fri, 18 Dec 2026 23:58:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   },
   "apf_news": {
@@ -3041,7 +3041,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:50:35Z",
+   "last_try_at": "2026-12-18T23:58:48Z",
    "alerted": false
   }
  },
@@ -3389,7 +3389,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 69,
+    "clasificacion": 70,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -8301,6 +8301,11 @@
   {
    "title": "Otro nombre que se aleja de Racing como posible refuerzo",
    "at": "2026-12-18T23:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Locura por el campeón: el espectacular recibimiento a River en Córdoba",
+   "at": "2026-12-18T23:58:48Z",
    "status": "descartada"
   }
  ],
