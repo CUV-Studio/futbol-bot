@@ -50,6 +50,18 @@ class FacebookPublisher:
         )
         return str(data["id"])
 
+    def find_recent(self, message: str, limit: int = 30) -> str | None:
+        """Post reciente de la Página con el mismo texto (para no repetir uno que salió aunque Meta respondió error)."""
+        head = " ".join(message.split())[:300]
+        if len(head) < 40:
+            return None
+        data = self.g.get(f"{self.page_id}/posts", {"fields": "id,message", "limit": str(limit)},
+                          token=self.page_token(), context="fb.recent")
+        for item in data.get("data", []):
+            if " ".join((item.get("message") or "").split())[:300] == head:
+                return str(item["id"])
+        return None
+
     def update_message(self, post_id: str, message: str) -> None:
         """Corrige el texto de un post ya publicado en la Página (Instagram no permite editar el caption por API)."""
         self.g.post(post_id, {"message": message}, token=self.page_token(), context="fb.edit")

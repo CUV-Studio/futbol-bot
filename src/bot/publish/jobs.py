@@ -459,6 +459,8 @@ class JobRunner:
             ctx.notifier.send("WARN", f"Cupo de publicación de IG casi agotado ({usage}/{total}).",
                               state=ctx.state, alert_key="ig_quota", now=ctx.now)
             raise PublishBlocked("cupo IG")
+        if self._already_on_instagram(job):
+            return
         if not self._ig_attempt_allowed(job):
             self._fail(job, f"se alcanzó el máximo de {int(self.cfg.get('max_container_attempts_per_day', 2))} "
                              "intentos de creación de contenedores hoy")
@@ -482,6 +484,37 @@ class JobRunner:
         self._set(job, JobState.PARENT_CREATED)
         self._checkpoint(job, "parent")
 
+    def _verify_wait(self) -> timedelta:
+        return timedelta(minutes=float(self.cfg.get("publish_verify_wait_minutes", 10)))
+
+    def _already_on_instagram(self, job: Job) -> bool:
+        """Antes de crear OTRO contenedor: ¿la pieza ya salió en el feed de IG?
+
+        Meta a veces devuelve error en media_publish (p. ej. código 4, «Application request limit
+        reached») y publica igual. Si volviéramos a publicar, saldría duplicada. Por eso:
+        - si ya hubo un intento de publicar, se busca el post en el feed (si la consulta falla, se
+          espera: nunca se republica a ciegas) y se espera un rato a que el feed se refleje;
+        - en una pieza nueva también se busca por caption idéntico (red de seguridad entre jobs).
+        Devuelve True si no hay que seguir (ya salió, o hay que esperar).
+        """
+        ctx = self.ctx
+        assert ctx.ig is not None
+        if job.ig_publish_attempts > 0:
+            if self._recover_published(job):
+                return True
+            last = parse_iso(job.ig_publish_last_at)
+            if last and ctx.now - last < self._verify_wait():
+                log.info("%s: se intentó publicar hace poco y el post aún no aparece; se espera", job.dedupe_key)
+                return True
+            return False
+        try:
+            return self._recover_published(job)
+        except MetaError as exc:
+            if exc.kind in (ErrorKind.TOKEN, ErrorKind.PERMISSION):
+                raise
+            log.warning("%s: no se pudo revisar duplicados en IG (%s)", job.dedupe_key, exc)
+            return False
+
     def _recover_published(self, job: Job) -> bool:
         ctx = self.ctx
         assert ctx.ig is not None
@@ -497,6 +530,16 @@ class JobRunner:
             return True
         return False
 
+    def _orphan_published(self, job: Job) -> None:
+        ctx = self.ctx
+        job.last_error = "contenedor PUBLISHED pero no se encontró el post por ref"
+        ctx.notifier.send("CRITICAL", f"{job.dedupe_key}: contenedor publicado sin media_id localizable. "
+                          "Revisá IG a mano; no se republica.", state=ctx.state,
+                          alert_key=f"orphan:{job.dedupe_key}", now=ctx.now)
+        job.ig_status = "DONE"
+        self._count(job)
+        self._set(job, JobState.PUBLISHED_IG)
+
     def _ig_wait(self, job: Job) -> None:
         ctx = self.ctx
         assert ctx.ig is not None and job.ig_container
@@ -505,14 +548,10 @@ class JobRunner:
             self._set(job, JobState.READY)
         elif status == "PUBLISHED":
             if not self._recover_published(job):
-                job.last_error = "contenedor PUBLISHED pero no se encontró el post por ref"
-                ctx.notifier.send("CRITICAL", f"{job.dedupe_key}: contenedor publicado sin media_id localizable. "
-                                  "Revisá IG a mano; no se republica.", state=ctx.state,
-                                  alert_key=f"orphan:{job.dedupe_key}", now=ctx.now)
-                job.ig_status = "DONE"
-                self._count(job)
-                self._set(job, JobState.PUBLISHED_IG)
+                self._orphan_published(job)
         else:   # ERROR / EXPIRED → recrear (cuenta para el límite diario)
+            if job.ig_publish_attempts > 0 and self._already_on_instagram(job):
+                return
             log.warning("contenedor %s en %s: se recrea", job.ig_container, status)
             job.ig_container, job.ig_children = None, []
             self._set(job, JobState.UPLOADED)
@@ -523,14 +562,23 @@ class JobRunner:
         # recuperación: si un run anterior murió durante media_publish
         status = ctx.ig.status(job.ig_container)
         if status == "PUBLISHED":
-            if self._recover_published(job):
-                return
-        elif status in ("ERROR", "EXPIRED"):
+            if not self._recover_published(job):
+                self._orphan_published(job)   # nunca se vuelve a publicar un contenedor ya publicado
+            return
+        if job.ig_publish_attempts > 0 and self._recover_published(job):
+            return   # un intento anterior dio error pero el post salió
+        if status in ("ERROR", "EXPIRED"):
+            if job.ig_publish_attempts > 0:
+                last = parse_iso(job.ig_publish_last_at)
+                if last and ctx.now - last < self._verify_wait():
+                    return   # el feed puede tardar en reflejar el post: no se recrea todavía
             job.ig_container, job.ig_children = None, []
             self._set(job, JobState.UPLOADED)
             return
         if ctx.publish_blocked:
             raise PublishBlocked("publicaciones bloqueadas en este run")
+        job.ig_publish_attempts += 1
+        job.ig_publish_last_at = iso(ctx.now)
         self._checkpoint(job, "pre-publish")       # write-ahead
         media_id = ctx.ig.publish(job.ig_container)
         job.ig_media_id = media_id
@@ -560,6 +608,21 @@ class JobRunner:
             return
         if job.fb_first_attempt_at is None:
             job.fb_first_attempt_at = iso(now)
+        if job.fb_attempts > 0:
+            # un intento anterior pudo salir aunque Meta respondiera error: no repetir el post
+            try:
+                found = ctx.fb.find_recent(job.caption_fb)
+            except MetaError as exc:
+                if exc.kind in (ErrorKind.TOKEN, ErrorKind.PERMISSION):
+                    raise
+                job.last_error = str(exc)[:500]
+                return   # sin poder verificar, se espera al próximo run
+            if found:
+                log.warning("%s ya estaba en Facebook (%s)", job.dedupe_key, found)
+                job.fb_post_id, job.fb_status = found, "DONE"
+                self._count(job)
+                self._set(job, JobState.DONE)
+                return
         job.fb_attempts += 1
         try:
             job.fb_post_id = ctx.fb.publish(job.media_urls, job.caption_fb)

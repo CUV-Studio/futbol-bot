@@ -95,6 +95,8 @@ class Job(_M):
     ig_media_id: str | None = None
     ig_permalink: str | None = None
     ig_container_attempts: int = 0
+    ig_publish_attempts: int = 0          # veces que se llamó a media_publish (aunque Meta respondiera error)
+    ig_publish_last_at: str | None = None  # cuándo fue el último intento de media_publish
     ig_attempts_date_py: str | None = None
     fb_post_id: str | None = None
     fb_attempts: int = 0

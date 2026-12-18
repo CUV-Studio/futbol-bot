@@ -76,6 +76,8 @@ def mock_happy(router: respx.Router, collab_fails: bool = False) -> dict[str, re
     routes["status"] = router.get(f"{G}/parent1").respond(json={"status_code": "FINISHED", "permalink": "https://ig/p/1"})
     routes["publish"] = router.post(f"{G}/17841/media_publish").respond(json={"id": "M1"})
     routes["permalink"] = router.get(f"{G}/M1").respond(json={"permalink": "https://ig/p/1"})
+    routes["recent"] = router.get(f"{G}/17841/media").respond(json={"data": []})
+    routes["fbposts"] = router.get(f"{G}/555/posts").respond(json={"data": []})
     routes["page"] = router.get(f"{G}/555").respond(json={"access_token": "page_tok"})
     routes["fbphotos"] = router.post(f"{G}/555/photos").respond(json={"id": "ph1"})
     routes["fbfeed"] = router.post(f"{G}/555/feed").respond(json={"id": "555_99"})
@@ -231,3 +233,92 @@ def test_error_real_de_contenedor_si_cuenta_el_intento(ctx: Context, tmp_path: P
     job.ig_container_attempts, job.ig_attempts_date_py = 2, ctx.today_py
     JobRunner(ctx).advance(job, c)
     assert job.state == JobState.FAILED
+
+
+RATE = {"error": {"code": 4, "error_subcode": 2207051, "message": "Application request limit reached"}}
+
+
+def _setup_publish_that_errors_but_posts(ctx: Context, tmp_path: Path) -> tuple[Any, Any, Any, JobRunner]:
+    """Incidente real (18-dic): media_publish respondió 403 código 4 pero Instagram publicó igual."""
+    wire(ctx, tmp_path, 1)
+    r = mock_happy(respx.mock)
+    r["publish"].respond(403, json=RATE)
+    c = cand(ctx, n=1)
+    job = new_job(ctx, c, PIECE)
+    runner = JobRunner(ctx)
+    with pytest.raises(PublishBlocked):
+        runner.advance(job, c)
+    assert job.state == JobState.READY and job.ig_publish_attempts == 1
+    return r, c, job, runner
+
+
+def _next_run(ctx: Context, minutes: float) -> None:
+    ctx.clock.advance(minutes=minutes)  # type: ignore[attr-defined]
+    ctx.publish_blocked = False
+    ctx.state.publish_blocked_until = None
+
+
+@respx.mock
+def test_error_de_publish_con_post_publicado_no_duplica(ctx: Context, tmp_path: Path) -> None:
+    r, c, job, runner = _setup_publish_that_errors_but_posts(ctx, tmp_path)
+    # el contenedor ahora figura como ERROR y el post SÍ está en el feed
+    r["status"].respond(json={"status_code": "ERROR"})
+    r["recent"].respond(json={"data": [{"id": "M9", "caption": job.caption_ig, "timestamp": "x"}]})
+    respx.get(f"{G}/M9").respond(json={"permalink": "https://ig/p/9"})
+    _next_run(ctx, 10)
+    runner.advance(job, c)
+    assert job.ig_media_id == "M9" and job.state == JobState.DONE
+    assert r["publish"].call_count == 1            # no se volvió a publicar
+    assert r["media"].call_count == 1              # ni se creó otro contenedor
+    assert ctx.state.daily.published_count == 1
+
+
+@respx.mock
+def test_error_de_publish_espera_antes_de_recrear_contenedor(ctx: Context, tmp_path: Path) -> None:
+    r, c, job, runner = _setup_publish_that_errors_but_posts(ctx, tmp_path)
+    r["status"].respond(json={"status_code": "ERROR"})
+    _next_run(ctx, 2)                              # el feed puede tardar: dentro de la ventana no se recrea
+    runner.advance(job, c)
+    assert job.state == JobState.READY and r["media"].call_count == 1
+    _next_run(ctx, 15)                             # pasó la ventana y el post no aparece: recién ahí se reintenta
+    runner.advance(job, c)
+    assert r["media"].call_count == 2 and job.ig_container_attempts == 2
+
+
+@respx.mock
+def test_no_republica_si_la_consulta_del_feed_falla(ctx: Context, tmp_path: Path) -> None:
+    r, c, job, runner = _setup_publish_that_errors_but_posts(ctx, tmp_path)
+    r["recent"].respond(500, json={"error": {"code": 2, "message": "boom"}})
+    _next_run(ctx, 30)
+    runner.advance(job, c)
+    assert r["publish"].call_count == 1            # sin poder verificar, no se publica de nuevo
+
+
+@respx.mock
+def test_pieza_nueva_con_caption_ya_publicado_no_sale_otra_vez(ctx: Context, tmp_path: Path) -> None:
+    wire(ctx, tmp_path, 1)
+    r = mock_happy(respx.mock)
+    c = cand(ctx, n=1)
+    job = new_job(ctx, c, PIECE)
+    r["recent"].respond(json={"data": [{"id": "M7", "caption": job.caption_ig, "timestamp": "x"}]})
+    respx.get(f"{G}/M7").respond(json={"permalink": "https://ig/p/7"})
+    JobRunner(ctx).advance(job, c)
+    assert job.ig_media_id == "M7"
+    assert r["publish"].call_count == 0 and r["media"].call_count == 0
+
+
+@respx.mock
+def test_facebook_no_repite_post_si_el_intento_anterior_salio(ctx: Context, tmp_path: Path) -> None:
+    wire(ctx, tmp_path, 1)
+    r = mock_happy(respx.mock)
+    r["fbphotos"].respond(500, json={"error": {"code": 2, "message": "timeout"}})
+    c = cand(ctx, n=1)
+    job = new_job(ctx, c, PIECE)
+    runner = JobRunner(ctx)
+    runner.advance(job, c)
+    assert job.state == JobState.PUBLISHED_IG and job.fb_attempts == 1
+    antes = r["fbphotos"].call_count
+    r["fbposts"].respond(json={"data": [{"id": "555_77", "message": job.caption_fb}]})
+    runner.advance(job, c)
+    assert job.fb_post_id == "555_77" and job.state == JobState.DONE
+    assert r["fbphotos"].call_count == antes     # no se subió otra foto
