@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T12:01:16Z",
+ "updated_at": "2026-12-18T12:10:51Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.021175,
+  "ia_costo_lista_usd": 0.021987,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 30
+  "news_classified": 31
  },
  "tasks": {
   "maintenance": {
@@ -3121,19 +3121,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3645f-rL1JLho01l7Yod96innSexWfets\"",
-   "modified": "Fri, 18 Dec 2026 11:58:20 GMT",
+   "etag": "W/\"35526-PL0GABELWUOMRJF5fMa9PrJqaUo\"",
+   "modified": "Fri, 18 Dec 2026 12:07:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"235b-V+KqqfTBlLSBBqccIiejaAEgdkU\"",
+   "etag": "W/\"237a-pYHt3XKZBSgNCMDpytTJ1Eg4kEw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "marca": {
@@ -3141,7 +3141,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "as": {
@@ -3149,7 +3149,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "espn": {
@@ -3165,7 +3165,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "as_int": {
@@ -3173,7 +3173,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3181,7 +3181,7 @@
    "modified": "Fri, 18 Dec 2026 12:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "bbc": {
@@ -3189,23 +3189,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1e4b8-Zc4jnh0oZkuwLV+yGnRa2YwSPtU\"",
-   "modified": "Fri, 18 Dec 2026 12:00:39 GMT",
+   "etag": "W/\"1e4b8-pWZPdGV7XalzMJXxmWHDscqjxeE\"",
+   "modified": "Fri, 18 Dec 2026 12:08:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7880d-wtVpkB4cD88OPA9H74m7eainrSE\"",
-   "modified": "Fri, 18 Dec 2026 11:53:47 GMT",
+   "etag": "W/\"78d12-y2CJ96yU+tF/dVytIwutsxNmT+4\"",
+   "modified": "Fri, 18 Dec 2026 12:07:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   },
   "apf_news": {
@@ -3213,7 +3213,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T12:01:11Z",
+   "last_try_at": "2026-12-18T12:10:47Z",
    "alerted": false
   }
  },
@@ -3559,7 +3559,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14
+    "clasificacion": 15
    }
   },
   "agotado": {},
@@ -4601,46 +4601,6 @@
  },
  "publish_blocked_until": "2026-12-17T22:41:27Z",
  "recent_titles": [
-  {
-   "title": "Sudamérica podría tener hasta ocho selecciones en el Mundial 2030",
-   "at": "2026-12-16T12:01:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis ya conoce el horario de su visita al Espanyol",
-   "at": "2026-12-16T12:01:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los tres que quedan del Getafe que eliminó al Ajax",
-   "at": "2026-12-16T12:01:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pacheta avisa al Athletic: \"Vamos a ir con todo\"",
-   "at": "2026-12-16T12:01:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis, con los deberes hechos en las tres competiciones y un récord a tiro",
-   "at": "2026-12-16T12:01:21Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rodri se hace viral en la previa del Zaragoza-Barça por esto que hace: no lo adivinan en 100 intentos",
-   "at": "2026-12-16T12:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tenis: exdirigente y entrenador croatas suspendidos por infringir normas anticorrupción",
-   "at": "2026-12-16T12:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Newcastle United announce plan to build new stadium",
-   "at": "2026-12-16T12:10:33Z",
-   "status": "descartada"
-  },
   {
    "title": "Luqueño, con pleno de victorias en la Copa de Campeones de fútbol playa",
    "at": "2026-12-16T12:20:41Z",
@@ -8514,6 +8474,11 @@
   {
    "title": "Cambio de fecha para el entrenamiento de puertas abiertas",
    "at": "2026-12-18T12:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fue campeón del fútbol argentino y quedó libre tras dos años en Chile",
+   "at": "2026-12-18T12:10:47Z",
    "status": "descartada"
   }
  ],
