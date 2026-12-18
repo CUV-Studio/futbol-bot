@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T14:06:41Z",
+ "updated_at": "2026-12-18T14:11:44Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.030112,
+  "ia_costo_lista_usd": 0.030899,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 42
+  "news_classified": 43
  },
  "tasks": {
   "maintenance": {
@@ -1931,7 +1931,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -1947,7 +1947,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [
@@ -2652,19 +2652,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32fdd-lEfOUQUUmnOpwONR6GYwp/Upr6w\"",
-   "modified": "Fri, 18 Dec 2026 13:55:50 GMT",
+   "etag": "W/\"32391-8RMFpQsiCz+iNCgTvKWneb9F1nc\"",
+   "modified": "Fri, 18 Dec 2026 14:09:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2386-mhKwfOXDpdWpBaFLfKmfjWYFh7M\"",
+   "etag": "W/\"22e7-fKlbspzmO/AuLaR5hWaNn+zc2Aw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "marca": {
@@ -2672,15 +2672,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c03e-OSbHZa2wfQ5l4tbqI9Cuc+jUvF0\"",
+   "etag": "W/\"bed3-wF8+a/VZav1uVg7iIx5F7cNu7nY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "espn": {
@@ -2696,7 +2696,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "as_int": {
@@ -2704,7 +2704,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2712,7 +2712,7 @@
    "modified": "Fri, 18 Dec 2026 14:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "bbc": {
@@ -2720,23 +2720,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1bf6f-VuXzjPgRudPAeQ0xEZArQXcG4ss\"",
-   "modified": "Fri, 18 Dec 2026 13:57:50 GMT",
+   "etag": "W/\"1b323-3+B+9ox6BqAw6JlUmgoNH+SmY8U\"",
+   "modified": "Fri, 18 Dec 2026 14:07:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"732b0-NnexBQ2NJdX9kUlYnBrXK6Xpudk\"",
-   "modified": "Fri, 18 Dec 2026 13:55:43 GMT",
+   "etag": "W/\"721c3-p8zHtS/NQH0MwXi4UJ5eUFiagR8\"",
+   "modified": "Fri, 18 Dec 2026 14:08:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   },
   "apf_news": {
@@ -2744,7 +2744,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T14:00:51Z",
+   "last_try_at": "2026-12-18T14:11:02Z",
    "alerted": false
   }
  },
@@ -2756,7 +2756,7 @@
   "breaker:NOTICIA": "2026-12-17T22:50:57Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-17T20:31:06Z",
+  "meta_rate_limit": "2026-12-18T14:11:02Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -3090,7 +3090,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 28,
+    "clasificacion": 31,
     "redaccion": 1
    }
   },
@@ -4169,33 +4169,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-17T22:41:27Z",
+ "publish_blocked_until": "2026-12-18T14:21:02Z",
  "recent_titles": [
-  {
-   "title": "Rueda de prensa de Mourinho, en directo | Previa del Real Ávila - Real Madrid",
-   "at": "2026-12-16T14:01:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La solicitud de acreditaciones desborda al Real Ávila en el partido de Copa ante el Madrid",
-   "at": "2026-12-16T14:01:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cuando Bordalás se hizo leyenda",
-   "at": "2026-12-16T14:01:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Marta Segú: \"El Barça es magia para los niños y niñas que están enfermos\"",
-   "at": "2026-12-16T14:01:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Suspendieron por casi dos décadas a un ex dirigente de tenis por arreglar partidos",
-   "at": "2026-12-16T14:10:33Z",
-   "status": "descartada"
-  },
   {
    "title": "César Jiménez: “El Madrid llamó y mi padre pensó que era una broma”",
    "at": "2026-12-16T14:20:33Z",
@@ -8195,6 +8170,56 @@
    "title": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
    "at": "2026-12-18T14:00:51Z",
    "status": "encolada"
+  },
+  {
+   "title": "El máximo goleador español está en Castellón",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis vuelve a Castalia con un viejo recuerdo copero: el Castellón ya le eliminó en 1973",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ceuta - Eibar: TV, horario y cómo ver LaLiga Hypermotion online",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marañón telefoneó a Puado: “Yo también fallé penaltis”",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La tajante frase de Wanchope Ábila sobre la final de Madrid: \"Es escandalosamente peor descender\"",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Correa se sumó a una campaña: \"No uses más perro como insulto\"",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sergio Lobera: “Si algo han demostrado los jugadores es que creen”",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Angelito Arcos, de Maradona a Simeone",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aguirre, ambicioso: “Espero seguir avanzando en esta Copa que mola”",
+   "at": "2026-12-18T14:11:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Europa: una Vila ‘matagigantes’",
+   "at": "2026-12-18T14:11:02Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8497,8 +8522,7 @@
  },
  "news_pending": [],
  "rate_limit_hits": [
-  "2026-12-17T20:31:06Z",
-  "2026-12-17T21:41:27Z"
+  "2026-12-18T14:11:02Z"
  ],
  "collab_pending": 2,
  "pedidos_voz": {},
