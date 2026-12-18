@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T03:26:39Z",
+ "updated_at": "2026-12-18T03:30:39Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005259,
+  "ia_costo_lista_usd": 0.005956,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 3
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -3270,11 +3270,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3900f-UBK4O0VUzWpUaGygi312UDa0NWs\"",
-   "modified": "Fri, 18 Dec 2026 03:25:19 GMT",
+   "etag": "W/\"3900f-vnCfreTWq5mfYowSGPvE8GNzbIM\"",
+   "modified": "Fri, 18 Dec 2026 03:27:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "ole": {
@@ -3282,7 +3282,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "marca": {
@@ -3290,15 +3290,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd4c-fYwM8a53ZPa817LX29lmqbZoq0g\"",
+   "etag": "W/\"bd24-yQNcLpiryYjdiCqkhF+d84+B60c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "espn": {
@@ -3314,7 +3314,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3322,15 +3322,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"32e8b6ff8c6c2728bf4edb8cdca91b9a\"",
-   "modified": "Fri, 18 Dec 2026 02:30:10 GMT",
+   "etag": "W/\"b943cdfae26381a9a7782e56540151c5\"",
+   "modified": "Fri, 18 Dec 2026 03:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3338,23 +3338,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1f27f-pi2ORs3iH44jmedfcaE9TvU7va0\"",
-   "modified": "Fri, 18 Dec 2026 03:22:43 GMT",
+   "etag": "W/\"1f27f-+PRKBFv1vw5CY8kon9DN7+YMqPg\"",
+   "modified": "Fri, 18 Dec 2026 03:26:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c520-FyUtyhvVO6UwbQZu20P/eIC9I+g\"",
-   "modified": "Fri, 18 Dec 2026 03:25:45 GMT",
+   "etag": "W/\"7c520-zZR1BfSaYYHELV7ZqI38zSzao2g\"",
+   "modified": "Fri, 18 Dec 2026 03:27:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -3362,7 +3362,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T03:26:34Z",
+   "last_try_at": "2026-12-18T03:30:34Z",
    "alerted": false
   }
  },
@@ -3708,7 +3708,7 @@
   "dia": "2026-12-17",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 63,
+    "clasificacion": 64,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -8498,6 +8498,46 @@
   {
    "title": "Cuatro años de la tercera estrella: el Mundial que nos cambió para siempre",
    "at": "2026-12-18T03:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mejor Barça de la era Flick ya tiene racha",
+   "at": "2026-12-18T03:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick tiene su ley",
+   "at": "2026-12-18T03:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1X1 del Real Madrid ante el Real Ávila",
+   "at": "2026-12-18T03:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-3: El Madrid pasa de ronda en Ávila con más sufrimiento del esperado",
+   "at": "2026-12-18T03:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sombras y luces",
+   "at": "2026-12-18T03:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-1: El Panathinaikos de Iñaki Peña resiste ante el Brighton",
+   "at": "2026-12-18T03:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-2: El Getafe remonta al Ajax en cuatro minutos y se mete en el playoff",
+   "at": "2026-12-18T03:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Laporta, a Flick, Deco y jugadores: \"Estamos orgullosos de vosotros y queremos más\"",
+   "at": "2026-12-18T03:30:34Z",
    "status": "descartada"
   }
  ],
