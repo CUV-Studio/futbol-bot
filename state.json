@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T06:10:57Z",
+ "updated_at": "2026-12-19T06:20:16Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.004301,
+  "ia_costo_lista_usd": 0.005508,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 7
+  "news_classified": 9
  },
  "tasks": {
   "maintenance": {
@@ -1997,7 +1997,50 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:902e0144969d265ec49ba25640b60b9f4c03e105",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-19T10:22:48Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:902e0144969d265ec49ba25640b60b9f4c03e105",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-19T10:22:48Z",
+    "title": "Vancouver Whitecaps vence por la mínima a New England Revolution y se corona campeón de la MS Cup",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Vancouver Whitecaps vence por la mínima a New England Revolution y se corona campeón de la MS Cup",
+     "summary": "Mathías Laborda, que ingresó en el primer tiempo por la lesión de Édier Ocampo, se vistió de héroe y le dio a los Vancouver Whitecaps el primer título de la MLS Cup de su historia.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Vancouver Whitecaps",
+      "New England Revolution",
+      "Mathías Laborda",
+      "Édier Ocampo"
+     ],
+     "published": "2026-12-19T04:22:48Z",
+     "texto_fuente": "",
+     "fuente": "AS",
+     "link": "https://as.com/us/futbol/vancouver-whitecaps-vence-por-la-minima-a-new-england-revolution-y-se-corona-campeon-de-la-ms-cup-f202612-n/",
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "link": "https://as.com/us/futbol/vancouver-whitecaps-vence-por-la-minima-a-new-england-revolution-y-se-corona-campeon-de-la-ms-cup-f202612-n/"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2731,19 +2774,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31c1f-ogNx+CPw4ILV7imNzsm+Yga2IFk\"",
-   "modified": "Sat, 19 Dec 2026 06:08:46 GMT",
+   "etag": "W/\"31c1f-qgfGNFBBjXYPGTcKPxizhk8fsuM\"",
+   "modified": "Sat, 19 Dec 2026 06:16:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2231-eHsQfZFmS5fcaZYxAkB5sDxqDKc\"",
+   "etag": "W/\"2231-XN6g8XJpMwICqbGna3OQWfXhBKs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "marca": {
@@ -2751,15 +2794,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9aa3-GSG6Sy0Zqw3sopHi7WuckqvnkTE\"",
+   "etag": "W/\"9bae-JMKbOTPSdcf0f2kZjLzyp0p3MvY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "espn": {
@@ -2775,7 +2818,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "as_int": {
@@ -2783,7 +2826,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2791,7 +2834,7 @@
    "modified": "Sat, 19 Dec 2026 06:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "bbc": {
@@ -2799,23 +2842,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-3yV0Mqk7A3jJ+NKMjJUtnQ6qEaw\"",
-   "modified": "Sat, 19 Dec 2026 06:07:25 GMT",
+   "etag": "W/\"1c6ae-WWI4nSyQpOqK8dj1zcx5FWhcHa0\"",
+   "modified": "Sat, 19 Dec 2026 06:19:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd9b-gmOWmie+FOCIhGZ0sknugNsSnDI\"",
-   "modified": "Sat, 19 Dec 2026 06:10:16 GMT",
+   "etag": "W/\"8dd9b-Z75kqy1bTW99+O/cgM3/0d2mGTw\"",
+   "modified": "Sat, 19 Dec 2026 06:17:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   },
   "apf_news": {
@@ -2823,7 +2866,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:10:52Z",
+   "last_try_at": "2026-12-19T06:20:09Z",
    "alerted": false
   }
  },
@@ -3171,7 +3214,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 78,
+    "clasificacion": 79,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8204,6 +8247,36 @@
    "title": "El último partido del año",
    "at": "2026-12-19T06:10:52Z",
    "status": "descartada"
+  },
+  {
+   "title": "Las aristas del ‘caso Endrick’",
+   "at": "2026-12-19T06:20:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Endrick no es Romario",
+   "at": "2026-12-19T06:20:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real está en la ‘playlist’",
+   "at": "2026-12-19T06:20:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alineación posible de la Real Sociedad ante el Barcelona en LaLiga EA Sports",
+   "at": "2026-12-19T06:20:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vancouver Whitecaps vence por la mínima a New England Revolution y se corona campeón de la MS Cup",
+   "at": "2026-12-19T06:20:16Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Vancouver Whitecaps vence por la mínima a New England Revolution y se corona campeón de la MS Cup",
+   "at": "2026-12-19T06:20:09Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
