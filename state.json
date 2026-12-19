@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T03:00:49Z",
+ "updated_at": "2026-12-19T03:10:35Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.000809,
+  "ia_costo_lista_usd": 0.001587,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 1
+  "news_classified": 2
  },
  "tasks": {
   "maintenance": {
@@ -2845,19 +2845,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31c1f-o9zGR5DsKCZAqgQjCQT+PgrfyoE\"",
-   "modified": "Sat, 19 Dec 2026 02:54:24 GMT",
+   "etag": "W/\"31c1f-F9UwqxLIp6zz1faCRylGQpQKxAg\"",
+   "modified": "Sat, 19 Dec 2026 03:09:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2253-PTYXLTtrtFkQS7MYo4OzkNy3df0\"",
+   "etag": "W/\"2253-y5f90ezlDM4UC4NrxmyaCxbhN/w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "marca": {
@@ -2865,7 +2865,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "as": {
@@ -2873,7 +2873,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "espn": {
@@ -2889,7 +2889,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "as_int": {
@@ -2897,7 +2897,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2905,7 +2905,7 @@
    "modified": "Sat, 19 Dec 2026 03:00:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "bbc": {
@@ -2913,31 +2913,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-NxrL2ffEKUsyGwjesa6FaA9BUoA\"",
-   "modified": "Sat, 19 Dec 2026 02:57:05 GMT",
+   "etag": "W/\"1c6ae-xYhLuhwUeATOuIJ7F+zdm0TjHTo\"",
+   "modified": "Sat, 19 Dec 2026 03:03:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8daee-7ZL9vyqcmtZ8nqlNEkvXPvwL6pQ\"",
-   "modified": "Sat, 19 Dec 2026 02:59:43 GMT",
+   "etag": "W/\"8dd9b-87C9sqybJ65DAHGdIk/jKASSawc\"",
+   "modified": "Sat, 19 Dec 2026 03:10:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T03:00:45Z",
+   "last_try_at": "2026-12-19T03:10:31Z",
    "alerted": false
   }
  },
@@ -3285,7 +3285,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 75,
+    "clasificacion": 76,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8327,6 +8327,26 @@
   {
    "title": "Los homenajes del cierre de año en el Spotify Camp Nou",
    "at": "2026-12-19T03:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Guaraní, primero de local ante Cerro",
+   "at": "2026-12-19T03:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los instructores se capacitaron",
+   "at": "2026-12-19T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Carvenícola fue ovacionado en España",
+   "at": "2026-12-19T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Mi corazón está con Paraguay”",
+   "at": "2026-12-19T03:10:31Z",
    "status": "descartada"
   }
  ],
