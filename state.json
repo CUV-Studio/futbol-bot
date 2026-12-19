@@ -25,6 +25,10 @@
    {
     "key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "AGENDA:2026-12-19",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -140,7 +144,7 @@
    "home": "Bournemouth",
    "away": "Coventry City",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -189,7 +193,7 @@
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -238,7 +242,7 @@
    "home": "Manchester City",
    "away": "Hull City",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -287,7 +291,7 @@
    "home": "Barcelona",
    "away": "Real Sociedad",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -336,7 +340,7 @@
    "home": "Valencia",
    "away": "Espanyol",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -385,7 +389,7 @@
    "home": "Sevilla",
    "away": "Racing de Santander",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -434,7 +438,7 @@
    "home": "Mainz",
    "away": "Köln",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -483,7 +487,7 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -532,7 +536,7 @@
    "home": "Augsburg",
    "away": "Paderborn",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -581,7 +585,7 @@
    "home": "Arouca",
    "away": "Casa Pia",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -630,7 +634,7 @@
    "home": "Alverca",
    "away": "Gil Vicente",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -2498,9 +2502,9 @@
   "AGENDA:2026-12-19": {
    "dedupe_key": "AGENDA:2026-12-19",
    "pillar": "AGENDA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-19T11:00:48Z",
-   "updated_at": "2026-12-19T11:00:53Z",
+   "updated_at": "2026-12-19T14:13:44Z",
    "title": "Agenda del día",
    "priority_score": 72,
    "high": false,
@@ -2937,17 +2941,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "b40f03769a28",
    "approval_msg_id": 1317,
    "approval_sent_at": "2026-12-19T11:01:01Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T14:13:41Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -2958,7 +2962,7 @@
   "MONITOR:recoleta:fichajes:20261219": {
    "dedupe_key": "MONITOR:recoleta:fichajes:20261219",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "WRITTEN",
    "created_at": "2026-12-19T14:00:52Z",
    "updated_at": "2026-12-19T14:00:57Z",
    "title": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
@@ -3030,15 +3034,11 @@
      "D10"
     ]
    },
-   "caption_ig": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_ig": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
+   "caption_fb": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo",
    "ref": "2868",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261219/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/MONITOR-recoleta-fichajes-20261219/1-1797688858.jpg"
-   ],
+   "local_files": [],
+   "media_urls": [],
    "collaborators": [
     "lacuadrapy"
    ],
@@ -3054,15 +3054,15 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "",
    "approval_token": "2868edbec955",
-   "approval_msg_id": 1327,
+   "approval_msg_id": null,
    "approval_sent_at": "2026-12-19T14:01:02Z",
    "approval_decided_at": null,
    "visual_source": "bosquejo",
@@ -9902,16 +9902,6 @@
    "job": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
    "persona": "Bayern Munich",
    "at": "2026-12-17T18:05:49Z"
-  },
-  "1328": {
-   "job": "MONITOR:recoleta:fichajes:20261219",
-   "persona": "Raí Nascimento",
-   "at": "2026-12-19T14:01:02Z"
-  },
-  "1327": {
-   "job": "MONITOR:recoleta:fichajes:20261219",
-   "persona": "Raí Nascimento",
-   "at": "2026-12-19T14:01:02Z"
   }
  },
  "fotos_orden": {},
@@ -9970,7 +9960,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378568,
+ "tg_update_offset": 960378571,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10100,7 +10090,7 @@
   "bosquejo": {
    "ok": 16,
    "foto": 1,
-   "otro": 9
+   "otro": 10
   },
   "persona": {
    "ok": 2,
