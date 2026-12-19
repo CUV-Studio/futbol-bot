@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T19:01:36Z",
+ "updated_at": "2026-12-19T19:10:39Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.063161,
+  "ia_costo_lista_usd": 0.063903,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,7 +49,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 59
+  "news_classified": 60
  },
  "tasks": {
   "maintenance": {
@@ -208,9 +208,9 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-19T19:10:33Z",
    "kickoff_utc": "2026-12-19T17:30:00Z",
-   "status": "1H",
+   "status": "2H",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "finished_seen_at": null,
@@ -5354,19 +5354,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2194f-ieXrTwRK3eywlTVf6V9ntNV4GbM\"",
-   "modified": "Sat, 19 Dec 2026 18:58:31 GMT",
+   "etag": "W/\"2194f-h+miRhJEv0zUSZd5vLLNSdbZF+Y\"",
+   "modified": "Sat, 19 Dec 2026 19:10:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2331-Kom0NxP2H3DxXoGrMFvc6qvii84\"",
+   "etag": "W/\"22c8-y88PeZjYOHHM2f2BQkVnx9DI6YY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -5374,15 +5374,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9c9e-NghOlA+/3Q2x2+6nUxcqCb1Gipw\"",
+   "etag": "W/\"9cdc-6kKoR6fwqSL+Vxma/Jdgc/521Lk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -5398,7 +5398,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -5406,7 +5406,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5414,7 +5414,7 @@
    "modified": "Sat, 19 Dec 2026 19:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -5422,23 +5422,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1338b-7mcPy+ZyWSYwAdZsaMcZsONaaS0\"",
-   "modified": "Sat, 19 Dec 2026 19:00:13 GMT",
+   "etag": "W/\"1338b-wAzPQL/MU/GU4eGA0IgBDSXdXQc\"",
+   "modified": "Sat, 19 Dec 2026 19:08:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a999-MjLzMVM/TKsOpW9Jx6P8RKqGiKg\"",
-   "modified": "Sat, 19 Dec 2026 19:00:07 GMT",
+   "etag": "W/\"89562-/9Sf0YcJ3/idHZqoltEyOxv/zjA\"",
+   "modified": "Sat, 19 Dec 2026 19:09:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5446,7 +5446,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:00:38Z",
+   "last_try_at": "2026-12-19T19:10:34Z",
    "alerted": false
   }
  },
@@ -5866,7 +5866,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 32
+    "clasificacion": 33
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -11241,6 +11241,21 @@
   {
    "title": "Eder Sarabia sobre Edu Expósito: \"Podemos perderlo\"",
    "at": "2026-12-19T19:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La revancha que podría sacudir al mundo del boxeo en 2027",
+   "at": "2026-12-19T19:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+   "at": "2026-12-19T19:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Supo ser top 50, su hermano fue finalista de Roland Garros y ahora se despide del tenis",
+   "at": "2026-12-19T19:10:34Z",
    "status": "descartada"
   }
  ],
