@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T13:50:35Z",
+ "updated_at": "2026-12-19T14:01:02Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.021823,
+  "ia_costo_lista_usd": 0.02251,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -28,8 +28,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 36
+  "approvals_sent": 2,
+  "news_classified": 37
  },
  "tasks": {
   "maintenance": {
@@ -43,7 +43,7 @@
    "last_attempt_at": "2026-12-19T10:30:38Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -118,7 +118,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2954,16 +2954,182 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "MONITOR:recoleta:fichajes:20261219": {
+   "dedupe_key": "MONITOR:recoleta:fichajes:20261219",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T14:00:52Z",
+   "updated_at": "2026-12-19T14:00:57Z",
+   "title": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-20T04:00:52Z",
+   "topic_key": "py-recoleta-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
+      "cuerpo": "VIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10",
+    "hashtags": [
+     "recoleta",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento - Deportivo Recoleta",
+    "facts": [
+     "VIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "alerta",
+    "fuente": "ABC Color y D10",
+    "link": "",
+    "equipo": "Recoleta",
+    "carpeta_fotos": "",
+    "etiqueta": "Alerta de mercado",
+    "topic_key": "py-recoleta-fichajes",
+    "alerta": {
+     "estado": "confirmado",
+     "cifra": "",
+     "fuentes": [
+      "ABC Color",
+      "D10"
+     ],
+     "protagonista": "Raí Nascimento",
+     "clave": "fichaje"
+    },
+    "rumor": false,
+    "protagonistas": [
+     "Raí Nascimento"
+    ],
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQUpfNXRGaGhETm1zdVlHdE5IOWZUN0IyMDBWUTYyWmRGUEJ3V1dudnpCMVZ4bGRVbklISWxUNV9Mc3h5b18tUDJRU01Ka2w0cEVKVzZLdm1wdElQUW9SYkItWHAxaGJ3bzhvNklWTkIyZ2drd3J2UFdxWDdSck9sWjROdWZCNlJkcFQ3d2pfSHlRRmpVajdoUlVfNWtlM3JsQktrYVUyNWdfT0ZOTWRHc2x2T0stOHVEalIzZHZGelVfUUdCd1VFcA?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnNIY2tETnpaMldENFZIUThCNFVuZHdJVEdJcFdXdU1Ja1lOd0ZacWRzS0dmUDFxa2hhNjM3YnRPeHozUl8xcFdkR3ZmRGlEckFaZ25BbVBZSEsycXd3OWM1YlNBSEtDRGZMYWxtellEYXZLRjlTNVhGVzRvOWlGRjg0RDREenFuVDEtYmhib0h5YnJwUFhTSGdpd2R5dmdJ0gGuAUFVX3lxTE1mLUtwd2xva1dBSlBZZDdzWG1hLUJ2bkh3WDVqNUkyWWt4OEN3LS1PeGN0WnQyTmt1UUowclZsVGVaTXBGV3pGY09EVUgwRk5iUHlXcnpQVTh6b3hTTGJIeUpBU2VaNEh0ZjAwdnN3RlhsQlRLWVFkRVpVUUVGSzB1aExCLWxWdWZUSFR3UDlyc3NfaTE2ekpEa0ZucmhHZFg2SFI0STNUeFFxaVhPQQ?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "D10"
+    ]
+   },
+   "caption_ig": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "2868",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261219/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/MONITOR-recoleta-fichajes-20261219/1-1797688858.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "2868edbec955",
+   "approval_msg_id": 1327,
+   "approval_sent_at": "2026-12-19T14:01:02Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Raí Nascimento"
+   ],
+   "fotos_preguntadas": [
+    "Raí Nascimento"
+   ],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:barcelona-estudiantes-2009:2026-12-19",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-19T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:barcelona-estudiantes-2009:2026-12-19",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-19T15:30:00Z",
+    "title": "El Barcelona de los seis títulos",
+    "high": false,
+    "topic_key": "barcelona-estudiantes-2009",
+    "entity": "club-barcelona",
+    "template": "historia",
+    "data": {
+     "tema": "El Barcelona de los seis títulos",
+     "facts": [
+      "El 19 de diciembre de 2009, Barcelona le ganó 2-1 a Estudiantes de La Plata en Abu Dabi.",
+      "Era la final del Mundial de Clubes de la FIFA.",
+      "Lionel Messi hizo el gol del triunfo en el tiempo suplementario.",
+      "Con ese título, Barcelona ganó los seis torneos que jugó en 2009."
+     ],
+     "fuente": "FIFA / Al Jazeera: final del Mundial de Clubes 2009 (19-dic-2009)",
+     "foto": null,
+     "equipo": "Barcelona",
+     "entity": "club-barcelona",
+     "formato": "historia",
+     "fondos": [
+      "Zayed Sports City Stadium",
+      "FC Barcelona 2009",
+      "Estudiantes de La Plata supporters"
+     ],
+     "topic_key": "barcelona-estudiantes-2009",
+     "serie": "tal_dia_como_hoy",
+     "etiqueta": "Tal día como hoy",
+     "fecha_larga": "19 de diciembre"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
   "py-cerro-porteno-fichajes": "2026-12-17",
   "man-united-crisis-2026": "2026-12-17",
-  "py-sportivo-luqueno-fichajes": "2026-12-18"
+  "py-sportivo-luqueno-fichajes": "2026-12-18",
+  "py-recoleta-fichajes": "2026-12-19"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -3721,19 +3887,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27687-S/106997PGAbYhHrfYqESLgRlc4\"",
-   "modified": "Sat, 19 Dec 2026 13:43:01 GMT",
+   "etag": "W/\"27fb5-MYbWMs6IORSNDn6hE8DNHP0nLAc\"",
+   "modified": "Sat, 19 Dec 2026 13:58:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2242-UVzyuhZmWVCqYlJvbOQAL8v/Yp0\"",
+   "etag": "W/\"2242-Zmp7WGoMo2tHydC03isZ1/9rs+w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -3741,15 +3907,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a79d-0PasczM5i+5Z5wU7aMwP6KBDBTA\"",
+   "etag": "W/\"a7a0-bZeK0qbrpS+1cpOtrYjTef6A84Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -3765,23 +3931,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4415-41FWL3tzcofhLXXkCabFQ85s58c\"",
+   "etag": "W/\"4415-cGZO0KTfn/IcA0/Iohf1psEv5B0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"397a439122eb87a6cb822b0b81c9f5a1\"",
-   "modified": "Sat, 19 Dec 2026 13:30:11 GMT",
+   "etag": "W/\"17116b4093feb91a55ec116589d225cf\"",
+   "modified": "Sat, 19 Dec 2026 14:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -3789,23 +3955,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19b2f-+OWoo5WT7XZwnJ6iTCOQ+SNUJac\"",
-   "modified": "Sat, 19 Dec 2026 13:50:34 GMT",
+   "etag": "W/\"19b2f-s57l8EdpthE+Uh0PYttW/73XZOw\"",
+   "modified": "Sat, 19 Dec 2026 13:57:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a205-waVwg/c1FzMSeed/ns6ef34PszM\"",
-   "modified": "Sat, 19 Dec 2026 13:45:56 GMT",
+   "etag": "W/\"8a205-ZtHfJONo851mjB3+eWNjcvIbW5E\"",
+   "modified": "Sat, 19 Dec 2026 13:57:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -3813,7 +3979,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T13:50:31Z",
+   "last_try_at": "2026-12-19T14:00:38Z",
    "alerted": false
   }
  },
@@ -4161,7 +4327,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 15
+    "clasificacion": 16
    }
   },
   "agotado": {},
@@ -5458,11 +5624,6 @@
   {
    "title": "Perdió contra Cristiano Ronaldo, pero se llevó el regalo que siempre soñó: la reacción de Fashion Sakala",
    "at": "2026-12-17T14:01:11Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Perdió contra Cristiano Ronaldo, pero se llevó el regalo que siempre soñó: la reacción de Fashion Sakala",
-   "at": "2026-12-17T14:00:35Z",
    "status": "encolada"
   },
   {
@@ -9274,6 +9435,31 @@
    "title": "Diego Jr llegó a la Argentina para ser testigo del fallo por la muerte de Maradona: \"Quiero estar con mis hermanos\"",
    "at": "2026-12-19T13:50:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "Manchester City - Hull City, en directo | Premier League",
+   "at": "2026-12-19T14:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Leeds United - Fulham, en directo | Premier League",
+   "at": "2026-12-19T14:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bournemouth - Coventry City, en directo | Premier League",
+   "at": "2026-12-19T14:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Manex Lozano vuelve a un terreno de juego diez meses después",
+   "at": "2026-12-19T14:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defender”",
+   "at": "2026-12-19T14:00:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9328,6 +9514,12 @@
      "r": "no",
      "motivo": "diseno",
      "at": "2026-12-18T17:07:55Z"
+    },
+    {
+     "key": "HIST:pele-tres-mundiales:2026-12-18",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-19T12:20:29Z"
     }
    ],
    "resultado": [
@@ -9576,6 +9768,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-18T16:00:46Z"
+    },
+    {
+     "key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-19T12:30:33Z"
     }
    ],
    "previa": [
@@ -9624,6 +9822,16 @@
    "job": "NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9",
    "persona": "Bayern Munich",
    "at": "2026-12-17T18:05:49Z"
+  },
+  "1328": {
+   "job": "MONITOR:recoleta:fichajes:20261219",
+   "persona": "Raí Nascimento",
+   "at": "2026-12-19T14:01:02Z"
+  },
+  "1327": {
+   "job": "MONITOR:recoleta:fichajes:20261219",
+   "persona": "Raí Nascimento",
+   "at": "2026-12-19T14:01:02Z"
   }
  },
  "fotos_orden": {},
@@ -9675,6 +9883,11 @@
    "name": "Bayern Múnich",
    "count": 2,
    "last": "2026-12-17"
+  },
+  "rai-nascimento": {
+   "name": "Raí Nascimento",
+   "count": 1,
+   "last": "2026-12-19"
   }
  },
  "tg_update_offset": 960378568,
@@ -9785,7 +9998,8 @@
   "Brasil v suecia equipo 1958.jpg": "2026-12-18",
   "1958-06-01 Stockholm Saab 92 Pele Zito.jpg": "2026-12-18",
   "Félix 1970.jpg": "2026-12-18",
-  "Pele celebrating 1970.jpg": "2026-12-18"
+  "Pele celebrating 1970.jpg": "2026-12-18",
+  "Estadio Municipal Leonel Sánchez Lineros, Recoleta, Santiago 20230325 02.jpg": "2026-12-19"
  },
  "visual_feedback": {
   "partido": {
