@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T21:58:34Z",
+ "updated_at": "2026-12-19T22:01:07Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.079372,
+  "ia_costo_lista_usd": 0.080554,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,11 +49,15 @@
    {
     "key": "PREVIA:10002506329",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "RELATO:romerito-fifa-100:2026-12-19",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 89
+  "news_classified": 91
  },
  "tasks": {
   "maintenance": {
@@ -4467,6 +4471,48 @@
    }
   },
   {
+   "dedupe_key": "NEWS:5439c6d89ebe881315db3502b20069ce3c84196f",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T03:49:50Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:5439c6d89ebe881315db3502b20069ce3c84196f",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T03:49:50Z",
+    "title": "0-3: La Juventus aleja mucho el sueño de la Roma",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "0-3: La Juventus aleja mucho el sueño de la Roma",
+     "summary": "La Juventus dio un golpe sobre la mesa en el Olímpico con una contundente victoria por 0-3 ante la Roma que deja muy tocadas las aspiraciones de los romanistas en la lucha por el campeonato en el primer partido sin Gasperini, sancionado. El conjunto turinés firmó una actuación de autoridad, castigó los errores locales y encadenó un triunfo que también permite a la Lazio sacar pecho. La Roma sumó su tercera derrota consecutiva y ve cómo se complica su pelea por el Scudetto.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Juventus",
+      "Roma",
+      "Lazio",
+      "Gasperini"
+     ],
+     "published": "2026-12-19T21:49:50Z",
+     "texto_fuente": "La Juventus dio un golpe sobre la mesa en el Olímpico con una contundente victoria por 0-3 ante la Roma que deja muy tocadas las aspiraciones de los romanistas en la\nLa Juventus dio un golpe sobre la mesa en el Olímpico con una contundente victoria por 0-3 ante la Roma que deja muy tocadas las aspiraciones de los romanistas en la lucha por el campeonato en el primer partido sin Gasperini, sancionado. El conjunto turinés firmó una actuación de autoridad, castigó los errores locales y encadenó un triunfo que también permite a la Lazio sacar pecho. La Roma sumó su tercera derrota consecutiva y ve cómo se complica su pelea por el Scudetto.\nLa Vecchia signora salió decidida a imponer su ley desde el inicio y encontró premio muy pronto. En el 17', Kolo Muani aprovechó un balón que quedó franco en el área después de una acción de ataque para adelantar a los visitantes a puerta vacía. El francés, que volvía al campeonato tras cumplir sanción, fue una pesadilla para la zaga romanista.\nAntes del descanso llegó el segundo mazazo: Svilar derribó a Cambiaso dentro del área y el colegiado señaló penalti. Woltemade asumió la responsabilidad en el 40' y engañó al guardameta para establecer el 0-2. La conexión entre el gigante alemán y Conceição, el pequeño de la sociedad ofensiva juventina, estaba llamada a marcar la noche.\nLa Roma intentó reaccionar tras el paso por vestuarios y encontró en Dybala a su principal argumento para recortar distancias. El argentino tuvo una ocasión clarísima en el mano a mano, pero Vicario le ganó la partida con una gran intervención. El guardameta volvió a aparecer poco después para frustrar también una llegada de Cristante y mantener a cero su portería.\nLos locales apretaron, pero la Juventus supo resistir y terminó de sentenciar a la contra. En el 78', Woltemade condujo una transición ofensiva y encontró a Conceição, que definió para colocar el definitivo 0-3 y redondear una actuación sobresaliente de los atacantes visitantes.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/serie-a/20261219/1004265111/juventus-aleja-sueno-roma.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/serie-a/20261219/1004265111/juventus-aleja-sueno-roma.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
    "pillar": "HISTORIA_DATO",
    "priority_score": 66,
@@ -4828,69 +4874,6 @@
     "meta": {
      "fixture_id": 10002514067
     }
-   }
-  },
-  {
-   "dedupe_key": "RELATO:romerito-fifa-100:2026-12-19",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 45,
-   "expires_at": "2026-12-19T22:00:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "RELATO:romerito-fifa-100:2026-12-19",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 45,
-    "expires_at": "2026-12-19T22:00:00Z",
-    "title": "Romerito, el paraguayo que eligió Pelé",
-    "high": false,
-    "topic_key": "romerito-fifa-100",
-    "entity": "jugador-romerito",
-    "template": "historia",
-    "data": {
-     "formato": "relato",
-     "serie": "leyenda",
-     "serie_label": "Leyendas",
-     "tema": "Romerito, el paraguayo que eligió Pelé",
-     "gancho": "De Sportivo Luqueño a la lista de los mejores de Pelé",
-     "pregunta": "¿Quién es el mejor jugador paraguayo de la historia?",
-     "facts": [
-      "Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.",
-      "Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.",
-      "En el New York Cosmos jugó con Beckenbauer y Carlos Alberto, e hizo el gol del triunfo en el Soccer Bowl 1980.",
-      "Con Fluminense ganó el Brasileirão 1984 y el Campeonato Carioca 1984 y 1985.",
-      "En 1985 fue elegido Futbolista Sudamericano del Año.",
-      "En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista."
-     ],
-     "titulos": [
-      "Hecho en Luque",
-      "Campeón de América",
-      "Junto a Beckenbauer",
-      "Ídolo en Fluminense",
-      "El mejor de América",
-      "Elegido por Pelé"
-     ],
-     "fuente": "Wikipedia",
-     "urls": [
-      "https://en.wikipedia.org/wiki/Romerito",
-      "https://en.wikipedia.org/wiki/Romerito",
-      "https://en.wikipedia.org/wiki/Romerito",
-      "https://en.wikipedia.org/wiki/Romerito",
-      "https://en.wikipedia.org/wiki/Romerito",
-      "https://en.wikipedia.org/wiki/Romerito"
-     ],
-     "fecha_datos": "",
-     "foto": "Romerito",
-     "equipo": null,
-     "entity": "jugador-romerito",
-     "fondos": [
-      "Estadio Defensores del Chaco",
-      "New York Cosmos 1980",
-      "Estádio do Maracanã"
-     ],
-     "topic_key": "romerito-fifa-100"
-    },
-    "n_slides": 8,
-    "meta": {}
    }
   },
   {
@@ -5889,19 +5872,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1f31f-Mc+CsXQd0Yb/2Q83wVMZS69BJkg\"",
-   "modified": "Sat, 19 Dec 2026 21:55:01 GMT",
+   "etag": "W/\"1f31f-98r20EHEQyi7Y2TUUDzC/HupnLs\"",
+   "modified": "Sat, 19 Dec 2026 22:00:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ab-BWXphYVqnCBR7peYKhX5N9t0YM8\"",
+   "etag": "W/\"21ab-K5RLYNBLBzazoUfjQ7aCcLtNuhQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "marca": {
@@ -5909,7 +5892,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "as": {
@@ -5917,7 +5900,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "espn": {
@@ -5933,7 +5916,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "as_int": {
@@ -5941,15 +5924,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"77a3874f23b64971452b89736ea8901f\"",
-   "modified": "Sat, 19 Dec 2026 21:30:36 GMT",
+   "etag": "W/\"24b515cee71a945f6b6dbc6ca9e69841\"",
+   "modified": "Sat, 19 Dec 2026 22:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "bbc": {
@@ -5957,31 +5940,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-Xoqhnoh7Uk5BL/2OQU81LXFX2Xc\"",
-   "modified": "Sat, 19 Dec 2026 21:56:06 GMT",
+   "etag": "W/\"10609-uLsoDJqLTiIQsqHOHkZvMg8c7M0\"",
+   "modified": "Sat, 19 Dec 2026 22:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c0dd-jEdbqiqdR3wc2kvk8wRaJwbY/uo\"",
-   "modified": "Sat, 19 Dec 2026 21:55:33 GMT",
+   "etag": "W/\"8c0dd-fk4vCIAZUzt3YkD5UW5aCwDUxUI\"",
+   "modified": "Sat, 19 Dec 2026 21:59:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:58:29Z",
+   "last_try_at": "2026-12-19T22:01:02Z",
    "alerted": false
   }
  },
@@ -6401,7 +6384,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46
+    "clasificacion": 47
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -7948,51 +7931,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "Lunin marca para el Real Ávila",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Estos son los 16 equipos clasificados para los octavos de final de la Copa del Rey",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los posibles rivales del Atlético en los octavos de final de la Copa del Rey Mapfre",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Boca blinda a Jagger Herrera: el nuevo contrato que firmará una de las joyas del Xeneize",
-   "at": "2026-12-17T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Es tal el compromiso de Oyarzabal con la Real que no tenemos ninguna duda de su continuidad\"",
-   "at": "2026-12-17T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los meritorios cumplen con lo justo",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Arosa comienza a realizar las primeras devoluciones",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Así ha sido la cena de Navidad del Barça",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vinicius, gol y celebración especial en Ávila",
-   "at": "2026-12-17T22:00:39Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del FC Andorra vs Tenerife, dieciseisavos de final Copa del Rey 24-25",
    "at": "2026-12-17T22:10:52Z",
@@ -11866,6 +11804,36 @@
   {
    "title": "Matías Caruzzo confirmó: \"Voy a ser el manager de San Lorenzo\"",
    "at": "2026-12-19T21:58:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se juegan dos encuentros en Tercera Federación. El Badalona duerme líder",
+   "at": "2026-12-19T22:01:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los encuentros de este sábado en Segunda Federacjión. Triunfos de Espanyol B, Girona B y Terrassa",
+   "at": "2026-12-19T22:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Joan Garcia apunta a fractura nasal: cambio y entra Livakovic",
+   "at": "2026-12-19T22:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-3: La Juventus aleja mucho el sueño de la Roma",
+   "at": "2026-12-19T22:01:07Z",
+   "status": "encolada"
+  },
+  {
+   "title": "0-3: La Juventus aleja mucho el sueño de la Roma",
+   "at": "2026-12-19T22:01:02Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "at": "2026-12-19T22:01:02Z",
    "status": "descartada"
   }
  ],
