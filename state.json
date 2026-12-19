@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T16:51:22Z",
+ "updated_at": "2026-12-19T17:00:58Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.036711,
+  "ia_costo_lista_usd": 0.037487,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 46
+  "news_classified": 47
  },
  "tasks": {
   "maintenance": {
@@ -56,7 +56,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -106,7 +106,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -142,7 +142,7 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:40:37Z",
+   "last_poll_at": "2026-12-19T17:00:40Z",
    "kickoff_utc": "2026-12-19T15:00:00Z",
    "status": "2H",
    "home": "Bournemouth",
@@ -240,7 +240,7 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:40:37Z",
+   "last_poll_at": "2026-12-19T17:00:40Z",
    "kickoff_utc": "2026-12-19T15:00:00Z",
    "status": "2H",
    "home": "Manchester City",
@@ -338,9 +338,9 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-19T17:00:40Z",
    "kickoff_utc": "2026-12-19T15:15:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Valencia",
    "away": "Espanyol",
    "finished_seen_at": null,
@@ -3656,6 +3656,46 @@
    }
   },
   {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-19T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-19T18:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  },
+  {
    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
    "pillar": "JORNADA",
    "priority_score": 65,
@@ -4595,19 +4635,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2594e-rPIDYfi7yjLbINbiidKW75iQw2M\"",
-   "modified": "Sat, 19 Dec 2026 16:48:41 GMT",
+   "etag": "W/\"25081-JVq2Q/f65cBZ/vZg6lWCyX4n5wU\"",
+   "modified": "Sat, 19 Dec 2026 16:58:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f1-A9Mlu/+2YusrYEjbNiki0yZLOto\"",
+   "etag": "W/\"2302-moQwcpT7zK5mtNJr3YkziEYJDOY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -4615,15 +4655,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9f77-0wjrTN4FPbGV8z1WG6bPdFLWuX4\"",
+   "etag": "W/\"9a60-7HC2s+mOrZCFlvICqTaxFj+AQLI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -4639,23 +4679,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44a7-eKlLx7n8SOgttDo4AnqrlvchkPw\"",
+   "etag": "W/\"401c-1OQTnJVjOiSzJ8n6dwQXv4LKPbk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4c43fc9b3c44d51225df20f3779ab281\"",
-   "modified": "Sat, 19 Dec 2026 16:30:12 GMT",
+   "etag": "W/\"e8defb96e9b722141f78508e0429d5e1\"",
+   "modified": "Sat, 19 Dec 2026 17:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -4663,23 +4703,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15aee-lagb3dVbnYnUg0pDVh1FjvnqmLQ\"",
-   "modified": "Sat, 19 Dec 2026 16:50:42 GMT",
+   "etag": "W/\"15aee-7/vglv4Vzc2KgX2EQS5zwBO3Uj0\"",
+   "modified": "Sat, 19 Dec 2026 16:56:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a692-q/f7rnvC6uWJ6BzABaXjNDxc8EU\"",
-   "modified": "Sat, 19 Dec 2026 16:47:20 GMT",
+   "etag": "W/\"8b9c5-0TFWpucawogBlJgG7Vq9vOyARns\"",
+   "modified": "Sat, 19 Dec 2026 17:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -4687,7 +4727,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:51:19Z",
+   "last_try_at": "2026-12-19T17:00:45Z",
    "alerted": false
   }
  },
@@ -5105,7 +5145,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 23
+    "clasificacion": 24
    },
    "gemini-3.8-flash": {
     "redaccion": 3
@@ -10378,6 +10418,56 @@
   {
    "title": "Nelson Ferreira, entre Luqueño y el fútbol chileno",
    "at": "2026-12-19T16:40:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Sociedad B - Córdoba, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Burgos - Girona en directo: LaLiga Hypermotion hoy en vivo",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Liverpool - Tottenham en directo: Premier League hoy, en vivo",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Milan - Como, en directo: Serie A, hoy en vivo",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Osasuna - Villarreal, en directo | Sigue en vivo, el partido de LaLiga EA Sports de fútbol",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Sociedad B - Córdoba, en directo | LaLiga Hypermotion: Segunda división de fútbol",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "García Plaza: “Somos el cuarto equipo más ganador”",
+   "at": "2026-12-19T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "José Alberto López: \"Nos han superado en intensidad, contundencia y energía\"",
+   "at": "2026-12-19T17:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ex tenista argentino que ganó un viaje a Australia en cinco puntos y va por un millón de dólares",
+   "at": "2026-12-19T17:00:45Z",
    "status": "descartada"
   }
  ],
