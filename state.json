@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T18:11:25Z",
+ "updated_at": "2026-12-19T18:21:32Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041594,
+  "ia_costo_lista_usd": 0.044896,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -40,7 +40,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 7,
+  "approvals_sent": 8,
   "news_classified": 54
  },
  "tasks": {
@@ -3418,6 +3418,206 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494154": {
+   "dedupe_key": "POST:10002494154",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T18:21:20Z",
+   "updated_at": "2026-12-19T18:21:23Z",
+   "title": "Manchester City 2-1 Hull City",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-19T23:15:56Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Manchester City 2-1 Hull City",
+      "cuerpo": "Victoria en el Etihad Stadium por la Fecha 16 de la Premier League.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Acción clave en el Etihad",
+      "cuerpo": "Erling Haaland marcó a los 42 minutos con asistencia de Joško Gvardiol.",
+      "dato_destacado": "42'"
+     },
+     {
+      "titulo": "Así queda la tabla",
+      "cuerpo": "Manchester City se ubica en el puesto 2 de la tabla con 28 puntos.",
+      "dato_destacado": "2° puesto"
+     }
+    ],
+    "caption": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.",
+    "hashtags": [
+     "ManchesterCity",
+     "HullCity",
+     "PremierLeague",
+     "FútbolInglés",
+     "ErlingHaaland",
+     "EtihadStadium"
+    ],
+    "datos_usados": [
+     "Manchester City 2 - Hull City 1",
+     "Gol de Erling Haaland al minuto 42 asistido por Joško Gvardiol",
+     "Etihad Stadium",
+     "Fecha 16 de English Premier League",
+     "Manchester City puesto 2 con 28 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494154,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "hora_py": "12:00",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Etihad Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133613,
+     "name": "Manchester City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "away": {
+     "id": 133617,
+     "name": "Hull City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "42",
+      "type": "goal",
+      "player": "Erling Haaland",
+      "team": "home",
+      "assist": "Joško Gvardiol"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "35",
+      "player": "Sorba Thomas",
+      "team": "away"
+     },
+     {
+      "minute": "41",
+      "player": "Brooke Norton-Cuffy",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 34,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 28,
+      "played": 15,
+      "highlight": true
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 27,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 26,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Brentford",
+      "team_id": 134355,
+      "points": 25,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #HullCity #PremierLeague #FútbolInglés #ErlingHaaland #EtihadStadium\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #HullCity #PremierLeague\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "8582",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494154/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494154/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494154/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494154/1-1797704484.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494154/2-1797704486.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494154/3-1797704487.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "858298b63ca4",
+   "approval_msg_id": 1377,
+   "approval_sent_at": "2026-12-19T18:21:32Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -4055,133 +4255,6 @@
     },
     "n_slides": 4,
     "meta": {}
-   }
-  },
-  {
-   "dedupe_key": "POST:10002494154",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 100,
-   "expires_at": "2026-12-19T23:15:56Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "POST:10002494154",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 100,
-    "expires_at": "2026-12-19T23:15:56Z",
-    "title": "Manchester City 2-1 Hull City",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494154,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "hora_py": "12:00",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Etihad Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133613,
-      "name": "Manchester City",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-     },
-     "away": {
-      "id": 133617,
-      "name": "Hull City",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
-     },
-     "goals": {
-      "home": 2,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "42",
-       "type": "goal",
-       "player": "Erling Haaland",
-       "team": "home",
-       "assist": "Joško Gvardiol"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "35",
-       "player": "Sorba Thomas",
-       "team": "away"
-      },
-      {
-       "minute": "41",
-       "player": "Brooke Norton-Cuffy",
-       "team": "away"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 34,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 28,
-       "played": 15,
-       "highlight": true
-      },
-      {
-       "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 27,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 26,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Brentford",
-       "team_id": 134355,
-       "points": 25,
-       "played": 16,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494154
-    }
    }
   }
  ],
@@ -5017,19 +5090,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"223df-t1e22x81O5L6T9K7evhaMSuvDYM\"",
-   "modified": "Sat, 19 Dec 2026 18:05:41 GMT",
+   "etag": "W/\"223df-WBva9C4pEY25c84FTugQsnYMeiU\"",
+   "modified": "Sat, 19 Dec 2026 18:18:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2379-c/bImPoc1VWdeihda8b0jxi38vU\"",
+   "etag": "W/\"2376-ALTXGKngEsLCY3JoxRmEz2Vfbso\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "marca": {
@@ -5037,15 +5110,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9b32-P9rfr5GrjW/FND2zMY0cP7BR/9I\"",
+   "etag": "W/\"9b9b-YHxsCZniNQCLtdb05/KblP7QIN0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "espn": {
@@ -5061,15 +5134,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"417b-6RMLLwdVliuUl3jJr6PCDMiOMNE\"",
+   "etag": "W/\"41c5-W4lKJxwl9r2xfmakMTSvdEuK8EA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5077,7 +5150,7 @@
    "modified": "Sat, 19 Dec 2026 18:00:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "bbc": {
@@ -5085,31 +5158,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"13e1b-lGNYPGYxNWjPAXYOgmTQImbqQ68\"",
-   "modified": "Sat, 19 Dec 2026 18:07:12 GMT",
+   "etag": "W/\"1338b-lNISmVansjvlhEDZOy9cw4wtAcM\"",
+   "modified": "Sat, 19 Dec 2026 18:19:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a869-QhN8klla2xb3EYhcDdzTkbMliuE\"",
-   "modified": "Sat, 19 Dec 2026 18:08:18 GMT",
+   "etag": "W/\"8a60e-v0RgNbQWrd5SEfUHpS8CKwV/tPU\"",
+   "modified": "Sat, 19 Dec 2026 18:20:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 2,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:11:22Z",
+   "last_try_at": "2026-12-19T18:20:54Z",
    "alerted": false
   }
  },
@@ -5532,7 +5605,7 @@
     "clasificacion": 28
    },
    "gemini-3.8-flash": {
-    "redaccion": 3
+    "redaccion": 5
    }
   },
   "agotado": {},
@@ -6915,15 +6988,49 @@
      "Sevilla 5° puesto con 26 puntos"
     ]
    }
+  },
+  "edd1b788f0cd05e5b6bce5548856600663c8da61": {
+   "at": "2026-12-19T18:21:20.867148+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Manchester City 2-1 Hull City",
+      "cuerpo": "Victoria en el Etihad Stadium por la Fecha 16 de la Premier League.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Acción clave en el Etihad",
+      "cuerpo": "Erling Haaland marcó a los 42 minutos con asistencia de Joško Gvardiol.",
+      "dato_destacado": "42'"
+     },
+     {
+      "titulo": "Así queda la tabla",
+      "cuerpo": "Manchester City se ubica en el puesto 2 de la tabla con 28 puntos.",
+      "dato_destacado": "2° puesto"
+     }
+    ],
+    "caption": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.",
+    "hashtags": [
+     "ManchesterCity",
+     "HullCity",
+     "PremierLeague",
+     "FútbolInglés",
+     "ErlingHaaland",
+     "EtihadStadium"
+    ],
+    "datos_usados": [
+     "Manchester City 2 - Hull City 1",
+     "Gol de Erling Haaland al minuto 42 asistido por Joško Gvardiol",
+     "Etihad Stadium",
+     "Fecha 16 de English Premier League",
+     "Manchester City puesto 2 con 28 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Los futbolistas que no continúan en Libertad",
-   "at": "2026-12-17T18:20:31Z",
-   "status": "descartada"
-  },
   {
    "title": "La promesa de un jugador del Ávila a su hermana si ganan al Real Madrid: no te lo esperas de un jugador 2ª RFEF",
    "at": "2026-12-17T18:30:36Z",
@@ -11129,6 +11236,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-19T14:20:32Z"
+    },
+    {
+     "key": "PREVIA:10002494151",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-19T16:10:38Z"
     }
    ],
    "relato": [
