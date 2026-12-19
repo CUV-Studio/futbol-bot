@@ -2962,9 +2962,9 @@
   "MONITOR:recoleta:fichajes:20261219": {
    "dedupe_key": "MONITOR:recoleta:fichajes:20261219",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-19T14:00:52Z",
-   "updated_at": "2026-12-19T14:13:47Z",
+   "updated_at": "2026-12-19T14:20:33Z",
    "title": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
    "priority_score": 62,
    "high": false,
@@ -3051,8 +3051,8 @@
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-19",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3064,11 +3064,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "2868edbec955",
    "approval_msg_id": 1343,
    "approval_sent_at": "2026-12-19T14:13:51Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T14:20:31Z",
    "visual_source": "propia",
    "reject_reason": "",
    "reject_note": "",
@@ -3216,7 +3216,7 @@
    "title": "Manchester City vs Hull City",
    "priority_score": 70,
    "high": true,
-   "expires_at": "2026-12-19T14:45:00Z",
+   "expires_at": "2026-12-19T20:20:32Z",
    "topic_key": null,
    "entity": null,
    "template": "previa",
@@ -3306,11 +3306,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "ed0dc5c5c5c5",
    "approval_msg_id": 1347,
    "approval_sent_at": "2026-12-19T14:15:11Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T14:20:32Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -4077,6 +4077,18 @@
     "feeds": [
      "ole"
     ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "AGENDA:2026-12-19",
+    "pilar": "AGENDA",
+    "titulo": "Agenda del día",
+    "r": "no",
+    "at": "2026-12-19T14:13:41Z",
+    "ents": [],
+    "feeds": [],
     "topic": "",
     "motivo": "",
     "nota": ""
@@ -10074,7 +10086,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378571,
+ "tg_update_offset": 960378575,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10193,7 +10205,7 @@
  },
  "visual_feedback": {
   "partido": {
-   "ok": 6,
+   "ok": 7,
    "foto": 0,
    "otro": 0
   },
@@ -10213,7 +10225,7 @@
    "otro": 0
   },
   "propia": {
-   "ok": 0,
+   "ok": 1,
    "foto": 0,
    "otro": 2
   }
