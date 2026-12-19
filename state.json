@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.030313,
+  "ia_costo_lista_usd": 0.032552,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,7 +36,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
+  "approvals_sent": 6,
   "news_classified": 45
  },
  "tasks": {
@@ -2956,7 +2956,7 @@
    "last_error": "",
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -3218,6 +3218,117 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 2
+  },
+  "PREVIA:10002494151": {
+   "dedupe_key": "PREVIA:10002494151",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T15:47:55Z",
+   "updated_at": "2026-12-19T15:47:58Z",
+   "title": "Liverpool vs Tottenham Hotspur",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-19T17:15:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Liverpool vs Tottenham Hotspur",
+      "cuerpo": "Fecha 16 de la English Premier League en Anfield. El partido se juega a las 14:30.",
+      "dato_destacado": "14:30"
+     }
+    ],
+    "caption": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.",
+    "hashtags": [
+     "PremierLeague",
+     "Liverpool",
+     "TottenhamHotspur",
+     "Anfield",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Equipos: Liverpool y Tottenham Hotspur",
+     "Competición: English Premier League, Fecha 16",
+     "Estadio: Anfield",
+     "Fecha y hora: sábado 19/12 a las 14:30"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494151,
+    "status": "NS",
+    "kickoff_utc": "2026-12-19T17:30:00Z",
+    "hora_py": "14:30",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Anfield",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133602,
+     "name": "Liverpool",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
+    },
+    "away": {
+     "id": 133616,
+     "name": "Tottenham Hotspur",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.\n\n🔖 Guardalo para después.\n\n#PremierLeague #Liverpool #TottenhamHotspur #Anfield #FútbolInglés\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
+   "caption_fb": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.\n\n🔖 Guardalo para después.\n\n#PremierLeague #Liverpool #TottenhamHotspur\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
+   "ref": "DD1B",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494151/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/PREVIA-10002494151/1-1797695278.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "dd1be84b64f0",
+   "approval_msg_id": 1363,
+   "approval_sent_at": "2026-12-19T15:48:02Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -3338,62 +3449,6 @@
     "n_slides": 3,
     "meta": {
      "fixture_id": 10002506332
-    }
-   }
-  },
-  {
-   "dedupe_key": "PREVIA:10002494151",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-19T17:15:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002494151",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-19T17:15:00Z",
-    "title": "Liverpool vs Tottenham Hotspur",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002494151,
-     "status": "NS",
-     "kickoff_utc": "2026-12-19T17:30:00Z",
-     "hora_py": "14:30",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Anfield",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133602,
-      "name": "Liverpool",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
-     },
-     "away": {
-      "id": 133616,
-      "name": "Tottenham Hotspur",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002494151
     }
    }
   }
@@ -4218,19 +4273,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29194-EqRmZhrzKLqQQCYhoMPOUeimVp8\"",
-   "modified": "Sat, 19 Dec 2026 15:36:21 GMT",
+   "etag": "W/\"29a15-bE7JMVEyTJHtsm45zz6bzgTMSNw\"",
+   "modified": "Sat, 19 Dec 2026 15:44:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2361-bKj0qpKtrzE+LDIYT5EwBadKxxo\"",
+   "etag": "W/\"236b-X/uFEMCBE3ZLMddjxjp5YTKp3dU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "marca": {
@@ -4238,15 +4293,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a1a4-abeRxrkvJF2x0alO+Ajpe3Z3ObQ\"",
+   "etag": "W/\"a16c-TyHJlujMbDHVlgEhckU+VKgHyKs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "espn": {
@@ -4262,15 +4317,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4564-rO4fyyWk+SX2m7DimTUS0lucXk0\"",
+   "etag": "W/\"4448-m+Q8nMllY6qQk4jaImxjTrxbypE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4278,7 +4333,7 @@
    "modified": "Sat, 19 Dec 2026 15:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "bbc": {
@@ -4286,23 +4341,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1af53-N4yMz1MBWKF/OGm5bJicpVCGmwU\"",
-   "modified": "Sat, 19 Dec 2026 15:36:13 GMT",
+   "etag": "W/\"1af53-5qNurllEJ95HPZxcfS1htt706vQ\"",
+   "modified": "Sat, 19 Dec 2026 15:46:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"892b8-btzi6EihOwyadaivR+bWsbSBcIE\"",
-   "modified": "Sat, 19 Dec 2026 15:36:05 GMT",
+   "etag": "W/\"89148-JXeKUPrfgFRVa/ieR/iP/OuVbdU\"",
+   "modified": "Sat, 19 Dec 2026 15:41:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   },
   "apf_news": {
@@ -4310,7 +4365,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:40:34Z",
+   "last_try_at": "2026-12-19T15:46:26Z",
    "alerted": false
   }
  },
@@ -4662,7 +4717,7 @@
     "clasificacion": 22
    },
    "gemini-3.8-flash": {
-    "redaccion": 1
+    "redaccion": 2
    }
   },
   "agotado": {},
@@ -5977,6 +6032,33 @@
      "Competición: English Premier League, Fecha 16, temporada 2026-2027",
      "Estadio: Etihad Stadium",
      "Fecha y hora: sábado 19/12 a las 12:00"
+    ]
+   }
+  },
+  "5e7261e682c954ca37884550e31ff81cbfdcae13": {
+   "at": "2026-12-19T15:47:55.153556+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Liverpool vs Tottenham Hotspur",
+      "cuerpo": "Fecha 16 de la English Premier League en Anfield. El partido se juega a las 14:30.",
+      "dato_destacado": "14:30"
+     }
+    ],
+    "caption": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.",
+    "hashtags": [
+     "PremierLeague",
+     "Liverpool",
+     "TottenhamHotspur",
+     "Anfield",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Equipos: Liverpool y Tottenham Hotspur",
+     "Competición: English Premier League, Fecha 16",
+     "Estadio: Anfield",
+     "Fecha y hora: sábado 19/12 a las 14:30"
     ]
    }
   }
@@ -9782,6 +9864,11 @@
    "title": "Fernando Belasteguín, de película: se estrena su documental en un fin de semana a puro vértigo",
    "at": "2026-12-19T15:40:34Z",
    "status": "descartada"
+  },
+  {
+   "title": "Leeds - Fulham, en directo: Premier League, hoy en vivo",
+   "at": "2026-12-19T15:46:26Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9978,6 +10065,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-18T20:50:41Z"
+    },
+    {
+     "key": "MONITOR:recoleta:fichajes:20261219",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-19T14:20:31Z"
     }
    ],
    "agenda": [
@@ -10116,6 +10209,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-15T21:30:42Z"
+    },
+    {
+     "key": "PREVIA:10002494154",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-19T14:20:32Z"
     }
    ],
    "relato": [
@@ -10124,6 +10223,14 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-18T00:00:38Z"
+    }
+   ],
+   "tal_dia_como_hoy": [
+    {
+     "key": "HIST:barcelona-estudiantes-2009:2026-12-19",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-19T14:30:42Z"
     }
    ]
   },
