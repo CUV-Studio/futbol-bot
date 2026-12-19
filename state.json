@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T21:31:09Z",
+ "updated_at": "2026-12-19T21:40:40Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
@@ -310,9 +310,9 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-19T21:40:36Z",
    "kickoff_utc": "2026-12-19T20:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Barcelona",
    "away": "Real Sociedad",
    "finished_seen_at": null,
@@ -4286,11 +4286,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "772cbe4af901",
    "approval_msg_id": 1392,
    "approval_sent_at": "2026-12-19T19:01:36Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T21:40:36Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -5860,24 +5860,36 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "JORNADA:78:2026-12-19:10002508849",
+    "pilar": "JORNADA",
+    "titulo": "Resultados · German Bundesliga",
+    "r": "ok",
+    "at": "2026-12-19T21:30:36Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1f1c8-AR1H6TU8/tEaZGtgJX5pQx1zGN4\"",
-   "modified": "Sat, 19 Dec 2026 21:25:28 GMT",
+   "etag": "W/\"1f31f-B/SjGS8OSLISrJmkYwefeAYU3V4\"",
+   "modified": "Sat, 19 Dec 2026 21:39:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22b0-Z/wfcnWaxbyMc4UMZzBp1xZHsnU\"",
+   "etag": "W/\"22b1-mcbZxJc+uDlqV6QjLgUaOGhm2/A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -5885,15 +5897,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9de3-Y3i1VnTyFK6h/EZsq/ooTH6fOxo\"",
+   "etag": "W/\"9d58-wNEQyBUv8nhOzJQIsVYdNwKxZQA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -5909,7 +5921,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5917,7 +5929,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5925,7 +5937,7 @@
    "modified": "Sat, 19 Dec 2026 21:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5933,23 +5945,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-14wOFe6P1oMWIlTK3eBUIS4va6g\"",
-   "modified": "Sat, 19 Dec 2026 21:31:07 GMT",
+   "etag": "W/\"10609-vxKO+8dx+xgw3F7l82o7plRgKK0\"",
+   "modified": "Sat, 19 Dec 2026 21:37:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ac1d-VKwh4U4pVUyaUwINzzvcHJVMGXQ\"",
-   "modified": "Sat, 19 Dec 2026 21:30:47 GMT",
+   "etag": "W/\"8ac1d-A3GCWUXpWHJhfBQk0lOgXpBc2K0\"",
+   "modified": "Sat, 19 Dec 2026 21:36:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5957,7 +5969,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T21:31:04Z",
+   "last_try_at": "2026-12-19T21:40:36Z",
    "alerted": false
   }
  },
@@ -12486,7 +12498,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378580,
+ "tg_update_offset": 960378582,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12612,7 +12624,7 @@
   "club": {
    "ok": 5,
    "foto": 0,
-   "otro": 6
+   "otro": 7
   },
   "bosquejo": {
    "ok": 18,
