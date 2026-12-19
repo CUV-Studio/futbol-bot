@@ -29,6 +29,10 @@
    {
     "key": "AGENDA:2026-12-19",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "PREVIA:10002494154",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -242,7 +246,7 @@
    "home": "Manchester City",
    "away": "Hull City",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -723,115 +727,6 @@
   }
  },
  "jobs": {
-  "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": {
-   "dedupe_key": "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-17T14:04:43Z",
-   "updated_at": "2026-12-17T15:41:01Z",
-   "title": "Perdió contra Cristiano Ronaldo, pero se llevó el regalo que siempre soñó: la reacción de Fashion Sakala",
-   "priority_score": 77,
-   "high": false,
-   "expires_at": "2026-12-17T20:20:40Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Cayó 4-2 pero cumplió su sueño",
-      "cuerpo": "Fashion Sakala enfrentó a Al Nassr con Al Fayha y se llevó la camiseta de Cristiano Ronaldo tras el encuentro.",
-      "dato_destacado": "4-2"
-     },
-     {
-      "titulo": "La camiseta no se toca",
-      "cuerpo": "El zambiano besó la casaca apenas la recibió. Luego, cuando un entrevistador intentó pedírsela, se negó rotundamente entre risas y se marchó.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Admiración total por Cristiano",
-      "cuerpo": "Sakala afirmó que creció mirando videos del portugués y aseguró que Ronaldo es el mejor de todos los tiempos.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "A pesar de caer 4-2 ante Al Nassr, Fashion Sakala vivió una jornada inolvidable en la Liga de Arabia Saudita.\n\nEl delantero de Al Fayha se enfrentó a su ídolo Cristiano Ronaldo y consiguió intercambiar camisetas al finalizar el duelo.\n\nSakala besó la prenda del portugués y rechazó entregársela a un entrevistador que se la pidió.",
-    "hashtags": [
-     "CristianoRonaldo",
-     "FashionSakala",
-     "AlNassr",
-     "AlFayha",
-     "LigaSaudí",
-     "FútbolInternacional"
-    ],
-    "datos_usados": [
-     "Al Fayha cayó 4-2 ante Al Nassr por la Liga de Arabia Saudita",
-     "Fashion Sakala consiguió la camiseta de Cristiano Ronaldo",
-     "Sakala besó la camiseta y se negó a dársela a un entrevistador diciendo 'No, no, de verdad que no'",
-     "Declaración de Sakala señalando que Cristiano Ronaldo es el mejor jugador de todos los tiempos y que creció mirando sus videos"
-    ]
-   },
-   "data": {
-    "title": "Perdió contra Cristiano Ronaldo, pero se llevó el regalo que siempre soñó: la reacción de Fashion Sakala",
-    "summary": "El delantero de Al Fayha cayó 4-2 ante el Al Nassr, pero vivió una noche inolvidable al enfrentarse a su máximo ídolo. Después del partido, recibió su camiseta y protagonizó un divertido momento cuando intentaron quitársela.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "ole"
-    ],
-    "categoria": "resultado",
-    "entidades": [
-     "Cristiano"
-    ],
-    "published": "2026-12-17T13:41:40Z",
-    "texto_fuente": "El delantero de Al Fayha cayó 4-2 ante el Al Nassr, pero vivió una noche inolvidable al enfrentarse a su máximo ídolo. Después del partido, recibió su camiseta y protagonizó un divertido momento cuando intentaron quitársela.\nLa derrota quedó en segundo plano para Fashion Sakala. Aunque su equipo, Al Fayha , cayó por 4-2 ante Al Nassr por la Liga de Arabia Saudita , el delantero zambiano se llevó un recuerdo que difícilmente olvide. Conoció personalmente a Cristiano Ronaldo , jugó contra él y ahora consiguió su camiseta. Un sueño cumplido para alguien que, según reconoció después del encuentro, creció mirando videos del portugués.\nEl atacante no ocultó su admiración por el capitán del Al Nassr y, en diálogo con el canal Thmanyah, le dedicó varios elogios. \" Cristiano Ronaldo es el mejor jugador de todos los tiempos. Me ha ayudado mucho a llegar a donde estoy hoy \", aseguró. Además, recordó que solía mirar sus videos una y otra vez, tanto antes de dormir como al despertarse por la mañana.\n\" Conocerle y jugar contra él significa mucho para mí. Demuestra que los sueños de verdad pueden hacerse realidad \", agregó Sakala, quien también contó que suele intercambiar algunas palabras con el portugués durante los partidos. \" Siempre hablamos y le digo constantemente que ha tenido un papel enorme en que yo haya llegado hasta aquí \", explicó.\nLa admiración del delantero del Al Fayha tuvo su momento más especial después del encuentro, cuando recibió la camiseta de Ronaldo . Apenas la tuvo en sus manos, la besó y dejó en claro lo importante que era ese regalo . Pero la historia no terminó ahí, minutos más tarde, protagonizó una divertida escena cuando un entrevistador intentó pedírsela.\nDespués de atender a los medios, uno de los presentes le preguntó si todavía tenía la camiseta del portugués. Sakala confirmó que sí y, cuando le pidieron que se la entregara, respondió inmediatamente: \" ¡No, no, de verdad que no! \". Con una enorme sonrisa, siguió su camino sin desprenderse del obsequio que acababa de conseguir.\nFashion Sakala grew up watching Cristiano's videos before bed and again as soon as he woke up. Tonight Cristiano took off his shirt and gave it to him. Sakala held him close, then kissed the shirt. 🥹❤️ The dream came true. pic.twitter.com/in2ga0nJ9L\nEl zambiano también destacó la vigencia del delantero portugués y su capacidad para seguir marcando diferencias a pesar de su edad. \" Estoy muy contento por la gran actuación que firmó hoy. Su trabajo duro me inspira ",
-    "fuente": "Olé",
-    "link": "https://www.ole.com.ar/futbol-internacional/perdio-contra-cristiano-ronaldo-llevo-regalo-siempre-sono-reaccion-fashion-sakala_0_JXOTZ4d5qG.html",
-    "women": false
-   },
-   "caption_ig": "A pesar de caer 4-2 ante Al Nassr, Fashion Sakala vivió una jornada inolvidable en la Liga de Arabia Saudita.\n\nEl delantero de Al Fayha se enfrentó a su ídolo Cristiano Ronaldo y consiguió intercambiar camisetas al finalizar el duelo.\n\nSakala besó la prenda del portugués y rechazó entregársela a un entrevistador que se la pidió.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Olé\n\n#CristianoRonaldo #FashionSakala #AlNassr #AlFayha #LigaSaudí #FútbolInternacional\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "A pesar de caer 4-2 ante Al Nassr, Fashion Sakala vivió una jornada inolvidable en la Liga de Arabia Saudita.\n\nEl delantero de Al Fayha se enfrentó a su ídolo Cristiano Ronaldo y consiguió intercambiar camisetas al finalizar el duelo.\n\nSakala besó la prenda del portugués y rechazó entregársela a un entrevistador que se la pidió.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Olé\n\n#CristianoRonaldo #FashionSakala #AlNassr\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "B0AC",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3/1-1797516288.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3/2-1797516290.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3/3-1797516291.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_attempts_date_py": "2026-12-17",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "b0ac9b3a7dd2",
-   "approval_msg_id": 815,
-   "approval_sent_at": "2026-12-17T14:04:55Z",
-   "approval_decided_at": "2026-12-17T14:20:40Z",
-   "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "NEWS:c78fa91a413f6413a8d57114b817935ed081b129": {
    "dedupe_key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
    "pillar": "NOTICIA",
@@ -3216,9 +3111,9 @@
   "PREVIA:10002494154": {
    "dedupe_key": "PREVIA:10002494154",
    "pillar": "PREVIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-19T14:15:03Z",
-   "updated_at": "2026-12-19T14:41:42Z",
+   "updated_at": "2026-12-19T15:46:24Z",
    "title": "Manchester City vs Hull City",
    "priority_score": 70,
    "high": true,
@@ -3296,7 +3191,7 @@
    "collaborators": [],
    "collab_dropped": false,
    "ig_children": [],
-   "ig_container": "18138035296651712",
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -3306,7 +3201,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -4435,7 +4330,8 @@
   "fail:NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": "2026-12-17T20:30:35Z",
   "fail:NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": "2026-12-17T22:50:57Z",
   "fail:NEWS:fbba8241dceee1492e1e02e48166829703a40e43": "2026-12-18T15:40:35Z",
-  "fail:NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c": "2026-12-18T18:10:29Z"
+  "fail:NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c": "2026-12-18T18:10:29Z",
+  "fail:PREVIA:10002494154": "2026-12-19T15:46:24Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -4475,7 +4371,7 @@
    "opens_date_py": null
   },
   "PREVIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
