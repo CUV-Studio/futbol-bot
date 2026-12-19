@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T14:11:03Z",
+ "updated_at": "2026-12-19T14:15:11Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.02251,
+  "ia_costo_lista_usd": 0.024923,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,7 +32,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
+  "approvals_sent": 5,
   "news_classified": 37
  },
  "tasks": {
@@ -242,7 +242,7 @@
    "home": "Manchester City",
    "away": "Hull City",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -2962,9 +2962,9 @@
   "MONITOR:recoleta:fichajes:20261219": {
    "dedupe_key": "MONITOR:recoleta:fichajes:20261219",
    "pillar": "HISTORIA_DATO",
-   "state": "WRITTEN",
+   "state": "RENDERED",
    "created_at": "2026-12-19T14:00:52Z",
-   "updated_at": "2026-12-19T14:00:57Z",
+   "updated_at": "2026-12-19T14:13:47Z",
    "title": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
    "priority_score": 62,
    "high": false,
@@ -3034,11 +3034,15 @@
      "D10"
     ]
    },
-   "caption_ig": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
-   "caption_fb": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo",
+   "caption_ig": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): ludogorets.com",
+   "caption_fb": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo\n\n📷 Foto (editada): ludogorets.com",
    "ref": "2868",
-   "local_files": [],
-   "media_urls": [],
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261219/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/MONITOR-recoleta-fichajes-20261219/1-1797689627.jpg"
+   ],
    "collaborators": [
     "lacuadrapy"
    ],
@@ -3060,17 +3064,15 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "",
+   "approval": "PENDING",
    "approval_token": "2868edbec955",
-   "approval_msg_id": null,
-   "approval_sent_at": "2026-12-19T14:01:02Z",
+   "approval_msg_id": 1343,
+   "approval_sent_at": "2026-12-19T14:13:51Z",
    "approval_decided_at": null,
-   "visual_source": "bosquejo",
+   "visual_source": "propia",
    "reject_reason": "",
    "reject_note": "",
-   "sin_foto": [
-    "Raí Nascimento"
-   ],
+   "sin_foto": [],
    "fotos_preguntadas": [
     "Raí Nascimento"
    ],
@@ -3199,6 +3201,117 @@
    "approval_sent_at": "2026-12-19T14:11:03Z",
    "approval_decided_at": null,
    "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
+  },
+  "PREVIA:10002494154": {
+   "dedupe_key": "PREVIA:10002494154",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T14:15:03Z",
+   "updated_at": "2026-12-19T14:15:07Z",
+   "title": "Manchester City vs Hull City",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-19T14:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Manchester City vs Hull City",
+      "cuerpo": "English Premier League, Fecha 16. Se juega en el Etihad Stadium este sábado 19/12 a las 12:00.",
+      "dato_destacado": "12:00"
+     }
+    ],
+    "caption": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.",
+    "hashtags": [
+     "ManchesterCity",
+     "HullCity",
+     "PremierLeague",
+     "EtihadStadium",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Equipos: Manchester City vs Hull City",
+     "Competición: English Premier League, Fecha 16, temporada 2026-2027",
+     "Estadio: Etihad Stadium",
+     "Fecha y hora: sábado 19/12 a las 12:00"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494154,
+    "status": "NS",
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "hora_py": "12:00",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Etihad Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133613,
+     "name": "Manchester City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "away": {
+     "id": 133617,
+     "name": "Hull City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.\n\n🔖 Guardalo para después.\n\n#ManchesterCity #HullCity #PremierLeague #EtihadStadium #FútbolInglés\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.\n\n🔖 Guardalo para después.\n\n#ManchesterCity #HullCity #PremierLeague\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "ED0D",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494154/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/PREVIA-10002494154/1-1797689707.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "ed0dc5c5c5c5",
+   "approval_msg_id": 1347,
+   "approval_sent_at": "2026-12-19T14:15:11Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -3972,19 +4085,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27fb5-kSqDMG/ZIEoigK7xLB25/51lNAI\"",
-   "modified": "Sat, 19 Dec 2026 14:10:01 GMT",
+   "etag": "W/\"27fb5-v8Rm/WzJoDAYPxiqo5GVi6JP+nc\"",
+   "modified": "Sat, 19 Dec 2026 14:13:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2242-xN6nxOOBiryejYZtUJKa5f6unsk\"",
+   "etag": "W/\"223d-f5OvxxVKgmlLCF3WHVMdIMtqGpQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "marca": {
@@ -3992,15 +4105,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a7a6-FN32iy+6R6tU9jj1pnywjwAaunw\"",
+   "etag": "W/\"a77b-E62Mpl/JhOCkNYIT3uxGdsZLyp8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "espn": {
@@ -4016,15 +4129,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4415-cGZO0KTfn/IcA0/Iohf1psEv5B0\"",
+   "etag": "W/\"442e-6hhWg/01Gk/CmJPmwdc/IPZh/4A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4032,7 +4145,7 @@
    "modified": "Sat, 19 Dec 2026 14:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "bbc": {
@@ -4040,15 +4153,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19b2f-N/z06+7WgQZ8LgEsbRtKzBtddII\"",
-   "modified": "Sat, 19 Dec 2026 14:09:22 GMT",
+   "etag": "W/\"19b2f-PZHf3FSeJuZSWOzSthMsZ60lVyI\"",
+   "modified": "Sat, 19 Dec 2026 14:13:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "lanacion": {
@@ -4056,7 +4169,7 @@
    "modified": "Sat, 19 Dec 2026 14:09:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   },
   "apf_news": {
@@ -4064,7 +4177,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:10:37Z",
+   "last_try_at": "2026-12-19T14:13:51Z",
    "alerted": false
   }
  },
@@ -4413,6 +4526,9 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 16
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 1
    }
   },
   "agotado": {},
@@ -5702,60 +5818,37 @@
      "El trofeo clasifica a la Supercopa Argentina y la Supercopa Internacional 2027 contra Boca"
     ]
    }
+  },
+  "04827dbf75c88bf15bc0ce1c243add46ee5be246": {
+   "at": "2026-12-19T14:15:03.766372+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Manchester City vs Hull City",
+      "cuerpo": "English Premier League, Fecha 16. Se juega en el Etihad Stadium este sábado 19/12 a las 12:00.",
+      "dato_destacado": "12:00"
+     }
+    ],
+    "caption": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.",
+    "hashtags": [
+     "ManchesterCity",
+     "HullCity",
+     "PremierLeague",
+     "EtihadStadium",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Equipos: Manchester City vs Hull City",
+     "Competición: English Premier League, Fecha 16, temporada 2026-2027",
+     "Estadio: Etihad Stadium",
+     "Fecha y hora: sábado 19/12 a las 12:00"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Mercado: Racing busca alternativas tras el no de Pavón",
-   "at": "2026-12-17T14:10:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Edgar: \"Estamos mucho más cerca de ganar que de no hacerlo\"",
-   "at": "2026-12-17T14:10:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ya hay decisión en el Nápoles sobre Allegri",
-   "at": "2026-12-17T14:10:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis traslada a La Cartuja su tradicional fiesta navideña con la cantera",
-   "at": "2026-12-17T14:10:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
-   "at": "2026-12-17T14:11:47Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Lewandowski dejó abierta la puerta a una vuelta al Bayern Munich: \"Estoy dispuesto a ayudar\"",
-   "at": "2026-12-17T14:10:43Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-   "at": "2026-12-17T14:11:47Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Musiala estará aún más tiempo de baja con el Bayern y sigue el misterio con Neuer",
-   "at": "2026-12-17T14:10:43Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
-   "at": "2026-12-17T14:11:47Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
-   "at": "2026-12-17T14:10:43Z",
-   "status": "encolada"
-  },
   {
    "title": "El mensaje de la madre de Arruabarrena que le sacó una sonrisa al DT de Boca",
    "at": "2026-12-17T14:21:13Z",
@@ -9540,6 +9633,21 @@
    "title": "Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defender”",
    "at": "2026-12-19T14:00:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Manchester City - Hull, en directo: Premier League, en vivo hoy",
+   "at": "2026-12-19T14:13:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bayer Leverkusen - Eintracht, en directo: Bundesliga, hoy en vivo",
+   "at": "2026-12-19T14:13:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A qué hora juega hoy River vs. Belgrano y por dónde se puede ver EN VIVO el Trofeo de Campeones",
+   "at": "2026-12-19T14:13:55Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9750,6 +9858,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-16T13:39:05Z"
+    },
+    {
+     "key": "AGENDA:2026-12-19",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-19T14:13:41Z"
     }
    ],
    "noticia": [
@@ -10074,7 +10188,8 @@
   "Hinchada de Barcelona SC en el Estadio Bellavista.JPG": "2026-12-19",
   "BARCELONA-ATLETICO MEDELLIN (16790815185).jpg": "2026-12-19",
   "BARCELONA-ATLETICO MEDELLIN (16770387326).jpg": "2026-12-19",
-  "BARCELONA-ATLETICO MEDELLIN (16608672958).jpg": "2026-12-19"
+  "BARCELONA-ATLETICO MEDELLIN (16608672958).jpg": "2026-12-19",
+  "propia:rai-nascimento/20261219-111343-AQADaw1r.jpg": "2026-12-19"
  },
  "visual_feedback": {
   "partido": {
