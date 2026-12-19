@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T19:58:50Z",
+ "updated_at": "2026-12-19T20:00:53Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.068405,
+  "ia_costo_lista_usd": 0.069202,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -53,7 +53,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 68
+  "news_classified": 69
  },
  "tasks": {
   "maintenance": {
@@ -82,7 +82,7 @@
    "last_attempt_at": "2026-12-19T18:00:46Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -127,7 +127,7 @@
    "last_attempt_at": null
   },
   "monitor_17": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -4448,6 +4448,263 @@
    }
   },
   {
+   "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 66,
+   "expires_at": "2026-12-20T20:00:46Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 66,
+    "expires_at": "2026-12-20T20:00:46.513260Z",
+    "title": "Fixture Apertura 2027: fechas 1 a 3",
+    "high": false,
+    "topic_key": "py-cal-apertura-2027-liga-b1-3",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "pedido": true,
+     "origen": "calendario",
+     "tema": "Fixture Apertura 2027: fechas 1 a 3",
+     "facts": [
+      "Fecha 1: 2 de Mayo vs General Caballero JLM",
+      "Fecha 1: Cerro Porteño vs Deportivo Santaní",
+      "Fecha 1: Libertad vs Guaraní",
+      "Fecha 1: Olimpia vs Trinidense",
+      "Fecha 1: Recoleta vs Nacional",
+      "Fecha 1: Sportivo Luqueño vs Sportivo Ameliano",
+      "Fecha 2: Sportivo Ameliano vs 2 de Mayo",
+      "Fecha 2: General Caballero JLM vs Olimpia"
+     ],
+     "formato": "pedido",
+     "formato_pedido": "fixture",
+     "fuente": "TheSportsDB",
+     "link": "",
+     "equipo": null,
+     "carpeta_fotos": "",
+     "etiqueta": "Fixture",
+     "topic_key": "pedido-fixture-apertura-2027-fechas-1-a-3",
+     "fixtures": [
+      {
+       "home": {
+        "name": "2 de Mayo",
+        "logo": ""
+       },
+       "away": {
+        "name": "General Caballero JLM",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Cerro Porteño",
+        "logo": ""
+       },
+       "away": {
+        "name": "Deportivo Santaní",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Libertad",
+        "logo": ""
+       },
+       "away": {
+        "name": "Guaraní",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Olimpia",
+        "logo": ""
+       },
+       "away": {
+        "name": "Trinidense",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Recoleta",
+        "logo": ""
+       },
+       "away": {
+        "name": "Nacional",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Sportivo Luqueño",
+        "logo": ""
+       },
+       "away": {
+        "name": "Sportivo Ameliano",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Sportivo Ameliano",
+        "logo": ""
+       },
+       "away": {
+        "name": "2 de Mayo",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 2"
+       }
+      },
+      {
+       "home": {
+        "name": "General Caballero JLM",
+        "logo": ""
+       },
+       "away": {
+        "name": "Olimpia",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 2"
+       }
+      }
+     ],
+     "fecha_py": "Apertura 2027",
+     "bajada": "8 partidos · Apertura 2027",
+     "chip": "8 fechas",
+     "monitor": true,
+     "monitor_tema": "calendario",
+     "torneo": "Apertura 2027",
+     "fuentes": [
+      "TheSportsDB"
+     ]
+    },
+    "n_slides": 1,
+    "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 66,
+   "expires_at": "2026-12-20T20:00:46Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 66,
+    "expires_at": "2026-12-20T20:00:46.513882Z",
+    "title": "Fixture de Cerro Porteño: Apertura 2027",
+    "high": false,
+    "topic_key": "py-cal-apertura-2027-cerro-porteno-3",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "pedido": true,
+     "origen": "calendario",
+     "tema": "Fixture de Cerro Porteño: Apertura 2027",
+     "facts": [
+      "Fecha 1: Cerro Porteño vs Deportivo Santaní",
+      "Fecha 2: Sportivo Luqueño vs Cerro Porteño",
+      "Fecha 3: Cerro Porteño vs Nacional"
+     ],
+     "formato": "pedido",
+     "formato_pedido": "fixture",
+     "fuente": "TheSportsDB",
+     "link": "",
+     "equipo": "Cerro Porteño",
+     "carpeta_fotos": "",
+     "etiqueta": "Fixture",
+     "topic_key": "pedido-fixture-de-cerro-porteno-apertura-2027",
+     "fixtures": [
+      {
+       "home": {
+        "name": "Cerro Porteño",
+        "logo": ""
+       },
+       "away": {
+        "name": "Deportivo Santaní",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 1"
+       }
+      },
+      {
+       "home": {
+        "name": "Sportivo Luqueño",
+        "logo": ""
+       },
+       "away": {
+        "name": "Cerro Porteño",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 2"
+       }
+      },
+      {
+       "home": {
+        "name": "Cerro Porteño",
+        "logo": ""
+       },
+       "away": {
+        "name": "Nacional",
+        "logo": ""
+       },
+       "hora_py": "VS",
+       "league": {
+        "name": "Fecha 3"
+       }
+      }
+     ],
+     "fecha_py": "Apertura 2027",
+     "bajada": "3 partidos de Cerro Porteño · Apertura 2027",
+     "chip": "3 fechas",
+     "monitor": true,
+     "monitor_tema": "calendario",
+     "torneo": "Apertura 2027",
+     "fuentes": [
+      "TheSportsDB"
+     ]
+    },
+    "n_slides": 1,
+    "meta": {}
+   }
+  },
+  {
    "dedupe_key": "RELATO:romerito-fifa-100:2026-12-19",
    "pillar": "HISTORIA_DATO",
    "priority_score": 45,
@@ -5486,15 +5743,15 @@
    "modified": "Sat, 19 Dec 2026 19:57:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"228d-JOpcpgQQikWqErDMZEVNTuZtE5g\"",
+   "etag": "W/\"2265-J6XAb6Tq1kNAJtfnbiK0GU2Q1vY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "marca": {
@@ -5502,7 +5759,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "as": {
@@ -5510,7 +5767,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "espn": {
@@ -5526,7 +5783,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "as_int": {
@@ -5534,7 +5791,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5542,7 +5799,7 @@
    "modified": "Sat, 19 Dec 2026 19:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "bbc": {
@@ -5550,7 +5807,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -5558,7 +5815,7 @@
    "modified": "Sat, 19 Dec 2026 19:57:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "lanacion": {
@@ -5566,7 +5823,7 @@
    "modified": "Sat, 19 Dec 2026 19:57:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5574,7 +5831,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:58:45Z",
+   "last_try_at": "2026-12-19T20:00:39Z",
    "alerted": false
   }
  },
@@ -5994,7 +6251,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 37
+    "clasificacion": 38
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -7541,56 +7798,6 @@
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Cádiz - Sporting, en directo: Copa del Rey, hoy en vivo",
-   "at": "2026-12-17T20:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Granada - Athletic Club en directo: Copa del Rey hoy, en vivo",
-   "at": "2026-12-17T20:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Polémica, análisis y reacciones del Real Ávila - Real Madrid de LaLiga EA Sports",
-   "at": "2026-12-17T20:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hjulmand, 20 días de baja",
-   "at": "2026-12-17T20:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Trinidense: club emiratí pretende a Nelson Gauto",
-   "at": "2026-12-17T20:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rosario challenger 2027: cuándo se juega y cómo comprar las entradas",
-   "at": "2026-12-17T20:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carlos Zelarayán palpitó la final de Belgrano ante River: \"Siempre con el cuchillo entre los dientes\"",
-   "at": "2026-12-17T20:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“Marañón debería ser presidente honorífico del Espanyol”",
-   "at": "2026-12-17T20:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Indiscutible liderazgo de AS",
-   "at": "2026-12-17T20:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: el divertido momento de Haaland disfrazado de Papá Noel y la chicana al Manchester United",
-   "at": "2026-12-17T20:00:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Marañón recibe su merecido homenaje pendiente como 'grande' perico",
    "at": "2026-12-17T20:03:09Z",
@@ -11400,6 +11607,26 @@
    "title": "Claudio Úbeda: \"La Copa Sudamericana es más importante que el torneo local\"",
    "at": "2026-12-19T19:58:45Z",
    "status": "descartada"
+  },
+  {
+   "title": "Confirmado: Gustavo Álvarez es el nuevo entrenador de Independiente",
+   "at": "2026-12-19T20:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La tajante respuesta de Mourinho ante la posible salida de Endrick del Madrid",
+   "at": "2026-12-19T20:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Escándalo en el tenis: una jugadora recibió 18 años de suspensión por arreglar partidos",
+   "at": "2026-12-19T20:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: el saludo de Nico Paz con Luka Modric luego del empate entre Como y Milan",
+   "at": "2026-12-19T20:00:39Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11831,7 +12058,170 @@
  ],
  "collab_pending": 1,
  "pedidos_voz": {},
- "calendarios": {},
+ "calendarios": {
+  "Apertura 2027": {
+   "fechas": {
+    "1": {
+     "fuentes": {
+      "TheSportsDB": [
+       [
+        "2 de Mayo",
+        "General Caballero JLM"
+       ],
+       [
+        "Cerro Porteño",
+        "Deportivo Santaní"
+       ],
+       [
+        "Libertad",
+        "Guaraní"
+       ],
+       [
+        "Olimpia",
+        "Trinidense"
+       ],
+       [
+        "Recoleta",
+        "Nacional"
+       ],
+       [
+        "Sportivo Luqueño",
+        "Sportivo Ameliano"
+       ]
+      ]
+     },
+     "partidos": [
+      [
+       "2 de Mayo",
+       "General Caballero JLM"
+      ],
+      [
+       "Cerro Porteño",
+       "Deportivo Santaní"
+      ],
+      [
+       "Libertad",
+       "Guaraní"
+      ],
+      [
+       "Olimpia",
+       "Trinidense"
+      ],
+      [
+       "Recoleta",
+       "Nacional"
+      ],
+      [
+       "Sportivo Luqueño",
+       "Sportivo Ameliano"
+      ]
+     ],
+     "confirmada_por": [
+      "TheSportsDB"
+     ]
+    },
+    "2": {
+     "fuentes": {
+      "TheSportsDB": [
+       [
+        "Sportivo Ameliano",
+        "2 de Mayo"
+       ],
+       [
+        "General Caballero JLM",
+        "Olimpia"
+       ],
+       [
+        "Guaraní",
+        "Recoleta"
+       ],
+       [
+        "Nacional",
+        "Deportivo Santaní"
+       ],
+       [
+        "Sportivo Luqueño",
+        "Cerro Porteño"
+       ],
+       [
+        "Trinidense",
+        "Libertad"
+       ]
+      ]
+     },
+     "partidos": [
+      [
+       "Sportivo Ameliano",
+       "2 de Mayo"
+      ],
+      [
+       "General Caballero JLM",
+       "Olimpia"
+      ],
+      [
+       "Guaraní",
+       "Recoleta"
+      ],
+      [
+       "Nacional",
+       "Deportivo Santaní"
+      ],
+      [
+       "Sportivo Luqueño",
+       "Cerro Porteño"
+      ],
+      [
+       "Trinidense",
+       "Libertad"
+      ]
+     ],
+     "confirmada_por": [
+      "TheSportsDB"
+     ]
+    },
+    "3": {
+     "fuentes": {
+      "TheSportsDB": [
+       [
+        "2 de Mayo",
+        "Sportivo Luqueño"
+       ],
+       [
+        "Cerro Porteño",
+        "Nacional"
+       ],
+       [
+        "Deportivo Santaní",
+        "Guaraní"
+       ]
+      ]
+     },
+     "partidos": [
+      [
+       "2 de Mayo",
+       "Sportivo Luqueño"
+      ],
+      [
+       "Cerro Porteño",
+       "Nacional"
+      ],
+      [
+       "Deportivo Santaní",
+       "Guaraní"
+      ]
+     ],
+     "confirmada_por": [
+      "TheSportsDB"
+     ]
+    }
+   },
+   "inicio": "",
+   "propuestos": [
+    "Apertura 2027-liga-b1-3",
+    "Apertura 2027-Cerro Porteño-3"
+   ]
+  }
+ },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
  "fotos_pedidas": {},
