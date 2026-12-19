@@ -33,6 +33,10 @@
    {
     "key": "PREVIA:10002494154",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "PREVIA:10002494151",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -197,7 +201,7 @@
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -3114,9 +3118,9 @@
   "PREVIA:10002494151": {
    "dedupe_key": "PREVIA:10002494151",
    "pillar": "PREVIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-19T15:47:55Z",
-   "updated_at": "2026-12-19T17:15:51Z",
+   "updated_at": "2026-12-19T18:20:52Z",
    "title": "Liverpool vs Tottenham Hotspur",
    "priority_score": 70,
    "high": true,
@@ -3194,7 +3198,7 @@
    "collaborators": [],
    "collab_dropped": false,
    "ig_children": [],
-   "ig_container": "18138077827651712",
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -3204,7 +3208,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -5126,7 +5130,9 @@
   "fail:NEWS:7465cfab1dd676de39654fb2a259e4f4d9bf2ec9": "2026-12-17T22:50:57Z",
   "fail:NEWS:fbba8241dceee1492e1e02e48166829703a40e43": "2026-12-18T15:40:35Z",
   "fail:NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c": "2026-12-18T18:10:29Z",
-  "fail:PREVIA:10002494154": "2026-12-19T15:46:24Z"
+  "fail:PREVIA:10002494154": "2026-12-19T15:46:24Z",
+  "fail:PREVIA:10002494151": "2026-12-19T18:20:52Z",
+  "breaker:PREVIA": "2026-12-19T18:20:52Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -5166,10 +5172,10 @@
    "opens_date_py": null
   },
   "PREVIA": {
-   "consecutive_failures": 2,
-   "open_until": null,
-   "opens_today": 0,
-   "opens_date_py": null
+   "consecutive_failures": 0,
+   "open_until": "2026-12-19T20:20:52Z",
+   "opens_today": 1,
+   "opens_date_py": "2026-12-19"
   }
  },
  "standings_cache": {
