@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.084004,
+  "ia_costo_lista_usd": 0.087326,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -61,6 +61,14 @@
    {
     "key": "POST:10002506331",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "POST:10002508849",
+    "reason": "caducado (FT + 6 h)"
+   },
+   {
+    "key": "POST:10002508850",
+    "reason": "caducado (FT + 6 h)"
    }
   ],
   "breaker_opens": 0,
@@ -525,7 +533,7 @@
    "away": "Eintracht Frankfurt",
    "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002508849,
@@ -574,7 +582,7 @@
    "away": "Paderborn",
    "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "EXPIRED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002508850,
@@ -616,14 +624,14 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T22:50:31Z",
+   "last_poll_at": "2026-12-19T22:57:50Z",
    "kickoff_utc": "2026-12-19T20:30:00Z",
    "status": "FT",
    "home": "Arouca",
    "away": "Casa Pia",
    "finished_seen_at": "2026-12-19T22:50:31Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002514065,
@@ -4194,6 +4202,222 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494151": {
+   "dedupe_key": "POST:10002494151",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-19T22:58:27Z",
+   "updated_at": "2026-12-19T22:58:47Z",
+   "title": "Liverpool 2-1 Tottenham Hotspur",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-20T01:40:47Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Liverpool 2-1 Tottenham Hotspur",
+      "cuerpo": "Victoria en Anfield por la fecha 16 de la Premier League.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Las emociones en Anfield",
+      "cuerpo": "Cody Gakpo y James Maddison marcaron los goles del compromiso.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así queda la tabla",
+      "cuerpo": "Liverpool se ubica en el puesto 4 con 26 puntos acumulados.",
+      "dato_destacado": "Puesto 4"
+     }
+    ],
+    "caption": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.",
+    "hashtags": [
+     "PremierLeague",
+     "Liverpool",
+     "TottenhamHotspur",
+     "Anfield",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Liverpool ganó 2-1 a Tottenham Hotspur",
+     "Estadio Anfield",
+     "Fecha 16 de English Premier League",
+     "Gol de Cody Gakpo al minuto 37",
+     "Gol de James Maddison al minuto 55",
+     "Liverpool puesto 4 con 26 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494151,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T17:30:00Z",
+    "hora_py": "14:30",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Anfield",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133602,
+     "name": "Liverpool",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
+    },
+    "away": {
+     "id": 133616,
+     "name": "Tottenham Hotspur",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "37",
+      "type": "goal",
+      "player": "Cody Gakpo",
+      "team": "home",
+      "assist": "Florian Wirtz"
+     },
+     {
+      "minute": "55",
+      "type": "goal",
+      "player": "James Maddison",
+      "team": "away",
+      "assist": "Mohammed Kudus"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "35",
+      "player": "Milos Kerkez",
+      "team": "home"
+     },
+     {
+      "minute": "48",
+      "player": "Jérémy Jacquet",
+      "team": "home"
+     },
+     {
+      "minute": "59",
+      "player": "Mohammed Kudus",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 34,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 28,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 27,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 26,
+      "played": 15,
+      "highlight": true
+     },
+     {
+      "rank": 5,
+      "team": "Brentford",
+      "team_id": 134355,
+      "points": 25,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Liverpool #TottenhamHotspur #Anfield #FútbolInglés\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
+   "caption_fb": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Liverpool #TottenhamHotspur\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
+   "ref": "79B4",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494151/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494151/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494151/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494151/1-1797721110.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494151/2-1797721112.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494151/3-1797721113.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138143536651712",
+    "18138143557651712",
+    "18138143578651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-19",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "79b44aac8efa",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-19T22:58:35Z",
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -4770,256 +4994,108 @@
    }
   },
   {
-   "dedupe_key": "POST:10002494151",
+   "dedupe_key": "POST:10002514065",
    "pillar": "POST_PARTIDO",
-   "priority_score": 100,
-   "expires_at": "2026-12-20T01:40:47Z",
-   "high": true,
+   "priority_score": 60,
+   "expires_at": "2026-12-20T04:50:31Z",
+   "high": false,
    "candidate": {
-    "dedupe_key": "POST:10002494151",
+    "dedupe_key": "POST:10002514065",
     "pillar": "POST_PARTIDO",
-    "priority_score": 100,
-    "expires_at": "2026-12-20T01:40:47Z",
-    "title": "Liverpool 2-1 Tottenham Hotspur",
-    "high": true,
+    "priority_score": 60,
+    "expires_at": "2026-12-20T04:50:31Z",
+    "title": "Arouca 1-1 Casa Pia",
+    "high": false,
     "topic_key": null,
     "entity": null,
     "template": "post_partido",
     "data": {
-     "fixture_id": 10002494151,
+     "fixture_id": 10002514065,
      "status": "FT",
-     "kickoff_utc": "2026-12-19T17:30:00Z",
-     "hora_py": "14:30",
+     "kickoff_utc": "2026-12-19T20:30:00Z",
+     "hora_py": "17:30",
      "fecha_py": "sábado 19/12",
      "date_py": "2026-12-19",
-     "venue": "Anfield",
+     "venue": "Estádio Municipal de Arouca",
      "city": null,
      "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
+      "id": 94,
+      "name": "Portuguese Primeira Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+      "round": "Fecha 15",
       "season": "2026-2027",
-      "country": "England"
+      "country": "Portugal"
      },
      "home": {
-      "id": 133602,
-      "name": "Liverpool",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
+      "id": 134387,
+      "name": "Arouca",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vgbzjq1628853833.png"
      },
      "away": {
-      "id": 133616,
-      "name": "Tottenham Hotspur",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
+      "id": 138864,
+      "name": "Casa Pia",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/d8ugsc1678717133.png"
      },
      "goals": {
-      "home": 2,
+      "home": 1,
       "away": 1
      },
      "penalties": null,
      "women": false,
      "events": [
       {
-       "minute": "37",
-       "type": "goal",
-       "player": "Cody Gakpo",
-       "team": "home",
-       "assist": "Florian Wirtz"
+       "minute": "4",
+       "type": "penalty",
+       "player": "Jérémy Livolant",
+       "team": "away"
       },
       {
-       "minute": "55",
-       "type": "goal",
-       "player": "James Maddison",
-       "team": "away",
-       "assist": "Mohammed Kudus"
+       "minute": "14",
+       "type": "penalty",
+       "player": "Iván Barbero",
+       "team": "home"
       }
      ],
      "yellows": [
       {
-       "minute": "35",
-       "player": "Milos Kerkez",
-       "team": "home"
-      },
-      {
-       "minute": "48",
-       "player": "Jérémy Jacquet",
-       "team": "home"
-      },
-      {
-       "minute": "59",
-       "player": "Mohammed Kudus",
+       "minute": "28",
+       "player": "André Geraldes de Barros",
        "team": "away"
       }
      ],
      "stats": [],
      "standings": [
       {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 34,
-       "played": 15,
-       "highlight": false
-      },
-      {
        "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 28,
-       "played": 15,
+       "team": "Benfica",
+       "team_id": 134108,
+       "points": 37,
+       "played": 14,
        "highlight": false
       },
       {
        "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 27,
-       "played": 15,
+       "team": "Sporting CP",
+       "team_id": 135708,
+       "points": 30,
+       "played": 14,
        "highlight": false
       },
       {
        "rank": 4,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 26,
-       "played": 15,
-       "highlight": true
-      },
-      {
-       "rank": 5,
-       "team": "Brentford",
-       "team_id": 134355,
+       "team": "Santa Clara",
+       "team_id": 136192,
        "points": 25,
-       "played": 16,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494151
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002506329",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 100,
-   "expires_at": "2026-12-20T04:10:36Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "POST:10002506329",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 100,
-    "expires_at": "2026-12-20T04:10:36Z",
-    "title": "Barcelona 3-0 Real Sociedad",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002506329,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T20:00:00Z",
-     "hora_py": "17:00",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Spotify Camp Nou",
-     "city": null,
-     "league": {
-      "id": 140,
-      "name": "Spanish La Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "Spain"
-     },
-     "home": {
-      "id": 133739,
-      "name": "Barcelona",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
-     },
-     "away": {
-      "id": 133724,
-      "name": "Real Sociedad",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
-     },
-     "goals": {
-      "home": 3,
-      "away": 0
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "1",
-       "type": "goal",
-       "player": "Raphinha",
-       "team": "home",
-       "assist": "Rodri"
-      },
-      {
-       "minute": "5",
-       "type": "goal",
-       "player": "Raphinha",
-       "team": "home"
-      },
-      {
-       "minute": "38",
-       "type": "red",
-       "player": "Gerard Martín",
-       "team": "home"
-      }
-     ],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Barcelona",
-       "team_id": 133739,
-       "points": 48,
-       "played": 17,
-       "highlight": true
-      },
-      {
-       "rank": 2,
-       "team": "Real Madrid",
-       "team_id": 133738,
-       "points": 40,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Atlético Madrid",
-       "team_id": 133729,
-       "points": 35,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Real Betis",
-       "team_id": 133722,
-       "points": 31,
-       "played": 16,
+       "played": 14,
        "highlight": false
       },
       {
        "rank": 5,
-       "team": "Sevilla",
-       "team_id": 133735,
-       "points": 26,
-       "played": 16,
-       "highlight": false
+       "team": "Arouca",
+       "team_id": 134387,
+       "points": 22,
+       "played": 14,
+       "highlight": true
       }
      ],
      "next": null,
@@ -5032,7 +5108,7 @@
     },
     "n_slides": 3,
     "meta": {
-     "fixture_id": 10002506329
+     "fixture_id": 10002514065
     }
    }
   }
@@ -5893,19 +5969,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"204bf-ydAZHpl40BAkEdIK0Gj2BVds5bQ\"",
-   "modified": "Sat, 19 Dec 2026 22:47:40 GMT",
+   "etag": "W/\"204bf-uq69x924a1XA1rkXJfgq2iE4d4g\"",
+   "modified": "Sat, 19 Dec 2026 22:52:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ae-EuX3DLMqHTuQxownivkWgf7STdU\"",
+   "etag": "W/\"21ae-bXERrUOiHeu15vzw6DHiWssUsb0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "marca": {
@@ -5913,15 +5989,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a094-X9wgDqx5eU4rCRuc6phQbn1V0S0\"",
+   "etag": "W/\"9f69-mr0rr3j0Ch8cwifzFHOxE40PcIg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "espn": {
@@ -5937,7 +6013,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "as_int": {
@@ -5945,7 +6021,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5953,7 +6029,7 @@
    "modified": "Sat, 19 Dec 2026 22:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "bbc": {
@@ -5961,23 +6037,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-0m4dhfFNdOFPT6DIuyj1tBoBJp4\"",
-   "modified": "Sat, 19 Dec 2026 22:50:33 GMT",
+   "etag": "W/\"10609-ZFkhRpndRb5ufguJALwWYmohDw8\"",
+   "modified": "Sat, 19 Dec 2026 22:57:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b853-V8I408bsCzt6YzumdMIjjxph+yY\"",
-   "modified": "Sat, 19 Dec 2026 22:43:35 GMT",
+   "etag": "W/\"8c165-rPozAhFd5B8+fdfrigU6emeVT6c\"",
+   "modified": "Sat, 19 Dec 2026 22:51:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   },
   "apf_news": {
@@ -5985,7 +6061,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:50:31Z",
+   "last_try_at": "2026-12-19T22:57:57Z",
    "alerted": false
   }
  },
@@ -6415,7 +6491,7 @@
     "clasificacion": 51
    },
    "gemini-3.8-flash": {
-    "redaccion": 11
+    "redaccion": 12
    }
   },
   "agotado": {},
@@ -7953,6 +8029,45 @@
      "Gol en contra de José Copete al minuto 45",
      "Barcelona en puesto 1 con 48 puntos",
      "Real Madrid en puesto 2 con 40 puntos"
+    ]
+   }
+  },
+  "e2ea218acecf945839466eebdcf2efdbff4d3516": {
+   "at": "2026-12-19T22:58:27.479148+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Liverpool 2-1 Tottenham Hotspur",
+      "cuerpo": "Victoria en Anfield por la fecha 16 de la Premier League.",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Las emociones en Anfield",
+      "cuerpo": "Cody Gakpo y James Maddison marcaron los goles del compromiso.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así queda la tabla",
+      "cuerpo": "Liverpool se ubica en el puesto 4 con 26 puntos acumulados.",
+      "dato_destacado": "Puesto 4"
+     }
+    ],
+    "caption": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.",
+    "hashtags": [
+     "PremierLeague",
+     "Liverpool",
+     "TottenhamHotspur",
+     "Anfield",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Liverpool ganó 2-1 a Tottenham Hotspur",
+     "Estadio Anfield",
+     "Fecha 16 de English Premier League",
+     "Gol de Cody Gakpo al minuto 37",
+     "Gol de James Maddison al minuto 55",
+     "Liverpool puesto 4 con 26 puntos"
     ]
    }
   }
@@ -11863,6 +11978,16 @@
    "title": "Spurs crying out for a goalscorer - and a penalty",
    "at": "2026-12-19T22:50:31Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del FC Barcelona vs. Real Sociedad, jornada 17 de LaLiga EA Sports",
+   "at": "2026-12-19T22:57:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+   "at": "2026-12-19T22:58:00Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11979,6 +12104,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-14T15:20:32Z"
+    },
+    {
+     "key": "POST:10002506331",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-19T21:40:36Z"
     }
    ],
    "pedido": [
@@ -12232,10 +12363,21 @@
      "motivo": "",
      "at": "2026-12-19T14:30:42Z"
     }
+   ],
+   "jornada": [
+    {
+     "key": "JORNADA:78:2026-12-19:10002508849",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-19T21:30:36Z"
+    }
    ]
   },
   "pausado": "",
-  "hoy": {}
+  "hoy": {
+   "dia": "2026-12-19",
+   "n": 1
+  }
  },
  "news_pending": [
   {
