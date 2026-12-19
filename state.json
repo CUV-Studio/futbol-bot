@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T15:48:30Z",
+ "updated_at": "2026-12-19T15:52:10Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.032552,
+  "ia_costo_lista_usd": 0.035869,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,7 +36,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
+  "approvals_sent": 7,
   "news_classified": 45
  },
  "tasks": {
@@ -3329,130 +3329,202 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "POST:10002506332": {
    "dedupe_key": "POST:10002506332",
    "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T15:51:54Z",
+   "updated_at": "2026-12-19T15:51:58Z",
+   "title": "Sevilla 4-0 Racing de Santander",
    "priority_score": 60,
-   "expires_at": "2026-12-19T21:14:06Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002506332",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-19T21:14:06Z",
-    "title": "Sevilla 4-0 Racing de Santander",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002506332,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T13:00:00Z",
-     "hora_py": "10:00",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Estadio Ramón Sánchez Pizjuán",
-     "city": null,
-     "league": {
-      "id": 140,
-      "name": "Spanish La Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "Spain"
+   "expires_at": "2026-12-19T21:14:06Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Sevilla 4-0 Racing de Santander",
+      "cuerpo": "Goleada en el Estadio Ramón Sánchez Pizjuán por la fecha 17 de La Liga española.",
+      "dato_destacado": "4-0"
      },
-     "home": {
-      "id": 133735,
-      "name": "Sevilla",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
+     {
+      "titulo": "Efectividad sevillista",
+      "cuerpo": "Robert Ure abrió el marcador y Rubén Vargas amplió la ventaja con asistencia de Jon Guridi.",
+      "dato_destacado": null
      },
-     "away": {
-      "id": 133726,
-      "name": "Racing de Santander",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
-     },
-     "goals": {
-      "home": 4,
-      "away": 0
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "14",
-       "type": "goal",
-       "player": "Robert Ure",
-       "team": "home"
-      },
-      {
-       "minute": "34",
-       "type": "goal",
-       "player": "Rubén Vargas",
-       "team": "home",
-       "assist": "Jon Guridi"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "40",
-       "player": "Facundo González",
-       "team": "away"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 2,
-       "team": "Real Madrid",
-       "team_id": 133738,
-       "points": 40,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Atlético Madrid",
-       "team_id": 133729,
-       "points": 35,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Real Betis",
-       "team_id": 133722,
-       "points": 31,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Sevilla",
-       "team_id": 133735,
-       "points": 26,
-       "played": 16,
-       "highlight": true
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
+     {
+      "titulo": "Pelea en la tabla",
+      "cuerpo": "Sevilla se ubica en el quinto puesto de la clasificación general.",
+      "dato_destacado": "5° puesto"
+     }
+    ],
+    "caption": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.",
+    "hashtags": [
+     "LaLiga",
+     "Sevilla",
+     "RacingDeSantander",
+     "FútbolEspañol",
+     "España"
+    ],
+    "datos_usados": [
+     "Sevilla 4 - Racing de Santander 0",
+     "Goles de Robert Ure al minuto 14 y Rubén Vargas al minuto 34",
+     "Asistencia de Jon Guridi",
+     "Estadio Ramón Sánchez Pizjuán",
+     "Fecha 17",
+     "Sevilla 5° puesto con 26 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002506332,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T13:00:00Z",
+    "hora_py": "10:00",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Estadio Ramón Sánchez Pizjuán",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
     },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002506332
-    }
-   }
+    "home": {
+     "id": 133735,
+     "name": "Sevilla",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
+    },
+    "away": {
+     "id": 133726,
+     "name": "Racing de Santander",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
+    },
+    "goals": {
+     "home": 4,
+     "away": 0
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "14",
+      "type": "goal",
+      "player": "Robert Ure",
+      "team": "home"
+     },
+     {
+      "minute": "34",
+      "type": "goal",
+      "player": "Rubén Vargas",
+      "team": "home",
+      "assist": "Jon Guridi"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "40",
+      "player": "Facundo González",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 40,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 26,
+      "played": 16,
+      "highlight": true
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Sevilla #RacingDeSantander #FútbolEspañol #España\n\n📷 Foto (editada): Niels98 (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Sevilla #RacingDeSantander\n\n📷 Foto (editada): Niels98 (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "6ABC",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506332/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506332/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506332/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506332/1-1797695519.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506332/2-1797695520.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506332/3-1797695522.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "6abcb2d46ecd",
+   "approval_msg_id": 1367,
+   "approval_sent_at": "2026-12-19T15:52:10Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4273,19 +4345,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29a15-bE7JMVEyTJHtsm45zz6bzgTMSNw\"",
-   "modified": "Sat, 19 Dec 2026 15:44:29 GMT",
+   "etag": "W/\"2a4e6-DtD/KrOb4x5HYxFmKFnc/RiNCl4\"",
+   "modified": "Sat, 19 Dec 2026 15:49:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"236b-X/uFEMCBE3ZLMddjxjp5YTKp3dU\"",
+   "etag": "W/\"231d-tjt/6DzB50afvU7x0FtjJepKIFM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "marca": {
@@ -4293,15 +4365,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a16c-TyHJlujMbDHVlgEhckU+VKgHyKs\"",
+   "etag": "W/\"a0b8-xfofcCPhJWyzPibEDcYMej6Cq/M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "espn": {
@@ -4317,7 +4389,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "as_int": {
@@ -4325,7 +4397,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4333,7 +4405,7 @@
    "modified": "Sat, 19 Dec 2026 15:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4341,7 +4413,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4349,15 +4421,15 @@
    "modified": "Sat, 19 Dec 2026 15:46:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89148-JXeKUPrfgFRVa/ieR/iP/OuVbdU\"",
-   "modified": "Sat, 19 Dec 2026 15:41:44 GMT",
+   "etag": "W/\"88733-gLuuFbwW3ZTH2myW7tdSm7yg5Cs\"",
+   "modified": "Sat, 19 Dec 2026 15:49:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4365,7 +4437,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:46:26Z",
+   "last_try_at": "2026-12-19T15:50:34Z",
    "alerted": false
   }
  },
@@ -4717,7 +4789,7 @@
     "clasificacion": 22
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 3
    }
   },
   "agotado": {},
@@ -6059,6 +6131,45 @@
      "Competición: English Premier League, Fecha 16",
      "Estadio: Anfield",
      "Fecha y hora: sábado 19/12 a las 14:30"
+    ]
+   }
+  },
+  "c89191ce6b5a2699e5835c48b6a47cb78911a851": {
+   "at": "2026-12-19T15:51:54.232277+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Sevilla 4-0 Racing de Santander",
+      "cuerpo": "Goleada en el Estadio Ramón Sánchez Pizjuán por la fecha 17 de La Liga española.",
+      "dato_destacado": "4-0"
+     },
+     {
+      "titulo": "Efectividad sevillista",
+      "cuerpo": "Robert Ure abrió el marcador y Rubén Vargas amplió la ventaja con asistencia de Jon Guridi.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Pelea en la tabla",
+      "cuerpo": "Sevilla se ubica en el quinto puesto de la clasificación general.",
+      "dato_destacado": "5° puesto"
+     }
+    ],
+    "caption": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.",
+    "hashtags": [
+     "LaLiga",
+     "Sevilla",
+     "RacingDeSantander",
+     "FútbolEspañol",
+     "España"
+    ],
+    "datos_usados": [
+     "Sevilla 4 - Racing de Santander 0",
+     "Goles de Robert Ure al minuto 14 y Rubén Vargas al minuto 34",
+     "Asistencia de Jon Guridi",
+     "Estadio Ramón Sánchez Pizjuán",
+     "Fecha 17",
+     "Sevilla 5° puesto con 26 puntos"
     ]
    }
   }
@@ -9868,6 +9979,21 @@
   {
    "title": "Leeds - Fulham, en directo: Premier League, hoy en vivo",
    "at": "2026-12-19T15:46:26Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Entre egresados y nubes, cómo está el clima en Córdoba en la previa de River-Belgrano",
+   "at": "2026-12-19T15:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tenista serbia recibe 18 años de suspensión por amaño de sus propios partidos",
+   "at": "2026-12-19T15:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video viral: el triatleta que terminó la competencia de la mano de sus hijas",
+   "at": "2026-12-19T15:50:39Z",
    "status": "descartada"
   }
  ],
