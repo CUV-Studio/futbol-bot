@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T22:10:42Z",
+ "updated_at": "2026-12-19T22:20:44Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.081382,
+  "ia_costo_lista_usd": 0.082155,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -57,7 +57,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 92
+  "news_classified": 93
  },
  "tasks": {
   "maintenance": {
@@ -314,14 +314,14 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T22:10:36Z",
+   "last_poll_at": "2026-12-19T22:20:33Z",
    "kickoff_utc": "2026-12-19T20:00:00Z",
    "status": "FT",
    "home": "Barcelona",
    "away": "Real Sociedad",
    "finished_seen_at": "2026-12-19T22:10:36Z",
    "previa": "EXPIRED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002506329,
@@ -5014,6 +5014,134 @@
      "fixture_id": 10002494151
     }
    }
+  },
+  {
+   "dedupe_key": "POST:10002506329",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 100,
+   "expires_at": "2026-12-20T04:10:36Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "POST:10002506329",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 100,
+    "expires_at": "2026-12-20T04:10:36Z",
+    "title": "Barcelona 3-0 Real Sociedad",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002506329,
+     "status": "FT",
+     "kickoff_utc": "2026-12-19T20:00:00Z",
+     "hora_py": "17:00",
+     "fecha_py": "sábado 19/12",
+     "date_py": "2026-12-19",
+     "venue": "Spotify Camp Nou",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133739,
+      "name": "Barcelona",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
+     },
+     "away": {
+      "id": 133724,
+      "name": "Real Sociedad",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
+     },
+     "goals": {
+      "home": 3,
+      "away": 0
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "1",
+       "type": "goal",
+       "player": "Raphinha",
+       "team": "home",
+       "assist": "Rodri"
+      },
+      {
+       "minute": "5",
+       "type": "goal",
+       "player": "Raphinha",
+       "team": "home"
+      },
+      {
+       "minute": "38",
+       "type": "red",
+       "player": "Gerard Martín",
+       "team": "home"
+      }
+     ],
+     "yellows": [],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Barcelona",
+       "team_id": 133739,
+       "points": 48,
+       "played": 17,
+       "highlight": true
+      },
+      {
+       "rank": 2,
+       "team": "Real Madrid",
+       "team_id": 133738,
+       "points": 40,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Atlético Madrid",
+       "team_id": 133729,
+       "points": 35,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Real Betis",
+       "team_id": 133722,
+       "points": 31,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Sevilla",
+       "team_id": 133735,
+       "points": 26,
+       "played": 16,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002506329
+    }
+   }
   }
  ],
  "topics": {
@@ -5872,19 +6000,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1f31f-2JdGEcNJQZIZYK07SOsdcYCCTCk\"",
-   "modified": "Sat, 19 Dec 2026 22:09:01 GMT",
+   "etag": "W/\"1f31f-cX/HT2C5eGQZPrsroHR2VA8mWes\"",
+   "modified": "Sat, 19 Dec 2026 22:15:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21b1-GHpi2sNv00YZLIDQG/iVMF8bhTQ\"",
+   "etag": "W/\"21ab-XWlHs9mAOEFXL9Gt9qO/WCPkOxY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "marca": {
@@ -5892,15 +6020,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9e14-D8mAvKT5jWxiCLeniEhMajqCy8w\"",
+   "etag": "W/\"9c12-KbU2DnBHLD+LRHdi13PH54vROoc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "espn": {
@@ -5916,15 +6044,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fdc-mj3EkHXIWK031SmRdZ3cH1kDHuI\"",
+   "etag": "W/\"3fff-542BSUODk0+DZXwWvWHYjijkK1Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5932,7 +6060,7 @@
    "modified": "Sat, 19 Dec 2026 22:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "bbc": {
@@ -5940,23 +6068,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-4zu64RQfakhU51uBHfRy9yKyyDc\"",
-   "modified": "Sat, 19 Dec 2026 22:10:40 GMT",
+   "etag": "W/\"10609-Y/gbsD6DySdvGS/dRim8dhuUBYE\"",
+   "modified": "Sat, 19 Dec 2026 22:20:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bcd7-BUilSnevrqDmcPHDB4JjSvnoXl0\"",
-   "modified": "Sat, 19 Dec 2026 22:06:33 GMT",
+   "etag": "W/\"8bcd7-phd9oEV35ZmM1WqEwcxKe01WhPI\"",
+   "modified": "Sat, 19 Dec 2026 22:12:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5964,7 +6092,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:10:38Z",
+   "last_try_at": "2026-12-19T22:20:39Z",
    "alerted": false
   }
  },
@@ -6384,7 +6512,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48
+    "clasificacion": 49
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -7931,41 +8059,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del FC Andorra vs Tenerife, dieciseisavos de final Copa del Rey 24-25",
-   "at": "2026-12-17T22:10:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Madrid no bromea en Ávila",
-   "at": "2026-12-17T22:10:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aperribay: “No tenemos ninguna duda con la renovación de Oyarzabal”",
-   "at": "2026-12-17T22:10:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "A octavos a lo bestia",
-   "at": "2026-12-17T22:10:53Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bordalás, ¡qué leyenda!",
-   "at": "2026-12-17T22:19:23Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Guaraní: JCA lanza su candidatura a la presidencia",
-   "at": "2026-12-17T22:19:23Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Otro domingo sin reunión “burrera” en el Jockey Club",
-   "at": "2026-12-17T22:20:31Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del Ajax vs Getafe, fase de grupos de la Conference League",
    "at": "2026-12-17T22:30:58Z",
@@ -11844,6 +11937,36 @@
   {
    "title": "Las protestas del Barcelona tras la patada en la cara de Gerard Martín a Gorrotxa",
    "at": "2026-12-19T22:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El patadón de Gerard Martín en la victoria de Barcelona ante Real Sociedad",
+   "at": "2026-12-19T22:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Almería vs. Valladolid, jornada 19 de LaLiga Hypermotion",
+   "at": "2026-12-19T22:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Joan García, KO por una fractura nasal",
+   "at": "2026-12-19T22:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: gran jugada de Solís para poner el 2-1 ante Colón",
+   "at": "2026-12-19T22:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gran triunfo de Ugo Carabelli ante Tirante para avanzar a la final del Road to Australia",
+   "at": "2026-12-19T22:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estudiantes oficializó la compra de Tomás Palacios: ¿por cuántas temporadas firmó?",
+   "at": "2026-12-19T22:20:39Z",
    "status": "descartada"
   }
  ],
