@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T20:20:42Z",
+ "updated_at": "2026-12-19T20:30:09Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.072585,
+  "ia_costo_lista_usd": 0.073278,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -53,7 +53,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 77
+  "news_classified": 78
  },
  "tasks": {
   "maintenance": {
@@ -653,14 +653,14 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T20:20:35Z",
+   "last_poll_at": "2026-12-19T20:29:55Z",
    "kickoff_utc": "2026-12-19T18:00:00Z",
    "status": "FT",
    "home": "Alverca",
    "away": "Gil Vicente",
    "finished_seen_at": "2026-12-19T20:20:35Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002514067,
@@ -4830,6 +4830,113 @@
    }
   },
   {
+   "dedupe_key": "POST:10002514067",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-20T02:20:35Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002514067",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-20T02:20:35Z",
+    "title": "Alverca 0-1 Gil Vicente",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002514067,
+     "status": "FT",
+     "kickoff_utc": "2026-12-19T18:00:00Z",
+     "hora_py": "15:00",
+     "fecha_py": "sábado 19/12",
+     "date_py": "2026-12-19",
+     "venue": "Complexo Desportivo FC Alverca",
+     "city": null,
+     "league": {
+      "id": 94,
+      "name": "Portuguese Primeira Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+      "round": "Fecha 15",
+      "season": "2026-2027",
+      "country": "Portugal"
+     },
+     "home": {
+      "id": 143704,
+      "name": "Alverca",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
+     },
+     "away": {
+      "id": 134113,
+      "name": "Gil Vicente",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/88bsg41626201503.png"
+     },
+     "goals": {
+      "home": 0,
+      "away": 1
+     },
+     "penalties": null,
+     "women": false,
+     "events": [],
+     "yellows": [],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Porto",
+       "team_id": 134114,
+       "points": 40,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Benfica",
+       "team_id": 134108,
+       "points": 37,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Sporting CP",
+       "team_id": 135708,
+       "points": 30,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Santa Clara",
+       "team_id": 136192,
+       "points": 25,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Arouca",
+       "team_id": 134387,
+       "points": 22,
+       "played": 14,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "tabla"
+     ]
+    },
+    "n_slides": 2,
+    "meta": {
+     "fixture_id": 10002514067
+    }
+   }
+  },
+  {
    "dedupe_key": "RELATO:romerito-fifa-100:2026-12-19",
    "pillar": "HISTORIA_DATO",
    "priority_score": 45,
@@ -5864,19 +5971,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ebcd-tKB8Sj1kSkSIsngJLGHBhiWDpIk\"",
-   "modified": "Sat, 19 Dec 2026 20:16:51 GMT",
+   "etag": "W/\"1f6eb-AcaazdGO3jrN5jxM6U65SiZyRR4\"",
+   "modified": "Sat, 19 Dec 2026 20:27:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2265-Pz0zBrVa0z6P2arWgozTSkWJtEY\"",
+   "etag": "W/\"2219-Pnnhn8OTl08rwB63A5xhdast0tc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "marca": {
@@ -5884,15 +5991,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a0ce-2SQyLadBhmoDCI0RxLmeG7a6HD8\"",
+   "etag": "W/\"9f47-qgO+XW3N4LS4b5jVEIVM63h6DEs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "espn": {
@@ -5908,15 +6015,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"417c-KAmjTFlEXRcCPDi5OPLEh7uYbgg\"",
+   "etag": "W/\"417d-Fo1/WtYtBYydOH1i3JH/SoIsSZo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5924,7 +6031,7 @@
    "modified": "Sat, 19 Dec 2026 20:00:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "bbc": {
@@ -5932,23 +6039,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-8f4cj1VouQJ5zNKtqY33oz0PpMo\"",
-   "modified": "Sat, 19 Dec 2026 20:20:38 GMT",
+   "etag": "W/\"10609-GUglLWAn+uV31EjIwIWk9MhH8Bw\"",
+   "modified": "Sat, 19 Dec 2026 20:27:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b41b-Dlm00nO4Pk7w/oXQpXmiuDQHUdY\"",
-   "modified": "Sat, 19 Dec 2026 20:19:12 GMT",
+   "etag": "W/\"8b41b-4sOuJK/xcndo9AAKby8R9zMgw+4\"",
+   "modified": "Sat, 19 Dec 2026 20:29:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   },
   "apf_news": {
@@ -5956,7 +6063,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:20:36Z",
+   "last_try_at": "2026-12-19T20:30:04Z",
    "alerted": false
   }
  },
@@ -6165,7 +6272,7 @@
    ]
   },
   "94": {
-   "date_py": "2026-12-13",
+   "date_py": "2026-12-19",
    "raw": [
     {
      "league": {
@@ -6178,9 +6285,9 @@
           "id": 134114,
           "name": "Porto"
          },
-         "points": 37,
+         "points": 40,
          "all": {
-          "played": 13
+          "played": 14
          }
         },
         {
@@ -6189,9 +6296,9 @@
           "id": 134108,
           "name": "Benfica"
          },
-         "points": 34,
+         "points": 37,
          "all": {
-          "played": 13
+          "played": 14
          }
         },
         {
@@ -6200,9 +6307,9 @@
           "id": 135708,
           "name": "Sporting CP"
          },
-         "points": 27,
+         "points": 30,
          "all": {
-          "played": 13
+          "played": 14
          }
         },
         {
@@ -6213,7 +6320,7 @@
          },
          "points": 25,
          "all": {
-          "played": 13
+          "played": 14
          }
         },
         {
@@ -6376,7 +6483,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 40
+    "clasificacion": 41
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -11821,6 +11928,26 @@
   {
    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
    "at": "2026-12-19T20:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sofía García, a un paso de conseguir la tarjeta completa del Ladies European Tour 2027",
+   "at": "2026-12-19T20:30:04Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cómo es el ingreso de los hinchas de River y Belgrano al Kempes, lejos del caos de La Plata",
+   "at": "2026-12-19T20:30:08Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Spotify Camp Nou recibe a Puigdemont con aplausos y a Márquez con silbidos",
+   "at": "2026-12-19T20:30:08Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El parche de campeón que River estrenará ante Belgrano y usará en el 2027",
+   "at": "2026-12-19T20:30:04Z",
    "status": "descartada"
   }
  ],
