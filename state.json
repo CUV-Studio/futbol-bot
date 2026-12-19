@@ -33,6 +33,10 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-18",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2104,9 +2108,9 @@
   "HIST:argentina-campeon-qatar-2022:2026-12-18": {
    "dedupe_key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-18T20:19:35Z",
-   "updated_at": "2026-12-18T20:19:42Z",
+   "updated_at": "2026-12-19T00:10:45Z",
    "title": "Argentina, campeona del mundo en Qatar",
    "priority_score": 40,
    "high": false,
@@ -2210,17 +2214,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "3c50caa8930d",
    "approval_msg_id": 1290,
    "approval_sent_at": "2026-12-18T20:19:53Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T00:10:44Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -8853,7 +8857,7 @@
    "last": "2026-12-17"
   }
  },
- "tg_update_offset": 960378562,
+ "tg_update_offset": 960378564,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8977,7 +8981,7 @@
   "bosquejo": {
    "ok": 16,
    "foto": 1,
-   "otro": 6
+   "otro": 7
   },
   "persona": {
    "ok": 2,
