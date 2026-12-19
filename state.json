@@ -21,6 +21,10 @@
    {
     "key": "HIST:pele-tres-mundiales:2026-12-18",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2382,9 +2386,9 @@
   "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51": {
    "dedupe_key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-19T02:01:39Z",
-   "updated_at": "2026-12-19T02:01:43Z",
+   "updated_at": "2026-12-19T12:30:33Z",
    "title": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
    "priority_score": 85,
    "high": false,
@@ -2473,17 +2477,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "4f2b68685ef6",
    "approval_msg_id": 1311,
    "approval_sent_at": "2026-12-19T02:01:50Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T12:30:33Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -3678,6 +3682,20 @@
     ],
     "feeds": [],
     "topic": "argentina-campeon-qatar-2022",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:pele-tres-mundiales:2026-12-18",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Pelé, campeón del mundo tres veces",
+    "r": "no",
+    "at": "2026-12-19T12:20:29Z",
+    "ents": [
+     "pele"
+    ],
+    "feeds": [],
+    "topic": "pele-tres-mundiales",
     "motivo": "",
     "nota": ""
    }
@@ -9611,7 +9629,7 @@
    "last": "2026-12-17"
   }
  },
- "tg_update_offset": 960378566,
+ "tg_update_offset": 960378568,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9735,7 +9753,7 @@
   "bosquejo": {
    "ok": 16,
    "foto": 1,
-   "otro": 8
+   "otro": 9
   },
   "persona": {
    "ok": 2,
