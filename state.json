@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T19:32:21Z",
+ "updated_at": "2026-12-19T19:40:52Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066529,
+  "ia_costo_lista_usd": 0.067624,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,7 +49,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 65
+  "news_classified": 67
  },
  "tasks": {
   "maintenance": {
@@ -208,12 +208,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T19:30:39Z",
+   "last_poll_at": "2026-12-19T19:40:47Z",
    "kickoff_utc": "2026-12-19T17:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-19T19:40:47Z",
    "previa": "FAILED",
    "post": "PENDING",
    "date_py": "2026-12-19",
@@ -649,9 +649,9 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-19T19:40:47Z",
    "kickoff_utc": "2026-12-19T18:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Alverca",
    "away": "Gil Vicente",
    "finished_seen_at": null,
@@ -4520,6 +4520,47 @@
     "n_slides": 8,
     "meta": {}
    }
+  },
+  {
+   "dedupe_key": "NEWS:467773673e7168bd20140ccc0bd5f2b1adf7ffb9",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T01:29:21Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:467773673e7168bd20140ccc0bd5f2b1adf7ffb9",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T01:29:21Z",
+    "title": "Gakpo mete al Liverpool en la pugna",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Gakpo mete al Liverpool en la pugna",
+     "summary": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Gakpo",
+      "Liverpool",
+      "Tottenham"
+     ],
+     "published": "2026-12-19T19:29:21Z",
+     "texto_fuente": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.\nEstuvo a punto de irse al Manchester City en los últimos días del mercado de fichajes. Gakpo se quedó, y ayudó a que la aventura de Iraola en Anfield comenzase bien. A base de goles y de asistencias, hasta que unos problemas en el tobillo y una lesión muscular lo relegaron brevemente. Regresó al equipo en el frustrante empate a cero ante el Leeds, y disputó los últimos minutos frente al Bournemouth. El sábado, frente al Tottenham, volvió a ser el revulsivo de un equipo, el Liverpool, que ganó gracias a sus dos goles, después de dos jornadas sin hacerlo. Los reds recuperaron el tercer puesto, y se pusieron dos puntos por detrás del segundo clasificado, el City que pretendió al propio Gakpo.\nAun había espectadores tomando su asiento en Anfield cuando el Tottenham estuvo a punto de abrir el marcador. Tonali mandó un balón al espacio que permitió a Solanke llegar al área del Liverpool. El inglés se plantó ante Alisson, superándolo con un tiro raso y cruzado que no encontró el fondo de la portería por escasos centímetros. Salió para decepción de la grada visitante, donde ya había quien daba por sentado el gol.\nSe asentó el Liverpool tras el susto inicial, ganando en llegadas a la meta rival y en intensidad. Especialmente después de la media hora. Crecían los locales, encadenaban errores atrás los visitantes. Así fue como Gakpo terminó abriendo la lata en el minuto 37. Fernandes trató de salvar la presión de Mac Allister en campo propio, pero el argentino ganó el balón. Wirtz se lo llevó, y Gakpo lo condujo hasta el área rival, donde sacó un punterazo entre cuatro rivales para hacerle un caño a Kinsky y poner a los reds por delante.\nPudo ampliar su ventaja el Liverpool antes del descanso, cuando un disparo de primeras de Szoboszlai desde la frontal dio en Mac Allister y puso en aprietos a Kinsky, aunque el meta checo reaccionó bien para mantener a su equipo en el partido. Le correspondieron sus compañeros a la vuelta de vestuarios. Tras el descanso, el Tottenham se echó adelante sin complejos.\nCon una intensidad similar a la mostrada por el Liverpool justo antes de abrir el marcador, el Tottenham lo igualó a los diez minutos de la reanudación. Kudus y Tel gozaron de ocasiones para hacerlo previamente, pero fue Maddison quien lo logró. El inglés caracoleó ante Jacquet junto a la portería de Alisson. Un rebote en el central francés dejó el esférico dividido, pero Maddison e",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/"
+    }
+   }
   }
  ],
  "topics": {
@@ -5354,19 +5395,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2194f-YFBPSF/dugVH0mWC0g/jj2ca4kw\"",
-   "modified": "Sat, 19 Dec 2026 19:28:03 GMT",
+   "etag": "W/\"1f53e-oLkGvTVY9ZmFgDa3BZcYgguKwFU\"",
+   "modified": "Sat, 19 Dec 2026 19:34:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22e9-b4xTZQwHYR+G0eWRx6XeEitsiD0\"",
+   "etag": "W/\"2305-QzNu/wy/mRTWxfxnnTo1FUddTFk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "marca": {
@@ -5374,15 +5415,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9e2b-9y6Yi7eM//hI3m9Bi+StKwlRwdM\"",
+   "etag": "W/\"a80f-6R5ByS2ZfsXyQ9wu3OiwR5bn/Qg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "espn": {
@@ -5398,7 +5439,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "as_int": {
@@ -5406,7 +5447,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5414,7 +5455,7 @@
    "modified": "Sat, 19 Dec 2026 19:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "bbc": {
@@ -5422,31 +5463,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12848-tZqTsjJ8SCIyAmHp4QfZfwMlLqk\"",
-   "modified": "Sat, 19 Dec 2026 19:32:20 GMT",
+   "etag": "W/\"10f7a-sWdUN1IXnqqG9rahpIozuJixmXk\"",
+   "modified": "Sat, 19 Dec 2026 19:38:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a16f-/tYBzy0OZDFIgizPg21PIMaxsnc\"",
-   "modified": "Sat, 19 Dec 2026 19:30:44 GMT",
+   "etag": "W/\"8a16f-cmqWEjOe5t90asWW4LqDQt4eVUI\"",
+   "modified": "Sat, 19 Dec 2026 19:38:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-19T19:32:16Z",
+   "last_try_at": "2026-12-19T19:40:49Z",
    "alerted": false
   }
  },
@@ -5866,7 +5907,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35
+    "clasificacion": 36
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -7413,11 +7454,6 @@
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Los que deben volver a Cerro Porteño para someterse al “colador”",
-   "at": "2026-12-17T19:40:47Z",
-   "status": "descartada"
-  },
   {
    "title": "Cádiz - Sporting, en directo: Copa del Rey, hoy en vivo",
    "at": "2026-12-17T20:00:35Z",
@@ -11207,6 +11243,46 @@
    "title": "Matarazzo rota en varias posiciones para visitar el Camp Nou",
    "at": "2026-12-19T19:30:39Z",
    "status": "descartada"
+  },
+  {
+   "title": "Almería - Valladolid, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-19T19:40:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Triunfazo de Demichelis en la Bundesliga: el Leipzig le ganó 2-0 al Borussia Dortmund",
+   "at": "2026-12-19T19:40:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Leverkusen vuela al liderato",
+   "at": "2026-12-19T19:40:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ancelotti no se toca",
+   "at": "2026-12-19T19:40:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Clement celebrates Norwich win on call with team",
+   "at": "2026-12-19T19:40:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gakpo mete al Liverpool en la pugna",
+   "at": "2026-12-19T19:40:52Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Gakpo mete al Liverpool en la pugna",
+   "at": "2026-12-19T19:40:49Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Nico Paz silencia San Siro y preocupa Mario Gila",
+   "at": "2026-12-19T19:40:49Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -11603,6 +11679,30 @@
     "canonical": "https://as.com/futbol/videos/un-ex-del-madrid-se-lesiona-gravemente-de-la-rodilla-en-pleno-partido-las-imagenes-son-escalofriantes-f202612-v",
     "summary": "Mario Gila tras una entrada, sufrió esta aparatosa lesión durante el Milan - Como. El defensa fue jugador de la cantera merengue y estaba en Italia mostrando su mejor versión.",
     "published": "2026-12-19T19:07:43Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  },
+  {
+   "title": "Nico Paz silencia San Siro y preocupa Mario Gila",
+   "at": "2026-12-19T19:40:49Z",
+   "feeds": [
+    "as"
+   ],
+   "score": 80,
+   "categoria": "lesion",
+   "entidades": [
+    "Nico Paz",
+    "Mario Gila",
+    "Pulisic"
+   ],
+   "item": {
+    "feed": "as",
+    "title": "Nico Paz silencia San Siro y preocupa Mario Gila",
+    "link": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/",
+    "canonical": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n",
+    "summary": "Tras haber obtenido la ventaja en el primer tiempo con Pulisic, Nico Paz restableció el empate. Lesión en la rodilla para el defensa español.",
+    "published": "2026-12-19T19:07:18Z",
     "trusted": false,
     "weight": 1.0
    }
