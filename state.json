@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T18:21:32Z",
+ "updated_at": "2026-12-19T18:31:59Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044896,
+  "ia_costo_lista_usd": 0.049582,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,6 +37,14 @@
    {
     "key": "PREVIA:10002494151",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-19",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:d9ef907bf5321543cc9440d895c321f8b6210546",
+    "reason": "redacción: NEWS:d9ef907bf5321543cc9440d895c321f8b6210546: slide 1: cuerpo de 26 palabras (máx 25); nombres que no están en la fuente: Londres"
    }
   ],
   "breaker_opens": 0,
@@ -3622,49 +3630,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:d9ef907bf5321543cc9440d895c321f8b6210546",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-19T23:11:35Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:d9ef907bf5321543cc9440d895c321f8b6210546",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-19T23:11:35Z",
-    "title": "Haaland siempre muerde",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Haaland siempre muerde",
-     "summary": "Con dos goles del noruego, el Manchester City superó al Hull City para ponerse a tres puntos del Arsenal, que el domingo recibe al Manchester United. Los tigers son el 26º rival al que Haaland marca en la Premier League.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Erling Haaland",
-      "Manchester City",
-      "Hull City",
-      "Arsenal",
-      "Manchester United"
-     ],
-     "published": "2026-12-19T17:11:35Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/",
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/"
-    }
-   }
-  },
-  {
    "dedupe_key": "PREVIA:10002506329",
    "pillar": "PREVIA",
    "priority_score": 70,
@@ -4215,46 +4180,6 @@
     "meta": {
      "fixture_id": 10002506331
     }
-   }
-  },
-  {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-19T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-19T18:30:00Z",
-    "title": "Olimpia y sus tres Libertadores",
-    "high": false,
-    "topic_key": "olimpia-tres-libertadores",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia y sus tres Libertadores",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "Es el club paraguayo con más Copas Libertadores."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "dato",
-     "fondos": [
-      "Club Olimpia supporters",
-      "Estadio Manuel Ferreira",
-      "Club Olimpia 2002",
-      "Estadio Defensores del Chaco"
-     ],
-     "topic_key": "olimpia-tres-libertadores"
-    },
-    "n_slides": 4,
-    "meta": {}
    }
   }
  ],
@@ -5090,19 +5015,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"223df-WBva9C4pEY25c84FTugQsnYMeiU\"",
-   "modified": "Sat, 19 Dec 2026 18:18:00 GMT",
+   "etag": "W/\"2194f-cMN6B3Gpx8dbsYpG+z/Nj0OdH7E\"",
+   "modified": "Sat, 19 Dec 2026 18:28:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2376-ALTXGKngEsLCY3JoxRmEz2Vfbso\"",
+   "etag": "W/\"2363-tFvMfDSzQpFXAjC79Y6wY7l6B10\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "marca": {
@@ -5110,15 +5035,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9b9b-YHxsCZniNQCLtdb05/KblP7QIN0\"",
+   "etag": "W/\"9ca4-w+wbFJc57AnmVF1oOEu61q4R97U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "espn": {
@@ -5134,15 +5059,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41c5-W4lKJxwl9r2xfmakMTSvdEuK8EA\"",
+   "etag": "W/\"41a7-vGDIA9wTlb+b6/zcMDQ2E4nAZEE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5150,7 +5075,7 @@
    "modified": "Sat, 19 Dec 2026 18:00:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "bbc": {
@@ -5158,31 +5083,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1338b-lNISmVansjvlhEDZOy9cw4wtAcM\"",
-   "modified": "Sat, 19 Dec 2026 18:19:18 GMT",
+   "etag": "W/\"1338b-Jc/YHuNd4v3B/ROtswcubiZgNjA\"",
+   "modified": "Sat, 19 Dec 2026 18:30:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a60e-v0RgNbQWrd5SEfUHpS8CKwV/tPU\"",
-   "modified": "Sat, 19 Dec 2026 18:20:03 GMT",
+   "etag": "W/\"8b308-tOaBUd7EBUX2O1YSd6ay8wJ6Djg\"",
+   "modified": "Sat, 19 Dec 2026 18:29:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 2,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:20:54Z",
+   "last_try_at": "2026-12-19T18:30:45Z",
    "alerted": false
   }
  },
@@ -5233,7 +5158,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-18T20:10:29Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-18"
@@ -5605,7 +5530,7 @@
     "clasificacion": 28
    },
    "gemini-3.8-flash": {
-    "redaccion": 5
+    "redaccion": 8
    }
   },
   "agotado": {},
@@ -7031,66 +6956,6 @@
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "La promesa de un jugador del Ávila a su hermana si ganan al Real Madrid: no te lo esperas de un jugador 2ª RFEF",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Ávila - Real Madrid, en directo | Sigue el partido de la Copa del Rey, en vivo",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Rayo se suma a la recogida de juguetes de sus peñas en Vallecas por Navidad",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tebas y el Real Madrid: \"Me gustaría llevarme mejor, pero duermo igual\"",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Bayern avisa al Barça: \"Por supuesto, queremos renovar a Bühl\"",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manu Bueno se sube al carro: \"Lo importante es sumar minutos\"",
-   "at": "2026-12-17T18:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Comunicado del Castellón por el saludo nazi de un aficionado",
-   "at": "2026-12-17T18:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Una Copa para que Kang-in empiece a repartir goles",
-   "at": "2026-12-17T18:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Leandro Romagnoli fue presentado como nuevo técnico de Gimnasia de Jujuy: \"El primer objetivo es ascender\"",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tebas confía en que LaLiga se vuelva a ver en China",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Naasei, de estar a punto de dejar el fútbol a ser convocado por Mourinho para la Copa",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jardim, exentrenador del Mónaco: “El Mónaco se olvidó de renovar a Mbappé”",
-   "at": "2026-12-17T18:30:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Críticas a Cristiano Ronaldo en Arabia por una supuesta burla a un trabajador de un estadio",
    "at": "2026-12-17T18:39:22Z",
