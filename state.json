@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T04:20:30Z",
+ "updated_at": "2026-12-19T04:30:37Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001587,
+  "ia_costo_lista_usd": 0.002785,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 2
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -2845,19 +2845,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31c1f-EwoL1xas5ADWizM37/v+Hg3xnAc\"",
-   "modified": "Sat, 19 Dec 2026 04:18:56 GMT",
+   "etag": "W/\"31c1f-cy4w3kBuJ2QQyS+T2a0zrJMGkm8\"",
+   "modified": "Sat, 19 Dec 2026 04:25:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2253-WBj1PGWa+jlTdAER7OnN0ULqWgI\"",
+   "etag": "W/\"2253-WWOw0UsywF9vQAW52LcQUHuCL4Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "marca": {
@@ -2865,7 +2865,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "as": {
@@ -2873,7 +2873,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "espn": {
@@ -2889,7 +2889,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "as_int": {
@@ -2897,15 +2897,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"227052f926011cd376f545e151ddc3cf\"",
-   "modified": "Sat, 19 Dec 2026 04:00:24 GMT",
+   "etag": "W/\"4529d4f4f303d114752c70f12e7eefd1\"",
+   "modified": "Sat, 19 Dec 2026 04:30:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "bbc": {
@@ -2913,23 +2913,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-TaXXANzittBz1UxdiVsdYswaWZQ\"",
-   "modified": "Sat, 19 Dec 2026 04:19:25 GMT",
+   "etag": "W/\"1c6ae-/fKpfOPusNLeaDnXW2y30x983fk\"",
+   "modified": "Sat, 19 Dec 2026 04:30:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd9b-WhmG+64YTzUkxrzE8jXSIh/J30M\"",
-   "modified": "Sat, 19 Dec 2026 04:17:40 GMT",
+   "etag": "W/\"8dd9b-+9ryBtWXHr1vO0bKvoY4TYzFzc8\"",
+   "modified": "Sat, 19 Dec 2026 04:25:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -2937,7 +2937,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T04:20:27Z",
+   "last_try_at": "2026-12-19T04:30:32Z",
    "alerted": false
   }
  },
@@ -3285,7 +3285,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 76,
+    "clasificacion": 77,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8312,6 +8312,16 @@
   {
    "title": "Un '9' al 2026 del Barça de Flick",
    "at": "2026-12-19T04:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El gol de Leo Messi con el escudo",
+   "at": "2026-12-19T04:30:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La magia del Nou Sardenya",
+   "at": "2026-12-19T04:30:32Z",
    "status": "descartada"
   }
  ],
