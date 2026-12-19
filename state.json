@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T14:15:11Z",
+ "updated_at": "2026-12-19T14:21:21Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 1,
@@ -3300,7 +3300,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3316,7 +3316,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -4097,11 +4097,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27fb5-v8Rm/WzJoDAYPxiqo5GVi6JP+nc\"",
-   "modified": "Sat, 19 Dec 2026 14:13:41 GMT",
+   "etag": "W/\"27fb5-JQTpK90b5jeRaopidSE1Jz/m8po\"",
+   "modified": "Sat, 19 Dec 2026 14:20:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "ole": {
@@ -4109,7 +4109,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "marca": {
@@ -4117,15 +4117,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a77b-E62Mpl/JhOCkNYIT3uxGdsZLyp8\"",
+   "etag": "W/\"a77c-uEdLbhcsu70dzIbm9kIdks12t1o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "espn": {
@@ -4141,7 +4141,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "as_int": {
@@ -4149,7 +4149,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4157,7 +4157,7 @@
    "modified": "Sat, 19 Dec 2026 14:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "bbc": {
@@ -4165,23 +4165,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19b2f-PZHf3FSeJuZSWOzSthMsZ60lVyI\"",
-   "modified": "Sat, 19 Dec 2026 14:13:55 GMT",
+   "etag": "W/\"19b2f-9UsMrXRSYceiG5jC80n+ZM++s5s\"",
+   "modified": "Sat, 19 Dec 2026 14:20:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a10c-lLQ9HOoIHrvj4i6IdTggRrsqXjo\"",
-   "modified": "Sat, 19 Dec 2026 14:09:28 GMT",
+   "etag": "W/\"8796b-All4tE8VJpUGeLMun9ZzQTyfAkA\"",
+   "modified": "Sat, 19 Dec 2026 14:16:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   },
   "apf_news": {
@@ -4189,7 +4189,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:13:51Z",
+   "last_try_at": "2026-12-19T14:21:19Z",
    "alerted": false
   }
  },
@@ -4201,7 +4201,7 @@
   "breaker:NOTICIA": "2026-12-18T18:10:29Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-18T14:11:02Z",
+  "meta_rate_limit": "2026-12-19T14:21:18Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -5859,13 +5859,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-18T18:08:24Z",
+ "publish_blocked_until": "2026-12-19T14:31:18Z",
  "recent_titles": [
-  {
-   "title": "El mensaje de la madre de Arruabarrena que le sacó una sonrisa al DT de Boca",
-   "at": "2026-12-17T14:21:13Z",
-   "status": "descartada"
-  },
   {
    "title": "Matheus Cunha: los motivos de la crisis del Manchester United, el mensaje de Pochettino y el desafío de levantar ante Arsenal",
    "at": "2026-12-17T14:30:33Z",
@@ -10010,8 +10005,7 @@
  },
  "news_pending": [],
  "rate_limit_hits": [
-  "2026-12-18T16:01:15Z",
-  "2026-12-18T17:08:24Z"
+  "2026-12-19T14:21:18Z"
  ],
  "collab_pending": 1,
  "pedidos_voz": {},
