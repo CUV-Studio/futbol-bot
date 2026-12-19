@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T17:50:40Z",
+ "updated_at": "2026-12-19T18:03:36Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040087,
+  "ia_costo_lista_usd": 0.04089,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 52
+  "news_classified": 53
  },
  "tasks": {
   "maintenance": {
@@ -61,9 +61,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
-   "last_attempt_at": "2026-12-18T18:00:45Z"
+   "last_attempt_at": "2026-12-19T18:00:46Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-18",
@@ -153,7 +153,7 @@
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002494150,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-19T15:00:00Z",
     "hora_py": "12:00",
     "fecha_py": "sábado 19/12",
@@ -179,8 +179,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "penalties": null,
     "women": false
@@ -193,7 +193,7 @@
    "paraguayo": false,
    "last_poll_at": null,
    "kickoff_utc": "2026-12-19T17:30:00Z",
-   "status": "NS",
+   "status": "1H",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "finished_seen_at": null,
@@ -202,7 +202,7 @@
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002494151,
-    "status": "NS",
+    "status": "1H",
     "kickoff_utc": "2026-12-19T17:30:00Z",
     "hora_py": "14:30",
     "fecha_py": "sábado 19/12",
@@ -228,8 +228,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     },
     "penalties": null,
     "women": false
@@ -251,7 +251,7 @@
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002494154,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-19T15:00:00Z",
     "hora_py": "12:00",
     "fecha_py": "sábado 19/12",
@@ -277,8 +277,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "penalties": null,
     "women": false
@@ -295,7 +295,7 @@
    "home": "Barcelona",
    "away": "Real Sociedad",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-19",
    "data": {
@@ -338,18 +338,18 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T17:50:35Z",
+   "last_poll_at": "2026-12-19T18:03:24Z",
    "kickoff_utc": "2026-12-19T15:15:00Z",
    "status": "FT",
    "home": "Valencia",
    "away": "Espanyol",
    "finished_seen_at": "2026-12-19T17:50:35Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002506331,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-19T15:15:00Z",
     "hora_py": "12:15",
     "fecha_py": "sábado 19/12",
@@ -375,8 +375,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 2
     },
     "penalties": null,
     "women": false
@@ -398,7 +398,7 @@
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002506332,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-19T13:00:00Z",
     "hora_py": "10:00",
     "fecha_py": "sábado 19/12",
@@ -424,8 +424,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 0
     },
     "penalties": null,
     "women": false
@@ -727,114 +727,6 @@
   }
  },
  "jobs": {
-  "NEWS:c78fa91a413f6413a8d57114b817935ed081b129": {
-   "dedupe_key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-17T14:18:09Z",
-   "updated_at": "2026-12-17T17:53:10Z",
-   "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
-   "priority_score": 77,
-   "high": false,
-   "expires_at": "2026-12-17T20:30:33Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Cerveza en los estadios",
-      "cuerpo": "Javier Tebas habló sobre la venta de cerveza de cara al Mundial de 2030.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El debate por la venta",
-      "cuerpo": "El presidente de LaLiga afirmó que están en desventaja y se necesita una excepción para el torneo.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Ingresos millonarios",
-      "cuerpo": "La FIFA busca mantener las ventas como ocurrió en la edición de 2026.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.",
-    "hashtags": [
-     "Mundial2030",
-     "JavierTebas",
-     "LaLiga",
-     "España",
-     "FútbolInternacional",
-     "FIFA"
-    ],
-    "datos_usados": [
-     "Declaraciones de Javier Tebas sobre la venta de cerveza",
-     "Mundial de 2030 organizado por España, Portugal y Marruecos",
-     "Datos de ingresos por cerveza en el Mundial de 2026"
-    ]
-   },
-   "data": {
-    "title": "Javier Tebas y la venta de cerveza en los estadios: \"Estamos en desventaja\"",
-    "summary": "El Mundial de 2030 que organizan España , Portugal y Marruecos está a la vuelta de la esquina y la FIFA ya va dando pasos adelante en las sedes para confirmar que todo va en el punto en el que debe ir.&nbsp;",
-    "source_label": "Último momento",
-    "fuentes": [
-     "mundo_deportivo"
-    ],
-    "categoria": "otro",
-    "entidades": [
-     "Mundial"
-    ],
-    "published": "2026-12-17T13:34:25Z",
-    "texto_fuente": "El Mundial de 2030 que organizan España, Portugal y Marruecos está a la vuelta de la esquina y la FIFA ya va dando pasos adelante en las sedes para confirmar que todo\nEl Mundial de 2030 que organizan España , Portugal y Marruecos está a la vuelta de la esquina y la FIFA ya va dando pasos adelante en las sedes para confirmar que todo va en el punto en el que debe ir.\nActualmente el gran debate es donde se jugará la final. Marruecos está haciendo una fuerte presión a la FIFA para que sea en el estadio Hassan II que se está construyendo en Casablanca, que será el que tendrá más capacidad del mundo con 120.000 asientos , más que el Santiago Bernabéu (84.000) y el Spotify Camp Nou una vez esté terminado (105.000) .\nMientras se da este debate, hay otro menor que ocupa casi en exclusiva al fútbol español: el consumo de cervezas en los estadios. Una norma que se retoma a octubre de 1990, cuando en la Ley 10/1990 del 15 de octubre se prohibió la venta y consumo de alcohol en instalaciones donde se llevaba a cabo prácticas deportivas. Algo que se reforzó en julio del 2007 en el BOE.\nUna norma que parece que deberá quedar en suspense durante el Mundial, que obliga al país organizador a vender cerveza con graduación y que cuenta con el visto bueno de personalidades como Javier Tebas.\n\"Hombre claro. Es verdad, es una de las condiciones para tener el Mundial. Tendrá que haber una excepción o hacer algo. Queremos que se venda como sucede en la mayoría de espectáculos deportivos de Europa. Estamos en una franca desventaja\" , declaró el presidente de LaLiga en unas declaraciones que recogió El Chiringuito.\nLa venta de cerveza no es un tema menor para la FIFA, que es consciente que es una gran fuente de ingresos en una competición como el Mundial, como se refleja en los datos que se manejan de la edición de este 2026 de Estados Unidos, México y Canadá.\nSegún las estadísticas, se vendieron un total de 5,5 millones de cervezas , una media de 52.000 por encuentro y a un precio de entre 16-18$. Eso se traduce en unos ingresos por la venta de cerveza de unos 82 millones de euros , cifra a la que no va a renunciar la FIFA en el Mundial de 2030.",
-    "fuente": "Mundo Deportivo",
-    "link": "https://www.mundodeportivo.com/futbol/mundial/20261217/1004264240/javier-tebas-presidente-laliga-claro-quiero-venda-cerveza-estadios-unica-liga-europa-no-desventaja.html",
-    "women": false
-   },
-   "caption_ig": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Mundial2030 #JavierTebas #LaLiga #España #FútbolInternacional #FIFA\n\n📷 Fotos (editadas): autor desconocido (Public domain); Josepabloply (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Mundial2030 #JavierTebas #LaLiga\n\n📷 Fotos (editadas): autor desconocido (Public domain); Josepabloply (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "D4CF",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_c78fa91a413f6413a8d57114b817935ed081b129/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_c78fa91a413f6413a8d57114b817935ed081b129/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_c78fa91a413f6413a8d57114b817935ed081b129/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-c78fa91a413f6413a8d57114b817935ed081b129/1-1797517098.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-c78fa91a413f6413a8d57114b817935ed081b129/2-1797517100.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/NEWS-c78fa91a413f6413a8d57114b817935ed081b129/3-1797517102.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_attempts_date_py": "2026-12-17",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "d4cf574ac258",
-   "approval_msg_id": 819,
-   "approval_sent_at": "2026-12-17T14:18:26Z",
-   "approval_decided_at": "2026-12-17T14:30:33Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31": {
    "dedupe_key": "NEWS:dda43c9e3eec5d0abb600d93d2901fa2cd9ead31",
    "pillar": "NOTICIA",
@@ -3569,6 +3461,62 @@
    }
   },
   {
+   "dedupe_key": "PREVIA:10002506329",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-19T19:45:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:10002506329",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-19T19:45:00Z",
+    "title": "Barcelona vs Real Sociedad",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 10002506329,
+     "status": "NS",
+     "kickoff_utc": "2026-12-19T20:00:00Z",
+     "hora_py": "17:00",
+     "fecha_py": "sábado 19/12",
+     "date_py": "2026-12-19",
+     "venue": "Spotify Camp Nou",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133739,
+      "name": "Barcelona",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
+     },
+     "away": {
+      "id": 133724,
+      "name": "Real Sociedad",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": null,
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 10002506329
+    }
+   }
+  },
+  {
    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
    "pillar": "JORNADA",
    "priority_score": 65,
@@ -3924,6 +3872,144 @@
     "n_slides": 3,
     "meta": {
      "fixture_id": 10002494150
+    }
+   }
+  },
+  {
+   "dedupe_key": "POST:10002506331",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-19T23:50:35Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002506331",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-19T23:50:35Z",
+    "title": "Valencia 0-2 Espanyol",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002506331,
+     "status": "FT",
+     "kickoff_utc": "2026-12-19T15:15:00Z",
+     "hora_py": "12:15",
+     "fecha_py": "sábado 19/12",
+     "date_py": "2026-12-19",
+     "venue": "Estadio de Mestalla",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133725,
+      "name": "Valencia",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
+     },
+     "away": {
+      "id": 133734,
+      "name": "Espanyol",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
+     },
+     "goals": {
+      "home": 0,
+      "away": 2
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "9",
+       "type": "goal",
+       "player": "Roberto Fernández",
+       "team": "away",
+       "assist": "Bryan Zaragoza"
+      },
+      {
+       "minute": "45",
+       "type": "own_goal",
+       "player": "José Copete",
+       "team": "away"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "32",
+       "player": "César Tárrega Requeni",
+       "team": "home"
+      },
+      {
+       "minute": "37",
+       "player": "Umar Sadiq",
+       "team": "home"
+      },
+      {
+       "minute": "45",
+       "player": "Luis Rioja",
+       "team": "home"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Barcelona",
+       "team_id": 133739,
+       "points": 48,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Real Madrid",
+       "team_id": 133738,
+       "points": 40,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Atlético Madrid",
+       "team_id": 133729,
+       "points": 35,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Real Betis",
+       "team_id": 133722,
+       "points": 31,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Sevilla",
+       "team_id": 133735,
+       "points": 26,
+       "played": 16,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002506331
     }
    }
   },
@@ -4927,19 +5013,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22e0f-Lh6KY8A6fZv2kJGBnSmI8ZWK15A\"",
-   "modified": "Sat, 19 Dec 2026 17:50:02 GMT",
+   "etag": "W/\"223df-Myn24BQ7Qup3u4CK331DVwCkZgI\"",
+   "modified": "Sat, 19 Dec 2026 18:00:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2362-vvPOcNiEV2E3evwK8mZaIDraaTc\"",
+   "etag": "W/\"2353-bA/kklE4VFW6lBDc3vC8nCGtaZ0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "marca": {
@@ -4947,15 +5033,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9d64-8wR1RywTnrHvh/cecIO7x05Tov0\"",
+   "etag": "W/\"9bf3-aOJVD5ekMrSJ7Pyj0HeRhixtKjs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "espn": {
@@ -4971,23 +5057,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"432a-pq/zynVynnziUPrhhRhVuig5c40\"",
+   "etag": "W/\"417b-6RMLLwdVliuUl3jJr6PCDMiOMNE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4bc5d6467c5a685dff4ab47d81423b9b\"",
-   "modified": "Sat, 19 Dec 2026 17:30:25 GMT",
+   "etag": "W/\"ab949d9364398ba4424afc52629d7d82\"",
+   "modified": "Sat, 19 Dec 2026 18:00:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4995,23 +5081,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1484b-NPU60S9hlDnlIn8LTsGA1vI69mY\"",
-   "modified": "Sat, 19 Dec 2026 17:50:38 GMT",
+   "etag": "W/\"13e1b-vcQaBVWmF5QQF2KVpMf6ci9jsno\"",
+   "modified": "Sat, 19 Dec 2026 18:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a855-HH5Hzd89p5/tV+IeLAnWX9uBt1M\"",
-   "modified": "Sat, 19 Dec 2026 17:48:57 GMT",
+   "etag": "W/\"8b4cc-3SuZfsWKyt3rgXFY3lgb1xvac+0\"",
+   "modified": "Sat, 19 Dec 2026 18:02:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5019,7 +5105,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:50:36Z",
+   "last_try_at": "2026-12-19T18:03:33Z",
    "alerted": false
   }
  },
@@ -5437,7 +5523,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 26
+    "clasificacion": 27
    },
    "gemini-3.8-flash": {
     "redaccion": 3
@@ -6827,186 +6913,6 @@
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Sportivo Luqueño presenta su primera incorporación",
-   "at": "2026-12-17T17:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sorteo Copa Libertadores 2027: El rival de Recoleta FC en Fase 1",
-   "at": "2026-12-17T17:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Ávila-Real Madrid hoy, en directo: previa de la Copa del Rey, en vivo",
-   "at": "2026-12-17T17:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Andorra - Tenerife, en directo: Copa del Rey, en vivo hoy",
-   "at": "2026-12-17T17:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vondrousova estalla por no poder asistir al Abierto de Australia como espectadora",
-   "at": "2026-12-17T17:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Programa de los cuartos de final del Nacional Interligas",
-   "at": "2026-12-17T17:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "MotoGP: Raúl Fernández reemplaza a Marc Márquez en Ducati",
-   "at": "2026-12-17T17:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Recoleta FC anuncia el fichaje de Diego Churín",
-   "at": "2026-12-17T17:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ex Boca que lamentó su salida del club: \"Hoy hubiera buscado que sea de otra manera\"",
-   "at": "2026-12-17T17:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El emotivo fin de ciclo en el River Camp después de más de dos décadas",
-   "at": "2026-12-17T17:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sorteo Copa Libertadores 2027: Libertad, ¿vs. Recoleta FC en...?",
-   "at": "2026-12-17T17:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia llega a un acuerdo con Fernando Cardozo",
-   "at": "2026-12-17T17:50:38Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "San Lorenzo llegó a un acuerdo con Facundo Farías",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Comenzó la era Nakis en Independiente: las urgencias y los desafíos que tiene por delante",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sigue el escándalo por el caso Balogun: Bélgica analiza acciones legales contra la FIFA",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Copa Libertadores 2027: equipos clasificados, sorteo, fechas y qué se sabe",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Puigdemont, homenaje a Maragall y Marc Márquez en el Barça-Real Sociedad",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El histórico de River que suena para sumarse al cuerpo técnico de Ponzio",
-   "at": "2026-12-17T17:53:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Indignación en la Premier con los ‘fichajes’ del City",
-   "at": "2026-12-17T17:53:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El importante cambio que anunció la Conmebol para la próxima edición de la Copa Libertadores",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Champions League Femenina: finalizó la fase de liga, quiénes están en cuartos y quiénes jugarán playoffs",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tensión en el entrenamiento del Bayern: un hombre trepó una torre y exigió hablar con Kimmich y Kompany",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los cambios en las listas de buena fe de Libertadores y Sudamericana a partir de los casos Rojo y River en 2026",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¡Mamma mia, Salma Paralluelo! El golazo de la española que se cuela entre los mejores del año",
-   "at": "2026-12-17T17:53:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arnau Ortiz, rival y futurible",
-   "at": "2026-12-17T18:03:14Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos jugadoras del Bayern y una del Real Madrid, en el once de la jornada de Champions",
-   "at": "2026-12-17T18:03:14Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El vídeo del Real Ávila para jugar contra el Real Madrid",
-   "at": "2026-12-17T18:03:14Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un apellido histórico del Getafe viaja a Ámsterdam para medirse al Ajax de Míchel",
-   "at": "2026-12-17T18:03:14Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Santaní cumple su novena jornada de preparación",
-   "at": "2026-12-17T18:03:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Inquietud en Independiente: deuda millonaria, cambio de presidente...",
-   "at": "2026-12-17T18:03:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arbeloa ve peligrar su cabeza",
-   "at": "2026-12-17T18:03:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-   "at": "2026-12-17T18:03:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ferran Torres, más tiburón que nunca: alcanza una cifra redonda e iguala un hito de Ronaldo",
-   "at": "2026-12-17T18:03:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis busca su segunda victoria en el nuevo San Mamés",
-   "at": "2026-12-17T18:03:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Manchester United busca reforzarse con un compañero de Cristiano en el Al Nassr",
-   "at": "2026-12-17T18:03:14Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bache para Demichelis",
-   "at": "2026-12-17T18:03:14Z",
-   "status": "descartada"
-  },
   {
    "title": "Football Daily",
    "at": "2026-12-17T18:11:21Z",
@@ -10870,6 +10776,26 @@
   {
    "title": "Resumen y goles del Manchester City vs Hull City, jornada 16 de Premier League",
    "at": "2026-12-19T17:50:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Valencia vs. Espanyol, jornada 17 de LaLiga EA Sports",
+   "at": "2026-12-19T18:03:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Una ‘manita’ para despedir el año",
+   "at": "2026-12-19T18:03:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El agente de Livakovic desmiente que el portero piense en salir: \"Está muy feliz allí\"",
+   "at": "2026-12-19T18:03:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La deseada renovación de Patri, al caer",
+   "at": "2026-12-19T18:03:33Z",
    "status": "descartada"
   }
  ],
