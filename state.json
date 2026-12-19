@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T14:21:21Z",
+ "updated_at": "2026-12-19T14:30:47Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:20:53Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.024923,
+  "ia_costo_lista_usd": 0.026175,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 37
+  "news_classified": 39
  },
  "tasks": {
   "maintenance": {
@@ -3087,7 +3087,7 @@
    "title": "El Barcelona de los seis títulos",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2026-12-19T15:30:00Z",
+   "expires_at": "2026-12-19T20:30:42Z",
    "topic_key": "barcelona-estudiantes-2009",
    "entity": "club-barcelona",
    "template": "historia",
@@ -3195,11 +3195,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "acfb36b5db91",
    "approval_msg_id": 1334,
    "approval_sent_at": "2026-12-19T14:11:03Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T14:30:42Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -4092,24 +4092,51 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "MONITOR:recoleta:fichajes:20261219",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
+    "r": "ok",
+    "at": "2026-12-19T14:20:31Z",
+    "ents": [],
+    "feeds": [
+     "ABC Color",
+     "D10"
+    ],
+    "topic": "py-recoleta-fichajes",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "PREVIA:10002494154",
+    "pilar": "PREVIA",
+    "titulo": "Manchester City vs Hull City",
+    "r": "ok",
+    "at": "2026-12-19T14:20:32Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27fb5-JQTpK90b5jeRaopidSE1Jz/m8po\"",
-   "modified": "Sat, 19 Dec 2026 14:20:51 GMT",
+   "etag": "W/\"27fb5-n5cEm9nmyaxJkGferJrbwMirleg\"",
+   "modified": "Sat, 19 Dec 2026 14:28:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"223d-f5OvxxVKgmlLCF3WHVMdIMtqGpQ\"",
+   "etag": "W/\"232f-QK1gOXTBjiiJTpjkv+NOYHFA+hA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "marca": {
@@ -4117,15 +4144,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a77c-uEdLbhcsu70dzIbm9kIdks12t1o\"",
+   "etag": "W/\"a78d-NJh+N365z9A9mGvlI23eeyBBZc4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "espn": {
@@ -4141,23 +4168,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"442e-6hhWg/01Gk/CmJPmwdc/IPZh/4A\"",
+   "etag": "W/\"442d-q8XSV/XjHWfOdJonB78o7EnzWVk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"17116b4093feb91a55ec116589d225cf\"",
-   "modified": "Sat, 19 Dec 2026 14:00:11 GMT",
+   "etag": "W/\"a8e7006ca774fdce16e88759fc2a9d0d\"",
+   "modified": "Sat, 19 Dec 2026 14:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4165,23 +4192,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19b2f-9UsMrXRSYceiG5jC80n+ZM++s5s\"",
-   "modified": "Sat, 19 Dec 2026 14:20:23 GMT",
+   "etag": "W/\"19b2f-ZGWj3wr7g40gbazQkNdVEsWESes\"",
+   "modified": "Sat, 19 Dec 2026 14:27:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8796b-All4tE8VJpUGeLMun9ZzQTyfAkA\"",
-   "modified": "Sat, 19 Dec 2026 14:16:53 GMT",
+   "etag": "W/\"87980-Vm4fJivcGg0VJgfXN6O+LrIcThA\"",
+   "modified": "Sat, 19 Dec 2026 14:30:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4189,7 +4216,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T14:21:19Z",
+   "last_try_at": "2026-12-19T14:30:42Z",
    "alerted": false
   }
  },
@@ -4537,7 +4564,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 16
+    "clasificacion": 17
    },
    "gemini-3.8-flash": {
     "redaccion": 1
@@ -5861,16 +5888,6 @@
  },
  "publish_blocked_until": "2026-12-19T14:31:18Z",
  "recent_titles": [
-  {
-   "title": "Matheus Cunha: los motivos de la crisis del Manchester United, el mensaje de Pochettino y el desafío de levantar ante Arsenal",
-   "at": "2026-12-17T14:30:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿Ritmo de campeón o piernas frescas? El curioso contraste entre River y Belgrano y qué pesará más en el Kempes",
-   "at": "2026-12-17T14:30:33Z",
-   "status": "descartada"
-  },
   {
    "title": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones de euros",
    "at": "2026-12-17T14:31:05Z",
@@ -9655,6 +9672,46 @@
    "title": "A qué hora juega hoy River vs. Belgrano y por dónde se puede ver EN VIVO el Trofeo de Campeones",
    "at": "2026-12-19T14:13:55Z",
    "status": "descartada"
+  },
+  {
+   "title": "De la mano de Muller y un ex Boca, Vancouver Whitecaps se consagró campeón de la MLS: segundo canadiense en conseguirlo",
+   "at": "2026-12-19T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Burgos - Girona, en directo | LaLiga Hypermotion: Segunda división de fútbol",
+   "at": "2026-12-19T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ceuta - Eibar, en directo | LaLiga Hypermotion de fútbol: Segunda división",
+   "at": "2026-12-19T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Éste es el once del Espanyol para intentar asaltar Mestalla",
+   "at": "2026-12-19T14:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-0: El Bilbao Athletic se tiene que conformar con un punto jugando con uno más",
+   "at": "2026-12-19T14:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real quiere cerrar 2026 con una victoria que ilusione en su estreno copero",
+   "at": "2026-12-19T14:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ex arquero europeo que aprovechó para conocer Mendoza antes de la despedida de Tevez",
+   "at": "2026-12-19T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mbappé y Aubameyang, una década a toda velocidad",
+   "at": "2026-12-19T14:30:42Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10080,7 +10137,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378575,
+ "tg_update_offset": 960378576,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10209,7 +10266,7 @@
    "otro": 6
   },
   "bosquejo": {
-   "ok": 16,
+   "ok": 17,
    "foto": 1,
    "otro": 10
   },
