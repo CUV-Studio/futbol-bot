@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T15:14:11Z",
+ "updated_at": "2026-12-19T15:20:46Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
@@ -383,14 +383,14 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T15:14:06Z",
+   "last_poll_at": "2026-12-19T15:20:33Z",
    "kickoff_utc": "2026-12-19T13:00:00Z",
    "status": "FT",
    "home": "Sevilla",
    "away": "Racing de Santander",
    "finished_seen_at": "2026-12-19T15:14:06Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002506332,
@@ -3325,7 +3325,128 @@
    "errors": 2
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "POST:10002506332",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-19T21:14:06Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002506332",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-19T21:14:06Z",
+    "title": "Sevilla 4-0 Racing de Santander",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002506332,
+     "status": "FT",
+     "kickoff_utc": "2026-12-19T13:00:00Z",
+     "hora_py": "10:00",
+     "fecha_py": "sábado 19/12",
+     "date_py": "2026-12-19",
+     "venue": "Estadio Ramón Sánchez Pizjuán",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133735,
+      "name": "Sevilla",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
+     },
+     "away": {
+      "id": 133726,
+      "name": "Racing de Santander",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
+     },
+     "goals": {
+      "home": 4,
+      "away": 0
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "14",
+       "type": "goal",
+       "player": "Robert Ure",
+       "team": "home"
+      },
+      {
+       "minute": "34",
+       "type": "goal",
+       "player": "Rubén Vargas",
+       "team": "home",
+       "assist": "Jon Guridi"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "40",
+       "player": "Facundo González",
+       "team": "away"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 2,
+       "team": "Real Madrid",
+       "team_id": 133738,
+       "points": 40,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Atlético Madrid",
+       "team_id": 133729,
+       "points": 35,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Real Betis",
+       "team_id": 133722,
+       "points": 31,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Sevilla",
+       "team_id": 133735,
+       "points": 26,
+       "played": 16,
+       "highlight": true
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002506332
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4146,19 +4267,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"282d9-dxgI7PTE/qzMax+s7NnN8bGgleI\"",
-   "modified": "Sat, 19 Dec 2026 15:11:01 GMT",
+   "etag": "W/\"282d9-2mIX/LbeGCVv3DcmeRadBzD0hA8\"",
+   "modified": "Sat, 19 Dec 2026 15:18:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2308-tHTEOKKbnLkj4CUwtttx+Da73Ro\"",
+   "etag": "W/\"2308-lAGdCWf/Ktyt9owclnjne8Hf10A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "marca": {
@@ -4166,15 +4287,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a259-lqejKz28Xvh1BNyH/ibQP75MThg\"",
+   "etag": "W/\"a394-IbNgm4DaHtq044wyQBU7szOzZKw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "espn": {
@@ -4190,7 +4311,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "as_int": {
@@ -4198,7 +4319,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4206,7 +4327,7 @@
    "modified": "Sat, 19 Dec 2026 15:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4214,23 +4335,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b2bf-39vVBtIZFVfjmgZpvbBZvCFnm5A\"",
-   "modified": "Sat, 19 Dec 2026 15:13:18 GMT",
+   "etag": "W/\"1a5fa-nxnSmojNEusmvRzAQ/q5nIgP2SI\"",
+   "modified": "Sat, 19 Dec 2026 15:19:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88d1e-Uwir9uP5PgxOJSKn6/JKP0kyzpM\"",
-   "modified": "Sat, 19 Dec 2026 15:12:39 GMT",
+   "etag": "W/\"8898d-dvWW9UVBny+B6ePVyTh2eWqVoP8\"",
+   "modified": "Sat, 19 Dec 2026 15:14:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4238,7 +4359,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T15:14:06Z",
+   "last_try_at": "2026-12-19T15:20:42Z",
    "alerted": false
   }
  },
@@ -4306,7 +4427,7 @@
  },
  "standings_cache": {
   "140": {
-   "date_py": "2026-12-13",
+   "date_py": "2026-12-19",
    "raw": [
     {
      "league": {
@@ -4330,9 +4451,9 @@
           "id": 133738,
           "name": "Real Madrid"
          },
-         "points": 37,
+         "points": 40,
          "all": {
-          "played": 16
+          "played": 17
          }
         },
         {
@@ -9663,6 +9784,16 @@
   {
    "title": "Giráldez: \"El Atlético es un equipazo\"",
    "at": "2026-12-19T15:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Zaragoza - Hércules, en directo: Primera Federación hoy en vivo",
+   "at": "2026-12-19T15:20:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nervión sueña en grande",
+   "at": "2026-12-19T15:20:46Z",
    "status": "descartada"
   }
  ],
