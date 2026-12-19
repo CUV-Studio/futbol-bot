@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T18:55:46Z",
+ "updated_at": "2026-12-19T19:01:36Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.058528,
+  "ia_costo_lista_usd": 0.063161,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -48,8 +48,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 11,
-  "news_classified": 57
+  "approvals_sent": 12,
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -144,6 +144,11 @@
   },
   "relato_3_20": {
    "last_done_date_py": "2026-12-17",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "relato_5_16": {
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   }
@@ -4182,6 +4187,218 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002506331": {
+   "dedupe_key": "POST:10002506331",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T19:01:22Z",
+   "updated_at": "2026-12-19T19:01:28Z",
+   "title": "Valencia 0-2 Espanyol",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-19T23:50:35Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Espanyol venció 2-0 a Valencia",
+      "cuerpo": "Triunfo con valla invicta para la visita en el Estadio de Mestalla.",
+      "dato_destacado": "0-2"
+     },
+     {
+      "titulo": "Ventaja en la primera mitad",
+      "cuerpo": "Los goles llegaron antes del descanso para definir el encuentro de la Fecha 17.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La cima de la Liga Española",
+      "cuerpo": "Barcelona lidera con 48 puntos y Real Madrid es escolta con 40 tras 17 fechas.",
+      "dato_destacado": "Fecha 17"
+     }
+    ],
+    "caption": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.",
+    "hashtags": [
+     "LaLiga",
+     "Espanyol",
+     "Valencia",
+     "FútbolEspañol",
+     "Mestalla"
+    ],
+    "datos_usados": [
+     "Valencia 0-2 Espanyol",
+     "Estadio de Mestalla",
+     "Fecha 17",
+     "Gol de Roberto Fernández al minuto 9",
+     "Gol en contra de José Copete al minuto 45",
+     "Barcelona en puesto 1 con 48 puntos",
+     "Real Madrid en puesto 2 con 40 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002506331,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T15:15:00Z",
+    "hora_py": "12:15",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Estadio de Mestalla",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133725,
+     "name": "Valencia",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
+    },
+    "away": {
+     "id": 133734,
+     "name": "Espanyol",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
+    },
+    "goals": {
+     "home": 0,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "9",
+      "type": "goal",
+      "player": "Roberto Fernández",
+      "team": "away",
+      "assist": "Bryan Zaragoza"
+     },
+     {
+      "minute": "45",
+      "type": "own_goal",
+      "player": "José Copete",
+      "team": "away"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "32",
+      "player": "César Tárrega Requeni",
+      "team": "home"
+     },
+     {
+      "minute": "37",
+      "player": "Umar Sadiq",
+      "team": "home"
+     },
+     {
+      "minute": "45",
+      "player": "Luis Rioja",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 48,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 40,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 26,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Espanyol #Valencia #FútbolEspañol #Mestalla\n\n📷 Foto (editada): ZZ47 (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Espanyol #Valencia\n\n📷 Foto (editada): ZZ47 (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "772C",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506331/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506331/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506331/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506331/1-1797706888.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506331/2-1797706890.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506331/3-1797706892.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "772cbe4af901",
+   "approval_msg_id": 1392,
+   "approval_sent_at": "2026-12-19T19:01:36Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -4242,141 +4459,66 @@
    }
   },
   {
-   "dedupe_key": "POST:10002506331",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-19T23:50:35Z",
+   "dedupe_key": "RELATO:romerito-fifa-100:2026-12-19",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 45,
+   "expires_at": "2026-12-19T22:00:00Z",
    "high": false,
    "candidate": {
-    "dedupe_key": "POST:10002506331",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-19T23:50:35Z",
-    "title": "Valencia 0-2 Espanyol",
+    "dedupe_key": "RELATO:romerito-fifa-100:2026-12-19",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 45,
+    "expires_at": "2026-12-19T22:00:00Z",
+    "title": "Romerito, el paraguayo que eligió Pelé",
     "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
+    "topic_key": "romerito-fifa-100",
+    "entity": "jugador-romerito",
+    "template": "historia",
     "data": {
-     "fixture_id": 10002506331,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T15:15:00Z",
-     "hora_py": "12:15",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Estadio de Mestalla",
-     "city": null,
-     "league": {
-      "id": 140,
-      "name": "Spanish La Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "Spain"
-     },
-     "home": {
-      "id": 133725,
-      "name": "Valencia",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
-     },
-     "away": {
-      "id": 133734,
-      "name": "Espanyol",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
-     },
-     "goals": {
-      "home": 0,
-      "away": 2
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "9",
-       "type": "goal",
-       "player": "Roberto Fernández",
-       "team": "away",
-       "assist": "Bryan Zaragoza"
-      },
-      {
-       "minute": "45",
-       "type": "own_goal",
-       "player": "José Copete",
-       "team": "away"
-      }
+     "formato": "relato",
+     "serie": "leyenda",
+     "serie_label": "Leyendas",
+     "tema": "Romerito, el paraguayo que eligió Pelé",
+     "gancho": "De Sportivo Luqueño a la lista de los mejores de Pelé",
+     "pregunta": "¿Quién es el mejor jugador paraguayo de la historia?",
+     "facts": [
+      "Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.",
+      "Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.",
+      "En el New York Cosmos jugó con Beckenbauer y Carlos Alberto, e hizo el gol del triunfo en el Soccer Bowl 1980.",
+      "Con Fluminense ganó el Brasileirão 1984 y el Campeonato Carioca 1984 y 1985.",
+      "En 1985 fue elegido Futbolista Sudamericano del Año.",
+      "En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista."
      ],
-     "yellows": [
-      {
-       "minute": "32",
-       "player": "César Tárrega Requeni",
-       "team": "home"
-      },
-      {
-       "minute": "37",
-       "player": "Umar Sadiq",
-       "team": "home"
-      },
-      {
-       "minute": "45",
-       "player": "Luis Rioja",
-       "team": "home"
-      }
+     "titulos": [
+      "Hecho en Luque",
+      "Campeón de América",
+      "Junto a Beckenbauer",
+      "Ídolo en Fluminense",
+      "El mejor de América",
+      "Elegido por Pelé"
      ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Barcelona",
-       "team_id": 133739,
-       "points": 48,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Real Madrid",
-       "team_id": 133738,
-       "points": 40,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Atlético Madrid",
-       "team_id": 133729,
-       "points": 35,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Real Betis",
-       "team_id": 133722,
-       "points": 31,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Sevilla",
-       "team_id": 133735,
-       "points": 26,
-       "played": 16,
-       "highlight": false
-      }
+     "fuente": "Wikipedia",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Romerito",
+      "https://en.wikipedia.org/wiki/Romerito",
+      "https://en.wikipedia.org/wiki/Romerito",
+      "https://en.wikipedia.org/wiki/Romerito",
+      "https://en.wikipedia.org/wiki/Romerito",
+      "https://en.wikipedia.org/wiki/Romerito"
      ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
+     "fecha_datos": "",
+     "foto": "Romerito",
+     "equipo": null,
+     "entity": "jugador-romerito",
+     "fondos": [
+      "Estadio Defensores del Chaco",
+      "New York Cosmos 1980",
+      "Estádio do Maracanã"
+     ],
+     "topic_key": "romerito-fifa-100"
     },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002506331
-    }
+    "n_slides": 8,
+    "meta": {}
    }
   }
  ],
@@ -5212,19 +5354,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2194f-hj/Ybzz/rKBIQcbJx4V0asn7/7I\"",
-   "modified": "Sat, 19 Dec 2026 18:54:00 GMT",
+   "etag": "W/\"2194f-ieXrTwRK3eywlTVf6V9ntNV4GbM\"",
+   "modified": "Sat, 19 Dec 2026 18:58:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2331-3CRzrEh8xAVLf4+ifxDTrvxt7Fk\"",
+   "etag": "W/\"2331-Kom0NxP2H3DxXoGrMFvc6qvii84\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -5232,15 +5374,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9c91-RNZexnEO2YMq7vaWgFOg3d/3AZo\"",
+   "etag": "W/\"9c9e-NghOlA+/3Q2x2+6nUxcqCb1Gipw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -5256,23 +5398,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4040-UYfVY/Ee6WSWsdIyFuyScSPIK1Q\"",
+   "etag": "W/\"402e-BzVFwb1FJ3N53anPXBUOkhd2LN0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1680f5bcb645b5feed7b4b2225639110\"",
-   "modified": "Sat, 19 Dec 2026 18:30:22 GMT",
+   "etag": "W/\"70787cbec0a8f98b5b29e21dd767d3be\"",
+   "modified": "Sat, 19 Dec 2026 19:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -5280,23 +5422,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1338b-55xnJt1uKxeWH2TZn2vPllAKBaU\"",
-   "modified": "Sat, 19 Dec 2026 18:55:07 GMT",
+   "etag": "W/\"1338b-7mcPy+ZyWSYwAdZsaMcZsONaaS0\"",
+   "modified": "Sat, 19 Dec 2026 19:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a65f-UmJMrbogaGO5vo5gSgYeLIjsH18\"",
-   "modified": "Sat, 19 Dec 2026 18:54:22 GMT",
+   "etag": "W/\"8a999-MjLzMVM/TKsOpW9Jx6P8RKqGiKg\"",
+   "modified": "Sat, 19 Dec 2026 19:00:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -5304,7 +5446,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:55:03Z",
+   "last_try_at": "2026-12-19T19:00:38Z",
    "alerted": false
   }
  },
@@ -5724,10 +5866,10 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31
+    "clasificacion": 32
    },
    "gemini-3.8-flash": {
-    "redaccion": 10
+    "redaccion": 11
    }
   },
   "agotado": {},
@@ -7227,70 +7369,50 @@
      "Arsenal líder con 34 puntos y Manchester City segundo con 28"
     ]
    }
+  },
+  "1690aa3f0012a971f2b5a0d6d5a6413ce1a7801a": {
+   "at": "2026-12-19T19:01:22.364366+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Espanyol venció 2-0 a Valencia",
+      "cuerpo": "Triunfo con valla invicta para la visita en el Estadio de Mestalla.",
+      "dato_destacado": "0-2"
+     },
+     {
+      "titulo": "Ventaja en la primera mitad",
+      "cuerpo": "Los goles llegaron antes del descanso para definir el encuentro de la Fecha 17.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La cima de la Liga Española",
+      "cuerpo": "Barcelona lidera con 48 puntos y Real Madrid es escolta con 40 tras 17 fechas.",
+      "dato_destacado": "Fecha 17"
+     }
+    ],
+    "caption": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.",
+    "hashtags": [
+     "LaLiga",
+     "Espanyol",
+     "Valencia",
+     "FútbolEspañol",
+     "Mestalla"
+    ],
+    "datos_usados": [
+     "Valencia 0-2 Espanyol",
+     "Estadio de Mestalla",
+     "Fecha 17",
+     "Gol de Roberto Fernández al minuto 9",
+     "Gol en contra de José Copete al minuto 45",
+     "Barcelona en puesto 1 con 48 puntos",
+     "Real Madrid en puesto 2 con 40 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Una canción de Estopa, la banda sonora del Real Ávila para recibir al Real Madrid",
-   "at": "2026-12-17T19:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Ávila - Real Madrid, la previa en directo",
-   "at": "2026-12-17T19:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "FC Andorra - Tenerife, en directo | Copa del Rey",
-   "at": "2026-12-17T19:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Granada - Athletic Club, en directo | Copa del Rey",
-   "at": "2026-12-17T19:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aleñá pide paso en el Alavés de Quique tras su doblete en Girona: “Mi nivel tiene que ser este”",
-   "at": "2026-12-17T19:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cádiz - Sporting de Gijón, en directo | Copa del Rey",
-   "at": "2026-12-17T19:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jaime Mata recuerda su gol al Ajax: “Lo tengo hasta tatuado”",
-   "at": "2026-12-17T19:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Dimitri Payet bebía chupitos de ron antes de los entrenamientos y se presentaba oliendo alcohol\"",
-   "at": "2026-12-17T19:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Estos son los cinco canteranos que Mourinho se ha llevado a Ávila para la Copa",
-   "at": "2026-12-17T19:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Celta recupera al 'héroe' del Metropolitano",
-   "at": "2026-12-17T19:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Bayern espera la respuesta de Olise",
-   "at": "2026-12-17T19:00:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aperribay reclama más asistencia a Anoeta y premiará a los aficionados que acudan al estadio",
-   "at": "2026-12-17T19:00:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Antes de una nueva final, Ponzio se reunió con las Leyendas de River",
    "at": "2026-12-17T19:10:38Z",
@@ -11069,6 +11191,56 @@
   {
    "title": "Donnarumma slips up again to leave questions over Man City keeper",
    "at": "2026-12-19T18:55:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Valencia - Espanyol: las mejores imágenes del partidazo en Mestalla",
+   "at": "2026-12-19T19:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick tira de su once más potente para cerrar 2026",
+   "at": "2026-12-19T19:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Roma - Juventus, en directo | Serie A",
+   "at": "2026-12-19T19:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bryan Zaragoza: \"Disfrutemos de Roberto, que puede quedarnos poco\"",
+   "at": "2026-12-19T19:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sevilla - Racing Club: las mejores fotos de la goleada hispalense",
+   "at": "2026-12-19T19:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Quién es Marc Scuri, el ex canterano del Espanyol que ha debutado con gol en el Sevilla",
+   "at": "2026-12-19T19:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-2: El Eibar se reencuentra con la victoria en Ceuta ante un rival que queda muy tocado",
+   "at": "2026-12-19T19:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aguirre: \"El Espanyol nos superó en todo, soy el culpable de la derrota\"",
+   "at": "2026-12-19T19:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético se reencuentra con Juan Martínez Munuera",
+   "at": "2026-12-19T19:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Eder Sarabia sobre Edu Expósito: \"Podemos perderlo\"",
+   "at": "2026-12-19T19:00:38Z",
    "status": "descartada"
   }
  ],
