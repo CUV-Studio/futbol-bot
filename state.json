@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T07:40:42Z",
+ "updated_at": "2026-12-19T07:50:35Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008519,
+  "ia_costo_lista_usd": 0.00944,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 14
+  "news_classified": 16
  },
  "tasks": {
   "maintenance": {
@@ -2774,19 +2774,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31c1f-Y5B1/msLG4Uvsff+7beCx1gFa+Q\"",
-   "modified": "Sat, 19 Dec 2026 07:38:59 GMT",
+   "etag": "W/\"31c1f-brzD4bFNi1+zb4EiIkfGuv23fy8\"",
+   "modified": "Sat, 19 Dec 2026 07:50:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2231-PgEesn+38Z2kmtN0gPEuetb/IjI\"",
+   "etag": "W/\"2231-ZC4IbrN9dIPnRzgeUhOTQGul1Y0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "marca": {
@@ -2794,15 +2794,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9d59-TlBe2asegGcBPthoHaXfscMjA4A\"",
+   "etag": "W/\"9ec7-yxptThd1rY2kDs5OrxMJMvNrew4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "espn": {
@@ -2818,7 +2818,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "as_int": {
@@ -2826,7 +2826,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2834,7 +2834,7 @@
    "modified": "Sat, 19 Dec 2026 07:30:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "bbc": {
@@ -2842,23 +2842,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-1ItAXjzUi3KuaEC/OAmEhkT5pJY\"",
-   "modified": "Sat, 19 Dec 2026 07:32:26 GMT",
+   "etag": "W/\"1c6ae-dWzOlCnu8NC4MGRloXe8G2hz+4w\"",
+   "modified": "Sat, 19 Dec 2026 07:48:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd9b-mfrWdjOJ3IyQrg9pGNZPey8sy9A\"",
-   "modified": "Sat, 19 Dec 2026 07:37:36 GMT",
+   "etag": "W/\"8dd9b-v9LHd85sEsUWFjaINHAjc+r8jew\"",
+   "modified": "Sat, 19 Dec 2026 07:46:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -2866,7 +2866,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T07:40:39Z",
+   "last_try_at": "2026-12-19T07:50:31Z",
    "alerted": false
   }
  },
@@ -3214,7 +3214,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 84,
+    "clasificacion": 85,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8306,6 +8306,31 @@
   {
    "title": "La mejor versión de Jauregizar vuelve a salir a escena en el Athletic",
    "at": "2026-12-19T07:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los espejos de Endrick",
+   "at": "2026-12-19T07:50:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El cuentakilómetros de Giuliano echa humo",
+   "at": "2026-12-19T07:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los árbitros mejor pagados",
+   "at": "2026-12-19T07:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Si estás en tu sano juicio, no haces una entrada así”",
+   "at": "2026-12-19T07:50:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El increíble Hull",
+   "at": "2026-12-19T07:50:31Z",
    "status": "descartada"
   }
  ],
