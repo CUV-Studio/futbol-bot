@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T18:41:03Z",
+ "updated_at": "2026-12-19T18:51:33Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.050298,
+  "ia_costo_lista_usd": 0.054483,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -48,8 +48,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 9,
-  "news_classified": 55
+  "approvals_sent": 10,
+  "news_classified": 56
  },
  "tasks": {
   "maintenance": {
@@ -3784,6 +3784,210 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002508848": {
+   "dedupe_key": "POST:10002508848",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T18:51:19Z",
+   "updated_at": "2026-12-19T18:51:25Z",
+   "title": "Mainz 2-2 Köln",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-19T22:40:37Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate 2-2 en la Bundesliga",
+      "cuerpo": "Mainz y Köln igualaron en el MEWA ARENA por la fecha 14 del torneo alemán.",
+      "dato_destacado": "2-2"
+     },
+     {
+      "titulo": "Los goles del encuentro",
+      "cuerpo": "Tietz y Posch marcaron para el local, mientras que El Mala descontó en la primera etapa.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La cima del campeonato",
+      "cuerpo": "Borussia Dortmund lidera con 30 puntos, seguido por Bayern Munich con 29 y Bayer Leverkusen con 28.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.",
+    "hashtags": [
+     "Bundesliga",
+     "Mainz",
+     "Köln",
+     "FútbolAlemán",
+     "Alemania"
+    ],
+    "datos_usados": [
+     "Marcador final: Mainz 2 - 2 Köln",
+     "Fecha 14 de German Bundesliga",
+     "Estadio MEWA ARENA",
+     "Gol de Phillip Tietz al minuto 4",
+     "Gol de Stefan Posch al minuto 11",
+     "Gol de Said El Mala al minuto 21",
+     "Tabla: Borussia Dortmund 30 puntos, Bayern Munich 29 puntos, Bayer Leverkusen 28 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002508848,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T14:30:00Z",
+    "hora_py": "11:30",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "MEWA ARENA",
+    "city": null,
+    "league": {
+     "id": 78,
+     "name": "German Bundesliga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+     "round": "Fecha 14",
+     "season": "2026-2027",
+     "country": "Germany"
+    },
+    "home": {
+     "id": 133665,
+     "name": "Mainz",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fhm9v51552134916.png"
+    },
+    "away": {
+     "id": 133654,
+     "name": "Köln",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "4",
+      "type": "goal",
+      "player": "Phillip Tietz",
+      "team": "home",
+      "assist": "Phillipp Mwene"
+     },
+     {
+      "minute": "11",
+      "type": "goal",
+      "player": "Stefan Posch",
+      "team": "home",
+      "assist": "Eric Martel"
+     },
+     {
+      "minute": "21",
+      "type": "goal",
+      "player": "Said El Mala",
+      "team": "away",
+      "assist": "Jahmai Simpson-Pusey"
+     }
+    ],
+    "yellows": [],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Borussia Dortmund",
+      "team_id": 133650,
+      "points": 30,
+      "played": 13,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Bayern Munich",
+      "team_id": 133664,
+      "points": 29,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Bayer Leverkusen",
+      "team_id": 133666,
+      "points": 28,
+      "played": 13,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Freiburg",
+      "team_id": 133653,
+      "points": 27,
+      "played": 13,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "RB Leipzig",
+      "team_id": 134695,
+      "points": 22,
+      "played": 13,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.\n\n🔖 Guardalo para la charla de la semana.\n\n#Bundesliga #Mainz #Köln #FútbolAlemán #Alemania\n\n📷 Foto (editada): Martin Zeiller (Public domain) · Wikimedia Commons",
+   "caption_fb": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.\n\n🔖 Guardalo para la charla de la semana.\n\n#Bundesliga #Mainz #Köln\n\n📷 Foto (editada): Martin Zeiller (Public domain) · Wikimedia Commons",
+   "ref": "E02F",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002508848/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002508848/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002508848/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002508848/1-1797706285.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002508848/2-1797706287.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002508848/3-1797706288.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e02fe9c4ceed",
+   "approval_msg_id": 1384,
+   "approval_sent_at": "2026-12-19T18:51:33Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -3840,136 +4044,6 @@
     "n_slides": 1,
     "meta": {
      "fixture_id": 10002506329
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002508848",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-19T22:40:37Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002508848",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-19T22:40:37Z",
-    "title": "Mainz 2-2 Köln",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002508848,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T14:30:00Z",
-     "hora_py": "11:30",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "MEWA ARENA",
-     "city": null,
-     "league": {
-      "id": 78,
-      "name": "German Bundesliga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-      "round": "Fecha 14",
-      "season": "2026-2027",
-      "country": "Germany"
-     },
-     "home": {
-      "id": 133665,
-      "name": "Mainz",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/fhm9v51552134916.png"
-     },
-     "away": {
-      "id": 133654,
-      "name": "Köln",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
-     },
-     "goals": {
-      "home": 2,
-      "away": 2
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "4",
-       "type": "goal",
-       "player": "Phillip Tietz",
-       "team": "home",
-       "assist": "Phillipp Mwene"
-      },
-      {
-       "minute": "11",
-       "type": "goal",
-       "player": "Stefan Posch",
-       "team": "home",
-       "assist": "Eric Martel"
-      },
-      {
-       "minute": "21",
-       "type": "goal",
-       "player": "Said El Mala",
-       "team": "away",
-       "assist": "Jahmai Simpson-Pusey"
-      }
-     ],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Borussia Dortmund",
-       "team_id": 133650,
-       "points": 30,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Bayern Munich",
-       "team_id": 133664,
-       "points": 29,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Bayer Leverkusen",
-       "team_id": 133666,
-       "points": 28,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Freiburg",
-       "team_id": 133653,
-       "points": 27,
-       "played": 13,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "RB Leipzig",
-       "team_id": 134695,
-       "points": 22,
-       "played": 13,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002508848
     }
    }
   },
@@ -5066,19 +5140,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2194f-ufjDFzBWzZGcZ3T5CnW8H/e/VSg\"",
-   "modified": "Sat, 19 Dec 2026 18:40:30 GMT",
+   "etag": "W/\"2194f-yHPFpep3TBlhuFug+KJJXedObAY\"",
+   "modified": "Sat, 19 Dec 2026 18:47:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22e9-vM4+5DCGPgvgjw8B8rQGuPvLRAA\"",
+   "etag": "W/\"22dd-zEvsbzxQqVu5+JFFLN5F7cANGE4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "marca": {
@@ -5086,15 +5160,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9cb0-gU56JC0HomhyHlzIxAha8o2L8cI\"",
+   "etag": "W/\"9ca9-SAaSSDarI642E+1+uNmy2lHMYIE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "espn": {
@@ -5110,15 +5184,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41a7-vGDIA9wTlb+b6/zcMDQ2E4nAZEE\"",
+   "etag": "W/\"4040-UYfVY/Ee6WSWsdIyFuyScSPIK1Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5126,7 +5200,7 @@
    "modified": "Sat, 19 Dec 2026 18:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5134,31 +5208,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1338b-IdA/4At17mVDlmcIypTWeANLtfs\"",
-   "modified": "Sat, 19 Dec 2026 18:37:35 GMT",
+   "etag": "W/\"1338b-pUVD0f0xdnbYWpKmeA4PuSrqGbQ\"",
+   "modified": "Sat, 19 Dec 2026 18:49:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8cdad-/1y2GNd1rgiuWpxJZkZG3LeMUyI\"",
-   "modified": "Sat, 19 Dec 2026 18:37:05 GMT",
+   "etag": "W/\"8a65f-CuhrWbmeBNFqt8NoeVSFQnm4uus\"",
+   "modified": "Sat, 19 Dec 2026 18:50:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:40:49Z",
+   "last_try_at": "2026-12-19T18:50:36Z",
    "alerted": false
   }
  },
@@ -5578,10 +5652,10 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29
+    "clasificacion": 30
    },
    "gemini-3.8-flash": {
-    "redaccion": 8
+    "redaccion": 9
    }
   },
   "agotado": {},
@@ -7001,6 +7075,46 @@
      "Etihad Stadium",
      "Fecha 16 de English Premier League",
      "Manchester City puesto 2 con 28 puntos"
+    ]
+   }
+  },
+  "c8235b4c4f5563309370773a5175097e8e767329": {
+   "at": "2026-12-19T18:51:19.935902+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate 2-2 en la Bundesliga",
+      "cuerpo": "Mainz y Köln igualaron en el MEWA ARENA por la fecha 14 del torneo alemán.",
+      "dato_destacado": "2-2"
+     },
+     {
+      "titulo": "Los goles del encuentro",
+      "cuerpo": "Tietz y Posch marcaron para el local, mientras que El Mala descontó en la primera etapa.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La cima del campeonato",
+      "cuerpo": "Borussia Dortmund lidera con 30 puntos, seguido por Bayern Munich con 29 y Bayer Leverkusen con 28.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.",
+    "hashtags": [
+     "Bundesliga",
+     "Mainz",
+     "Köln",
+     "FútbolAlemán",
+     "Alemania"
+    ],
+    "datos_usados": [
+     "Marcador final: Mainz 2 - 2 Köln",
+     "Fecha 14 de German Bundesliga",
+     "Estadio MEWA ARENA",
+     "Gol de Phillip Tietz al minuto 4",
+     "Gol de Stefan Posch al minuto 11",
+     "Gol de Said El Mala al minuto 21",
+     "Tabla: Borussia Dortmund 30 puntos, Bayern Munich 29 puntos, Bayer Leverkusen 28 puntos"
     ]
    }
   }
@@ -10825,6 +10939,16 @@
   {
    "title": "El Atlético, atento a un 'descarte' del Manchester United",
    "at": "2026-12-19T18:40:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Racing sigue trabajando sin técnico y a la espera de Guillermo Barros Schelotto: ¿cuándo se suma?",
+   "at": "2026-12-19T18:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+   "at": "2026-12-19T18:50:36Z",
    "status": "descartada"
   }
  ],
