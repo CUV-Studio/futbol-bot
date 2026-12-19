@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T17:16:04Z",
+ "updated_at": "2026-12-19T17:20:53Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.037487,
+  "ia_costo_lista_usd": 0.038297,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 47
+  "news_classified": 48
  },
  "tasks": {
   "maintenance": {
@@ -3526,6 +3526,113 @@
  },
  "queue": [
   {
+   "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
+   "pillar": "JORNADA",
+   "priority_score": 65,
+   "expires_at": "2026-12-19T22:50:39Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
+    "pillar": "JORNADA",
+    "priority_score": 65,
+    "expires_at": "2026-12-19T22:50:39.818754Z",
+    "title": "Resultados · German Bundesliga",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "jornada",
+    "data": {
+     "fecha_py": "sábado 19/12",
+     "fixtures": [
+      {
+       "fixture_id": 10002508849,
+       "status": "FT",
+       "kickoff_utc": "2026-12-19T14:30:00Z",
+       "hora_py": "11:30",
+       "fecha_py": "sábado 19/12",
+       "date_py": "2026-12-19",
+       "venue": "BayArena",
+       "city": null,
+       "league": {
+        "id": 78,
+        "name": "German Bundesliga",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+        "round": "Fecha 14",
+        "season": "2026-2027",
+        "country": "Germany"
+       },
+       "home": {
+        "id": 133666,
+        "name": "Bayer Leverkusen",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
+       },
+       "away": {
+        "id": 133814,
+        "name": "Eintracht Frankfurt",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
+       },
+       "goals": {
+        "home": 4,
+        "away": 1
+       },
+       "penalties": null,
+       "women": false
+      },
+      {
+       "fixture_id": 10002508850,
+       "status": "FT",
+       "kickoff_utc": "2026-12-19T14:30:00Z",
+       "hora_py": "11:30",
+       "fecha_py": "sábado 19/12",
+       "date_py": "2026-12-19",
+       "venue": "WWK Arena",
+       "city": null,
+       "league": {
+        "id": 78,
+        "name": "German Bundesliga",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+        "round": "Fecha 14",
+        "season": "2026-2027",
+        "country": "Germany"
+       },
+       "home": {
+        "id": 133652,
+        "name": "Augsburg",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
+       },
+       "away": {
+        "id": 134551,
+        "name": "Paderborn",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
+       },
+       "goals": {
+        "home": 3,
+        "away": 2
+       },
+       "penalties": null,
+       "women": false
+      }
+     ],
+     "league": {
+      "id": 78,
+      "name": "German Bundesliga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+      "round": "Fecha 14",
+      "season": "2026-2027",
+      "country": "Germany"
+     },
+     "bajada": "Así terminaron los partidos"
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_ids": [
+      10002508849,
+      10002508850
+     ]
+    }
+   }
+  },
+  {
    "dedupe_key": "POST:10002508848",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -3696,109 +3803,45 @@
    }
   },
   {
-   "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
-   "pillar": "JORNADA",
-   "priority_score": 65,
-   "expires_at": "2026-12-19T22:50:39Z",
+   "dedupe_key": "NEWS:d9ef907bf5321543cc9440d895c321f8b6210546",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-19T23:11:35Z",
    "high": false,
    "candidate": {
-    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
-    "pillar": "JORNADA",
-    "priority_score": 65,
-    "expires_at": "2026-12-19T22:50:39.818754Z",
-    "title": "Resultados · German Bundesliga",
+    "dedupe_key": "NEWS:d9ef907bf5321543cc9440d895c321f8b6210546",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-19T23:11:35Z",
+    "title": "Haaland siempre muerde",
     "high": false,
     "topic_key": null,
     "entity": null,
-    "template": "jornada",
+    "template": "noticia",
     "data": {
-     "fecha_py": "sábado 19/12",
-     "fixtures": [
-      {
-       "fixture_id": 10002508849,
-       "status": "FT",
-       "kickoff_utc": "2026-12-19T14:30:00Z",
-       "hora_py": "11:30",
-       "fecha_py": "sábado 19/12",
-       "date_py": "2026-12-19",
-       "venue": "BayArena",
-       "city": null,
-       "league": {
-        "id": 78,
-        "name": "German Bundesliga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-        "round": "Fecha 14",
-        "season": "2026-2027",
-        "country": "Germany"
-       },
-       "home": {
-        "id": 133666,
-        "name": "Bayer Leverkusen",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
-       },
-       "away": {
-        "id": 133814,
-        "name": "Eintracht Frankfurt",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
-       },
-       "goals": {
-        "home": 4,
-        "away": 1
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002508850,
-       "status": "FT",
-       "kickoff_utc": "2026-12-19T14:30:00Z",
-       "hora_py": "11:30",
-       "fecha_py": "sábado 19/12",
-       "date_py": "2026-12-19",
-       "venue": "WWK Arena",
-       "city": null,
-       "league": {
-        "id": 78,
-        "name": "German Bundesliga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-        "round": "Fecha 14",
-        "season": "2026-2027",
-        "country": "Germany"
-       },
-       "home": {
-        "id": 133652,
-        "name": "Augsburg",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
-       },
-       "away": {
-        "id": 134551,
-        "name": "Paderborn",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
-       },
-       "goals": {
-        "home": 3,
-        "away": 2
-       },
-       "penalties": null,
-       "women": false
-      }
+     "title": "Haaland siempre muerde",
+     "summary": "Con dos goles del noruego, el Manchester City superó al Hull City para ponerse a tres puntos del Arsenal, que el domingo recibe al Manchester United. Los tigers son el 26º rival al que Haaland marca en la Premier League.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
      ],
-     "league": {
-      "id": 78,
-      "name": "German Bundesliga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-      "round": "Fecha 14",
-      "season": "2026-2027",
-      "country": "Germany"
-     },
-     "bajada": "Así terminaron los partidos"
+     "categoria": "resultado",
+     "entidades": [
+      "Erling Haaland",
+      "Manchester City",
+      "Hull City",
+      "Arsenal",
+      "Manchester United"
+     ],
+     "published": "2026-12-19T17:11:35Z",
+     "texto_fuente": "",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/",
+     "women": false
     },
     "n_slides": 1,
     "meta": {
-     "fixture_ids": [
-      10002508849,
-      10002508850
-     ]
+     "link": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/"
     }
    }
   }
@@ -4635,11 +4678,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2516a-0UZZKDMLkkwmt5J+NCH2NpXzT6s\"",
-   "modified": "Sat, 19 Dec 2026 17:12:35 GMT",
+   "etag": "W/\"2516a-nr0c3DGfrKlQpiSbPNU0AYVoFQU\"",
+   "modified": "Sat, 19 Dec 2026 17:20:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "ole": {
@@ -4647,7 +4690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "marca": {
@@ -4655,15 +4698,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9aff-2G5mr7SX4uFPJg/YYwOpbR2UWU4\"",
+   "etag": "W/\"9bd4-zFrn2U/LcweuRl7Ii1dkIcx38gQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "espn": {
@@ -4679,7 +4722,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "as_int": {
@@ -4687,7 +4730,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4695,7 +4738,7 @@
    "modified": "Sat, 19 Dec 2026 17:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "bbc": {
@@ -4703,31 +4746,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"151a4-xW/mMRE7kCipzmcprkAeSEkoVrE\"",
-   "modified": "Sat, 19 Dec 2026 17:14:33 GMT",
+   "etag": "W/\"151a4-Yu2LbP/ZF4NVUbSFBonE7jIMeu4\"",
+   "modified": "Sat, 19 Dec 2026 17:20:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b9c5-E5LWDjAd2d3fxE9mPwzMzF2ywLg\"",
-   "modified": "Sat, 19 Dec 2026 17:13:45 GMT",
+   "etag": "W/\"8ad38-lRTVhrzJ6rYUI7nmgXq7jZA4qGM\"",
+   "modified": "Sat, 19 Dec 2026 17:19:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T17:16:00Z",
+   "last_try_at": "2026-12-19T17:20:50Z",
    "alerted": false
   }
  },
@@ -5145,7 +5188,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 24
+    "clasificacion": 25
    },
    "gemini-3.8-flash": {
     "redaccion": 3
@@ -10484,6 +10527,26 @@
    "title": "Qué dicen en Chile sobre el pase de Carlos Palacios de Boca a Colo Colo",
    "at": "2026-12-19T17:16:04Z",
    "status": "descartada"
+  },
+  {
+   "title": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
+   "at": "2026-12-19T17:20:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sarabia da un repaso en Mestalla",
+   "at": "2026-12-19T17:20:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Haaland siempre muerde",
+   "at": "2026-12-19T17:20:53Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Haaland siempre muerde",
+   "at": "2026-12-19T17:20:50Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
