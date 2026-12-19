@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T06:00:43Z",
+ "updated_at": "2026-12-19T06:10:57Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002785,
+  "ia_costo_lista_usd": 0.004301,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 4
+  "news_classified": 7
  },
  "tasks": {
   "maintenance": {
@@ -2731,19 +2731,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31c1f-+jeXZ6bImBlRnArKVdUZTJDbngQ\"",
-   "modified": "Sat, 19 Dec 2026 05:58:16 GMT",
+   "etag": "W/\"31c1f-ogNx+CPw4ILV7imNzsm+Yga2IFk\"",
+   "modified": "Sat, 19 Dec 2026 06:08:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2231-YdffLac6r7M2Ob3GFeUMXekXprc\"",
+   "etag": "W/\"2231-eHsQfZFmS5fcaZYxAkB5sDxqDKc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "marca": {
@@ -2751,7 +2751,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "as": {
@@ -2759,7 +2759,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "espn": {
@@ -2775,7 +2775,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "as_int": {
@@ -2783,15 +2783,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1dce94df0e10a5b72a74050177fd545c\"",
-   "modified": "Sat, 19 Dec 2026 05:30:27 GMT",
+   "etag": "W/\"85eac638ced466e0e6f5a2238dc9ee65\"",
+   "modified": "Sat, 19 Dec 2026 06:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "bbc": {
@@ -2799,23 +2799,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-P3FQ4cuehYsp4m9Cy8jH+RE8kAE\"",
-   "modified": "Sat, 19 Dec 2026 05:59:25 GMT",
+   "etag": "W/\"1c6ae-3yV0Mqk7A3jJ+NKMjJUtnQ6qEaw\"",
+   "modified": "Sat, 19 Dec 2026 06:07:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd9b-XIBSzxfZbUVghVZ65yWXVr/PKyM\"",
-   "modified": "Sat, 19 Dec 2026 05:58:56 GMT",
+   "etag": "W/\"8dd9b-gmOWmie+FOCIhGZ0sknugNsSnDI\"",
+   "modified": "Sat, 19 Dec 2026 06:10:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   },
   "apf_news": {
@@ -2823,7 +2823,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T06:00:39Z",
+   "last_try_at": "2026-12-19T06:10:52Z",
    "alerted": false
   }
  },
@@ -3171,7 +3171,7 @@
   "dia": "2026-12-18",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 77,
+    "clasificacion": 78,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -4455,71 +4455,6 @@
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "El Ajax de Míchel, último tren para el Getafe",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sexta derrota europea seguida con un Sekulic muy perdido",
-   "at": "2026-12-17T06:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Operación retorno de Unai Nuñez",
-   "at": "2026-12-17T06:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Andorra quiere alargar su buena racha y colarse en octavos",
-   "at": "2026-12-17T06:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Demasiadas piedras en los buses y el agravio de las gafas",
-   "at": "2026-12-17T06:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Gabriel Jesus del Barça mejora al de City y Arsenal",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Barça de Flick, a una victoria del récord",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Este partido tiene un pase",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un 9 llamado Espí",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Athletic quiere dar otro sorbo copero en Granada",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Adeyemi toma el testigo del lesionado Lamine",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-3: Independiente Santa Fe, campeón en Colombia",
-   "at": "2026-12-17T06:10:36Z",
-   "status": "encolada"
-  },
-  {
-   "title": "1-3: Independiente Santa Fe, campeón en Colombia",
-   "at": "2026-12-17T06:10:31Z",
-   "status": "encolada"
-  },
   {
    "title": "El héroe del Athletic en la semifinal frente al Granada está listo para jugar",
    "at": "2026-12-17T06:30:45Z",
@@ -8208,6 +8143,66 @@
   {
    "title": "Un rival incómodo para la celebración del 'Pichichi' Raphinha",
    "at": "2026-12-19T05:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tres encuentros se juegan este sábado en el grupo 2 de Primera Federación",
+   "at": "2026-12-19T06:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuatro partido dan el pistoletazo de salida a la jornada 16 en Segunda Federación",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En Tercera, se avanzan dos partidos a este sábado",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las claves del Barça-Real Sociedad, por el Lobo Carrasco",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Osasuna y Villarreal, a olvidar el fracaso en Copa",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Una última alegría en la Nova Creu Alta para cerrar un 2026 inolvidable",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "San Mamés tiene la llave para que el Athletic sueñe con la Copa",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Girona busca en Burgos una reacción antes de despedir el año",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mestalla, última parada del Espanyol en 2026",
+   "at": "2026-12-19T06:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Riazor, una maldición para el Madrid que duró 18 años",
+   "at": "2026-12-19T06:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad busca despedir 2026 dando la sorpresa ante el rodillo del Barcelona",
+   "at": "2026-12-19T06:10:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El último partido del año",
+   "at": "2026-12-19T06:10:52Z",
    "status": "descartada"
   }
  ],
