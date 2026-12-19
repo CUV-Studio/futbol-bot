@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T12:30:38Z",
+ "updated_at": "2026-12-19T12:40:43Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.018206,
+  "ia_costo_lista_usd": 0.019417,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 30
+  "news_classified": 32
  },
  "tasks": {
   "maintenance": {
@@ -3698,24 +3698,42 @@
     "topic": "pele-tres-mundiales",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
+    "pilar": "NOTICIA",
+    "titulo": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
+    "r": "no",
+    "at": "2026-12-19T12:30:33Z",
+    "ents": [
+     "river",
+     "belgrano",
+     "boca"
+    ],
+    "feeds": [
+     "ole"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"30be1-nw3kTCprA5WVDyXgYDvdS44iMck\"",
-   "modified": "Sat, 19 Dec 2026 12:29:42 GMT",
+   "etag": "W/\"2e68a-yN6Z/ofWEhCV9Gnn1iJL9Qz/XIs\"",
+   "modified": "Sat, 19 Dec 2026 12:39:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2262-lYEn7Js9UaXtj5WgaX7aeog3Pdk\"",
+   "etag": "W/\"21c5-PlZgoUWtWXY5pkvlHtO+M0teymM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "marca": {
@@ -3723,7 +3741,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "as": {
@@ -3731,7 +3749,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "espn": {
@@ -3747,7 +3765,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "as_int": {
@@ -3755,15 +3773,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"dd44417cbc3d15e6d398d61982d05d30\"",
-   "modified": "Sat, 19 Dec 2026 12:00:21 GMT",
+   "etag": "W/\"ea9697d040f6c98722d5a6246c2147cb\"",
+   "modified": "Sat, 19 Dec 2026 12:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "bbc": {
@@ -3771,23 +3789,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1b670-aKVETvRFi/znUm2Hm8UiK/RqxG8\"",
-   "modified": "Sat, 19 Dec 2026 12:23:07 GMT",
+   "etag": "W/\"19cb1-4veh2qpm6LBNAg+A6Ra2ZUCV7UQ\"",
+   "modified": "Sat, 19 Dec 2026 12:38:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dc71-Fx6sKmjQQtBmllwizRzBPkpphWQ\"",
-   "modified": "Sat, 19 Dec 2026 12:30:22 GMT",
+   "etag": "W/\"8dc71-s7prdFqypHm0sqfuqqxZVhIF9PE\"",
+   "modified": "Sat, 19 Dec 2026 12:38:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -3795,7 +3813,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T12:30:35Z",
+   "last_try_at": "2026-12-19T12:40:39Z",
    "alerted": false
   }
  },
@@ -4143,7 +4161,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12
+    "clasificacion": 13
    }
   },
   "agotado": {},
@@ -5437,71 +5455,6 @@
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Oyarzabal y Óskarsson se juegan en Barcelona el trono goleador de la Real Sociedad en 2026",
-   "at": "2026-12-17T12:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Penya Blaugrana Chamartín promete \"bañarse en Cibeles\" si el Barça gana la Champions League",
-   "at": "2026-12-17T12:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Nuevo revés para Olise",
-   "at": "2026-12-17T12:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fran Escribá segura que el Valladolid estará luchando por el ascenso a final de temporada",
-   "at": "2026-12-17T12:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mestalla se le atraganta al Espanyol durante los últimos años",
-   "at": "2026-12-17T12:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Deschamps desmiente los rumores sobre su relación con Zidane: \"No tengo ningún problema con él\"",
-   "at": "2026-12-17T12:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lewandowski se ofrece al Bayern: \"Estaría encantado de ayudar\"",
-   "at": "2026-12-17T12:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis mira a Ávila y Granada antes del sorteo de Copa",
-   "at": "2026-12-17T12:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sebastián Ferreira firmó y tendrá otro ciclo en Libertad",
-   "at": "2026-12-17T12:30:37Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Fletcher has 'lot of potential' despite lack of United minutes",
-   "at": "2026-12-17T12:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "País por país, los 26 equipos que fueron campeones en Sudamérica",
-   "at": "2026-12-17T12:40:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liga Nacional: Quimsa sigue arriba tras otra victoria",
-   "at": "2026-12-17T12:40:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "River, hoy EN VIVO: la incógnita para el Trofeo de Campeones y más noticias de este jueves 17 de diciembre",
-   "at": "2026-12-17T12:40:29Z",
-   "status": "descartada"
-  },
   {
    "title": "El uno x uno del Vasco: Flores, Merentiel, Paredes, Herrera, los borrados y más...",
    "at": "2026-12-17T12:45:31Z",
@@ -9225,6 +9178,46 @@
   {
    "title": "La primera novela para 2027: cuál es la situación de Merentiel y por qué no hay charlas para renovar con Boca",
    "at": "2026-12-19T12:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid",
+   "at": "2026-12-19T12:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luqueño: Miguel Barreto va al fútbol ecuatoriano",
+   "at": "2026-12-19T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conflicto en puerta: ¿Ancelotti deja la selección de Brasil?",
+   "at": "2026-12-19T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De Old Trafford a Fuerte Apache: Tevez llevó a Evra y a Park Ji-sung al barrio antes de su despedida",
+   "at": "2026-12-19T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sevilla - Racing de Santander, en directo | Sigue el partido de LaLiga EA Sports, en vivo",
+   "at": "2026-12-19T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sabadell - Las Palmas, en directo | LaLiga Hypermotion de fútbol: Segunda división",
+   "at": "2026-12-19T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tres secretos privados de Klara Bühl",
+   "at": "2026-12-19T12:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El deseo de Simeone para 2027: \"Salud, siempre salud, y algún título\"",
+   "at": "2026-12-19T12:40:39Z",
    "status": "descartada"
   }
  ],
