@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T16:30:37Z",
+ "updated_at": "2026-12-19T16:40:49Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
@@ -142,9 +142,9 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-19T16:40:37Z",
    "kickoff_utc": "2026-12-19T15:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Bournemouth",
    "away": "Coventry City",
    "finished_seen_at": null,
@@ -240,9 +240,9 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-19T16:40:37Z",
    "kickoff_utc": "2026-12-19T15:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Manchester City",
    "away": "Hull City",
    "finished_seen_at": null,
@@ -436,12 +436,12 @@
    "league_name": "German Bundesliga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:10:54Z",
+   "last_poll_at": "2026-12-19T16:40:37Z",
    "kickoff_utc": "2026-12-19T14:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Mainz",
    "away": "Köln",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
@@ -485,12 +485,12 @@
    "league_name": "German Bundesliga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:10:54Z",
+   "last_poll_at": "2026-12-19T16:40:37Z",
    "kickoff_utc": "2026-12-19T14:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
@@ -534,12 +534,12 @@
    "league_name": "German Bundesliga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:10:54Z",
+   "last_poll_at": "2026-12-19T16:40:37Z",
    "kickoff_utc": "2026-12-19T14:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Augsburg",
    "away": "Paderborn",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
@@ -4357,19 +4357,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29558-tZb8LwrRWSZOMiEODRjTyFg91pg\"",
-   "modified": "Sat, 19 Dec 2026 16:28:21 GMT",
+   "etag": "W/\"283de-gQQCzR/Rn5iJJccuj5NSnh2Mxo8\"",
+   "modified": "Sat, 19 Dec 2026 16:40:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f1-H9MJ6r7Hgwjvd1Gkhkm76Zr+eCc\"",
+   "etag": "W/\"22f1-FYVAC6tCk+fbgqlV9ro611oBflU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "marca": {
@@ -4377,15 +4377,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9f55-ryfMPtTnMNm+fSSDTfe3onZ7Xeg\"",
+   "etag": "W/\"9f58-YSVj5XyONXsG5VvPRLzfu8s/WiM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "espn": {
@@ -4401,7 +4401,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "as_int": {
@@ -4409,7 +4409,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4417,7 +4417,7 @@
    "modified": "Sat, 19 Dec 2026 16:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "bbc": {
@@ -4425,23 +4425,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19fc5-4DUvYMUFucF5V6ROkMQowCIC1Do\"",
-   "modified": "Sat, 19 Dec 2026 16:30:36 GMT",
+   "etag": "W/\"19fc5-1y1jnSKFQzED5W9FGkKoJaExDUM\"",
+   "modified": "Sat, 19 Dec 2026 16:38:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89c9b-ejYBQj5vRJ8yBh2qMr9KbVqDYOM\"",
-   "modified": "Sat, 19 Dec 2026 16:29:53 GMT",
+   "etag": "W/\"89b5c-QtYR+3j29RESrrhRPKgeF/wy744\"",
+   "modified": "Sat, 19 Dec 2026 16:39:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -4449,7 +4449,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:30:34Z",
+   "last_try_at": "2026-12-19T16:40:46Z",
    "alerted": false
   }
  },
@@ -10066,6 +10066,11 @@
   {
    "title": "Albert Sánchez: \"El Sabadell ha atacado más con energía y corazón que con ideas\"",
    "at": "2026-12-19T16:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nelson Ferreira, entre Luqueño y el fútbol chileno",
+   "at": "2026-12-19T16:40:49Z",
    "status": "descartada"
   }
  ],
