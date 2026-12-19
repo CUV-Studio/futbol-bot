@@ -17,6 +17,10 @@
    {
     "key": "NEWS:902e0144969d265ec49ba25640b60b9f4c03e105",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "HIST:pele-tres-mundiales:2026-12-18",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2260,9 +2264,9 @@
   "HIST:pele-tres-mundiales:2026-12-18": {
    "dedupe_key": "HIST:pele-tres-mundiales:2026-12-18",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-19T00:01:43Z",
-   "updated_at": "2026-12-19T00:01:49Z",
+   "updated_at": "2026-12-19T12:20:30Z",
    "title": "Pelé, campeón del mundo tres veces",
    "priority_score": 40,
    "high": false,
@@ -2357,17 +2361,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "db3df3257d54",
    "approval_msg_id": 1303,
    "approval_sent_at": "2026-12-19T00:02:27Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T12:20:29Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -9602,7 +9606,7 @@
    "last": "2026-12-17"
   }
  },
- "tg_update_offset": 960378564,
+ "tg_update_offset": 960378566,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9726,7 +9730,7 @@
   "bosquejo": {
    "ok": 16,
    "foto": 1,
-   "otro": 7
+   "otro": 8
   },
   "persona": {
    "ok": 2,
