@@ -3125,13 +3125,13 @@
   "POST:10002494154": {
    "dedupe_key": "POST:10002494154",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-19T18:21:20Z",
-   "updated_at": "2026-12-19T18:21:23Z",
+   "updated_at": "2026-12-19T23:20:48Z",
    "title": "Manchester City 2-1 Hull City",
    "priority_score": 100,
    "high": true,
-   "expires_at": "2026-12-19T23:15:56Z",
+   "expires_at": "2026-12-20T05:20:35Z",
    "topic_key": null,
    "entity": null,
    "template": "post_partido",
@@ -3293,12 +3293,16 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18138146557651712",
+    "18138146590651712",
+    "18138146623651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-19",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3310,11 +3314,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "858298b63ca4",
    "approval_msg_id": 1377,
    "approval_sent_at": "2026-12-19T18:21:32Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T23:20:35Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -6053,6 +6057,18 @@
     "titulo": "Valencia 0-2 Espanyol",
     "r": "no",
     "at": "2026-12-19T21:40:36Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "POST:10002506332",
+    "pilar": "POST_PARTIDO",
+    "titulo": "Sevilla 4-0 Racing de Santander",
+    "r": "ok",
+    "at": "2026-12-19T23:10:30Z",
     "ents": [],
     "feeds": [],
     "topic": "",
@@ -12777,7 +12793,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378584,
+ "tg_update_offset": 960378588,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12896,7 +12912,7 @@
  },
  "visual_feedback": {
   "partido": {
-   "ok": 8,
+   "ok": 9,
    "foto": 0,
    "otro": 0
   },
