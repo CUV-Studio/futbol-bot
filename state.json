@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T20:00:53Z",
+ "updated_at": "2026-12-19T20:10:36Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.069202,
+  "ia_costo_lista_usd": 0.071819,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -53,7 +53,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 69
+  "news_classified": 76
  },
  "tasks": {
   "maintenance": {
@@ -4448,6 +4448,131 @@
    }
   },
   {
+   "dedupe_key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T01:31:13Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T01:31:13Z",
+    "title": "2-1: El Liverpool de Iraola da un golpe sobre la mesa gracias a Gakpo",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "2-1: El Liverpool de Iraola da un golpe sobre la mesa gracias a Gakpo",
+     "summary": "Gakpo fue el héroe del Liverpool con un doblete en un partido muy igualado que acabó decidiendo en el tramo final (2-1). Los 'reds' siguen en la pelea por la Premier League, mientras que el Tottenham se aleja de los puestos altos.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Liverpool",
+      "Gakpo",
+      "Tottenham"
+     ],
+     "published": "2026-12-19T19:31:13Z",
+     "texto_fuente": "Gakpo fue el héroe del Liverpool con un doblete en un partido muy igualado que acabó decidiendo en el tramo final (2-1). Los 'reds' siguen en la pelea por la Pr...\nGakpo fue el héroe del Liverpool con un doblete en un partido muy igualado que acabó decidiendo en el tramo final (2-1). Los 'reds' siguen en la pelea por la Premier League, mientras que el Tottenham se aleja de los puestos altos.\nIraola sorprendió con el recambio de Van Dijk , pues puso a Araujo de central y a Szoboszlai como lateral derecho. El conjunto de De Zerbi empezó mejor, sosteniendo la pelota en campo rival y sin permitir que el Liverpool hiciera daño. Casi trasladan eso al marcador con un mano a mano en el que Solanke la cruzó demasiado.\nEl susto sirvió a los locales para dar un paso adelante y fue Isak el que trató de batir a Kinsky , que le ganó la partida en un mano a mano. Fue el sueco otra vez el que pudo abrir la lata con un disparo en el que buscó la escuadra y se le fue arriba. Cada vez más dominadores, aunque de vez en cuando recibiendo algún susto por culpa de un viejo conocido como Robertson, que hacía daño con sus centros.\nPasada la media hora la gente entró en calor y empezó a apretar, algo que cuando pasa suele traducirse en ocasiones claras o directamente goles. En esta situación fue Gakpo el que rompió el empate. Wirtz le hizo un pase por dentro y el neerlandés se fue de dos y definió con la puntera sorprendiendo a Kinsky (36').\nEl Tottenham supo resistir al empuje del Liverpool tras el primer gol y después del descanso salieron al campo como si les fuera la vida en ello.\n- Liverpool: Alisson; Dominik Szoboszlai (Jeremie Frimpong, m.77), Ronald Araújo, Jeremy Jacquet, Milos Kerkez; Alexis Mac Allister, Treymaurice Nyoni; Bradley Barcola (Joe Gomez, m.88), Florian Wirtz (James McConnell, m.96), Cody Gakpo (Rio Ngumoha, m.88); y Alexander Isak (Víctor Muñoz, m.77).\n1 - Tottenham: Antonin Kinsky; Pedro Porro (Lucas Bergvall, m.89), Jan Paul Van Hecke, Micky Van de Ven, Andy Robertson (Iyenoma Udogie, m.71); Sandro Tonali, Mateus Fernandes; Mohammed Kudus, James Maddison, Mathys Tel (Omar Marmoush, m.71); y Dominic Solanke (Dejan Kulusevski, m.89).\nGoles: 1-0, m.37: Cody Gakpo; 1-1, m.55: James Maddison; 2-1, m.83: Cody Gakpo. Árbitro: Chris Kavanagh. Mostró tarjeta amarilla a Milos Kerkez, Jeremy Jacquet, Alisson y Ronald Araújo, del Liverpool; y a Mohammed Kudus, Mateus Fernandes y Mathys Tel, del Tottenham.\nEncerraron literalmente a los de Iraola en su área y Alisson sa",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261219/1004265059/liverpool-iraola-da-golpe-sobre-mesa-gracias-gakpo.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261219/1004265059/liverpool-iraola-da-golpe-sobre-mesa-gracias-gakpo.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:8da8b6028c523a8d685ef13cd8bb29ac6b6f0f49",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T01:54:55Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:8da8b6028c523a8d685ef13cd8bb29ac6b6f0f49",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T01:54:55Z",
+    "title": "Tropiezo del Dortmund en Leipzig y el Bayer Leverkusen, nuevo líder",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Tropiezo del Dortmund en Leipzig y el Bayer Leverkusen, nuevo líder",
+     "summary": "El Borussia Dortmund perdió este sábado los papeles y el liderato de la Bundesliga en su visita al Leipzig , que se impuso por 2-0 con un doblete de Christopher Nkunku y una exhibición de Antonio Nusa ante un rival que terminó con nueve jugadores por las expulsiones de Anton y Ryerson y que cedió al Bayer Leverkusen la primera plaza de la clasificación justo antes del parón navideño.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Borussia Dortmund",
+      "RB Leipzig",
+      "Bayer Leverkusen",
+      "Christopher Nkunku"
+     ],
+     "published": "2026-12-19T19:54:55Z",
+     "texto_fuente": "Redacción deportes, 19 dic (EFE).- El Borussia Dortmund perdió este sábado los papeles y el liderato de la Bundesliga en su visita al Leipzig, que se impuso por 2-0 con u...\nEl Borussia Dortmund perdió este sábado los papeles y el liderato de la Bundesliga en su visita al Leipzig , que se impuso por 2-0 con un doblete de Christopher Nkunku y una exhibición de Antonio Nusa ante un rival que terminó con nueve jugadores por las expulsiones de Anton y Ryerson y que cedió al Bayer Leverkusen la primera plaza de la clasificación justo antes del parón navideño.\nEl Dortmund llegó a Leipzig con el liderato de la Bundesliga a una victoria de distancia y una cuenta pendiente con la historia reciente. Desde 2018, en tiempos de Lucien Favre , no despedía el año en lo más alto de la clasificación. El Bayer Leverkusen, que horas antes había despachado al Eintracht 4-1, le esperaba en la cima, mientras que el Bayern de Múnich , vencedor el viernes ante el Werder Bremen (2-0), contemplaba la pelea desde la tercera plaza.\nEl Leipzig tenía sus propias urgencias. Quinto con 22 puntos, necesitaba ganar para acercarse al Friburgo, cuarto con 27 y pendiente de recibir el domingo al Stuttgart. Sin embargo, las necesidades de uno y otro parecieron invertirse sobre el césped. El equipo de Martín Demichelis salió disparado, con una presión feroz, una velocidad endiablada y una determinación que redujo al Dortmund a la condición de espectador de su propia desgracia.\nBuena parte del vendaval llevó la firma de Nusa . El noruego convirtió la banda izquierda en un territorio de conquista. Regateó, aceleró, combinó, cambió de dirección y volvió loco a Ryerson, incapaz de detenerlo. Primero dejó solo a Nkunku ante Meyer, que salvó el gol con el hombro. Después, a los diez minutos, volvió a romper por su costado, encontró a Baumgartner y recibió la devolución del austriaco para asistir de primeras al delantero francés, que esta vez no perdonó.\nLeipzig: Vandevoordt; Henrichs, Orbán, Lukeba (Esteve, min. 85), Raum; Banzuzi (Reitz, min. 72), El Aynaoui, Baumgartner; Gruda, Nkunku (Romulo, min. 85) y Nusa (Gomis, min. 84).\nBorussia Dortmund: Meyer; Ryerson, Gadou, Anton, Schlotterbeck, Beier (Svensson, min. 84); Bellingham, Veerman, Chukwuemeka (Karetsas, min. 75); Guirassy (Albert, min. 62) y Fábio Silva (Riedl, min. 84).\nÁrbitro: Robert Schröder. Mostró cartulina amarilla a Banzuzi (min. 43) por parte del Leipzig y a Raum (min. 67). Expulsó con roja directa Anton (min. 36) y a Ryerson por dob",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/20261219/1004265065/tropiezo-dortmund-leipzig-bayer-leverkusen-nuevo-lider.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/20261219/1004265065/tropiezo-dortmund-leipzig-bayer-leverkusen-nuevo-lider.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:85acbbfb7d387e3fe399adc89a3cf171c726a747",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T02:00:18Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:85acbbfb7d387e3fe399adc89a3cf171c726a747",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T02:00:18Z",
+    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+     "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "bbc"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Manchester City",
+      "Hull City",
+      "Erling Haaland",
+      "Arsenal"
+     ],
+     "published": "2026-12-19T20:00:18Z",
+     "texto_fuente": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+     "fuente": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+     "women": false
+    },
+    "n_slides": 2,
+    "meta": {
+     "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
    "pillar": "HISTORIA_DATO",
    "priority_score": 66,
@@ -5739,19 +5864,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ebcd-WI6y2uR3P3tuFrhQSdjWjRMw98o\"",
-   "modified": "Sat, 19 Dec 2026 19:57:31 GMT",
+   "etag": "W/\"1ebcd-QfOx0K7FmW/juD9sSRJmDyiZZYc\"",
+   "modified": "Sat, 19 Dec 2026 20:09:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2265-J6XAb6Tq1kNAJtfnbiK0GU2Q1vY\"",
+   "etag": "W/\"2265-L7CjwImONVBt6xmftBqjUOiO7EQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "marca": {
@@ -5759,15 +5884,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a01f-qa0ZsH0FmR4q9o2rWjTfgvC135s\"",
+   "etag": "W/\"a013-dZ7xJcewLo8B1ViGo4ib/RwxCzY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "espn": {
@@ -5783,7 +5908,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "as_int": {
@@ -5791,15 +5916,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"2d2cbcfe488b4c56d439e12bd3b2d339\"",
-   "modified": "Sat, 19 Dec 2026 19:30:10 GMT",
+   "etag": "W/\"4ea5233dbb41fac79f7d2de8a2f55e7e\"",
+   "modified": "Sat, 19 Dec 2026 20:00:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "bbc": {
@@ -5807,23 +5932,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-DFwJvSU3nF8u3mjqc5SxLa7D0CI\"",
-   "modified": "Sat, 19 Dec 2026 19:57:17 GMT",
+   "etag": "W/\"10609-+HrhJ++P3Pe9vw4g/8dGpVJJZg0\"",
+   "modified": "Sat, 19 Dec 2026 20:09:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89562-93ptTEgoBD2mz55GB88oBcjmF50\"",
-   "modified": "Sat, 19 Dec 2026 19:57:55 GMT",
+   "etag": "W/\"89bd8-rn+TVaGsniYCQH0MCbi8gzdmprc\"",
+   "modified": "Sat, 19 Dec 2026 20:09:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -5831,7 +5956,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T20:00:39Z",
+   "last_try_at": "2026-12-19T20:10:30Z",
    "alerted": false
   }
  },
@@ -6251,7 +6376,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 38
+    "clasificacion": 39
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -7798,16 +7923,6 @@
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Marañón recibe su merecido homenaje pendiente como 'grande' perico",
-   "at": "2026-12-17T20:03:09Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Yuri recuerda el gol que dio el pase a la final en 2020: \"Tenía claro que iba a tirar\"",
-   "at": "2026-12-17T20:03:09Z",
-   "status": "descartada"
-  },
   {
    "title": "Dumfries adelanta al Madrid tras un serio aviso del Ávila",
    "at": "2026-12-17T20:31:07Z",
@@ -11626,6 +11741,71 @@
   {
    "title": "Video: el saludo de Nico Paz con Luka Modric luego del empate entre Como y Milan",
    "at": "2026-12-19T20:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Girona pierde los papeles y la confianza en Burgos",
+   "at": "2026-12-19T20:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dos duelos abren la jornada 13 del grupo 2 de Primera Catalana",
+   "at": "2026-12-19T20:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+   "at": "2026-12-19T20:10:35Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Flick: \"Pedri y Espart están preparados pero ya veremos si juegan\"",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-1: El Liverpool de Iraola da un golpe sobre la mesa gracias a Gakpo",
+   "at": "2026-12-19T20:10:36Z",
+   "status": "encolada"
+  },
+  {
+   "title": "2-1: El Liverpool de Iraola da un golpe sobre la mesa gracias a Gakpo",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Coventry earn late point to extend Bournemouth's winless run",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tropiezo del Dortmund en Leipzig y el Bayer Leverkusen, nuevo líder",
+   "at": "2026-12-19T20:10:36Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Tropiezo del Dortmund en Leipzig y el Bayer Leverkusen, nuevo líder",
+   "at": "2026-12-19T20:10:30Z",
+   "status": "encolada"
+  },
+  {
+   "title": "1-3: Mikautadze golpea dos veces y el Villarreal remonta en El Sadar",
+   "at": "2026-12-19T20:10:30Z",
    "status": "descartada"
   }
  ],
