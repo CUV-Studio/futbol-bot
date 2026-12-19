@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T18:31:59Z",
+ "updated_at": "2026-12-19T18:41:03Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.049582,
+  "ia_costo_lista_usd": 0.050298,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -48,8 +48,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 8,
-  "news_classified": 54
+  "approvals_sent": 9,
+  "news_classified": 55
  },
  "tasks": {
   "maintenance": {
@@ -3626,6 +3626,164 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "JORNADA:78:2026-12-19:10002508849": {
+   "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
+   "pillar": "JORNADA",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T18:40:55Z",
+   "updated_at": "2026-12-19T18:40:57Z",
+   "title": "Resultados · German Bundesliga",
+   "priority_score": 65,
+   "high": false,
+   "expires_at": "2026-12-19T22:50:39Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "jornada",
+   "piece": {
+    "pilar": "JORNADA",
+    "slides": [
+     {
+      "titulo": "Resultados · German Bundesliga",
+      "cuerpo": "Así terminaron los partidos",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📅 Resultados · German Bundesliga\n\n• Bayer Leverkusen 4-1 Eintracht Frankfurt\n• Augsburg 3-2 Paderborn\n\n¿Cuál no te perdés? 👇",
+    "hashtags": [
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "fecha_py": "sábado 19/12",
+    "fixtures": [
+     {
+      "fixture_id": 10002508849,
+      "status": "FT",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "hora_py": "11:30",
+      "fecha_py": "sábado 19/12",
+      "date_py": "2026-12-19",
+      "venue": "BayArena",
+      "city": null,
+      "league": {
+       "id": 78,
+       "name": "German Bundesliga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+       "round": "Fecha 14",
+       "season": "2026-2027",
+       "country": "Germany"
+      },
+      "home": {
+       "id": 133666,
+       "name": "Bayer Leverkusen",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
+      },
+      "away": {
+       "id": 133814,
+       "name": "Eintracht Frankfurt",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
+      },
+      "goals": {
+       "home": 4,
+       "away": 1
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002508850,
+      "status": "FT",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "hora_py": "11:30",
+      "fecha_py": "sábado 19/12",
+      "date_py": "2026-12-19",
+      "venue": "WWK Arena",
+      "city": null,
+      "league": {
+       "id": 78,
+       "name": "German Bundesliga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+       "round": "Fecha 14",
+       "season": "2026-2027",
+       "country": "Germany"
+      },
+      "home": {
+       "id": 133652,
+       "name": "Augsburg",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
+      },
+      "away": {
+       "id": 134551,
+       "name": "Paderborn",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
+      },
+      "goals": {
+       "home": 3,
+       "away": 2
+      },
+      "penalties": null,
+      "women": false
+     }
+    ],
+    "league": {
+     "id": 78,
+     "name": "German Bundesliga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+     "round": "Fecha 14",
+     "season": "2026-2027",
+     "country": "Germany"
+    },
+    "bajada": "Así terminaron los partidos"
+   },
+   "caption_ig": "📅 Resultados · German Bundesliga\n\n• Bayer Leverkusen 4-1 Eintracht Frankfurt\n• Augsburg 3-2 Paderborn\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
+   "caption_fb": "📅 Resultados · German Bundesliga\n\n• Bayer Leverkusen 4-1 Eintracht Frankfurt\n• Augsburg 3-2 Paderborn\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay",
+   "ref": "7F2D",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/JORNADA_78_2026-12-19_10002508849/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/JORNADA_78_2026-12-19_10002508849/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/JORNADA-78-2026-12-19-10002508849/1-1797705658.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/JORNADA-78-2026-12-19-10002508849/2-1797705659.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "7f2d5d57657e",
+   "approval_msg_id": 1380,
+   "approval_sent_at": "2026-12-19T18:41:03Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -3682,113 +3840,6 @@
     "n_slides": 1,
     "meta": {
      "fixture_id": 10002506329
-    }
-   }
-  },
-  {
-   "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
-   "pillar": "JORNADA",
-   "priority_score": 65,
-   "expires_at": "2026-12-19T22:50:39Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
-    "pillar": "JORNADA",
-    "priority_score": 65,
-    "expires_at": "2026-12-19T22:50:39.818754Z",
-    "title": "Resultados · German Bundesliga",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "jornada",
-    "data": {
-     "fecha_py": "sábado 19/12",
-     "fixtures": [
-      {
-       "fixture_id": 10002508849,
-       "status": "FT",
-       "kickoff_utc": "2026-12-19T14:30:00Z",
-       "hora_py": "11:30",
-       "fecha_py": "sábado 19/12",
-       "date_py": "2026-12-19",
-       "venue": "BayArena",
-       "city": null,
-       "league": {
-        "id": 78,
-        "name": "German Bundesliga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-        "round": "Fecha 14",
-        "season": "2026-2027",
-        "country": "Germany"
-       },
-       "home": {
-        "id": 133666,
-        "name": "Bayer Leverkusen",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
-       },
-       "away": {
-        "id": 133814,
-        "name": "Eintracht Frankfurt",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
-       },
-       "goals": {
-        "home": 4,
-        "away": 1
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002508850,
-       "status": "FT",
-       "kickoff_utc": "2026-12-19T14:30:00Z",
-       "hora_py": "11:30",
-       "fecha_py": "sábado 19/12",
-       "date_py": "2026-12-19",
-       "venue": "WWK Arena",
-       "city": null,
-       "league": {
-        "id": 78,
-        "name": "German Bundesliga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-        "round": "Fecha 14",
-        "season": "2026-2027",
-        "country": "Germany"
-       },
-       "home": {
-        "id": 133652,
-        "name": "Augsburg",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
-       },
-       "away": {
-        "id": 134551,
-        "name": "Paderborn",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
-       },
-       "goals": {
-        "home": 3,
-        "away": 2
-       },
-       "penalties": null,
-       "women": false
-      }
-     ],
-     "league": {
-      "id": 78,
-      "name": "German Bundesliga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-      "round": "Fecha 14",
-      "season": "2026-2027",
-      "country": "Germany"
-     },
-     "bajada": "Así terminaron los partidos"
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_ids": [
-      10002508849,
-      10002508850
-     ]
     }
    }
   },
@@ -5015,19 +5066,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2194f-cMN6B3Gpx8dbsYpG+z/Nj0OdH7E\"",
-   "modified": "Sat, 19 Dec 2026 18:28:41 GMT",
+   "etag": "W/\"2194f-ufjDFzBWzZGcZ3T5CnW8H/e/VSg\"",
+   "modified": "Sat, 19 Dec 2026 18:40:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2363-tFvMfDSzQpFXAjC79Y6wY7l6B10\"",
+   "etag": "W/\"22e9-vM4+5DCGPgvgjw8B8rQGuPvLRAA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "marca": {
@@ -5035,15 +5086,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9ca4-w+wbFJc57AnmVF1oOEu61q4R97U\"",
+   "etag": "W/\"9cb0-gU56JC0HomhyHlzIxAha8o2L8cI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "espn": {
@@ -5059,7 +5110,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "as_int": {
@@ -5067,15 +5118,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ab949d9364398ba4424afc52629d7d82\"",
-   "modified": "Sat, 19 Dec 2026 18:00:33 GMT",
+   "etag": "W/\"1680f5bcb645b5feed7b4b2225639110\"",
+   "modified": "Sat, 19 Dec 2026 18:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "bbc": {
@@ -5083,31 +5134,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1338b-Jc/YHuNd4v3B/ROtswcubiZgNjA\"",
-   "modified": "Sat, 19 Dec 2026 18:30:46 GMT",
+   "etag": "W/\"1338b-IdA/4At17mVDlmcIypTWeANLtfs\"",
+   "modified": "Sat, 19 Dec 2026 18:37:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b308-tOaBUd7EBUX2O1YSd6ay8wJ6Djg\"",
-   "modified": "Sat, 19 Dec 2026 18:29:39 GMT",
+   "etag": "W/\"8cdad-/1y2GNd1rgiuWpxJZkZG3LeMUyI\"",
+   "modified": "Sat, 19 Dec 2026 18:37:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:30:45Z",
+   "last_try_at": "2026-12-19T18:40:49Z",
    "alerted": false
   }
  },
@@ -5527,7 +5578,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 28
+    "clasificacion": 29
    },
    "gemini-3.8-flash": {
     "redaccion": 8
@@ -6956,11 +7007,6 @@
  },
  "publish_blocked_until": "2026-12-19T18:15:56Z",
  "recent_titles": [
-  {
-   "title": "Críticas a Cristiano Ronaldo en Arabia por una supuesta burla a un trabajador de un estadio",
-   "at": "2026-12-17T18:39:22Z",
-   "status": "descartada"
-  },
   {
    "title": "Una canción de Estopa, la banda sonora del Real Ávila para recibir al Real Madrid",
    "at": "2026-12-17T19:00:35Z",
@@ -10754,6 +10800,31 @@
   {
    "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
    "at": "2026-12-19T18:11:22Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Barcelona - Real Sociedad, en directo",
+   "at": "2026-12-19T18:40:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En medio de rumores por el interés de Racing, Benjamín Domínguez hizo su primer gol en la Serie A con el Sassuolo",
+   "at": "2026-12-19T18:40:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+   "at": "2026-12-19T18:40:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Espanyol en el catedralicio triunfo en Mestalla",
+   "at": "2026-12-19T18:40:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético, atento a un 'descarte' del Manchester United",
+   "at": "2026-12-19T18:40:49Z",
    "status": "descartada"
   }
  ],
