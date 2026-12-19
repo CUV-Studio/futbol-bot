@@ -57,6 +57,10 @@
    {
     "key": "JORNADA:78:2026-12-19:10002508849",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "POST:10002506331",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -374,7 +378,7 @@
    "away": "Espanyol",
    "finished_seen_at": "2026-12-19T17:50:35Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "FAILED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002506331,
@@ -3982,9 +3986,9 @@
   "POST:10002506331": {
    "dedupe_key": "POST:10002506331",
    "pillar": "POST_PARTIDO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-19T19:01:22Z",
-   "updated_at": "2026-12-19T19:01:28Z",
+   "updated_at": "2026-12-19T22:57:49Z",
    "title": "Valencia 0-2 Espanyol",
    "priority_score": 60,
    "high": false,
@@ -4173,7 +4177,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
