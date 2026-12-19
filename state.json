@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-18T23:58:53Z",
+ "updated_at": "2026-12-19T00:02:27Z",
  "daily": {
   "date_py": "2026-12-18",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-18T20:51:23Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066284,
+  "ia_costo_lista_usd": 0.067906,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,7 +36,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
+  "approvals_sent": 7,
   "news_classified": 98
  },
  "tasks": {
@@ -121,7 +121,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-17",
+   "last_done_date_py": "2026-12-18",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2227,6 +2227,124 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "HIST:pele-tres-mundiales:2026-12-18": {
+   "dedupe_key": "HIST:pele-tres-mundiales:2026-12-18",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T00:01:43Z",
+   "updated_at": "2026-12-19T00:01:49Z",
+   "title": "Pelé, campeón del mundo tres veces",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-19T01:30:00Z",
+   "topic_key": "pele-tres-mundiales",
+   "entity": "pele",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tres veces campeón",
+      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+      "dato_destacado": "1958, 1962 y 1970"
+     },
+     {
+      "titulo": "Récord histórico",
+      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
+      "dato_destacado": "Único jugador"
+     },
+     {
+      "titulo": "Gloria con 17 años",
+      "cuerpo": "En 1958 fue campeón con la selección brasileña a esa edad.",
+      "dato_destacado": "17 años"
+     },
+     {
+      "titulo": "Legado mundial",
+      "cuerpo": "Su historia quedó marcada en los torneos de 1958, 1962 y 1970.",
+      "dato_destacado": "FIFA"
+     }
+    ],
+    "caption": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽",
+    "hashtags": [
+     "Pelé",
+     "Brasil",
+     "CopaDelMundo",
+     "FútbolMundial",
+     "Historia"
+    ],
+    "datos_usados": [
+     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
+     "Es el único futbolista que ganó tres Mundiales como jugador",
+     "En 1958 fue campeón con 17 años"
+    ]
+   },
+   "data": {
+    "tema": "Pelé, campeón del mundo tres veces",
+    "facts": [
+     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+     "Es el único futbolista que ganó tres Mundiales como jugador.",
+     "En 1958 fue campeón con 17 años."
+    ],
+    "fuente": "FIFA - historial de la Copa Mundial",
+    "foto": "Pelé",
+    "equipo": null,
+    "entity": "pele",
+    "formato": "dato",
+    "fondos": [
+     "Pelé 1970 FIFA World Cup",
+     "1958 FIFA World Cup Brazil",
+     "Estadio Azteca 1970"
+    ],
+    "topic_key": "pele-tres-mundiales"
+   },
+   "caption_ig": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Pelé #Brasil #CopaDelMundo #FútbolMundial #Historia\n\n📷 Fotos (editadas): Associated Press, Unknown photographer, autor desconocido, Unknown - Distributed by the Associated Press (Public domain) · Wikimedia Commons",
+   "caption_fb": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Pelé #Brasil #CopaDelMundo\n\n📷 Fotos (editadas): Associated Press, Unknown photographer, autor desconocido, Unknown - Distributed by the Associated Press (Public domain) · Wikimedia Commons",
+   "ref": "DB3D",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/1-1797638510.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/2-1797638511.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/3-1797638513.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/4-1797638515.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "db3df3257d54",
+   "approval_msg_id": 1303,
+   "approval_sent_at": "2026-12-19T00:02:27Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -2953,7 +3071,7 @@
    "modified": "Fri, 18 Dec 2026 23:56:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "ole": {
@@ -2961,7 +3079,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "marca": {
@@ -2969,15 +3087,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9b10-2MFB1jDtLpdc3Xq6H2/hTSbVpCQ\"",
+   "etag": "W/\"c2b8-ri/RvbpjbsAoOj7yxAxAx2sqAB8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "espn": {
@@ -2993,7 +3111,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "as_int": {
@@ -3001,15 +3119,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5b6ee7bdb08a7b95f4ff9c41fa30ec16\"",
-   "modified": "Fri, 18 Dec 2026 23:30:10 GMT",
+   "etag": "W/\"8d61c7051db8c6af5924489193f22933\"",
+   "modified": "Sat, 19 Dec 2026 00:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "bbc": {
@@ -3017,15 +3135,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c6ae-MU0skusXKuukUaSMnqxg7NPnRDM\"",
-   "modified": "Fri, 18 Dec 2026 23:57:00 GMT",
+   "etag": "W/\"1c6ae-qDOcaYNBMY84TnzjN3qXPXrzSeQ\"",
+   "modified": "Sat, 19 Dec 2026 00:00:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "lanacion": {
@@ -3033,7 +3151,7 @@
    "modified": "Fri, 18 Dec 2026 23:58:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   },
   "apf_news": {
@@ -3041,7 +3159,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-18T23:58:48Z",
+   "last_try_at": "2026-12-19T00:00:59Z",
    "alerted": false
   }
  },
@@ -3390,10 +3508,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 70,
-    "redaccion": 3
+    "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 7
+    "redaccion": 10
    }
   },
   "agotado": {},
@@ -4589,25 +4707,51 @@
      "Tercera Copa del Mundo después de 1978 y 1986"
     ]
    }
+  },
+  "d9178b3b365afb6ec7f8e71caa9e5d3642798a7d": {
+   "at": "2026-12-19T00:01:43.651103+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tres veces campeón",
+      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+      "dato_destacado": "1958, 1962 y 1970"
+     },
+     {
+      "titulo": "Récord histórico",
+      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
+      "dato_destacado": "Único jugador"
+     },
+     {
+      "titulo": "Gloria con 17 años",
+      "cuerpo": "En 1958 fue campeón con la selección brasileña a esa edad.",
+      "dato_destacado": "17 años"
+     },
+     {
+      "titulo": "Legado mundial",
+      "cuerpo": "Su historia quedó marcada en los torneos de 1958, 1962 y 1970.",
+      "dato_destacado": "FIFA"
+     }
+    ],
+    "caption": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽",
+    "hashtags": [
+     "Pelé",
+     "Brasil",
+     "CopaDelMundo",
+     "FútbolMundial",
+     "Historia"
+    ],
+    "datos_usados": [
+     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
+     "Es el único futbolista que ganó tres Mundiales como jugador",
+     "En 1958 fue campeón con 17 años"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-18T18:08:24Z",
  "recent_titles": [
-  {
-   "title": "Se casan De Paul y Tini: los detalles de la excéntrica boda y los futbolistas que estarían presentes",
-   "at": "2026-12-17T00:00:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "'Special' Nyoni thrills Kop as youngsters bring excitement back to Anfield",
-   "at": "2026-12-17T00:00:45Z",
-   "status": "encolada"
-  },
-  {
-   "title": "'Special' Nyoni thrills Kop as youngsters bring excitement back to Anfield",
-   "at": "2026-12-17T00:00:40Z",
-   "status": "encolada"
-  },
   {
    "title": "'Palo' de Javier Aguirre a su equipo",
    "at": "2026-12-17T00:11:33Z",
@@ -8307,6 +8451,11 @@
    "title": "Locura por el campeón: el espectacular recibimiento a River en Córdoba",
    "at": "2026-12-18T23:58:48Z",
    "status": "descartada"
+  },
+  {
+   "title": "Portada de Bizkaia-Araba de hoy sábado",
+   "at": "2026-12-19T00:01:03Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8485,6 +8634,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-17T23:00:46Z"
+    },
+    {
+     "key": "MONITOR:sportivo-luqueno:fichajes:20261218",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-18T20:50:41Z"
     }
    ],
    "agenda": [
@@ -8802,7 +8957,11 @@
   "Rendering of Lusail Stadium upon completion.jpg": "2026-12-18",
   "Argentina national football team - 1 - 2022.jpg": "2026-12-18",
   "AEROLÍNEAS ARGENTINAS A330-202 LV-FVH with Argentina National Football Team Colors.png": "2026-12-18",
-  "Estadio Malvinas Argentinas.JPG": "2026-12-18"
+  "Estadio Malvinas Argentinas.JPG": "2026-12-18",
+  "Brasil v suecia equipo 1958.jpg": "2026-12-18",
+  "1958-06-01 Stockholm Saab 92 Pele Zito.jpg": "2026-12-18",
+  "Félix 1970.jpg": "2026-12-18",
+  "Pele celebrating 1970.jpg": "2026-12-18"
  },
  "visual_feedback": {
   "partido": {
