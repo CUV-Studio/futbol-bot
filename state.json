@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T22:40:38Z",
+ "updated_at": "2026-12-19T22:50:36Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.083303,
+  "ia_costo_lista_usd": 0.084004,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -57,7 +57,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 95
+  "news_classified": 96
  },
  "tasks": {
   "maintenance": {
@@ -608,12 +608,12 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T22:10:36Z",
+   "last_poll_at": "2026-12-19T22:50:31Z",
    "kickoff_utc": "2026-12-19T20:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Arouca",
    "away": "Casa Pia",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-19T22:50:31Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-19",
@@ -6000,19 +6000,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1e767-+44w4FrrfiOCfsa9s6qrAVOqM9E\"",
-   "modified": "Sat, 19 Dec 2026 22:38:31 GMT",
+   "etag": "W/\"204bf-ydAZHpl40BAkEdIK0Gj2BVds5bQ\"",
+   "modified": "Sat, 19 Dec 2026 22:47:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21aa-F1i0W+InsRBPT1gZcUW5dIMc9D4\"",
+   "etag": "W/\"21ae-EuX3DLMqHTuQxownivkWgf7STdU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "marca": {
@@ -6020,15 +6020,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9e72-MWrAvqVwcKQSvFP9BunTnANfV3k\"",
+   "etag": "W/\"a094-X9wgDqx5eU4rCRuc6phQbn1V0S0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "espn": {
@@ -6044,7 +6044,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "as_int": {
@@ -6052,7 +6052,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6060,7 +6060,7 @@
    "modified": "Sat, 19 Dec 2026 22:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "bbc": {
@@ -6068,23 +6068,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-L+kNrt2hIKUd094Z/44mvzXFX9I\"",
-   "modified": "Sat, 19 Dec 2026 22:38:52 GMT",
+   "etag": "W/\"10609-0m4dhfFNdOFPT6DIuyj1tBoBJp4\"",
+   "modified": "Sat, 19 Dec 2026 22:50:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bcd7-IUpZhQGOdAeycljTAJGJK5iwyBo\"",
-   "modified": "Sat, 19 Dec 2026 22:38:22 GMT",
+   "etag": "W/\"8b853-V8I408bsCzt6YzumdMIjjxph+yY\"",
+   "modified": "Sat, 19 Dec 2026 22:43:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -6092,7 +6092,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:40:34Z",
+   "last_try_at": "2026-12-19T22:50:31Z",
    "alerted": false
   }
  },
@@ -6512,7 +6512,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50
+    "clasificacion": 51
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -8059,31 +8059,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "Endrick: “Quiero salir”",
-   "at": "2026-12-17T22:40:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Endrick aprovechó su chance en Real Madrid y se lució en el triunfo por Copa del Rey",
-   "at": "2026-12-17T22:40:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pedro Troglio se fue a Tucumán e intimó vía carta documento a Banfield por una deuda",
-   "at": "2026-12-17T22:41:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿Cuándo es el sorteo del playoff de la Conference League para el Getafe, qué equipos participan y cuándo se disputan los partidos?",
-   "at": "2026-12-17T22:41:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "at": "2026-12-17T22:40:59Z",
-   "status": "descartada"
-  },
   {
    "title": "La frase de Espí en pleno huracán de Endrick que no puede ser más antitética: va a henchir el pecho del madridista",
    "at": "2026-12-18T01:00:42Z",
@@ -11967,6 +11942,26 @@
   {
    "title": "Lamine Yamal se va de vacaciones a Dubai con un fisio del Barça",
    "at": "2026-12-19T22:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Milciades Fretes revivió en ABC Motor las historias de su vida ligada al Rally Dakar",
+   "at": "2026-12-19T22:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bonnín y una tarde para el olvido: responsable en los dos goles de Colón",
+   "at": "2026-12-19T22:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arnu ‘Schwarzenegger’ hace añicos al Almería",
+   "at": "2026-12-19T22:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Spurs crying out for a goalscorer - and a penalty",
+   "at": "2026-12-19T22:50:31Z",
    "status": "descartada"
   }
  ],
