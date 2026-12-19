@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T23:01:40Z",
+ "updated_at": "2026-12-19T23:02:30Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-19T23:01:05Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.090928,
+  "ia_costo_lista_usd": 0.091709,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -73,7 +73,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 96
+  "news_classified": 97
  },
  "tasks": {
   "maintenance": {
@@ -152,7 +152,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -768,123 +768,6 @@
   }
  },
  "jobs": {
-  "MONITOR:cerro-porteno:fichajes:20261217": {
-   "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261217",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-17T22:50:59Z",
-   "updated_at": "2026-12-17T23:01:15Z",
-   "title": "Inter fue sancionado a causa de un jugador que vuelve",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-18T05:00:46Z",
-   "topic_key": "py-cerro-porteno-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Inter fue sancionado a causa de un jugador que vuelve",
-      "cuerpo": "Alexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "🚨 INTER FUE SANCIONADO A CAUSA DE UN JUGADOR QUE VUELVE\n⚠️ RUMOR, SIN CONFIRMAR\n\nAlexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10",
-    "hashtags": [
-     "cerroporteno",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Inter fue sancionado a causa de un jugador que vuelve a Cerro - Fútbol Internacional",
-    "facts": [
-     "Alexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "alerta",
-    "fuente": "ABC Color y D10",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "cerro-porteno",
-    "etiqueta": "Alerta de mercado",
-    "topic_key": "py-cerro-porteno-fichajes",
-    "alerta": {
-     "estado": "rumor",
-     "cifra": "",
-     "fuentes": [
-      "ABC Color",
-      "D10"
-     ],
-     "protagonista": "Fútbol Internacional",
-     "clave": ""
-    },
-    "rumor": true,
-    "protagonistas": [
-     "Fútbol Internacional"
-    ],
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFpXZXp1RVJiTkFzNGxzZ1FDXzAxOExXSlQ1UWVneGwwM1JkMkNsTXh2WjJOMGhQY1pmQk1oY2gzaFZIc29ZcndCUHA4UlFlRmdNajZNaEZFVUJWMUZ4MWttSXlrOFJQdnNXcFNwVG5uaFNzNkJleW5tQk9oV0tvWjhEQkdyOG1ETVh0MzFZRnhOX2Nzc2ltck5qTTF0LVItQ0lmRVhvM3I3dm42Q2FLNTRqZXY3azJNclFWbEQzZjZQR1JNQnc?oc=5",
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWE5XZ0JlSGdGZHUyYTNzUmhyRjhWUmkwUlFwWWliTjlrSVBMU2NrZk84MjAzdnVLajY3Y0p3QkVFOVExYmNRZDlacmZsYWJRQk5xUzVmRlFDcVNwSExSQW9Eb05XazAtMGVPQ09ZUlJmcTJrT0gtTzk3V3dTQ2YwVThyQ2JLY0ExbThUWTFR0gGbAUFVX3lxTE9VREc3bzI4NkNVVjFZeGdwVXcyY3Zka1AtUm95Y2R3UnVDejdpNGIyWFlVRFRKRGRCSFFHUVJ2NzNla0FZc1U5Q28xT25kMDFwdWRsaUxvMEsyZm10OG5JSjJIYVFyVjA0Uks5QWhBbzlGZUw4TThTdlNjMEhwYTVPa3hNd2t4eE1uVW9qSmNjazBWT1VuTmxpYzlB?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "D10"
-    ]
-   },
-   "caption_ig": "🚨 INTER FUE SANCIONADO A CAUSA DE UN JUGADOR QUE VUELVE\n⚠️ RUMOR, SIN CONFIRMAR\n\nAlexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n📲 Mandáselo a quien tiene que verlo.\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): cuenta oficial de Instagram del club Cerro Porteño; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
-   "caption_fb": "🚨 INTER FUE SANCIONADO A CAUSA DE UN JUGADOR QUE VUELVE\n⚠️ RUMOR, SIN CONFIRMAR\n\nAlexis Fariña vuelve a Cerro Porteño para ganarse un lugar (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n📲 Mandáselo a quien tiene que verlo.\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): cuenta oficial de Instagram del club Cerro Porteño; Sahaquiel9102 (CC BY-SA 3.0, Wikimedia Commons)",
-   "ref": "3E6D",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261217/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/MONITOR-cerro-porteno-fichajes-20261217/1-1797547864.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18137573713651712",
-   "ig_media_id": "18114259931637549",
-   "ig_permalink": "https://www.instagram.com/p/DhET0cliUUy/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-17",
-   "fb_post_id": "1435915626279603_122103714003581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-17T23:01:11Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18130360099903325",
-   "story_at": "2026-12-17T23:01:45Z",
-   "approval": "APPROVED",
-   "approval_token": "3e6d4cc46e02",
-   "approval_msg_id": 1216,
-   "approval_sent_at": "2026-12-17T22:51:11Z",
-   "approval_decided_at": "2026-12-17T23:00:46Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "RELATO:man-united-crisis-2026:2026-12-17": {
    "dedupe_key": "RELATO:man-united-crisis-2026:2026-12-17",
    "pillar": "HISTORIA_DATO",
@@ -6176,19 +6059,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"204bf-uq69x924a1XA1rkXJfgq2iE4d4g\"",
-   "modified": "Sat, 19 Dec 2026 22:52:03 GMT",
+   "etag": "W/\"204bf-Z3VUqfKX0ECFN+AbN8HZSWktiEc\"",
+   "modified": "Sat, 19 Dec 2026 23:01:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ae-bXERrUOiHeu15vzw6DHiWssUsb0\"",
+   "etag": "W/\"21aa-aozmVNLIiE3ODkLryEcLCc0PHz0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "marca": {
@@ -6196,15 +6079,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9f69-mr0rr3j0Ch8cwifzFHOxE40PcIg\"",
+   "etag": "W/\"9f6b-ItjpxizrWRzHiOAEIegqEKBgRfc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "espn": {
@@ -6220,7 +6103,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "as_int": {
@@ -6228,15 +6111,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b887307dba81bcdaab4a42b707bde350\"",
-   "modified": "Sat, 19 Dec 2026 22:30:18 GMT",
+   "etag": "W/\"53055ab435f770b56156260bb220aef4\"",
+   "modified": "Sat, 19 Dec 2026 23:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "bbc": {
@@ -6244,23 +6127,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-ZFkhRpndRb5ufguJALwWYmohDw8\"",
-   "modified": "Sat, 19 Dec 2026 22:57:09 GMT",
+   "etag": "W/\"10609-o0gD9s62xLmvAGyfSJW2vgzTy9U\"",
+   "modified": "Sat, 19 Dec 2026 23:01:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c165-rPozAhFd5B8+fdfrigU6emeVT6c\"",
-   "modified": "Sat, 19 Dec 2026 22:51:33 GMT",
+   "etag": "W/\"8b853-DJOOhZtekIrbgbqw8Tyo5pzNQbs\"",
+   "modified": "Sat, 19 Dec 2026 22:59:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   },
   "apf_news": {
@@ -6268,7 +6151,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T22:57:57Z",
+   "last_try_at": "2026-12-19T23:02:16Z",
    "alerted": false
   }
  },
@@ -6695,7 +6578,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 51
+    "clasificacion": 53
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -12193,6 +12076,31 @@
   {
    "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
    "at": "2026-12-19T22:58:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick ya tiene su gran racha de victorias seguidas",
+   "at": "2026-12-19T23:02:16Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La desconexión inicial de la Real Sociedad, un mal endémico que en el Camp Nou se castiga triple",
+   "at": "2026-12-19T23:02:16Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cancelo gradúa su ajuste de cuentas",
+   "at": "2026-12-19T23:02:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick: \"Estoy enamorado de este equipo\"",
+   "at": "2026-12-19T23:02:18Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fort: \"Si no estamos conectados desde el primer minuto es muy difícil\"",
+   "at": "2026-12-19T23:02:16Z",
    "status": "descartada"
   }
  ],
