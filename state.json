@@ -7,7 +7,7 @@
   "published_high_post": 1,
   "last_published_at": "2026-12-19T22:59:06Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.087326,
+  "ia_costo_lista_usd": 0.090928,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -4418,6 +4418,213 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002506329": {
+   "dedupe_key": "POST:10002506329",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-19T23:00:28Z",
+   "updated_at": "2026-12-19T23:00:48Z",
+   "title": "Barcelona 3-0 Real Sociedad",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-20T04:10:36Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Barcelona 3-0 Real Sociedad",
+      "cuerpo": "Victoria contundente en el Spotify Camp Nou por la fecha 17 de Spanish La Liga.",
+      "dato_destacado": "3-0"
+     },
+     {
+      "titulo": "Doblete tempranero y roja",
+      "cuerpo": "Raphinha anotó por duplicado antes de los diez minutos y Gerard Martín fue expulsado en el primer tiempo.",
+      "dato_destacado": "Min 1 y 5"
+     },
+     {
+      "titulo": "Puntero absoluto",
+      "cuerpo": "Barcelona se consolida en el primer puesto de la tabla con 48 puntos tras 17 partidos jugados.",
+      "dato_destacado": "48 pts"
+     }
+    ],
+    "caption": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.",
+    "hashtags": [
+     "Barcelona",
+     "RealSociedad",
+     "LaLiga",
+     "Raphinha",
+     "FútbolEspañol",
+     "CampNou"
+    ],
+    "datos_usados": [
+     "Marcador final: Barcelona 3-0 Real Sociedad",
+     "Goles de Raphinha a los minutos 1 y 5",
+     "Asistencia de Rodri en el primer gol",
+     "Tarjeta roja a Gerard Martín a los 38 minutos",
+     "Estadio Spotify Camp Nou",
+     "Fecha 17 de Spanish La Liga",
+     "Barcelona líder en el puesto 1 con 48 puntos en 17 partidos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002506329,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Spotify Camp Nou",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133739,
+     "name": "Barcelona",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
+    },
+    "away": {
+     "id": 133724,
+     "name": "Real Sociedad",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
+    },
+    "goals": {
+     "home": 3,
+     "away": 0
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "1",
+      "type": "goal",
+      "player": "Raphinha",
+      "team": "home",
+      "assist": "Rodri"
+     },
+     {
+      "minute": "5",
+      "type": "goal",
+      "player": "Raphinha",
+      "team": "home"
+     },
+     {
+      "minute": "38",
+      "type": "red",
+      "player": "Gerard Martín",
+      "team": "home"
+     }
+    ],
+    "yellows": [],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 48,
+      "played": 17,
+      "highlight": true
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 40,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 26,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.\n\n🔖 Guardalo para la charla de la semana.\n\n#Barcelona #RealSociedad #LaLiga #Raphinha #FútbolEspañol #CampNou\n\n📷 Fotos (editadas): Giovanni Batista Rodriguez from San Sebastian-Donostia; Espa (CC BY-SA 2.0, Wikimedia Commons)",
+   "caption_fb": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.\n\n🔖 Guardalo para la charla de la semana.\n\n#Barcelona #RealSociedad #LaLiga\n\n📷 Fotos (editadas): Giovanni Batista Rodriguez from San Sebastian-Donostia; Espa (CC BY-SA 2.0, Wikimedia Commons)",
+   "ref": "59BE",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506329/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506329/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506329/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506329/1-1797721232.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506329/2-1797721233.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506329/3-1797721235.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138143755651712",
+    "18138143773651712",
+    "18138143803651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-19",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "59be0fe587b1",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-19T23:00:36Z",
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -6491,7 +6698,7 @@
     "clasificacion": 51
    },
    "gemini-3.8-flash": {
-    "redaccion": 12
+    "redaccion": 13
    }
   },
   "agotado": {},
@@ -6604,48 +6811,6 @@
   }
  ],
  "ai_cache": {
-  "7c1649d522a6194bc8c9af15fb62072a1c5e6e11": {
-   "at": "2026-12-13T16:30:53.339590+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Brighton and Hove Albion 2 - 1 Everton",
-      "cuerpo": "Final del encuentro en el American Express Stadium por la Fecha 15 de la English Premier League.",
-      "dato_destacado": "2 - 1"
-     },
-     {
-      "titulo": "Hechos clave del partido",
-      "cuerpo": "Pascal Groß anotó para el equipo local a los 21 minutos del encuentro.",
-      "dato_destacado": "Minuto 21"
-     },
-     {
-      "titulo": "Datos del partido",
-      "cuerpo": "Estadísticas generales del enfrentamiento disputado en la English Premier League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Posiciones en la tabla",
-      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 5 con 24 puntos jugados 14 partidos.",
-      "dato_destacado": "Puesto 5"
-     }
-    ],
-    "caption": "Gran victoria del Brighton en casa. El equipo sumó tres puntos importantes en la Premier League. ¿Cómo viste el rendimiento del equipo?",
-    "hashtags": [
-     "Brighton",
-     "Everton",
-     "PremierLeague",
-     "FútbolInglés",
-     "Fecha15"
-    ],
-    "datos_usados": [
-     "Brighton and Hove Albion 2 - 1 Everton",
-     "Gol de Pascal Groß en el minuto 21",
-     "Brighton en el puesto 5 con 24 puntos",
-     "Fecha 15 de la English Premier League"
-    ]
-   }
-  },
   "be2bf9c388d43f9a8d5863f9c4d5365f1eefb501": {
    "at": "2026-12-13T17:31:06.384942+00:00",
    "pieza": {
@@ -8068,6 +8233,47 @@
      "Gol de Cody Gakpo al minuto 37",
      "Gol de James Maddison al minuto 55",
      "Liverpool puesto 4 con 26 puntos"
+    ]
+   }
+  },
+  "af2cd0487a0bc37c5f843acffcf437198d1ef4a5": {
+   "at": "2026-12-19T23:00:28.896326+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Barcelona 3-0 Real Sociedad",
+      "cuerpo": "Victoria contundente en el Spotify Camp Nou por la fecha 17 de Spanish La Liga.",
+      "dato_destacado": "3-0"
+     },
+     {
+      "titulo": "Doblete tempranero y roja",
+      "cuerpo": "Raphinha anotó por duplicado antes de los diez minutos y Gerard Martín fue expulsado en el primer tiempo.",
+      "dato_destacado": "Min 1 y 5"
+     },
+     {
+      "titulo": "Puntero absoluto",
+      "cuerpo": "Barcelona se consolida en el primer puesto de la tabla con 48 puntos tras 17 partidos jugados.",
+      "dato_destacado": "48 pts"
+     }
+    ],
+    "caption": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.",
+    "hashtags": [
+     "Barcelona",
+     "RealSociedad",
+     "LaLiga",
+     "Raphinha",
+     "FútbolEspañol",
+     "CampNou"
+    ],
+    "datos_usados": [
+     "Marcador final: Barcelona 3-0 Real Sociedad",
+     "Goles de Raphinha a los minutos 1 y 5",
+     "Asistencia de Rodri en el primer gol",
+     "Tarjeta roja a Gerard Martín a los 38 minutos",
+     "Estadio Spotify Camp Nou",
+     "Fecha 17 de Spanish La Liga",
+     "Barcelona líder en el puesto 1 con 48 puntos en 17 partidos"
     ]
    }
   }
@@ -12376,7 +12582,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-19",
-   "n": 1
+   "n": 2
   }
  },
  "news_pending": [
