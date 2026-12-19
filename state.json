@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T16:40:49Z",
+ "updated_at": "2026-12-19T16:50:42Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
@@ -436,14 +436,14 @@
    "league_name": "German Bundesliga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:40:37Z",
+   "last_poll_at": "2026-12-19T16:50:26Z",
    "kickoff_utc": "2026-12-19T14:30:00Z",
    "status": "FT",
    "home": "Mainz",
    "away": "Köln",
    "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002508848,
@@ -485,14 +485,14 @@
    "league_name": "German Bundesliga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:40:37Z",
+   "last_poll_at": "2026-12-19T16:50:26Z",
    "kickoff_utc": "2026-12-19T14:30:00Z",
    "status": "FT",
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
    "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "IN_JORNADA",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002508849,
@@ -534,14 +534,14 @@
    "league_name": "German Bundesliga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-19T16:40:37Z",
+   "last_poll_at": "2026-12-19T16:50:26Z",
    "kickoff_utc": "2026-12-19T14:30:00Z",
    "status": "FT",
    "home": "Augsburg",
    "away": "Paderborn",
    "finished_seen_at": "2026-12-19T16:40:37Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "IN_JORNADA",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002508850,
@@ -3524,7 +3524,245 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "POST:10002508848",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-19T22:40:37Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002508848",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-19T22:40:37Z",
+    "title": "Mainz 2-2 Köln",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002508848,
+     "status": "FT",
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "hora_py": "11:30",
+     "fecha_py": "sábado 19/12",
+     "date_py": "2026-12-19",
+     "venue": "MEWA ARENA",
+     "city": null,
+     "league": {
+      "id": 78,
+      "name": "German Bundesliga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+      "round": "Fecha 14",
+      "season": "2026-2027",
+      "country": "Germany"
+     },
+     "home": {
+      "id": 133665,
+      "name": "Mainz",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/fhm9v51552134916.png"
+     },
+     "away": {
+      "id": 133654,
+      "name": "Köln",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
+     },
+     "goals": {
+      "home": 2,
+      "away": 2
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "4",
+       "type": "goal",
+       "player": "Phillip Tietz",
+       "team": "home",
+       "assist": "Phillipp Mwene"
+      },
+      {
+       "minute": "11",
+       "type": "goal",
+       "player": "Stefan Posch",
+       "team": "home",
+       "assist": "Eric Martel"
+      },
+      {
+       "minute": "21",
+       "type": "goal",
+       "player": "Said El Mala",
+       "team": "away",
+       "assist": "Jahmai Simpson-Pusey"
+      }
+     ],
+     "yellows": [],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Borussia Dortmund",
+       "team_id": 133650,
+       "points": 30,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Bayern Munich",
+       "team_id": 133664,
+       "points": 29,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Bayer Leverkusen",
+       "team_id": 133666,
+       "points": 28,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Freiburg",
+       "team_id": 133653,
+       "points": 27,
+       "played": 13,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "RB Leipzig",
+       "team_id": 134695,
+       "points": 22,
+       "played": 13,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002508848
+    }
+   }
+  },
+  {
+   "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
+   "pillar": "JORNADA",
+   "priority_score": 65,
+   "expires_at": "2026-12-19T22:50:39Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
+    "pillar": "JORNADA",
+    "priority_score": 65,
+    "expires_at": "2026-12-19T22:50:39.818754Z",
+    "title": "Resultados · German Bundesliga",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "jornada",
+    "data": {
+     "fecha_py": "sábado 19/12",
+     "fixtures": [
+      {
+       "fixture_id": 10002508849,
+       "status": "FT",
+       "kickoff_utc": "2026-12-19T14:30:00Z",
+       "hora_py": "11:30",
+       "fecha_py": "sábado 19/12",
+       "date_py": "2026-12-19",
+       "venue": "BayArena",
+       "city": null,
+       "league": {
+        "id": 78,
+        "name": "German Bundesliga",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+        "round": "Fecha 14",
+        "season": "2026-2027",
+        "country": "Germany"
+       },
+       "home": {
+        "id": 133666,
+        "name": "Bayer Leverkusen",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
+       },
+       "away": {
+        "id": 133814,
+        "name": "Eintracht Frankfurt",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
+       },
+       "goals": {
+        "home": 4,
+        "away": 1
+       },
+       "penalties": null,
+       "women": false
+      },
+      {
+       "fixture_id": 10002508850,
+       "status": "FT",
+       "kickoff_utc": "2026-12-19T14:30:00Z",
+       "hora_py": "11:30",
+       "fecha_py": "sábado 19/12",
+       "date_py": "2026-12-19",
+       "venue": "WWK Arena",
+       "city": null,
+       "league": {
+        "id": 78,
+        "name": "German Bundesliga",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+        "round": "Fecha 14",
+        "season": "2026-2027",
+        "country": "Germany"
+       },
+       "home": {
+        "id": 133652,
+        "name": "Augsburg",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
+       },
+       "away": {
+        "id": 134551,
+        "name": "Paderborn",
+        "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
+       },
+       "goals": {
+        "home": 3,
+        "away": 2
+       },
+       "penalties": null,
+       "women": false
+      }
+     ],
+     "league": {
+      "id": 78,
+      "name": "German Bundesliga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
+      "round": "Fecha 14",
+      "season": "2026-2027",
+      "country": "Germany"
+     },
+     "bajada": "Así terminaron los partidos"
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_ids": [
+      10002508849,
+      10002508850
+     ]
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4357,19 +4595,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"283de-gQQCzR/Rn5iJJccuj5NSnh2Mxo8\"",
-   "modified": "Sat, 19 Dec 2026 16:40:31 GMT",
+   "etag": "W/\"2594e-rPIDYfi7yjLbINbiidKW75iQw2M\"",
+   "modified": "Sat, 19 Dec 2026 16:48:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f1-FYVAC6tCk+fbgqlV9ro611oBflU\"",
+   "etag": "W/\"22f1-A9Mlu/+2YusrYEjbNiki0yZLOto\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "marca": {
@@ -4377,15 +4615,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9f58-YSVj5XyONXsG5VvPRLzfu8s/WiM\"",
+   "etag": "W/\"9f77-0wjrTN4FPbGV8z1WG6bPdFLWuX4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "espn": {
@@ -4401,15 +4639,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44a5-WG6kaAJfuTviPtL5uYGuIpAMx5c\"",
+   "etag": "W/\"44a7-eKlLx7n8SOgttDo4AnqrlvchkPw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4417,7 +4655,7 @@
    "modified": "Sat, 19 Dec 2026 16:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4425,23 +4663,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"19fc5-1y1jnSKFQzED5W9FGkKoJaExDUM\"",
-   "modified": "Sat, 19 Dec 2026 16:38:31 GMT",
+   "etag": "W/\"15aee-lagb3dVbnYnUg0pDVh1FjvnqmLQ\"",
+   "modified": "Sat, 19 Dec 2026 16:50:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89b5c-QtYR+3j29RESrrhRPKgeF/wy744\"",
-   "modified": "Sat, 19 Dec 2026 16:39:32 GMT",
+   "etag": "W/\"8a692-q/f7rnvC6uWJ6BzABaXjNDxc8EU\"",
+   "modified": "Sat, 19 Dec 2026 16:47:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4449,7 +4687,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T16:40:46Z",
+   "last_try_at": "2026-12-19T16:50:39Z",
    "alerted": false
   }
  },
@@ -4783,6 +5021,75 @@
           "name": "Monaco"
          },
          "points": 23,
+         "all": {
+          "played": 13
+         }
+        }
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "78": {
+   "date_py": "2026-12-19",
+   "raw": [
+    {
+     "league": {
+      "id": 78,
+      "standings": [
+       [
+        {
+         "rank": 1,
+         "team": {
+          "id": 133650,
+          "name": "Borussia Dortmund"
+         },
+         "points": 30,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 2,
+         "team": {
+          "id": 133664,
+          "name": "Bayern Munich"
+         },
+         "points": 29,
+         "all": {
+          "played": 14
+         }
+        },
+        {
+         "rank": 3,
+         "team": {
+          "id": 133666,
+          "name": "Bayer Leverkusen"
+         },
+         "points": 28,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 4,
+         "team": {
+          "id": 133653,
+          "name": "Freiburg"
+         },
+         "points": 27,
+         "all": {
+          "played": 13
+         }
+        },
+        {
+         "rank": 5,
+         "team": {
+          "id": 134695,
+          "name": "RB Leipzig"
+         },
+         "points": 22,
          "all": {
           "played": 13
          }
