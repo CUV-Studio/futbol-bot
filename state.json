@@ -3530,13 +3530,13 @@
   "JORNADA:78:2026-12-19:10002508849": {
    "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
    "pillar": "JORNADA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-19T18:40:55Z",
-   "updated_at": "2026-12-19T18:40:57Z",
+   "updated_at": "2026-12-19T21:30:44Z",
    "title": "Resultados · German Bundesliga",
    "priority_score": 65,
    "high": false,
-   "expires_at": "2026-12-19T22:50:39Z",
+   "expires_at": "2026-12-20T03:30:36Z",
    "topic_key": null,
    "entity": null,
    "template": "jornada",
@@ -3656,12 +3656,15 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18138129754651712",
+    "18138129772651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-19",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3673,11 +3676,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "7f2d5d57657e",
    "approval_msg_id": 1380,
    "approval_sent_at": "2026-12-19T18:41:03Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-19T21:30:36Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -12499,7 +12502,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378578,
+ "tg_update_offset": 960378580,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12628,7 +12631,7 @@
    "otro": 6
   },
   "bosquejo": {
-   "ok": 17,
+   "ok": 18,
    "foto": 1,
    "otro": 10
   },
