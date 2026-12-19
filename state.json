@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T18:51:33Z",
+ "updated_at": "2026-12-19T18:55:46Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-19T14:41:18Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.054483,
+  "ia_costo_lista_usd": 0.058528,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -48,8 +48,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 10,
-  "news_classified": 56
+  "approvals_sent": 11,
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -3988,6 +3988,200 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494150": {
+   "dedupe_key": "POST:10002494150",
+   "pillar": "POST_PARTIDO",
+   "state": "RENDERED",
+   "created_at": "2026-12-19T18:55:32Z",
+   "updated_at": "2026-12-19T18:55:39Z",
+   "title": "Bournemouth 1-1 Coventry City",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-19T23:15:56Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate 1-1 en el Vitality",
+      "cuerpo": "Bournemouth y Coventry City igualaron 1-1 por la fecha 16 de la Premier League.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Apertura sobre el cierre",
+      "cuerpo": "António Silva anotó a los 45 minutos con asistencia de James Hill para el conjunto local.",
+      "dato_destacado": "45'"
+     },
+     {
+      "titulo": "La cima del torneo",
+      "cuerpo": "Arsenal lidera la tabla con 34 puntos, seguido por Manchester City con 28 unidades.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.",
+    "hashtags": [
+     "PremierLeague",
+     "Bournemouth",
+     "CoventryCity",
+     "FútbolInglés",
+     "VitalityStadium"
+    ],
+    "datos_usados": [
+     "Bournemouth 1-1 Coventry City",
+     "Vitality Stadium",
+     "Fecha 16 de la Premier League 2026-2027",
+     "Gol de António Silva al minuto 45 con asistencia de James Hill",
+     "Arsenal líder con 34 puntos y Manchester City segundo con 28"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494150,
+    "status": "FT",
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "hora_py": "12:00",
+    "fecha_py": "sábado 19/12",
+    "date_py": "2026-12-19",
+    "venue": "Vitality Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 134301,
+     "name": "Bournemouth",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
+    },
+    "away": {
+     "id": 133625,
+     "name": "Coventry City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "45",
+      "type": "goal",
+      "player": "António Silva",
+      "team": "home",
+      "assist": "James Hill"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "27",
+      "player": "Caleb Yirenkyi",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 34,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 28,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 27,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 26,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Brentford",
+      "team_id": 134355,
+      "points": 25,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Bournemouth #CoventryCity #FútbolInglés #VitalityStadium\n\n📷 Fotos (editadas): Ungry Young Man from Vienna; Austria (CC BY 2.0, Wikimedia Commons)",
+   "caption_fb": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Bournemouth #CoventryCity\n\n📷 Fotos (editadas): Ungry Young Man from Vienna; Austria (CC BY 2.0, Wikimedia Commons)",
+   "ref": "E42C",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494150/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494150/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494150/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494150/1-1797706539.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494150/2-1797706541.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494150/3-1797706542.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e42ced02aa7f",
+   "approval_msg_id": 1388,
+   "approval_sent_at": "2026-12-19T18:55:46Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -4044,128 +4238,6 @@
     "n_slides": 1,
     "meta": {
      "fixture_id": 10002506329
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002494150",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-19T23:15:56Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002494150",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-19T23:15:56Z",
-    "title": "Bournemouth 1-1 Coventry City",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494150,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "hora_py": "12:00",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Vitality Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 134301,
-      "name": "Bournemouth",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
-     },
-     "away": {
-      "id": 133625,
-      "name": "Coventry City",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
-     },
-     "goals": {
-      "home": 1,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "45",
-       "type": "goal",
-       "player": "António Silva",
-       "team": "home",
-       "assist": "James Hill"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "27",
-       "player": "Caleb Yirenkyi",
-       "team": "away"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 34,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 28,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 27,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 26,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Brentford",
-       "team_id": 134355,
-       "points": 25,
-       "played": 16,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494150
     }
    }
   },
@@ -5140,19 +5212,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2194f-yHPFpep3TBlhuFug+KJJXedObAY\"",
-   "modified": "Sat, 19 Dec 2026 18:47:51 GMT",
+   "etag": "W/\"2194f-hj/Ybzz/rKBIQcbJx4V0asn7/7I\"",
+   "modified": "Sat, 19 Dec 2026 18:54:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22dd-zEvsbzxQqVu5+JFFLN5F7cANGE4\"",
+   "etag": "W/\"2331-3CRzrEh8xAVLf4+ifxDTrvxt7Fk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "marca": {
@@ -5160,15 +5232,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9ca9-SAaSSDarI642E+1+uNmy2lHMYIE\"",
+   "etag": "W/\"9c91-RNZexnEO2YMq7vaWgFOg3d/3AZo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "espn": {
@@ -5184,7 +5256,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "as_int": {
@@ -5192,7 +5264,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5200,7 +5272,7 @@
    "modified": "Sat, 19 Dec 2026 18:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "bbc": {
@@ -5208,23 +5280,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1338b-pUVD0f0xdnbYWpKmeA4PuSrqGbQ\"",
-   "modified": "Sat, 19 Dec 2026 18:49:49 GMT",
+   "etag": "W/\"1338b-55xnJt1uKxeWH2TZn2vPllAKBaU\"",
+   "modified": "Sat, 19 Dec 2026 18:55:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a65f-CuhrWbmeBNFqt8NoeVSFQnm4uus\"",
-   "modified": "Sat, 19 Dec 2026 18:50:18 GMT",
+   "etag": "W/\"8a65f-UmJMrbogaGO5vo5gSgYeLIjsH18\"",
+   "modified": "Sat, 19 Dec 2026 18:54:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   },
   "apf_news": {
@@ -5232,7 +5304,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T18:50:36Z",
+   "last_try_at": "2026-12-19T18:55:03Z",
    "alerted": false
   }
  },
@@ -5652,10 +5724,10 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 30
+    "clasificacion": 31
    },
    "gemini-3.8-flash": {
-    "redaccion": 9
+    "redaccion": 10
    }
   },
   "agotado": {},
@@ -7115,6 +7187,44 @@
      "Gol de Stefan Posch al minuto 11",
      "Gol de Said El Mala al minuto 21",
      "Tabla: Borussia Dortmund 30 puntos, Bayern Munich 29 puntos, Bayer Leverkusen 28 puntos"
+    ]
+   }
+  },
+  "b184df1cd59775648827f09566140e1393d1d5ec": {
+   "at": "2026-12-19T18:55:32.926703+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate 1-1 en el Vitality",
+      "cuerpo": "Bournemouth y Coventry City igualaron 1-1 por la fecha 16 de la Premier League.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Apertura sobre el cierre",
+      "cuerpo": "António Silva anotó a los 45 minutos con asistencia de James Hill para el conjunto local.",
+      "dato_destacado": "45'"
+     },
+     {
+      "titulo": "La cima del torneo",
+      "cuerpo": "Arsenal lidera la tabla con 34 puntos, seguido por Manchester City con 28 unidades.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.",
+    "hashtags": [
+     "PremierLeague",
+     "Bournemouth",
+     "CoventryCity",
+     "FútbolInglés",
+     "VitalityStadium"
+    ],
+    "datos_usados": [
+     "Bournemouth 1-1 Coventry City",
+     "Vitality Stadium",
+     "Fecha 16 de la Premier League 2026-2027",
+     "Gol de António Silva al minuto 45 con asistencia de James Hill",
+     "Arsenal líder con 34 puntos y Manchester City segundo con 28"
     ]
    }
   }
@@ -10949,6 +11059,16 @@
   {
    "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
    "at": "2026-12-19T18:50:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deportivo Madryn vs. Colón, hoy EN VIVO, por la final de la Primera Nacional: hora, posibles formaciones y dónde ver",
+   "at": "2026-12-19T18:55:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Donnarumma slips up again to leave questions over Man City keeper",
+   "at": "2026-12-19T18:55:03Z",
    "status": "descartada"
   }
  ],
