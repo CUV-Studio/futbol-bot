@@ -4930,9 +4930,9 @@
   "MONITOR:cal-apertura-2027-liga-b1-3:20261219": {
    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-20T11:10:45Z",
-   "updated_at": "2026-12-20T11:10:54Z",
+   "updated_at": "2026-12-20T12:40:49Z",
    "title": "Fixture Apertura 2027: fechas 1 a 3",
    "priority_score": 66,
    "high": false,
@@ -5124,12 +5124,16 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18138303556651712",
+    "18138303574651712",
+    "18138303619651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-20",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -5141,11 +5145,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "b3704e189df1",
    "approval_msg_id": 1442,
    "approval_sent_at": "2026-12-20T11:11:02Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-20T12:40:38Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -6205,6 +6209,20 @@
     "ents": [],
     "feeds": [],
     "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Fixture de Cerro Porteño: Apertura 2027",
+    "r": "ok",
+    "at": "2026-12-20T12:30:39Z",
+    "ents": [],
+    "feeds": [
+     "TheSportsDB"
+    ],
+    "topic": "py-cal-apertura-2027-cerro-porteno-3",
     "motivo": "",
     "nota": ""
    }
@@ -12905,7 +12923,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378593,
+ "tg_update_offset": 960378597,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -13034,7 +13052,7 @@
    "otro": 7
   },
   "bosquejo": {
-   "ok": 18,
+   "ok": 19,
    "foto": 1,
    "otro": 10
   },
