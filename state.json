@@ -53,6 +53,10 @@
    {
     "key": "HIST:olimpia-libertadores-1979:2026-12-20",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "PREVIA:10002494152",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -761,7 +765,7 @@
    "home": "Arsenal",
    "away": "Manchester United",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -5454,9 +5458,9 @@
   "PREVIA:10002494152": {
    "dedupe_key": "PREVIA:10002494152",
    "pillar": "PREVIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-20T14:31:30Z",
-   "updated_at": "2026-12-20T16:10:42Z",
+   "updated_at": "2026-12-20T17:20:33Z",
    "title": "Arsenal vs Manchester United",
    "priority_score": 70,
    "high": true,
@@ -5535,7 +5539,7 @@
    "collaborators": [],
    "collab_dropped": false,
    "ig_children": [],
-   "ig_container": "18138353965651712",
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -5545,7 +5549,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -7006,7 +7010,8 @@
   "fail:PREVIA:10002494151": "2026-12-19T18:20:52Z",
   "breaker:PREVIA": "2026-12-19T18:20:52Z",
   "fail:JORNADA:78:2026-12-19:10002508849": "2026-12-19T22:57:47Z",
-  "fail:AGENDA:2026-12-20": "2026-12-20T14:10:41Z"
+  "fail:AGENDA:2026-12-20": "2026-12-20T14:10:41Z",
+  "fail:PREVIA:10002494152": "2026-12-20T17:20:33Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -7046,7 +7051,7 @@
    "opens_date_py": null
   },
   "PREVIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-19T20:20:52Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-19"
