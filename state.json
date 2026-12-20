@@ -61,6 +61,10 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-20",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "PREVIA:10002506333",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -916,7 +920,7 @@
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "finished_seen_at": "2026-12-20T17:30:58Z",
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
@@ -4995,9 +4999,9 @@
   "PREVIA:10002506333": {
    "dedupe_key": "PREVIA:10002506333",
    "pillar": "PREVIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-20T14:12:18Z",
-   "updated_at": "2026-12-20T18:41:10Z",
+   "updated_at": "2026-12-20T19:50:31Z",
    "title": "Celta Vigo vs Atlético Madrid",
    "priority_score": 70,
    "high": true,
@@ -5076,7 +5080,7 @@
    "collaborators": [],
    "collab_dropped": false,
    "ig_children": [],
-   "ig_container": "18138391327651712",
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -5086,7 +5090,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -5444,7 +5448,7 @@
    "approval_sent_at": "2026-12-20T17:22:58Z",
    "approval_decided_at": "2026-12-20T19:37:38Z",
    "visual_source": "club",
-   "reject_reason": "",
+   "reject_reason": "diseno",
    "reject_note": "",
    "sin_foto": [
     "Diego Gómez"
@@ -7326,7 +7330,8 @@
   "breaker:PREVIA": "2026-12-19T18:20:52Z",
   "fail:JORNADA:78:2026-12-19:10002508849": "2026-12-19T22:57:47Z",
   "fail:AGENDA:2026-12-20": "2026-12-20T14:10:41Z",
-  "fail:PREVIA:10002494152": "2026-12-20T17:20:33Z"
+  "fail:PREVIA:10002494152": "2026-12-20T17:20:33Z",
+  "fail:PREVIA:10002506333": "2026-12-20T19:50:31Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -7366,7 +7371,7 @@
    "opens_date_py": null
   },
   "PREVIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-19T20:20:52Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-19"
@@ -14172,7 +14177,7 @@
    "last": "2026-12-20"
   }
  },
- "tg_update_offset": 960378604,
+ "tg_update_offset": 960378606,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
