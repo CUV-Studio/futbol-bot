@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T10:50:51Z",
+ "updated_at": "2026-12-20T11:00:57Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
@@ -48,7 +48,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 24
  },
  "tasks": {
@@ -93,7 +93,7 @@
    "last_attempt_at": null
   },
   "monitor_08": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -4534,353 +4534,401 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "AGENDA:2026-12-20": {
+   "dedupe_key": "AGENDA:2026-12-20",
+   "pillar": "AGENDA",
+   "state": "RENDERED",
+   "created_at": "2026-12-20T11:00:45Z",
+   "updated_at": "2026-12-20T11:00:48Z",
+   "title": "Agenda del día",
+   "priority_score": 72,
+   "high": false,
+   "expires_at": "2026-12-20T13:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "agenda",
+   "piece": {
+    "pilar": "AGENDA",
+    "slides": [
+     {
+      "titulo": "Agenda del día",
+      "cuerpo": "9 partidos para seguir hoy",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📅 Agenda del día\n\n• Brighton and Hove Albion 11:00 hs Ipswich Town\n• Nottingham Forest 11:00 hs Everton\n• Celta Vigo 12:15 hs Atlético Madrid\n• Nacional de Madeira 12:30 hs Moreirense\n• Arsenal 13:30 hs Manchester United\n• Deportivo Alavés 14:30 hs Elche\n• Estrela Amadora 15:00 hs Marítimo\n• Deportivo de A Coruña 17:00 hs Real Madrid\n• Santa Clara 17:30 hs Vitória de Guimarães\n\n¿Cuál no te perdés? 👇",
+    "hashtags": [
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "fecha_py": "domingo 20/12",
+    "fixtures": [
+     {
+      "fixture_id": 10002494155,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "hora_py": "11:00",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "American Express Stadium",
+      "city": null,
+      "league": {
+       "id": 39,
+       "name": "English Premier League",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+       "round": "Fecha 16",
+       "season": "2026-2027",
+       "country": "England"
+      },
+      "home": {
+       "id": 133619,
+       "name": "Brighton and Hove Albion",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+      },
+      "away": {
+       "id": 133622,
+       "name": "Ipswich Town",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002494158,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T14:00:00Z",
+      "hora_py": "11:00",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "City Ground",
+      "city": null,
+      "league": {
+       "id": 39,
+       "name": "English Premier League",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+       "round": "Fecha 16",
+       "season": "2026-2027",
+       "country": "England"
+      },
+      "home": {
+       "id": 133720,
+       "name": "Nottingham Forest",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
+      },
+      "away": {
+       "id": 133615,
+       "name": "Everton",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002506333,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T15:15:00Z",
+      "hora_py": "12:15",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Estadio Abanca-Balaídos",
+      "city": null,
+      "league": {
+       "id": 140,
+       "name": "Spanish La Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+       "round": "Fecha 17",
+       "season": "2026-2027",
+       "country": "Spain"
+      },
+      "home": {
+       "id": 133937,
+       "name": "Celta Vigo",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png"
+      },
+      "away": {
+       "id": 133729,
+       "name": "Atlético Madrid",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002514061,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T15:30:00Z",
+      "hora_py": "12:30",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Estádio da Madeira",
+      "city": null,
+      "league": {
+       "id": 94,
+       "name": "Portuguese Primeira Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+       "round": "Fecha 15",
+       "season": "2026-2027",
+       "country": "Portugal"
+      },
+      "home": {
+       "id": 134109,
+       "name": "Nacional de Madeira",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png"
+      },
+      "away": {
+       "id": 134112,
+       "name": "Moreirense",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002494152,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "hora_py": "13:30",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Emirates Stadium",
+      "city": null,
+      "league": {
+       "id": 39,
+       "name": "English Premier League",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+       "round": "Fecha 16",
+       "season": "2026-2027",
+       "country": "England"
+      },
+      "home": {
+       "id": 133604,
+       "name": "Arsenal",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+      },
+      "away": {
+       "id": 133612,
+       "name": "Manchester United",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002506334,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T17:30:00Z",
+      "hora_py": "14:30",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Estadio de Mendizorroza",
+      "city": null,
+      "league": {
+       "id": 140,
+       "name": "Spanish La Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+       "round": "Fecha 17",
+       "season": "2026-2027",
+       "country": "Spain"
+      },
+      "home": {
+       "id": 134221,
+       "name": "Deportivo Alavés",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
+      },
+      "away": {
+       "id": 134384,
+       "name": "Elche",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002514068,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T18:00:00Z",
+      "hora_py": "15:00",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Estádio José Gomes",
+      "city": null,
+      "league": {
+       "id": 94,
+       "name": "Portuguese Primeira Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+       "round": "Fecha 15",
+       "season": "2026-2027",
+       "country": "Portugal"
+      },
+      "home": {
+       "id": 140008,
+       "name": "Estrela Amadora",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
+      },
+      "away": {
+       "id": 134023,
+       "name": "Marítimo",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002506335,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T20:00:00Z",
+      "hora_py": "17:00",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Estadio Abanca-Riazor",
+      "city": null,
+      "league": {
+       "id": 140,
+       "name": "Spanish La Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+       "round": "Fecha 17",
+       "season": "2026-2027",
+       "country": "Spain"
+      },
+      "home": {
+       "id": 133816,
+       "name": "Deportivo de A Coruña",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
+      },
+      "away": {
+       "id": 133738,
+       "name": "Real Madrid",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002514063,
+      "status": "NS",
+      "kickoff_utc": "2026-12-20T20:30:00Z",
+      "hora_py": "17:30",
+      "fecha_py": "domingo 20/12",
+      "date_py": "2026-12-20",
+      "venue": "Estádio de São Miguel",
+      "city": null,
+      "league": {
+       "id": 94,
+       "name": "Portuguese Primeira Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+       "round": "Fecha 15",
+       "season": "2026-2027",
+       "country": "Portugal"
+      },
+      "home": {
+       "id": 136192,
+       "name": "Santa Clara",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/7337a61724860742.png"
+      },
+      "away": {
+       "id": 134115,
+       "name": "Vitória de Guimarães",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     }
+    ],
+    "bajada": "9 partidos para seguir hoy"
+   },
+   "caption_ig": "📅 Agenda del día\n\n• Brighton and Hove Albion 11:00 hs Ipswich Town\n• Nottingham Forest 11:00 hs Everton\n• Celta Vigo 12:15 hs Atlético Madrid\n• Nacional de Madeira 12:30 hs Moreirense\n• Arsenal 13:30 hs Manchester United\n• Deportivo Alavés 14:30 hs Elche\n• Estrela Amadora 15:00 hs Marítimo\n• Deportivo de A Coruña 17:00 hs Real Madrid\n• Santa Clara 17:30 hs Vitória de Guimarães\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
+   "caption_fb": "📅 Agenda del día\n\n• Brighton and Hove Albion 11:00 hs Ipswich Town\n• Nottingham Forest 11:00 hs Everton\n• Celta Vigo 12:15 hs Atlético Madrid\n• Nacional de Madeira 12:30 hs Moreirense\n• Arsenal 13:30 hs Manchester United\n• Deportivo Alavés 14:30 hs Elche\n• Estrela Amadora 15:00 hs Marítimo\n• Deportivo de A Coruña 17:00 hs Real Madrid\n• Santa Clara 17:30 hs Vitória de Guimarães\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay",
+   "ref": "5B0E",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-20/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-20/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-20/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-20/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/AGENDA-2026-12-20/1-1797764448.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/AGENDA-2026-12-20/2-1797764450.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/AGENDA-2026-12-20/3-1797764451.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/AGENDA-2026-12-20/4-1797764453.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "5b0e77ead2ee",
+   "approval_msg_id": 1438,
+   "approval_sent_at": "2026-12-20T11:00:57Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "AGENDA:2026-12-20",
-   "pillar": "AGENDA",
-   "priority_score": 72,
-   "expires_at": "2026-12-20T13:45:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "AGENDA:2026-12-20",
-    "pillar": "AGENDA",
-    "priority_score": 72,
-    "expires_at": "2026-12-20T13:45:00Z",
-    "title": "Agenda del día",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "agenda",
-    "data": {
-     "fecha_py": "domingo 20/12",
-     "fixtures": [
-      {
-       "fixture_id": 10002494155,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T14:00:00Z",
-       "hora_py": "11:00",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "American Express Stadium",
-       "city": null,
-       "league": {
-        "id": 39,
-        "name": "English Premier League",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-        "round": "Fecha 16",
-        "season": "2026-2027",
-        "country": "England"
-       },
-       "home": {
-        "id": 133619,
-        "name": "Brighton and Hove Albion",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-       },
-       "away": {
-        "id": 133622,
-        "name": "Ipswich Town",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002494158,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T14:00:00Z",
-       "hora_py": "11:00",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "City Ground",
-       "city": null,
-       "league": {
-        "id": 39,
-        "name": "English Premier League",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-        "round": "Fecha 16",
-        "season": "2026-2027",
-        "country": "England"
-       },
-       "home": {
-        "id": 133720,
-        "name": "Nottingham Forest",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
-       },
-       "away": {
-        "id": 133615,
-        "name": "Everton",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002506333,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T15:15:00Z",
-       "hora_py": "12:15",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Estadio Abanca-Balaídos",
-       "city": null,
-       "league": {
-        "id": 140,
-        "name": "Spanish La Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-        "round": "Fecha 17",
-        "season": "2026-2027",
-        "country": "Spain"
-       },
-       "home": {
-        "id": 133937,
-        "name": "Celta Vigo",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png"
-       },
-       "away": {
-        "id": 133729,
-        "name": "Atlético Madrid",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002514061,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T15:30:00Z",
-       "hora_py": "12:30",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Estádio da Madeira",
-       "city": null,
-       "league": {
-        "id": 94,
-        "name": "Portuguese Primeira Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-        "round": "Fecha 15",
-        "season": "2026-2027",
-        "country": "Portugal"
-       },
-       "home": {
-        "id": 134109,
-        "name": "Nacional de Madeira",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png"
-       },
-       "away": {
-        "id": 134112,
-        "name": "Moreirense",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002494152,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T16:30:00Z",
-       "hora_py": "13:30",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Emirates Stadium",
-       "city": null,
-       "league": {
-        "id": 39,
-        "name": "English Premier League",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-        "round": "Fecha 16",
-        "season": "2026-2027",
-        "country": "England"
-       },
-       "home": {
-        "id": 133604,
-        "name": "Arsenal",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-       },
-       "away": {
-        "id": 133612,
-        "name": "Manchester United",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002506334,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T17:30:00Z",
-       "hora_py": "14:30",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Estadio de Mendizorroza",
-       "city": null,
-       "league": {
-        "id": 140,
-        "name": "Spanish La Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-        "round": "Fecha 17",
-        "season": "2026-2027",
-        "country": "Spain"
-       },
-       "home": {
-        "id": 134221,
-        "name": "Deportivo Alavés",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
-       },
-       "away": {
-        "id": 134384,
-        "name": "Elche",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002514068,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T18:00:00Z",
-       "hora_py": "15:00",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Estádio José Gomes",
-       "city": null,
-       "league": {
-        "id": 94,
-        "name": "Portuguese Primeira Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-        "round": "Fecha 15",
-        "season": "2026-2027",
-        "country": "Portugal"
-       },
-       "home": {
-        "id": 140008,
-        "name": "Estrela Amadora",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
-       },
-       "away": {
-        "id": 134023,
-        "name": "Marítimo",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002506335,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T20:00:00Z",
-       "hora_py": "17:00",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Estadio Abanca-Riazor",
-       "city": null,
-       "league": {
-        "id": 140,
-        "name": "Spanish La Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-        "round": "Fecha 17",
-        "season": "2026-2027",
-        "country": "Spain"
-       },
-       "home": {
-        "id": 133816,
-        "name": "Deportivo de A Coruña",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
-       },
-       "away": {
-        "id": 133738,
-        "name": "Real Madrid",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      },
-      {
-       "fixture_id": 10002514063,
-       "status": "NS",
-       "kickoff_utc": "2026-12-20T20:30:00Z",
-       "hora_py": "17:30",
-       "fecha_py": "domingo 20/12",
-       "date_py": "2026-12-20",
-       "venue": "Estádio de São Miguel",
-       "city": null,
-       "league": {
-        "id": 94,
-        "name": "Portuguese Primeira Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-        "round": "Fecha 15",
-        "season": "2026-2027",
-        "country": "Portugal"
-       },
-       "home": {
-        "id": 136192,
-        "name": "Santa Clara",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/7337a61724860742.png"
-       },
-       "away": {
-        "id": 134115,
-        "name": "Vitória de Guimarães",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      }
-     ],
-     "bajada": "9 partidos para seguir hoy"
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_ids": [
-      "10002494155",
-      "10002494158",
-      "10002506333",
-      "10002514061",
-      "10002494152",
-      "10002506334",
-      "10002514068",
-      "10002506335",
-      "10002514063"
-     ]
-    }
-   }
-  },
   {
    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
    "pillar": "HISTORIA_DATO",
@@ -5143,7 +5191,6 @@
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
-  "py-cerro-porteno-fichajes": "2026-12-17",
   "man-united-crisis-2026": "2026-12-17",
   "py-sportivo-luqueno-fichajes": "2026-12-18",
   "py-recoleta-fichajes": "2026-12-19",
@@ -6043,19 +6090,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-xQPpg27eDSn2EEf99FkdiXNSNF4\"",
-   "modified": "Sun, 20 Dec 2026 10:45:46 GMT",
+   "etag": "W/\"21bc7-7cw2cH2WMaUuL92fLtTg7AAFDos\"",
+   "modified": "Sun, 20 Dec 2026 10:59:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21da-gCla8AcH3WfxgxqgKLnlR9r5TUg\"",
+   "etag": "W/\"21ce-3X9bektmHWooFlXkBlt4Y5K8S5U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -6063,15 +6110,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a29d-N/IDZiUygYHs+8Zi8KokCv0zyNA\"",
+   "etag": "W/\"a29b-TFWumMo2Wv2WlcQbLk5RAcn6gto\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -6087,7 +6134,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "as_int": {
@@ -6095,7 +6142,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6103,7 +6150,7 @@
    "modified": "Sun, 20 Dec 2026 10:30:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -6111,31 +6158,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-6wdtgm531i63n5b/s8QZhdDv/PM\"",
-   "modified": "Sun, 20 Dec 2026 10:49:36 GMT",
+   "etag": "W/\"10491-WfD8Jl/6yVAgdJ5pm5SMpruJCSc\"",
+   "modified": "Sun, 20 Dec 2026 10:58:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88de8-taX7v404mB7YuZBGan/p/tBjhFQ\"",
-   "modified": "Sun, 20 Dec 2026 10:49:24 GMT",
+   "etag": "W/\"88de8-G/uXiuCjC6gbl43Kw7DyzN5+tPo\"",
+   "modified": "Sun, 20 Dec 2026 10:59:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T10:50:49Z",
+   "last_try_at": "2026-12-20T11:00:35Z",
    "alerted": false
   }
  },
