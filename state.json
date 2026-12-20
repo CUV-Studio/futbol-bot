@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T20:10:39Z",
+ "updated_at": "2026-12-20T20:20:41Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.069126,
+  "ia_costo_lista_usd": 0.070302,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -77,7 +77,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 79
+  "news_classified": 81
  },
  "tasks": {
   "maintenance": {
@@ -1167,12 +1167,12 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T19:40:38Z",
+   "last_poll_at": "2026-12-20T20:20:36Z",
    "kickoff_utc": "2026-12-20T18:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Estrela Amadora",
    "away": "Marítimo",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-20T20:20:36Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
@@ -7535,19 +7535,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21314-1lVsCLgNc4/1k6El1sfXMjUDBjg\"",
-   "modified": "Sun, 20 Dec 2026 20:06:53 GMT",
+   "etag": "W/\"21ec2-cZ0kq/8WBzq2S4JJG2ATDhwoy4c\"",
+   "modified": "Sun, 20 Dec 2026 20:18:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"215f-Dn92PJX4z1wSZ/htmK48YUib0o0\"",
+   "etag": "W/\"215f-AQXe7Cf4cuhxSt8zUfsn1q633RM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "marca": {
@@ -7555,15 +7555,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"af53-MFvw4W7QzR1h8qjrV0LFNgUA3Jg\"",
+   "etag": "W/\"b11c-UK2UrKjD2gXDbysbDnEkFd89R4M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "espn": {
@@ -7579,15 +7579,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4045-Eb4lx/RroDgZqvPrNOAMdeIrfXQ\"",
+   "etag": "W/\"4045-gsILv9XmZLX3paReu9a2uh11MN0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7595,7 +7595,7 @@
    "modified": "Sun, 20 Dec 2026 20:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "bbc": {
@@ -7603,23 +7603,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d1a7-9RaNI2ui+610eNvVW947Yy3rIcg\"",
-   "modified": "Sun, 20 Dec 2026 20:07:31 GMT",
+   "etag": "W/\"d1a7-crOFHdXlRLYbhy667hvih05GRpw\"",
+   "modified": "Sun, 20 Dec 2026 20:19:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dfbf-39PXjmTc8cz1bByp9D8/NdW8eQw\"",
-   "modified": "Sun, 20 Dec 2026 20:09:58 GMT",
+   "etag": "W/\"8dfd7-PrwiBcWSe3jb92J6lIjPeOXVJKc\"",
+   "modified": "Sun, 20 Dec 2026 20:16:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -7627,7 +7627,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:10:34Z",
+   "last_try_at": "2026-12-20T20:20:37Z",
    "alerted": false
   }
  },
@@ -8057,7 +8057,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 42
+    "clasificacion": 43
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -9642,101 +9642,6 @@
  },
  "publish_blocked_until": "2026-12-20T19:41:16Z",
  "recent_titles": [
-  {
-   "title": "Recoleta y Libertad ya conocen su calendario en la Copa Libertadores 2027",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ameliano-Trinidense y Guaraní-Cerro: fechas y horarios de la Sudamericana",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Brindis albiceleste en Madrid: el Atlético celebro su cena de Navidad con presencia argentina",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lazio aplastó 6-2 al Frosinone y sigue puntero e invicto en la Serie A de Italia",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carlos Alcaraz, premio a la deportividad 2026",
-   "at": "2026-12-18T20:11:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fórmula 1: “Kimi no se mete en política”, defiende Wolff tras un video polémico",
-   "at": "2026-12-18T20:11:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El emotivo reencuentro de Bilardo con los campeones de México 1986 y el mensaje de Ruggeri",
-   "at": "2026-12-18T20:11:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gianluca Prestianni habló sobre sus referentes en el fútbol: \"Otamendi y Di María me ayudaron mucho\"",
-   "at": "2026-12-18T20:11:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia suma siete inhibiciones en la FIFA y no puede inscribir refuerzos",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fue parte de los Pumas de Bronce y ahora asumirá como presidente de la URBA",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lecce - Inter, en directo: Serie A, hoy en vivo",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La imagen que publicó Cóccaro para despedirse de Newell's",
-   "at": "2026-12-18T20:10:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: Carlos Tevez se subió al Obelisco y pateó penales con Patrice Evra, Park-Ji sung y Wanchope Ábila",
-   "at": "2026-12-18T20:18:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Más lío: Marruecos enreda con el sorteo",
-   "at": "2026-12-18T20:18:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Boca apuesta al futuro: dos juveniles firmaron su primer contrato",
-   "at": "2026-12-18T20:18:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dolor por la muerte de Néstor López, experiodista de Olé",
-   "at": "2026-12-18T20:18:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "River replica el ‘movimiento Scaloni’",
-   "at": "2026-12-18T20:18:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-   "at": "2026-12-18T20:18:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Atención, Independiente Rivadavia: ya hay días y horarios para la serie contra The Strongest por la Libertadores",
-   "at": "2026-12-18T20:18:43Z",
-   "status": "descartada"
-  },
   {
    "title": "Taboão Magnus se consagra en el futsal femenino brasileño con tridente guaraní",
    "at": "2026-12-18T20:25:27Z",
@@ -13865,6 +13770,31 @@
   {
    "title": "El Espanyol confirma los peores presagios",
    "at": "2026-12-20T20:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sofía García obtiene la tarjeta completa para el Ladies European Tour 2027",
+   "at": "2026-12-20T20:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los goles vuelven a El Molinón-Quini para cerrar el año",
+   "at": "2026-12-20T20:20:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dela: “Me duele que venga el árbitro y me diga que es clarísima”",
+   "at": "2026-12-20T20:20:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
+   "at": "2026-12-20T20:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aprobados y suspensos del Celta: jóvenes sin colmillo y un veterano cascado",
+   "at": "2026-12-20T20:20:37Z",
    "status": "descartada"
   }
  ],
