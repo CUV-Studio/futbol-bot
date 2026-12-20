@@ -77,6 +77,10 @@
    {
     "key": "HIST:paraguay-sudamericano-1953:2026-12-20",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -5751,9 +5755,9 @@
   "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6": {
    "dedupe_key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
    "pillar": "NOTICIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-20T20:40:42Z",
-   "updated_at": "2026-12-20T21:11:01Z",
+   "updated_at": "2026-12-20T22:20:36Z",
    "title": "Caos histórico del United",
    "priority_score": 85,
    "high": false,
@@ -5828,12 +5832,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18138416407651712",
-    "18138416428651712",
-    "18138416461651712"
-   ],
-   "ig_container": "18138416530651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -5843,7 +5843,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -7693,7 +7693,8 @@
   "fail:JORNADA:78:2026-12-19:10002508849": "2026-12-19T22:57:47Z",
   "fail:AGENDA:2026-12-20": "2026-12-20T14:10:41Z",
   "fail:PREVIA:10002494152": "2026-12-20T17:20:33Z",
-  "fail:PREVIA:10002506333": "2026-12-20T19:50:31Z"
+  "fail:PREVIA:10002506333": "2026-12-20T19:50:31Z",
+  "fail:NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6": "2026-12-20T22:20:36Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -7721,7 +7722,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-18T20:10:29Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-18"
