@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T20:40:54Z",
+ "updated_at": "2026-12-20T20:51:01Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0743,
+  "ia_costo_lista_usd": 0.07539,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -77,7 +77,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 82
+  "news_classified": 84
  },
  "tasks": {
   "maintenance": {
@@ -5962,7 +5962,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -5978,50 +5978,10 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-21T01:41:51Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-21T01:41:51Z",
-    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
-     "summary": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Mauricio Pochettino",
-      "Manchester United"
-     ],
-     "published": "2026-12-20T19:41:51Z",
-     "texto_fuente": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.\nEl United de Pochettino no hizo un mal partido contra el Arsenal, pero sigue sin sumar. (REUTER)\nMauricio Pochettino no puede enderezar el rumbo del Manchester United . Este domingo, por la 16ª fecha de Premier League, los Diablos Rojos visitaron el Emirates para enfrentar al Arsenal , puntero de la liga, y el resultado fue similar a los de sus últimos compromisos: una derrota, por 3-2. Así, el club quedó último y se comprometió aún más con el descenso. Sin embargo, el argentino aseguró en conferencia de prensa que no perderán la categoría.\nY es que el entrenador santafesino lleva un mandato complicado desde los números y es protagonista en una estadística preocupante e inédita en la historia del United: perdió cinco de los seis partidos que dirigió en el campeonato . Cayó frente a Liverpool, por 4-0 en su debut; Brentford, por 4-0; Newcastle, por 2-1; Crystal Palace, por 2-1, y, ahora, Arsenal, por 3-2, y solamente pudo derrotar al Coventry City, de local en Old Trafford por 3-1. Aun así, Pochettino se mantiene confiado y así lo hizo saber después del encuentro.\n\"En el segundo tiempo, dominamos a un equipo muy bueno como lo es el Arsenal , campeón de la Premier League y finalista de la Champions League. Este grupo está vivo, no es fácil venir al Emirates y jugar así \", arrancó el DT del Manchester. Luego, siguió: “Después de cuatro semanas, estamos viendo cosas positivas. Vamos a mejorar”.\nY continuando en la línea del optimismo, remató con una frase que responde directamente a la mayor preocupación de los hinchas del United: perder la categoría. \"¿Me ves triste, negativo o pesimista? Por supuesto que soy optimista. No estaremos en zona de descenso al final de la temporada, estoy seguro\", concluyó Poch.\nPochettino no es el único que cree en el equipo y en sí mismo, siendo que también recibió el elogio de una leyenda del club. Gary Neville , histórico defensor de la institución, bancó su planteo en el tramo final del duelo contra los Gunners: \"Esos últimos 25 minutos fueron, sin duda, lo mejor que vi jugar al United en mucho tiempo. Quizás es el camino a seguir en las próximas semanas, se veían bastante cómodos con ese sistema (NdeR: un 5-2-3)\".\nLo cierto es que los Diablos Rojos no logran levantar cabeza ni salir del fondo de la tabla de la Premier League . El equipo se ubica en el 20° puesto de la clasificación ",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:1cdfbc41b751fb058a24cecb182aed8db63e7a47",
    "pillar": "NOTICIA",
@@ -6711,6 +6671,46 @@
     },
     "n_slides": 4,
     "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-21T01:41:51Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-21T01:41:51Z",
+    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+     "summary": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Mauricio Pochettino",
+      "Manchester United"
+     ],
+     "published": "2026-12-20T19:41:51Z",
+     "texto_fuente": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.\nEl United de Pochettino no hizo un mal partido contra el Arsenal, pero sigue sin sumar. (REUTER)\nMauricio Pochettino no puede enderezar el rumbo del Manchester United . Este domingo, por la 16ª fecha de Premier League, los Diablos Rojos visitaron el Emirates para enfrentar al Arsenal , puntero de la liga, y el resultado fue similar a los de sus últimos compromisos: una derrota, por 3-2. Así, el club quedó último y se comprometió aún más con el descenso. Sin embargo, el argentino aseguró en conferencia de prensa que no perderán la categoría.\nY es que el entrenador santafesino lleva un mandato complicado desde los números y es protagonista en una estadística preocupante e inédita en la historia del United: perdió cinco de los seis partidos que dirigió en el campeonato . Cayó frente a Liverpool, por 4-0 en su debut; Brentford, por 4-0; Newcastle, por 2-1; Crystal Palace, por 2-1, y, ahora, Arsenal, por 3-2, y solamente pudo derrotar al Coventry City, de local en Old Trafford por 3-1. Aun así, Pochettino se mantiene confiado y así lo hizo saber después del encuentro.\n\"En el segundo tiempo, dominamos a un equipo muy bueno como lo es el Arsenal , campeón de la Premier League y finalista de la Champions League. Este grupo está vivo, no es fácil venir al Emirates y jugar así \", arrancó el DT del Manchester. Luego, siguió: “Después de cuatro semanas, estamos viendo cosas positivas. Vamos a mejorar”.\nY continuando en la línea del optimismo, remató con una frase que responde directamente a la mayor preocupación de los hinchas del United: perder la categoría. \"¿Me ves triste, negativo o pesimista? Por supuesto que soy optimista. No estaremos en zona de descenso al final de la temporada, estoy seguro\", concluyó Poch.\nPochettino no es el único que cree en el equipo y en sí mismo, siendo que también recibió el elogio de una leyenda del club. Gary Neville , histórico defensor de la institución, bancó su planteo en el tramo final del duelo contra los Gunners: \"Esos últimos 25 minutos fueron, sin duda, lo mejor que vi jugar al United en mucho tiempo. Quizás es el camino a seguir en las próximas semanas, se veían bastante cómodos con ese sistema (NdeR: un 5-2-3)\".\nLo cierto es que los Diablos Rojos no logran levantar cabeza ni salir del fondo de la tabla de la Premier League . El equipo se ubica en el 20° puesto de la clasificación ",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html"
+    }
    }
   }
  ],
@@ -7715,19 +7715,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21ec2-YRa10fkIDwSPem6l37U1lsqWcS8\"",
-   "modified": "Sun, 20 Dec 2026 20:38:54 GMT",
+   "etag": "W/\"211bc-EPVrqxvXrjTUEI4XLMQ6sJH002k\"",
+   "modified": "Sun, 20 Dec 2026 20:50:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2220-lqO9pKvTMcVIsPCWFif7OHgLpQw\"",
+   "etag": "W/\"2220-irBcfPuijXjcq/qk67wMVUOgy50\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "marca": {
@@ -7735,15 +7735,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b108-W4aYMqcW5XlC0Lnmk0e4VSRSNsg\"",
+   "etag": "W/\"b09c-ji1xh9w8POJkklNmUZo73vimFW8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "espn": {
@@ -7759,15 +7759,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4045-gsILv9XmZLX3paReu9a2uh11MN0\"",
+   "etag": "W/\"4044-b36XQGDZiMYOGNFHpcMz9RJKXCg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7775,7 +7775,7 @@
    "modified": "Sun, 20 Dec 2026 20:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "bbc": {
@@ -7783,23 +7783,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d1a7-RHszi2DIVg/j9cr9fmc8booCGTQ\"",
-   "modified": "Sun, 20 Dec 2026 20:40:36 GMT",
+   "etag": "W/\"b9cb-+YidtnbIXFgCXXxYGWJUO3uvlRI\"",
+   "modified": "Sun, 20 Dec 2026 20:50:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e155-k3BdeOjUdHW3niRg+1SNBQ4oa94\"",
-   "modified": "Sun, 20 Dec 2026 20:39:35 GMT",
+   "etag": "W/\"8fade-7av08hBqdrn347zDc6RMFaepvDs\"",
+   "modified": "Sun, 20 Dec 2026 20:47:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   },
   "apf_news": {
@@ -7807,7 +7807,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:40:34Z",
+   "last_try_at": "2026-12-20T20:50:57Z",
    "alerted": false
   }
  },
@@ -7819,7 +7819,7 @@
   "breaker:NOTICIA": "2026-12-18T18:10:29Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-20T12:51:12Z",
+  "meta_rate_limit": "2026-12-20T20:50:57Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -8237,7 +8237,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 44
+    "clasificacion": 45
    },
    "gemini-3.8-flash": {
     "redaccion": 12
@@ -9818,13 +9818,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-20T19:41:16Z",
+ "publish_blocked_until": "2026-12-20T21:00:57Z",
  "recent_titles": [
-  {
-   "title": "Los Pumas 7’s, a revalidar el título en el Súper Seven de Mar del Plata: cuándo y qué equipos jugarán",
-   "at": "2026-12-18T20:40:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
    "at": "2026-12-18T20:51:39Z",
@@ -13944,6 +13939,16 @@
    "title": "Por qué estará Messi en el festejo de River en el Monumental",
    "at": "2026-12-20T20:40:34Z",
    "status": "descartada"
+  },
+  {
+   "title": "'The team is alive' - Pochettino on Arsenal defeat",
+   "at": "2026-12-20T20:50:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Importante experiencia de Daniel Pallarolas en el Mundial Juvenil de Vela de Portugal",
+   "at": "2026-12-20T20:50:57Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -14451,8 +14456,7 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-20T17:30:58Z",
-  "2026-12-20T18:41:16Z"
+  "2026-12-20T20:50:57Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
