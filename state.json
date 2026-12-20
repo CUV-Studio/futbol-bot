@@ -7,7 +7,7 @@
   "published_high_post": 3,
   "last_published_at": "2026-12-20T22:21:43Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.093793,
+  "ia_costo_lista_usd": 0.095405,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -6077,6 +6077,212 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002514061": {
+   "dedupe_key": "POST:10002514061",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-20T23:17:56Z",
+   "updated_at": "2026-12-20T23:18:18Z",
+   "title": "Nacional de Madeira 1-1 Moreirense",
+   "priority_score": 60,
+   "high": false,
+   "expires_at": "2026-12-21T00:03:33Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate 1 a 1 en Madeira",
+      "cuerpo": "Nacional de Madeira y Moreirense no se sacaron ventajas en la liga portuguesa.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Gol tempranero",
+      "cuerpo": "Leonardo Vonic abrió el marcador a los 2 minutos para la visita.",
+      "dato_destacado": "2 min"
+     },
+     {
+      "titulo": "Así sigue la tabla",
+      "cuerpo": "Porto lidera el campeonato con 40 puntos disputadas 14 fechas.",
+      "dato_destacado": "Fecha 15"
+     }
+    ],
+    "caption": "Nacional de Madeira 1 - Moreirense 1 en la fecha 15.\nGol de Leonardo Vonic a los 2 minutos para Moreirense.\nPorto lidera con 40 puntos y Benfica marcha segundo con 37.",
+    "hashtags": [
+     "PortuguesePrimeiraLiga",
+     "NacionalDeMadeira",
+     "Moreirense",
+     "Portugal",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Nacional de Madeira 1-1 Moreirense",
+     "Gol de Leonardo Vonic en el minuto 2",
+     "Porto puntero con 40 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002514061,
+    "status": "FT",
+    "kickoff_utc": "2026-12-20T15:30:00Z",
+    "hora_py": "12:30",
+    "fecha_py": "domingo 20/12",
+    "date_py": "2026-12-20",
+    "venue": "Estádio da Madeira",
+    "city": null,
+    "league": {
+     "id": 94,
+     "name": "Portuguese Primeira Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "Portugal"
+    },
+    "home": {
+     "id": 134109,
+     "name": "Nacional de Madeira",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png"
+    },
+    "away": {
+     "id": 134112,
+     "name": "Moreirense",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "2",
+      "type": "goal",
+      "player": "Leonardo Vonic",
+      "team": "away",
+      "assist": "Álvaro Martínez Navarro"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "37",
+      "player": "Williams Kokolo",
+      "team": "home"
+     },
+     {
+      "minute": "41",
+      "player": "José Lima Cardoso",
+      "team": "home"
+     },
+     {
+      "minute": "45",
+      "player": "Leonardo Vonic",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Porto",
+      "team_id": 134114,
+      "points": 40,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Benfica",
+      "team_id": 134108,
+      "points": 37,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Sporting CP",
+      "team_id": 135708,
+      "points": 30,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Santa Clara",
+      "team_id": 136192,
+      "points": 25,
+      "played": 14,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Gil Vicente",
+      "team_id": 134113,
+      "points": 24,
+      "played": 15,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Nacional de Madeira 1 - Moreirense 1 en la fecha 15.\nGol de Leonardo Vonic a los 2 minutos para Moreirense.\nPorto lidera con 40 puntos y Benfica marcha segundo con 37.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PortuguesePrimeiraLiga #NacionalDeMadeira #Moreirense #Portugal #Fútbol\n\n📷 Foto (editada): Bohemio09 (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Nacional de Madeira 1 - Moreirense 1 en la fecha 15.\nGol de Leonardo Vonic a los 2 minutos para Moreirense.\nPorto lidera con 40 puntos y Benfica marcha segundo con 37.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PortuguesePrimeiraLiga #NacionalDeMadeira #Moreirense\n\n📷 Foto (editada): Bohemio09 (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "EDC1",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002514061/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002514061/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002514061/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002514061/1-1797808681.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002514061/2-1797808683.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002514061/3-1797808684.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138436924651712",
+    "18138436954651712",
+    "18138437080651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-20",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "edc1faf91cc3",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-20T23:18:06Z",
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -6118,138 +6324,6 @@
     "n_slides": 2,
     "meta": {
      "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002514061",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-21T00:03:33Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002514061",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-21T00:03:33Z",
-    "title": "Nacional de Madeira 1-1 Moreirense",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002514061,
-     "status": "FT",
-     "kickoff_utc": "2026-12-20T15:30:00Z",
-     "hora_py": "12:30",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "Estádio da Madeira",
-     "city": null,
-     "league": {
-      "id": 94,
-      "name": "Portuguese Primeira Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "Portugal"
-     },
-     "home": {
-      "id": 134109,
-      "name": "Nacional de Madeira",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png"
-     },
-     "away": {
-      "id": 134112,
-      "name": "Moreirense",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
-     },
-     "goals": {
-      "home": 1,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "2",
-       "type": "goal",
-       "player": "Leonardo Vonic",
-       "team": "away",
-       "assist": "Álvaro Martínez Navarro"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "37",
-       "player": "Williams Kokolo",
-       "team": "home"
-      },
-      {
-       "minute": "41",
-       "player": "José Lima Cardoso",
-       "team": "home"
-      },
-      {
-       "minute": "45",
-       "player": "Leonardo Vonic",
-       "team": "away"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Porto",
-       "team_id": 134114,
-       "points": 40,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Benfica",
-       "team_id": 134108,
-       "points": 37,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Sporting CP",
-       "team_id": 135708,
-       "points": 30,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Santa Clara",
-       "team_id": 136192,
-       "points": 25,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Gil Vicente",
-       "team_id": 134113,
-       "points": 24,
-       "played": 15,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002514061
     }
    }
   },
@@ -8117,7 +8191,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 57,
-    "redaccion": 1
+    "redaccion": 2
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -8246,31 +8320,6 @@
   }
  ],
  "ai_cache": {
-  "ce9902e26b336972fe9bd1a0a35e9c4d47e79877": {
-   "at": "2026-12-14T10:56:01.789691+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Terremoto Mundial por Netflix",
-      "cuerpo": "Netflix compró los derechos de 2030 en EE UU y España. FOX y cadenas tradicionales emitieron un comunicado de repulsa.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Netflix compró los derechos de 2030 en EE UU y España agitando el mercado televisivo. FOX y demás cadenas tradicionales lanzaron un comunicado de repulsa. 🎬⚽",
-    "hashtags": [
-     "Netflix",
-     "FOX",
-     "FutbolMundial",
-     "DerechosTelevisivos",
-     "Mundial2030"
-    ],
-    "datos_usados": [
-     "Netflix compró derechos de 2030 en EE UU y España",
-     "Comunicado conjunto de repulsa de FOX y cadenas tradicionales"
-    ]
-   }
-  },
   "19f586ac0cd48922707d1f12dd3b30f93f6775dc": {
    "at": "2026-12-15T10:32:33.641819+00:00",
    "pieza": {
@@ -9706,6 +9755,42 @@
      "Estadio Abanca-Riazor",
      "Fecha 17 de Spanish La Liga",
      "Tabla de posiciones: Real Madrid 2º puesto con 40 puntos en 17 jugados"
+    ]
+   }
+  },
+  "2e3391cfc60b50aafe6f5263bd78256ecfd09546": {
+   "at": "2026-12-20T23:17:56.400707+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Empate 1 a 1 en Madeira",
+      "cuerpo": "Nacional de Madeira y Moreirense no se sacaron ventajas en la liga portuguesa.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Gol tempranero",
+      "cuerpo": "Leonardo Vonic abrió el marcador a los 2 minutos para la visita.",
+      "dato_destacado": "2 min"
+     },
+     {
+      "titulo": "Así sigue la tabla",
+      "cuerpo": "Porto lidera el campeonato con 40 puntos disputadas 14 fechas.",
+      "dato_destacado": "Fecha 15"
+     }
+    ],
+    "caption": "Nacional de Madeira 1 - Moreirense 1 en la fecha 15.\nGol de Leonardo Vonic a los 2 minutos para Moreirense.\nPorto lidera con 40 puntos y Benfica marcha segundo con 37.",
+    "hashtags": [
+     "PortuguesePrimeiraLiga",
+     "NacionalDeMadeira",
+     "Moreirense",
+     "Portugal",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Nacional de Madeira 1-1 Moreirense",
+     "Gol de Leonardo Vonic en el minuto 2",
+     "Porto puntero con 40 puntos"
     ]
    }
   }
@@ -14361,7 +14446,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-20",
-   "n": 3
+   "n": 4
   }
  },
  "news_pending": [],
