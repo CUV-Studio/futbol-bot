@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T21:31:00Z",
+ "updated_at": "2026-12-20T21:40:39Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.078034,
+  "ia_costo_lista_usd": 0.078819,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -81,7 +81,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 88
+  "news_classified": 89
  },
  "tasks": {
   "maintenance": {
@@ -1024,9 +1024,9 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T21:40:33Z",
    "kickoff_utc": "2026-12-20T20:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Deportivo de A Coruña",
    "away": "Real Madrid",
    "finished_seen_at": null,
@@ -7574,19 +7574,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"202be-yhu22mXNSyFldjs7yO5f9jPSLzg\"",
-   "modified": "Sun, 20 Dec 2026 21:27:56 GMT",
+   "etag": "W/\"202be-8HWNgKaEjS79gSmg1weMXWr5w2M\"",
+   "modified": "Sun, 20 Dec 2026 21:40:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21e5-HmtkJUatn6AEVoDpv5IGGYEpgUo\"",
+   "etag": "W/\"2197-muTNVNN3BrHKCDlMVtdlRBPemzc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -7594,15 +7594,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"afa7-ZFpCxfxGCb4v52lA/olamWYZPrA\"",
+   "etag": "W/\"afa6-lRqSqPgUIp8ea8uk3gFb23DReDA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -7618,7 +7618,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -7626,7 +7626,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7634,7 +7634,7 @@
    "modified": "Sun, 20 Dec 2026 21:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -7642,23 +7642,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b9cb-j6SV5+xeLlrPLMSa8i+Mdm7e7nU\"",
-   "modified": "Sun, 20 Dec 2026 21:30:42 GMT",
+   "etag": "W/\"b9cb-Qg3oaJLmtRWA4+mvUJ6XDrrQ4dQ\"",
+   "modified": "Sun, 20 Dec 2026 21:38:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f79a-D0dlzwJpqOT9AG0yFmK/SKJIfak\"",
-   "modified": "Sun, 20 Dec 2026 21:27:14 GMT",
+   "etag": "W/\"8faad-GSev0ZeCdu96gN2RwMvHTHScel0\"",
+   "modified": "Sun, 20 Dec 2026 21:39:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -7666,7 +7666,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:30:39Z",
+   "last_try_at": "2026-12-20T21:40:34Z",
    "alerted": false
   }
  },
@@ -8096,7 +8096,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 49
+    "clasificacion": 50
    },
    "gemini-3.8-flash": {
     "redaccion": 12
@@ -9679,46 +9679,6 @@
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "El Fenerbahçe se quiere quitar de encima a Lukaku, que acaba siendo ofrecido al Celta",
-   "at": "2026-12-18T21:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Montiel ni, ¿Beltrán sí? Las dos decisiones que evalúa Ponzio para la final ante Belgrano",
-   "at": "2026-12-18T21:30:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-   "at": "2026-12-18T21:30:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Bayern no cierra la puerta a la vuelta de Lewy: \"Siempre será bienvenido aquí\"",
-   "at": "2026-12-18T21:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sampaoli anunció un juicio porque publicaron que fumaba marihuana",
-   "at": "2026-12-18T21:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El cariñoso gesto de Flick con Gavi",
-   "at": "2026-12-18T21:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Díaz resucita al Bayern",
-   "at": "2026-12-18T21:40:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Posible alineación del Barça ante la Real Sociedad: Flick no se guardará nada",
-   "at": "2026-12-18T21:40:33Z",
-   "status": "descartada"
-  },
   {
    "title": "Los estadios más insólitos del fútbol: trenes, árboles y hasta una cancha sobre ambos hemisferios",
    "at": "2026-12-18T21:40:39Z",
@@ -13867,6 +13827,16 @@
   {
    "title": "Fulminante: tras Sage y Carrick, este es el tercer técnico despedido en la Premier",
    "at": "2026-12-20T21:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El uno x uno de los saludos de Messi en la llegada a la despedida de Tevez",
+   "at": "2026-12-20T21:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Qué dijo Paredes sobre las dos finales de Boca con River en 2027: \"Siempre digo que...\"",
+   "at": "2026-12-20T21:40:34Z",
    "status": "descartada"
   }
  ],
