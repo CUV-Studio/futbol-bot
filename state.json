@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T16:10:55Z",
+ "updated_at": "2026-12-20T16:20:57Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040836,
+  "ia_costo_lista_usd": 0.041924,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -57,7 +57,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 51
+  "news_classified": 53
  },
  "tasks": {
   "maintenance": {
@@ -804,14 +804,14 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": true,
-   "last_poll_at": "2026-12-20T16:10:47Z",
+   "last_poll_at": "2026-12-20T16:20:35Z",
    "kickoff_utc": "2026-12-20T14:00:00Z",
    "status": "FT",
    "home": "Brighton and Hove Albion",
    "away": "Ipswich Town",
    "finished_seen_at": "2026-12-20T16:10:47Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494155,
@@ -853,14 +853,14 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T16:10:47Z",
+   "last_poll_at": "2026-12-20T16:20:35Z",
    "kickoff_utc": "2026-12-20T14:00:00Z",
    "status": "FT",
    "home": "Nottingham Forest",
    "away": "Everton",
    "finished_seen_at": "2026-12-20T16:10:47Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494158,
@@ -5566,6 +5566,271 @@
  },
  "queue": [
   {
+   "dedupe_key": "POST:10002494155",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-20T22:10:47Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002494155",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-20T22:10:47Z",
+    "title": "Brighton and Hove Albion 4-0 Ipswich Town",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002494155,
+     "status": "FT",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "hora_py": "11:00",
+     "fecha_py": "domingo 20/12",
+     "date_py": "2026-12-20",
+     "venue": "American Express Stadium",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 16",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133619,
+      "name": "Brighton and Hove Albion",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+     },
+     "away": {
+      "id": 133622,
+      "name": "Ipswich Town",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
+     },
+     "goals": {
+      "home": 4,
+      "away": 0
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "36",
+       "type": "goal",
+       "player": "Diego Gómez",
+       "team": "home"
+      },
+      {
+       "minute": "59",
+       "type": "goal",
+       "player": "Diego Gómez",
+       "team": "home",
+       "assist": "Chema Andrés"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "7",
+       "player": "Jacob Greaves",
+       "team": "away"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Arsenal",
+       "team_id": 133604,
+       "points": 34,
+       "played": 15,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Manchester City",
+       "team_id": 133613,
+       "points": 31,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Liverpool",
+       "team_id": 133602,
+       "points": 29,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Brighton and Hove Albion",
+       "team_id": 133619,
+       "points": 27,
+       "played": 15,
+       "highlight": true
+      },
+      {
+       "rank": 5,
+       "team": "Leeds United",
+       "team_id": 133635,
+       "points": 27,
+       "played": 16,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [
+      {
+       "name": "Diego Gómez",
+       "team": "Brighton and Hove Albion",
+       "goals": 2,
+       "assists": 0,
+       "yellow": 0,
+       "red": 0,
+       "resumen": "2 goles"
+      }
+     ],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002494155
+    }
+   }
+  },
+  {
+   "dedupe_key": "POST:10002494158",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-20T22:10:47Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002494158",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-20T22:10:47Z",
+    "title": "Nottingham Forest 2-1 Everton",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002494158,
+     "status": "FT",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "hora_py": "11:00",
+     "fecha_py": "domingo 20/12",
+     "date_py": "2026-12-20",
+     "venue": "City Ground",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 16",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133720,
+      "name": "Nottingham Forest",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
+     },
+     "away": {
+      "id": 133615,
+      "name": "Everton",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+     },
+     "goals": {
+      "home": 2,
+      "away": 1
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "42",
+       "type": "goal",
+       "player": "Dan Ndoye",
+       "team": "home",
+       "assist": "Nikola Milenković"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "35",
+       "player": "James Garner",
+       "team": "away"
+      },
+      {
+       "minute": "36",
+       "player": "Jordan Pickford",
+       "team": "away"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Arsenal",
+       "team_id": 133604,
+       "points": 34,
+       "played": 15,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Manchester City",
+       "team_id": 133613,
+       "points": 31,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Liverpool",
+       "team_id": 133602,
+       "points": 29,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Brighton and Hove Albion",
+       "team_id": 133619,
+       "points": 27,
+       "played": 15,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Leeds United",
+       "team_id": 133635,
+       "points": 27,
+       "played": 16,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002494158
+    }
+   }
+  },
+  {
    "dedupe_key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -6578,19 +6843,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29dd9-jR3TrUDQlh9iEfAMzdyG8AUxjfY\"",
-   "modified": "Sun, 20 Dec 2026 16:07:21 GMT",
+   "etag": "W/\"23265-uoWYwopsP1XY39Bvd1KMEfPpww8\"",
+   "modified": "Sun, 20 Dec 2026 16:19:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2547-Jm/kyaRo1pllSMfFY+PhPIBqCTg\"",
+   "etag": "W/\"2523-2DVFv30KxagVc6E1fuE9dMHQMQg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "marca": {
@@ -6598,15 +6863,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c31e-pZoCfi/uNVc8/yZ/Xy3SKbyPtg4\"",
+   "etag": "W/\"c2ea-UpT1c+dZf7S2zNThQJcmB7LhVqM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "espn": {
@@ -6622,15 +6887,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"414d-eqXNLL/9Ame+0tFDLMi0uGQzm6A\"",
+   "etag": "W/\"410b-f4SwquShtO7YiTIaMgP7MPObAoQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6638,7 +6903,7 @@
    "modified": "Sun, 20 Dec 2026 16:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "bbc": {
@@ -6646,23 +6911,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12308-r4AFVg8dIU46y/nQU+eGHV9VjX4\"",
-   "modified": "Sun, 20 Dec 2026 16:10:54 GMT",
+   "etag": "W/\"e596-fbusgQwJnd3UsHwizcK2IhdoZO0\"",
+   "modified": "Sun, 20 Dec 2026 16:20:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d7a6-lthXCMQz+Z6L+8KC4iaiNeNrnu0\"",
-   "modified": "Sun, 20 Dec 2026 16:09:17 GMT",
+   "etag": "W/\"8dbb6-VCLiIM0UYh7f17dmacia494Tkp0\"",
+   "modified": "Sun, 20 Dec 2026 16:20:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   },
   "apf_news": {
@@ -6670,7 +6935,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:10:50Z",
+   "last_try_at": "2026-12-20T16:20:53Z",
    "alerted": false
   }
  },
@@ -6818,7 +7083,7 @@
    ]
   },
   "39": {
-   "date_py": "2026-12-19",
+   "date_py": "2026-12-20",
    "raw": [
     {
      "league": {
@@ -6842,13 +7107,24 @@
           "id": 133613,
           "name": "Manchester City"
          },
-         "points": 28,
+         "points": 31,
          "all": {
-          "played": 15
+          "played": 16
          }
         },
         {
          "rank": 3,
+         "team": {
+          "id": 133602,
+          "name": "Liverpool"
+         },
+         "points": 29,
+         "all": {
+          "played": 16
+         }
+        },
+        {
+         "rank": 4,
          "team": {
           "id": 133619,
           "name": "Brighton and Hove Albion"
@@ -6859,23 +7135,12 @@
          }
         },
         {
-         "rank": 4,
-         "team": {
-          "id": 133602,
-          "name": "Liverpool"
-         },
-         "points": 26,
-         "all": {
-          "played": 15
-         }
-        },
-        {
          "rank": 5,
          "team": {
-          "id": 134355,
-          "name": "Brentford"
+          "id": 133635,
+          "name": "Leeds United"
          },
-         "points": 25,
+         "points": 27,
          "all": {
           "played": 16
          }
@@ -7098,7 +7363,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 26
+    "clasificacion": 27
    },
    "gemini-3.8-flash": {
     "redaccion": 5
@@ -8690,21 +8955,6 @@
  },
  "publish_blocked_until": "2026-12-20T17:10:47Z",
  "recent_titles": [
-  {
-   "title": "¡Dura sanción al Marsella!",
-   "at": "2026-12-18T16:20:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Football regulator opens investigation into Hull City",
-   "at": "2026-12-18T16:20:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "NIFL 'concerned' by planned protest before Linfield v Cliftonville",
-   "at": "2026-12-18T16:20:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Flick recupera efectivos ante la Real Sociedad y marca el plazo para la vuelta de Lamine",
    "at": "2026-12-18T16:30:38Z",
@@ -12559,6 +12809,16 @@
    "title": "El 9 que sigue el Atleti gana partidos en modo estelar",
    "at": "2026-12-20T16:10:55Z",
    "status": "descartada"
+  },
+  {
+   "title": "Copa Argentina 2027: los 64 equipos clasificados y cuándo es el sorteo",
+   "at": "2026-12-20T16:20:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Acaba de jugar la final de la Intercontinental contra el PSG y ahora su estado de salud es grave",
+   "at": "2026-12-20T16:20:53Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -12998,7 +13258,31 @@
    "n": 2
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Acaba de jugar la final de la Intercontinental contra el PSG y ahora su estado de salud es grave",
+   "at": "2026-12-20T16:20:53Z",
+   "feeds": [
+    "ole"
+   ],
+   "score": 75,
+   "categoria": "lesion",
+   "entidades": [
+    "Arthur Sales",
+    "Mamelodi Sundowns"
+   ],
+   "item": {
+    "feed": "ole",
+    "title": "Acaba de jugar la final de la Intercontinental contra el PSG y ahora su estado de salud es grave",
+    "link": "https://www.ole.com.ar/futbol-internacional/arthur-sales-jugo-final-intercontinental-psg-estado-salud-grave_0_J5OMYYJgGv.html",
+    "canonical": "https://www.ole.com.ar/futbol-internacional/arthur-sales-jugo-final-intercontinental-psg-estado-salud-grave_0_J5OMYYJgGv.html",
+    "summary": "Arthur Sales, delantero brasileño de 24 años que juega en el Mamelodi Sundowns, sufrió un accidente en la cabeza en el entrenamiento del equipo sudafricano y tuvo que ser operado inmediatamente. El club avisó que está hospitalizado y espera por novedades.",
+    "published": "2026-12-20T16:03:17Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-20T15:01:04Z",
   "2026-12-20T16:10:47Z"
