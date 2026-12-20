@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T18:41:26Z",
+ "updated_at": "2026-12-20T18:50:39Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.05776,
+  "ia_costo_lista_usd": 0.058498,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -65,7 +65,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 71
+  "news_classified": 72
  },
  "tasks": {
   "maintenance": {
@@ -763,12 +763,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T18:30:37Z",
+   "last_poll_at": "2026-12-20T18:50:34Z",
    "kickoff_utc": "2026-12-20T16:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Arsenal",
    "away": "Manchester United",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-20T18:50:34Z",
    "previa": "FAILED",
    "post": "PENDING",
    "date_py": "2026-12-20",
@@ -5457,6 +5457,46 @@
  },
  "queue": [
   {
+   "dedupe_key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
+   "pillar": "NOTICIA",
+   "priority_score": 85,
+   "expires_at": "2026-12-21T00:30:50Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
+    "pillar": "NOTICIA",
+    "priority_score": 85,
+    "expires_at": "2026-12-21T00:30:50Z",
+    "title": "Caos histórico del United",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Caos histórico del United",
+     "summary": "El Manchester United perdió ante el Arsenal y cayó a la última plaza de la Premier League. Solo cuatro equipos han evitado el descenso después de pasar la Navidad en el último puesto.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Manchester United",
+      "Arsenal"
+     ],
+     "published": "2026-12-20T18:30:50Z",
+     "texto_fuente": "En un partido abierto e impredecible, el Manchester United perdió ante el Arsenal y cayó a la última plaza de la Premier League.\nEl Manchester United perdió ante el Arsenal y cayó a la última plaza de la Premier League. Solo cuatro equipos han evitado el descenso después de pasar la Navidad en el último puesto.\nDe mal en peor. El Manchester United sigue en caída libre, y el domingo se convirtió en el nuevo colista de la liga inglesa. Una pesadilla antes de Navidad. Desde el estreno de la Premier League en la 1992-93, solo cuatro equipos han evitado el descenso después de pasar la Navidad en el último puesto. Un castigo duro a una buena actuación de los red devils , que jamás perdieron la cara a un duelo en el que se vieron por detrás en el marcador en los primeros minutos. El Arsenal ganó con lo justo, suficiente para afianzarse en el liderato con seis puntos de ventaja sobre el Manchester City.\nSalió energético el Arsenal. Vivo y despierto. Y a los siete minutos se puso por delante en el marcador. Tras un cambio de orientación milimétrico de Rice, Tzolis tiró una pared de primeras con Gabriel para recibir en el lateral del área y sacar un zapatazo imparable con el que abrir la lata y su cuenta goleadora con los gunners . Reaccionó bien el United. Tomó el control de la posesión. Cauteloso, rebajando el ritmo para frenar el ímpetu del equipo local, aunque apenas se asomó un par de veces al área rival. Ni el cabezazo hacia atrás de Fernandes, ni el duro disparo de Mount fueron suficientes para sorprender a Raya. Sí para despertar al equipo de Arteta.\nNo se durmió en los laureles el Arsenal, que volvió a abalanzarse sobre la portería mancuniana. Madueke colgó un balón pasado que Hincapié enganchó de primeras, aunque Lammens se lanzó bien abajo para despejar a córner justo antes de llegar a la media hora. Y justo después, Hincapié se desquitó. Se relajó el United viendo cómo el esférico salió por banda, y el saque rápido del cuadro local lo pilló desprevenido. Tocaba replegarse con urgencia, y sin organización. White colgó un balón desde la derecha e Hincapié aprovechó la tesitura para aparecer en el corazón del área , lanzándose en plancha para doblar la ventaja local con un cabezazo.\nEntonces sí, el United se vino abajo. Se hundía, pero logró mantenerse a flote. Ayudó que Madueke errase un gol cantado en el minuto 40, y sobre todo que Gabriel abrazase a Maguire dentro del áre a. El colegiado señaló penalti, y Fernandes engañó a Raya desde los once metros par",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/caos-historico-del-united-f202612-n/",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/caos-historico-del-united-f202612-n/"
+    }
+   }
+  },
+  {
    "dedupe_key": "PREVIA:10002506335",
    "pillar": "PREVIA",
    "priority_score": 70,
@@ -7011,19 +7051,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-LPR4gc4hfoHAlb0Gx7fmDyc0k7s\"",
-   "modified": "Sun, 20 Dec 2026 18:38:20 GMT",
+   "etag": "W/\"23653-7+kzkdUKTaKkL18NpZfK8qCN+8E\"",
+   "modified": "Sun, 20 Dec 2026 18:49:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f4-0CD1G8ASzIzRSFk5sosgfUGo7fk\"",
+   "etag": "W/\"22f4-WzFswDHwTPoOFh+go/FVql/iG04\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "marca": {
@@ -7031,15 +7071,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b225-BQVIEBiXx7dX8/OwxtLksoyfjwc\"",
+   "etag": "W/\"b3e9-QJdDy5f2ksfu5U213ha4eXdP+rQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "espn": {
@@ -7055,7 +7095,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "as_int": {
@@ -7063,7 +7103,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7071,7 +7111,7 @@
    "modified": "Sun, 20 Dec 2026 18:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "bbc": {
@@ -7079,23 +7119,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-lieqb30Eav6E83Gna+kaSLS7llg\"",
-   "modified": "Sun, 20 Dec 2026 18:41:18 GMT",
+   "etag": "W/\"e597-cbUCr2bzTkzWx3D8TkJTwFg35qc\"",
+   "modified": "Sun, 20 Dec 2026 18:48:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f073-6bexL+hd2YDExjkn2eJd55/8UYU\"",
-   "modified": "Sun, 20 Dec 2026 18:39:47 GMT",
+   "etag": "W/\"8edea-wTnI2MCej6kA+3icPwcl6NqTWbc\"",
+   "modified": "Sun, 20 Dec 2026 18:47:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -7103,7 +7143,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:41:16Z",
+   "last_try_at": "2026-12-20T18:50:34Z",
    "alerted": false
   }
  },
@@ -7532,7 +7572,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 37
+    "clasificacion": 38
    },
    "gemini-3.8-flash": {
     "redaccion": 8
@@ -13116,6 +13156,26 @@
    "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
    "at": "2026-12-20T18:41:16Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Arsenal vs M. United, jornada 16 de Premier League",
+   "at": "2026-12-20T18:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Es culpa mía; volvería a tomar la misma decisión”",
+   "at": "2026-12-20T18:50:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Caos histórico del United",
+   "at": "2026-12-20T18:50:38Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Caos histórico del United",
+   "at": "2026-12-20T18:50:34Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
