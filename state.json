@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T01:30:45Z",
+ "updated_at": "2026-12-20T01:33:21Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
@@ -76,6 +76,10 @@
    },
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-19",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
     "reason": "caducado en cola"
    }
   ],
@@ -4278,47 +4282,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T01:31:13Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T01:31:13Z",
-    "title": "2-1: El Liverpool de Iraola da un golpe sobre la mesa gracias a Gakpo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "2-1: El Liverpool de Iraola da un golpe sobre la mesa gracias a Gakpo",
-     "summary": "Gakpo fue el héroe del Liverpool con un doblete en un partido muy igualado que acabó decidiendo en el tramo final (2-1). Los 'reds' siguen en la pelea por la Premier League, mientras que el Tottenham se aleja de los puestos altos.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Liverpool",
-      "Gakpo",
-      "Tottenham"
-     ],
-     "published": "2026-12-19T19:31:13Z",
-     "texto_fuente": "Gakpo fue el héroe del Liverpool con un doblete en un partido muy igualado que acabó decidiendo en el tramo final (2-1). Los 'reds' siguen en la pelea por la Pr...\nGakpo fue el héroe del Liverpool con un doblete en un partido muy igualado que acabó decidiendo en el tramo final (2-1). Los 'reds' siguen en la pelea por la Premier League, mientras que el Tottenham se aleja de los puestos altos.\nIraola sorprendió con el recambio de Van Dijk , pues puso a Araujo de central y a Szoboszlai como lateral derecho. El conjunto de De Zerbi empezó mejor, sosteniendo la pelota en campo rival y sin permitir que el Liverpool hiciera daño. Casi trasladan eso al marcador con un mano a mano en el que Solanke la cruzó demasiado.\nEl susto sirvió a los locales para dar un paso adelante y fue Isak el que trató de batir a Kinsky , que le ganó la partida en un mano a mano. Fue el sueco otra vez el que pudo abrir la lata con un disparo en el que buscó la escuadra y se le fue arriba. Cada vez más dominadores, aunque de vez en cuando recibiendo algún susto por culpa de un viejo conocido como Robertson, que hacía daño con sus centros.\nPasada la media hora la gente entró en calor y empezó a apretar, algo que cuando pasa suele traducirse en ocasiones claras o directamente goles. En esta situación fue Gakpo el que rompió el empate. Wirtz le hizo un pase por dentro y el neerlandés se fue de dos y definió con la puntera sorprendiendo a Kinsky (36').\nEl Tottenham supo resistir al empuje del Liverpool tras el primer gol y después del descanso salieron al campo como si les fuera la vida en ello.\n- Liverpool: Alisson; Dominik Szoboszlai (Jeremie Frimpong, m.77), Ronald Araújo, Jeremy Jacquet, Milos Kerkez; Alexis Mac Allister, Treymaurice Nyoni; Bradley Barcola (Joe Gomez, m.88), Florian Wirtz (James McConnell, m.96), Cody Gakpo (Rio Ngumoha, m.88); y Alexander Isak (Víctor Muñoz, m.77).\n1 - Tottenham: Antonin Kinsky; Pedro Porro (Lucas Bergvall, m.89), Jan Paul Van Hecke, Micky Van de Ven, Andy Robertson (Iyenoma Udogie, m.71); Sandro Tonali, Mateus Fernandes; Mohammed Kudus, James Maddison, Mathys Tel (Omar Marmoush, m.71); y Dominic Solanke (Dejan Kulusevski, m.89).\nGoles: 1-0, m.37: Cody Gakpo; 1-1, m.55: James Maddison; 2-1, m.83: Cody Gakpo. Árbitro: Chris Kavanagh. Mostró tarjeta amarilla a Milos Kerkez, Jeremy Jacquet, Alisson y Ronald Araújo, del Liverpool; y a Mohammed Kudus, Mateus Fernandes y Mathys Tel, del Tottenham.\nEncerraron literalmente a los de Iraola en su área y Alisson sa",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261219/1004265059/liverpool-iraola-da-golpe-sobre-mesa-gracias-gakpo.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261219/1004265059/liverpool-iraola-da-golpe-sobre-mesa-gracias-gakpo.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:8da8b6028c523a8d685ef13cd8bb29ac6b6f0f49",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5956,7 +5919,7 @@
    "modified": "Sun, 20 Dec 2026 01:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "ole": {
@@ -5964,7 +5927,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "marca": {
@@ -5972,7 +5935,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "as": {
@@ -5980,7 +5943,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "espn": {
@@ -5996,7 +5959,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "as_int": {
@@ -6004,7 +5967,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6012,7 +5975,7 @@
    "modified": "Sun, 20 Dec 2026 01:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "bbc": {
@@ -6020,7 +5983,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -6028,7 +5991,7 @@
    "modified": "Sun, 20 Dec 2026 01:29:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "lanacion": {
@@ -6036,15 +5999,15 @@
    "modified": "Sun, 20 Dec 2026 01:29:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:30:43Z",
+   "last_try_at": "2026-12-20T01:33:17Z",
    "alerted": false
   }
  },
