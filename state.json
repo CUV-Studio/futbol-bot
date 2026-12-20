@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T01:00:42Z",
+ "updated_at": "2026-12-20T01:10:53Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
   "published_high_post": 3,
   "last_published_at": "2026-12-19T23:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.097592,
+  "ia_costo_lista_usd": 0.098828,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -73,7 +73,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 108
+  "news_classified": 110
  },
  "tasks": {
   "maintenance": {
@@ -768,125 +768,6 @@
   }
  },
  "jobs": {
-  "HIST:olimpia-tres-libertadores:2026-12-17": {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-18T00:50:36Z",
-   "updated_at": "2026-12-18T01:00:41Z",
-   "title": "Olimpia y sus tres Libertadores",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-18T01:30:00Z",
-   "topic_key": "olimpia-tres-libertadores",
-   "entity": "club-olimpia",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres Copas Libertadores",
-      "cuerpo": "Olimpia es el club paraguayo con más títulos en esta competición internacional.",
-      "dato_destacado": "3"
-     },
-     {
-      "titulo": "El inicio de la gloria",
-      "cuerpo": "El club paraguayo conquistó su primera Copa Libertadores en el año 1979.",
-      "dato_destacado": "1979"
-     },
-     {
-      "titulo": "La segunda conquista",
-      "cuerpo": "Los hinchas celebraron una nueva consagración internacional en 1990.",
-      "dato_destacado": "1990"
-     },
-     {
-      "titulo": "La consagración en penales",
-      "cuerpo": "En 2002 se impuso ante São Caetano de Brasil para levantar el trofeo.",
-      "dato_destacado": "2002"
-     }
-    ],
-    "caption": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆",
-    "hashtags": [
-     "Olimpia",
-     "CopaLibertadores",
-     "FútbolParaguayo",
-     "Conmebol",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-     "En 2002 se consagró por penales ante São Caetano de Brasil.",
-     "Es el club paraguayo con más Copas Libertadores."
-    ]
-   },
-   "data": {
-    "tema": "Olimpia y sus tres Libertadores",
-    "facts": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-     "En 2002 se consagró por penales ante São Caetano de Brasil.",
-     "Es el club paraguayo con más Copas Libertadores."
-    ],
-    "fuente": "CONMEBOL - historial de la Copa Libertadores",
-    "foto": null,
-    "equipo": "Olimpia",
-    "entity": "club-olimpia",
-    "formato": "dato",
-    "fondos": [
-     "Club Olimpia supporters",
-     "Estadio Manuel Ferreira",
-     "Club Olimpia 2002",
-     "Estadio Defensores del Chaco"
-    ],
-    "topic_key": "olimpia-tres-libertadores"
-   },
-   "caption_ig": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆\n\n🔖 Guardalo para después.\n\n#Olimpia #CopaLibertadores #FútbolParaguayo #Conmebol #Historia\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); autor desconocido (Public domain); Tatucerabolso, Quicho Montaner (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆\n\n🔖 Guardalo para después.\n\n#Olimpia #CopaLibertadores #FútbolParaguayo\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); autor desconocido (Public domain); Tatucerabolso, Quicho Montaner (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "083A",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-17/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-17/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-17/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-17/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-17/1-1797555043.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-17/2-1797555045.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-17/3-1797555046.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-17/4-1797555048.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "083ad81b1e70",
-   "approval_msg_id": 1238,
-   "approval_sent_at": "2026-12-18T00:50:52Z",
-   "approval_decided_at": "2026-12-18T01:00:40Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:e7d3cbf2dc5d707107f2e779ad80de5a48b53112": {
    "dedupe_key": "NEWS:e7d3cbf2dc5d707107f2e779ad80de5a48b53112",
    "pillar": "NOTICIA",
@@ -6144,19 +6025,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22770-o9GZmb48kI1FTUp3/xbYqUDf2Ik\"",
-   "modified": "Sun, 20 Dec 2026 01:00:01 GMT",
+   "etag": "W/\"22770-kFrFx/rT/gkn4GJtrc/SH9d0mn8\"",
+   "modified": "Sun, 20 Dec 2026 01:09:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2126-1Pr7qBGQJ5Jq4kWLnch56/azjVY\"",
+   "etag": "W/\"210f-+p+A1FRRrLC+VpNuJgac2qL3BU0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "marca": {
@@ -6164,7 +6045,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "as": {
@@ -6172,7 +6053,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "espn": {
@@ -6188,7 +6069,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "as_int": {
@@ -6196,7 +6077,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6204,7 +6085,7 @@
    "modified": "Sun, 20 Dec 2026 01:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "bbc": {
@@ -6212,31 +6093,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-vdNtNjbzldZ2++VVr9Ibe18Zp7w\"",
-   "modified": "Sun, 20 Dec 2026 00:56:00 GMT",
+   "etag": "W/\"10491-Tqz1vjP4Zu2ehStKk48nCrx4ZH0\"",
+   "modified": "Sun, 20 Dec 2026 01:08:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89a72-QGkr/Lk7aHi3sDQiTy/kICOJCGQ\"",
-   "modified": "Sun, 20 Dec 2026 00:59:12 GMT",
+   "etag": "W/\"88e65-QPpxiUE2jhDEtWEXBQJbg50xhiU\"",
+   "modified": "Sun, 20 Dec 2026 01:10:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:00:39Z",
+   "last_try_at": "2026-12-20T01:10:49Z",
    "alerted": false
   }
  },
@@ -6663,7 +6544,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58
+    "clasificacion": 59
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -8248,106 +8129,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "La frase de Espí en pleno huracán de Endrick que no puede ser más antitética: va a henchir el pecho del madridista",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Madrid considera un pecado de juventud el acto de rebeldía de Endrick",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Endrick se plantó fuerte en el Real Madrid: \"Quiero salir y tener minutos\"",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ex Newell's que está cerca de volver",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: golazo de Prestianni y el Benfica pasó a cuartos de final",
-   "at": "2026-12-18T01:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: el tierno tutorial de Montiel con su hijo para patear penales",
-   "at": "2026-12-18T01:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Míchel: “La expulsión de Tolu no entra dentro de nuestra filosofía”",
-   "at": "2026-12-18T01:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De Rusia y Sevilla a Córdoba: los reencuentros que esconde el Trofeo de Campeones",
-   "at": "2026-12-18T01:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bordalás: “No siempre voy a poder sacar las cosas adelante con poco”",
-   "at": "2026-12-18T01:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fue una de las revelaciones del Mundial y sorprendió con el próximo paso en su carrera",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se definieron las semifinales de la Carabao Cup: no habrá cruce entre Mac Allister y Enzo Fernández",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tirante avanzó a las semis del Road to Australia tras el retiro por lesión de Juanma Cerúndolo",
-   "at": "2026-12-18T01:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sorteo de Copa del Rey 2026-27, octavos de final: equipos, normas, formato, condicionantes y cómo funciona",
-   "at": "2026-12-18T01:10:26Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tevez con Olé: el sueño de dirigir Boca, el fútbol potrero, “el tiempo de Román”, Maradona y los secretos de un carrerón",
-   "at": "2026-12-18T01:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Matías Vargas, el jugador a recuperar por Gimnasia de Mendoza",
-   "at": "2026-12-18T01:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vrancken's Hearts keep believing to secure landmark win",
-   "at": "2026-12-18T01:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Samu es imparable",
-   "at": "2026-12-18T01:10:31Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Samu es imparable",
-   "at": "2026-12-18T01:10:26Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-   "at": "2026-12-18T01:10:31Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-   "at": "2026-12-18T01:10:26Z",
-   "status": "encolada"
-  },
   {
    "title": "La emoción y agradecimiento de Los Manseros Santiagueños por los fesjos de River con su música",
    "at": "2026-12-18T01:17:06Z",
@@ -12416,6 +12197,26 @@
   {
    "title": "El Ángel de River: Correa brilló en otra noche de gloria",
    "at": "2026-12-20T01:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: como ante Central, el buen gesto de Ángel Correa con los jugadores de Belgrano",
+   "at": "2026-12-20T01:10:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: Otamendi y el Chiqui Tapia no se saludaron en la premiación del Trofeo de Campeones",
+   "at": "2026-12-20T01:10:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Di Carlo: “Ahora vamos por la Libertadores” y qué dijo de las finales ante Boca",
+   "at": "2026-12-20T01:10:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Cuándo fue la última vez que una final del fútbol argentino terminó con cuatro goles de diferencia?",
+   "at": "2026-12-20T01:10:49Z",
    "status": "descartada"
   }
  ],
