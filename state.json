@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T20:00:50Z",
+ "updated_at": "2026-12-20T20:10:39Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.067703,
+  "ia_costo_lista_usd": 0.069126,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -77,7 +77,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 76
+  "news_classified": 79
  },
  "tasks": {
   "maintenance": {
@@ -5950,6 +5950,47 @@
    }
   },
   {
+   "dedupe_key": "NEWS:1cdfbc41b751fb058a24cecb182aed8db63e7a47",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-21T02:03:21Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:1cdfbc41b751fb058a24cecb182aed8db63e7a47",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-21T02:03:21Z",
+    "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+     "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "bbc"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Arsenal",
+      "Manchester United",
+      "Mauricio Pochettino"
+     ],
+     "published": "2026-12-20T20:03:21Z",
+     "texto_fuente": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.\nMATCH REPORT: Premier League - Arsenal 3-2 Manchester United",
+     "fuente": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+     "women": false
+    },
+    "n_slides": 2,
+    "meta": {
+     "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  },
+  {
    "dedupe_key": "POST:10002494158",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -7494,19 +7535,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21e2c-bDzJtZ0y9/OPL998M6tqiULm3nk\"",
-   "modified": "Sun, 20 Dec 2026 19:53:24 GMT",
+   "etag": "W/\"21314-1lVsCLgNc4/1k6El1sfXMjUDBjg\"",
+   "modified": "Sun, 20 Dec 2026 20:06:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"215b-YcdyY/f7qktW3imP3KEZue70P6w\"",
+   "etag": "W/\"215f-Dn92PJX4z1wSZ/htmK48YUib0o0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -7514,15 +7555,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b076-IBwDR3/jNLzFyczaCmodqfVjkBc\"",
+   "etag": "W/\"af53-MFvw4W7QzR1h8qjrV0LFNgUA3Jg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -7538,7 +7579,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -7546,15 +7587,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"af1d561347a13069c5c24efd8aa645ec\"",
-   "modified": "Sun, 20 Dec 2026 19:30:42 GMT",
+   "etag": "W/\"f32911cc77d9243f694a4f9a20d8be0d\"",
+   "modified": "Sun, 20 Dec 2026 20:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -7562,23 +7603,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dcbf-NXZ/D+AKpAEw754Ormf2kK7JqK4\"",
-   "modified": "Sun, 20 Dec 2026 20:00:13 GMT",
+   "etag": "W/\"d1a7-9RaNI2ui+610eNvVW947Yy3rIcg\"",
+   "modified": "Sun, 20 Dec 2026 20:07:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d9e4-BdcD4dD0bjzuIdQaaPyR1aghais\"",
-   "modified": "Sun, 20 Dec 2026 19:58:15 GMT",
+   "etag": "W/\"8dfbf-39PXjmTc8cz1bByp9D8/NdW8eQw\"",
+   "modified": "Sun, 20 Dec 2026 20:09:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -7586,7 +7627,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:00:35Z",
+   "last_try_at": "2026-12-20T20:10:34Z",
    "alerted": false
   }
  },
@@ -8016,7 +8057,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 41
+    "clasificacion": 42
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -13760,6 +13801,71 @@
    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
    "at": "2026-12-20T20:00:35Z",
    "status": "encolada"
+  },
+  {
+   "title": "Resumen y goles del Alavés vs. Elche, jornada 17 de LaLiga EA Sports",
+   "at": "2026-12-20T20:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Getafe - Levante: las imágenes del partido en el Coliseum",
+   "at": "2026-12-20T20:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Colapinto encabezó un ranking de la Fórmula 1 y apareció en dos ocasiones",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El particular guiño millonario de Teo Gutiérrez en su despedida",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Navidad, dulce Navidad",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El plan de Insua en San Lorenzo ante la salida de Auzmendi: dos viejos conocidos y un tapado",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las mejores fotos del Deportivo Alavés - Elche CF",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-0: Enes Ünal hace justicia en el 91' y el Getafe sale del descenso",
+   "at": "2026-12-20T20:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+   "at": "2026-12-20T20:10:39Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
+   "at": "2026-12-20T20:10:34Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+   "at": "2026-12-20T20:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Espanyol confirma los peores presagios",
+   "at": "2026-12-20T20:10:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
