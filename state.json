@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T22:00:44Z",
+ "updated_at": "2026-12-20T22:10:43Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.078819,
+  "ia_costo_lista_usd": 0.080378,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -81,7 +81,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 89
+  "news_classified": 92
  },
  "tasks": {
   "maintenance": {
@@ -1024,12 +1024,12 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T21:58:15Z",
+   "last_poll_at": "2026-12-20T22:10:32Z",
    "kickoff_utc": "2026-12-20T20:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Deportivo de A Coruña",
    "away": "Real Madrid",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-20T22:10:32Z",
    "previa": "EXPIRED",
    "post": "PENDING",
    "date_py": "2026-12-20",
@@ -1122,9 +1122,9 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T22:10:32Z",
    "kickoff_utc": "2026-12-20T20:30:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Santa Clara",
    "away": "Vitória de Guimarães",
    "finished_seen_at": null,
@@ -7574,19 +7574,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"202be-CXd+g/oLcXY/kNZg+LADsqyVOC8\"",
-   "modified": "Sun, 20 Dec 2026 21:57:07 GMT",
+   "etag": "W/\"1f841-QFx9TnkYeUJy15+vfkKiz5/a5cQ\"",
+   "modified": "Sun, 20 Dec 2026 22:09:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2154-IJ2bzza08xbAMyigZySmB/2SJiU\"",
+   "etag": "W/\"2152-g0fmhy/ssPuvIMXEJGFfUJeeQ44\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -7594,15 +7594,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b073-o4mZXA1B7TO6tBwmKLeJilIMKOA\"",
+   "etag": "W/\"b2c7-zmi9UwhhvanLFgoCwqfvn4a5C44\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -7618,7 +7618,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "as_int": {
@@ -7626,15 +7626,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f8d43823272409e68f70b19af6f74cae\"",
-   "modified": "Sun, 20 Dec 2026 21:30:11 GMT",
+   "etag": "W/\"a57e10a08ac4805b4f86d4d1d13e86a6\"",
+   "modified": "Sun, 20 Dec 2026 22:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -7642,23 +7642,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b9cb-oAx3sI0LS+XWuFMvFlJDzCBEyaA\"",
-   "modified": "Sun, 20 Dec 2026 21:57:02 GMT",
+   "etag": "W/\"b9cb-cH5kEEkgtxpygLBGxN41NM2DpIc\"",
+   "modified": "Sun, 20 Dec 2026 22:09:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f945-DkS7eK0eB0AgGq2mL/tn3UDnqow\"",
-   "modified": "Sun, 20 Dec 2026 21:59:17 GMT",
+   "etag": "W/\"90432-IOuNll52z3rwr2Czf7hqPCF0Be0\"",
+   "modified": "Sun, 20 Dec 2026 22:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -7666,7 +7666,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:00:40Z",
+   "last_try_at": "2026-12-20T22:10:35Z",
    "alerted": false
   }
  },
@@ -8096,7 +8096,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50
+    "clasificacion": 51
    },
    "gemini-3.8-flash": {
     "redaccion": 12
@@ -9679,51 +9679,6 @@
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "2-0: El Bayern acaba el año con una sonrisa de la mano de Luis Díaz",
-   "at": "2026-12-18T22:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Puntapié inicial del torneo amambaiense de salonismo será este lunes",
-   "at": "2026-12-18T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La medida que sacude al fútbol de Brasil: por qué los clubes del Brasileirao podrán perder puntos",
-   "at": "2026-12-18T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Joaquín Sastre, mánager de Gimnasia (M): \"Módica está siendo buscado, pero no lo vamos a regalar\"",
-   "at": "2026-12-18T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Losada acumula pretendientes en Segunda",
-   "at": "2026-12-18T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Dépor remonta in extremis ante un Athletic al que se le atraganta la Copa",
-   "at": "2026-12-18T22:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Exhibición del Inter",
-   "at": "2026-12-18T22:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-   "at": "2026-12-18T22:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-5: Manita del Inter en Lecce para no perder de vista a la Lazio",
-   "at": "2026-12-18T22:00:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Las chicas del Deportivo Colón celebran el título en el vóleibol de Primera",
    "at": "2026-12-18T22:10:41Z",
@@ -13857,6 +13812,56 @@
   {
    "title": "El regalo que le hicieron Los Manseros Santiagueños a Carlos Tevez en su despedida",
    "at": "2026-12-20T21:58:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid acaba 2026 ganando en Riazor",
+   "at": "2026-12-20T22:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se completa la jornada 17 en el g. 2 de Primera Federación. El Nàstic ya gana fuera",
+   "at": "2026-12-20T22:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bundesliga",
+   "at": "2026-12-20T22:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todas las crónicas del grupo 1 de Primera Federación. Jornada 17",
+   "at": "2026-12-20T22:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olave chicaneó a un hincha de River con el descenso: \"No te dio...\"",
+   "at": "2026-12-20T22:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Veníamos a intentar ser valientes\"",
+   "at": "2026-12-20T22:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Quique, rendido: \"Nos ha dado unas cuantas clases magistrales de cómo es un delantero\"",
+   "at": "2026-12-20T22:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un poco de Mbappé es mucho",
+   "at": "2026-12-20T22:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Regalos de cumpleaños",
+   "at": "2026-12-20T22:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vinicius manda a llorar a la a fición del Dépor y 'Mou' lo manda al banquillo de nuevo",
+   "at": "2026-12-20T22:10:35Z",
    "status": "descartada"
   }
  ],
