@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T15:30:43Z",
+ "updated_at": "2026-12-20T15:40:50Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03622,
+  "ia_costo_lista_usd": 0.037653,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -57,7 +57,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 42
+  "news_classified": 45
  },
  "tasks": {
   "maintenance": {
@@ -804,9 +804,9 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": true,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T15:40:42Z",
    "kickoff_utc": "2026-12-20T14:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Brighton and Hove Albion",
    "away": "Ipswich Town",
    "finished_seen_at": null,
@@ -853,9 +853,9 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T15:40:42Z",
    "kickoff_utc": "2026-12-20T14:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Nottingham Forest",
    "away": "Everton",
    "finished_seen_at": null,
@@ -1193,113 +1193,6 @@
   }
  },
  "jobs": {
-  "NEWS:fbba8241dceee1492e1e02e48166829703a40e43": {
-   "dedupe_key": "NEWS:fbba8241dceee1492e1e02e48166829703a40e43",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-18T14:06:27Z",
-   "updated_at": "2026-12-18T15:40:35Z",
-   "title": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
-   "priority_score": 77,
-   "high": false,
-   "expires_at": "2026-12-18T20:10:34Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Sondeo por Facundo Mallo",
-      "cuerpo": "Un gigante sudamericano sigue de cerca al defensor de Rosario Central para el mercado de pases.",
-      "dato_destacado": "Facundo Mallo"
-     },
-     {
-      "titulo": "Interés desde Uruguay",
-      "cuerpo": "Nacional busca reforzar la defensa y ve viable la opción de un préstamo por el jugador uruguayo.",
-      "dato_destacado": "Nacional"
-     },
-     {
-      "titulo": "Próxima Copa Libertadores",
-      "cuerpo": "El equipo uruguayo competirá desde la Fase 1 y su primer rival en el certamen será Deportivo La Guaira.",
-      "dato_destacado": "Fase 1"
-     }
-    ],
-    "caption": "Facundo Mallo está en la mira de Nacional de Uruguay para la próxima Copa Libertadores.\nEl defensor tiene contrato con Rosario Central hasta diciembre de 2027 y registra 126 partidos con el club argentino. El conjunto uruguayo busca zaguero tras sufrir bajas importantes en esa zona.",
-    "hashtags": [
-     "FacundoMallo",
-     "RosarioCentral",
-     "Nacional",
-     "CopaLibertadores",
-     "FútbolInternacional"
-    ],
-    "datos_usados": [
-     "Facundo Mallo es seguido por Nacional",
-     "El contrato con Rosario Central es hasta diciembre de 2027",
-     "Nacional jugará la Fase 1 de la Copa Libertadores ante Deportivo La Guaira"
-    ]
-   },
-   "data": {
-    "title": "El grande de Sudamérica que sigue de cerca a Facundo Mallo",
-    "summary": "Aunque tiene un año más de contrato, el defensor de Rosario Central fue sondeado por un equipo que ganó tres Libertadores y competirá desde la Fase 1 en la edición 2027.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "ole"
-    ],
-    "categoria": "resultado",
-    "entidades": [
-     "Libertadores"
-    ],
-    "published": "2026-12-18T13:46:31Z",
-    "texto_fuente": "Aunque tiene un año más de contrato, el defensor de Rosario Central fue sondeado por un equipo que ganó tres Libertadores y competirá desde la Fase 1 en la edición 2027.\nEl contrato de Facundo Mallo con Rosario Central se extiende hasta diciembre de 2027. Sin embargo, su presente lo puso en la mira de un grande de Sudamérica y enciende las alarmas de cara al mercado de pases.\nEl defensor del Canalla es seguido de cerca por Nacional , equipo que conquistó tres Copas Libertadores a lo largo de su historia y quiere reforzarse para la próxima edición, donde competirá desde la Fase 1.\nSegún reportó Montevideo Portal, la opción que ven más viable en Uruguay es la de un préstamo. No obstante, por el momento se trata únicamente de un sondeo en el que también surgieron otros nombres.\nTal como describió su propio técnico, Nacional necesita reforzar la defensa por las sucesivas bajas que sufrió. \"En la zaga hemos perdido dos jugadores muy importantes, de mucho rendimiento y líderes, dentro y fuera de la cancha\", destacó Daniel Carreño .\nLuego, amplió: \"Ahí tenemos que poner nuestra mayor energía, en esa posición. Necesitamos jugadores sanos, bien físicamente, un zaguero rápido\".\nFacundo Mallo nació en Uruguay y pasó por clubes como Liverpool y Montevideo City Torque , pero nunca vistió la camiseta del Bolso. Por lo tanto, de concretarse su llegada, regresaría a su tierra natal y sumaría otro equipo a su trayectoria.\nHasta el momento, Facundo Mallo registra 126 partidos, cinco goles y tres asistencias con la camiseta de Rosario Central . Además, ganó tres títulos: la Copa de la Liga Profesional 2023, la Liga 2025 y la Supercopa Internacional.\nFacundo Mallo destacó el año de Rosario Central y dijo que deben corregir detalles para que no se escapen este tipo de partidos. Video: @gastonpestarino - @lucasbenda - Facu Echarren\nCon el sorteo de la fase previa de la Copa Libertadores realizado, Deportivo La Guaira de Venezuela será el primer rival de Nacional de Uruguay en el certamen.\nComentar las notas de Olé es exclusivo para usuarios logueados.",
-    "fuente": "Olé",
-    "link": "https://www.ole.com.ar/futbol-internacional/america/nacional-montevideo-facundo-mallo-rosario-central_0_DtWjyrkMis.html",
-    "women": false
-   },
-   "caption_ig": "Facundo Mallo está en la mira de Nacional de Uruguay para la próxima Copa Libertadores.\nEl defensor tiene contrato con Rosario Central hasta diciembre de 2027 y registra 126 partidos con el club argentino. El conjunto uruguayo busca zaguero tras sufrir bajas importantes en esa zona.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Olé\n\n#FacundoMallo #RosarioCentral #Nacional #CopaLibertadores #FútbolInternacional\n\n📷 Fotos (editadas): Jmmuguerza, Nicolasmayercai (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Facundo Mallo está en la mira de Nacional de Uruguay para la próxima Copa Libertadores.\nEl defensor tiene contrato con Rosario Central hasta diciembre de 2027 y registra 126 partidos con el club argentino. El conjunto uruguayo busca zaguero tras sufrir bajas importantes en esa zona.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Olé\n\n#FacundoMallo #RosarioCentral #Nacional\n\n📷 Fotos (editadas): Jmmuguerza, Nicolasmayercai (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "90BD",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_fbba8241dceee1492e1e02e48166829703a40e43/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_fbba8241dceee1492e1e02e48166829703a40e43/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_fbba8241dceee1492e1e02e48166829703a40e43/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/NEWS-fbba8241dceee1492e1e02e48166829703a40e43/1-1797602794.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/NEWS-fbba8241dceee1492e1e02e48166829703a40e43/2-1797602796.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/NEWS-fbba8241dceee1492e1e02e48166829703a40e43/3-1797602797.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_attempts_date_py": "2026-12-18",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "90bd6fe32ce0",
-   "approval_msg_id": 1253,
-   "approval_sent_at": "2026-12-18T14:06:41Z",
-   "approval_decided_at": "2026-12-18T14:10:34Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c": {
    "dedupe_key": "NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c",
    "pillar": "NOTICIA",
@@ -6685,19 +6578,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2964a-5GFSILzO4JMDkQiP9SJ7dmb+eyA\"",
-   "modified": "Sun, 20 Dec 2026 15:27:20 GMT",
+   "etag": "W/\"2915c-HTbEhfbNQut9AFnO3D+f6ISyC20\"",
+   "modified": "Sun, 20 Dec 2026 15:40:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2532-EGfPZx6yWUV0bLukwEtTMJZXh20\"",
+   "etag": "W/\"2554-f/eZzBPu7SIrdF4yTW5fmfvMdDg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "marca": {
@@ -6705,15 +6598,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cbfd-Vpa8ppiIEhmBQg7nphTdtzwVQa0\"",
+   "etag": "W/\"c530-/Mi3Zle8CyZALrvtBUzt29wd0B4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "espn": {
@@ -6729,7 +6622,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "as_int": {
@@ -6737,7 +6630,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6745,7 +6638,7 @@
    "modified": "Sun, 20 Dec 2026 15:30:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "bbc": {
@@ -6753,23 +6646,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"14bfc-1uHdX1oEpR0P3ORpozyvk3Rc3EI\"",
-   "modified": "Sun, 20 Dec 2026 15:27:01 GMT",
+   "etag": "W/\"14f8f-XRYPkJ5QxPFnInYikuqsYj8UDog\"",
+   "modified": "Sun, 20 Dec 2026 15:39:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8fe42-VmAJ2gkrHjv06k2062w1rBUpROM\"",
-   "modified": "Sun, 20 Dec 2026 15:27:15 GMT",
+   "etag": "W/\"8e624-2nIHulx9QPZ5pKSh0oTJRokCOD0\"",
+   "modified": "Sun, 20 Dec 2026 15:40:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -6777,7 +6670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T15:30:39Z",
+   "last_try_at": "2026-12-20T15:40:45Z",
    "alerted": false
   }
  },
@@ -7205,7 +7098,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 23
+    "clasificacion": 24
    },
    "gemini-3.8-flash": {
     "redaccion": 5
@@ -8797,31 +8690,6 @@
  },
  "publish_blocked_until": "2026-12-20T16:01:04Z",
  "recent_titles": [
-  {
-   "title": "¡Duro palo al Marsella! Jugará a puerta cerrada el resto de la temporada",
-   "at": "2026-12-18T15:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Durísima sanción al Olympique de Marsella por incidentes en la Europa League",
-   "at": "2026-12-18T15:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Artime, presidente de Belgrano: \"River llega cansado\"",
-   "at": "2026-12-18T15:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El recuerdo de Tevez en sus tiempos de alcanzapelotas: \"Yo pedía siempre...\"",
-   "at": "2026-12-18T15:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Toto Wolff defendió el reglamento de la Fórmula 1 y apuntó contra sus críticos",
-   "at": "2026-12-18T15:40:40Z",
-   "status": "descartada"
-  },
   {
    "title": "Comida de Navidad de las plantillas de fútbol y baloncesto del Real Madrid",
    "at": "2026-12-18T16:01:15Z",
@@ -12590,6 +12458,66 @@
   {
    "title": "Calamocha - Barça Atlètic, en directo",
    "at": "2026-12-20T15:30:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal - Manchester United en directo: Premier League hoy, en vivo",
+   "at": "2026-12-20T15:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tenerife-Oviedo, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-20T15:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aguirre es un show constante y este momentazo con un fan es el ejemplo: “No sé qué es eso, cabr...”",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alemany, sobre la renovación de Simeone: “Es la pregunta del año”",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Al Nassr - Al Kholood, en directo: semifinales de la Supercopa de Arabia Saudí, hoy en vivo",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Rayo echa más sal en la herida del Málaga",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aprobados y suspensos del Albacete: rescate desde los once metros",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vallecas vive una tregua y una fiesta",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fiorentina, crisis sin fin",
+   "at": "2026-12-20T15:40:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sarabia ya gana derbis",
+   "at": "2026-12-20T15:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rebelión por el ‘nuevo Marcelo’: Wendel",
+   "at": "2026-12-20T15:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Agus Medina le niega al Mallorca una victoria que ya saboreaba",
+   "at": "2026-12-20T15:40:45Z",
    "status": "descartada"
   }
  ],
