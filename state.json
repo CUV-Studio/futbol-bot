@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T05:50:45Z",
+ "updated_at": "2026-12-20T06:00:50Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003564,
+  "ia_costo_lista_usd": 0.005433,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 5
+  "news_classified": 9
  },
  "tasks": {
   "maintenance": {
@@ -5435,19 +5435,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-Wpf0n/QKnNazIayh3x8U4KtR7is\"",
-   "modified": "Sun, 20 Dec 2026 05:48:26 GMT",
+   "etag": "W/\"21bc7-0u2I4bP9CmeCYpUws0H7rqJmdUo\"",
+   "modified": "Sun, 20 Dec 2026 06:00:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-lpFD7vul7aHH8MXZ+3eRTXqtSWw\"",
+   "etag": "W/\"20b1-GEU+8W+8MXc001V2GJ1JWVG79yw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "marca": {
@@ -5455,7 +5455,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "as": {
@@ -5463,7 +5463,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "espn": {
@@ -5479,7 +5479,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "as_int": {
@@ -5487,15 +5487,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"714369336fc7cfb866d3738be6f20e56\"",
-   "modified": "Sun, 20 Dec 2026 05:30:22 GMT",
+   "etag": "W/\"c8b7f814d9b1abe19c4cb2e70d3cbbd8\"",
+   "modified": "Sun, 20 Dec 2026 06:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "bbc": {
@@ -5503,23 +5503,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-Ug/f8G7B2lUVZBvZ/bjEun2Z7/g\"",
-   "modified": "Sun, 20 Dec 2026 05:48:36 GMT",
+   "etag": "W/\"10491-74des7M+1D5/pvYl1F8rxPgDT5w\"",
+   "modified": "Sun, 20 Dec 2026 06:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-Cowsn3FLnpWyqFcMkyqVgMkR+J0\"",
-   "modified": "Sun, 20 Dec 2026 05:49:47 GMT",
+   "etag": "W/\"8690c-b3y+bwCcm1Kt1EzJaksjAKrHdQM\"",
+   "modified": "Sun, 20 Dec 2026 05:59:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -5527,7 +5527,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:50:41Z",
+   "last_try_at": "2026-12-20T06:00:44Z",
    "alerted": false
   }
  },
@@ -5954,7 +5954,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 66
+    "clasificacion": 67
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -11532,6 +11532,66 @@
   {
    "title": "\"Ciutadans de Catalunya, ja sóc aquí!!!\"",
    "at": "2026-12-20T05:40:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Este domingo se completa la jornada 16 en Tercera Federación",
+   "at": "2026-12-20T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Este es el once probable del Real Madrid ante el Deportivo de la Coruña",
+   "at": "2026-12-20T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Enamorados' de Sarabia y enchufados para afrontar el derbi",
+   "at": "2026-12-20T06:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se completa la jornada 17 en el g. 2 de Primera Federación. Todas las previas",
+   "at": "2026-12-20T06:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic tiene la flecha hacia arriba: cuatro victorias y dos empates en seis partidos",
+   "at": "2026-12-20T06:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Progreso individual y colectivo",
+   "at": "2026-12-20T06:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Málaga busca una reacción en Vallecas en el debut de Paco López",
+   "at": "2026-12-20T06:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Andorra busca cerrar el año con una victoria de récord",
+   "at": "2026-12-20T06:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Notable y más exigencia",
+   "at": "2026-12-20T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barça inicia la defensa del trono copero en Logroño",
+   "at": "2026-12-20T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Balaídos sonríe a Simeone: a un paso de un récord histórico",
+   "at": "2026-12-20T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las previas de los partidos de este domingo en Segunda Federación (grupo 2)",
+   "at": "2026-12-20T06:00:44Z",
    "status": "descartada"
   }
  ],
