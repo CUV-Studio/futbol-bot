@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T07:59:08Z",
+ "updated_at": "2026-12-20T08:00:39Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
@@ -5331,19 +5331,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-yf+ixoQWWV0tArn2szV8NofKaDk\"",
-   "modified": "Sun, 20 Dec 2026 07:57:52 GMT",
+   "etag": "W/\"21bc7-VfMH/CYQoRPjTZ5Et3Q+oHPU9HQ\"",
+   "modified": "Sun, 20 Dec 2026 07:59:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-v/FKc/2EUXFOGKySsWWlkniP2jU\"",
+   "etag": "W/\"20b1-LpYNVweasL/s2U58K9EeetCTW3k\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "marca": {
@@ -5351,15 +5351,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b1c6-QjVezA8QdSR2teM+VnepWYcG3Pk\"",
+   "etag": "W/\"b1f6-+BnM5F/o4DK6SjEKsAguLnzvd+U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "espn": {
@@ -5375,7 +5375,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5383,7 +5383,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5391,7 +5391,7 @@
    "modified": "Sun, 20 Dec 2026 07:00:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5399,7 +5399,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -5407,23 +5407,23 @@
    "modified": "Sun, 20 Dec 2026 07:56:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-MgWnaMW7L5S94xNhRGQhbqrlrac\"",
-   "modified": "Sun, 20 Dec 2026 07:51:25 GMT",
+   "etag": "W/\"8690c-5+3b3gLpRdAoiz+loXOhMB/N+MY\"",
+   "modified": "Sun, 20 Dec 2026 07:59:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 2,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:59:06Z",
+   "last_try_at": "2026-12-20T08:00:36Z",
    "alerted": false
   }
  },
@@ -5847,15 +5847,8 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-19",
-  "usado": {
-   "gemini-3.5-flash-lite": {
-    "clasificacion": 73
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 13
-   }
-  },
+  "dia": "2026-12-20",
+  "usado": {},
   "agotado": {},
   "eventos": {}
  },
@@ -5963,6 +5956,19 @@
     "heuristica": 3,
     "cache": 1
    }
+  },
+  {
+   "dia": "2026-12-19",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 73
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 13
+    }
+   },
+   "agotado": {},
+   "eventos": {}
   }
  ],
  "ai_cache": {
@@ -11438,6 +11444,11 @@
   {
    "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
    "at": "2026-12-20T07:50:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Joan García quiere jugar el derbi con una máscara transparente",
+   "at": "2026-12-20T08:00:39Z",
    "status": "descartada"
   }
  ],
