@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T20:51:01Z",
+ "updated_at": "2026-12-20T21:00:45Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.07539,
+  "ia_costo_lista_usd": 0.076165,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -77,7 +77,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 84
+  "news_classified": 85
  },
  "tasks": {
   "maintenance": {
@@ -1213,129 +1213,6 @@
   }
  },
  "jobs": {
-  "MONITOR:sportivo-luqueno:fichajes:20261218": {
-   "dedupe_key": "MONITOR:sportivo-luqueno:fichajes:20261218",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-18T20:14:19Z",
-   "updated_at": "2026-12-18T20:51:36Z",
-   "title": "Sportivo Luqueño: mercado de pases en los medios",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-19T10:11:11Z",
-   "topic_key": "py-sportivo-luqueno-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Sportivo Luqueño en el mercado",
-      "cuerpo": "El movimiento del plantel auriazul con sus incorporaciones para la temporada.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Primera incorporación",
-      "cuerpo": "Sportivo Luqueño presentó a su primer refuerzo para encarar la competencia.",
-      "dato_destacado": "1° refuerzo"
-     },
-     {
-      "titulo": "Segundo refuerzo confirmado",
-      "cuerpo": "El club anunció la llegada de su segunda cara nueva en este periodo.",
-      "dato_destacado": "2° refuerzo"
-     }
-    ],
-    "caption": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.",
-    "hashtags": [
-     "SportivoLuqueño",
-     "Luqueño",
-     "FútbolParaguayo",
-     "MercadoDePases",
-     "Fichajes"
-    ],
-    "datos_usados": [
-     "Sportivo Luqueño presenta su primera incorporación",
-     "Luqueño anuncia su segundo refuerzo"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Sportivo Luqueño: mercado de pases en los medios",
-    "facts": [
-     "Luqueño anuncia su segundo refuerzo (D10)",
-     "Sportivo Luqueño presenta su primera incorporación (ABC Color)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "ABC Color, D10",
-    "link": "",
-    "equipo": "Sportivo Luqueño",
-    "carpeta_fotos": "",
-    "etiqueta": "Mercado de pases",
-    "topic_key": "py-sportivo-luqueno-fichajes",
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbkdrUFI4TlJpRUFCU1V3S0FOWXVGMU9jSHZ1TTRGazZMOE10YzQ2X3JUVkNMdDVJcm8yOTFGNDZaX2dfUzVnQXVNUm5rLVp5R3E3V0sxajZEdU4ySHJYRFVUdHpYdHNLWHlMLXBfb9IBfEFVX3lxTFBKb1JHVy13SGU5VUVESS0teE1hQVNMb3dCaG4waEI3Wm40MTl2TTFSNVhtZmxuTGVGN3NTTDV6Nk1xTEYzSVl2QTRJRUJ3dXNpb2NlQzdxTmtEVlU5NTNVNmY1cVFiWXZ4TDJBd1BEZFA0RzY2VDBOZmlsdUg?oc=5",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcGJfSmlucUdwbzdPbkdHVktWX1hNd3hXSGZYLWRaV3B3aEd2c2NpNnBBdjdZWUNwVkswOFNzWndBUktwSnloaHJ0aWRHa0ZzRUNoZ2lHU3JrRUhBcTF2cGlUc0M1VGxsenF0NzJhbzNHTnhPcVotb3d1MTVlc1JaR2ZYMzdTMWlXY3BldGlURFpyX29yNWhydkNQU0w1Tmg3Z0M5Y3dxTEx1a1hLdkRPeA?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "D10"
-    ],
-    "rumor": false
-   },
-   "caption_ig": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#SportivoLuqueño #Luqueño #FútbolParaguayo #MercadoDePases #Fichajes\n\n📷 Fotos (editadas): Gabrielbernalv, BruDalessan (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#SportivoLuqueño #Luqueño #FútbolParaguayo\n\n📷 Fotos (editadas): Gabrielbernalv, BruDalessan (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "E503",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_sportivo-luqueno_fichajes_20261218/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_sportivo-luqueno_fichajes_20261218/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_sportivo-luqueno_fichajes_20261218/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/MONITOR-sportivo-luqueno-fichajes-20261218/1-1797624866.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/MONITOR-sportivo-luqueno-fichajes-20261218/2-1797624868.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/MONITOR-sportivo-luqueno-fichajes-20261218/3-1797624870.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18137829802651712",
-    "18137829820651712",
-    "18137829850651712"
-   ],
-   "ig_container": "18137829892651712",
-   "ig_media_id": "18116201000631098",
-   "ig_permalink": "https://www.instagram.com/p/DhGpwrMI0AZ/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-18",
-   "fb_post_id": "1435915626279603_122104626003581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-18T20:51:25Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17921517501515948",
-   "story_at": "2026-12-18T20:52:28Z",
-   "approval": "APPROVED",
-   "approval_token": "e503a3cec288",
-   "approval_msg_id": 1284,
-   "approval_sent_at": "2026-12-18T20:14:39Z",
-   "approval_decided_at": "2026-12-18T20:50:41Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:argentina-campeon-qatar-2022:2026-12-18": {
    "dedupe_key": "HIST:argentina-campeon-qatar-2022:2026-12-18",
    "pillar": "HISTORIA_DATO",
@@ -7710,24 +7587,41 @@
     "topic": "",
     "motivo": "diseno",
     "nota": ""
+   },
+   {
+    "key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
+    "pilar": "NOTICIA",
+    "titulo": "Caos histórico del United",
+    "r": "ok",
+    "at": "2026-12-20T20:50:29Z",
+    "ents": [
+     "manchester united",
+     "arsenal"
+    ],
+    "feeds": [
+     "as"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"211bc-EPVrqxvXrjTUEI4XLMQ6sJH002k\"",
-   "modified": "Sun, 20 Dec 2026 20:50:09 GMT",
+   "etag": "W/\"211bc-VwujJAkbo0IHydx51P5fLd5OQ+c\"",
+   "modified": "Sun, 20 Dec 2026 20:57:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2220-irBcfPuijXjcq/qk67wMVUOgy50\"",
+   "etag": "W/\"21db-+0ny0ul0BFlaxF+ylJ/Ne0294S8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -7735,15 +7629,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b09c-ji1xh9w8POJkklNmUZo73vimFW8\"",
+   "etag": "W/\"b097-h8ADdOLw069tcXLiSKFYoZSGx+A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -7759,7 +7653,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -7767,7 +7661,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7775,7 +7669,7 @@
    "modified": "Sun, 20 Dec 2026 20:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -7783,23 +7677,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b9cb-+YidtnbIXFgCXXxYGWJUO3uvlRI\"",
-   "modified": "Sun, 20 Dec 2026 20:50:05 GMT",
+   "etag": "W/\"b9cb-NYDwX0gL5gj2m9MF9tmV2MdwpRE\"",
+   "modified": "Sun, 20 Dec 2026 21:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8fade-7av08hBqdrn347zDc6RMFaepvDs\"",
-   "modified": "Sun, 20 Dec 2026 20:47:12 GMT",
+   "etag": "W/\"8fade-tlmq+QrBkHIjOpmEXFdJrih8j0M\"",
+   "modified": "Sun, 20 Dec 2026 20:58:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -7807,7 +7701,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T20:50:57Z",
+   "last_try_at": "2026-12-20T21:00:40Z",
    "alerted": false
   }
  },
@@ -8237,7 +8131,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45
+    "clasificacion": 46
    },
    "gemini-3.8-flash": {
     "redaccion": 12
@@ -9820,41 +9714,6 @@
  },
  "publish_blocked_until": "2026-12-20T21:00:57Z",
  "recent_titles": [
-  {
-   "title": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
-   "at": "2026-12-18T20:51:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "UD Logroñés - Real Unión, en directo: Primera RFEF, hoy en vivo",
-   "at": "2026-12-18T20:51:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ansotegi: “Nos centraremos en hacer todo lo mejor posible”",
-   "at": "2026-12-18T20:51:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético",
-   "at": "2026-12-18T20:51:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Piqué la lía también en la Copa contra el Tenerife: “Mangazo histórico”... y es castigado",
-   "at": "2026-12-18T20:51:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diego Churín y su retorno al fútbol paraguayo: “Cerro me ha marcado mucho”",
-   "at": "2026-12-18T20:51:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos años sin tocar metal",
-   "at": "2026-12-18T20:51:39Z",
-   "status": "descartada"
-  },
   {
    "title": "Video: el golazo de Luis Díaz en Bayern Munich ante Werder Bremen",
    "at": "2026-12-18T21:00:48Z",
@@ -13948,6 +13807,36 @@
   {
    "title": "Importante experiencia de Daniel Pallarolas en el Mundial Juvenil de Vela de Portugal",
    "at": "2026-12-20T20:50:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tragedia en Sudáfrica: Arthur Sales, jugador del Mamelodi Sundowns, en estado crítico",
+   "at": "2026-12-20T21:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El susto del Cuti Romero: los motivos de su cambio en el partido del Atlético y qué dijo Simeone",
+   "at": "2026-12-20T21:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La dura historia de Thiago Martínez, el juvenil de San Lorenzo que sufrió las graves inundaciones en Chaco",
+   "at": "2026-12-20T21:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La foto bostera que subió Merentiel rodeado de goleadores de Boca",
+   "at": "2026-12-20T21:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bordalás: “El penalti es claro”",
+   "at": "2026-12-20T21:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
+   "at": "2026-12-20T21:00:40Z",
    "status": "descartada"
   }
  ],
