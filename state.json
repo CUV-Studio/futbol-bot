@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T19:52:58Z",
+ "updated_at": "2026-12-20T20:00:50Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066969,
+  "ia_costo_lista_usd": 0.067703,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -77,7 +77,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 75
+  "news_classified": 76
  },
  "tasks": {
   "maintenance": {
@@ -106,7 +106,7 @@
    "last_attempt_at": "2026-12-20T18:00:56Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -151,7 +151,7 @@
    "last_attempt_at": null
   },
   "monitor_17": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5910,6 +5910,46 @@
    }
   },
   {
+   "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-21T01:41:51Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-21T01:41:51Z",
+    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+     "summary": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Mauricio Pochettino",
+      "Manchester United"
+     ],
+     "published": "2026-12-20T19:41:51Z",
+     "texto_fuente": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.\nEl United de Pochettino no hizo un mal partido contra el Arsenal, pero sigue sin sumar. (REUTER)\nMauricio Pochettino no puede enderezar el rumbo del Manchester United . Este domingo, por la 16ª fecha de Premier League, los Diablos Rojos visitaron el Emirates para enfrentar al Arsenal , puntero de la liga, y el resultado fue similar a los de sus últimos compromisos: una derrota, por 3-2. Así, el club quedó último y se comprometió aún más con el descenso. Sin embargo, el argentino aseguró en conferencia de prensa que no perderán la categoría.\nY es que el entrenador santafesino lleva un mandato complicado desde los números y es protagonista en una estadística preocupante e inédita en la historia del United: perdió cinco de los seis partidos que dirigió en el campeonato . Cayó frente a Liverpool, por 4-0 en su debut; Brentford, por 4-0; Newcastle, por 2-1; Crystal Palace, por 2-1, y, ahora, Arsenal, por 3-2, y solamente pudo derrotar al Coventry City, de local en Old Trafford por 3-1. Aun así, Pochettino se mantiene confiado y así lo hizo saber después del encuentro.\n\"En el segundo tiempo, dominamos a un equipo muy bueno como lo es el Arsenal , campeón de la Premier League y finalista de la Champions League. Este grupo está vivo, no es fácil venir al Emirates y jugar así \", arrancó el DT del Manchester. Luego, siguió: “Después de cuatro semanas, estamos viendo cosas positivas. Vamos a mejorar”.\nY continuando en la línea del optimismo, remató con una frase que responde directamente a la mayor preocupación de los hinchas del United: perder la categoría. \"¿Me ves triste, negativo o pesimista? Por supuesto que soy optimista. No estaremos en zona de descenso al final de la temporada, estoy seguro\", concluyó Poch.\nPochettino no es el único que cree en el equipo y en sí mismo, siendo que también recibió el elogio de una leyenda del club. Gary Neville , histórico defensor de la institución, bancó su planteo en el tramo final del duelo contra los Gunners: \"Esos últimos 25 minutos fueron, sin duda, lo mejor que vi jugar al United en mucho tiempo. Quizás es el camino a seguir en las próximas semanas, se veían bastante cómodos con ese sistema (NdeR: un 5-2-3)\".\nLo cierto es que los Diablos Rojos no logran levantar cabeza ni salir del fondo de la tabla de la Premier League . El equipo se ubica en el 20° puesto de la clasificación ",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "POST:10002494158",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -6411,6 +6451,45 @@
     "meta": {
      "fixture_id": 10002506334
     }
+   }
+  },
+  {
+   "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-20",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-20T21:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-20",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-20T21:30:00Z",
+    "title": "Paraguay campeón en Lima 1953",
+    "high": false,
+    "topic_key": "paraguay-sudamericano-1953",
+    "entity": "seleccion-paraguay",
+    "template": "historia",
+    "data": {
+     "tema": "Paraguay campeón en Lima 1953",
+     "facts": [
+      "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
+      "En el partido final de desempate le ganó 3-2 a Brasil.",
+      "Fue el primer título continental de la selección paraguaya."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa América",
+     "foto": null,
+     "equipo": null,
+     "entity": "seleccion-paraguay",
+     "formato": "historia",
+     "fondos": [
+      "1953 South American Championship",
+      "Estadio Nacional Lima 1950s",
+      "Paraguay national football team 1953"
+     ],
+     "topic_key": "paraguay-sudamericano-1953"
+    },
+    "n_slides": 4,
+    "meta": {}
    }
   }
  ],
@@ -7408,26 +7487,26 @@
      "abc_deportes"
     ],
     "topic": "",
-    "motivo": "",
+    "motivo": "diseno",
     "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22704-Qho/0P6tffwFqJsvLs9b300XPA4\"",
-   "modified": "Sun, 20 Dec 2026 19:46:53 GMT",
+   "etag": "W/\"21e2c-bDzJtZ0y9/OPL998M6tqiULm3nk\"",
+   "modified": "Sun, 20 Dec 2026 19:53:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2213-ZFN/Oz0DXO6dYZfT8Rz/ok4uW0M\"",
+   "etag": "W/\"215b-YcdyY/f7qktW3imP3KEZue70P6w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -7435,15 +7514,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"af32-dtX9bOqT3cXZY2SOr5C6EJWhaaY\"",
+   "etag": "W/\"b076-IBwDR3/jNLzFyczaCmodqfVjkBc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -7459,7 +7538,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "as_int": {
@@ -7467,7 +7546,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7475,7 +7554,7 @@
    "modified": "Sun, 20 Dec 2026 19:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -7483,23 +7562,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-SUWst1ZGJxalnhiQwVHg4nPMmTA\"",
-   "modified": "Sun, 20 Dec 2026 19:49:16 GMT",
+   "etag": "W/\"dcbf-NXZ/D+AKpAEw754Ormf2kK7JqK4\"",
+   "modified": "Sun, 20 Dec 2026 20:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd2a-fCT5B4x2QyJhNXBDgXe/aPojXKE\"",
-   "modified": "Sun, 20 Dec 2026 19:43:57 GMT",
+   "etag": "W/\"8d9e4-BdcD4dD0bjzuIdQaaPyR1aghais\"",
+   "modified": "Sun, 20 Dec 2026 19:58:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -7507,7 +7586,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:50:41Z",
+   "last_try_at": "2026-12-20T20:00:35Z",
    "alerted": false
   }
  },
@@ -7937,7 +8016,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 40
+    "clasificacion": 41
    },
    "gemini-3.8-flash": {
     "redaccion": 11
@@ -13656,6 +13735,31 @@
    "title": "Ipswich sack manager O'Neil after just six months",
    "at": "2026-12-20T19:50:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "El tierno momento de Gonzalo Montiel con su hijo en las celebraciones de River",
+   "at": "2026-12-20T20:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otro penaltito condena al Levante",
+   "at": "2026-12-20T20:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Encuentro de goleadores: el ida y vuelta entre Bianchi y Batistuta antes de la despedida de Tevez",
+   "at": "2026-12-20T20:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+   "at": "2026-12-20T20:00:42Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+   "at": "2026-12-20T20:00:35Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
