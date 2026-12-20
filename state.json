@@ -2,102 +2,17 @@
  "schema_version": 1,
  "updated_at": "2026-12-20T02:54:52Z",
  "daily": {
-  "date_py": "2026-12-19",
-  "published_count": 8,
-  "published_high_post": 3,
-  "last_published_at": "2026-12-19T23:31:20Z",
+  "date_py": "2026-12-20",
+  "published_count": 0,
+  "published_high_post": 0,
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.10126,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [
-   {
-    "key": "POST:10002649804",
-    "reason": "sin resultado final dentro de la ventana de sondeo"
-   },
-   {
-    "key": "NEWS:902e0144969d265ec49ba25640b60b9f4c03e105",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "HIST:pele-tres-mundiales:2026-12-18",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "AGENDA:2026-12-19",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "PREVIA:10002494154",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "PREVIA:10002494151",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "HIST:olimpia-tres-libertadores:2026-12-19",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:d9ef907bf5321543cc9440d895c321f8b6210546",
-    "reason": "redacción: NEWS:d9ef907bf5321543cc9440d895c321f8b6210546: slide 1: cuerpo de 26 palabras (máx 25); nombres que no están en la fuente: Londres"
-   },
-   {
-    "key": "PREVIA:10002506329",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "RELATO:romerito-fifa-100:2026-12-19",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "JORNADA:78:2026-12-19:10002508849",
-    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
-   },
-   {
-    "key": "POST:10002506331",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "POST:10002508849",
-    "reason": "caducado (FT + 6 h)"
-   },
-   {
-    "key": "POST:10002508850",
-    "reason": "caducado (FT + 6 h)"
-   },
-   {
-    "key": "NEWS:467773673e7168bd20140ccc0bd5f2b1adf7ffb9",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "HIST:olimpia-tres-libertadores:2026-12-19",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:8da8b6028c523a8d685ef13cd8bb29ac6b6f0f49",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:85acbbfb7d387e3fe399adc89a3cf171c726a747",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "POST:10002514067",
-    "reason": "caducado en cola"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 12,
-  "news_classified": 113
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -3403,7 +3318,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -5777,19 +5692,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-jahWdlew+UqmXceZ7/7TSFbVYso\"",
-   "modified": "Sun, 20 Dec 2026 02:50:30 GMT",
+   "etag": "W/\"21bc7-zLnbNcm+ykREOfMkPzLOxDnVOxg\"",
+   "modified": "Sun, 20 Dec 2026 02:57:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-bNOC1oq4YaLOJIs73IELkatbARQ\"",
+   "etag": "W/\"20b1-z5QorWGkC3j8rs0bVv8UU1u02Ig\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -5797,7 +5712,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "as": {
@@ -5805,7 +5720,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -5821,7 +5736,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -5829,7 +5744,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5837,7 +5752,7 @@
    "modified": "Sun, 20 Dec 2026 01:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -5845,23 +5760,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-31pVhwEmHXqlL1bo7X+7xb6Zazg\"",
-   "modified": "Sun, 20 Dec 2026 02:54:37 GMT",
+   "etag": "W/\"10491-twbZ4T7UeSC1Px56Ph4FcwiJaVs\"",
+   "modified": "Sun, 20 Dec 2026 03:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bb75-wOHr8x2gTHMhXhU/coGQ11K9OSQ\"",
-   "modified": "Sun, 20 Dec 2026 02:53:05 GMT",
+   "etag": "W/\"8bb75-31N8UviHt3oaA7hwf2s5fB9EatE\"",
+   "modified": "Sun, 20 Dec 2026 02:59:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5869,7 +5784,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:54:48Z",
+   "last_try_at": "2026-12-20T03:00:40Z",
    "alerted": false
   }
  },
