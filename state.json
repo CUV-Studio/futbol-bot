@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T17:31:20Z",
+ "updated_at": "2026-12-20T17:36:24Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
@@ -906,14 +906,14 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T17:30:58Z",
+   "last_poll_at": "2026-12-20T17:36:08Z",
    "kickoff_utc": "2026-12-20T15:15:00Z",
    "status": "FT",
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "finished_seen_at": "2026-12-20T17:30:58Z",
    "previa": "QUEUED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002506333,
@@ -5807,52 +5807,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-20T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-20T18:30:00Z",
-    "title": "Olimpia y sus tres Libertadores",
-    "high": false,
-    "topic_key": "olimpia-tres-libertadores",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia y sus tres Libertadores",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "Es el club paraguayo con más Copas Libertadores."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "dato",
-     "fondos": [
-      "Club Olimpia supporters",
-      "Estadio Manuel Ferreira",
-      "Club Olimpia 2002",
-      "Estadio Defensores del Chaco"
-     ],
-     "topic_key": "olimpia-tres-libertadores",
-     "serie": "verdad_o_mentira",
-     "etiqueta": "¿Verdad o mentira?",
-     "vom": {
-      "afirmacion": "Olimpia es el club paraguayo con más Copas Libertadores.",
-      "es_verdad": true
-     }
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "POST:10002494155",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -5987,6 +5941,170 @@
     "n_slides": 3,
     "meta": {
      "fixture_id": 10002494155
+    }
+   }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-20T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-20T18:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores",
+     "serie": "verdad_o_mentira",
+     "etiqueta": "¿Verdad o mentira?",
+     "vom": {
+      "afirmacion": "Olimpia es el club paraguayo con más Copas Libertadores.",
+      "es_verdad": true
+     }
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  },
+  {
+   "dedupe_key": "POST:10002506333",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 100,
+   "expires_at": "2026-12-20T23:30:58Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "POST:10002506333",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 100,
+    "expires_at": "2026-12-20T23:30:58Z",
+    "title": "Celta Vigo 0-2 Atlético Madrid",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002506333,
+     "status": "FT",
+     "kickoff_utc": "2026-12-20T15:15:00Z",
+     "hora_py": "12:15",
+     "fecha_py": "domingo 20/12",
+     "date_py": "2026-12-20",
+     "venue": "Estadio Abanca-Balaídos",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133937,
+      "name": "Celta Vigo",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png"
+     },
+     "away": {
+      "id": 133729,
+      "name": "Atlético Madrid",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+     },
+     "goals": {
+      "home": 0,
+      "away": 2
+     },
+     "penalties": null,
+     "women": false,
+     "events": [],
+     "yellows": [
+      {
+       "minute": "33",
+       "player": "Hugo Burcio",
+       "team": "home"
+      },
+      {
+       "minute": "42",
+       "player": "Ilaix Moriba",
+       "team": "home"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Barcelona",
+       "team_id": 133739,
+       "points": 51,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Real Madrid",
+       "team_id": 133738,
+       "points": 40,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Atlético Madrid",
+       "team_id": 133729,
+       "points": 35,
+       "played": 17,
+       "highlight": true
+      },
+      {
+       "rank": 4,
+       "team": "Real Betis",
+       "team_id": 133722,
+       "points": 31,
+       "played": 16,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Sevilla",
+       "team_id": 133735,
+       "points": 29,
+       "played": 17,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "tabla"
+     ]
+    },
+    "n_slides": 2,
+    "meta": {
+     "fixture_id": 10002506333
     }
    }
   }
@@ -6957,24 +7075,36 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "PREVIA:10002506333",
+    "pilar": "PREVIA",
+    "titulo": "Celta Vigo vs Atlético Madrid",
+    "r": "ok",
+    "at": "2026-12-20T17:30:40Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-T+4RCjB6VGxFelCnZLZooVqxDkk\"",
-   "modified": "Sun, 20 Dec 2026 17:30:56 GMT",
+   "etag": "W/\"241e5-mLudbVzHoodJs1CO8eBv0x5kiEU\"",
+   "modified": "Sun, 20 Dec 2026 17:32:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2478-m4fBg6Qkmg5msvOxJsX3hIUIgUQ\"",
+   "etag": "W/\"2478-uR8BIWFerLeYdEgFUeK1if5k0no\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "marca": {
@@ -6982,15 +7112,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bedf-wVpmWxXPS6damgy9GIb9JcrnMIM\"",
+   "etag": "W/\"bc6e-MLIGpMfQ+F64xd61a8oKOe3rKYQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "espn": {
@@ -7006,7 +7136,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "as_int": {
@@ -7014,7 +7144,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7022,7 +7152,7 @@
    "modified": "Sun, 20 Dec 2026 17:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "bbc": {
@@ -7030,23 +7160,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-1IL1d8DqCPeG7Iu5EbV1jSjwJX4\"",
-   "modified": "Sun, 20 Dec 2026 17:29:02 GMT",
+   "etag": "W/\"e597-ZJg1t7bkVcOWZoWSgMmwVWQJx6Q\"",
+   "modified": "Sun, 20 Dec 2026 17:35:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90012-4Um+k0L8UsCHSryMaZ8cYwtqtBc\"",
-   "modified": "Sun, 20 Dec 2026 17:28:24 GMT",
+   "etag": "W/\"8ffc4-VQ/sbVSUAefSxk6dzviovl6NDJE\"",
+   "modified": "Sun, 20 Dec 2026 17:35:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   },
   "apf_news": {
@@ -7054,7 +7184,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:31:01Z",
+   "last_try_at": "2026-12-20T17:36:17Z",
    "alerted": false
   }
  },
@@ -7134,7 +7264,7 @@
  },
  "standings_cache": {
   "140": {
-   "date_py": "2026-12-19",
+   "date_py": "2026-12-20",
    "raw": [
     {
      "league": {
@@ -7147,9 +7277,9 @@
           "id": 133739,
           "name": "Barcelona"
          },
-         "points": 48,
+         "points": 51,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
@@ -7191,9 +7321,9 @@
           "id": 133735,
           "name": "Sevilla"
          },
-         "points": 26,
+         "points": 29,
          "all": {
-          "played": 16
+          "played": 17
          }
         }
        ]
@@ -12981,6 +13111,16 @@
   {
    "title": "0-2: El Atlético despide el año cogiendo aire en Balaídos",
    "at": "2026-12-20T17:31:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Celta vs. Atlético, jornada 17 de LaLiga EA Sports",
+   "at": "2026-12-20T17:36:17Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Andorra-Cádiz, en directo: LaLiga Hypermotion, hoy en vivo",
+   "at": "2026-12-20T17:36:17Z",
    "status": "descartada"
   }
  ],
