@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T11:11:02Z",
+ "updated_at": "2026-12-20T11:13:32Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
@@ -48,7 +48,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
+  "approvals_sent": 3,
   "news_classified": 24
  },
  "tasks": {
@@ -5152,101 +5152,159 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219": {
    "dedupe_key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-20T11:13:24Z",
+   "updated_at": "2026-12-20T11:13:26Z",
+   "title": "Fixture de Cerro Porteño: Apertura 2027",
    "priority_score": 66,
-   "expires_at": "2026-12-20T20:00:46Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 66,
-    "expires_at": "2026-12-20T20:00:46.513882Z",
-    "title": "Fixture de Cerro Porteño: Apertura 2027",
-    "high": false,
-    "topic_key": "py-cal-apertura-2027-cerro-porteno-3",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "pedido": true,
-     "origen": "calendario",
-     "tema": "Fixture de Cerro Porteño: Apertura 2027",
-     "facts": [
-      "Fecha 1: Cerro Porteño vs Deportivo Santaní",
-      "Fecha 2: Sportivo Luqueño vs Cerro Porteño",
-      "Fecha 3: Cerro Porteño vs Nacional"
-     ],
-     "formato": "pedido",
-     "formato_pedido": "fixture",
-     "fuente": "TheSportsDB",
-     "link": "",
-     "equipo": "Cerro Porteño",
-     "carpeta_fotos": "",
-     "etiqueta": "Fixture",
-     "topic_key": "pedido-fixture-de-cerro-porteno-apertura-2027",
-     "fixtures": [
-      {
-       "home": {
-        "name": "Cerro Porteño",
-        "logo": ""
-       },
-       "away": {
-        "name": "Deportivo Santaní",
-        "logo": ""
-       },
-       "hora_py": "VS",
-       "league": {
-        "name": "Fecha 1"
-       }
+   "expires_at": "2026-12-20T20:00:46Z",
+   "topic_key": "py-cal-apertura-2027-cerro-porteno-3",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Fixture de Cerro Porteño: Apertura 2027",
+      "cuerpo": "3 partidos de Cerro Porteño · Apertura 2027",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📅 Fixture de Cerro Porteño: Apertura 2027\n\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 2: Sportivo Luqueño vs Cerro Porteño\n• Fecha 3: Cerro Porteño vs Nacional\n\n¿Cuál no te perdés? 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "calendario",
+    "tema": "Fixture de Cerro Porteño: Apertura 2027",
+    "facts": [
+     "Fecha 1: Cerro Porteño vs Deportivo Santaní",
+     "Fecha 2: Sportivo Luqueño vs Cerro Porteño",
+     "Fecha 3: Cerro Porteño vs Nacional"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "fixture",
+    "fuente": "TheSportsDB",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "",
+    "etiqueta": "Fixture",
+    "topic_key": "pedido-fixture-de-cerro-porteno-apertura-2027",
+    "fixtures": [
+     {
+      "home": {
+       "name": "Cerro Porteño",
+       "logo": ""
       },
-      {
-       "home": {
-        "name": "Sportivo Luqueño",
-        "logo": ""
-       },
-       "away": {
-        "name": "Cerro Porteño",
-        "logo": ""
-       },
-       "hora_py": "VS",
-       "league": {
-        "name": "Fecha 2"
-       }
+      "away": {
+       "name": "Deportivo Santaní",
+       "logo": ""
       },
-      {
-       "home": {
-        "name": "Cerro Porteño",
-        "logo": ""
-       },
-       "away": {
-        "name": "Nacional",
-        "logo": ""
-       },
-       "hora_py": "VS",
-       "league": {
-        "name": "Fecha 3"
-       }
+      "hora_py": "VS",
+      "league": {
+       "name": "Fecha 1"
       }
-     ],
-     "fecha_py": "Apertura 2027",
-     "bajada": "3 partidos de Cerro Porteño · Apertura 2027",
-     "chip": "3 fechas",
-     "monitor": true,
-     "monitor_tema": "calendario",
-     "torneo": "Apertura 2027",
-     "fuentes": [
-      "TheSportsDB"
-     ]
-    },
-    "n_slides": 1,
-    "meta": {}
-   }
+     },
+     {
+      "home": {
+       "name": "Sportivo Luqueño",
+       "logo": ""
+      },
+      "away": {
+       "name": "Cerro Porteño",
+       "logo": ""
+      },
+      "hora_py": "VS",
+      "league": {
+       "name": "Fecha 2"
+      }
+     },
+     {
+      "home": {
+       "name": "Cerro Porteño",
+       "logo": ""
+      },
+      "away": {
+       "name": "Nacional",
+       "logo": ""
+      },
+      "hora_py": "VS",
+      "league": {
+       "name": "Fecha 3"
+      }
+     }
+    ],
+    "fecha_py": "Apertura 2027",
+    "bajada": "3 partidos de Cerro Porteño · Apertura 2027",
+    "chip": "3 fechas",
+    "monitor": true,
+    "monitor_tema": "calendario",
+    "torneo": "Apertura 2027",
+    "fuentes": [
+     "TheSportsDB"
+    ]
+   },
+   "caption_ig": "📅 Fixture de Cerro Porteño: Apertura 2027\n\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 2: Sportivo Luqueño vs Cerro Porteño\n• Fecha 3: Cerro Porteño vs Nacional\n\n¿Cuál no te perdés? 👇\n\n📰 Fuente: TheSportsDB\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "caption_fb": "📅 Fixture de Cerro Porteño: Apertura 2027\n\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 2: Sportivo Luqueño vs Cerro Porteño\n• Fecha 3: Cerro Porteño vs Nacional\n\n¿Cuál no te perdés? 👇\n\n📰 Fuente: TheSportsDB\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "ref": "E237",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-cerro-porteno-3_20261219/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-cerro-porteno-3_20261219/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-cerro-porteno-3-20261219/1-1797765206.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-cerro-porteno-3-20261219/2-1797765208.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e23796104bcf",
+   "approval_msg_id": 1445,
+   "approval_sent_at": "2026-12-20T11:13:32Z",
+   "approval_decided_at": null,
+   "visual_source": "propia",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -6150,11 +6208,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22519-XmlHxeKZ/h+jXqb0WeuV/XCzx10\"",
-   "modified": "Sun, 20 Dec 2026 11:09:38 GMT",
+   "etag": "W/\"22744-Ed7ptZx0U/yZ5m3Cevuq23H0ev4\"",
+   "modified": "Sun, 20 Dec 2026 11:11:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "ole": {
@@ -6162,7 +6220,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "marca": {
@@ -6170,15 +6228,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9f03-hwx1NZIKClzhWxMNz64eO8n6Fk0\"",
+   "etag": "W/\"9ec0-KgTBYMLGW6buGKilzwPAgj7IqGU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "espn": {
@@ -6194,15 +6252,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4185-DN1Wr3uI5xFxbm2tk72xABup9/I\"",
+   "etag": "W/\"419c-MSCKEGKL0rfo3rOP3xbNBFNevu8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6210,7 +6268,7 @@
    "modified": "Sun, 20 Dec 2026 11:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "bbc": {
@@ -6218,7 +6276,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -6226,15 +6284,15 @@
    "modified": "Sun, 20 Dec 2026 11:10:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"896cb-e1RxIOWq+k1PigS2/4tiQeezMuo\"",
-   "modified": "Sun, 20 Dec 2026 11:06:54 GMT",
+   "etag": "W/\"896cb-LV4CFFEngHBrnk5dVF/dHQZq2wE\"",
+   "modified": "Sun, 20 Dec 2026 11:12:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   },
   "apf_news": {
@@ -6242,7 +6300,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:10:41Z",
+   "last_try_at": "2026-12-20T11:13:19Z",
    "alerted": false
   }
  },
@@ -8264,26 +8322,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "Los Biris responden a Tebas: \"La cerveza está bien, pero hay problemas más urgentes\"",
-   "at": "2026-12-18T11:10:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Marta Huerta, candidata a mejor árbitra de la UEFA 2026",
-   "at": "2026-12-18T11:10:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Albert Sánchez: \"El Sabadell es un equipo que a su estilo es superreconocible; va a ser un choque de estilos\"",
-   "at": "2026-12-18T11:10:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La caravana solidaria de Raphinha en Porto Alegre, en marcha",
-   "at": "2026-12-18T11:10:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Why this is shaping up to be Premiership season like no other",
    "at": "2026-12-18T11:20:49Z",
@@ -12968,7 +13006,7 @@
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 28.JPG": "2026-12-14",
   "River Plate 2 - Cerro Porteño 0 190822-7884-jikatu (48607075861).jpg": "2026-12-14",
   "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14",
-  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-18",
+  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-20",
   "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-18",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15",
   "Defensores del Chaco 6-10-2016 2.jpg": "2026-12-16",
