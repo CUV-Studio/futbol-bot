@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T01:20:38Z",
+ "updated_at": "2026-12-20T01:30:45Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
   "published_high_post": 3,
   "last_published_at": "2026-12-19T23:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.098828,
+  "ia_costo_lista_usd": 0.099632,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -69,11 +69,19 @@
    {
     "key": "POST:10002508850",
     "reason": "caducado (FT + 6 h)"
+   },
+   {
+    "key": "NEWS:467773673e7168bd20140ccc0bd5f2b1adf7ffb9",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-19",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 110
+  "news_classified": 111
  },
  "tasks": {
   "maintenance": {
@@ -4270,47 +4278,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:467773673e7168bd20140ccc0bd5f2b1adf7ffb9",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T01:29:21Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:467773673e7168bd20140ccc0bd5f2b1adf7ffb9",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T01:29:21Z",
-    "title": "Gakpo mete al Liverpool en la pugna",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Gakpo mete al Liverpool en la pugna",
-     "summary": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Gakpo",
-      "Liverpool",
-      "Tottenham"
-     ],
-     "published": "2026-12-19T19:29:21Z",
-     "texto_fuente": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.\nEstuvo a punto de irse al Manchester City en los últimos días del mercado de fichajes. Gakpo se quedó, y ayudó a que la aventura de Iraola en Anfield comenzase bien. A base de goles y de asistencias, hasta que unos problemas en el tobillo y una lesión muscular lo relegaron brevemente. Regresó al equipo en el frustrante empate a cero ante el Leeds, y disputó los últimos minutos frente al Bournemouth. El sábado, frente al Tottenham, volvió a ser el revulsivo de un equipo, el Liverpool, que ganó gracias a sus dos goles, después de dos jornadas sin hacerlo. Los reds recuperaron el tercer puesto, y se pusieron dos puntos por detrás del segundo clasificado, el City que pretendió al propio Gakpo.\nAun había espectadores tomando su asiento en Anfield cuando el Tottenham estuvo a punto de abrir el marcador. Tonali mandó un balón al espacio que permitió a Solanke llegar al área del Liverpool. El inglés se plantó ante Alisson, superándolo con un tiro raso y cruzado que no encontró el fondo de la portería por escasos centímetros. Salió para decepción de la grada visitante, donde ya había quien daba por sentado el gol.\nSe asentó el Liverpool tras el susto inicial, ganando en llegadas a la meta rival y en intensidad. Especialmente después de la media hora. Crecían los locales, encadenaban errores atrás los visitantes. Así fue como Gakpo terminó abriendo la lata en el minuto 37. Fernandes trató de salvar la presión de Mac Allister en campo propio, pero el argentino ganó el balón. Wirtz se lo llevó, y Gakpo lo condujo hasta el área rival, donde sacó un punterazo entre cuatro rivales para hacerle un caño a Kinsky y poner a los reds por delante.\nPudo ampliar su ventaja el Liverpool antes del descanso, cuando un disparo de primeras de Szoboszlai desde la frontal dio en Mac Allister y puso en aprietos a Kinsky, aunque el meta checo reaccionó bien para mantener a su equipo en el partido. Le correspondieron sus compañeros a la vuelta de vestuarios. Tras el descanso, el Tottenham se echó adelante sin complejos.\nCon una intensidad similar a la mostrada por el Liverpool justo antes de abrir el marcador, el Tottenham lo igualó a los diez minutos de la reanudación. Kudus y Tel gozaron de ocasiones para hacerlo previamente, pero fue Maddison quien lo logró. El inglés caracoleó ante Jacquet junto a la portería de Alisson. Un rebote en el central francés dejó el esférico dividido, pero Maddison e",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:3568af45b8a052b1d46e80e148ecfdbab74dcfc1",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5078,46 +5045,6 @@
     "meta": {
      "fixture_id": 10002514065
     }
-   }
-  },
-  {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-20T01:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-20T01:30:00Z",
-    "title": "Olimpia y sus tres Libertadores",
-    "high": false,
-    "topic_key": "olimpia-tres-libertadores",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia y sus tres Libertadores",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "Es el club paraguayo con más Copas Libertadores."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "dato",
-     "fondos": [
-      "Club Olimpia supporters",
-      "Estadio Manuel Ferreira",
-      "Club Olimpia 2002",
-      "Estadio Defensores del Chaco"
-     ],
-     "topic_key": "olimpia-tres-libertadores"
-    },
-    "n_slides": 4,
-    "meta": {}
    }
   }
  ],
@@ -6025,19 +5952,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22770-mrTakwwufRzPKN9ESgGcnFLDJIQ\"",
-   "modified": "Sun, 20 Dec 2026 01:17:08 GMT",
+   "etag": "W/\"22770-vKWpEGbpu/iakYfnWRUQNq+kRuQ\"",
+   "modified": "Sun, 20 Dec 2026 01:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2057-D8+OlloK8RTRBjHo75yo6Jw+w/c\"",
+   "etag": "W/\"203b-ZF0aoDZloUqBQAwuiCF0GgG6Kmo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "marca": {
@@ -6045,7 +5972,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "as": {
@@ -6053,7 +5980,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "espn": {
@@ -6069,7 +5996,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "as_int": {
@@ -6077,7 +6004,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6085,7 +6012,7 @@
    "modified": "Sun, 20 Dec 2026 01:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "bbc": {
@@ -6093,31 +6020,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-Ql95RDpGHo6vFL0oi8mSsCYUI5U\"",
-   "modified": "Sun, 20 Dec 2026 01:17:16 GMT",
+   "etag": "W/\"10491-LKfNxey/ixO6lvZQIVKcDCuKtDw\"",
+   "modified": "Sun, 20 Dec 2026 01:29:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88e65-56On53MTX3MrPK8BzweY382PSzQ\"",
-   "modified": "Sun, 20 Dec 2026 01:18:34 GMT",
+   "etag": "W/\"89a72-hGlC6VXB4T0B95+xovvslHqWdEk\"",
+   "modified": "Sun, 20 Dec 2026 01:29:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-20T01:20:35Z",
+   "last_try_at": "2026-12-20T01:30:43Z",
    "alerted": false
   }
  },
@@ -6544,7 +6471,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59
+    "clasificacion": 60
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -8129,11 +8056,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "Este si el el Marco (Ruben) final",
-   "at": "2026-12-18T01:30:27Z",
-   "status": "descartada"
-  },
   {
    "title": "Por qué Ponzio podría alcanzar a Gallardo y Labruna",
    "at": "2026-12-18T01:50:36Z",
@@ -12217,6 +12139,16 @@
   {
    "title": "Ponzio: \"En este momento pienso en Coudet\"",
    "at": "2026-12-20T01:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Cuál es el último equipo de la Patagonia en jugar en Primera?",
+   "at": "2026-12-20T01:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Liberado, River top, sin reclamos y prometedor",
+   "at": "2026-12-20T01:30:43Z",
    "status": "descartada"
   }
  ],
