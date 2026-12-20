@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T16:51:08Z",
+ "updated_at": "2026-12-20T17:00:54Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
@@ -76,7 +76,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -126,7 +126,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -902,9 +902,9 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T17:00:42Z",
    "kickoff_utc": "2026-12-20T15:15:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "finished_seen_at": null,
@@ -5831,6 +5831,52 @@
    }
   },
   {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-20T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-20T18:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores",
+     "serie": "verdad_o_mentira",
+     "etiqueta": "¿Verdad o mentira?",
+     "vom": {
+      "afirmacion": "Olimpia es el club paraguayo con más Copas Libertadores.",
+      "es_verdad": true
+     }
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  },
+  {
    "dedupe_key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -6843,19 +6889,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-3RT/eEMI0b2Nn0lfELfxEpqHe+U\"",
-   "modified": "Sun, 20 Dec 2026 16:48:26 GMT",
+   "etag": "W/\"241e5-9qR8axKZgMoZoj02YO9fKUvT3Yc\"",
+   "modified": "Sun, 20 Dec 2026 16:59:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2429-9kEVv7mjOnjHfAAlcHUMxJ3s//I\"",
+   "etag": "W/\"23ec-7bOU4z7GahdNNFLposHSlt/x3yc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -6863,15 +6909,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c46f-3SR8pvEKIVoQ6CqFf+yY/xd1l2M\"",
+   "etag": "W/\"bf41-CKiCkHFh7NEXcX5rn3Ve7Y7N7xY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -6887,15 +6933,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4027-Ajo5UGQSG9HtbolIbYrhO+sqSAg\"",
+   "etag": "W/\"4169-jQhfF4konwdp9crVoHLwCQjOlQY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6903,7 +6949,7 @@
    "modified": "Sun, 20 Dec 2026 16:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -6911,23 +6957,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-RorcvFshIBRqAHFDghzLovoMhNA\"",
-   "modified": "Sun, 20 Dec 2026 16:49:23 GMT",
+   "etag": "W/\"e597-CaZ1HPh2gFSlVwibC5zFd4y2lRM\"",
+   "modified": "Sun, 20 Dec 2026 16:55:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8eb6c-fXJ0xLx2mutRXFCp7lLryKvCB8k\"",
-   "modified": "Sun, 20 Dec 2026 16:49:17 GMT",
+   "etag": "W/\"8eb6c-NdkdO/tN7caG8oJ0fH/ahkcAI/k\"",
+   "modified": "Sun, 20 Dec 2026 16:56:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -6935,7 +6981,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T16:50:52Z",
+   "last_try_at": "2026-12-20T17:00:42Z",
    "alerted": false
   }
  },
@@ -12799,6 +12845,26 @@
    "title": "Oficial: Cristian Pavón es refuerzo de Talleres de Córdoba",
    "at": "2026-12-20T16:50:52Z",
    "status": "pendiente"
+  },
+  {
+   "title": "Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo",
+   "at": "2026-12-20T17:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Getafe - Levante en directo: LaLiga EA Sports hoy en vivo",
+   "at": "2026-12-20T17:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Beñat: “Lo importante son los puntos, pero para mí no hay crisis de juego”",
+   "at": "2026-12-20T17:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paco López: “Le vamos a dar la vuelta, estoy convencido”",
+   "at": "2026-12-20T17:00:47Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
