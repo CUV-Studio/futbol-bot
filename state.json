@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.060373,
+  "ia_costo_lista_usd": 0.063523,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -69,6 +69,10 @@
    {
     "key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "PREVIA:10002506335",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -967,14 +971,14 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T19:40:38Z",
+   "last_poll_at": "2026-12-20T19:50:34Z",
    "kickoff_utc": "2026-12-20T17:30:00Z",
    "status": "FT",
    "home": "Deportivo Alavés",
    "away": "Elche",
    "finished_seen_at": "2026-12-20T19:40:38Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002506334,
@@ -1022,7 +1026,7 @@
    "home": "Deportivo de A Coruña",
    "away": "Real Madrid",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "EXPIRED",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -5461,6 +5465,191 @@
     "Diego Gómez"
    ],
    "errors": 0
+  },
+  "POST:10002506333": {
+   "dedupe_key": "POST:10002506333",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-20T19:50:47Z",
+   "updated_at": "2026-12-20T19:51:01Z",
+   "title": "Celta Vigo 0-2 Atlético Madrid",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-20T23:30:58Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Atlético Madrid 2-0 Celta Vigo",
+      "cuerpo": "Victoria a domicilio con el arco en cero en el Estadio Abanca-Balaídos por la Fecha 17 de La Liga.",
+      "dato_destacado": "0-2"
+     },
+     {
+      "titulo": "Tercero en la tabla",
+      "cuerpo": "Atlético Madrid alcanza 35 puntos en 17 partidos jugados y se consolida en el tercer puesto.",
+      "dato_destacado": "35 PTS"
+     }
+    ],
+    "caption": "Atlético Madrid se impuso 2-0 frente a Celta Vigo con valla invicta como visitante.\nEl conjunto colchonero suma de a tres en Balaídos en esta fecha 17.\nAtlético Madrid se ubica en el puesto 3 con 35 puntos.",
+    "hashtags": [
+     "LaLiga",
+     "AtléticoMadrid",
+     "CeltaVigo",
+     "FútbolEspañol",
+     "España"
+    ],
+    "datos_usados": [
+     "Atlético Madrid venció 2-0 a Celta Vigo en condición de visitante",
+     "Partido correspondiente a la Fecha 17 de Spanish La Liga",
+     "Se jugó en el Estadio Abanca-Balaídos",
+     "Atlético Madrid figura en el puesto 3 con 35 puntos y 17 partidos jugados"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002506333,
+    "status": "FT",
+    "kickoff_utc": "2026-12-20T15:15:00Z",
+    "hora_py": "12:15",
+    "fecha_py": "domingo 20/12",
+    "date_py": "2026-12-20",
+    "venue": "Estadio Abanca-Balaídos",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133937,
+     "name": "Celta Vigo",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png"
+    },
+    "away": {
+     "id": 133729,
+     "name": "Atlético Madrid",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+    },
+    "goals": {
+     "home": 0,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [],
+    "yellows": [
+     {
+      "minute": "33",
+      "player": "Hugo Burcio",
+      "team": "home"
+     },
+     {
+      "minute": "42",
+      "player": "Ilaix Moriba",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 51,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 40,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": true
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 29,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Atlético Madrid se impuso 2-0 frente a Celta Vigo con valla invicta como visitante.\nEl conjunto colchonero suma de a tres en Balaídos en esta fecha 17.\nAtlético Madrid se ubica en el puesto 3 con 35 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #AtléticoMadrid #CeltaVigo #FútbolEspañol #España",
+   "caption_fb": "Atlético Madrid se impuso 2-0 frente a Celta Vigo con valla invicta como visitante.\nEl conjunto colchonero suma de a tres en Balaídos en esta fecha 17.\nAtlético Madrid se ubica en el puesto 3 con 35 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #AtléticoMadrid #CeltaVigo",
+   "ref": "27F8",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506333/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506333/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002506333/1-1797796249.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002506333/2-1797796251.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138402619651712",
+    "18138402640651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-20",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "27f822fa07ae",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-20T19:50:53Z",
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -5501,62 +5690,6 @@
     "n_slides": 3,
     "meta": {
      "link": "https://as.com/futbol/internacional/caos-historico-del-united-f202612-n/"
-    }
-   }
-  },
-  {
-   "dedupe_key": "PREVIA:10002506335",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-20T19:45:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002506335",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-20T19:45:00Z",
-    "title": "Deportivo de A Coruña vs Real Madrid",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002506335,
-     "status": "NS",
-     "kickoff_utc": "2026-12-20T20:00:00Z",
-     "hora_py": "17:00",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "Estadio Abanca-Riazor",
-     "city": null,
-     "league": {
-      "id": 140,
-      "name": "Spanish La Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "Spain"
-     },
-     "home": {
-      "id": 133816,
-      "name": "Deportivo de A Coruña",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
-     },
-     "away": {
-      "id": 133738,
-      "name": "Real Madrid",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002506335
     }
    }
   },
@@ -5958,29 +6091,29 @@
    }
   },
   {
-   "dedupe_key": "POST:10002506333",
+   "dedupe_key": "POST:10002506334",
    "pillar": "POST_PARTIDO",
-   "priority_score": 100,
-   "expires_at": "2026-12-20T23:30:58Z",
-   "high": true,
+   "priority_score": 60,
+   "expires_at": "2026-12-21T01:40:38Z",
+   "high": false,
    "candidate": {
-    "dedupe_key": "POST:10002506333",
+    "dedupe_key": "POST:10002506334",
     "pillar": "POST_PARTIDO",
-    "priority_score": 100,
-    "expires_at": "2026-12-20T23:30:58Z",
-    "title": "Celta Vigo 0-2 Atlético Madrid",
-    "high": true,
+    "priority_score": 60,
+    "expires_at": "2026-12-21T01:40:38Z",
+    "title": "Deportivo Alavés 2-0 Elche",
+    "high": false,
     "topic_key": null,
     "entity": null,
     "template": "post_partido",
     "data": {
-     "fixture_id": 10002506333,
+     "fixture_id": 10002506334,
      "status": "FT",
-     "kickoff_utc": "2026-12-20T15:15:00Z",
-     "hora_py": "12:15",
+     "kickoff_utc": "2026-12-20T17:30:00Z",
+     "hora_py": "14:30",
      "fecha_py": "domingo 20/12",
      "date_py": "2026-12-20",
-     "venue": "Estadio Abanca-Balaídos",
+     "venue": "Estadio de Mendizorroza",
      "city": null,
      "league": {
       "id": 140,
@@ -5991,34 +6124,23 @@
       "country": "Spain"
      },
      "home": {
-      "id": 133937,
-      "name": "Celta Vigo",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png"
+      "id": 134221,
+      "name": "Deportivo Alavés",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
      },
      "away": {
-      "id": 133729,
-      "name": "Atlético Madrid",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+      "id": 134384,
+      "name": "Elche",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
      },
      "goals": {
-      "home": 0,
-      "away": 2
+      "home": 2,
+      "away": 0
      },
      "penalties": null,
      "women": false,
      "events": [],
-     "yellows": [
-      {
-       "minute": "33",
-       "player": "Hugo Burcio",
-       "team": "home"
-      },
-      {
-       "minute": "42",
-       "player": "Ilaix Moriba",
-       "team": "home"
-      }
-     ],
+     "yellows": [],
      "stats": [],
      "standings": [
       {
@@ -6043,7 +6165,7 @@
        "team_id": 133729,
        "points": 35,
        "played": 17,
-       "highlight": true
+       "highlight": false
       },
       {
        "rank": 4,
@@ -6071,146 +6193,7 @@
     },
     "n_slides": 2,
     "meta": {
-     "fixture_id": 10002506333
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002494152",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 100,
-   "expires_at": "2026-12-21T00:50:34Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "POST:10002494152",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 100,
-    "expires_at": "2026-12-21T00:50:34Z",
-    "title": "Arsenal 3-2 Manchester United",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494152,
-     "status": "FT",
-     "kickoff_utc": "2026-12-20T16:30:00Z",
-     "hora_py": "13:30",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "Emirates Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133604,
-      "name": "Arsenal",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-     },
-     "away": {
-      "id": 133612,
-      "name": "Manchester United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-     },
-     "goals": {
-      "home": 3,
-      "away": 2
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "7",
-       "type": "goal",
-       "player": "Christos Tzolis",
-       "team": "home",
-       "assist": "Gabriel"
-      },
-      {
-       "minute": "32",
-       "type": "goal",
-       "player": "Piero Hincapié",
-       "team": "home",
-       "assist": "Ben White"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "35",
-       "player": "Mason Mount",
-       "team": "away"
-      },
-      {
-       "minute": "45",
-       "player": "Christos Tzolis",
-       "team": "home"
-      },
-      {
-       "minute": "45",
-       "player": "Gabriel",
-       "team": "home"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 34,
-       "played": 15,
-       "highlight": true
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 31,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 29,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 27,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Leeds United",
-       "team_id": 133635,
-       "points": 27,
-       "played": 16,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494152
+     "fixture_id": 10002506334
     }
    }
   }
@@ -7216,19 +7199,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22704-dvYx+pOopVU2bLphh9tHa/Q0vss\"",
-   "modified": "Sun, 20 Dec 2026 19:39:21 GMT",
+   "etag": "W/\"22704-Qho/0P6tffwFqJsvLs9b300XPA4\"",
+   "modified": "Sun, 20 Dec 2026 19:46:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21af-Mi62N0jaJ79WIB8NKISj/fNZ5FY\"",
+   "etag": "W/\"2213-ZFN/Oz0DXO6dYZfT8Rz/ok4uW0M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "marca": {
@@ -7236,15 +7219,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b0c2-pf/Uw1t2C5q5O9Qg/zMCqx2Cbmc\"",
+   "etag": "W/\"af32-dtX9bOqT3cXZY2SOr5C6EJWhaaY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "espn": {
@@ -7260,15 +7243,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4047-g44svrnFDMBRRAmS0inVOIYyTzE\"",
+   "etag": "W/\"4045-Eb4lx/RroDgZqvPrNOAMdeIrfXQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7276,7 +7259,7 @@
    "modified": "Sun, 20 Dec 2026 19:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "bbc": {
@@ -7284,23 +7267,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-xS5p+xo3mbJDDddd+Sb8TIfSlXs\"",
-   "modified": "Sun, 20 Dec 2026 19:37:05 GMT",
+   "etag": "W/\"e597-SUWst1ZGJxalnhiQwVHg4nPMmTA\"",
+   "modified": "Sun, 20 Dec 2026 19:49:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd2a-3ZjKVceCgAnJkVr3C3haS1GwQTg\"",
-   "modified": "Sun, 20 Dec 2026 19:38:04 GMT",
+   "etag": "W/\"8dd2a-fCT5B4x2QyJhNXBDgXe/aPojXKE\"",
+   "modified": "Sun, 20 Dec 2026 19:43:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -7308,7 +7291,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:40:40Z",
+   "last_try_at": "2026-12-20T19:50:41Z",
    "alerted": false
   }
  },
@@ -7741,7 +7724,7 @@
     "clasificacion": 40
    },
    "gemini-3.8-flash": {
-    "redaccion": 8
+    "redaccion": 9
    }
   },
   "agotado": {},
@@ -7867,43 +7850,6 @@
   }
  ],
  "ai_cache": {
-  "59062d756f447399ee96a83e352ed7725657af14": {
-   "at": "2026-12-14T03:10:49.255778+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Diego Gómez: show y asistencias",
-      "cuerpo": "Brighton venció 2-1 al Everton como local y se ubica tercero en la tabla de posiciones.",
-      "dato_destacado": "2-1"
-     },
-     {
-      "titulo": "Asistencias decisivas",
-      "cuerpo": "Diego Gómez dio dos asistencias para los goles de Brighton en el partido.",
-      "dato_destacado": "Diego Gómez"
-     },
-     {
-      "titulo": "Escala en la tabla",
-      "cuerpo": "Con 27 puntos, el equipo corta una racha de cuatro encuentros sin ganar.",
-      "dato_destacado": "27 puntos"
-     }
-    ],
-    "caption": "Diego Gómez brilló con dos asistencias en el 2-1 de Brighton ante Everton. Brighton se ubica tercero en la tabla con 27 puntos tras disputarse la fecha 15 de la Premier League.",
-    "hashtags": [
-     "DiegoGomez",
-     "Brighton",
-     "Everton",
-     "PremierLeague",
-     "FutbolIngles"
-    ],
-    "datos_usados": [
-     "Brighton venció 2-1 al Everton como local",
-     "Diego Gómez dio dos asistencias",
-     "Brighton se ubica tercero con 27 puntos",
-     "Fecha 15 de la Premier League"
-    ]
-   }
-  },
   "77d901e1b2e2183e4ebac184595afca0b60ebfdf": {
    "at": "2026-12-14T03:20:32.297415+00:00",
    "pieza": {
@@ -9322,6 +9268,38 @@
      "Gómez definió de primera y la clavó en el ángulo para el primer tanto",
      "Tercera anotación en la temporada del volante de Las Gaviotas",
      "Registra cuatro asistencias en la temporada"
+    ]
+   }
+  },
+  "66647b6b2c82a7cc117ecbf9081af0acdf90667c": {
+   "at": "2026-12-20T19:50:47.947321+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Atlético Madrid 2-0 Celta Vigo",
+      "cuerpo": "Victoria a domicilio con el arco en cero en el Estadio Abanca-Balaídos por la Fecha 17 de La Liga.",
+      "dato_destacado": "0-2"
+     },
+     {
+      "titulo": "Tercero en la tabla",
+      "cuerpo": "Atlético Madrid alcanza 35 puntos en 17 partidos jugados y se consolida en el tercer puesto.",
+      "dato_destacado": "35 PTS"
+     }
+    ],
+    "caption": "Atlético Madrid se impuso 2-0 frente a Celta Vigo con valla invicta como visitante.\nEl conjunto colchonero suma de a tres en Balaídos en esta fecha 17.\nAtlético Madrid se ubica en el puesto 3 con 35 puntos.",
+    "hashtags": [
+     "LaLiga",
+     "AtléticoMadrid",
+     "CeltaVigo",
+     "FútbolEspañol",
+     "España"
+    ],
+    "datos_usados": [
+     "Atlético Madrid venció 2-0 a Celta Vigo en condición de visitante",
+     "Partido correspondiente a la Fecha 17 de Spanish La Liga",
+     "Se jugó en el Estadio Abanca-Balaídos",
+     "Atlético Madrid figura en el puesto 3 con 35 puntos y 17 partidos jugados"
     ]
    }
   }
@@ -13442,6 +13420,26 @@
    "title": "2-0: Toni Martínez y Lucas Boyé son un regalo",
    "at": "2026-12-20T19:37:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Andorra vs. Cádiz, jornada 19 de LaLiga Hypermotion",
+   "at": "2026-12-20T19:50:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atalanta-Nápoles, en directo: Serie A, hoy en vivo",
+   "at": "2026-12-20T19:50:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Adiós Apache: los videos de los mejores momentos de la despedida de Carlos Tevez",
+   "at": "2026-12-20T19:50:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ipswich sack manager O'Neil after just six months",
+   "at": "2026-12-20T19:50:44Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -13822,6 +13820,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-19T12:30:33Z"
+    },
+    {
+     "key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
+     "r": "no",
+     "motivo": "diseno",
+     "at": "2026-12-20T19:37:38Z"
     }
    ],
    "previa": [
@@ -13854,6 +13858,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-20T15:00:45Z"
+    },
+    {
+     "key": "PREVIA:10002506333",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-20T17:30:40Z"
     }
    ],
    "relato": [
@@ -13883,8 +13893,8 @@
   },
   "pausado": "",
   "hoy": {
-   "dia": "2026-12-19",
-   "n": 2
+   "dia": "2026-12-20",
+   "n": 1
   }
  },
  "news_pending": [
