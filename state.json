@@ -7,7 +7,7 @@
   "published_high_post": 1,
   "last_published_at": "2026-12-20T19:51:17Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.063523,
+  "ia_costo_lista_usd": 0.066969,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -5650,6 +5650,222 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494152": {
+   "dedupe_key": "POST:10002494152",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-20T19:51:44Z",
+   "updated_at": "2026-12-20T19:52:05Z",
+   "title": "Arsenal 3-2 Manchester United",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-21T00:50:34Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Arsenal 3-2 Manchester United",
+      "cuerpo": "Final en Emirates Stadium por la Fecha 16 de la English Premier League.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Los goles en casa",
+      "cuerpo": "Tzolis abrió la cuenta y Hincapié amplió la ventaja en el primer tiempo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Líder en la tabla",
+      "cuerpo": "Arsenal se ubica en el puesto 1 con 34 puntos en 15 partidos jugados.",
+      "dato_destacado": "Puesto 1"
+     }
+    ],
+    "caption": "Arsenal 3-2 Manchester United en Emirates Stadium por la Fecha 16.\nChristos Tzolis a los 7' y Piero Hincapié a los 32' anotaron para el local. Arsenal queda en el puesto 1 con 34 puntos.",
+    "hashtags": [
+     "PremierLeague",
+     "Arsenal",
+     "ManchesterUnited",
+     "FútbolInglés",
+     "EmiratesStadium"
+    ],
+    "datos_usados": [
+     "Arsenal 3-2 Manchester United",
+     "Fecha 16 de English Premier League",
+     "Estadio Emirates Stadium",
+     "Gol de Christos Tzolis al minuto 7 con asistencia de Gabriel",
+     "Gol de Piero Hincapié al minuto 32 con asistencia de Ben White",
+     "Arsenal queda en el puesto 1 con 34 puntos y 15 partidos jugados"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494152,
+    "status": "FT",
+    "kickoff_utc": "2026-12-20T16:30:00Z",
+    "hora_py": "13:30",
+    "fecha_py": "domingo 20/12",
+    "date_py": "2026-12-20",
+    "venue": "Emirates Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "away": {
+     "id": 133612,
+     "name": "Manchester United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+    },
+    "goals": {
+     "home": 3,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "7",
+      "type": "goal",
+      "player": "Christos Tzolis",
+      "team": "home",
+      "assist": "Gabriel"
+     },
+     {
+      "minute": "32",
+      "type": "goal",
+      "player": "Piero Hincapié",
+      "team": "home",
+      "assist": "Ben White"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "35",
+      "player": "Mason Mount",
+      "team": "away"
+     },
+     {
+      "minute": "45",
+      "player": "Christos Tzolis",
+      "team": "home"
+     },
+     {
+      "minute": "45",
+      "player": "Gabriel",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 34,
+      "played": 15,
+      "highlight": true
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 29,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 27,
+      "played": 15,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Leeds United",
+      "team_id": 133635,
+      "points": 27,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Arsenal 3-2 Manchester United en Emirates Stadium por la Fecha 16.\nChristos Tzolis a los 7' y Piero Hincapié a los 32' anotaron para el local. Arsenal queda en el puesto 1 con 34 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Arsenal #ManchesterUnited #FútbolInglés #EmiratesStadium\n\n📷 Foto (editada): Matt Brown (CC BY 2.0) · Wikimedia Commons",
+   "caption_fb": "Arsenal 3-2 Manchester United en Emirates Stadium por la Fecha 16.\nChristos Tzolis a los 7' y Piero Hincapié a los 32' anotaron para el local. Arsenal queda en el puesto 1 con 34 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Arsenal #ManchesterUnited\n\n📷 Foto (editada): Matt Brown (CC BY 2.0) · Wikimedia Commons",
+   "ref": "69AD",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494152/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494152/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494152/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002494152/1-1797796306.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002494152/2-1797796308.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002494152/3-1797796309.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138402718651712",
+    "18138402769651712",
+    "18138402805651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-20",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "69ad2081fa67",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-20T19:51:50Z",
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
@@ -7724,7 +7940,7 @@
     "clasificacion": 40
    },
    "gemini-3.8-flash": {
-    "redaccion": 9
+    "redaccion": 11
    }
   },
   "agotado": {},
@@ -7850,45 +8066,6 @@
   }
  ],
  "ai_cache": {
-  "77d901e1b2e2183e4ebac184595afca0b60ebfdf": {
-   "at": "2026-12-14T03:20:32.297415+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Triunfo fuera de casa",
-      "cuerpo": "Marseille le ganó 2 a 1 a Lyon en el Groupama Stadium por la Fecha 14.",
-      "dato_destacado": "1-2"
-     },
-     {
-      "titulo": "Goles del partido",
-      "cuerpo": "Amine Gouiri anotó a los 18 y a los 35 minutos para la visita. Zachary Athekame convirtió a los 27 para el local.",
-      "dato_destacado": "18, 27, 35"
-     },
-     {
-      "titulo": "Posiciones en la tabla",
-      "cuerpo": "Marseille quedó en el puesto 2 con 24 puntos. Lyon se ubicó en el puesto 4 con 23 puntos.",
-      "dato_destacado": "Puesto 2 y 4"
-     }
-    ],
-    "caption": "Marseille venció 2 a 1 a Lyon con doblete de Amine Gouiri.\nGoles de Amine Gouiri a los 18 y 35 minutos, y Zachary Athekame a los 27 minutos.\nMarseille quedó en el segundo puesto con 24 puntos y Lyon en el cuarto con 23 puntos.",
-    "hashtags": [
-     "Marseille",
-     "Lyon",
-     "FrenchLigue1",
-     "Ligue1",
-     "Francia",
-     "FutbolFrances"
-    ],
-    "datos_usados": [
-     "Marseille 2 Lyon 1",
-     "Amine Gouiri goles a los 18 y 35 minutos",
-     "Zachary Athekame gol a los 27 minutos",
-     "Marseille puesto 2 con 24 puntos",
-     "Lyon puesto 4 con 23 puntos"
-    ]
-   }
-  },
   "5789b9d4c30450b68334a441c8c4c53fd2b486f6": {
    "at": "2026-12-14T03:30:33.181323+00:00",
    "pieza": {
@@ -9300,6 +9477,45 @@
      "Partido correspondiente a la Fecha 17 de Spanish La Liga",
      "Se jugó en el Estadio Abanca-Balaídos",
      "Atlético Madrid figura en el puesto 3 con 35 puntos y 17 partidos jugados"
+    ]
+   }
+  },
+  "7563f08b746bd32e04fac20459d6acab6c615963": {
+   "at": "2026-12-20T19:51:44.648784+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Arsenal 3-2 Manchester United",
+      "cuerpo": "Final en Emirates Stadium por la Fecha 16 de la English Premier League.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Los goles en casa",
+      "cuerpo": "Tzolis abrió la cuenta y Hincapié amplió la ventaja en el primer tiempo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Líder en la tabla",
+      "cuerpo": "Arsenal se ubica en el puesto 1 con 34 puntos en 15 partidos jugados.",
+      "dato_destacado": "Puesto 1"
+     }
+    ],
+    "caption": "Arsenal 3-2 Manchester United en Emirates Stadium por la Fecha 16.\nChristos Tzolis a los 7' y Piero Hincapié a los 32' anotaron para el local. Arsenal queda en el puesto 1 con 34 puntos.",
+    "hashtags": [
+     "PremierLeague",
+     "Arsenal",
+     "ManchesterUnited",
+     "FútbolInglés",
+     "EmiratesStadium"
+    ],
+    "datos_usados": [
+     "Arsenal 3-2 Manchester United",
+     "Fecha 16 de English Premier League",
+     "Estadio Emirates Stadium",
+     "Gol de Christos Tzolis al minuto 7 con asistencia de Gabriel",
+     "Gol de Piero Hincapié al minuto 32 con asistencia de Ben White",
+     "Arsenal queda en el puesto 1 con 34 puntos y 15 partidos jugados"
     ]
    }
   }
@@ -13894,7 +14110,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-20",
-   "n": 1
+   "n": 2
   }
  },
  "news_pending": [
