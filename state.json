@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T17:50:42Z",
+ "updated_at": "2026-12-20T18:03:41Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.052277,
+  "ia_costo_lista_usd": 0.054845,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -61,7 +61,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 61
+  "news_classified": 67
  },
  "tasks": {
   "maintenance": {
@@ -85,9 +85,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
-   "last_attempt_at": "2026-12-19T18:00:46Z"
+   "last_attempt_at": "2026-12-20T18:00:56Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-19",
@@ -761,7 +761,7 @@
    "paraguayo": false,
    "last_poll_at": null,
    "kickoff_utc": "2026-12-20T16:30:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Arsenal",
    "away": "Manchester United",
    "finished_seen_at": null,
@@ -770,7 +770,7 @@
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494152,
-    "status": "NS",
+    "status": "2H",
     "kickoff_utc": "2026-12-20T16:30:00Z",
     "hora_py": "13:30",
     "fecha_py": "domingo 20/12",
@@ -796,8 +796,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 3,
+     "away": 2
     },
     "penalties": null,
     "women": false
@@ -819,7 +819,7 @@
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494155,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-20T14:00:00Z",
     "hora_py": "11:00",
     "fecha_py": "domingo 20/12",
@@ -845,8 +845,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 4,
+     "away": 0
     },
     "penalties": null,
     "women": false
@@ -868,7 +868,7 @@
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494158,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-20T14:00:00Z",
     "hora_py": "11:00",
     "fecha_py": "domingo 20/12",
@@ -894,8 +894,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 1
     },
     "penalties": null,
     "women": false
@@ -917,7 +917,7 @@
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002506333,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-20T15:15:00Z",
     "hora_py": "12:15",
     "fecha_py": "domingo 20/12",
@@ -943,8 +943,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 2
     },
     "penalties": null,
     "women": false
@@ -957,7 +957,7 @@
    "paraguayo": false,
    "last_poll_at": null,
    "kickoff_utc": "2026-12-20T17:30:00Z",
-   "status": "NS",
+   "status": "1H",
    "home": "Deportivo Alavés",
    "away": "Elche",
    "finished_seen_at": null,
@@ -966,7 +966,7 @@
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002506334,
-    "status": "NS",
+    "status": "1H",
     "kickoff_utc": "2026-12-20T17:30:00Z",
     "hora_py": "14:30",
     "fecha_py": "domingo 20/12",
@@ -992,8 +992,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 0
     },
     "penalties": null,
     "women": false
@@ -1010,7 +1010,7 @@
    "home": "Deportivo de A Coruña",
    "away": "Real Madrid",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -1053,18 +1053,18 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T17:30:58Z",
+   "last_poll_at": "2026-12-20T18:03:33Z",
    "kickoff_utc": "2026-12-20T15:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Nacional de Madeira",
    "away": "Moreirense",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-20T18:03:33Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002514061,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-20T15:30:00Z",
     "hora_py": "12:30",
     "fecha_py": "domingo 20/12",
@@ -1090,8 +1090,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 1
     },
     "penalties": null,
     "women": false
@@ -5680,6 +5680,62 @@
  },
  "queue": [
   {
+   "dedupe_key": "PREVIA:10002506335",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-20T19:45:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:10002506335",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-20T19:45:00Z",
+    "title": "Deportivo de A Coruña vs Real Madrid",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 10002506335,
+     "status": "NS",
+     "kickoff_utc": "2026-12-20T20:00:00Z",
+     "hora_py": "17:00",
+     "fecha_py": "domingo 20/12",
+     "date_py": "2026-12-20",
+     "venue": "Estadio Abanca-Riazor",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133816,
+      "name": "Deportivo de A Coruña",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
+     },
+     "away": {
+      "id": 133738,
+      "name": "Real Madrid",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": null,
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 10002506335
+    }
+   }
+  },
+  {
    "dedupe_key": "POST:10002494158",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -7092,19 +7148,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-sfV+cLuUZsvx30nMszy2JlMJXbs\"",
-   "modified": "Sun, 20 Dec 2026 17:47:16 GMT",
+   "etag": "W/\"241e5-XcCm2b1qrvKB+ZL08rnH3eZT94w\"",
+   "modified": "Sun, 20 Dec 2026 18:02:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2478-b0lAXZfKhFfTovMlpCqoecVqSnQ\"",
+   "etag": "W/\"2479-1A6UU9uDeibBDt3sD33Si9nldUg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "marca": {
@@ -7112,15 +7168,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bc55-Z+PuqMOj1YbhikdcpO/LD8J+1gs\"",
+   "etag": "W/\"afa1-ttDbya3m4X3VMjGyVtzEyv51Wg8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "espn": {
@@ -7136,23 +7192,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fe8-wvvYxbL0fpOos/tjADpK9z3M+TI\"",
+   "etag": "W/\"4000-7DSHJ4KDWy5JhNOgTqko/GF5sbg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d00571d23c26db0bf5c14a602386fa36\"",
-   "modified": "Sun, 20 Dec 2026 17:30:08 GMT",
+   "etag": "W/\"f0f7ca58a8c33da099a3c01cc7b2312b\"",
+   "modified": "Sun, 20 Dec 2026 18:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "bbc": {
@@ -7160,31 +7216,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-h/rDjRHR7o6le97eFrEM/x1FZAs\"",
-   "modified": "Sun, 20 Dec 2026 17:50:25 GMT",
+   "etag": "W/\"e597-VZykosSuHvwbRpUBoDbUBqVkxyU\"",
+   "modified": "Sun, 20 Dec 2026 17:59:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90012-5DDNFKIoZB7A2XJuJby12vuLDKo\"",
-   "modified": "Sun, 20 Dec 2026 17:48:59 GMT",
+   "etag": "W/\"901bb-izjsAnIJdPWLNpG2F1Lhb0kET0g\"",
+   "modified": "Sun, 20 Dec 2026 18:00:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:50:38Z",
+   "last_try_at": "2026-12-20T18:03:36Z",
    "alerted": false
   }
  },
@@ -7613,7 +7669,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33
+    "clasificacion": 34
    },
    "gemini-3.8-flash": {
     "redaccion": 8
@@ -9203,16 +9259,6 @@
  },
  "publish_blocked_until": "2026-12-20T18:30:58Z",
  "recent_titles": [
-  {
-   "title": "Arteta puede provocar que Pochettino pase la Navidad como colista",
-   "at": "2026-12-18T18:03:23Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mbappé es un animal: vean la última salvajada rompiendo a sus compañeros en el entrenamiento",
-   "at": "2026-12-18T18:03:23Z",
-   "status": "descartada"
-  },
   {
    "title": "Recoleta y Libertad ya conocen su calendario en la Copa Libertadores 2027",
    "at": "2026-12-18T20:10:57Z",
@@ -13091,6 +13137,56 @@
   {
    "title": "Resumen del Oviedo vs Tenerife, jornada 18 de LaLiga Hypermotion",
    "at": "2026-12-20T17:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Atlético de Madrid ante el Celta de Vigo",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-1: Iker y Quer dan la victoria al Barça Atlètic en Calamocha",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atlético, Real Sociedad, Tenerife y As Celtas sellan su pase a cuartos de la Copa de la Reina",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Moyes questions desire as Everton's season continues to drift",
+   "at": "2026-12-20T18:03:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fermín, acompañante 'de lujo' de Lamine en Dubai",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Está bueno que la exigencia sea importante. El Atlético cada vez lo es más. En todos los ámbitos, claro\"",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-3: El Real Madrid Castilla acaba 2026 ganando en Huesca",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Bayern acaba el año cuarto tras ganar el Friburgo, segundo",
+   "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Things are just not going our way' - Frank on Sunderland draw",
+   "at": "2026-12-20T18:03:36Z",
    "status": "descartada"
   }
  ],
