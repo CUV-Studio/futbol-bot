@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T17:00:54Z",
+ "updated_at": "2026-12-20T17:10:45Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.042704,
+  "ia_costo_lista_usd": 0.044298,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -57,7 +57,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 54
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -902,7 +902,7 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T17:00:42Z",
+   "last_poll_at": "2026-12-20T17:10:38Z",
    "kickoff_utc": "2026-12-20T15:15:00Z",
    "status": "2H",
    "home": "Celta Vigo",
@@ -1049,9 +1049,9 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T17:10:38Z",
    "kickoff_utc": "2026-12-20T15:30:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Nacional de Madeira",
    "away": "Moreirense",
    "finished_seen_at": null,
@@ -6889,19 +6889,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-9qR8axKZgMoZoj02YO9fKUvT3Yc\"",
-   "modified": "Sun, 20 Dec 2026 16:59:56 GMT",
+   "etag": "W/\"241e5-EtHamUh6zhoZ9mLVixRyknik4+Q\"",
+   "modified": "Sun, 20 Dec 2026 17:05:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ec-7bOU4z7GahdNNFLposHSlt/x3yc\"",
+   "etag": "W/\"23ec-lGABROR9U2dO9gbJSbK88dZlioc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "marca": {
@@ -6909,15 +6909,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bf41-CKiCkHFh7NEXcX5rn3Ve7Y7N7xY\"",
+   "etag": "W/\"bf4e-6oh1ztsG2NPEkGjrDybYbn9Nyik\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "espn": {
@@ -6933,7 +6933,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "as_int": {
@@ -6941,15 +6941,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"53a80e9261d36526c0dc87049ba15b9d\"",
-   "modified": "Sun, 20 Dec 2026 16:30:09 GMT",
+   "etag": "W/\"feeb1589824033c8f5c329f8a48db020\"",
+   "modified": "Sun, 20 Dec 2026 17:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "bbc": {
@@ -6957,23 +6957,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-CaZ1HPh2gFSlVwibC5zFd4y2lRM\"",
-   "modified": "Sun, 20 Dec 2026 16:55:28 GMT",
+   "etag": "W/\"e597-E0cXhNurmJcRIdVgPorRRUyU3JQ\"",
+   "modified": "Sun, 20 Dec 2026 17:10:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8eb6c-NdkdO/tN7caG8oJ0fH/ahkcAI/k\"",
-   "modified": "Sun, 20 Dec 2026 16:56:39 GMT",
+   "etag": "W/\"90263-zrDIiv6hR0Ed4z4dJHlqXR1APpI\"",
+   "modified": "Sun, 20 Dec 2026 17:10:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -6981,7 +6981,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:00:42Z",
+   "last_try_at": "2026-12-20T17:10:40Z",
    "alerted": false
   }
  },
@@ -7409,7 +7409,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29
+    "clasificacion": 30
    },
    "gemini-3.8-flash": {
     "redaccion": 5
@@ -9001,21 +9001,6 @@
  },
  "publish_blocked_until": "2026-12-20T17:10:47Z",
  "recent_titles": [
-  {
-   "title": "El Real Madrid se enfrentará a un histórico que quiere dar el golpe en la Copa del Rey",
-   "at": "2026-12-18T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"El Barça es fútbol total, da gusto verles jugar\"",
-   "at": "2026-12-18T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "River recordó Qatar y sacó chapa con sus campeones",
-   "at": "2026-12-18T17:08:29Z",
-   "status": "descartada"
-  },
   {
    "title": "Franco Colapinto y el cariño a Fernando Belasteguín: \"Uno de mis ídolos más grandes en el deporte\"",
    "at": "2026-12-18T17:20:39Z",
@@ -12864,6 +12849,51 @@
   {
    "title": "Paco López: “Le vamos a dar la vuelta, estoy convencido”",
    "at": "2026-12-20T17:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Getafe - Levante, en directo | Sigue el partido de LaLiga EA Sports, en vivo",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alavés - Elche, en directo | Sigue LaLiga EA Sports, en vivo",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Agus Medina le da el empate al Albacete ante el Mallorca",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sporting de Gijón - Leganés, en directo | LaLiga Hypermotion de fútbol: Segunda división",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "FC Andorra - Cádiz, en directo | LaLiga Hypermotion de fútbol: Segunda división",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid no ha pedido nada de cara al duelo ante el Europa",
+   "at": "2026-12-20T17:10:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ángulo de la asistencia de Cristiano Ronaldo que os dejará perplejos: ¡vaya toque!",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "L'Equipe ya se pregunta si Raphinha es \"el mejor 9 del mundo\"",
+   "at": "2026-12-20T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Raphinha no supera aún el registro de goleador veloz top de Zurutuza",
+   "at": "2026-12-20T17:10:40Z",
    "status": "descartada"
   }
  ],
