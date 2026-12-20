@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T07:20:48Z",
+ "updated_at": "2026-12-20T07:30:53Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
@@ -32,6 +32,10 @@
    },
    {
     "key": "NEWS:ff8ea8cb6efd7725081292e2cf9036a6ce999fbc",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:f7be0aa69beccfc59af2ccf7628795ac7dd586d1",
     "reason": "caducado en cola"
    }
   ],
@@ -4085,46 +4089,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:f7be0aa69beccfc59af2ccf7628795ac7dd586d1",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T07:24:31Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:f7be0aa69beccfc59af2ccf7628795ac7dd586d1",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T07:24:31Z",
-    "title": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
-     "summary": "El club de Manizales se coronó campeón de la Copa por primera vez en su historia. Venció a América en penales (4-3).",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Once Caldas",
-      "América"
-     ],
-     "published": "2026-12-20T01:24:31Z",
-     "texto_fuente": "Once Caldas, campeón de la Copa BetPlay: Así queda el palmarés del torneo, que tiene como máximo ganador a Atlético Nacional.\nEl club de Manizales se coronó campeón de la Copa por primera vez en su historia. Venció a América en penales (4-3).\n¡La Copa BetPlay tiene campeón inédito! En el partido de vuelta de la final de la edición 2026, Once Caldas se impuso 1-0 al América de Cali, forzando la tanda de penales, en la que se impuso 4-3 . Es el sexto título en la historia del equipo de Manizales, sumándose a las 4 Ligas y a la Copa Libertadores 2004.\nEn los 90′, el encargado de igualar la serie fue Dayro Moreno. En los penales, Joan Parra, atajándole un cobro a Nicolás Hernández, fue la gran figura . Juan Pablo Patiño marcó el penal definitivo.\nAunque el premio por lograr este título es la clasificación a la Copa Sudamericana, Once Caldas ya lo había conseguido por los puntos obtenidos en la reclasificación del año. Deportivo Independiente Medellín será su rival en la fase previa.\nOnce Caldas conquistó, por primera vez en su historia, la Copa. Se convierte así en el décimo equipo en levantar este trofeo. Atlético Nacional, Millonarios, Independiente Medellín, Junior, Independiente Santa Fe, Deportes Tolima, Deportivo Cali, La Equidad y Boca Juniors de Cali, los otros en lograrlo.\nEl máximo ganador de la competencia es Atlético Nacional con ocho títulos (2012, 2013, 2016, 2018, 2021, 2023, 2024 y 2025). Millonarios y Deportivo Independiente Medellín, cada uno con tres títulos, se ubican en la segunda posición.\n¡Lleva el deporte contigo! Descarga la App de AS para recibir alertas al instante y configura en MiZona qué quieres leer, sigue a tus equipos y consulta sus partidos. Descárgala aquí. ¿Además buscas licenciar contenido? Haz clic aquí",
-     "fuente": "AS",
-     "link": "https://colombia.as.com/futbol/palmares-de-la-copa-betplay-quien-ha-ganado-mas-veces-y-cuantos-titulos-tiene-once-caldas-f202612-n/",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://colombia.as.com/futbol/palmares-de-la-copa-betplay-quien-ha-ganado-mas-veces-y-cuantos-titulos-tiene-once-caldas-f202612-n/"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:bde3a55d16ece21c3df3048dc36fefb9b4cbf109",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5367,19 +5331,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-tdiCxfy8UgJDQOlpDw1QZDxHCZI\"",
-   "modified": "Sun, 20 Dec 2026 07:19:58 GMT",
+   "etag": "W/\"21bc7-VERVgA9856947uEDrh2B9P9fnMg\"",
+   "modified": "Sun, 20 Dec 2026 07:30:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-VQfKgZSBNnbRl46Pp05Je73bLLQ\"",
+   "etag": "W/\"20b1-/cTWKQ1HmJKYLdcDSb6CL5hxY3c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "marca": {
@@ -5387,15 +5351,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b227-8USPWAR/ncTNxd011cGfuC3rumo\"",
+   "etag": "W/\"b229-lsgt4tAoSW3ZbHex1lZ1LZq6WvQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "espn": {
@@ -5411,15 +5375,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4012-KNSJ+sKrGwqy5Gmy1huVPUo1q2o\"",
+   "etag": "W/\"4010-bks2A3+5gLPUAhVvv8hvH1vDTwQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5427,7 +5391,7 @@
    "modified": "Sun, 20 Dec 2026 07:00:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "bbc": {
@@ -5435,23 +5399,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-e/RVDpXj6l2N5oe2DsaZS5VhWhk\"",
-   "modified": "Sun, 20 Dec 2026 07:19:09 GMT",
+   "etag": "W/\"10491-7QqEaawCnuXN0fEe6R9A7Pf6Sl8\"",
+   "modified": "Sun, 20 Dec 2026 07:29:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-XfgwTPktdoZZOmwX8iMFmdjJBzg\"",
-   "modified": "Sun, 20 Dec 2026 07:20:43 GMT",
+   "etag": "W/\"8690c-AvZUTM4WdSteA9Rekgtn0O0gYh4\"",
+   "modified": "Sun, 20 Dec 2026 07:24:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -5459,7 +5423,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T07:20:43Z",
+   "last_try_at": "2026-12-20T07:30:49Z",
    "alerted": false
   }
  },
@@ -7471,16 +7435,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "“¿Olise? Está el club más prestigioso del mundo, el Real Madrid”",
-   "at": "2026-12-18T07:21:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-   "at": "2026-12-18T07:21:00Z",
-   "status": "descartada"
-  },
   {
    "title": "Pacheta explica el porqué del renovado once titular del Granada frente al Athletic",
    "at": "2026-12-18T07:31:18Z",
