@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T18:20:56Z",
+ "updated_at": "2026-12-20T18:30:41Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.055658,
+  "ia_costo_lista_usd": 0.056962,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -57,11 +57,15 @@
    {
     "key": "PREVIA:10002494152",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-20",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 68
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -759,7 +763,7 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T18:10:33Z",
+   "last_poll_at": "2026-12-20T18:30:37Z",
    "kickoff_utc": "2026-12-20T16:30:00Z",
    "status": "2H",
    "home": "Arsenal",
@@ -5906,52 +5910,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-20T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-20T18:30:00Z",
-    "title": "Olimpia y sus tres Libertadores",
-    "high": false,
-    "topic_key": "olimpia-tres-libertadores",
-    "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia y sus tres Libertadores",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-      "En 2002 se consagró por penales ante São Caetano de Brasil.",
-      "Es el club paraguayo con más Copas Libertadores."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "dato",
-     "fondos": [
-      "Club Olimpia supporters",
-      "Estadio Manuel Ferreira",
-      "Club Olimpia 2002",
-      "Estadio Defensores del Chaco"
-     ],
-     "topic_key": "olimpia-tres-libertadores",
-     "serie": "verdad_o_mentira",
-     "etiqueta": "¿Verdad o mentira?",
-     "vom": {
-      "afirmacion": "Olimpia es el club paraguayo con más Copas Libertadores.",
-      "es_verdad": true
-     }
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "POST:10002506333",
    "pillar": "POST_PARTIDO",
    "priority_score": 100,
@@ -7053,19 +7011,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-CACfNtuRDUhWCC0sJWEE6rt8yas\"",
-   "modified": "Sun, 20 Dec 2026 18:20:48 GMT",
+   "etag": "W/\"241e5-TeIOlMV8+MheTuq7+SqJHWsi4uI\"",
+   "modified": "Sun, 20 Dec 2026 18:28:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f4-XYZGg+lvevwoq74QHQXs3n69VBA\"",
+   "etag": "W/\"22f4-N4XtpjMoAHCU+7vGGINfGZqP05w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -7073,15 +7031,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b1e8-OyJy1Bzjr7HQDEgZ3cJi/sDmg7I\"",
+   "etag": "W/\"b206-ozlM2Na+O+wjC9t5h/9oaW3p/vQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -7097,23 +7055,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"400d-s3Bvw2ZmHE/4hgtj3rFG+aIBmyA\"",
+   "etag": "W/\"4021-Me9xXwqRNM1SofXWi3gIwr9ZsnU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f0f7ca58a8c33da099a3c01cc7b2312b\"",
-   "modified": "Sun, 20 Dec 2026 18:00:10 GMT",
+   "etag": "W/\"a8d2749d07fcec7dc4942393018bf15a\"",
+   "modified": "Sun, 20 Dec 2026 18:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -7121,31 +7079,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-Ui+lIubsfZ/HFiH2z4Hcxz2iY4A\"",
-   "modified": "Sun, 20 Dec 2026 18:17:55 GMT",
+   "etag": "W/\"e597-mMLV7OSljst0wdfaqvU7JJoeeUs\"",
+   "modified": "Sun, 20 Dec 2026 18:30:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"901bb-QcZ8D9IsvuuvLw5f/9XxYME3iCA\"",
-   "modified": "Sun, 20 Dec 2026 18:18:20 GMT",
+   "etag": "W/\"8f073-qhxeR1nPqTJOyeMfwwPeXvRB5Z0\"",
+   "modified": "Sun, 20 Dec 2026 18:30:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:20:54Z",
+   "last_try_at": "2026-12-20T18:30:37Z",
    "alerted": false
   }
  },
@@ -7574,7 +7532,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35
+    "clasificacion": 36
    },
    "gemini-3.8-flash": {
     "redaccion": 8
@@ -13122,6 +13080,36 @@
   {
    "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
    "at": "2026-12-20T18:16:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deportivo de A Coruña - Real Madrid, en directo | Sigue en vivo, el partido de LaLiga EA Sports de fútbol",
+   "at": "2026-12-20T18:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hancko confirma que el mejor ataque del Atlético es la defensa",
+   "at": "2026-12-20T18:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-1: Tenerife y Oviedo cierran el año con reparto de puntos",
+   "at": "2026-12-20T18:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Octavos de final Logroño United - Barça, en directo",
+   "at": "2026-12-20T18:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Querella de la Fiscalía por presuntos delitos fiscales y Bartomeu señala a Laporta",
+   "at": "2026-12-20T18:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ángel Arcos: \"El primer gol del Atlético condiciona el partido\"",
+   "at": "2026-12-20T18:30:37Z",
    "status": "descartada"
   }
  ],
