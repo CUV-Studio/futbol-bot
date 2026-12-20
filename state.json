@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T23:54:45Z",
+ "updated_at": "2026-12-20T00:00:52Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
@@ -157,7 +157,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-18",
+   "last_done_date_py": "2026-12-19",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5257,6 +5257,46 @@
      "fixture_id": 10002514065
     }
    }
+  },
+  {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-20T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-19",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-20T01:30:00Z",
+    "title": "Olimpia y sus tres Libertadores",
+    "high": false,
+    "topic_key": "olimpia-tres-libertadores",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia y sus tres Libertadores",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "Es el club paraguayo con más Copas Libertadores."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "dato",
+     "fondos": [
+      "Club Olimpia supporters",
+      "Estadio Manuel Ferreira",
+      "Club Olimpia 2002",
+      "Estadio Defensores del Chaco"
+     ],
+     "topic_key": "olimpia-tres-libertadores"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -6163,19 +6203,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"213cc-29RKJTKo59+tHa+R2eFCTX6ON5s\"",
-   "modified": "Sat, 19 Dec 2026 23:49:38 GMT",
+   "etag": "W/\"213cc-xwzzMWRnZpdBZuKxNfuUGAqpP4A\"",
+   "modified": "Sun, 20 Dec 2026 00:00:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20c0-pontxmJKhSSv5D8LPXD5vG7P3a4\"",
+   "etag": "W/\"2099-rROsGf1q0Hkd4bT3FRF8caWDo9g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "marca": {
@@ -6183,7 +6223,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "as": {
@@ -6191,7 +6231,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "espn": {
@@ -6207,7 +6247,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "as_int": {
@@ -6215,15 +6255,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1406ea81a4dd7fcadb93e14e0790bbb4\"",
-   "modified": "Sat, 19 Dec 2026 23:30:09 GMT",
+   "etag": "W/\"a555f83dc65809a53bad6ee83ee9aa4b\"",
+   "modified": "Sun, 20 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "bbc": {
@@ -6231,23 +6271,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-Gizq+bgdUi+7iteJBBEUK50hMNw\"",
-   "modified": "Sat, 19 Dec 2026 23:50:55 GMT",
+   "etag": "W/\"10609-ffYgMxrm/fUvKJ2wG/+yUKv03h8\"",
+   "modified": "Sat, 19 Dec 2026 23:58:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88fbe-TEhKWhx2Nrlng4qRpc0/jS34CEU\"",
-   "modified": "Sat, 19 Dec 2026 23:54:07 GMT",
+   "etag": "W/\"88fbe-B8a0L21JDl2EnxqBO1xaA73Umvw\"",
+   "modified": "Sat, 19 Dec 2026 23:58:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -6255,7 +6295,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-19T23:54:42Z",
+   "last_try_at": "2026-12-20T00:00:49Z",
    "alerted": false
   }
  },
@@ -12276,6 +12316,36 @@
    "title": "Racing venció a Boca en una  definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
    "at": "2026-12-19T23:40:33Z",
    "status": "encolada"
+  },
+  {
+   "title": "Un Barça que no se rinde: tres goles y exhibición de fortaleza con diez",
+   "at": "2026-12-20T00:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Crónica de los 8 compromisos de la jornada 13 del grupo 3 de Primera Catalana",
+   "at": "2026-12-20T00:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Golazo de River: pase de Correa, definición top de Almada y besito a la cámara",
+   "at": "2026-12-20T00:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El gesto de Gerard Martín con Flick tras ser expulsado",
+   "at": "2026-12-20T00:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pellegrino, \"nada contento con ese inicio\"",
+   "at": "2026-12-20T00:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Portada MD Gipuzkoa 20 de diciembre",
+   "at": "2026-12-20T00:00:52Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
