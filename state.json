@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T00:00:52Z",
+ "updated_at": "2026-12-20T00:10:30Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
   "published_high_post": 3,
   "last_published_at": "2026-12-19T23:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.093908,
+  "ia_costo_lista_usd": 0.095041,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -73,7 +73,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 101
+  "news_classified": 103
  },
  "tasks": {
   "maintenance": {
@@ -768,185 +768,6 @@
   }
  },
  "jobs": {
-  "RELATO:man-united-crisis-2026:2026-12-17": {
-   "dedupe_key": "RELATO:man-united-crisis-2026:2026-12-17",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-17T23:50:40Z",
-   "updated_at": "2026-12-18T00:01:47Z",
-   "title": "Manchester United, en zona de descenso",
-   "priority_score": 45,
-   "high": false,
-   "expires_at": "2026-12-18T06:00:38Z",
-   "topic_key": "man-united-crisis-2026",
-   "entity": "club-manchester-united",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Manchester United, en zona de descenso",
-      "cuerpo": "De volver a la Champions a pelear abajo",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Un año para olvidar",
-      "cuerpo": "En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El cambio de enero",
-      "cuerpo": "Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La resurrección",
-      "cuerpo": "Con Carrick terminó tercero, con 71 puntos, y volvió a la Champions League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El derrumbe",
-      "cuerpo": "En 2026-27 ganó 1 de sus primeros 10 partidos de liga y Carrick fue despedido en noviembre.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Un récord de 1921",
-      "cuerpo": "Mauricio Pochettino asumió el 18 de noviembre y perdió sus 3 primeros partidos de liga, algo que no pasaba desde 1921.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Hoy, penúltimo",
-      "cuerpo": "Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "¿Pochettino lo salva o el United desciende?",
-      "cuerpo": "Te leemos en comentarios",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📖 Manchester United, en zona de descenso\nDe volver a la Champions a pelear abajo\n\n• En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.\n• Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.\n• Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos.\n\n💬 ¿Pochettino lo salva o el United desciende?\n🗓️ Datos al 13/12/2026.",
-    "hashtags": [
-     "manchesterunited",
-     "crisis",
-     "historiasdelfutbol",
-     "futbol",
-     "futbolmundial",
-     "deportes",
-     "paraguay"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "formato": "relato",
-    "serie": "crisis",
-    "serie_label": "Crisis",
-    "tema": "Manchester United, en zona de descenso",
-    "gancho": "De volver a la Champions a pelear abajo",
-    "pregunta": "¿Pochettino lo salva o el United desciende?",
-    "facts": [
-     "En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.",
-     "Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.",
-     "Con Carrick terminó tercero, con 71 puntos, y volvió a la Champions League.",
-     "En 2026-27 ganó 1 de sus primeros 10 partidos de liga y Carrick fue despedido en noviembre.",
-     "Mauricio Pochettino asumió el 18 de noviembre y perdió sus 3 primeros partidos de liga, algo que no pasaba desde 1921.",
-     "Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos."
-    ],
-    "titulos": [
-     "Un año para olvidar",
-     "El cambio de enero",
-     "La resurrección",
-     "El derrumbe",
-     "Un récord de 1921",
-     "Hoy, penúltimo"
-    ],
-    "fuente": "Wikipedia, Goal, Daily Jagran, ESPN",
-    "urls": [
-     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
-     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
-     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Manchester_United_F.C._season",
-     "https://www.goal.com/en/news/mauricio-pochettino-manchester-united-manager-usmnt-liverpool/bltce123719a1128621",
-     "https://www.thedailyjagran.com/sports/news/manchester-united-crisis-relegation-deepens-after-newcastle-loss-mauricio-pochettino-makes-unwanted-history-after-consecutive-defeats-10338681",
-     "https://www.espn.com/soccer/report/_/gameId/401879207"
-    ],
-    "fecha_datos": "13/12/2026",
-    "foto": null,
-    "equipo": "Manchester United",
-    "entity": "club-manchester-united",
-    "fondos": [
-     "Old Trafford",
-     "Old Trafford stadium interior",
-     "Manchester United supporters"
-    ],
-    "topic_key": "man-united-crisis-2026"
-   },
-   "caption_ig": "📖 Manchester United, en zona de descenso\nDe volver a la Champions a pelear abajo\n\n• En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.\n• Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.\n• Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos.\n\n💬 ¿Pochettino lo salva o el United desciende?\n🗓️ Datos al 13/12/2026.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Wikipedia, Goal, Daily Jagran, ESPN\n\n#manchesterunited #crisis #historiasdelfutbol #fútbol #futbolmundial #deportes #paraguay\n\n📷 Fotos (editadas): Arne Müseler (CC BY-SA 3.0 de); Ridiculopathy (CC0); Lewis Clarke (CC BY-SA 2.0); autor desconocido (Public domain) · Wikimedia Commons",
-   "caption_fb": "📖 Manchester United, en zona de descenso\nDe volver a la Champions a pelear abajo\n\n• En la temporada 2024-25 el Manchester United terminó en el puesto 15 de la Premier League.\n• Rúben Amorim fue despedido el 5 de enero de 2026. El 13 de enero asumió Michael Carrick.\n• Tras perder 2-1 con Crystal Palace el 13 de diciembre, está 19.º con 11 puntos en 15 partidos.\n\n💬 ¿Pochettino lo salva o el United desciende?\n🗓️ Datos al 13/12/2026.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Wikipedia, Goal, Daily Jagran, ESPN\n\n#manchesterunited #crisis #historiasdelfutbol\n\n📷 Fotos (editadas): Arne Müseler (CC BY-SA 3.0 de); Ridiculopathy (CC0); Lewis Clarke (CC BY-SA 2.0); autor desconocido (Public domain) · Wikimedia Commons",
-   "ref": "2229",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_5.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_6.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_7.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_man-united-crisis-2026_2026-12-17/slide_8.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/1-1797551452.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/2-1797551454.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/3-1797551456.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/4-1797551458.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/5-1797551459.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/6-1797551461.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/7-1797551463.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-17/RELATO-man-united-crisis-2026-2026-12-17/8-1797551464.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18137583022651712",
-    "18137583040651712",
-    "18137583058651712",
-    "18137583079651712",
-    "18137583109651712",
-    "18137583211651712",
-    "18137583235651712",
-    "18137583283651712"
-   ],
-   "ig_container": "18137583367651712",
-   "ig_media_id": "18138773491667221",
-   "ig_permalink": "https://www.instagram.com/p/DhEau9-FCKU/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-17",
-   "fb_post_id": "1435915626279603_122103743583581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-18T00:01:35Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18119815316031962",
-   "story_at": "2026-12-18T00:02:05Z",
-   "approval": "APPROVED",
-   "approval_token": "22293cea3552",
-   "approval_msg_id": 1229,
-   "approval_sent_at": "2026-12-17T23:51:09Z",
-   "approval_decided_at": "2026-12-18T00:00:38Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:olimpia-tres-libertadores:2026-12-17": {
    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-17",
    "pillar": "HISTORIA_DATO",
@@ -6203,19 +6024,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"213cc-xwzzMWRnZpdBZuKxNfuUGAqpP4A\"",
-   "modified": "Sun, 20 Dec 2026 00:00:07 GMT",
+   "etag": "W/\"213cc-MJjIFqHKFAGZMgw12wzZxAaH+dI\"",
+   "modified": "Sun, 20 Dec 2026 00:07:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2099-rROsGf1q0Hkd4bT3FRF8caWDo9g\"",
+   "etag": "W/\"2099-GwrmJhCVxOwWJuB3SmwX0jL7y+E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "marca": {
@@ -6223,7 +6044,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "as": {
@@ -6231,7 +6052,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "espn": {
@@ -6247,7 +6068,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "as_int": {
@@ -6255,7 +6076,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6263,7 +6084,7 @@
    "modified": "Sun, 20 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "bbc": {
@@ -6271,23 +6092,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10609-ffYgMxrm/fUvKJ2wG/+yUKv03h8\"",
-   "modified": "Sat, 19 Dec 2026 23:58:09 GMT",
+   "etag": "W/\"10609-aQwqse/zYYKonHbAl0OgEmVuOi4\"",
+   "modified": "Sun, 20 Dec 2026 00:10:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88fbe-B8a0L21JDl2EnxqBO1xaA73Umvw\"",
-   "modified": "Sat, 19 Dec 2026 23:58:24 GMT",
+   "etag": "W/\"8cab0-UM9qnkVH01vBRziCy0YsCQ5X52A\"",
+   "modified": "Sun, 20 Dec 2026 00:06:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -6295,7 +6116,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:00:49Z",
+   "last_try_at": "2026-12-20T00:10:27Z",
    "alerted": false
   }
  },
@@ -6722,7 +6543,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 55
+    "clasificacion": 56
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -12345,6 +12166,21 @@
   {
    "title": "Portada MD Gipuzkoa 20 de diciembre",
    "at": "2026-12-20T00:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Could Valdimarsson have saved Barnes' free-kick?",
+   "at": "2026-12-20T00:10:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+   "at": "2026-12-20T00:10:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Why Spurs should have been given a penalty in Liverpool loss",
+   "at": "2026-12-20T00:10:27Z",
    "status": "descartada"
   }
  ],
