@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T21:20:33Z",
+ "updated_at": "2026-12-20T21:31:00Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 4,
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.07687,
+  "ia_costo_lista_usd": 0.078034,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -73,11 +73,15 @@
    {
     "key": "PREVIA:10002506335",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "HIST:paraguay-sudamericano-1953:2026-12-20",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 86
+  "news_classified": 88
  },
  "tasks": {
   "maintenance": {
@@ -6512,45 +6516,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-20",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-20T21:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-20",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-20T21:30:00Z",
-    "title": "Paraguay campeón en Lima 1953",
-    "high": false,
-    "topic_key": "paraguay-sudamericano-1953",
-    "entity": "seleccion-paraguay",
-    "template": "historia",
-    "data": {
-     "tema": "Paraguay campeón en Lima 1953",
-     "facts": [
-      "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
-      "En el partido final de desempate le ganó 3-2 a Brasil.",
-      "Fue el primer título continental de la selección paraguaya."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa América",
-     "foto": null,
-     "equipo": null,
-     "entity": "seleccion-paraguay",
-     "formato": "historia",
-     "fondos": [
-      "1953 South American Championship",
-      "Estadio Nacional Lima 1950s",
-      "Paraguay national football team 1953"
-     ],
-     "topic_key": "paraguay-sudamericano-1953"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -7609,19 +7574,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"202be-8cSOND4E/OpAsliRygwUzJITvV4\"",
-   "modified": "Sun, 20 Dec 2026 21:19:56 GMT",
+   "etag": "W/\"202be-yhu22mXNSyFldjs7yO5f9jPSLzg\"",
+   "modified": "Sun, 20 Dec 2026 21:27:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2200-RlpKzigCJXrbU9EoU8ble6BIs3s\"",
+   "etag": "W/\"21e5-HmtkJUatn6AEVoDpv5IGGYEpgUo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -7629,15 +7594,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"af9b-fEnej0NphDeIG0PPEVp8ULUueYQ\"",
+   "etag": "W/\"afa7-ZFpCxfxGCb4v52lA/olamWYZPrA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -7653,23 +7618,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4044-b36XQGDZiMYOGNFHpcMz9RJKXCg\"",
+   "etag": "W/\"4047-JQtN7iXNUCnMbjb3FOHsyTdZFQ4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"6f856c3d9e909663cf03a349d7c647cf\"",
-   "modified": "Sun, 20 Dec 2026 21:00:08 GMT",
+   "etag": "W/\"f8d43823272409e68f70b19af6f74cae\"",
+   "modified": "Sun, 20 Dec 2026 21:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -7677,23 +7642,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b9cb-8c3NROPxmM5ROTUwbahEo36N0Uk\"",
-   "modified": "Sun, 20 Dec 2026 21:13:02 GMT",
+   "etag": "W/\"b9cb-j6SV5+xeLlrPLMSa8i+Mdm7e7nU\"",
+   "modified": "Sun, 20 Dec 2026 21:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f79a-Uz5e/zCdFUf5tfBrinVTaABUBs0\"",
-   "modified": "Sun, 20 Dec 2026 21:19:02 GMT",
+   "etag": "W/\"8f79a-D0dlzwJpqOT9AG0yFmK/SKJIfak\"",
+   "modified": "Sun, 20 Dec 2026 21:27:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -7701,7 +7666,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T21:20:30Z",
+   "last_try_at": "2026-12-20T21:30:39Z",
    "alerted": false
   }
  },
@@ -8131,7 +8096,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47
+    "clasificacion": 49
    },
    "gemini-3.8-flash": {
     "redaccion": 12
@@ -9714,11 +9679,6 @@
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "Politécnica de Taiwán en alianza con el COP para formación integral de atletas",
-   "at": "2026-12-18T21:20:39Z",
-   "status": "descartada"
-  },
   {
    "title": "El Fenerbahçe se quiere quitar de encima a Lukaku, que acaba siendo ofrecido al Celta",
    "at": "2026-12-18T21:30:45Z",
@@ -13862,6 +13822,51 @@
   {
    "title": "Las dos caras de la UD Las Palmas de Albert Sánchez",
    "at": "2026-12-20T21:20:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ex jugador que no pudo estar en la despedida de Tevez por el que Carlitos se lamentó",
+   "at": "2026-12-20T21:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Acaba la jornada 16 en Tercera Federación. Cae la Montañesa y el Badalona finaliza el año líder",
+   "at": "2026-12-20T21:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Corrió en la Fórmula 1, estafó a Zverev y Hulkenberg y atraviesa un juicio en su país",
+   "at": "2026-12-20T21:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ansu Fati se reencuentra con el gol",
+   "at": "2026-12-20T21:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ünal: \"Ojalá tengamos un buen mercado; con unos jugadores más, vamos a estar bien\"",
+   "at": "2026-12-20T21:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dela expresa su malestar con los arbitrajes: \"Creo que la ha visto todo el mundo\"",
+   "at": "2026-12-20T21:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todas las crónicas de la jornada 15 en la máxima categoría juvenil. El Espanyol se lleva el derbi ante el Barça",
+   "at": "2026-12-20T21:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-5: Rodillo culé en Logroño y billete a cuartos de Copa",
+   "at": "2026-12-20T21:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fulminante: tras Sage y Carrick, este es el tercer técnico despedido en la Premier",
+   "at": "2026-12-20T21:30:39Z",
    "status": "descartada"
   }
  ],
