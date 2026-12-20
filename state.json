@@ -7,7 +7,7 @@
   "published_high_post": 2,
   "last_published_at": "2026-12-20T19:52:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.080378,
+  "ia_costo_lista_usd": 0.084919,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -81,11 +81,19 @@
    {
     "key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "POST:10002494158",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "POST:10002494155",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 92
+  "news_classified": 93
  },
  "tasks": {
   "maintenance": {
@@ -839,7 +847,7 @@
    "away": "Ipswich Town",
    "finished_seen_at": "2026-12-20T16:10:47Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494155,
@@ -888,7 +896,7 @@
    "away": "Everton",
    "finished_seen_at": "2026-12-20T16:10:47Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002494158,
@@ -1028,14 +1036,14 @@
    "league_name": "Spanish La Liga",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T22:10:32Z",
+   "last_poll_at": "2026-12-20T22:20:38Z",
    "kickoff_utc": "2026-12-20T20:00:00Z",
    "status": "FT",
    "home": "Deportivo de A Coruña",
    "away": "Real Madrid",
    "finished_seen_at": "2026-12-20T22:10:32Z",
    "previa": "EXPIRED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002506335,
@@ -5860,9 +5868,254 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 2
+  },
+  "POST:10002506335": {
+   "dedupe_key": "POST:10002506335",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-20T22:21:09Z",
+   "updated_at": "2026-12-20T22:21:29Z",
+   "title": "Deportivo de A Coruña 0-3 Real Madrid",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-21T04:10:32Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Real Madrid goleó 3-0 de visitante",
+      "cuerpo": "Victoria contundente frente a Deportivo de La Coruña en el Estadio Abanca-Riazor por la fecha 17.",
+      "dato_destacado": "0-3"
+     },
+     {
+      "titulo": "Doblete de Kylian Mbappé",
+      "cuerpo": "El delantero abrió el marcador de penal y estiró la diferencia tras la asistencia de Arda Güler.",
+      "dato_destacado": "20' y 65'"
+     },
+     {
+      "titulo": "Así queda la clasificación",
+      "cuerpo": "Real Madrid se ubica en el segundo puesto con 40 puntos en 17 partidos jugados en la liga.",
+      "dato_destacado": "2º puesto"
+     }
+    ],
+    "caption": "Real Madrid venció 3-0 a Deportivo de La Coruña con doblete de Kylian Mbappé y valla invicta.\nLos tantos del atacante llegaron a los minutos 20 de penal y a los 65 con pase de Arda Güler.\nCon este resultado, Real Madrid se ubica 2º en la tabla con 40 puntos.",
+    "hashtags": [
+     "RealMadrid",
+     "DeportivoLaCoruña",
+     "KylianMbappé",
+     "LaLiga",
+     "FútbolEspañol"
+    ],
+    "datos_usados": [
+     "Marcador final: Deportivo de La Coruña 0 - Real Madrid 3",
+     "Goles: Kylian Mbappé a los 20' de penal y a los 65'",
+     "Asistencia: Arda Güler en el minuto 65",
+     "Estadio Abanca-Riazor",
+     "Fecha 17 de Spanish La Liga",
+     "Tabla de posiciones: Real Madrid 2º puesto con 40 puntos en 17 jugados"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002506335,
+    "status": "FT",
+    "kickoff_utc": "2026-12-20T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "domingo 20/12",
+    "date_py": "2026-12-20",
+    "venue": "Estadio Abanca-Riazor",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133816,
+     "name": "Deportivo de A Coruña",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
+    },
+    "away": {
+     "id": 133738,
+     "name": "Real Madrid",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
+    },
+    "goals": {
+     "home": 0,
+     "away": 3
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "20",
+      "type": "penalty",
+      "player": "Kylian Mbappé",
+      "team": "away"
+     },
+     {
+      "minute": "65",
+      "type": "goal",
+      "player": "Kylian Mbappé",
+      "team": "away",
+      "assist": "Arda Güler"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "13",
+      "player": "Eduardo Camavinga",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 51,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 40,
+      "played": 17,
+      "highlight": true
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 35,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 29,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Real Madrid venció 3-0 a Deportivo de La Coruña con doblete de Kylian Mbappé y valla invicta.\nLos tantos del atacante llegaron a los minutos 20 de penal y a los 65 con pase de Arda Güler.\nCon este resultado, Real Madrid se ubica 2º en la tabla con 40 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#RealMadrid #DeportivoLaCoruña #KylianMbappé #LaLiga #FútbolEspañol\n\n📷 Foto (editada): Mjazick (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Real Madrid venció 3-0 a Deportivo de La Coruña con doblete de Kylian Mbappé y valla invicta.\nLos tantos del atacante llegaron a los minutos 20 de penal y a los 65 con pase de Arda Güler.\nCon este resultado, Real Madrid se ubica 2º en la tabla con 40 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#RealMadrid #DeportivoLaCoruña #KylianMbappé\n\n📷 Foto (editada): Mjazick (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "29AE",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506335/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506335/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506335/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002506335/1-1797805273.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002506335/2-1797805275.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/POST-10002506335/3-1797805276.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138428116651712",
+    "18138428236651712",
+    "18138428329651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-20",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "29aeec13db8f",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-20T22:21:17Z",
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
+  {
+   "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-21T01:41:51Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-21T01:41:51Z",
+    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
+     "summary": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Mauricio Pochettino",
+      "Manchester United"
+     ],
+     "published": "2026-12-20T19:41:51Z",
+     "texto_fuente": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.\nEl United de Pochettino no hizo un mal partido contra el Arsenal, pero sigue sin sumar. (REUTER)\nMauricio Pochettino no puede enderezar el rumbo del Manchester United . Este domingo, por la 16ª fecha de Premier League, los Diablos Rojos visitaron el Emirates para enfrentar al Arsenal , puntero de la liga, y el resultado fue similar a los de sus últimos compromisos: una derrota, por 3-2. Así, el club quedó último y se comprometió aún más con el descenso. Sin embargo, el argentino aseguró en conferencia de prensa que no perderán la categoría.\nY es que el entrenador santafesino lleva un mandato complicado desde los números y es protagonista en una estadística preocupante e inédita en la historia del United: perdió cinco de los seis partidos que dirigió en el campeonato . Cayó frente a Liverpool, por 4-0 en su debut; Brentford, por 4-0; Newcastle, por 2-1; Crystal Palace, por 2-1, y, ahora, Arsenal, por 3-2, y solamente pudo derrotar al Coventry City, de local en Old Trafford por 3-1. Aun así, Pochettino se mantiene confiado y así lo hizo saber después del encuentro.\n\"En el segundo tiempo, dominamos a un equipo muy bueno como lo es el Arsenal , campeón de la Premier League y finalista de la Champions League. Este grupo está vivo, no es fácil venir al Emirates y jugar así \", arrancó el DT del Manchester. Luego, siguió: “Después de cuatro semanas, estamos viendo cosas positivas. Vamos a mejorar”.\nY continuando en la línea del optimismo, remató con una frase que responde directamente a la mayor preocupación de los hinchas del United: perder la categoría. \"¿Me ves triste, negativo o pesimista? Por supuesto que soy optimista. No estaremos en zona de descenso al final de la temporada, estoy seguro\", concluyó Poch.\nPochettino no es el único que cree en el equipo y en sí mismo, siendo que también recibió el elogio de una leyenda del club. Gary Neville , histórico defensor de la institución, bancó su planteo en el tramo final del duelo contra los Gunners: \"Esos últimos 25 minutos fueron, sin duda, lo mejor que vi jugar al United en mucho tiempo. Quizás es el camino a seguir en las próximas semanas, se veían bastante cómodos con ese sistema (NdeR: un 5-2-3)\".\nLo cierto es que los Diablos Rojos no logran levantar cabeza ni salir del fondo de la tabla de la Premier League . El equipo se ubica en el 20° puesto de la clasificación ",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html"
+    }
+   }
+  },
   {
    "dedupe_key": "NEWS:1cdfbc41b751fb058a24cecb182aed8db63e7a47",
    "pillar": "NOTICIA",
@@ -5901,271 +6154,6 @@
     "n_slides": 2,
     "meta": {
      "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002494158",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-20T22:10:47Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002494158",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-20T22:10:47Z",
-    "title": "Nottingham Forest 2-1 Everton",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494158,
-     "status": "FT",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "hora_py": "11:00",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "City Ground",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133720,
-      "name": "Nottingham Forest",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
-     },
-     "away": {
-      "id": 133615,
-      "name": "Everton",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-     },
-     "goals": {
-      "home": 2,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "42",
-       "type": "goal",
-       "player": "Dan Ndoye",
-       "team": "home",
-       "assist": "Nikola Milenković"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "35",
-       "player": "James Garner",
-       "team": "away"
-      },
-      {
-       "minute": "36",
-       "player": "Jordan Pickford",
-       "team": "away"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 34,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 31,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 29,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 27,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Leeds United",
-       "team_id": 133635,
-       "points": 27,
-       "played": 16,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494158
-    }
-   }
-  },
-  {
-   "dedupe_key": "POST:10002494155",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-20T22:10:47Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002494155",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-20T22:10:47Z",
-    "title": "Brighton and Hove Albion 4-0 Ipswich Town",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494155,
-     "status": "FT",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "hora_py": "11:00",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "American Express Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 16",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133619,
-      "name": "Brighton and Hove Albion",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-     },
-     "away": {
-      "id": 133622,
-      "name": "Ipswich Town",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
-     },
-     "goals": {
-      "home": 4,
-      "away": 0
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "36",
-       "type": "goal",
-       "player": "Diego Gómez",
-       "team": "home"
-      },
-      {
-       "minute": "59",
-       "type": "goal",
-       "player": "Diego Gómez",
-       "team": "home",
-       "assist": "Chema Andrés"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "7",
-       "player": "Jacob Greaves",
-       "team": "away"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 34,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 31,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 29,
-       "played": 16,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 27,
-       "played": 15,
-       "highlight": true
-      },
-      {
-       "rank": 5,
-       "team": "Leeds United",
-       "team_id": 133635,
-       "points": 27,
-       "played": 16,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [
-      {
-       "name": "Diego Gómez",
-       "team": "Brighton and Hove Albion",
-       "goals": 2,
-       "assists": 0,
-       "yellow": 0,
-       "red": 0,
-       "resumen": "2 goles"
-      }
-     ],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
-    },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494155
     }
    }
   },
@@ -6512,46 +6500,6 @@
     "n_slides": 2,
     "meta": {
      "fixture_id": 10002514068
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-21T01:41:51Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-21T01:41:51Z",
-    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
-     "summary": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Mauricio Pochettino",
-      "Manchester United"
-     ],
-     "published": "2026-12-20T19:41:51Z",
-     "texto_fuente": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.\nEl United de Pochettino no hizo un mal partido contra el Arsenal, pero sigue sin sumar. (REUTER)\nMauricio Pochettino no puede enderezar el rumbo del Manchester United . Este domingo, por la 16ª fecha de Premier League, los Diablos Rojos visitaron el Emirates para enfrentar al Arsenal , puntero de la liga, y el resultado fue similar a los de sus últimos compromisos: una derrota, por 3-2. Así, el club quedó último y se comprometió aún más con el descenso. Sin embargo, el argentino aseguró en conferencia de prensa que no perderán la categoría.\nY es que el entrenador santafesino lleva un mandato complicado desde los números y es protagonista en una estadística preocupante e inédita en la historia del United: perdió cinco de los seis partidos que dirigió en el campeonato . Cayó frente a Liverpool, por 4-0 en su debut; Brentford, por 4-0; Newcastle, por 2-1; Crystal Palace, por 2-1, y, ahora, Arsenal, por 3-2, y solamente pudo derrotar al Coventry City, de local en Old Trafford por 3-1. Aun así, Pochettino se mantiene confiado y así lo hizo saber después del encuentro.\n\"En el segundo tiempo, dominamos a un equipo muy bueno como lo es el Arsenal , campeón de la Premier League y finalista de la Champions League. Este grupo está vivo, no es fácil venir al Emirates y jugar así \", arrancó el DT del Manchester. Luego, siguió: “Después de cuatro semanas, estamos viendo cosas positivas. Vamos a mejorar”.\nY continuando en la línea del optimismo, remató con una frase que responde directamente a la mayor preocupación de los hinchas del United: perder la categoría. \"¿Me ves triste, negativo o pesimista? Por supuesto que soy optimista. No estaremos en zona de descenso al final de la temporada, estoy seguro\", concluyó Poch.\nPochettino no es el único que cree en el equipo y en sí mismo, siendo que también recibió el elogio de una leyenda del club. Gary Neville , histórico defensor de la institución, bancó su planteo en el tramo final del duelo contra los Gunners: \"Esos últimos 25 minutos fueron, sin duda, lo mejor que vi jugar al United en mucho tiempo. Quizás es el camino a seguir en las próximas semanas, se veían bastante cómodos con ese sistema (NdeR: un 5-2-3)\".\nLo cierto es que los Diablos Rojos no logran levantar cabeza ni salir del fondo de la tabla de la Premier League . El equipo se ubica en el 20° puesto de la clasificación ",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html"
     }
    }
   }
@@ -7574,19 +7522,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1f841-QFx9TnkYeUJy15+vfkKiz5/a5cQ\"",
-   "modified": "Sun, 20 Dec 2026 22:09:51 GMT",
+   "etag": "W/\"1ebe3-bFQgoQq93Rcdk3utWU8cHiVfxjY\"",
+   "modified": "Sun, 20 Dec 2026 22:17:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2152-g0fmhy/ssPuvIMXEJGFfUJeeQ44\"",
+   "etag": "W/\"211a-iihrvsRYgNrvGBu9YVjwz9t1spQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "marca": {
@@ -7594,15 +7542,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b2c7-zmi9UwhhvanLFgoCwqfvn4a5C44\"",
+   "etag": "W/\"b4ec-yGZ5xaJl8oUHizcWcXl7KimO3jA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "espn": {
@@ -7618,15 +7566,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4226-ohB3Ju1LCiKm9ijNtrYFY6/Kfkw\"",
+   "etag": "W/\"4228-zUQcyVtmAgqPO/+wyfQBLUNfaeY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7634,7 +7582,7 @@
    "modified": "Sun, 20 Dec 2026 22:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "bbc": {
@@ -7642,23 +7590,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b9cb-cH5kEEkgtxpygLBGxN41NM2DpIc\"",
-   "modified": "Sun, 20 Dec 2026 22:09:15 GMT",
+   "etag": "W/\"b9cb-HxrHJIT4ObbtxdCacIXk//OPY1A\"",
+   "modified": "Sun, 20 Dec 2026 22:20:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90432-IOuNll52z3rwr2Czf7hqPCF0Be0\"",
-   "modified": "Sun, 20 Dec 2026 22:09:12 GMT",
+   "etag": "W/\"8f9ee-cHu4Wj4+/YU9t2qFEZ4MlqcB8tY\"",
+   "modified": "Sun, 20 Dec 2026 22:20:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -7666,7 +7614,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T22:10:35Z",
+   "last_try_at": "2026-12-20T22:20:44Z",
    "alerted": false
   }
  },
@@ -8097,10 +8045,10 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 51
+    "clasificacion": 52
    },
    "gemini-3.8-flash": {
-    "redaccion": 12
+    "redaccion": 13
    }
   },
   "agotado": {},
@@ -8226,33 +8174,6 @@
   }
  ],
  "ai_cache": {
-  "9b923a8d53cb22342b8b1d095015b2c8f105ca34": {
-   "at": "2026-12-14T10:34:09.472617+00:00",
-   "pieza": {
-    "pilar": "AGENDA",
-    "slides": [
-     {
-      "titulo": "Agenda de partidos",
-      "cuerpo": "Lunes 14/12 llega con 9 partidos para seguir hoy en varias ligas del mundo.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Lunes 14/12 con 9 partidos programados en la jornada de hoy. Serie A, La Liga y Premier League se destacan en la agenda futbolística. ⚽",
-    "hashtags": [
-     "SerieA",
-     "LaLiga",
-     "PremierLeague",
-     "Benfica",
-     "Juventus",
-     "Atalanta",
-     "Tottenham"
-    ],
-    "datos_usados": [
-     "Fecha py lunes 14/12",
-     "9 partidos agendados"
-    ]
-   }
-  },
   "ce9902e26b336972fe9bd1a0a35e9c4d47e79877": {
    "at": "2026-12-14T10:56:01.789691+00:00",
    "pieza": {
@@ -9676,20 +9597,49 @@
      "Arsenal se afianza en el liderato con seis puntos de ventaja sobre el Manchester City"
     ]
    }
+  },
+  "0bc727952a6a15575289767290717d15c9546133": {
+   "at": "2026-12-20T22:21:09.257308+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Real Madrid goleó 3-0 de visitante",
+      "cuerpo": "Victoria contundente frente a Deportivo de La Coruña en el Estadio Abanca-Riazor por la fecha 17.",
+      "dato_destacado": "0-3"
+     },
+     {
+      "titulo": "Doblete de Kylian Mbappé",
+      "cuerpo": "El delantero abrió el marcador de penal y estiró la diferencia tras la asistencia de Arda Güler.",
+      "dato_destacado": "20' y 65'"
+     },
+     {
+      "titulo": "Así queda la clasificación",
+      "cuerpo": "Real Madrid se ubica en el segundo puesto con 40 puntos en 17 partidos jugados en la liga.",
+      "dato_destacado": "2º puesto"
+     }
+    ],
+    "caption": "Real Madrid venció 3-0 a Deportivo de La Coruña con doblete de Kylian Mbappé y valla invicta.\nLos tantos del atacante llegaron a los minutos 20 de penal y a los 65 con pase de Arda Güler.\nCon este resultado, Real Madrid se ubica 2º en la tabla con 40 puntos.",
+    "hashtags": [
+     "RealMadrid",
+     "DeportivoLaCoruña",
+     "KylianMbappé",
+     "LaLiga",
+     "FútbolEspañol"
+    ],
+    "datos_usados": [
+     "Marcador final: Deportivo de La Coruña 0 - Real Madrid 3",
+     "Goles: Kylian Mbappé a los 20' de penal y a los 65'",
+     "Asistencia: Arda Güler en el minuto 65",
+     "Estadio Abanca-Riazor",
+     "Fecha 17 de Spanish La Liga",
+     "Tabla de posiciones: Real Madrid 2º puesto con 40 puntos en 17 jugados"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "Las chicas del Deportivo Colón celebran el título en el vóleibol de Primera",
-   "at": "2026-12-18T22:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos años de suspensión por doping para un jugador de Palmeiras",
-   "at": "2026-12-18T22:10:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Auzmendi intimó por una deuda de San Lorenzo y podría generarse un gran lío si queda libre",
    "at": "2026-12-18T22:30:39Z",
@@ -13864,6 +13814,36 @@
    "title": "Vinicius manda a llorar a la a fición del Dépor y 'Mou' lo manda al banquillo de nuevo",
    "at": "2026-12-20T22:10:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y gol del Castellón vs Granada, jornada 18 de LaLiga Hypermotion",
+   "at": "2026-12-20T22:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así está la clasificación de Primera y así estaría sin el VAR: 17ª jornada",
+   "at": "2026-12-20T22:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Bombonera, otra vez explotada por Carlitos Tevez: los hinchas colmaron la cancha para despedirlo",
+   "at": "2026-12-20T22:20:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Castellón, más líder",
+   "at": "2026-12-20T22:20:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "State of play as European football enters winter break",
+   "at": "2026-12-20T22:20:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aprobados y suspensos del Madrid ante el Depor: Con Courtois y los goles de Mbappé, al fin del mundo",
+   "at": "2026-12-20T22:20:44Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -14250,6 +14230,12 @@
      "r": "no",
      "motivo": "diseno",
      "at": "2026-12-20T19:37:38Z"
+    },
+    {
+     "key": "NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-20T20:50:29Z"
     }
    ],
    "previa": [
@@ -14318,7 +14304,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-20",
-   "n": 2
+   "n": 3
   }
  },
  "news_pending": [
