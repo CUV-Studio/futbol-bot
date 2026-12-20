@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T06:00:50Z",
+ "updated_at": "2026-12-20T06:10:37Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005433,
+  "ia_costo_lista_usd": 0.006186,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 9
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -5435,19 +5435,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-0u2I4bP9CmeCYpUws0H7rqJmdUo\"",
-   "modified": "Sun, 20 Dec 2026 06:00:05 GMT",
+   "etag": "W/\"21bc7-apU5lJDuxT5ppGsRngyE4rdYm84\"",
+   "modified": "Sun, 20 Dec 2026 06:08:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-GEU+8W+8MXc001V2GJ1JWVG79yw\"",
+   "etag": "W/\"20b1-9U7eslYLJJQMxes0BxFqNbM34dI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "marca": {
@@ -5455,15 +5455,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"9eef-V1KTc5pbSwB1gjIUlUySvWSd1ak\"",
+   "etag": "W/\"a103-2dqxTJ7JP6dmIez53FJDxrHsHR8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "espn": {
@@ -5479,7 +5479,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "as_int": {
@@ -5487,7 +5487,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5495,7 +5495,7 @@
    "modified": "Sun, 20 Dec 2026 06:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5503,23 +5503,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-74des7M+1D5/pvYl1F8rxPgDT5w\"",
-   "modified": "Sun, 20 Dec 2026 06:00:11 GMT",
+   "etag": "W/\"10491-bgb8SUU8CLw6PGfjdTXQL9dzyoA\"",
+   "modified": "Sun, 20 Dec 2026 06:09:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-b3y+bwCcm1Kt1EzJaksjAKrHdQM\"",
-   "modified": "Sun, 20 Dec 2026 05:59:33 GMT",
+   "etag": "W/\"8690c-8cr6zGeU8mYI/ObfrzMscG9lflE\"",
+   "modified": "Sun, 20 Dec 2026 06:06:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5527,7 +5527,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:00:44Z",
+   "last_try_at": "2026-12-20T06:10:33Z",
    "alerted": false
   }
  },
@@ -5954,7 +5954,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 67
+    "clasificacion": 68
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -11592,6 +11592,11 @@
   {
    "title": "Las previas de los partidos de este domingo en Segunda Federación (grupo 2)",
    "at": "2026-12-20T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las dudas de Madrid con el Mundial 2030",
+   "at": "2026-12-20T06:10:33Z",
    "status": "descartada"
   }
  ],
