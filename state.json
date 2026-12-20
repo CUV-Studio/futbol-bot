@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T00:45:23Z",
+ "updated_at": "2026-12-20T00:50:40Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
   "published_high_post": 3,
   "last_published_at": "2026-12-19T23:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.096816,
+  "ia_costo_lista_usd": 0.097592,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -73,7 +73,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 107
+  "news_classified": 108
  },
  "tasks": {
   "maintenance": {
@@ -6144,19 +6144,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21d26-WClzkmjelvPhiuH6Rpyv9tnj4Ek\"",
-   "modified": "Sun, 20 Dec 2026 00:42:21 GMT",
+   "etag": "W/\"21d26-mitdBGgW4JM9ymsEGDlkmvPJKvo\"",
+   "modified": "Sun, 20 Dec 2026 00:48:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2289-0r4DRR4Auwp9XDZcAXtoggDOkRw\"",
+   "etag": "W/\"2290-LN80v6XhYCOFZRmG3jfghw4fkIw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "marca": {
@@ -6164,7 +6164,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "as": {
@@ -6172,7 +6172,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "espn": {
@@ -6188,7 +6188,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "as_int": {
@@ -6196,7 +6196,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6204,7 +6204,7 @@
    "modified": "Sun, 20 Dec 2026 00:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "bbc": {
@@ -6212,7 +6212,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -6220,15 +6220,15 @@
    "modified": "Sun, 20 Dec 2026 00:42:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88e65-Gzui2E5ILhZvSMAhvGb+3SVOk3o\"",
-   "modified": "Sun, 20 Dec 2026 00:43:39 GMT",
+   "etag": "W/\"88e65-04+fX4B2567xhaUiWo9u/c9ZA2E\"",
+   "modified": "Sun, 20 Dec 2026 00:49:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -6236,7 +6236,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T00:45:18Z",
+   "last_try_at": "2026-12-20T00:50:36Z",
    "alerted": false
   }
  },
@@ -6663,7 +6663,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 57
+    "clasificacion": 58
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -12381,6 +12381,21 @@
   {
    "title": "Luis García, el responsable del ascenso de Deportivo Madryn: \"Es un sueño ser técnico de Primera División\"",
    "at": "2026-12-20T00:45:23Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El uno por uno de River campeón ante Belgrano",
+   "at": "2026-12-20T00:50:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Este es el famoso River\": la camiseta con la que el Millonario festejó el Trofeo de Campeones",
+   "at": "2026-12-20T00:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deportivo Madryn, la revancha con poder político, viento a favor y fútbol",
+   "at": "2026-12-20T00:50:36Z",
    "status": "descartada"
   }
  ],
