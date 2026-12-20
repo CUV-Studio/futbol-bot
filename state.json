@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T06:20:40Z",
+ "updated_at": "2026-12-20T06:30:39Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.006935,
+  "ia_costo_lista_usd": 0.007697,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,11 +21,23 @@
    {
     "key": "NEWS:0caba5974a0f5ba557c5e0dbbff512797cd9a783",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:8d03615eed7dd49eb51058b31838f566d69d5ef2",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:0050aa05b0e60f5541eb4fa3073c4ea6a5ea2c46",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:ff8ea8cb6efd7725081292e2cf9036a6ce999fbc",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 11
+  "news_classified": 12
  },
  "tasks": {
   "maintenance": {
@@ -4073,126 +4085,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:8d03615eed7dd49eb51058b31838f566d69d5ef2",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T06:23:18Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:8d03615eed7dd49eb51058b31838f566d69d5ef2",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T06:23:18Z",
-    "title": "Tras la nueva consagración de River, así quedó la tabla histórica de títulos del fútbol argentino",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Tras la nueva consagración de River, así quedó la tabla histórica de títulos del fútbol argentino",
-     "summary": "El Millonario de Leonardo Ponzio goleó 4-0 a Belgrano y se quedó con el Trofeo de Campeones. Así quedó el ranking.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "River Plate",
-      "Belgrano"
-     ],
-     "published": "2026-12-20T00:23:18Z",
-     "texto_fuente": "El Millonario de Leonardo Ponzio goleó 4-0 a Belgrano y se quedó con el Trofeo de Campeones. Así quedó el ranking.\nRiver, otra vez campeón. Por segundo fin de semana consecutivo, el Millonario se consagró campeón. El sabado pasado derrotó a Rosario Central por penales y ganó el Torneo Clausura 2026 . Y esta noche, goleó 4-0 a Belgrano con goles de Driussi, Almada, Montiel y Correa y se quedó con el Trofeo de Campeones .\nEl equipo de Núñez no dejó dudas ante el Pirata en Córdoba y consiguió el título número 74 de su historia . Así, el CARP quedó a solo tres títulos del primer puesto y, además, le sacó dos títulos de ventaja a Boca en la tabla de títulos locales, con 56 por sobre 54. Mirá cómo quedó el ranking completo .\nContando títulos locales e internacionales, Boca es el equipo más laureado a nivel nacional con 77 conquistas (54 locales y 23 internacionales). Lo sigue River con 74 (56+18), y más atrás aparecen Independiente (45), Racing (41) y San Lorenzo (22). Por detrás están Estudiantes (20) y Vélez (19), que se ubican en el sexto y séptimo lugar respectivamente.\nComentar las notas de Olé es exclusivo para usuarios logueados.",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-primera/river-campeon-trofeo-campeones-tabla-historica-futbol-argentino-ranking-campeones_0_cXMw9T1ATw.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-primera/river-campeon-trofeo-campeones-tabla-historica-futbol-argentino-ranking-campeones_0_cXMw9T1ATw.html"
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:0050aa05b0e60f5541eb4fa3073c4ea6a5ea2c46",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T06:23:50Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:0050aa05b0e60f5541eb4fa3073c4ea6a5ea2c46",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T06:23:50Z",
-    "title": "Con el Trofeo de Campeones 2026, el uno por uno de los títulos de River: cuántos tiene y su palmarés histórico",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Con el Trofeo de Campeones 2026, el uno por uno de los títulos de River: cuántos tiene y su palmarés histórico",
-     "summary": "El Millonario goleó a Belgrano en Córdoba y bordó la 74° estrella de su historia. Acá, un repaso de su palmarés tras la obtención de un nuevo campeonato.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "River Plate",
-      "Belgrano"
-     ],
-     "published": "2026-12-20T00:23:50Z",
-     "texto_fuente": "El Millonario goleó a Belgrano en Córdoba y bordó la 74° estrella de su historia. Acá, un repaso de su palmarés tras la obtención de un nuevo campeonato.\nA una semana de coronarse campeón del campeón del Torneo Clausura 2026 , River aplastó a Belgrano en Córdoba y se quedó con el Trofeo de Campeones . Con goles de Sebastián Driussi, Thiago Almada, Gonzalo Montiel y Ángel Correa, el Millonario goleó 4-0 al Pirata y dio una nueva vuelta olímpica en el Mario Alberto Kempes de Córdoba. De esta manera, el equipo de Núñez sumó una nueva estrella y extendió su rico palmarés a 74 títulos en toda su historia .\n¿Cómo es el desglose de todos los trofeos de River? En la vitrina de River ya hay 56 títulos nacionales , de lo cuales son 17 copas nacionales y 39 campeonatos de Primera División . Además, cuenta con 18 consagraciones internacionales, de las que destacan las cuatro Copas Libertadores (1986, 1996, 2015 y 2018) y la Copa Intercontinental 1986 .\nDe esos 74 torneos, el ciclo de Gallardo aportó 14 vueltas: Sudamericana 2014, Recopa Sudamericana 2015, 2016 y 2019, Libertadores 2015 y 2018, Suruga Bank 2015, Copa Argentina 2016, 2017 y 2019, Supercopa Argentina 2018 y 2021, Liga Profesional 2021 y Trofeo de Campeones 2021. Ahora, llegó el segundo de la era de Leonardo Ponzio . Acá, el listado completo de sus consagraciones.\nComentar las notas de Olé es exclusivo para usuarios logueados.",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/river-plate/river-trofeo-campeones-2026-titulos-largo-historia_0_fhAfh3Q4T7.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/river-plate/river-trofeo-campeones-2026-titulos-largo-historia_0_fhAfh3Q4T7.html"
-    }
-   }
-  },
-  {
-   "dedupe_key": "NEWS:ff8ea8cb6efd7725081292e2cf9036a6ce999fbc",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T06:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:ff8ea8cb6efd7725081292e2cf9036a6ce999fbc",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T06:30:00Z",
-    "title": "River, máximo ganador del Trofeo de Campeones: todos los ganadores en la historia de este trofeo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "River, máximo ganador del Trofeo de Campeones: todos los ganadores en la historia de este trofeo",
-     "summary": "El Millonario aplastó a Belgrano y ganó este trofeo por tercera vez en su historia. Acá el repaso de todos los clubes que ganaron esta copa.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "River Plate",
-      "Belgrano"
-     ],
-     "published": "2026-12-20T00:30:00Z",
-     "texto_fuente": "El Millonario aplastó a Belgrano y ganó este trofeo por tercera vez en su historia. Acá el repaso de todos los clubes que ganaron esta copa.\nRiver goleó 4-0 a Belgrano y se quedó con el Trofeo de Campeones 2026 . Con goles de Sebastián Driussi, Thiago Almada, Gonzalo Montiel y Ángel Correa , el Millonario aplastó al Pirata en el Mario Alberto Kempes de Córdoba y festejó una nueva estrella, la 74° de su historia.\nDesde su creación en 2019, el Trofeo de Campones solo tuvo tres equipos campeones: Racing, River y Estudiantes . Los tres habían conseguido levantar el trofeo en dos oportunidades, por lo que la final de este sábado modificó el historial: el Millonario se quedó con este certamen por tercera vez y se convirtió en el máximo ganador.\nA continuación, repasamos todos los ganadores del Trofeo de Campeones, cómo se definieron las finales anteriores y qué lugar ocupa cada equipo en el palmarés de la competencia.\nLa primera edición del Trofeo de Campeones se disputó en 2019. Racing, ganador de la Superliga 2018/19, se enfrentó a Tigre, campeón de la Copa de la Superliga, y se impuso por 2-0 para convertirse en el primer equipo en levantar el trofeo.\nRacing 2 - Tigre 0. Final. Trofeo de Campeones 2019. Video: TNT Sports.\nLa edición correspondiente a 2020 quedó pendiente y nunca llegó a jugarse. Boca , campeón de la Superliga y de la Copa Diego Maradona, debía enfrentarse a River , que había obtenido el derecho a disputar el encuentro por su posición entre los subcampeones. La pandemia de Covid-19 y los problemas de calendario impidieron que se llevara adelante. Por eso, no hay un campeón oficial de ese año.\nEn 2021, River se quedó con la segunda edición disputada del certamen. El equipo dirigido por Marcelo Gallardo venció 4-0 a Colón y consiguió su primer Trofeo de Campeones.\nRiver 4 - Colón 0. Trofeo de Campeones 2021. Fuente: TNT Sports.\nLa Academia consiguió su segundo título en 2022, después de vencer 2-1 a Boca en una final que necesitó tiempo suplementario. El equipo de Avellaneda volvió a quedarse con el trofeo y alcanzó a River en el historial.\nBoca 1 - Racing 2. Final, Trofeo de Campeones 2022. Video: TNT Sports.\nRiver volvió a consagrarse en 2023. Esta vez, el equipo de Núñez derrotó 2-0 a Rosario Central y sumó su segundo Trofeo de Campeones, nuevamente después de haber ganado el torneo de Liga.\nLa edición de 2024 tuvo a Estudiantes como protagonista. El Pincha, ganador de la Copa de la Liga, se enfrentó a Vélez, campeón de la Liga Profesional, y",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-primera/trofeo-campeones-2026-ganadores-titulos-ano-ano_0_HsXDgCZdQX.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-primera/trofeo-campeones-2026-ganadores-titulos-ano-ano_0_HsXDgCZdQX.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:f7be0aa69beccfc59af2ccf7628795ac7dd586d1",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5475,19 +5367,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-m30GN/f3yHwL78uX1zJ2Pqc/4RQ\"",
-   "modified": "Sun, 20 Dec 2026 06:19:45 GMT",
+   "etag": "W/\"21bc7-k8gS71Uz0VCbM9RdGGabCZmx+Hk\"",
+   "modified": "Sun, 20 Dec 2026 06:29:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-t3EjAb6FmzFXv9PGnJPBR8ICFy8\"",
+   "etag": "W/\"20b1-PAdeO4COX+RqcI+U+JExrGJtj30\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "marca": {
@@ -5495,15 +5387,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"afc1-WVhYOrQyCo3KNBal2RwDtn67Z34\"",
+   "etag": "W/\"b1d5-LN+FqrUjWvh2A62bSKHKYVBl0rY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "espn": {
@@ -5519,7 +5411,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "as_int": {
@@ -5527,7 +5419,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5535,7 +5427,7 @@
    "modified": "Sun, 20 Dec 2026 06:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "bbc": {
@@ -5543,23 +5435,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-U/YDzFJdTdAKskPSX1KctJ9xeXc\"",
-   "modified": "Sun, 20 Dec 2026 06:20:38 GMT",
+   "etag": "W/\"10491-neJNUMkh9OTZ3Wna5EG00TcVnts\"",
+   "modified": "Sun, 20 Dec 2026 06:30:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-VYak0KzUi2YVRidtgnprnoeC2/I\"",
-   "modified": "Sun, 20 Dec 2026 06:20:18 GMT",
+   "etag": "W/\"8690c-Z+yu9xVQKs3EE9JNT/iHbmTm7eQ\"",
+   "modified": "Sun, 20 Dec 2026 06:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -5567,7 +5459,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T06:20:36Z",
+   "last_try_at": "2026-12-20T06:30:35Z",
    "alerted": false
   }
  },
@@ -5994,7 +5886,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 69
+    "clasificacion": 70
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -7579,16 +7471,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "Roncero responde a Endrick: \"Tú no eres nadie para enturbiar una victoria del Real Madrid\"",
-   "at": "2026-12-18T06:30:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los ochos posibles rivales del Athletic en los octavos de final",
-   "at": "2026-12-18T06:30:32Z",
-   "status": "descartada"
-  },
   {
    "title": "La estrategia es un tesoro para el Athletic",
    "at": "2026-12-18T06:30:36Z",
@@ -11603,6 +11485,11 @@
    "title": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
    "at": "2026-12-20T06:18:50Z",
    "status": "encolada"
+  },
+  {
+   "title": "Amatucci: “Bellingham lo tiene todo, es de los jugadores más completos del mundo”",
+   "at": "2026-12-20T06:30:35Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
