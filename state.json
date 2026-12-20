@@ -65,6 +65,10 @@
    {
     "key": "PREVIA:10002506333",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -5351,9 +5355,9 @@
   "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc": {
    "dedupe_key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-20T17:22:40Z",
-   "updated_at": "2026-12-20T17:22:52Z",
+   "updated_at": "2026-12-20T19:50:33Z",
    "title": "Golazo de Diego Gómez contra el Ipswich de Enciso",
    "priority_score": 75,
    "high": false,
@@ -5436,7 +5440,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
