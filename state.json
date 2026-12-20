@@ -45,6 +45,10 @@
    {
     "key": "NEWS:7271a36522fb2fb68c4383613c5065c9983f5053",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "AGENDA:2026-12-20",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -753,7 +757,7 @@
    "home": "Arsenal",
    "away": "Manchester United",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -802,7 +806,7 @@
    "home": "Brighton and Hove Albion",
    "away": "Ipswich Town",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -851,7 +855,7 @@
    "home": "Nottingham Forest",
    "away": "Everton",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -900,7 +904,7 @@
    "home": "Celta Vigo",
    "away": "Atlético Madrid",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -949,7 +953,7 @@
    "home": "Deportivo Alavés",
    "away": "Elche",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -998,7 +1002,7 @@
    "home": "Deportivo de A Coruña",
    "away": "Real Madrid",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -1047,7 +1051,7 @@
    "home": "Nacional de Madeira",
    "away": "Moreirense",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -1096,7 +1100,7 @@
    "home": "Santa Clara",
    "away": "Vitória de Guimarães",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -1145,7 +1149,7 @@
    "home": "Estrela Amadora",
    "away": "Marítimo",
    "finished_seen_at": null,
-   "previa": "IN_AGENDA",
+   "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
    "data": {
@@ -4538,9 +4542,9 @@
   "AGENDA:2026-12-20": {
    "dedupe_key": "AGENDA:2026-12-20",
    "pillar": "AGENDA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-20T11:00:45Z",
-   "updated_at": "2026-12-20T13:05:17Z",
+   "updated_at": "2026-12-20T14:10:41Z",
    "title": "Agenda del día",
    "priority_score": 72,
    "high": false,
@@ -4898,13 +4902,8 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [
-    "18138308332651712",
-    "18138308410651712",
-    "18138308461651712",
-    "18138308500651712"
-   ],
-   "ig_container": "18138308551651712",
+   "ig_children": [],
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -4914,7 +4913,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -6420,7 +6419,8 @@
   "fail:PREVIA:10002494154": "2026-12-19T15:46:24Z",
   "fail:PREVIA:10002494151": "2026-12-19T18:20:52Z",
   "breaker:PREVIA": "2026-12-19T18:20:52Z",
-  "fail:JORNADA:78:2026-12-19:10002508849": "2026-12-19T22:57:47Z"
+  "fail:JORNADA:78:2026-12-19:10002508849": "2026-12-19T22:57:47Z",
+  "fail:AGENDA:2026-12-20": "2026-12-20T14:10:41Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -6454,7 +6454,7 @@
    "opens_date_py": "2026-12-18"
   },
   "AGENDA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
