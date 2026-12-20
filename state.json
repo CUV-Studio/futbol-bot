@@ -1,18 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T03:40:33Z",
+ "updated_at": "2026-12-20T03:50:41Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001131,
+  "ia_costo_lista_usd": 0.001913,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:5439c6d89ebe881315db3502b20069ce3c84196f",
+    "reason": "caducado en cola"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 2
+  "news_classified": 3
  },
  "tasks": {
   "maintenance": {
@@ -4100,48 +4105,6 @@
    }
   },
   {
-   "dedupe_key": "NEWS:5439c6d89ebe881315db3502b20069ce3c84196f",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T03:49:50Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:5439c6d89ebe881315db3502b20069ce3c84196f",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T03:49:50Z",
-    "title": "0-3: La Juventus aleja mucho el sueño de la Roma",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "0-3: La Juventus aleja mucho el sueño de la Roma",
-     "summary": "La Juventus dio un golpe sobre la mesa en el Olímpico con una contundente victoria por 0-3 ante la Roma que deja muy tocadas las aspiraciones de los romanistas en la lucha por el campeonato en el primer partido sin Gasperini, sancionado. El conjunto turinés firmó una actuación de autoridad, castigó los errores locales y encadenó un triunfo que también permite a la Lazio sacar pecho. La Roma sumó su tercera derrota consecutiva y ve cómo se complica su pelea por el Scudetto.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Juventus",
-      "Roma",
-      "Lazio",
-      "Gasperini"
-     ],
-     "published": "2026-12-19T21:49:50Z",
-     "texto_fuente": "La Juventus dio un golpe sobre la mesa en el Olímpico con una contundente victoria por 0-3 ante la Roma que deja muy tocadas las aspiraciones de los romanistas en la\nLa Juventus dio un golpe sobre la mesa en el Olímpico con una contundente victoria por 0-3 ante la Roma que deja muy tocadas las aspiraciones de los romanistas en la lucha por el campeonato en el primer partido sin Gasperini, sancionado. El conjunto turinés firmó una actuación de autoridad, castigó los errores locales y encadenó un triunfo que también permite a la Lazio sacar pecho. La Roma sumó su tercera derrota consecutiva y ve cómo se complica su pelea por el Scudetto.\nLa Vecchia signora salió decidida a imponer su ley desde el inicio y encontró premio muy pronto. En el 17', Kolo Muani aprovechó un balón que quedó franco en el área después de una acción de ataque para adelantar a los visitantes a puerta vacía. El francés, que volvía al campeonato tras cumplir sanción, fue una pesadilla para la zaga romanista.\nAntes del descanso llegó el segundo mazazo: Svilar derribó a Cambiaso dentro del área y el colegiado señaló penalti. Woltemade asumió la responsabilidad en el 40' y engañó al guardameta para establecer el 0-2. La conexión entre el gigante alemán y Conceição, el pequeño de la sociedad ofensiva juventina, estaba llamada a marcar la noche.\nLa Roma intentó reaccionar tras el paso por vestuarios y encontró en Dybala a su principal argumento para recortar distancias. El argentino tuvo una ocasión clarísima en el mano a mano, pero Vicario le ganó la partida con una gran intervención. El guardameta volvió a aparecer poco después para frustrar también una llegada de Cristante y mantener a cero su portería.\nLos locales apretaron, pero la Juventus supo resistir y terminó de sentenciar a la contra. En el 78', Woltemade condujo una transición ofensiva y encontró a Conceição, que definió para colocar el definitivo 0-3 y redondear una actuación sobresaliente de los atacantes visitantes.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/serie-a/20261219/1004265111/juventus-aleja-sueno-roma.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/serie-a/20261219/1004265111/juventus-aleja-sueno-roma.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:8d03615eed7dd49eb51058b31838f566d69d5ef2",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -4299,6 +4262,46 @@
     "n_slides": 3,
     "meta": {
      "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-revelacion-jugue-esguince-clavicula-river-trofeodecampeones_0_54ZyLhJo7h.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:7271a36522fb2fb68c4383613c5065c9983f5053",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T09:38:44Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:7271a36522fb2fb68c4383613c5065c9983f5053",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T09:38:44Z",
+    "title": "Andrés Cubas: “Es una locura”",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Andrés Cubas: “Es una locura”",
+     "summary": "El equipo del volante mundialista paraguayo se consagró como el mejor al vencer en la final 1-0 al New England Revolution.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "lanacion"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Andrés Cubas",
+      "New England Revolution"
+     ],
+     "published": "2026-12-20T03:38:44Z",
+     "texto_fuente": "El equipo del volante mundialista paraguayo se consagró como el mejor al vencer en la final 1-0 al New England Revolution.\nAndrés Cubas se consagró cam­peón de la MLS Cup 2026 con el Vancouver Whitecaps tras vencer 1-0 al New England Revolution en la final disputada en el estadio BC Place, conquis­tando así el séptimo título oficial de su carrera profe­sional y otorgó al conjunto canadiense el primer título de liga en su historia.\nEl mediocampista de 30 años, mundialista con selección la paraguaya en Norteamérica 2026, fue pieza fundamental durante todo el año, integrando incluso el Once Ideal de la MLS y liderando la liga en quites ganados durante la temporada regular.\nEl defensor uruguayo Mathías Laborda anotó el único tanto del encuentro al minuto 63 tras conectar un centro raso de Emmanuel Sabbi.\nCubas fue titular, disputó los 90 minutos s y ganó el 100 % de sus duelos de entrada (4 de 4), además de registrar un corte pro­videncial dentro del área en los minutos finales ante Dor Turgeman para asegu­rar la victoria.\nCon esta conquista, el equipo liderado en el campo por Cubas y el alemán Tho­mas Müller se redimió de la final perdida la temporada anterior ante Inter Miami del estelar argentino Lio­nel Messi.\n“Increíble, el estadio, la gente, cómo se dio el par­tido, la verdad que es una locura”, manifestó el Motorcito en charla con “Apple TV”, el canal que tiene los derechos del evento. “Muy contento por todo el grupo, el trabajo que hicimos, es merecida esta victoria”, añadió.\nEl jugador de la Albirroja recordó el complicado momento que atravesaron el año pasado, cuando per­dieron la final ante el Inter Miami, y cómo lograron tomarse la revancha con esta consagración.\n“El año pasado estuvimos muy cerca, este año volvi­mos a intentar con todo, tenemos equipo, tenemos todo para seguir creciendo, creo que el trabajo en gene­ral de todos hace que Whi­tecaps este donde hoy está, así que muy contento”, valoró.\nCubas está en el Vancou­ver Whitecaps desde el 2022 y desde este tiempo logró conseguir tres campeonatos canadien­ses (2022, 2023 y 2024), dos títulos de campeón de Conferencia Oeste (2025, 2026) y ahora monarca de la MLS.",
+     "fuente": "La Nación",
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/20/andres-cubas-es-una-locura/",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/20/andres-cubas-es-una-locura/"
     }
    }
   },
@@ -5583,19 +5586,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-Jn8rrGx8MK67mQCk3tjkg+OuVFE\"",
-   "modified": "Sun, 20 Dec 2026 03:39:53 GMT",
+   "etag": "W/\"21bc7-dA+koZIo8DeFHi1VwC/uMHnMlDY\"",
+   "modified": "Sun, 20 Dec 2026 03:49:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-4AFYaMtNOLnJxY1qGt7sXy1e3k0\"",
+   "etag": "W/\"20b1-9HYxU1HWssL2KTn7CTWI8jpnmsU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "marca": {
@@ -5603,7 +5606,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "as": {
@@ -5611,7 +5614,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "espn": {
@@ -5627,7 +5630,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "as_int": {
@@ -5635,7 +5638,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5643,7 +5646,7 @@
    "modified": "Sun, 20 Dec 2026 03:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "bbc": {
@@ -5651,23 +5654,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-P/L3Vvx9b8oxeVGRQK4+cHAFqC8\"",
-   "modified": "Sun, 20 Dec 2026 03:37:20 GMT",
+   "etag": "W/\"10491-opXPThqsRxAZEBu5xwplAMiDovg\"",
+   "modified": "Sun, 20 Dec 2026 03:49:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86ef8-XmqQeawYayq/wCJkW4iJcLUt1Fk\"",
-   "modified": "Sun, 20 Dec 2026 03:38:37 GMT",
+   "etag": "W/\"8690c-D9s8CZeGUInT8o7Y9xQMq6uRu/w\"",
+   "modified": "Sun, 20 Dec 2026 03:45:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5675,7 +5678,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T03:40:31Z",
+   "last_try_at": "2026-12-20T03:50:39Z",
    "alerted": false
   }
  },
@@ -6102,7 +6105,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 63
+    "clasificacion": 64
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -11681,6 +11684,16 @@
    "title": "Pendiente de eventual traspaso de Bobadilla",
    "at": "2026-12-20T03:40:33Z",
    "status": "descartada"
+  },
+  {
+   "title": "Andrés Cubas: “Es una locura”",
+   "at": "2026-12-20T03:50:41Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Andrés Cubas: “Es una locura”",
+   "at": "2026-12-20T03:50:39Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
