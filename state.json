@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T13:52:33Z",
+ "updated_at": "2026-12-20T14:01:01Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.02274,
+  "ia_costo_lista_usd": 0.023489,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,7 +49,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 33
+  "news_classified": 34
  },
  "tasks": {
   "maintenance": {
@@ -63,7 +63,7 @@
    "last_attempt_at": "2026-12-20T10:30:56Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -138,7 +138,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5316,7 +5316,49 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-20",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-20T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-20",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-20T15:30:00Z",
+    "title": "Olimpia, primer campeón paraguayo de América",
+    "high": false,
+    "topic_key": "olimpia-libertadores-1979",
+    "entity": "club-olimpia",
+    "template": "historia",
+    "data": {
+     "tema": "Olimpia, primer campeón paraguayo de América",
+     "facts": [
+      "Olimpia ganó la Copa Libertadores de 1979.",
+      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+     ],
+     "fuente": "CONMEBOL - historial de la Copa Libertadores",
+     "foto": null,
+     "equipo": "Olimpia",
+     "entity": "club-olimpia",
+     "formato": "historia",
+     "fondos": [
+      "Club Olimpia 1979",
+      "Estadio Manuel Ferreira",
+      "Estadio Defensores del Chaco",
+      "Club Olimpia supporters"
+     ],
+     "topic_key": "olimpia-libertadores-1979"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -6262,19 +6304,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27aae-HqSghT9pkLP+9wUfCaM3Ae6kJcU\"",
-   "modified": "Sun, 20 Dec 2026 13:49:58 GMT",
+   "etag": "W/\"27aae-4ctU32dLuuffEZNENKXSPn8uExA\"",
+   "modified": "Sun, 20 Dec 2026 13:59:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24b4-DCopdREmpVxkAHmZlIPr/NeDwLA\"",
+   "etag": "W/\"24b4-rndncGL/bdN/Fa9YOMVF1eoQjE4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "marca": {
@@ -6282,15 +6324,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cd88-tHGQxFsPQvCNtplwa+Qr/6MXaSM\"",
+   "etag": "W/\"cd89-rI0w4IuefU3BxntTX/dFlF5SRAI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "espn": {
@@ -6306,23 +6348,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40bd-NM8Qh7Vj+O2TnCxqwnKzZtsXlAc\"",
+   "etag": "W/\"40be-c/6/AnsKBG1yRnfjMtxBtIKKYg8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d8ffd45895da10b633c36aa8499c5fb0\"",
-   "modified": "Sun, 20 Dec 2026 13:30:11 GMT",
+   "etag": "W/\"c689394be0160a3d9458559303cc6335\"",
+   "modified": "Sun, 20 Dec 2026 14:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "bbc": {
@@ -6330,31 +6372,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"13060-w78ZN8lBBwXKoFjHTMCFAFy4/I4\"",
-   "modified": "Sun, 20 Dec 2026 13:49:26 GMT",
+   "etag": "W/\"13060-yHPy9xeZ0HJ6hmpZhXCVMRZjGOM\"",
+   "modified": "Sun, 20 Dec 2026 14:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dfbc-/yJmIb90AJDZ4evdiF/bPSu9P2Q\"",
-   "modified": "Sun, 20 Dec 2026 13:51:26 GMT",
+   "etag": "W/\"8dfbc-FPgeD4f04ZjhLR1EJDWTTXcDcg0\"",
+   "modified": "Sun, 20 Dec 2026 13:59:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-20T13:52:29Z",
+   "last_try_at": "2026-12-20T14:00:50Z",
    "alerted": false
   }
  },
@@ -6781,7 +6823,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18
+    "clasificacion": 19
    }
   },
   "agotado": {},
@@ -12194,6 +12236,21 @@
   {
    "title": "La interacción entre Aguirre y un fan del Valencia con el fantasy de por medio: la reacción del mexicano no tiene pérdida",
    "at": "2026-12-20T13:51:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las claves de la elogiada gestión táctica de Flick en un Barça con diez",
+   "at": "2026-12-20T14:00:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Terzic quiere más: \"El mejor momento está esperándonos\"",
+   "at": "2026-12-20T14:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real se va de vacaciones ocho días antes de empezar a preparar el derbi ante Osasuna",
+   "at": "2026-12-20T14:00:50Z",
    "status": "descartada"
   }
  ],
