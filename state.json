@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T11:46:50Z",
+ "updated_at": "2026-12-20T11:50:38Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.016222,
+  "ia_costo_lista_usd": 0.016943,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,7 +49,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 24
+  "news_classified": 25
  },
  "tasks": {
   "maintenance": {
@@ -6212,15 +6212,15 @@
    "modified": "Sun, 20 Dec 2026 11:42:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22ca-NPy4lWjmxPuqmWlCGl/v4PjIACo\"",
+   "etag": "W/\"22e0-os6XRNOfp8lGbLrpBD13t0hzt3Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "marca": {
@@ -6228,7 +6228,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "as": {
@@ -6236,7 +6236,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "espn": {
@@ -6252,7 +6252,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "as_int": {
@@ -6260,7 +6260,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6268,7 +6268,7 @@
    "modified": "Sun, 20 Dec 2026 11:30:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "bbc": {
@@ -6276,23 +6276,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-176hbGUZF/CKsVbpChEPBcxrmF4\"",
-   "modified": "Sun, 20 Dec 2026 11:45:06 GMT",
+   "etag": "W/\"10f87-4fFWnGMGmzUd0oWR1zD2WvMKmvE\"",
+   "modified": "Sun, 20 Dec 2026 11:46:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b45b-6IBvInFW4xegpdWwM6fVMh7ved4\"",
-   "modified": "Sun, 20 Dec 2026 11:45:19 GMT",
+   "etag": "W/\"8b45b-ItNtDFbjqAevpJ29QxNxL4c13So\"",
+   "modified": "Sun, 20 Dec 2026 11:47:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -6300,7 +6300,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T11:46:48Z",
+   "last_try_at": "2026-12-20T11:50:35Z",
    "alerted": false
   }
  },
@@ -6727,7 +6727,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10
+    "clasificacion": 11
    }
   },
   "agotado": {},
@@ -12280,6 +12280,16 @@
   {
    "title": "Lamine ‘consigue’ un día más de vacaciones a la plantilla",
    "at": "2026-12-20T11:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El palo de Uvita Fernández al Ruso Zielinski: \"El técnico se equivocó bastante\"",
+   "at": "2026-12-20T11:50:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia no contempla la vuelta de Hugo Adrián Benítez",
+   "at": "2026-12-20T11:50:35Z",
    "status": "descartada"
   }
  ],
