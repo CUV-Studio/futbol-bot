@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T14:12:27Z",
+ "updated_at": "2026-12-20T14:22:31Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.026828,
+  "ia_costo_lista_usd": 0.030915,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -52,8 +52,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 35
+  "approvals_sent": 5,
+  "news_classified": 36
  },
  "tasks": {
   "maintenance": {
@@ -5425,51 +5425,137 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:olimpia-libertadores-1979:2026-12-20": {
    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-20",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-20T14:22:11Z",
+   "updated_at": "2026-12-20T14:22:22Z",
+   "title": "Olimpia, primer campeón paraguayo de América",
    "priority_score": 40,
-   "expires_at": "2026-12-20T15:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-20",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-20T15:30:00Z",
-    "title": "Olimpia, primer campeón paraguayo de América",
-    "high": false,
-    "topic_key": "olimpia-libertadores-1979",
+   "expires_at": "2026-12-20T15:30:00Z",
+   "topic_key": "olimpia-libertadores-1979",
+   "entity": "club-olimpia",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Olimpia y la gloria continental en 1979",
+      "cuerpo": "El camino del Decano para alcanzar la cima de América y coronar una temporada que marcó al fútbol paraguayo.",
+      "dato_destacado": "1979"
+     },
+     {
+      "titulo": "El primer festejo en Asunción",
+      "cuerpo": "En el partido de ida de la final, Olimpia superó 2-0 a Boca Juniors como local.",
+      "dato_destacado": "2-0"
+     },
+     {
+      "titulo": "La consagración en Buenos Aires",
+      "cuerpo": "El empate 0-0 selló la serie decisiva y le aseguró el título de la Copa Libertadores.",
+      "dato_destacado": "0-0"
+     },
+     {
+      "titulo": "Un logro inédito para el país",
+      "cuerpo": "Olimpia se convirtió en el primer club paraguayo en levantar la Copa Libertadores.",
+      "dato_destacado": "Primero"
+     },
+     {
+      "titulo": "Campeón del mundo",
+      "cuerpo": "Ese mismo ciclo cerró con la conquista de la Copa Intercontinental ante el Malmö de Suecia.",
+      "dato_destacado": "Intercontinental"
+     }
+    ],
+    "caption": "Olimpia fue el primer club paraguayo en ganar la Copa Libertadores en 1979.\n\nEn la final superó a Boca Juniors con un 2-0 en Asunción y un 0-0 en Buenos Aires.\n\nEse mismo ciclo levantó también la Copa Intercontinental frente al Malmö de Suecia.",
+    "hashtags": [
+     "Olimpia",
+     "CopaLibertadores",
+     "FútbolParaguayo",
+     "BocaJuniors",
+     "CopaIntercontinental"
+    ],
+    "datos_usados": [
+     "Olimpia ganó la Copa Libertadores de 1979",
+     "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires",
+     "Fue el primer club paraguayo en ganar la Copa Libertadores",
+     "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia"
+    ]
+   },
+   "data": {
+    "tema": "Olimpia, primer campeón paraguayo de América",
+    "facts": [
+     "Olimpia ganó la Copa Libertadores de 1979.",
+     "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
+     "Fue el primer club paraguayo en ganar la Copa Libertadores.",
+     "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa Libertadores",
+    "foto": null,
+    "equipo": "Olimpia",
     "entity": "club-olimpia",
-    "template": "historia",
-    "data": {
-     "tema": "Olimpia, primer campeón paraguayo de América",
-     "facts": [
-      "Olimpia ganó la Copa Libertadores de 1979.",
-      "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires.",
-      "Fue el primer club paraguayo en ganar la Copa Libertadores.",
-      "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia."
-     ],
-     "fuente": "CONMEBOL - historial de la Copa Libertadores",
-     "foto": null,
-     "equipo": "Olimpia",
-     "entity": "club-olimpia",
-     "formato": "historia",
-     "fondos": [
-      "Club Olimpia 1979",
-      "Estadio Manuel Ferreira",
-      "Estadio Defensores del Chaco",
-      "Club Olimpia supporters"
-     ],
-     "topic_key": "olimpia-libertadores-1979"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
+    "formato": "historia",
+    "fondos": [
+     "Club Olimpia 1979",
+     "Estadio Manuel Ferreira",
+     "Estadio Defensores del Chaco",
+     "Club Olimpia supporters"
+    ],
+    "topic_key": "olimpia-libertadores-1979"
+   },
+   "caption_ig": "Olimpia fue el primer club paraguayo en ganar la Copa Libertadores en 1979.\n\nEn la final superó a Boca Juniors con un 2-0 en Asunción y un 0-0 en Buenos Aires.\n\nEse mismo ciclo levantó también la Copa Intercontinental frente al Malmö de Suecia.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Olimpia #CopaLibertadores #FútbolParaguayo #BocaJuniors #CopaIntercontinental\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); Hazaña17, Erodriguez1891 (CC BY-SA 4.0); Renato Patinhas (CC BY 3.0) · Wikimedia Commons",
+   "caption_fb": "Olimpia fue el primer club paraguayo en ganar la Copa Libertadores en 1979.\n\nEn la final superó a Boca Juniors con un 2-0 en Asunción y un 0-0 en Buenos Aires.\n\nEse mismo ciclo levantó también la Copa Intercontinental frente al Malmö de Suecia.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Olimpia #CopaLibertadores #FútbolParaguayo\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); Hazaña17, Erodriguez1891 (CC BY-SA 4.0); Renato Patinhas (CC BY 3.0) · Wikimedia Commons",
+   "ref": "AC0B",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-20/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-20/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-20/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-20/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-libertadores-1979_2026-12-20/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/HIST-olimpia-libertadores-1979-2026-12-20/1-1797776542.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/HIST-olimpia-libertadores-1979-2026-12-20/2-1797776544.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/HIST-olimpia-libertadores-1979-2026-12-20/3-1797776545.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/HIST-olimpia-libertadores-1979-2026-12-20/4-1797776546.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/HIST-olimpia-libertadores-1979-2026-12-20/5-1797776548.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "ac0b7cd544a5",
+   "approval_msg_id": 1473,
+   "approval_sent_at": "2026-12-20T14:22:31Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -6415,19 +6501,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27aae-mwsfzYklR1NMVIxph/P4r0gNUvU\"",
-   "modified": "Sun, 20 Dec 2026 14:09:12 GMT",
+   "etag": "W/\"283f1-Q0H3JZ4usRodHb0nPrP7ST48ZBs\"",
+   "modified": "Sun, 20 Dec 2026 14:17:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"259a-PXU1vJndHT66F9BVY/iTuEOgnHk\"",
+   "etag": "W/\"2573-WHNxRzcLrj26XYMkeOWk1tt49wo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "marca": {
@@ -6435,15 +6521,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cd92-G/20exRRvKGQprS7fY6bHnKhjHY\"",
+   "etag": "W/\"cd99-gP9WgDDPBy6o1ifaUTtInrP5BGk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "espn": {
@@ -6459,15 +6545,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40be-c/6/AnsKBG1yRnfjMtxBtIKKYg8\"",
+   "etag": "W/\"40be-+e3TS+uKlM7hACVWITsy9BOgZG8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6475,7 +6561,7 @@
    "modified": "Sun, 20 Dec 2026 14:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "bbc": {
@@ -6483,23 +6569,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"13060-MkJoDfzhg79ObcibfNrs4jbKqtk\"",
-   "modified": "Sun, 20 Dec 2026 14:07:41 GMT",
+   "etag": "W/\"139a3-mGmTZI0GLaK/D6Y8v/CNAEcBQXk\"",
+   "modified": "Sun, 20 Dec 2026 14:19:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c5a8-m2Ah7MpPIjG9vU8xqIAhiBv/hpg\"",
-   "modified": "Sun, 20 Dec 2026 14:06:27 GMT",
+   "etag": "W/\"8cb91-jBEAHWKUz3tiUDcPUBNswDez01Y\"",
+   "modified": "Sun, 20 Dec 2026 14:17:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -6507,7 +6593,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T14:10:42Z",
+   "last_try_at": "2026-12-20T14:20:28Z",
    "alerted": false
   }
  },
@@ -6935,10 +7021,10 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 20
+    "clasificacion": 21
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 4
    }
   },
   "agotado": {},
@@ -7064,42 +7150,6 @@
   }
  ],
  "ai_cache": {
-  "4bf5a07c44ea4a44017209beab915b451ab5ea90": {
-   "at": "2026-12-13T21:10:50.114960+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Triunfo en casa",
-      "cuerpo": "Crystal Palace venció 2 a 1 al Manchester United en la Fecha 15 de la Premier League.",
-      "dato_destacado": "Crystal Palace 2 - 1 Manchester United"
-     },
-     {
-      "titulo": "Acciones del encuentro",
-      "cuerpo": "Jean-Philippe Mateta anotó el gol para el local con asistencia de Darío Osorio.",
-      "dato_destacado": "Minuto 35"
-     },
-     {
-      "titulo": "Posiciones actuales",
-      "cuerpo": "Arsenal lidera la tabla con 31 puntos, seguido por Manchester City con 28 unidades.",
-      "dato_destacado": "Arsenal puntero"
-     }
-    ],
-    "caption": "Gran victoria del Crystal Palace en la Premier League. El equipo se quedó con los tres puntos tras un partidazo. ¿Qué te pareció el rendimiento de los equipos?",
-    "hashtags": [
-     "CrystalPalace",
-     "ManchesterUnited",
-     "PremierLeague",
-     "FutbolIngles",
-     "Fecha15"
-    ],
-    "datos_usados": [
-     "Crystal Palace 2 Manchester United 1",
-     "Gol de Jean-Philippe Mateta asistido por Darío Osorio en el minuto 35",
-     "Arsenal líder con 31 puntos y Manchester City segundo con 28"
-    ]
-   }
-  },
   "87bed9d8e99cd338f752ac38df136f99260a2f99": {
    "at": "2026-12-13T22:10:50.601509+00:00",
    "pieza": {
@@ -8520,60 +8570,57 @@
      "Fecha y hora: domingo 20/12 a las 12:15"
     ]
    }
+  },
+  "cc66ad0f0f2a7705717b9f6ea8f6e1b9494f5efc": {
+   "at": "2026-12-20T14:22:11.242263+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Olimpia y la gloria continental en 1979",
+      "cuerpo": "El camino del Decano para alcanzar la cima de América y coronar una temporada que marcó al fútbol paraguayo.",
+      "dato_destacado": "1979"
+     },
+     {
+      "titulo": "El primer festejo en Asunción",
+      "cuerpo": "En el partido de ida de la final, Olimpia superó 2-0 a Boca Juniors como local.",
+      "dato_destacado": "2-0"
+     },
+     {
+      "titulo": "La consagración en Buenos Aires",
+      "cuerpo": "El empate 0-0 selló la serie decisiva y le aseguró el título de la Copa Libertadores.",
+      "dato_destacado": "0-0"
+     },
+     {
+      "titulo": "Un logro inédito para el país",
+      "cuerpo": "Olimpia se convirtió en el primer club paraguayo en levantar la Copa Libertadores.",
+      "dato_destacado": "Primero"
+     },
+     {
+      "titulo": "Campeón del mundo",
+      "cuerpo": "Ese mismo ciclo cerró con la conquista de la Copa Intercontinental ante el Malmö de Suecia.",
+      "dato_destacado": "Intercontinental"
+     }
+    ],
+    "caption": "Olimpia fue el primer club paraguayo en ganar la Copa Libertadores en 1979.\n\nEn la final superó a Boca Juniors con un 2-0 en Asunción y un 0-0 en Buenos Aires.\n\nEse mismo ciclo levantó también la Copa Intercontinental frente al Malmö de Suecia.",
+    "hashtags": [
+     "Olimpia",
+     "CopaLibertadores",
+     "FútbolParaguayo",
+     "BocaJuniors",
+     "CopaIntercontinental"
+    ],
+    "datos_usados": [
+     "Olimpia ganó la Copa Libertadores de 1979",
+     "En la final venció a Boca Juniors: 2-0 en Asunción y 0-0 en Buenos Aires",
+     "Fue el primer club paraguayo en ganar la Copa Libertadores",
+     "Ese mismo ciclo Olimpia también ganó la Copa Intercontinental ante el Malmö de Suecia"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-20T14:05:24Z",
  "recent_titles": [
-  {
-   "title": "El máximo goleador español está en Castellón",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis vuelve a Castalia con un viejo recuerdo copero: el Castellón ya le eliminó en 1973",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ceuta - Eibar: TV, horario y cómo ver LaLiga Hypermotion online",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Marañón telefoneó a Puado: “Yo también fallé penaltis”",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La tajante frase de Wanchope Ábila sobre la final de Madrid: \"Es escandalosamente peor descender\"",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Correa se sumó a una campaña: \"No uses más perro como insulto\"",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sergio Lobera: “Si algo han demostrado los jugadores es que creen”",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Angelito Arcos, de Maradona a Simeone",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aguirre, ambicioso: “Espero seguir avanzando en esta Copa que mola”",
-   "at": "2026-12-18T14:11:06Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Europa: una Vila ‘matagigantes’",
-   "at": "2026-12-18T14:11:02Z",
-   "status": "descartada"
-  },
   {
    "title": "El Real Madrid cumple dos años sin títulos",
    "at": "2026-12-18T14:30:52Z",
@@ -12343,6 +12390,16 @@
    "title": "Con Rulli a la espera de una oportunidad en el Manchester City, Maresca bancó a Donnarumma pese a sus errores",
    "at": "2026-12-20T14:10:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "El histórico récord que igualó Santiago Beltrán en el arco de River en Córdoba",
+   "at": "2026-12-20T14:20:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los futbolistas que se marchan del 2 de Mayo",
+   "at": "2026-12-20T14:20:28Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -13122,7 +13179,11 @@
   "BARCELONA-ATLETICO MEDELLIN (16770387326).jpg": "2026-12-19",
   "BARCELONA-ATLETICO MEDELLIN (16608672958).jpg": "2026-12-19",
   "propia:rai-nascimento/20261219-111343-AQADaw1r.jpg": "2026-12-19",
-  "Trofeo Cidade de Vigo 1998, Celta - Fiorentina.jpg": "2026-12-20"
+  "Trofeo Cidade de Vigo 1998, Celta - Fiorentina.jpg": "2026-12-20",
+  "Hinchada de Olimpia 27-3-2011.jpg": "2026-12-20",
+  "Fachada del estadio.jpg": "2026-12-20",
+  "Olimpia campeón Clausura 2015 - Celebración.jpg": "2026-12-20",
+  "Patinhas esteve aqui - Estadio do Olimpia 5 - panoramio.jpg": "2026-12-20"
  },
  "visual_feedback": {
   "partido": {
