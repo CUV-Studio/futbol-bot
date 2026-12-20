@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T19:37:42Z",
+ "updated_at": "2026-12-20T19:40:43Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
@@ -959,12 +959,12 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T19:10:32Z",
+   "last_poll_at": "2026-12-20T19:40:38Z",
    "kickoff_utc": "2026-12-20T17:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Deportivo Alavés",
    "away": "Elche",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-20T19:40:38Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-20",
@@ -1155,9 +1155,9 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T19:40:38Z",
    "kickoff_utc": "2026-12-20T18:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Estrela Amadora",
    "away": "Marítimo",
    "finished_seen_at": null,
@@ -7185,24 +7185,42 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
+    "pilar": "NOTICIA",
+    "titulo": "Golazo de Diego Gómez contra el Ipswich de Enciso",
+    "r": "no",
+    "at": "2026-12-20T19:37:38Z",
+    "ents": [
+     "diego gomez",
+     "ipswich",
+     "enciso"
+    ],
+    "feeds": [
+     "abc_deportes"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22704-iudSfPIga5l9VtO86tP2ItpvqYE\"",
-   "modified": "Sun, 20 Dec 2026 19:35:22 GMT",
+   "etag": "W/\"22704-dvYx+pOopVU2bLphh9tHa/Q0vss\"",
+   "modified": "Sun, 20 Dec 2026 19:39:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21af-Ftxy+EpSj6z3QcvdgNUPNwAbNF0\"",
+   "etag": "W/\"21af-Mi62N0jaJ79WIB8NKISj/fNZ5FY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "marca": {
@@ -7210,7 +7228,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "as": {
@@ -7218,7 +7236,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "espn": {
@@ -7234,7 +7252,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "as_int": {
@@ -7242,7 +7260,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7250,7 +7268,7 @@
    "modified": "Sun, 20 Dec 2026 19:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "bbc": {
@@ -7258,7 +7276,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -7266,15 +7284,15 @@
    "modified": "Sun, 20 Dec 2026 19:37:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8dd2a-BbGn6x0xuMUW3sr8vKGRCUh6z8g\"",
-   "modified": "Sun, 20 Dec 2026 19:36:24 GMT",
+   "etag": "W/\"8dd2a-3ZjKVceCgAnJkVr3C3haS1GwQTg\"",
+   "modified": "Sun, 20 Dec 2026 19:38:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -7282,7 +7300,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T19:37:39Z",
+   "last_try_at": "2026-12-20T19:40:40Z",
    "alerted": false
   }
  },
