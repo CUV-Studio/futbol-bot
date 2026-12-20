@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T18:03:41Z",
+ "updated_at": "2026-12-20T18:10:50Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.054845,
+  "ia_costo_lista_usd": 0.055658,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -61,7 +61,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 67
+  "news_classified": 68
  },
  "tasks": {
   "maintenance": {
@@ -759,7 +759,7 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-20T18:10:33Z",
    "kickoff_utc": "2026-12-20T16:30:00Z",
    "status": "2H",
    "home": "Arsenal",
@@ -1053,14 +1053,14 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-20T18:03:33Z",
+   "last_poll_at": "2026-12-20T18:10:33Z",
    "kickoff_utc": "2026-12-20T15:30:00Z",
    "status": "FT",
    "home": "Nacional de Madeira",
    "away": "Moreirense",
    "finished_seen_at": "2026-12-20T18:03:33Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002514061,
@@ -1197,233 +1197,6 @@
   }
  },
  "jobs": {
-  "NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c": {
-   "dedupe_key": "NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-18T15:42:52Z",
-   "updated_at": "2026-12-18T18:10:29Z",
-   "title": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
-   "priority_score": 77,
-   "high": false,
-   "expires_at": "2026-12-18T22:00:46Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Boca apunta a Alan Franco para 2027",
-      "cuerpo": "El lateral derecho y volante ecuatoriano está en la carpeta de Juan Román Riquelme y el Vasco Arruabarrena.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Experiencia y pasado argentino",
-      "cuerpo": "Alan Franco tiene 28 años, es jugador de la selección de Ecuador, pasó por Talleres y juega en Atlético Mineiro.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Su situación contractual",
-      "cuerpo": "Su contrato con el club brasileño vence el 31 de diciembre de 2027 y aún no hubo conversaciones formales.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Alan Franco, el ecuatoriano de 28 años que juega en Atlético Mineiro, es el nuevo nombre que Boca tiene en carpeta para…\nla temporada 2027. El cuerpo técnico lo apunta para reforzar el lateral derecho de cara a la Copa Libertadores. Por ahora no hubo charlas formales por el jugador de selección.",
-    "hashtags": [
-     "BocaJuniors",
-     "AlanFranco",
-     "CopaLibertadores",
-     "AtléticoMineiro",
-     "FútbolArgentino"
-    ],
-    "datos_usados": [
-     "Alan Franco es el jugador apuntado por Boca para el 2027",
-     "Tiene 28 años y es de la selección de Ecuador",
-     "Su contrato con Atlético Mineiro vence el 31 de diciembre de 2027",
-     "Aún no hubo conversaciones formales ni cotización"
-    ]
-   },
-   "data": {
-    "title": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
-    "summary": "Riquelme y el Vasco anoltaron en la carpeta a un jugador de selección con experiencia mundialista y pasado en el país. Su situación contractual y las chances de sumarlo para la Libertadores.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "ole"
-    ],
-    "categoria": "otro",
-    "entidades": [
-     "Libertadores"
-    ],
-    "published": "2026-12-18T14:43:50Z",
-    "texto_fuente": "Riquelme y el Vasco anotaron en la carpeta a un jugador de selección con experiencia mundialista y pasado en el país. Su situación contractual y las chances de sumarlo para la Libertadores.\nFoto: Fernando de la Orden / Enviado Especial - Juan Román Riquelme. El plantel Boca campeón Copa Sudamericana 2026 parte rumbo a Buenos Aires desde Barranquilla Colombia 22-11-2026 FTP CLARIN _FER6244_1.JPG Z DelaOrden\nMientras Juan Román Riquelme avanza en las negociaciones por Francisco Álvarez y Matías Galarza, las prioridades de Rodolfo Arruabarrena para este mercado de pases de cara a la temporada 2027 con Copa Libertadores incluida, Boca sumó otro nombre a la lista de posibles refuerzos . Y tiene una particularidad: se perdió por suspensión la final de la Copa Sudamericana que el Xeneize le ganó a Atlético Mineiro en Barranquilla. Se trata de Alan Franco , futbolista de la selección de Ecuador .\nEl ecuatoriano de 28 años es el apuntado por el cuerpo técnico para sumar una alternativa a Leandro Lozano y Dylan Gorosito en el lateral derecho . Si bien es volante central de origen, Eduardo Domínguez lo utilizó en diferentes oportunidades como marcador de punta, incluso en los dos partidos de la semifinal de la Sudamericana ante Montevideo City Torque. Fue expulsado por doble amonestación en la revancha y no pudo disputar la final ante Boca en Barranquilla.\nSurgido de Independiente del Valle, Franco llegó a Atlético Mineiro en 2020, tuvo pasos a préstamo por Charlotte FC, de la MLS, y Talleres de Córdoba, y regresó al conjunto brasileño a mediados de 2023. Con seis títulos en el Galo y experiencia mundialista con la selección de Ecuador, donde fue compañero de nada menos que Enner Valencia, su polifuncionalidad y su conocimiento del fútbol argentino seducen al Vasco .\nAhora bien, ¿cómo es su situación contractual en Brasil? Franco entra en el último año de su contrato con Mineiro , que vence el 31 de diciembre de 2027. Según informan algunos medios brasileños, la intención del club es retenerlo por la importancia que tiene para el Barba Domínguez, aunque no descarta negociarlo ante una oferta atractiva , que en este caso podría ser de Boca.\nEso sí, por el momento, todavía no hubo conversaciones formales ni se conoce una cotización por el ecuatoriano. Con Álvarez y Galarza como prioridades, Franco es el nombre que tiene en carpeta Arruabarrena para reforzar el lateral derecho .\nEl Mineiro quedó con 10 a los 75 minutos de la semifinal frente al City Torque.\nComentar las",
-    "fuente": "Olé",
-    "link": "https://www.ole.com.ar/boca-juniors/alan-franco-ecuatoriano-atletico-mineiro-refuerzo-boca-copa-libertadores-2027_0_rgc0c5PABZ.html",
-    "women": false
-   },
-   "caption_ig": "Alan Franco, el ecuatoriano de 28 años que juega en Atlético Mineiro, es el nuevo nombre que Boca tiene en carpeta para…\nla temporada 2027. El cuerpo técnico lo apunta para reforzar el lateral derecho de cara a la Copa Libertadores. Por ahora no hubo charlas formales por el jugador de selección.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Olé\n\n#BocaJuniors #AlanFranco #CopaLibertadores #AtléticoMineiro #FútbolArgentino\n\n📷 Foto (editada): Jmmuguerza (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Alan Franco, el ecuatoriano de 28 años que juega en Atlético Mineiro, es el nuevo nombre que Boca tiene en carpeta para…\nla temporada 2027. El cuerpo técnico lo apunta para reforzar el lateral derecho de cara a la Copa Libertadores. Por ahora no hubo charlas formales por el jugador de selección.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Olé\n\n#BocaJuniors #AlanFranco #CopaLibertadores\n\n📷 Foto (editada): Jmmuguerza (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "1FA9",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_3edb541128a6252e68b7e970fb644d8e64989c1c/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_3edb541128a6252e68b7e970fb644d8e64989c1c/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_3edb541128a6252e68b7e970fb644d8e64989c1c/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/NEWS-3edb541128a6252e68b7e970fb644d8e64989c1c/1-1797608576.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/NEWS-3edb541128a6252e68b7e970fb644d8e64989c1c/2-1797608577.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/NEWS-3edb541128a6252e68b7e970fb644d8e64989c1c/3-1797608579.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_attempts_date_py": "2026-12-18",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "1fa9d9e7e93a",
-   "approval_msg_id": 1261,
-   "approval_sent_at": "2026-12-18T15:43:03Z",
-   "approval_decided_at": "2026-12-18T16:00:46Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
-  "HIST:olimpia-tres-libertadores:2026-12-18": {
-   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-18",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-18T17:01:20Z",
-   "updated_at": "2026-12-18T18:10:31Z",
-   "title": "Olimpia y sus tres Libertadores",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-18T18:30:00Z",
-   "topic_key": "olimpia-tres-libertadores",
-   "entity": "club-olimpia",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres Copas Libertadores",
-      "cuerpo": "Olimpia es el club paraguayo con más títulos en esta competición internacional.",
-      "dato_destacado": "3"
-     },
-     {
-      "titulo": "El inicio de la gloria",
-      "cuerpo": "El club paraguayo conquistó su primera Copa Libertadores en el año 1979.",
-      "dato_destacado": "1979"
-     },
-     {
-      "titulo": "La segunda conquista",
-      "cuerpo": "Los hinchas celebraron una nueva consagración internacional en 1990.",
-      "dato_destacado": "1990"
-     },
-     {
-      "titulo": "La consagración en penales",
-      "cuerpo": "En 2002 se impuso ante São Caetano de Brasil para levantar el trofeo.",
-      "dato_destacado": "2002"
-     }
-    ],
-    "caption": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆",
-    "hashtags": [
-     "Olimpia",
-     "CopaLibertadores",
-     "FútbolParaguayo",
-     "Conmebol",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-     "En 2002 se consagró por penales ante São Caetano de Brasil.",
-     "Es el club paraguayo con más Copas Libertadores."
-    ]
-   },
-   "data": {
-    "tema": "Olimpia y sus tres Libertadores",
-    "facts": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-     "En 2002 se consagró por penales ante São Caetano de Brasil.",
-     "Es el club paraguayo con más Copas Libertadores."
-    ],
-    "fuente": "CONMEBOL - historial de la Copa Libertadores",
-    "foto": null,
-    "equipo": "Olimpia",
-    "entity": "club-olimpia",
-    "formato": "dato",
-    "fondos": [
-     "Club Olimpia supporters",
-     "Estadio Manuel Ferreira",
-     "Club Olimpia 2002",
-     "Estadio Defensores del Chaco"
-    ],
-    "topic_key": "olimpia-tres-libertadores"
-   },
-   "caption_ig": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Olimpia #CopaLibertadores #FútbolParaguayo #Conmebol #Historia\n\n📷 Fotos (editadas): El Gráfico (Public domain); Hazaña17 (CC BY-SA 4.0); Renato Patinhas (CC BY 3.0) · Wikimedia Commons",
-   "caption_fb": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Olimpia #CopaLibertadores #FútbolParaguayo\n\n📷 Fotos (editadas): El Gráfico (Public domain); Hazaña17 (CC BY-SA 4.0); Renato Patinhas (CC BY 3.0) · Wikimedia Commons",
-   "ref": "D95E",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-18/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-18/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-18/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-18/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-18/1-1797613287.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-18/2-1797613289.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-18/3-1797613290.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-18/HIST-olimpia-tres-libertadores-2026-12-18/4-1797613292.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "d95e06b20266",
-   "approval_msg_id": 1268,
-   "approval_sent_at": "2026-12-18T17:02:09Z",
-   "approval_decided_at": "2026-12-18T17:07:55Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "diseno",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "MONITOR:sportivo-luqueno:fichajes:20261218": {
    "dedupe_key": "MONITOR:sportivo-luqueno:fichajes:20261218",
    "pillar": "HISTORIA_DATO",
@@ -6001,6 +5774,138 @@
    }
   },
   {
+   "dedupe_key": "POST:10002514061",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-21T00:03:33Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002514061",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-21T00:03:33Z",
+    "title": "Nacional de Madeira 1-1 Moreirense",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002514061,
+     "status": "FT",
+     "kickoff_utc": "2026-12-20T15:30:00Z",
+     "hora_py": "12:30",
+     "fecha_py": "domingo 20/12",
+     "date_py": "2026-12-20",
+     "venue": "Estádio da Madeira",
+     "city": null,
+     "league": {
+      "id": 94,
+      "name": "Portuguese Primeira Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+      "round": "Fecha 15",
+      "season": "2026-2027",
+      "country": "Portugal"
+     },
+     "home": {
+      "id": 134109,
+      "name": "Nacional de Madeira",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/1ln5fe1628850538.png"
+     },
+     "away": {
+      "id": 134112,
+      "name": "Moreirense",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/yrquxu1471878153.png"
+     },
+     "goals": {
+      "home": 1,
+      "away": 1
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "2",
+       "type": "goal",
+       "player": "Leonardo Vonic",
+       "team": "away",
+       "assist": "Álvaro Martínez Navarro"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "37",
+       "player": "Williams Kokolo",
+       "team": "home"
+      },
+      {
+       "minute": "41",
+       "player": "José Lima Cardoso",
+       "team": "home"
+      },
+      {
+       "minute": "45",
+       "player": "Leonardo Vonic",
+       "team": "away"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Porto",
+       "team_id": 134114,
+       "points": 40,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Benfica",
+       "team_id": 134108,
+       "points": 37,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Sporting CP",
+       "team_id": 135708,
+       "points": 30,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Santa Clara",
+       "team_id": 136192,
+       "points": 25,
+       "played": 14,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Gil Vicente",
+       "team_id": 134113,
+       "points": 24,
+       "played": 15,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002514061
+    }
+   }
+  },
+  {
    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-20",
    "pillar": "HISTORIA_DATO",
    "priority_score": 40,
@@ -7152,15 +7057,15 @@
    "modified": "Sun, 20 Dec 2026 18:02:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2479-1A6UU9uDeibBDt3sD33Si9nldUg\"",
+   "etag": "W/\"2479-7nNSgfj5cArIVw3rCmHOVFqjt54\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "marca": {
@@ -7168,15 +7073,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"afa1-ttDbya3m4X3VMjGyVtzEyv51Wg8\"",
+   "etag": "W/\"b102-HDRwlmBvjjnkT/kdCnIZBmA8Q/c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "espn": {
@@ -7192,7 +7097,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "as_int": {
@@ -7200,7 +7105,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7208,7 +7113,7 @@
    "modified": "Sun, 20 Dec 2026 18:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "bbc": {
@@ -7216,31 +7121,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-VZykosSuHvwbRpUBoDbUBqVkxyU\"",
-   "modified": "Sun, 20 Dec 2026 17:59:33 GMT",
+   "etag": "W/\"e597-P+0riGmE47jA0F6AU3QvLsXhlws\"",
+   "modified": "Sun, 20 Dec 2026 18:10:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"901bb-izjsAnIJdPWLNpG2F1Lhb0kET0g\"",
-   "modified": "Sun, 20 Dec 2026 18:00:36 GMT",
+   "etag": "W/\"901bb-OYixVjLbaZigMw+znyj0Aumxxtg\"",
+   "modified": "Sun, 20 Dec 2026 18:10:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T18:03:36Z",
+   "last_try_at": "2026-12-20T18:10:45Z",
    "alerted": false
   }
  },
@@ -7458,7 +7363,7 @@
    ]
   },
   "94": {
-   "date_py": "2026-12-19",
+   "date_py": "2026-12-20",
    "raw": [
     {
      "league": {
@@ -7512,12 +7417,12 @@
         {
          "rank": 5,
          "team": {
-          "id": 134387,
-          "name": "Arouca"
+          "id": 134113,
+          "name": "Gil Vicente"
          },
-         "points": 22,
+         "points": 24,
          "all": {
-          "played": 14
+          "played": 15
          }
         }
        ]
@@ -7669,7 +7574,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 34
+    "clasificacion": 35
    },
    "gemini-3.8-flash": {
     "redaccion": 8
@@ -13187,6 +13092,21 @@
   {
    "title": "'Things are just not going our way' - Frank on Sunderland draw",
    "at": "2026-12-20T18:03:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone: “La exigencia en el Atlético tiene que estar... en todos los ámbitos, claro”",
+   "at": "2026-12-20T18:10:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Castilla vuelve a marcar... y el Castilla vuelve a ganar",
+   "at": "2026-12-20T18:10:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
+   "at": "2026-12-20T18:10:45Z",
    "status": "descartada"
   }
  ],
