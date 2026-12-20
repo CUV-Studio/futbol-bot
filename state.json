@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T02:10:35Z",
+ "updated_at": "2026-12-20T02:20:36Z",
  "daily": {
   "date_py": "2026-12-19",
   "published_count": 8,
   "published_high_post": 3,
   "last_published_at": "2026-12-19T23:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.100464,
+  "ia_costo_lista_usd": 0.10126,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -89,11 +89,15 @@
    {
     "key": "NEWS:85acbbfb7d387e3fe399adc89a3cf171c726a747",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "POST:10002514067",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 12,
-  "news_classified": 112
+  "news_classified": 113
  },
  "tasks": {
   "maintenance": {
@@ -700,7 +704,7 @@
    "away": "Gil Vicente",
    "finished_seen_at": "2026-12-19T20:20:35Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-19",
    "data": {
     "fixture_id": 10002514067,
@@ -4452,6 +4456,47 @@
    }
   },
   {
+   "dedupe_key": "NEWS:bde3a55d16ece21c3df3048dc36fefb9b4cbf109",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-20T08:13:32Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:bde3a55d16ece21c3df3048dc36fefb9b4cbf109",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-20T08:13:32Z",
+    "title": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
+     "summary": "Luego de la consagración en el Trofeo de Campeones, el zaguero contó que disputó la final ante Belgrano lesionado.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Nicolás Otamendi",
+      "River Plate",
+      "Belgrano"
+     ],
+     "published": "2026-12-20T02:13:32Z",
+     "texto_fuente": "Luego de la consagración en el Trofeo de Campeones, el zaguero contó que disputó la final ante Belgrano lesionado.\nOtamendi reveló que jugó lesionado (REUTERS/Ivana Maritano).\n\"Uno siempre quiere estar, más en estos partidos\". Nicolás Otamendi se asentó como el General de River . El zaguero es el principal líder en el vestuario, algo que deja en claro partido a partido. Y justamente, en la final del Trofeo de Campeones , volvió a dar un ejemplo de eso ya que reveló que jugó lesionado.\nY es que, justamente, Otamendi cerró un buen partido debido a que en ningún momento le permitió a Lucas Passerini jugar cómodo, a quien definió \"como un tanque\". Y es ahí que contó que \"encima jugué con una pequeña fisura en la clavícula, estaba complicado el hombro. Tenía un esguince en la clavícula\", reveló en diálogo con ESPN.\nPero claro, el central dijo que eligió jugar porque \"son finales y uno quiere estar, ayudar a mis compañeros... Este es un equipo competitivo y tenemos que pensar siempre en dar el máximo\", agregó.\nOtamendi sufrió este esguince durante la final del Clausura ante Rosario Central, encuentro en el que, luego de un forcejeo, se lo vio con molestias en el hombro e, incluso, en algunos momentos corrió con un brazo inmovilizado.\nCon esto, en River hubo dos jugadores que disputaron el partido ante Belgrano lesionados. Y es que además de Otamendi, Montiel nuevamente jugó lesionado. El lateral fue duda hasta último momento por el desgarro que arrastra desde hace más de una semana , pero igualmente fue titular y pudo completar los 90 minutos.\nLos ojos estaban puestos en cómo sería este nuevo encuentro entre Nicolás Otamendi y Claudio Chiqui Tapia, dado el frío saludo y las miradas esquivas en la premiación del Clausura. Y este sábado, en la entrega de medallas y el propio Trofeo de Campeones, luego de la victoria 4-0 de River ante Belgrano en el Mario Alberto Kempes de Córdoba, directamente ni se saludaron.\nCuando llegó el momento de pasar de Otamendi, el último de todo el plantel del Millo por ser el capitán, el Chiqui se dio vuelta y tomó agua de una botella, por lo que no hubo ni siquiera palabras ni mucho menos manos estrechadas.\nTampoco le entregó el trofeo como sucedió en la premiación del Clausura: Ota directamente lo agarró él mismo y lo llevó hasta el escenario donde estaba el resto del plantel esperando para festejar.\nLucas Silva, el pibe del Millo que lo había ignorado en la premiación del Clausura, por el contrario, esta vez sí le dio un apretón de ",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-revelacion-jugue-esguince-clavicula-river-trofeodecampeones_0_54ZyLhJo7h.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-revelacion-jugue-esguince-clavicula-river-trofeodecampeones_0_54ZyLhJo7h.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
    "pillar": "HISTORIA_DATO",
    "priority_score": 66,
@@ -4706,113 +4751,6 @@
     },
     "n_slides": 1,
     "meta": {}
-   }
-  },
-  {
-   "dedupe_key": "POST:10002514067",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-20T02:20:35Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002514067",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-20T02:20:35Z",
-    "title": "Alverca 0-1 Gil Vicente",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002514067,
-     "status": "FT",
-     "kickoff_utc": "2026-12-19T18:00:00Z",
-     "hora_py": "15:00",
-     "fecha_py": "sábado 19/12",
-     "date_py": "2026-12-19",
-     "venue": "Complexo Desportivo FC Alverca",
-     "city": null,
-     "league": {
-      "id": 94,
-      "name": "Portuguese Primeira Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "Portugal"
-     },
-     "home": {
-      "id": 143704,
-      "name": "Alverca",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
-     },
-     "away": {
-      "id": 134113,
-      "name": "Gil Vicente",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/88bsg41626201503.png"
-     },
-     "goals": {
-      "home": 0,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Porto",
-       "team_id": 134114,
-       "points": 40,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Benfica",
-       "team_id": 134108,
-       "points": 37,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Sporting CP",
-       "team_id": 135708,
-       "points": 30,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Santa Clara",
-       "team_id": 136192,
-       "points": 25,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Arouca",
-       "team_id": 134387,
-       "points": 22,
-       "played": 14,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "tabla"
-     ]
-    },
-    "n_slides": 2,
-    "meta": {
-     "fixture_id": 10002514067
-    }
    }
   },
   {
@@ -5839,19 +5777,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22770-EPgBDR1q5dGNFCofGd6VTPujtUY\"",
-   "modified": "Sun, 20 Dec 2026 02:10:20 GMT",
+   "etag": "W/\"22770-v+aapp2BJTVnVWgFFobl/b2KBVo\"",
+   "modified": "Sun, 20 Dec 2026 02:19:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2050-rT0DvprCrE4pcHjkW1k49xJ8xgI\"",
+   "etag": "W/\"20b1-DgC8I6IvbDRNh7uByhEA/teQJEE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "marca": {
@@ -5859,7 +5797,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "as": {
@@ -5867,7 +5805,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "espn": {
@@ -5883,7 +5821,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "as_int": {
@@ -5891,7 +5829,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5899,7 +5837,7 @@
    "modified": "Sun, 20 Dec 2026 01:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "bbc": {
@@ -5907,23 +5845,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-r0I3VCYmr92q5cf9jCzutwv6o/A\"",
-   "modified": "Sun, 20 Dec 2026 02:10:34 GMT",
+   "etag": "W/\"10491-Y/vDZuCrVfLogT6q65VNaC9kIH0\"",
+   "modified": "Sun, 20 Dec 2026 02:20:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bb75-kEug0iwL9PEMBzh9Eq0EhLrvKO8\"",
-   "modified": "Sun, 20 Dec 2026 02:08:48 GMT",
+   "etag": "W/\"8bb75-0OrChzQzKtY16gkycRltvW0NyWI\"",
+   "modified": "Sun, 20 Dec 2026 02:19:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -5931,7 +5869,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T02:10:32Z",
+   "last_try_at": "2026-12-20T02:20:32Z",
    "alerted": false
   }
  },
@@ -6358,7 +6296,7 @@
   "dia": "2026-12-19",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 61
+    "clasificacion": 62
    },
    "gemini-3.8-flash": {
     "redaccion": 13
@@ -12047,6 +11985,21 @@
    "title": "Martínez Quarta, emocionado luego de ser campeón: \"Pensé hasta en dejar de jugar\"",
    "at": "2026-12-20T02:09:04Z",
    "status": "descartada"
+  },
+  {
+   "title": "La tremenda pregunta de Lucas Beltrán a Santi Beltrán",
+   "at": "2026-12-20T02:20:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
+   "at": "2026-12-20T02:20:36Z",
+   "status": "encolada"
+  },
+  {
+   "title": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
+   "at": "2026-12-20T02:20:32Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
