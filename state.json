@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T08:10:45Z",
+ "updated_at": "2026-12-20T08:20:45Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
@@ -36,6 +36,10 @@
    },
    {
     "key": "NEWS:f7be0aa69beccfc59af2ccf7628795ac7dd586d1",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:bde3a55d16ece21c3df3048dc36fefb9b4cbf109",
     "reason": "caducado en cola"
    }
   ],
@@ -4089,47 +4093,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:bde3a55d16ece21c3df3048dc36fefb9b4cbf109",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T08:13:32Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:bde3a55d16ece21c3df3048dc36fefb9b4cbf109",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T08:13:32Z",
-    "title": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "La revelación de Otamendi: \"Jugué con un esguince en la clavícula\"",
-     "summary": "Luego de la consagración en el Trofeo de Campeones, el zaguero contó que disputó la final ante Belgrano lesionado.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Nicolás Otamendi",
-      "River Plate",
-      "Belgrano"
-     ],
-     "published": "2026-12-20T02:13:32Z",
-     "texto_fuente": "Luego de la consagración en el Trofeo de Campeones, el zaguero contó que disputó la final ante Belgrano lesionado.\nOtamendi reveló que jugó lesionado (REUTERS/Ivana Maritano).\n\"Uno siempre quiere estar, más en estos partidos\". Nicolás Otamendi se asentó como el General de River . El zaguero es el principal líder en el vestuario, algo que deja en claro partido a partido. Y justamente, en la final del Trofeo de Campeones , volvió a dar un ejemplo de eso ya que reveló que jugó lesionado.\nY es que, justamente, Otamendi cerró un buen partido debido a que en ningún momento le permitió a Lucas Passerini jugar cómodo, a quien definió \"como un tanque\". Y es ahí que contó que \"encima jugué con una pequeña fisura en la clavícula, estaba complicado el hombro. Tenía un esguince en la clavícula\", reveló en diálogo con ESPN.\nPero claro, el central dijo que eligió jugar porque \"son finales y uno quiere estar, ayudar a mis compañeros... Este es un equipo competitivo y tenemos que pensar siempre en dar el máximo\", agregó.\nOtamendi sufrió este esguince durante la final del Clausura ante Rosario Central, encuentro en el que, luego de un forcejeo, se lo vio con molestias en el hombro e, incluso, en algunos momentos corrió con un brazo inmovilizado.\nCon esto, en River hubo dos jugadores que disputaron el partido ante Belgrano lesionados. Y es que además de Otamendi, Montiel nuevamente jugó lesionado. El lateral fue duda hasta último momento por el desgarro que arrastra desde hace más de una semana , pero igualmente fue titular y pudo completar los 90 minutos.\nLos ojos estaban puestos en cómo sería este nuevo encuentro entre Nicolás Otamendi y Claudio Chiqui Tapia, dado el frío saludo y las miradas esquivas en la premiación del Clausura. Y este sábado, en la entrega de medallas y el propio Trofeo de Campeones, luego de la victoria 4-0 de River ante Belgrano en el Mario Alberto Kempes de Córdoba, directamente ni se saludaron.\nCuando llegó el momento de pasar de Otamendi, el último de todo el plantel del Millo por ser el capitán, el Chiqui se dio vuelta y tomó agua de una botella, por lo que no hubo ni siquiera palabras ni mucho menos manos estrechadas.\nTampoco le entregó el trofeo como sucedió en la premiación del Clausura: Ota directamente lo agarró él mismo y lo llevó hasta el escenario donde estaba el resto del plantel esperando para festejar.\nLucas Silva, el pibe del Millo que lo había ignorado en la premiación del Clausura, por el contrario, esta vez sí le dio un apretón de ",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-revelacion-jugue-esguince-clavicula-river-trofeodecampeones_0_54ZyLhJo7h.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-revelacion-jugue-esguince-clavicula-river-trofeodecampeones_0_54ZyLhJo7h.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:7271a36522fb2fb68c4383613c5065c9983f5053",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5331,19 +5294,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-eBR44NeWK93SVQnjJS1W9PfdOCU\"",
-   "modified": "Sun, 20 Dec 2026 08:05:34 GMT",
+   "etag": "W/\"21bc7-JwJh7fwtMPxkC/RypFcFA55x6lw\"",
+   "modified": "Sun, 20 Dec 2026 08:18:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-B5h4sr3xCizDklFWzLX296WNpW8\"",
+   "etag": "W/\"20b1-TjXnEF36p1U+uRX1WMVSRV/NIzA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "marca": {
@@ -5351,15 +5314,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b061-jDuhL9WtNPILyVRcmlQ5L8J/fNc\"",
+   "etag": "W/\"b061-tl7FW6so1in613szCuQFZpfk8Dk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "espn": {
@@ -5375,7 +5338,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "as_int": {
@@ -5383,7 +5346,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5391,7 +5354,7 @@
    "modified": "Sun, 20 Dec 2026 08:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "bbc": {
@@ -5399,23 +5362,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-Sydz2cW8mqkofpds1fMGFfIldoc\"",
-   "modified": "Sun, 20 Dec 2026 08:10:42 GMT",
+   "etag": "W/\"10491-PE32WDmxHc3MYBepvMXRoc+i/EU\"",
+   "modified": "Sun, 20 Dec 2026 08:19:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-LoMGk/0yB7prnL5Feg72Q9qAQQo\"",
-   "modified": "Sun, 20 Dec 2026 08:06:59 GMT",
+   "etag": "W/\"8690c-RhDcGTaPDfFlkJheFK0OoD9ZQ40\"",
+   "modified": "Sun, 20 Dec 2026 08:18:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5423,7 +5386,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T08:10:40Z",
+   "last_try_at": "2026-12-20T08:20:40Z",
    "alerted": false
   }
  },
@@ -7445,11 +7408,6 @@
  },
  "publish_blocked_until": "2026-12-19T22:51:01Z",
  "recent_titles": [
-  {
-   "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-   "at": "2026-12-18T08:20:39Z",
-   "status": "descartada"
-  },
   {
    "title": "El Athletic reta hoy al Dépor y a su propio gafe en la Copa de la Reina",
    "at": "2026-12-18T08:30:44Z",
