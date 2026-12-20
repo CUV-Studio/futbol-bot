@@ -5156,9 +5156,9 @@
   "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219": {
    "dedupe_key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-20T11:13:24Z",
-   "updated_at": "2026-12-20T11:13:26Z",
+   "updated_at": "2026-12-20T12:30:47Z",
    "title": "Fixture de Cerro Porteño: Apertura 2027",
    "priority_score": 66,
    "high": false,
@@ -5274,12 +5274,15 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18138302155651712",
+    "18138302176651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
+   "ig_container_attempts": 1,
+   "ig_attempts_date_py": "2026-12-20",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -5291,11 +5294,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "e23796104bcf",
    "approval_msg_id": 1445,
    "approval_sent_at": "2026-12-20T11:13:32Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-20T12:30:39Z",
    "visual_source": "propia",
    "reject_reason": "",
    "reject_note": "",
@@ -12906,7 +12909,7 @@
    "last": "2026-12-19"
   }
  },
- "tg_update_offset": 960378591,
+ "tg_update_offset": 960378593,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -13045,7 +13048,7 @@
    "otro": 0
   },
   "propia": {
-   "ok": 1,
+   "ok": 2,
    "foto": 0,
    "otro": 2
   }
