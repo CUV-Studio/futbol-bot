@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T12:41:38Z",
+ "updated_at": "2026-12-20T12:51:18Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.020411,
+  "ia_costo_lista_usd": 0.021178,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -49,7 +49,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 30
+  "news_classified": 31
  },
  "tasks": {
   "maintenance": {
@@ -4914,7 +4914,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -4930,7 +4930,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   },
   "MONITOR:cal-apertura-2027-liga-b1-3:20261219": {
    "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
@@ -6250,19 +6250,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2579c-hA24DhK84UiEfhHrZfNrlKO+7kk\"",
-   "modified": "Sun, 20 Dec 2026 12:38:21 GMT",
+   "etag": "W/\"2579c-NwLrHuwpaNkBz5G7FTQg4wHEURU\"",
+   "modified": "Sun, 20 Dec 2026 12:49:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22e7-zlSCs03Cl7DjgRaJX82h0tWxeAY\"",
+   "etag": "W/\"22e7-GllMjXzbthszHbFrkYKXvu7S8Sk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "marca": {
@@ -6270,15 +6270,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cd5a-tg3VTLcGFqJFv+kl+hVBS56EGFI\"",
+   "etag": "W/\"cd64-IogAiFhVPwL7Q6IfcGcdaTWkdPM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "espn": {
@@ -6294,15 +6294,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"419a-0ldaIHELaFAH89pOAzxXxc33PlE\"",
+   "etag": "W/\"419c-AUe2vzfg2acw8GNCYFlZH0wfS70\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6310,7 +6310,7 @@
    "modified": "Sun, 20 Dec 2026 12:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "bbc": {
@@ -6318,23 +6318,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"125a9-hPnZ/7jf+xvm7gqJEjovGW5oyws\"",
-   "modified": "Sun, 20 Dec 2026 12:41:19 GMT",
+   "etag": "W/\"125a9-E1v5h/Pwv+ai/aAXnMYm2xcmMP8\"",
+   "modified": "Sun, 20 Dec 2026 12:48:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d7d6-mD7bTC+3zkP+8vTixI1gM9dPQ90\"",
-   "modified": "Sun, 20 Dec 2026 12:38:14 GMT",
+   "etag": "W/\"8d758-XAFPkWKpcVpKmnR6V2QecJ7wO38\"",
+   "modified": "Sun, 20 Dec 2026 12:50:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   },
   "apf_news": {
@@ -6342,7 +6342,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T12:41:17Z",
+   "last_try_at": "2026-12-20T12:51:13Z",
    "alerted": false
   }
  },
@@ -6354,7 +6354,7 @@
   "breaker:NOTICIA": "2026-12-18T18:10:29Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-19T21:31:03Z",
+  "meta_rate_limit": "2026-12-20T12:51:12Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -6769,7 +6769,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 15
+    "clasificacion": 16
    }
   },
   "agotado": {},
@@ -8362,73 +8362,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-19T22:51:01Z",
+ "publish_blocked_until": "2026-12-20T13:01:12Z",
  "recent_titles": [
-  {
-   "title": "El Atlético sin Julián, pero con Grimaldo",
-   "at": "2026-12-18T12:47:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Expulsan a un canterano de la Real Sociedad por orinar en el césped",
-   "at": "2026-12-18T12:47:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Todo abierto para el 12-E",
-   "at": "2026-12-18T12:47:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las razones de Mou para cerrar la puerta a Endrick",
-   "at": "2026-12-18T12:47:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El botín de Elías Romero",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mestalla tiene nuevo ‘dueño’: el Valencia y Acciona cierran la venta",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis García Plaza: “Zabiri ha puesto al Racing a otro nivel”",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sánchez: “Hace ocho semanas todos hubiéramos firmado este balance”",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Natan pide una actualización de su sueldo",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La lacra ultra, y no tan ultra, no es solo de los otros",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Málaga pone su cantera en manos de José Mari y Jesús Gámez",
-   "at": "2026-12-18T12:47:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Chema Díaz, premiado en la gala del Deporte en Arganda del Rey",
-   "at": "2026-12-18T12:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“Es una maravillosa oportunidad para despedirnos de Mestalla con un partidazo”",
-   "at": "2026-12-18T12:50:38Z",
-   "status": "descartada"
-  },
   {
    "title": "La reacción de Tevez a sus tapas en Olé: \"Me acuerdo de todo, salir en la tapa era impresionante\"",
    "at": "2026-12-18T13:00:45Z",
@@ -12273,6 +12208,16 @@
    "title": "Olimpia: Mateo Gamarra, con la misión de triunfar en el exterior",
    "at": "2026-12-20T12:41:17Z",
    "status": "descartada"
+  },
+  {
+   "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+   "at": "2026-12-20T12:51:16Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Va camino de superar a Messi y Cristiano: los brutales datos goleadores de Raphinha en LaLiga",
+   "at": "2026-12-20T12:51:13Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -12690,8 +12635,7 @@
  },
  "news_pending": [],
  "rate_limit_hits": [
-  "2026-12-19T21:31:03Z",
-  "2026-12-19T21:51:01Z"
+  "2026-12-20T12:51:12Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
