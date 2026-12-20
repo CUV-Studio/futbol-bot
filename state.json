@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T05:20:33Z",
+ "updated_at": "2026-12-20T05:30:42Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 0,
@@ -16,6 +16,10 @@
    },
    {
     "key": "POST:10002514065",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:0caba5974a0f5ba557c5e0dbbff512797cd9a783",
     "reason": "caducado en cola"
    }
   ],
@@ -4069,46 +4073,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:0caba5974a0f5ba557c5e0dbbff512797cd9a783",
-   "pillar": "NOTICIA",
-   "priority_score": 80,
-   "expires_at": "2026-12-20T05:24:47Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:0caba5974a0f5ba557c5e0dbbff512797cd9a783",
-    "pillar": "NOTICIA",
-    "priority_score": 80,
-    "expires_at": "2026-12-20T05:24:47Z",
-    "title": "Femenino: Racing venció a Boca en una  definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Racing venció a Boca en una  definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
-     "summary": "Tras el 0-0 en el tiempo regular, el equipo femenino de Bracamonte se impuso 7-6, logró su segundo título en el año y se metió en un torneo internacional por primera vez en su historia.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Racing",
-      "Boca"
-     ],
-     "published": "2026-12-19T23:24:47Z",
-     "texto_fuente": "Tras el 0-0 en el tiempo regular, el equipo femenino de Bracamonte se impuso 7-6, logró su segundo título en el año y se metió en un torneo internacional por primera vez en su historia.\nSegundo título del Racing femenino en el año. Foto: Prensa Racing.\nA Abril Reche no le pesó ni un poco la responsabilidad de patear ese penal tan pesado. Acomodó la pelota, decidió el lugar y allí mandó su remate, a la derecha de Oliveros, para escribir una página gloriosa. Tras una larga e infartante definición por penales, el Racing femenino venció 7-6 a Boca , conquistó el Trofeo de Campeones y en 2027 jugará la Copa Libertadores por primera vez en la historia .\nDespués de un 0-0 en el tiempo regular habían fallado sus tiros Sindy Ramírez, Luciana Pérez (ambos desviados) y Rocío Bueno (su disparo dio en el palo) en la Academia. Bobadilla le atajó un tiro a Oriana Bralo, con gran reacción sobre su derecha, y posteriormente convirtió el suyo. Racing siguió con vida porque Boca también fue errático . Además de Oriana Bralo, fallaron Lola Ruffini, Bianca Recanati y Oliveros, su arquera.\nEn la cancha de Quilmes , el conjunto de Héctor Bracamonte , ganador del Torneo Apertura, explotó en el grito de \"¡campeón\" . Tuvo que sufrir Racing , como manda su historia. Rocío Bueno, la capitana, tuvo en su pie derecho la chance de liquidar la tanda, pero su remate en el poste izquierdo alargó el suspenso.\nHabía terminado el el sexto puesto del Clausura la Academia con 24 unidades, a nueve del líder Boca. Pero nunca existió tal diferencia en lo futbolístico entre uno y otro. Y quedó demostrado. Si bien el Xeneize por momentos se impuso en el manejo del balón en la zona media, Racing generó chances muy claras con un juego mas directo. No concretó porque Oliveros respondió con solvencia y por malas terminaciones de Racing.\nRacing llegó a otro título con la entrega, tenacidad y potencia de Cossio; la experiencia de Bueno; las pinceladas de Sindy Ramírez; la influencia de Moreno, quien estrelló un derechazo en el travesaño; la solidez de las centrales Sachs y Reche...\nTerminaron agotadas las futbolistas de los dos conjuntos y eso hizo que las imprecisiones se multiplicaran. Los dos equipos lucharon más de lo que jugaron, pero dejaron el corazón. Y en la historia quedarán estas titulares de Racing: Alicia Bobadlla; Florencia Núñez, Adriana Sachs, Abril Reche, Luciana Pérez; Milagros Otazú, Dolores Maregatti, Melina Moreno; Sindy Ramírez; Marleidy Cossio y Rocío Bueno.\n¡El último penal de Rech",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/racing/racing-boca-femenino_0_kWkg76yXyj.html",
-     "women": true
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/racing/racing-boca-femenino_0_kWkg76yXyj.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:8d03615eed7dd49eb51058b31838f566d69d5ef2",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -5471,19 +5435,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21bc7-xRr9V2UvNYIlZvM4n68hIqJ07rc\"",
-   "modified": "Sun, 20 Dec 2026 05:16:45 GMT",
+   "etag": "W/\"21bc7-feAIInDX8+aUNfKly1S8pX3xix8\"",
+   "modified": "Sun, 20 Dec 2026 05:29:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20b1-CaS4Sj/Tw64uvrFxTtb0I3UmPEQ\"",
+   "etag": "W/\"20b1-UY1zEs7+KW2IBMGfJ5ckOzCsNLc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "marca": {
@@ -5491,7 +5455,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "as": {
@@ -5499,7 +5463,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "espn": {
@@ -5515,15 +5479,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fa6-4iAOdosT6KQsKgHevBAD5e3GjCM\"",
+   "etag": "W/\"3fff-542BSUODk0+DZXwWvWHYjijkK1Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5531,7 +5495,7 @@
    "modified": "Sun, 20 Dec 2026 05:00:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "bbc": {
@@ -5539,23 +5503,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10491-A5XjFDxpLaSIt7PIO0yZHgW9/zY\"",
-   "modified": "Sun, 20 Dec 2026 05:20:32 GMT",
+   "etag": "W/\"10491-yt/DpuH2UAlbbTpsgMpcz3t6u/w\"",
+   "modified": "Sun, 20 Dec 2026 05:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8690c-uYtjC0ZZV82QUwPPgAFoaHjpizY\"",
-   "modified": "Sun, 20 Dec 2026 05:19:47 GMT",
+   "etag": "W/\"8690c-BVrxTAXCgJwMyn07YU65NLLDkFk\"",
+   "modified": "Sun, 20 Dec 2026 05:27:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5563,7 +5527,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T05:20:30Z",
+   "last_try_at": "2026-12-20T05:30:40Z",
    "alerted": false
   }
  },
