@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T17:10:45Z",
+ "updated_at": "2026-12-20T17:22:58Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-20T12:41:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044298,
+  "ia_costo_lista_usd": 0.049879,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -60,7 +60,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
+  "approvals_sent": 7,
   "news_classified": 57
  },
  "tasks": {
@@ -5566,6 +5566,116 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 2
+  },
+  "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc": {
+   "dedupe_key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-20T17:22:40Z",
+   "updated_at": "2026-12-20T17:22:52Z",
+   "title": "Golazo de Diego Gómez contra el Ipswich de Enciso",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-20T20:55:25Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Golazo de Diego Gómez en la Premier League",
+      "cuerpo": "El paraguayo adelantó al Brighton frente al Ipswich Town de Julio Enciso con una gran definición al ángulo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Tercera anotación en la temporada",
+      "cuerpo": "Gómez definió de primera para abrir el partido. El volante de Las Gaviotas suma además cuatro asistencias en la campaña.",
+      "dato_destacado": "Cuatro asistencias"
+     }
+    ],
+    "caption": "Diego Gómez abrió el marcador con un remate al ángulo en el duelo ante Ipswich Town.\nEl volante paraguayo sumó su tercera anotación en la temporada con Brighton por la Premier League inglesa.\nAdemás de su definición de primera frente al equipo de Julio Enciso, el jugador registra cuatro asistencias.",
+    "hashtags": [
+     "DiegoGómez",
+     "Brighton",
+     "IpswichTown",
+     "JulioEnciso",
+     "PremierLeague",
+     "Paraguay"
+    ],
+    "datos_usados": [
+     "Diego Alexander Gómez adelantó al Brighton contra Ipswich Town",
+     "Ipswich Town cuenta con Julio César Enciso",
+     "Competencia: Premier League inglesa",
+     "Gómez definió de primera y la clavó en el ángulo para el primer tanto",
+     "Tercera anotación en la temporada del volante de Las Gaviotas",
+     "Registra cuatro asistencias en la temporada"
+    ]
+   },
+   "data": {
+    "title": "Golazo de Diego Gómez contra el Ipswich de Enciso",
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Diego Gómez",
+     "Ipswich",
+     "Enciso"
+    ],
+    "published": "2026-12-20T14:55:25Z",
+    "texto_fuente": "El paraguayo Diego Alexander Gómez adelantó en el marcador al Brighton contra el Ipswich Town de Julio Enciso, por la Premier League.\nEl duelo de mundialistas paraguayo, Diego Alexander Gómez adelantó en el marcador contra Ipswich Town, de J ulio César Enciso , por la Premier League inglesa.\nLea más : Dani Vallejo busca cerrar un gran año con el trofeo de Road to Australia\n¡GOLAZO, DIEGO! Gómez definió de primera, la clavó en el ángulo y marcó el primer tanto del Brighton vs. Ipswich. 📺 Mirá la Premier League por ESPN en el Plan Premium de #DisneyPlus pic.twitter.com/DmKzIgSnTH\nEsta es la tercera anotación en la temporada del volante de Las Gaviotas, que además registra cuatro asistencias, es decir pases que terminaron en anotaciones.",
+    "fuente": "ABC Color",
+    "link": "https://www.abc.com.py/deportes/futbol/2026/12/20/golazo-de-diego-gomez-contra-el-ipswich-de-enciso/",
+    "women": false
+   },
+   "caption_ig": "Diego Gómez abrió el marcador con un remate al ángulo en el duelo ante Ipswich Town.\nEl volante paraguayo sumó su tercera anotación en la temporada con Brighton por la Premier League inglesa.\nAdemás de su definición de primera frente al equipo de Julio Enciso, el jugador registra cuatro asistencias.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: ABC Color\n\n#DiegoGómez #Brighton #IpswichTown #JulioEnciso #PremierLeague #Paraguay\n\n📷 Foto (editada): User:Løken (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Diego Gómez abrió el marcador con un remate al ángulo en el duelo ante Ipswich Town.\nEl volante paraguayo sumó su tercera anotación en la temporada con Brighton por la Premier League inglesa.\nAdemás de su definición de primera frente al equipo de Julio Enciso, el jugador registra cuatro asistencias.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: ABC Color\n\n#DiegoGómez #Brighton #IpswichTown\n\n📷 Foto (editada): User:Løken (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "184F",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_338e2c67a7ff1324a8489ac99b9fbc05c88934fc/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_338e2c67a7ff1324a8489ac99b9fbc05c88934fc/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/NEWS-338e2c67a7ff1324a8489ac99b9fbc05c88934fc/1-1797787373.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/NEWS-338e2c67a7ff1324a8489ac99b9fbc05c88934fc/2-1797787374.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "184f8a3f78b0",
+   "approval_msg_id": 1485,
+   "approval_sent_at": "2026-12-20T17:22:58Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Diego Gómez"
+   ],
+   "fotos_preguntadas": [
+    "Diego Gómez"
+   ],
+   "errors": 0
   }
  },
  "queue": [
@@ -5878,47 +5988,6 @@
     },
     "n_slides": 4,
     "meta": {}
-   }
-  },
-  {
-   "dedupe_key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-20T20:55:25Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-20T20:55:25Z",
-    "title": "Golazo de Diego Gómez contra el Ipswich de Enciso",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Golazo de Diego Gómez contra el Ipswich de Enciso",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Diego Gómez",
-      "Ipswich",
-      "Enciso"
-     ],
-     "published": "2026-12-20T14:55:25Z",
-     "texto_fuente": "El paraguayo Diego Alexander Gómez adelantó en el marcador al Brighton contra el Ipswich Town de Julio Enciso, por la Premier League.\nEl duelo de mundialistas paraguayo, Diego Alexander Gómez adelantó en el marcador contra Ipswich Town, de J ulio César Enciso , por la Premier League inglesa.\nLea más : Dani Vallejo busca cerrar un gran año con el trofeo de Road to Australia\n¡GOLAZO, DIEGO! Gómez definió de primera, la clavó en el ángulo y marcó el primer tanto del Brighton vs. Ipswich. 📺 Mirá la Premier League por ESPN en el Plan Premium de #DisneyPlus pic.twitter.com/DmKzIgSnTH\nEsta es la tercera anotación en la temporada del volante de Las Gaviotas, que además registra cuatro asistencias, es decir pases que terminaron en anotaciones.",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/2026/12/20/golazo-de-diego-gomez-contra-el-ipswich-de-enciso/",
-     "women": false
-    },
-    "n_slides": 2,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/2026/12/20/golazo-de-diego-gomez-contra-el-ipswich-de-enciso/"
-    }
    }
   }
  ],
@@ -6893,19 +6962,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"241e5-EtHamUh6zhoZ9mLVixRyknik4+Q\"",
-   "modified": "Sun, 20 Dec 2026 17:05:56 GMT",
+   "etag": "W/\"241e5-kXVD6nE054/qVF8C8nfEmSH8Auc\"",
+   "modified": "Sun, 20 Dec 2026 17:19:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ec-lGABROR9U2dO9gbJSbK88dZlioc\"",
+   "etag": "W/\"23ee-8qK0hS3SwfhC/uF5xYS1Z+gM4pM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "marca": {
@@ -6913,15 +6982,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bf4e-6oh1ztsG2NPEkGjrDybYbn9Nyik\"",
+   "etag": "W/\"bf69-wgWdxGROGCbRkSSWJEUq2utwN8w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "espn": {
@@ -6937,15 +7006,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4169-jQhfF4konwdp9crVoHLwCQjOlQY\"",
+   "etag": "W/\"3fe9-Q/0JaCJnR9gDaV7henUsml+zgb4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6953,7 +7022,7 @@
    "modified": "Sun, 20 Dec 2026 17:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "bbc": {
@@ -6961,23 +7030,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e597-E0cXhNurmJcRIdVgPorRRUyU3JQ\"",
-   "modified": "Sun, 20 Dec 2026 17:10:41 GMT",
+   "etag": "W/\"e597-06QEnWg5DplmJGu5IlFq5zrhMis\"",
+   "modified": "Sun, 20 Dec 2026 17:16:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90263-zrDIiv6hR0Ed4z4dJHlqXR1APpI\"",
-   "modified": "Sun, 20 Dec 2026 17:10:17 GMT",
+   "etag": "W/\"90012-cZWBuA35Sb3Y1g5ZWV75jyhrq30\"",
+   "modified": "Sun, 20 Dec 2026 17:16:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -6985,7 +7054,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T17:10:40Z",
+   "last_try_at": "2026-12-20T17:20:35Z",
    "alerted": false
   }
  },
@@ -7417,7 +7486,7 @@
     "clasificacion": 30
    },
    "gemini-3.8-flash": {
-    "redaccion": 5
+    "redaccion": 8
    }
   },
   "agotado": {},
@@ -7543,43 +7612,6 @@
   }
  ],
  "ai_cache": {
-  "a7f68750f8b46219e8cedaade9897fe1368c7805": {
-   "at": "2026-12-14T01:00:51.337498+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Goleada en el Bernabéu",
-      "cuerpo": "Real Madrid 5 - 0 Osasuna",
-      "dato_destacado": "5 - 0"
-     },
-     {
-      "titulo": "Los goles del encuentro",
-      "cuerpo": "Kylian Mbappé y Bernardo Silva marcaron en la victoria.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así quedó la tabla",
-      "cuerpo": "Real Madrid se ubica segundo con 37 puntos en la Fecha 16.",
-      "dato_destacado": "2"
-     }
-    ],
-    "caption": "Gran victoria del Real Madrid en casa. El equipo sumó tres puntos importantes para seguir peleando arriba. ¿Qué te pareció el rendimiento del equipo?",
-    "hashtags": [
-     "RealMadrid",
-     "Osasuna",
-     "LaLiga",
-     "FutbolEspañol",
-     "Espana"
-    ],
-    "datos_usados": [
-     "Real Madrid 5 Osasuna 0",
-     "Estadio Santiago Bernabéu",
-     "Goles de Kylian Mbappé y Bernardo Silva",
-     "Real Madrid segundo con 37 puntos"
-    ]
-   }
-  },
   "59062d756f447399ee96a83e352ed7725657af14": {
    "at": "2026-12-14T03:10:49.255778+00:00",
    "pieza": {
@@ -9002,6 +9034,41 @@
      "Fecha y hora de Paraguay: domingo 20/12 a las 13:30"
     ]
    }
+  },
+  "539de6cc2f841c9fcfeb47f36e5510b9d1aaee53": {
+   "at": "2026-12-20T17:22:40.531887+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Golazo de Diego Gómez en la Premier League",
+      "cuerpo": "El paraguayo adelantó al Brighton frente al Ipswich Town de Julio Enciso con una gran definición al ángulo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Tercera anotación en la temporada",
+      "cuerpo": "Gómez definió de primera para abrir el partido. El volante de Las Gaviotas suma además cuatro asistencias en la campaña.",
+      "dato_destacado": "Cuatro asistencias"
+     }
+    ],
+    "caption": "Diego Gómez abrió el marcador con un remate al ángulo en el duelo ante Ipswich Town.\nEl volante paraguayo sumó su tercera anotación en la temporada con Brighton por la Premier League inglesa.\nAdemás de su definición de primera frente al equipo de Julio Enciso, el jugador registra cuatro asistencias.",
+    "hashtags": [
+     "DiegoGómez",
+     "Brighton",
+     "IpswichTown",
+     "JulioEnciso",
+     "PremierLeague",
+     "Paraguay"
+    ],
+    "datos_usados": [
+     "Diego Alexander Gómez adelantó al Brighton contra Ipswich Town",
+     "Ipswich Town cuenta con Julio César Enciso",
+     "Competencia: Premier League inglesa",
+     "Gómez definió de primera y la clavó en el ángulo para el primer tanto",
+     "Tercera anotación en la temporada del volante de Las Gaviotas",
+     "Registra cuatro asistencias en la temporada"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-20T17:10:47Z",
@@ -9009,16 +9076,6 @@
   {
    "title": "Franco Colapinto y el cariño a Fernando Belasteguín: \"Uno de mis ídolos más grandes en el deporte\"",
    "at": "2026-12-18T17:20:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El caso Medina: por qué es difícil que llegue a River, las propuestas del exterior y el pedido de Arruabarrena",
-   "at": "2026-12-18T17:20:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿Sudamericana o Clausura? La picante respuesta de Tevez con palito para River",
-   "at": "2026-12-18T17:20:35Z",
    "status": "descartada"
   },
   {
@@ -12900,6 +12957,11 @@
    "title": "Raphinha no supera aún el registro de goleador veloz top de Zurutuza",
    "at": "2026-12-20T17:10:40Z",
    "status": "descartada"
+  },
+  {
+   "title": "Simeone recupera el cholismo",
+   "at": "2026-12-20T17:20:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -13306,6 +13368,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-19T16:10:38Z"
+    },
+    {
+     "key": "PREVIA:10002494152",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-20T15:00:45Z"
     }
    ],
    "relato": [
@@ -13560,7 +13628,18 @@
  },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "fotos_pedidas": {},
+ "fotos_pedidas": {
+  "1486": {
+   "job": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
+   "persona": "Diego Gómez",
+   "at": "2026-12-20T17:22:58Z"
+  },
+  "1485": {
+   "job": "NEWS:338e2c67a7ff1324a8489ac99b9fbc05c88934fc",
+   "persona": "Diego Gómez",
+   "at": "2026-12-20T17:22:58Z"
+  }
+ },
  "fotos_orden": {},
  "fotos_lote": {
   "folder": "cerro-porteno",
@@ -13615,6 +13694,11 @@
    "name": "Raí Nascimento",
    "count": 1,
    "last": "2026-12-19"
+  },
+  "diego-gomez": {
+   "name": "Diego Gómez",
+   "count": 1,
+   "last": "2026-12-20"
   }
  },
  "tg_update_offset": 960378601,
