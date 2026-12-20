@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T23:00:52Z",
+ "updated_at": "2026-12-20T23:11:02Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 5,
   "published_high_post": 3,
   "last_published_at": "2026-12-20T22:21:43Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.088038,
+  "ia_costo_lista_usd": 0.093793,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -89,11 +89,15 @@
    {
     "key": "POST:10002494155",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
+    "reason": "redacción: NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce: nombres que no están en la fuente: Palabra"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 97
+  "news_classified": 98
  },
  "tasks": {
   "maintenance": {
@@ -6077,46 +6081,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-21T01:41:51Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-21T01:41:51Z",
-    "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Mauricio Pochettino: \"No estaremos en zona de descenso al final de la temporada\"",
-     "summary": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Mauricio Pochettino",
-      "Manchester United"
-     ],
-     "published": "2026-12-20T19:41:51Z",
-     "texto_fuente": "El Manchester United quedó en el último lugar de la Premier League, pero el entrenador argentino aseguró que se salvarán de perder la categoría.\nEl United de Pochettino no hizo un mal partido contra el Arsenal, pero sigue sin sumar. (REUTER)\nMauricio Pochettino no puede enderezar el rumbo del Manchester United . Este domingo, por la 16ª fecha de Premier League, los Diablos Rojos visitaron el Emirates para enfrentar al Arsenal , puntero de la liga, y el resultado fue similar a los de sus últimos compromisos: una derrota, por 3-2. Así, el club quedó último y se comprometió aún más con el descenso. Sin embargo, el argentino aseguró en conferencia de prensa que no perderán la categoría.\nY es que el entrenador santafesino lleva un mandato complicado desde los números y es protagonista en una estadística preocupante e inédita en la historia del United: perdió cinco de los seis partidos que dirigió en el campeonato . Cayó frente a Liverpool, por 4-0 en su debut; Brentford, por 4-0; Newcastle, por 2-1; Crystal Palace, por 2-1, y, ahora, Arsenal, por 3-2, y solamente pudo derrotar al Coventry City, de local en Old Trafford por 3-1. Aun así, Pochettino se mantiene confiado y así lo hizo saber después del encuentro.\n\"En el segundo tiempo, dominamos a un equipo muy bueno como lo es el Arsenal , campeón de la Premier League y finalista de la Champions League. Este grupo está vivo, no es fácil venir al Emirates y jugar así \", arrancó el DT del Manchester. Luego, siguió: “Después de cuatro semanas, estamos viendo cosas positivas. Vamos a mejorar”.\nY continuando en la línea del optimismo, remató con una frase que responde directamente a la mayor preocupación de los hinchas del United: perder la categoría. \"¿Me ves triste, negativo o pesimista? Por supuesto que soy optimista. No estaremos en zona de descenso al final de la temporada, estoy seguro\", concluyó Poch.\nPochettino no es el único que cree en el equipo y en sí mismo, siendo que también recibió el elogio de una leyenda del club. Gary Neville , histórico defensor de la institución, bancó su planteo en el tramo final del duelo contra los Gunners: \"Esos últimos 25 minutos fueron, sin duda, lo mejor que vi jugar al United en mucho tiempo. Quizás es el camino a seguir en las próximas semanas, se veían bastante cómodos con ese sistema (NdeR: un 5-2-3)\".\nLo cierto es que los Diablos Rojos no logran levantar cabeza ni salir del fondo de la tabla de la Premier League . El equipo se ubica en el 20° puesto de la clasificación ",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/futbol-internacional/inglaterra/mauricio-pochettino-derrota-arsenal-manchester-united-descenso_0_CWbDcpqvRD.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:1cdfbc41b751fb058a24cecb182aed8db63e7a47",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -7629,19 +7593,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1e73a-jBrxEduCi+pAoU14QEKQi5bbEqk\"",
-   "modified": "Sun, 20 Dec 2026 22:57:37 GMT",
+   "etag": "W/\"1f46f-TZdUI6t04dJAfH3RCeyf+m6z1yg\"",
+   "modified": "Sun, 20 Dec 2026 23:08:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"220b-w0Umb7ehDLRs4Km7L//xvCk4Q/0\"",
+   "etag": "W/\"220b-ePVxvcXK3W0XZ/6FGTwZJhHVW4M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "marca": {
@@ -7649,15 +7613,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b3a7-7jsPfS/x9oAH4KUD9j/aGquBwfU\"",
+   "etag": "W/\"b3aa-QcDvou57GMQJCzzvpW1ODL8hMVw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "espn": {
@@ -7673,7 +7637,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "as_int": {
@@ -7681,7 +7645,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7689,7 +7653,7 @@
    "modified": "Sun, 20 Dec 2026 23:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "bbc": {
@@ -7697,31 +7661,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b9cb-CrQ+jUoh8YLg8q+nwfePgwzag6o\"",
-   "modified": "Sun, 20 Dec 2026 23:00:16 GMT",
+   "etag": "W/\"b9cb-F0SmJQh5epI6V7LpP6/+8dfcsPM\"",
+   "modified": "Sun, 20 Dec 2026 23:10:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f3aa-sghkuCghJm7w1ScaRColgiMYtNA\"",
-   "modified": "Sun, 20 Dec 2026 22:59:44 GMT",
+   "etag": "W/\"8d577-zYPvzBmGN++ek6FyrFLClKlJv70\"",
+   "modified": "Sun, 20 Dec 2026 23:07:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-20T23:00:38Z",
+   "last_try_at": "2026-12-20T23:10:30Z",
    "alerted": false
   }
  },
@@ -7730,7 +7694,7 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-18T18:10:29Z",
+  "breaker:NOTICIA": "2026-12-20T23:11:02Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
   "meta_rate_limit": "2026-12-20T20:50:57Z",
@@ -7777,10 +7741,10 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-18T20:10:29Z",
+   "consecutive_failures": 0,
+   "open_until": "2026-12-21T01:11:02Z",
    "opens_today": 1,
-   "opens_date_py": "2026-12-18"
+   "opens_date_py": "2026-12-20"
   },
   "AGENDA": {
    "consecutive_failures": 1,
@@ -8152,10 +8116,11 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 56
+    "clasificacion": 57,
+    "redaccion": 1
    },
    "gemini-3.8-flash": {
-    "redaccion": 13
+    "redaccion": 14
    }
   },
   "agotado": {},
@@ -9747,36 +9712,6 @@
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "Los dos partidos de Primera Federación de este viernes. Victoria del Murcia",
-   "at": "2026-12-18T23:00:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Es momento de solidaridad: Se  posterga el Campeonato Nacional 2026",
-   "at": "2026-12-18T23:01:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Hull City, sensación de la Premier, investigado",
-   "at": "2026-12-18T23:01:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-1: El Sevilla apea al Badalona de la Copa en los penaltis",
-   "at": "2026-12-18T23:01:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dídac Plana, tras la operación: \"Estoy tranquilo y convencido de que irá bien\"",
-   "at": "2026-12-18T23:01:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Al Shamal de David Prats conquista el Challenge Shield",
-   "at": "2026-12-18T23:00:57Z",
-   "status": "descartada"
-  },
   {
    "title": "Boca y un domingo sin grietas: Tevez, Riquelme y más",
    "at": "2026-12-18T23:21:04Z",
@@ -13960,6 +13895,11 @@
   {
    "title": "Le salió del alma: la tajante respuesta de Mourinho sobre Vinicius",
    "at": "2026-12-20T23:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dani Vallejo conquista el Road to Australia y viaja como campeón a Oceanía",
+   "at": "2026-12-20T23:10:30Z",
    "status": "descartada"
   }
  ],
