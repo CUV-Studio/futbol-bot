@@ -25,6 +25,10 @@
    {
     "key": "HIST:fecha-2026-12-19-2026-12-20:2026-12-21",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "PREVIA:10002494153",
+    "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
    }
   ],
   "breaker_opens": 0,
@@ -1130,7 +1134,7 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "finished_seen_at": null,
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "PENDING",
    "date_py": "2026-12-21",
    "data": {
@@ -5214,9 +5218,9 @@
   "PREVIA:10002494153": {
    "dedupe_key": "PREVIA:10002494153",
    "pillar": "PREVIA",
-   "state": "READY",
+   "state": "FAILED",
    "created_at": "2026-12-21T18:03:29Z",
-   "updated_at": "2026-12-21T18:20:49Z",
+   "updated_at": "2026-12-21T19:30:30Z",
    "title": "Chelsea vs Aston Villa",
    "priority_score": 70,
    "high": true,
@@ -5294,7 +5298,7 @@
    "collaborators": [],
    "collab_dropped": false,
    "ig_children": [],
-   "ig_container": "18138683878651712",
+   "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
    "ig_container_attempts": 2,
@@ -5304,7 +5308,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
+   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -6498,13 +6502,14 @@
   "fail:NEWS:3edb541128a6252e68b7e970fb644d8e64989c1c": "2026-12-18T18:10:29Z",
   "fail:PREVIA:10002494154": "2026-12-19T15:46:24Z",
   "fail:PREVIA:10002494151": "2026-12-19T18:20:52Z",
-  "breaker:PREVIA": "2026-12-19T18:20:52Z",
+  "breaker:PREVIA": "2026-12-21T19:30:31Z",
   "fail:JORNADA:78:2026-12-19:10002508849": "2026-12-19T22:57:47Z",
   "fail:AGENDA:2026-12-20": "2026-12-20T14:10:41Z",
   "fail:PREVIA:10002494152": "2026-12-20T17:20:33Z",
   "fail:PREVIA:10002506333": "2026-12-20T19:50:31Z",
   "fail:NEWS:c827163a4fc979d3da29ff4d26d42730e4eddfc6": "2026-12-20T22:20:36Z",
-  "collab_pending": "2026-12-21T05:11:19Z"
+  "collab_pending": "2026-12-21T05:11:19Z",
+  "fail:PREVIA:10002494153": "2026-12-21T19:30:30Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -6544,10 +6549,10 @@
    "opens_date_py": null
   },
   "PREVIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-19T20:20:52Z",
+   "consecutive_failures": 0,
+   "open_until": "2026-12-21T21:30:31Z",
    "opens_today": 1,
-   "opens_date_py": "2026-12-19"
+   "opens_date_py": "2026-12-21"
   },
   "JORNADA": {
    "consecutive_failures": 1,
