@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T23:01:21Z",
+ "updated_at": "2026-12-21T23:11:02Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 1,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T22:33:59Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044081,
+  "ia_costo_lista_usd": 0.044869,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 55
+  "news_classified": 56
  },
  "tasks": {
   "maintenance": {
@@ -2035,215 +2035,6 @@
    "approval_msg_id": 1388,
    "approval_sent_at": "2026-12-19T18:55:46Z",
    "approval_decided_at": "2026-12-19T23:30:46Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002506329": {
-   "dedupe_key": "POST:10002506329",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-19T23:00:28Z",
-   "updated_at": "2026-12-19T23:01:12Z",
-   "title": "Barcelona 3-0 Real Sociedad",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-20T04:10:36Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Barcelona 3-0 Real Sociedad",
-      "cuerpo": "Victoria contundente en el Spotify Camp Nou por la fecha 17 de Spanish La Liga.",
-      "dato_destacado": "3-0"
-     },
-     {
-      "titulo": "Doblete tempranero y roja",
-      "cuerpo": "Raphinha anotó por duplicado antes de los diez minutos y Gerard Martín fue expulsado en el primer tiempo.",
-      "dato_destacado": "Min 1 y 5"
-     },
-     {
-      "titulo": "Puntero absoluto",
-      "cuerpo": "Barcelona se consolida en el primer puesto de la tabla con 48 puntos tras 17 partidos jugados.",
-      "dato_destacado": "48 pts"
-     }
-    ],
-    "caption": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.",
-    "hashtags": [
-     "Barcelona",
-     "RealSociedad",
-     "LaLiga",
-     "Raphinha",
-     "FútbolEspañol",
-     "CampNou"
-    ],
-    "datos_usados": [
-     "Marcador final: Barcelona 3-0 Real Sociedad",
-     "Goles de Raphinha a los minutos 1 y 5",
-     "Asistencia de Rodri en el primer gol",
-     "Tarjeta roja a Gerard Martín a los 38 minutos",
-     "Estadio Spotify Camp Nou",
-     "Fecha 17 de Spanish La Liga",
-     "Barcelona líder en el puesto 1 con 48 puntos en 17 partidos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002506329,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Spotify Camp Nou",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133739,
-     "name": "Barcelona",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
-    },
-    "away": {
-     "id": 133724,
-     "name": "Real Sociedad",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
-    },
-    "goals": {
-     "home": 3,
-     "away": 0
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "1",
-      "type": "goal",
-      "player": "Raphinha",
-      "team": "home",
-      "assist": "Rodri"
-     },
-     {
-      "minute": "5",
-      "type": "goal",
-      "player": "Raphinha",
-      "team": "home"
-     },
-     {
-      "minute": "38",
-      "type": "red",
-      "player": "Gerard Martín",
-      "team": "home"
-     }
-    ],
-    "yellows": [],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Barcelona",
-      "team_id": 133739,
-      "points": 48,
-      "played": 17,
-      "highlight": true
-     },
-     {
-      "rank": 2,
-      "team": "Real Madrid",
-      "team_id": 133738,
-      "points": 40,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Atlético Madrid",
-      "team_id": 133729,
-      "points": 35,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Real Betis",
-      "team_id": 133722,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Sevilla",
-      "team_id": 133735,
-      "points": 26,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.\n\n🔖 Guardalo para la charla de la semana.\n\n#Barcelona #RealSociedad #LaLiga #Raphinha #FútbolEspañol #CampNou\n\n📷 Fotos (editadas): Giovanni Batista Rodriguez from San Sebastian-Donostia; Espa (CC BY-SA 2.0, Wikimedia Commons)",
-   "caption_fb": "Barcelona 3-0 Real Sociedad con goleada, valla invicta y doblete de Raphinha.\nRaphinha marcó a los 1' con asistencia de Rodri y volvió a anotar a los 5'. Gerard Martín vio la roja a los 38'.\nBarcelona lidera en el puesto 1 con 48 puntos tras 17 fechas.\n\n🔖 Guardalo para la charla de la semana.\n\n#Barcelona #RealSociedad #LaLiga\n\n📷 Fotos (editadas): Giovanni Batista Rodriguez from San Sebastian-Donostia; Espa (CC BY-SA 2.0, Wikimedia Commons)",
-   "ref": "59BE",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506329/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506329/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506329/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506329/1-1797721232.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506329/2-1797721233.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506329/3-1797721235.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138143755651712",
-    "18138143773651712",
-    "18138143803651712"
-   ],
-   "ig_container": "18138143821651712",
-   "ig_media_id": "18113651669263675",
-   "ig_permalink": "https://www.instagram.com/p/DhJdaQQjxZ4/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105758419581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T23:01:07Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18432536455152881",
-   "story_at": "2026-12-19T23:01:40Z",
-   "approval": "AUTO",
-   "approval_token": "59be0fe587b1",
-   "approval_msg_id": 1405,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-19T23:00:36Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -6339,19 +6130,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3a374-a1/+WFr+h2pbHvJv0hnQVPml/a8\"",
-   "modified": "Mon, 21 Dec 2026 22:59:47 GMT",
+   "etag": "W/\"3a380-LdIPr9z04IIhBGaFfsYmWcq4pWk\"",
+   "modified": "Mon, 21 Dec 2026 23:09:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22ef-GECFJ5Z3X2jYsCluDJkwuYY0xF4\"",
+   "etag": "W/\"2317-gAR7PQcm3k1/azbu2cw3snela/s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "marca": {
@@ -6359,15 +6150,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"aa15-jFPEphWux9InKwwBqPCzPR0Gdfk\"",
+   "etag": "W/\"a76a-F8RsJ/Fiq6aDNDOQ62RmHfyAngk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "espn": {
@@ -6383,7 +6174,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "as_int": {
@@ -6391,7 +6182,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6399,7 +6190,7 @@
    "modified": "Mon, 21 Dec 2026 23:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "bbc": {
@@ -6407,31 +6198,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-UtSXdi4n8IGP4fst3WYSDYryc8U\"",
-   "modified": "Mon, 21 Dec 2026 22:51:57 GMT",
+   "etag": "W/\"1cdfa-xYIpC88fcl1XwQDvrB9v0erKMRQ\"",
+   "modified": "Mon, 21 Dec 2026 23:10:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8abbd-0ZDXPO/5CP3by61bZJ153EjQsa8\"",
-   "modified": "Mon, 21 Dec 2026 22:59:28 GMT",
+   "etag": "W/\"8abbd-1nfjnrtxv0IkOfwhtr1rL+b1dUk\"",
+   "modified": "Mon, 21 Dec 2026 23:09:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:01:06Z",
+   "last_try_at": "2026-12-21T23:10:57Z",
    "alerted": false
   }
  },
@@ -6864,7 +6655,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31
+    "clasificacion": 32
    },
    "gemini-3.8-flash": {
     "redaccion": 6
@@ -8496,31 +8287,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Flick ya tiene su gran racha de victorias seguidas",
-   "at": "2026-12-19T23:02:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La desconexión inicial de la Real Sociedad, un mal endémico que en el Camp Nou se castiga triple",
-   "at": "2026-12-19T23:02:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cancelo gradúa su ajuste de cuentas",
-   "at": "2026-12-19T23:02:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Flick: \"Estoy enamorado de este equipo\"",
-   "at": "2026-12-19T23:02:18Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fort: \"Si no estamos conectados desde el primer minuto es muy difícil\"",
-   "at": "2026-12-19T23:02:16Z",
-   "status": "descartada"
-  },
   {
    "title": "La sutileza de Driussi para el primer gol de River ante Belgrano",
    "at": "2026-12-19T23:25:42Z",
@@ -11644,6 +11410,16 @@
   {
    "title": "Terzic: \"Hemos sido imparables\"",
    "at": "2026-12-21T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Universidad Católica de Chile contrató a otro entrenador argentino",
+   "at": "2026-12-21T23:11:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
+   "at": "2026-12-21T23:10:57Z",
    "status": "descartada"
   }
  ],
