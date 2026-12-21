@@ -58,8 +58,13 @@ class TheSportsDB:
         self.map = {str(lg["tsdb_id"]): int(lg["id"]) for lg in leagues if lg.get("tsdb_id")}
         self.remaining: int | None = None
         self.calls = 0
+        self.rate_limited = False   # un 429 que sobrevive al reintento: no se insiste más en esta corrida
 
     def _get(self, endpoint: str, params: dict[str, Any]) -> dict[str, Any]:
+        if self.rate_limited:
+            # La clave pública es compartida: si ya dio 429 tras esperar, cada pedido más costaría ~30 s y el
+            # run podía pasar los 12 min del workflow, que lo cancela sin guardar el estado (botones "ya no disponible").
+            raise ApiFootballError("TheSportsDB 429: límite de 30 peticiones por minuto (se omite el resto del run)")
         for attempt in range(2):
             wait = self.min_interval - (self._mono() - self._last)
             if wait > 0:
@@ -71,6 +76,7 @@ class TheSportsDB:
                 break
             self._sleep(30.0)   # límite por minuto: una espera y un reintento
         if r.status_code == 429:
+            self.rate_limited = True
             raise ApiFootballError("TheSportsDB 429: límite de 30 peticiones por minuto")
         if r.status_code != 200:
             raise ApiFootballError(f"TheSportsDB HTTP {r.status_code}")
