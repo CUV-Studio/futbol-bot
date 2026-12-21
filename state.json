@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.037351,
+  "ia_costo_lista_usd": 0.041855,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 50
+  "news_classified": 51
  },
  "tasks": {
   "maintenance": {
@@ -1132,14 +1132,14 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-21T22:16:48Z",
+   "last_poll_at": "2026-12-21T22:30:38Z",
    "kickoff_utc": "2026-12-21T20:00:00Z",
    "status": "FT",
    "home": "Chelsea",
    "away": "Aston Villa",
    "finished_seen_at": "2026-12-21T22:16:48Z",
    "previa": "FAILED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-21",
    "data": {
     "fixture_id": 10002494153,
@@ -1181,14 +1181,14 @@
    "league_name": "Spanish La Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-21T22:16:48Z",
+   "last_poll_at": "2026-12-21T22:30:38Z",
    "kickoff_utc": "2026-12-21T20:00:00Z",
    "status": "FT",
    "home": "Athletic Bilbao",
    "away": "Real Betis",
    "finished_seen_at": "2026-12-21T22:16:48Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-21",
    "data": {
     "fixture_id": 10002506330,
@@ -5506,9 +5506,356 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494153": {
+   "dedupe_key": "POST:10002494153",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-21T22:33:19Z",
+   "updated_at": "2026-12-21T22:33:39Z",
+   "title": "Chelsea 0-2 Aston Villa",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-22T04:16:48Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Aston Villa 2-0 Chelsea",
+      "cuerpo": "Victoria visitante con arco en cero en Stamford Bridge por la fecha 16.",
+      "dato_destacado": "0-2"
+     },
+     {
+      "titulo": "Doblete de Alysson en Londres",
+      "cuerpo": "Dos asistencias de Johan Manzambi encaminaron el triunfo visitante en el primer tiempo.",
+      "dato_destacado": "Alysson (9', 37')"
+     },
+     {
+      "titulo": "La cima de la Premier League",
+      "cuerpo": "Arsenal lidera la tabla con 37 puntos, escoltado por Manchester City con 31 tras 16 fechas.",
+      "dato_destacado": "Arsenal líder"
+     }
+    ],
+    "caption": "Aston Villa 2-0 Chelsea con doblete de Alysson y valla invicta de visitante.\nAlysson marcó a los 9' y a los 37', ambos tantos con asistencia de Johan Manzambi.\nEn la tabla de la Premier League, Arsenal lidera con 37 puntos y Manchester City suma 31 tras 16 partidos.",
+    "hashtags": [
+     "PremierLeague",
+     "AstonVilla",
+     "Chelsea",
+     "FútbolInglés",
+     "StamfordBridge"
+    ],
+    "datos_usados": [
+     "Marcador final: Chelsea 0-2 Aston Villa",
+     "Estadio: Stamford Bridge",
+     "Fecha 16 de la English Premier League",
+     "Goles de Alysson en los minutos 9 y 37 con asistencias de Johan Manzambi",
+     "Tarjetas amarillas a John McGinn (21'), Levi Colwill (36') y Zion Suzuki (36')",
+     "Tabla: Arsenal 1° con 37 puntos y Manchester City 2° con 31 puntos en 16 partidos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494153,
+    "status": "FT",
+    "kickoff_utc": "2026-12-21T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 21/12",
+    "date_py": "2026-12-21",
+    "venue": "Stamford Bridge",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133610,
+     "name": "Chelsea",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    "away": {
+     "id": 133601,
+     "name": "Aston Villa",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
+    },
+    "goals": {
+     "home": 0,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "9",
+      "type": "goal",
+      "player": "Alysson",
+      "team": "away",
+      "assist": "Johan Manzambi"
+     },
+     {
+      "minute": "37",
+      "type": "goal",
+      "player": "Alysson",
+      "team": "away",
+      "assist": "Johan Manzambi"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "21",
+      "player": "John McGinn",
+      "team": "away"
+     },
+     {
+      "minute": "36",
+      "player": "Levi Colwill",
+      "team": "home"
+     },
+     {
+      "minute": "36",
+      "player": "Zion Suzuki",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 37,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 31,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 30,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 29,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Leeds United",
+      "team_id": 133635,
+      "points": 27,
+      "played": 16,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Aston Villa 2-0 Chelsea con doblete de Alysson y valla invicta de visitante.\nAlysson marcó a los 9' y a los 37', ambos tantos con asistencia de Johan Manzambi.\nEn la tabla de la Premier League, Arsenal lidera con 37 puntos y Manchester City suma 31 tras 16 partidos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PremierLeague #AstonVilla #Chelsea #FútbolInglés #StamfordBridge\n\n📷 Foto (editada): talk ) (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Aston Villa 2-0 Chelsea con doblete de Alysson y valla invicta de visitante.\nAlysson marcó a los 9' y a los 37', ambos tantos con asistencia de Johan Manzambi.\nEn la tabla de la Premier League, Arsenal lidera con 37 puntos y Manchester City suma 31 tras 16 partidos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PremierLeague #AstonVilla #Chelsea\n\n📷 Foto (editada): talk ) (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "24C4",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494153/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494153/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494153/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002494153/1-1797892403.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002494153/2-1797892404.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002494153/3-1797892406.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138729208651712",
+    "18138729226651712",
+    "18138729244651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-21",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "24c465cb384e",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-21T22:33:27Z",
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "POST:10002506330",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2026-12-22T04:16:48Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002506330",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2026-12-22T04:16:48Z",
+    "title": "Athletic Bilbao 2-1 Real Betis",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002506330,
+     "status": "FT",
+     "kickoff_utc": "2026-12-21T20:00:00Z",
+     "hora_py": "17:00",
+     "fecha_py": "lunes 21/12",
+     "date_py": "2026-12-21",
+     "venue": "San Mamés Barria",
+     "city": null,
+     "league": {
+      "id": 140,
+      "name": "Spanish La Liga",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "Spain"
+     },
+     "home": {
+      "id": 133727,
+      "name": "Athletic Bilbao",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+     },
+     "away": {
+      "id": 133722,
+      "name": "Real Betis",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
+     },
+     "goals": {
+      "home": 2,
+      "away": 1
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "10",
+       "type": "goal",
+       "player": "Nelson Deossa",
+       "team": "away",
+       "assist": "Aitor Ruibal"
+      },
+      {
+       "minute": "44",
+       "type": "red",
+       "player": "Iñaki Williams",
+       "team": "home"
+      }
+     ],
+     "yellows": [
+      {
+       "minute": "45",
+       "player": "Aymeric Laporte",
+       "team": "home"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Barcelona",
+       "team_id": 133739,
+       "points": 51,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Real Madrid",
+       "team_id": 133738,
+       "points": 43,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Atlético Madrid",
+       "team_id": 133729,
+       "points": 38,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Real Betis",
+       "team_id": 133722,
+       "points": 31,
+       "played": 16,
+       "highlight": true
+      },
+      {
+       "rank": 5,
+       "team": "Sevilla",
+       "team_id": 133735,
+       "points": 29,
+       "played": 17,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002506330
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -6584,19 +6931,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3b548-GLsOORkS7HkciozZkI6RcZLyCzY\"",
-   "modified": "Mon, 21 Dec 2026 22:16:21 GMT",
+   "etag": "W/\"3b548-gDQNaEaMFyfxVpoTeeep6Prq1lA\"",
+   "modified": "Mon, 21 Dec 2026 22:27:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2257-wjklRzQw3dxn0bZuWfXe79JrzxI\"",
+   "etag": "W/\"2257-E9pZhbKdSRFufJSriPHzno3BZuo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "marca": {
@@ -6604,15 +6951,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a855-30sXmztSA32mysm19NKrtcvBF7E\"",
+   "etag": "W/\"a770-tLNyN68iGmmgO1UPu5ggAVtXSYs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "espn": {
@@ -6628,23 +6975,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3e07-DF9JzLlevjDMOCsUDSnZ5N0X0UM\"",
+   "etag": "W/\"3ed2-V5CgL0LLF9qAS+e/XAzdkafBNdE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"427d3eaafe64adb60959700578b49ffe\"",
-   "modified": "Mon, 21 Dec 2026 22:00:17 GMT",
+   "etag": "W/\"b57c46f4ff01eb602119562e8398e46d\"",
+   "modified": "Mon, 21 Dec 2026 22:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "bbc": {
@@ -6652,23 +6999,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-mtDi9gBOTztXA6vYOzpuUIyXQIA\"",
-   "modified": "Mon, 21 Dec 2026 22:20:47 GMT",
+   "etag": "W/\"1cdfa-6bwThRjtncT5qht70AqlZAwbpgU\"",
+   "modified": "Mon, 21 Dec 2026 22:30:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85459-tOH3XgcubqN6u3+jY9jLtWmbDxk\"",
-   "modified": "Mon, 21 Dec 2026 22:19:12 GMT",
+   "etag": "W/\"85036-xKZ19WYv9fEKkxHkqbPf/uXylyo\"",
+   "modified": "Mon, 21 Dec 2026 22:28:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   },
   "apf_news": {
@@ -6676,7 +7023,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:20:46Z",
+   "last_try_at": "2026-12-21T22:30:58Z",
    "alerted": false
   }
  },
@@ -6760,7 +7107,7 @@
  },
  "standings_cache": {
   "140": {
-   "date_py": "2026-12-20",
+   "date_py": "2026-12-21",
    "raw": [
     {
      "league": {
@@ -6784,9 +7131,9 @@
           "id": 133738,
           "name": "Real Madrid"
          },
-         "points": 40,
+         "points": 43,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
@@ -6795,9 +7142,9 @@
           "id": 133729,
           "name": "Atlético Madrid"
          },
-         "points": 35,
+         "points": 38,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
@@ -6829,7 +7176,7 @@
    ]
   },
   "39": {
-   "date_py": "2026-12-20",
+   "date_py": "2026-12-21",
    "raw": [
     {
      "league": {
@@ -6842,9 +7189,9 @@
           "id": 133604,
           "name": "Arsenal"
          },
-         "points": 34,
+         "points": 37,
          "all": {
-          "played": 15
+          "played": 16
          }
         },
         {
@@ -6861,10 +7208,10 @@
         {
          "rank": 3,
          "team": {
-          "id": 133602,
-          "name": "Liverpool"
+          "id": 133619,
+          "name": "Brighton and Hove Albion"
          },
-         "points": 29,
+         "points": 30,
          "all": {
           "played": 16
          }
@@ -6872,12 +7219,12 @@
         {
          "rank": 4,
          "team": {
-          "id": 133619,
-          "name": "Brighton and Hove Albion"
+          "id": 133602,
+          "name": "Liverpool"
          },
-         "points": 27,
+         "points": 29,
          "all": {
-          "played": 15
+          "played": 16
          }
         },
         {
@@ -7109,10 +7456,10 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 27
+    "clasificacion": 28
    },
    "gemini-3.8-flash": {
-    "redaccion": 4
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -7252,43 +7599,6 @@
   }
  ],
  "ai_cache": {
-  "1f68f58003b9655b99b739c3df9832d28fcfd5cc": {
-   "at": "2026-12-15T21:02:31.752103+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Histórico Messi en la MLS",
-      "cuerpo": "Lionel Messi fue elegido como mejor jugador de la Major League Soccer por tercera vez consecutiva.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Una temporada con grandes números",
-      "cuerpo": "A sus 39 años ganó el Botín de Oro con 26 goles y 17 asistencias en la liga estadounidense.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El futuro del capitán",
-      "cuerpo": "Messi declaró que piensa año a año para volver a disfrutar y prepararse de la mejor manera.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Lionel Messi hace historia al ser elegido mejor jugador de la MLS por tercera vez consecutiva.\nEl capitán del Inter de Miami sumó 26 goles y 17 asistencias en la temporada. A sus 39 años se quedó con el Botín de Oro de la liga estadounidense.",
-    "hashtags": [
-     "LionelMessi",
-     "MLS",
-     "InterDeMiami",
-     "FútbolInternacional",
-     "EstadosUnidos",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "Lionel Messi elegido mejor jugador de la MLS por tercera vez consecutiva",
-     "Tiene 39 años y ganó el Botín de Oro con 26 goles y 17 asistencias",
-     "El Inter de Miami no ganó el título liguero tras caer ante Columbus"
-    ]
-   }
-  },
   "0dddba0d6bb47de31e259694fdea81ba3a4c55f0": {
    "at": "2026-12-15T21:20:34.660906+00:00",
    "pieza": {
@@ -8735,15 +9045,49 @@
      "Olimpia ganó la Copa Intercontinental ante el Malmö de Suecia en ese mismo ciclo"
     ]
    }
+  },
+  "5a5c220e8e1635e6b7f51c9f6f0fafef2f1f9782": {
+   "at": "2026-12-21T22:33:19.492570+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Aston Villa 2-0 Chelsea",
+      "cuerpo": "Victoria visitante con arco en cero en Stamford Bridge por la fecha 16.",
+      "dato_destacado": "0-2"
+     },
+     {
+      "titulo": "Doblete de Alysson en Londres",
+      "cuerpo": "Dos asistencias de Johan Manzambi encaminaron el triunfo visitante en el primer tiempo.",
+      "dato_destacado": "Alysson (9', 37')"
+     },
+     {
+      "titulo": "La cima de la Premier League",
+      "cuerpo": "Arsenal lidera la tabla con 37 puntos, escoltado por Manchester City con 31 tras 16 fechas.",
+      "dato_destacado": "Arsenal líder"
+     }
+    ],
+    "caption": "Aston Villa 2-0 Chelsea con doblete de Alysson y valla invicta de visitante.\nAlysson marcó a los 9' y a los 37', ambos tantos con asistencia de Johan Manzambi.\nEn la tabla de la Premier League, Arsenal lidera con 37 puntos y Manchester City suma 31 tras 16 partidos.",
+    "hashtags": [
+     "PremierLeague",
+     "AstonVilla",
+     "Chelsea",
+     "FútbolInglés",
+     "StamfordBridge"
+    ],
+    "datos_usados": [
+     "Marcador final: Chelsea 0-2 Aston Villa",
+     "Estadio: Stamford Bridge",
+     "Fecha 16 de la English Premier League",
+     "Goles de Alysson en los minutos 9 y 37 con asistencias de Johan Manzambi",
+     "Tarjetas amarillas a John McGinn (21'), Levi Colwill (36') y Zion Suzuki (36')",
+     "Tabla: Arsenal 1° con 37 puntos y Manchester City 2° con 31 puntos en 16 partidos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Primera RFEF Grupo 1: resultados, partidos y clasificación de la jornada 17",
-   "at": "2026-12-19T22:27:49Z",
-   "status": "descartada"
-  },
   {
    "title": "El 1x1 del Barça ante la Real Sociedad",
    "at": "2026-12-19T22:40:34Z",
@@ -11888,6 +12232,26 @@
    "title": "Resumen y goles del Cheslea vs Aston Villa, jornada 16 de Premier League",
    "at": "2026-12-21T22:16:50Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Barça, ante una visita clave",
+   "at": "2026-12-21T22:30:58Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic es indestructible",
+   "at": "2026-12-21T22:31:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic remonta con diez y resiste con nueve",
+   "at": "2026-12-21T22:31:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Unai Emery le gana el pulso a Xabi Alonso con doblete de Alysson",
+   "at": "2026-12-21T22:30:58Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11928,6 +12292,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-20T14:30:36Z"
+    },
+    {
+     "key": "HIST:olimpia-libertadores-1979:2026-12-21",
+     "r": "no",
+     "motivo": "tema",
+     "at": "2026-12-21T20:10:42Z"
     }
    ],
    "dato_curioso": [
@@ -12367,8 +12737,8 @@
   },
   "pausado": "",
   "hoy": {
-   "dia": "2026-12-20",
-   "n": 4
+   "dia": "2026-12-21",
+   "n": 1
   }
  },
  "news_pending": [],
