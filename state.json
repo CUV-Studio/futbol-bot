@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T04:40:41Z",
+ "updated_at": "2026-12-21T04:50:34Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
@@ -9,7 +9,12 @@
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.004032,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "POST:10002514063",
+    "reason": "caducado en cola"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 1,
   "news_classified": 4
@@ -1011,7 +1016,7 @@
    "away": "Vitória de Guimarães",
    "finished_seen_at": "2026-12-20T22:41:58Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002514063,
@@ -6181,113 +6186,6 @@
      "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/21/un-diez-perfecto-para-gomez/"
     }
    }
-  },
-  {
-   "dedupe_key": "POST:10002514063",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-21T04:41:58Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002514063",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-21T04:41:58Z",
-    "title": "Santa Clara 1-1 Vitória de Guimarães",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002514063,
-     "status": "FT",
-     "kickoff_utc": "2026-12-20T20:30:00Z",
-     "hora_py": "17:30",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "Estádio de São Miguel",
-     "city": null,
-     "league": {
-      "id": 94,
-      "name": "Portuguese Primeira Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "Portugal"
-     },
-     "home": {
-      "id": 136192,
-      "name": "Santa Clara",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/7337a61724860742.png"
-     },
-     "away": {
-      "id": 134115,
-      "name": "Vitória de Guimarães",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
-     },
-     "goals": {
-      "home": 1,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Porto",
-       "team_id": 134114,
-       "points": 40,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Benfica",
-       "team_id": 134108,
-       "points": 37,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Sporting CP",
-       "team_id": 135708,
-       "points": 30,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Santa Clara",
-       "team_id": 136192,
-       "points": 25,
-       "played": 14,
-       "highlight": true
-      },
-      {
-       "rank": 5,
-       "team": "Gil Vicente",
-       "team_id": 134113,
-       "points": 24,
-       "played": 15,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "tabla"
-     ]
-    },
-    "n_slides": 2,
-    "meta": {
-     "fixture_id": 10002514063
-    }
-   }
   }
  ],
  "topics": {
@@ -7308,19 +7206,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1debb-xz+TvB/F2Pp+MX778RIYnIEYLkc\"",
-   "modified": "Mon, 21 Dec 2026 04:34:17 GMT",
+   "etag": "W/\"1debb-VUi5cQXzd4CEw7TjO4QYaGwp/fg\"",
+   "modified": "Mon, 21 Dec 2026 04:49:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2207-+0pufSpe+9uGzGJb/8zjHE4FrPQ\"",
+   "etag": "W/\"2207-BZrXYedKb+yziAzOe6VsDiKyLUk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "marca": {
@@ -7328,7 +7226,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "as": {
@@ -7336,7 +7234,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "espn": {
@@ -7352,7 +7250,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "as_int": {
@@ -7360,7 +7258,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7368,7 +7266,7 @@
    "modified": "Mon, 21 Dec 2026 04:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "bbc": {
@@ -7376,23 +7274,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ac1a-bsDukiR80IaA8t0pwQrUoYEz4Cs\"",
-   "modified": "Mon, 21 Dec 2026 04:39:20 GMT",
+   "etag": "W/\"ac1a-rwk6/+7zEAIr/1NDmdiTdFxaMQk\"",
+   "modified": "Mon, 21 Dec 2026 04:50:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d164-7IRhfEL+qVbJNH2JNliiCQrFRsw\"",
-   "modified": "Mon, 21 Dec 2026 04:37:09 GMT",
+   "etag": "W/\"7d164-pG9AkNyjhfnLsu/cJKEALKYB7PA\"",
+   "modified": "Mon, 21 Dec 2026 04:48:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -7400,7 +7298,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T04:40:36Z",
+   "last_try_at": "2026-12-21T04:50:31Z",
    "alerted": false
   }
  },
