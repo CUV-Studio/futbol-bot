@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T10:20:38Z",
+ "updated_at": "2026-12-21T17:36:21Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.012995,
+  "ia_costo_lista_usd": 0.014386,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,8 +24,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 20
+  "approvals_sent": 2,
+  "news_classified": 23
  },
  "tasks": {
   "maintenance": {
@@ -44,7 +44,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -74,7 +74,7 @@
    "last_attempt_at": null
   },
   "weekly_report": {
-   "last_done_date_py": "2026-12-14",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -94,7 +94,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -125,6 +125,11 @@
   },
   "relato_5_16": {
    "last_done_date_py": "2026-12-19",
+   "attempts": 0,
+   "last_attempt_at": null
+  },
+  "calendario_semanal": {
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   }
@@ -1112,1061 +1117,6 @@
   }
  },
  "jobs": {
-  "HIST:pele-tres-mundiales:2026-12-18": {
-   "dedupe_key": "HIST:pele-tres-mundiales:2026-12-18",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-19T00:01:43Z",
-   "updated_at": "2026-12-19T12:20:30Z",
-   "title": "Pelé, campeón del mundo tres veces",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-19T01:30:00Z",
-   "topic_key": "pele-tres-mundiales",
-   "entity": "pele",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres veces campeón",
-      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
-      "dato_destacado": "1958, 1962 y 1970"
-     },
-     {
-      "titulo": "Récord histórico",
-      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
-      "dato_destacado": "Único jugador"
-     },
-     {
-      "titulo": "Gloria con 17 años",
-      "cuerpo": "En 1958 fue campeón con la selección brasileña a esa edad.",
-      "dato_destacado": "17 años"
-     },
-     {
-      "titulo": "Legado mundial",
-      "cuerpo": "Su historia quedó marcada en los torneos de 1958, 1962 y 1970.",
-      "dato_destacado": "FIFA"
-     }
-    ],
-    "caption": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽",
-    "hashtags": [
-     "Pelé",
-     "Brasil",
-     "CopaDelMundo",
-     "FútbolMundial",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
-     "Es el único futbolista que ganó tres Mundiales como jugador",
-     "En 1958 fue campeón con 17 años"
-    ]
-   },
-   "data": {
-    "tema": "Pelé, campeón del mundo tres veces",
-    "facts": [
-     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
-     "Es el único futbolista que ganó tres Mundiales como jugador.",
-     "En 1958 fue campeón con 17 años."
-    ],
-    "fuente": "FIFA - historial de la Copa Mundial",
-    "foto": "Pelé",
-    "equipo": null,
-    "entity": "pele",
-    "formato": "dato",
-    "fondos": [
-     "Pelé 1970 FIFA World Cup",
-     "1958 FIFA World Cup Brazil",
-     "Estadio Azteca 1970"
-    ],
-    "topic_key": "pele-tres-mundiales"
-   },
-   "caption_ig": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Pelé #Brasil #CopaDelMundo #FútbolMundial #Historia\n\n📷 Fotos (editadas): Associated Press, Unknown photographer, autor desconocido, Unknown - Distributed by the Associated Press (Public domain) · Wikimedia Commons",
-   "caption_fb": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Pelé #Brasil #CopaDelMundo\n\n📷 Fotos (editadas): Associated Press, Unknown photographer, autor desconocido, Unknown - Distributed by the Associated Press (Public domain) · Wikimedia Commons",
-   "ref": "DB3D",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-18/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/1-1797638510.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/2-1797638511.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/3-1797638513.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-pele-tres-mundiales-2026-12-18/4-1797638515.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "db3df3257d54",
-   "approval_msg_id": 1303,
-   "approval_sent_at": "2026-12-19T00:02:27Z",
-   "approval_decided_at": "2026-12-19T12:20:29Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51": {
-   "dedupe_key": "NEWS:88ca089fe6895a8b62c9871f7fdc4d5c1062bd51",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-19T02:01:39Z",
-   "updated_at": "2026-12-19T12:30:33Z",
-   "title": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
-   "priority_score": 85,
-   "high": false,
-   "expires_at": "2026-12-19T07:48:35Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "River y Belgrano definen el título",
-      "cuerpo": "Este sábado desde las 19.30, juegan en el Mario Kempes el ganador del Apertura contra el del Clausura.",
-      "dato_destacado": "19.30"
-     },
-     {
-      "titulo": "Final en Córdoba tras 209 días",
-      "cuerpo": "Vuelven a enfrentarse en el mismo estadio después de definir el torneo el 24 de mayo.",
-      "dato_destacado": "209 días"
-     },
-     {
-      "titulo": "El trofeo abre dos finales con Boca",
-      "cuerpo": "El ganador sumará su segunda estrella del 2026 y clasificará a la Supercopa Argentina y la Supercopa Internacional 2027.",
-      "dato_destacado": "2026"
-     }
-    ],
-    "caption": "River y Belgrano juegan este sábado a las 19.30 en el Mario Kempes por el Trofeo de Campeones.\nEl ganador del Apertura y el del Clausura buscan su segunda estrella del 2026.\nEl título además otorgará el pase a dos finales frente a Boca en 2027.",
-    "hashtags": [
-     "River",
-     "Belgrano",
-     "Boca",
-     "TrofeoDeCampeones",
-     "MarioKempes",
-     "FútbolArgentino"
-    ],
-    "datos_usados": [
-     "River y Belgrano juegan el sábado a las 19.30 en el Mario Kempes",
-     "Ganador del Apertura contra ganador del Clausura",
-     "Pasaron 209 días desde la final del 24 de mayo en el mismo estadio",
-     "El vencedor suma su segunda estrella del 2026",
-     "El trofeo clasifica a la Supercopa Argentina y la Supercopa Internacional 2027 contra Boca"
-    ]
-   },
-   "data": {
-    "title": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
-    "summary": "Este sábado desde las 19.30, el Mario Kempes vuelve a ser sede de una fiesta de fútbol. El ganador del Apertura y el del Clausura, frente a frente para decidir al dueño de un trofeo que además será puente a dos finales con Boca.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "ole"
-    ],
-    "categoria": "resultado",
-    "entidades": [
-     "River",
-     "Belgrano",
-     "Boca"
-    ],
-    "published": "2026-12-19T01:48:35Z",
-    "texto_fuente": "Este sábado desde las 19.30, el Mario Kempes vuelve a ser sede de una fiesta de fútbol. El ganador del Apertura y el del Clausura, frente a frente para decidir al dueño de un trofeo que además será puente a dos finales con Boca.\nNada es igual. ¿Cuántas cosas pueden cambiar en 209 días ? La cantidad de agua que corrió debajo la Cañada cordobesa hace que este Trofeo de Campeones con increíbles coincidencias sea muy diferente a aquella final del Apertura , particularmente en el mismo estadio y con un marco muy similar. Porque Belgrano llega con casi un mes de inactividad y el cansancio de físico y mental de uno de los mejores años de su historia. Y porque River , fundamentalmente, ahora está envalentonado con el título de la semana pasada y presenta mucha más jerarquía.\nPochoclos en mano, este último partido de la temporada del fútbol argentino en un Kempes a reventar y una ciudad revolucionada por la presencia de los vigentes campeones del Clausura atrae por todos lados. Primero, y nada menor, porque el césped no será excusa. Y después, porque ambos llegan con motivos para poder sumar su segunda estrella del 2026 e iniciar unas merecidas vacaciones tan tarde como ningún otro de los 28 equipos de la Liga.\nRiver, evidentemente, parte como favorito . Este River recibido por una multitud el viernes a la noche en el Holiday Inn y que, después de unos días en los que relajó piernas y reseteó, afronta un encuentro que le puede servir para seguir aumentando esa aura ganadora: si bien el máximo objetivo del semestre fue cumplido y todavía queda un poco de resaca del inolvidable día en La Plata, terminar el año con una sonrisa y con Nicolás Otamendi levantando una nueva copa es una imagen más que tentadora para un plantel que empieza a volverse especialista en los mano a mano. Ni hablar de que, además, significaría el pase a la Supercopa Argentina y Supercopa Internacional del 2027, ambas contra Boca (también Recopa de Campeones 2028).\nSi hay ilusión en la interna y en los hinchas no es solamente por lo sucedido hace una semana: las diferencias entre este equipo y el que definió el Apertura el 24 de mayo contra el mismo rival y en el mismo estadio son notables. Época de precontainer, Kendry Páez, Salas, Castaño y Galoppo todavía eran piezas de recambio y de mitad de cancha para adelante solo repite Tomás Galván dentro del once inicial. Atrás, Beltrán, Rivero y Acuña. Sí, el upgrade cualitativo que se llevó adelante para este segundo semestre y que llevó un poco de tie",
-    "fuente": "Olé",
-    "link": "https://www.ole.com.ar/futbol-primera/river-belgrano-trofeo-campeones-dia-hora-claves-ponzio-zielinski_0_Idq1TBmJki.html",
-    "women": false
-   },
-   "caption_ig": "River y Belgrano juegan este sábado a las 19.30 en el Mario Kempes por el Trofeo de Campeones.\nEl ganador del Apertura y el del Clausura buscan su segunda estrella del 2026.\nEl título además otorgará el pase a dos finales frente a Boca en 2027.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Olé\n\n#River #Belgrano #Boca #TrofeoDeCampeones #MarioKempes #FútbolArgentino",
-   "caption_fb": "River y Belgrano juegan este sábado a las 19.30 en el Mario Kempes por el Trofeo de Campeones.\nEl ganador del Apertura y el del Clausura buscan su segunda estrella del 2026.\nEl título además otorgará el pase a dos finales frente a Boca en 2027.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Olé\n\n#River #Belgrano #Boca",
-   "ref": "4F2B",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_88ca089fe6895a8b62c9871f7fdc4d5c1062bd51/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_88ca089fe6895a8b62c9871f7fdc4d5c1062bd51/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_88ca089fe6895a8b62c9871f7fdc4d5c1062bd51/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/NEWS-88ca089fe6895a8b62c9871f7fdc4d5c1062bd51/1-1797645704.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/NEWS-88ca089fe6895a8b62c9871f7fdc4d5c1062bd51/2-1797645705.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/NEWS-88ca089fe6895a8b62c9871f7fdc4d5c1062bd51/3-1797645707.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "4f2b68685ef6",
-   "approval_msg_id": 1311,
-   "approval_sent_at": "2026-12-19T02:01:50Z",
-   "approval_decided_at": "2026-12-19T12:30:33Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "AGENDA:2026-12-19": {
-   "dedupe_key": "AGENDA:2026-12-19",
-   "pillar": "AGENDA",
-   "state": "FAILED",
-   "created_at": "2026-12-19T11:00:48Z",
-   "updated_at": "2026-12-19T14:13:44Z",
-   "title": "Agenda del día",
-   "priority_score": 72,
-   "high": false,
-   "expires_at": "2026-12-19T12:45:00Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "agenda",
-   "piece": {
-    "pilar": "AGENDA",
-    "slides": [
-     {
-      "titulo": "Agenda del día",
-      "cuerpo": "11 partidos para seguir hoy",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📅 Agenda del día\n\n• Sevilla 10:00 hs Racing de Santander\n• Mainz 11:30 hs Köln\n• Bayer Leverkusen 11:30 hs Eintracht Frankfurt\n• Augsburg 11:30 hs Paderborn\n• Manchester City 12:00 hs Hull City\n• Bournemouth 12:00 hs Coventry City\n• Valencia 12:15 hs Espanyol\n• Liverpool 14:30 hs Tottenham Hotspur\n• Alverca 15:00 hs Gil Vicente\n• Barcelona 17:00 hs Real Sociedad\n• Arouca 17:30 hs Casa Pia\n\n¿Cuál no te perdés? 👇",
-    "hashtags": [
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "fecha_py": "sábado 19/12",
-    "fixtures": [
-     {
-      "fixture_id": 10002506332,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T13:00:00Z",
-      "hora_py": "10:00",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Estadio Ramón Sánchez Pizjuán",
-      "city": null,
-      "league": {
-       "id": 140,
-       "name": "Spanish La Liga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-       "round": "Fecha 17",
-       "season": "2026-2027",
-       "country": "Spain"
-      },
-      "home": {
-       "id": 133735,
-       "name": "Sevilla",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
-      },
-      "away": {
-       "id": 133726,
-       "name": "Racing de Santander",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002508848,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T14:30:00Z",
-      "hora_py": "11:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "MEWA ARENA",
-      "city": null,
-      "league": {
-       "id": 78,
-       "name": "German Bundesliga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-       "round": "Fecha 14",
-       "season": "2026-2027",
-       "country": "Germany"
-      },
-      "home": {
-       "id": 133665,
-       "name": "Mainz",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/fhm9v51552134916.png"
-      },
-      "away": {
-       "id": 133654,
-       "name": "Köln",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002508849,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T14:30:00Z",
-      "hora_py": "11:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "BayArena",
-      "city": null,
-      "league": {
-       "id": 78,
-       "name": "German Bundesliga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-       "round": "Fecha 14",
-       "season": "2026-2027",
-       "country": "Germany"
-      },
-      "home": {
-       "id": 133666,
-       "name": "Bayer Leverkusen",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
-      },
-      "away": {
-       "id": 133814,
-       "name": "Eintracht Frankfurt",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002508850,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T14:30:00Z",
-      "hora_py": "11:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "WWK Arena",
-      "city": null,
-      "league": {
-       "id": 78,
-       "name": "German Bundesliga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-       "round": "Fecha 14",
-       "season": "2026-2027",
-       "country": "Germany"
-      },
-      "home": {
-       "id": 133652,
-       "name": "Augsburg",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
-      },
-      "away": {
-       "id": 134551,
-       "name": "Paderborn",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002494154,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T15:00:00Z",
-      "hora_py": "12:00",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Etihad Stadium",
-      "city": null,
-      "league": {
-       "id": 39,
-       "name": "English Premier League",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-       "round": "Fecha 16",
-       "season": "2026-2027",
-       "country": "England"
-      },
-      "home": {
-       "id": 133613,
-       "name": "Manchester City",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-      },
-      "away": {
-       "id": 133617,
-       "name": "Hull City",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002494150,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T15:00:00Z",
-      "hora_py": "12:00",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Vitality Stadium",
-      "city": null,
-      "league": {
-       "id": 39,
-       "name": "English Premier League",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-       "round": "Fecha 16",
-       "season": "2026-2027",
-       "country": "England"
-      },
-      "home": {
-       "id": 134301,
-       "name": "Bournemouth",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
-      },
-      "away": {
-       "id": 133625,
-       "name": "Coventry City",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002506331,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T15:15:00Z",
-      "hora_py": "12:15",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Estadio de Mestalla",
-      "city": null,
-      "league": {
-       "id": 140,
-       "name": "Spanish La Liga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-       "round": "Fecha 17",
-       "season": "2026-2027",
-       "country": "Spain"
-      },
-      "home": {
-       "id": 133725,
-       "name": "Valencia",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
-      },
-      "away": {
-       "id": 133734,
-       "name": "Espanyol",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002494151,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T17:30:00Z",
-      "hora_py": "14:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Anfield",
-      "city": null,
-      "league": {
-       "id": 39,
-       "name": "English Premier League",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-       "round": "Fecha 16",
-       "season": "2026-2027",
-       "country": "England"
-      },
-      "home": {
-       "id": 133602,
-       "name": "Liverpool",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
-      },
-      "away": {
-       "id": 133616,
-       "name": "Tottenham Hotspur",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002514067,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T18:00:00Z",
-      "hora_py": "15:00",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Complexo Desportivo FC Alverca",
-      "city": null,
-      "league": {
-       "id": 94,
-       "name": "Portuguese Primeira Liga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-       "round": "Fecha 15",
-       "season": "2026-2027",
-       "country": "Portugal"
-      },
-      "home": {
-       "id": 143704,
-       "name": "Alverca",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
-      },
-      "away": {
-       "id": 134113,
-       "name": "Gil Vicente",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/88bsg41626201503.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002506329,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T20:00:00Z",
-      "hora_py": "17:00",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Spotify Camp Nou",
-      "city": null,
-      "league": {
-       "id": 140,
-       "name": "Spanish La Liga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-       "round": "Fecha 17",
-       "season": "2026-2027",
-       "country": "Spain"
-      },
-      "home": {
-       "id": 133739,
-       "name": "Barcelona",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
-      },
-      "away": {
-       "id": 133724,
-       "name": "Real Sociedad",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002514065,
-      "status": "NS",
-      "kickoff_utc": "2026-12-19T20:30:00Z",
-      "hora_py": "17:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "Estádio Municipal de Arouca",
-      "city": null,
-      "league": {
-       "id": 94,
-       "name": "Portuguese Primeira Liga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-       "round": "Fecha 15",
-       "season": "2026-2027",
-       "country": "Portugal"
-      },
-      "home": {
-       "id": 134387,
-       "name": "Arouca",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vgbzjq1628853833.png"
-      },
-      "away": {
-       "id": 138864,
-       "name": "Casa Pia",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/d8ugsc1678717133.png"
-      },
-      "goals": {
-       "home": null,
-       "away": null
-      },
-      "penalties": null,
-      "women": false
-     }
-    ],
-    "bajada": "11 partidos para seguir hoy"
-   },
-   "caption_ig": "📅 Agenda del día\n\n• Sevilla 10:00 hs Racing de Santander\n• Mainz 11:30 hs Köln\n• Bayer Leverkusen 11:30 hs Eintracht Frankfurt\n• Augsburg 11:30 hs Paderborn\n• Manchester City 12:00 hs Hull City\n• Bournemouth 12:00 hs Coventry City\n• Valencia 12:15 hs Espanyol\n• Liverpool 14:30 hs Tottenham Hotspur\n• Alverca 15:00 hs Gil Vicente\n• Barcelona 17:00 hs Real Sociedad\n• Arouca 17:30 hs Casa Pia\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
-   "caption_fb": "📅 Agenda del día\n\n• Sevilla 10:00 hs Racing de Santander\n• Mainz 11:30 hs Köln\n• Bayer Leverkusen 11:30 hs Eintracht Frankfurt\n• Augsburg 11:30 hs Paderborn\n• Manchester City 12:00 hs Hull City\n• Bournemouth 12:00 hs Coventry City\n• Valencia 12:15 hs Espanyol\n• Liverpool 14:30 hs Tottenham Hotspur\n• Alverca 15:00 hs Gil Vicente\n• Barcelona 17:00 hs Real Sociedad\n• Arouca 17:30 hs Casa Pia\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay",
-   "ref": "B40F",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-19/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-19/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-19/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2026-12-19/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/AGENDA-2026-12-19/1-1797678054.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/AGENDA-2026-12-19/2-1797678055.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/AGENDA-2026-12-19/3-1797678056.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/AGENDA-2026-12-19/4-1797678058.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "b40f03769a28",
-   "approval_msg_id": 1317,
-   "approval_sent_at": "2026-12-19T11:01:01Z",
-   "approval_decided_at": "2026-12-19T14:13:41Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "MONITOR:recoleta:fichajes:20261219": {
-   "dedupe_key": "MONITOR:recoleta:fichajes:20261219",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-19T14:00:52Z",
-   "updated_at": "2026-12-19T14:20:59Z",
-   "title": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-20T04:00:52Z",
-   "topic_key": "py-recoleta-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
-      "cuerpo": "VIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10",
-    "hashtags": [
-     "recoleta",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento - Deportivo Recoleta",
-    "facts": [
-     "VIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "alerta",
-    "fuente": "ABC Color y D10",
-    "link": "",
-    "equipo": "Recoleta",
-    "carpeta_fotos": "",
-    "etiqueta": "Alerta de mercado",
-    "topic_key": "py-recoleta-fichajes",
-    "alerta": {
-     "estado": "confirmado",
-     "cifra": "",
-     "fuentes": [
-      "ABC Color",
-      "D10"
-     ],
-     "protagonista": "Raí Nascimento",
-     "clave": "fichaje"
-    },
-    "rumor": false,
-    "protagonistas": [
-     "Raí Nascimento"
-    ],
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQUpfNXRGaGhETm1zdVlHdE5IOWZUN0IyMDBWUTYyWmRGUEJ3V1dudnpCMVZ4bGRVbklISWxUNV9Mc3h5b18tUDJRU01Ka2w0cEVKVzZLdm1wdElQUW9SYkItWHAxaGJ3bzhvNklWTkIyZ2drd3J2UFdxWDdSck9sWjROdWZCNlJkcFQ3d2pfSHlRRmpVajdoUlVfNWtlM3JsQktrYVUyNWdfT0ZOTWRHc2x2T0stOHVEalIzZHZGelVfUUdCd1VFcA?oc=5",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnNIY2tETnpaMldENFZIUThCNFVuZHdJVEdJcFdXdU1Ja1lOd0ZacWRzS0dmUDFxa2hhNjM3YnRPeHozUl8xcFdkR3ZmRGlEckFaZ25BbVBZSEsycXd3OWM1YlNBSEtDRGZMYWxtellEYXZLRjlTNVhGVzRvOWlGRjg0RDREenFuVDEtYmhib0h5YnJwUFhTSGdpd2R5dmdJ0gGuAUFVX3lxTE1mLUtwd2xva1dBSlBZZDdzWG1hLUJ2bkh3WDVqNUkyWWt4OEN3LS1PeGN0WnQyTmt1UUowclZsVGVaTXBGV3pGY09EVUgwRk5iUHlXcnpQVTh6b3hTTGJIeUpBU2VaNEh0ZjAwdnN3RlhsQlRLWVFkRVpVUUVGSzB1aExCLWxWdWZUSFR3UDlyc3NfaTE2ekpEa0ZucmhHZFg2SFI0STNUeFFxaVhPQQ?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "D10"
-    ]
-   },
-   "caption_ig": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): ludogorets.com",
-   "caption_fb": "🚨 RECOLETA FC ANUNCIA EL FICHAJE DEL BRASILEÑO RAÍ NASCIMENTO\n✅ CONFIRMADO\n\nVIDEO: La asistencia que dio ante Barcelona el nuevo refuerzo de Recoleta (D10)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#recoleta #fútbol #futbolparaguayo\n\n📷 Foto (editada): ludogorets.com",
-   "ref": "2868",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261219/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/MONITOR-recoleta-fichajes-20261219/1-1797689627.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18138019885651712",
-   "ig_media_id": "18149330683718259",
-   "ig_permalink": "https://www.instagram.com/p/DhIh304EWpP/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105341167581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T14:20:55Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": "",
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17988423509900449",
-   "story_at": "2026-12-19T15:48:16Z",
-   "approval": "APPROVED",
-   "approval_token": "2868edbec955",
-   "approval_msg_id": 1343,
-   "approval_sent_at": "2026-12-19T14:13:51Z",
-   "approval_decided_at": "2026-12-19T14:20:31Z",
-   "visual_source": "propia",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [
-    "Raí Nascimento"
-   ],
-   "errors": 0
-  },
-  "HIST:barcelona-estudiantes-2009:2026-12-19": {
-   "dedupe_key": "HIST:barcelona-estudiantes-2009:2026-12-19",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-19T14:10:42Z",
-   "updated_at": "2026-12-19T14:41:29Z",
-   "title": "El Barcelona de los seis títulos",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-19T20:30:42Z",
-   "topic_key": "barcelona-estudiantes-2009",
-   "entity": "club-barcelona",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "El Barcelona de los seis títulos",
-      "cuerpo": "Tal día como hoy, un 19 de diciembre",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Un capítulo único",
-      "cuerpo": "El 19 de diciembre de 2009, Barcelona le ganó 2-1 a Estudiantes de La Plata en Abu Dabi.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La cifra",
-      "cuerpo": "Era la final del Mundial de Clubes de la FIFA.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El protagonista",
-      "cuerpo": "Lionel Messi hizo el gol del triunfo en el tiempo suplementario.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Lo que pocos recuerdan",
-      "cuerpo": "Con ese título, Barcelona ganó los seis torneos que jugó en 2009.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📅 Tal día como hoy: El Barcelona de los seis títulos\n\n• El 19 de diciembre de 2009, Barcelona le ganó 2-1 a Estudiantes de La Plata en Abu Dabi.\n• Era la final del Mundial de Clubes de la FIFA.\n• Lionel Messi hizo el gol del triunfo en el tiempo suplementario.\n• Con ese título, Barcelona ganó los seis torneos que jugó en 2009.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: FIFA / Al Jazeera: final del Mundial de Clubes 2009 (19-dic-2009)",
-    "hashtags": [
-     "barcelona",
-     "taldiacomohoy",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "tema": "El Barcelona de los seis títulos",
-    "facts": [
-     "El 19 de diciembre de 2009, Barcelona le ganó 2-1 a Estudiantes de La Plata en Abu Dabi.",
-     "Era la final del Mundial de Clubes de la FIFA.",
-     "Lionel Messi hizo el gol del triunfo en el tiempo suplementario.",
-     "Con ese título, Barcelona ganó los seis torneos que jugó en 2009."
-    ],
-    "fuente": "FIFA / Al Jazeera: final del Mundial de Clubes 2009 (19-dic-2009)",
-    "foto": null,
-    "equipo": "Barcelona",
-    "entity": "club-barcelona",
-    "formato": "historia",
-    "fondos": [
-     "Zayed Sports City Stadium",
-     "FC Barcelona 2009",
-     "Estudiantes de La Plata supporters"
-    ],
-    "topic_key": "barcelona-estudiantes-2009",
-    "serie": "tal_dia_como_hoy",
-    "etiqueta": "Tal día como hoy",
-    "fecha_larga": "19 de diciembre"
-   },
-   "caption_ig": "📅 Tal día como hoy: El Barcelona de los seis títulos\n\n• El 19 de diciembre de 2009, Barcelona le ganó 2-1 a Estudiantes de La Plata en Abu Dabi.\n• Era la final del Mundial de Clubes de la FIFA.\n• Lionel Messi hizo el gol del triunfo en el tiempo suplementario.\n• Con ese título, Barcelona ganó los seis torneos que jugó en 2009.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: FIFA / Al Jazeera: final del Mundial de Clubes 2009 (19-dic-2009)\n\n📲 Mandáselo a quien tiene que verlo.\n\n#barcelona #taldiacomohoy #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): Darb95 (CC BY-SA 4.0); Agencia de Noticias ANDES (CC BY-SA 2.0) · Wikimedia Commons",
-   "caption_fb": "📅 Tal día como hoy: El Barcelona de los seis títulos\n\n• El 19 de diciembre de 2009, Barcelona le ganó 2-1 a Estudiantes de La Plata en Abu Dabi.\n• Era la final del Mundial de Clubes de la FIFA.\n• Lionel Messi hizo el gol del triunfo en el tiempo suplementario.\n• Con ese título, Barcelona ganó los seis torneos que jugó en 2009.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: FIFA / Al Jazeera: final del Mundial de Clubes 2009 (19-dic-2009)\n\n📲 Mandáselo a quien tiene que verlo.\n\n#barcelona #taldiacomohoy #fútbol\n\n📷 Fotos (editadas): Darb95 (CC BY-SA 4.0); Agencia de Noticias ANDES (CC BY-SA 2.0) · Wikimedia Commons",
-   "ref": "ACFB",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_barcelona-estudiantes-2009_2026-12-19/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_barcelona-estudiantes-2009_2026-12-19/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_barcelona-estudiantes-2009_2026-12-19/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_barcelona-estudiantes-2009_2026-12-19/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_barcelona-estudiantes-2009_2026-12-19/slide_5.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-barcelona-estudiantes-2009-2026-12-19/1-1797689452.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-barcelona-estudiantes-2009-2026-12-19/2-1797689454.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-barcelona-estudiantes-2009-2026-12-19/3-1797689455.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-barcelona-estudiantes-2009-2026-12-19/4-1797689457.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/HIST-barcelona-estudiantes-2009-2026-12-19/5-1797689458.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138034456651712",
-    "18138034477651712",
-    "18138034495651712",
-    "18138034591651712",
-    "18138034633651712"
-   ],
-   "ig_container": "18138034684651712",
-   "ig_media_id": "18002877056830965",
-   "ig_permalink": "https://www.instagram.com/p/DhIkNb1jSxL/",
-   "ig_container_attempts": 1,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105359773581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T14:41:20Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18106602035054580",
-   "story_at": "2026-12-19T15:48:30Z",
-   "approval": "APPROVED",
-   "approval_token": "acfb36b5db91",
-   "approval_msg_id": 1334,
-   "approval_sent_at": "2026-12-19T14:11:03Z",
-   "approval_decided_at": "2026-12-19T14:30:42Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "PREVIA:10002494154": {
-   "dedupe_key": "PREVIA:10002494154",
-   "pillar": "PREVIA",
-   "state": "FAILED",
-   "created_at": "2026-12-19T14:15:03Z",
-   "updated_at": "2026-12-19T15:46:24Z",
-   "title": "Manchester City vs Hull City",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-19T20:20:32Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Manchester City vs Hull City",
-      "cuerpo": "English Premier League, Fecha 16. Se juega en el Etihad Stadium este sábado 19/12 a las 12:00.",
-      "dato_destacado": "12:00"
-     }
-    ],
-    "caption": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.",
-    "hashtags": [
-     "ManchesterCity",
-     "HullCity",
-     "PremierLeague",
-     "EtihadStadium",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Equipos: Manchester City vs Hull City",
-     "Competición: English Premier League, Fecha 16, temporada 2026-2027",
-     "Estadio: Etihad Stadium",
-     "Fecha y hora: sábado 19/12 a las 12:00"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494154,
-    "status": "NS",
-    "kickoff_utc": "2026-12-19T15:00:00Z",
-    "hora_py": "12:00",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Etihad Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133613,
-     "name": "Manchester City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-    },
-    "away": {
-     "id": 133617,
-     "name": "Hull City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.\n\n🔖 Guardalo para después.\n\n#ManchesterCity #HullCity #PremierLeague #EtihadStadium #FútbolInglés\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.\n\n🔖 Guardalo para después.\n\n#ManchesterCity #HullCity #PremierLeague\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "ED0D",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494154/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/PREVIA-10002494154/1-1797689707.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "ed0dc5c5c5c5",
-   "approval_msg_id": 1347,
-   "approval_sent_at": "2026-12-19T14:15:11Z",
-   "approval_decided_at": "2026-12-19T14:20:32Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "PREVIA:10002494151": {
    "dedupe_key": "PREVIA:10002494151",
    "pillar": "PREVIA",
@@ -6150,6 +5100,125 @@
     "Alicia Bobadilla"
    ],
    "errors": 0
+  },
+  "HIST:fecha-2026-12-19-2026-12-20:2026-12-21": {
+   "dedupe_key": "HIST:fecha-2026-12-19-2026-12-20:2026-12-21",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-21T17:34:06Z",
+   "updated_at": "2026-12-21T17:34:11Z",
+   "title": "Los números de la fecha",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-21T18:30:00Z",
+   "topic_key": "fecha-2026-12-19-2026-12-20",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Los números de la fecha",
+      "cuerpo": "Del 19/12 al 20/12",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Partidos y goles",
+      "cuerpo": "El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El más goleador",
+      "cuerpo": "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La goleada",
+      "cuerpo": "La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📊 Los números de la fecha\n\n• El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.\n• El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).\n• La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).\n• Hubo 4 empates.\n\n¿Qué número te sorprendió más? 👇\nFuente: resultados oficiales cargados por el bot",
+    "hashtags": [
+     "arsenal",
+     "numerosdelafecha",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "tema": "Los números de la fecha",
+    "facts": [
+     "El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.",
+     "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
+     "La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).",
+     "Hubo 4 empates."
+    ],
+    "fuente": "resultados oficiales cargados por el bot",
+    "foto": null,
+    "equipo": "Arsenal",
+    "entity": null,
+    "formato": "dato",
+    "fondos": [],
+    "topic_key": "fecha-2026-12-19-2026-12-20",
+    "serie": "numeros_de_la_fecha",
+    "etiqueta": "Números de la fecha",
+    "desde": "2026-12-19",
+    "hasta": "2026-12-20"
+   },
+   "caption_ig": "📊 Los números de la fecha\n\n• El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.\n• El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).\n• La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).\n• Hubo 4 empates.\n\n¿Qué número te sorprendió más? 👇\nFuente: resultados oficiales cargados por el bot\n\n🔖 Guardalo para después.\n\n#arsenal #numerosdelafecha #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Erik Cleves Kristensen (CC BY 4.0); Eskil Malmberg (Public domain); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "📊 Los números de la fecha\n\n• El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.\n• El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).\n• La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).\n• Hubo 4 empates.\n\n¿Qué número te sorprendió más? 👇\nFuente: resultados oficiales cargados por el bot\n\n🔖 Guardalo para después.\n\n#arsenal #numerosdelafecha #fútbol\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Erik Cleves Kristensen (CC BY 4.0); Eskil Malmberg (Public domain); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "BA87",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/1-1797874451.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/2-1797874453.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/3-1797874455.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/4-1797874456.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "ba873ae9f0c6",
+   "approval_msg_id": 1632,
+   "approval_sent_at": "2026-12-21T17:34:19Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -6158,7 +5227,6 @@
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
   "man-united-crisis-2026": "2026-12-17",
-  "py-sportivo-luqueno-fichajes": "2026-12-18",
   "py-recoleta-fichajes": "2026-12-19",
   "barcelona-estudiantes-2009": "2026-12-19",
   "py-cal-apertura-2027-cerro-porteno-3": "2026-12-20",
@@ -7166,24 +6234,42 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
+    "pilar": "NOTICIA",
+    "titulo": "Femenino: Bobadilla, campeona",
+    "r": "no",
+    "at": "2026-12-21T10:30:37Z",
+    "ents": [
+     "alicia bobadilla",
+     "racing club",
+     "boca juniors"
+    ],
+    "feeds": [
+     "lanacion"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1debb-23JNhgirnbRMWHNZTd7gzDyTBfE\"",
-   "modified": "Mon, 21 Dec 2026 10:19:21 GMT",
+   "etag": "W/\"306c5-rHq5xSfEtAVlfh0aKCbj+PoYv7Y\"",
+   "modified": "Mon, 21 Dec 2026 17:30:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2258-2ynEQG/x20EUg0DPM0C7VA6K944\"",
+   "etag": "W/\"216e-AxPBouR0IMccOL6NPQPtYkTy3ls\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "marca": {
@@ -7191,15 +6277,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a579-0KHCy5cNtEUWoSqsalDNLeiBHgM\"",
+   "etag": "W/\"abbe-nzOZmeu47IX2iUrKq3VI1FKRjeQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "espn": {
@@ -7215,23 +6301,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3f87-ZP/vhtfLDUQwxWEcUpLnylFaW20\"",
+   "etag": "W/\"40d9-AqaaOIA6UfThreY0B+V7XCTWSc8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"54982c445027de10eb28bf5c49d18605\"",
-   "modified": "Mon, 21 Dec 2026 10:00:36 GMT",
+   "etag": "W/\"998c1ff832386544f1a6d2adca47097c\"",
+   "modified": "Mon, 21 Dec 2026 17:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "bbc": {
@@ -7239,23 +6325,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ac1a-w7obivNghH5xqyrXXKCH0Lm3J20\"",
-   "modified": "Mon, 21 Dec 2026 10:18:29 GMT",
+   "etag": "W/\"146c6-M8PI6H1rhH5lJVINK0HGzhUwUwY\"",
+   "modified": "Mon, 21 Dec 2026 17:33:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8312a-vG/MOhxzM+pG/tIKm4vSFCz8o8k\"",
-   "modified": "Mon, 21 Dec 2026 10:18:51 GMT",
+   "etag": "W/\"7e2a0-2aVMe7WzjDWSs1qV+CCguXFjCRc\"",
+   "modified": "Mon, 21 Dec 2026 17:32:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   },
   "apf_news": {
@@ -7263,7 +6349,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T10:20:35Z",
+   "last_try_at": "2026-12-21T17:33:48Z",
    "alerted": false
   }
  },
@@ -7695,7 +6781,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 6
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -9324,766 +8410,6 @@
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "Posible avalancha de Superclásicos",
-   "at": "2026-12-19T10:20:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿A qué hora es el Barcelona - Real Sociedad? Horario, TV, dónde y cómo ver LaLiga EA Sports",
-   "at": "2026-12-19T10:33:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mourinho: “Si la puerta estaba cerrada para Endrick, ahora más”",
-   "at": "2026-12-19T10:33:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dumfries no se rinde",
-   "at": "2026-12-19T10:33:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Espí vale para titular",
-   "at": "2026-12-19T10:33:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Millie Bright, embarazada, se compromete con su nuevo novio tras dos propuestas de matrimonio",
-   "at": "2026-12-19T10:33:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Joan García-Remiro, destinos cruzados",
-   "at": "2026-12-19T10:33:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jonathan David vuelve a ser elegido rey del fútbol canadiense",
-   "at": "2026-12-19T10:33:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lío con Müller en USA: gana la MLS y se ceba con ella",
-   "at": "2026-12-19T10:33:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cuantísimo honor: la respuesta de Mourinho sobre jugar en el campo del Europa",
-   "at": "2026-12-19T10:40:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-   "at": "2026-12-19T10:46:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Gumbau es un capitán cojonudo\"",
-   "at": "2026-12-19T11:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Objetivo: secuestrar a Di Stéfano",
-   "at": "2026-12-19T11:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fernando Torres tiene claro qué necesita el Atlético Madrileño para dar un paso adelante",
-   "at": "2026-12-19T11:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ricardo Zielinski vuelve a cruzarse con River: el verdugo histórico de Belgrano que va por otro golpe",
-   "at": "2026-12-19T11:13:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fue dos veces verdugo, River lo buscó más de una vez y ahora volverá a enfrentarlo",
-   "at": "2026-12-19T11:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diego Simeone tocó el cielo en España: fue homenajeado por LaLiga por sus 345 victorias",
-   "at": "2026-12-19T11:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Va a llamar la atención al madridismo: Espí, consolando a Endrick",
-   "at": "2026-12-19T11:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Terzic cuida a Yuri a dos días de recibir al Betis en el último partido del año",
-   "at": "2026-12-19T11:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Brentford - Newcastle United, en directo | Premier League",
-   "at": "2026-12-19T11:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Valencia quiere llevarse a una promesa del Barça Atlètic",
-   "at": "2026-12-19T11:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Castro, un año en el Levante: \"Me gusta estar aquí, pero no puedo prometer nada\"",
-   "at": "2026-12-19T11:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "LaLiga reconoce a Simeone por su récord de victorias en la competición",
-   "at": "2026-12-19T11:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Door 'even more closed' on Endrick exit - Mourinho",
-   "at": "2026-12-19T11:45:53Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: lo peor del año para Mourinho en el Real Madrid",
-   "at": "2026-12-19T12:00:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Julián Álvarez no volverá con el Atlético hasta 2027",
-   "at": "2026-12-19T12:00:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Dembélé me tiene miedo\"",
-   "at": "2026-12-19T12:00:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aitana y Graham Hansen, dudas para la Copa",
-   "at": "2026-12-19T12:00:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Recoleta FC anuncia el fichaje del brasileño Raí Nascimento",
-   "at": "2026-12-19T12:20:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La primera novela para 2027: cuál es la situación de Merentiel y por qué no hay charlas para renovar con Boca",
-   "at": "2026-12-19T12:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid",
-   "at": "2026-12-19T12:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luqueño: Miguel Barreto va al fútbol ecuatoriano",
-   "at": "2026-12-19T12:40:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Conflicto en puerta: ¿Ancelotti deja la selección de Brasil?",
-   "at": "2026-12-19T12:40:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De Old Trafford a Fuerte Apache: Tevez llevó a Evra y a Park Ji-sung al barrio antes de su despedida",
-   "at": "2026-12-19T12:40:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sevilla - Racing de Santander, en directo | Sigue el partido de LaLiga EA Sports, en vivo",
-   "at": "2026-12-19T12:40:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sabadell - Las Palmas, en directo | LaLiga Hypermotion de fútbol: Segunda división",
-   "at": "2026-12-19T12:40:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tres secretos privados de Klara Bühl",
-   "at": "2026-12-19T12:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El deseo de Simeone para 2027: \"Salud, siempre salud, y algún título\"",
-   "at": "2026-12-19T12:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
-   "at": "2026-12-19T12:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sabadell - Las Palmas en directo: LaLiga Hypermotion hoy, en vivo",
-   "at": "2026-12-19T12:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ámsterdam para curar la herida",
-   "at": "2026-12-19T12:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pedri y Espart, novedades confirmadas en la lista",
-   "at": "2026-12-19T12:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Simeone: “Pubill mostró lo que necesitaba el equipo y se le devolvió”",
-   "at": "2026-12-19T12:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Julián no llega a Vigo; Arnau apunta al once",
-   "at": "2026-12-19T12:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De Churchill y Confucio a simplemente Diego",
-   "at": "2026-12-19T12:50:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carlos Tevez en el Olé Test: el consejo de Bianchi, la diferencia entre Fuerte Apache y la Champions y más",
-   "at": "2026-12-19T12:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Adama y el encontronazo con Cucurella: “No hay ningún mal rollo, es muy buen tío”",
-   "at": "2026-12-19T12:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Esta es la convocatoria del Real Madrid para viajar a Riazor",
-   "at": "2026-12-19T13:01:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sassuolo - Parma, en directo | Serie A",
-   "at": "2026-12-19T13:01:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lista de convocados del Espanyol para Mestalla",
-   "at": "2026-12-19T13:01:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bordalás apremia al equipo por la Liga: \"Tenemos un déficit\"",
-   "at": "2026-12-19T13:01:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético prepara una sorpresa en su once para Vigo",
-   "at": "2026-12-19T13:01:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos refuerzos para Flick para despedir el año",
-   "at": "2026-12-19T13:01:07Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Simeone llenó de elogios al Cuti Romero: \"Da jerarquía, talento y personalidad\"",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Elversberg - Hamburger SV, en directo | Bundesliga",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Augsburg - Paderborn, en directo | Bundesliga",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "B. Leverkusen - Eintracht Frankfurt, en directo | Bundesliga",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mainz 05 - Köln, en directo | Bundesliga",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pablo Hernández reclama al Castellón \"tener los pies en el suelo\"",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Fiscalía brasileña denuncia a Antony por agresiones y abusos psicológicos a su exnovia",
-   "at": "2026-12-19T13:37:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético se ahorra enfrentarse con su último verdugo",
-   "at": "2026-12-19T13:37:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético, pendiente del cielo de Vigo para su partido en Balaídos",
-   "at": "2026-12-19T13:37:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El otro jugador de Boca que se tatuó los tres títulos récord en 25 días",
-   "at": "2026-12-19T13:40:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Josué Colmán, cambio de aire y demanda ganada a Newell’s",
-   "at": "2026-12-19T13:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "A meses de cumplir 50, Thierry Henry reveló los secretos de su físico: \"Es mi forma de meditar\"",
-   "at": "2026-12-19T13:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diego Jr llegó a la Argentina para ser testigo del fallo por la muerte de Maradona: \"Quiero estar con mis hermanos\"",
-   "at": "2026-12-19T13:50:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manchester City - Hull City, en directo | Premier League",
-   "at": "2026-12-19T14:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Leeds United - Fulham, en directo | Premier League",
-   "at": "2026-12-19T14:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bournemouth - Coventry City, en directo | Premier League",
-   "at": "2026-12-19T14:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manex Lozano vuelve a un terreno de juego diez meses después",
-   "at": "2026-12-19T14:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defender”",
-   "at": "2026-12-19T14:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manchester City - Hull, en directo: Premier League, en vivo hoy",
-   "at": "2026-12-19T14:13:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bayer Leverkusen - Eintracht, en directo: Bundesliga, hoy en vivo",
-   "at": "2026-12-19T14:13:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "A qué hora juega hoy River vs. Belgrano y por dónde se puede ver EN VIVO el Trofeo de Campeones",
-   "at": "2026-12-19T14:13:55Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De la mano de Muller y un ex Boca, Vancouver Whitecaps se consagró campeón de la MLS: segundo canadiense en conseguirlo",
-   "at": "2026-12-19T14:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Burgos - Girona, en directo | LaLiga Hypermotion: Segunda división de fútbol",
-   "at": "2026-12-19T14:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ceuta - Eibar, en directo | LaLiga Hypermotion de fútbol: Segunda división",
-   "at": "2026-12-19T14:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Éste es el once del Espanyol para intentar asaltar Mestalla",
-   "at": "2026-12-19T14:30:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "0-0: El Bilbao Athletic se tiene que conformar con un punto jugando con uno más",
-   "at": "2026-12-19T14:30:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Real quiere cerrar 2026 con una victoria que ilusione en su estreno copero",
-   "at": "2026-12-19T14:30:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ex arquero europeo que aprovechó para conocer Mendoza antes de la despedida de Tevez",
-   "at": "2026-12-19T14:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mbappé y Aubameyang, una década a toda velocidad",
-   "at": "2026-12-19T14:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Manchester City vs. Hull City, EN VIVO por la Premier League: Enzo Fernández titular",
-   "at": "2026-12-19T14:41:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dani Vallejo, ante los ojos del mundo del tenis",
-   "at": "2026-12-19T14:41:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia, un múltiple campeón que debe cuidar su imagen",
-   "at": "2026-12-19T14:47:19Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Bostero\", así es la IA que atenderá a los socios de Boca vía chat",
-   "at": "2026-12-19T14:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Galván, el motor invisible de River que va por su propia revancha ante Belgrano",
-   "at": "2026-12-19T15:00:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Valencia - Espanyol, en directo: LaLiga EA Sports, en vivo hoy",
-   "at": "2026-12-19T15:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ceuta - Eibar, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-19T15:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Valencia - Espanyol, en directo",
-   "at": "2026-12-19T15:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Eclipsó el golazo de Rubén Vargas: lo que pasó a continuación no lo adivinan y tuvo que doler",
-   "at": "2026-12-19T15:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La única figura reconocida de River que jugará en la despedida de Tevez en la Bombonera",
-   "at": "2026-12-19T15:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“Borja Iglesias lo está pasando mal”",
-   "at": "2026-12-19T15:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La expulsión de Kelleher condena al Brentford ante un Newcastle arrollador",
-   "at": "2026-12-19T15:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pretemporada de Cerro Porteño, en el barrio y en Minga Guazú",
-   "at": "2026-12-19T15:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Giráldez: \"El Atlético es un equipazo\"",
-   "at": "2026-12-19T15:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Zaragoza - Hércules, en directo: Primera Federación hoy en vivo",
-   "at": "2026-12-19T15:20:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Nervión sueña en grande",
-   "at": "2026-12-19T15:20:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Fiscalía brasileña acusa a Antony por agresiones a su exnovia",
-   "at": "2026-12-19T15:30:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lucas Sanabria, otra de las incorporaciones de Recoleta FC",
-   "at": "2026-12-19T15:30:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del Sevilla FC vs. Real Racing Club de Santander, jornada 17 de LaLiga EA Sports",
-   "at": "2026-12-19T15:30:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
-   "at": "2026-12-19T15:30:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Obolskii funde a Las Palmas y le da candela a un apasionante Sabadelll",
-   "at": "2026-12-19T15:30:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Sabadell despide un 2026 inolvidable con una remontada de película",
-   "at": "2026-12-19T15:30:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Sevilla se da otro festín ante el Racing",
-   "at": "2026-12-19T15:30:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Visita de lujo: Buffon, Bonucci y Chiellini fueron a la Bombonera antes de la despedida de Tevez",
-   "at": "2026-12-19T15:30:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "En crisis, Ferrari busca un “verdadero líder” para sustituir a Vasseur",
-   "at": "2026-12-19T15:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "García Plaza: “Este equipo transmite ambición”",
-   "at": "2026-12-19T15:40:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fernando Belasteguín, de película: se estrena su documental en un fin de semana a puro vértigo",
-   "at": "2026-12-19T15:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Leeds - Fulham, en directo: Premier League, hoy en vivo",
-   "at": "2026-12-19T15:46:26Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Entre egresados y nubes, cómo está el clima en Córdoba en la previa de River-Belgrano",
-   "at": "2026-12-19T15:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tenista serbia recibe 18 años de suspensión por amaño de sus propios partidos",
-   "at": "2026-12-19T15:50:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video viral: el triatleta que terminó la competencia de la mano de sus hijas",
-   "at": "2026-12-19T15:50:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del Brentford FC vs. Newcastle United FC, jornada 16 de Premier League",
-   "at": "2026-12-19T16:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La respuesta de Casadó sobre Mbappe, Bellingham y Vinicius que el madridismo no entiende",
-   "at": "2026-12-19T16:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "AC Milan - Como, en directo | Serie A",
-   "at": "2026-12-19T16:10:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Golazo de Roberto para abrir el melón en Mestalla gracias al regalo de Bryan",
-   "at": "2026-12-19T16:11:02Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rodrigo Ruiz Díaz, de Rubio Ñu a Trinidense",
-   "at": "2026-12-19T16:20:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: Paulo Dybala revolucionó un hospital de niños en Roma",
-   "at": "2026-12-19T16:20:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las polémicas de la jornada 17 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
-   "at": "2026-12-19T16:20:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Milan vs. Como, EN VIVO, por la Serie A de Italia: formaciones confirmadas con Nico Paz y Máximo Perrone",
-   "at": "2026-12-19T16:30:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "RB Leipzig - Borussia Dortmund, en directo | Bundesliga",
-   "at": "2026-12-19T16:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vargas: \"Miramos partido a partido y así vamos a seguir\"",
-   "at": "2026-12-19T16:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Penalti birlado a Vanja y segundo de Roberto en Mestalla",
-   "at": "2026-12-19T16:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Albert Sánchez: \"El Sabadell ha atacado más con energía y corazón que con ideas\"",
-   "at": "2026-12-19T16:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Nelson Ferreira, entre Luqueño y el fútbol chileno",
-   "at": "2026-12-19T16:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Sociedad B - Córdoba, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Burgos - Girona en directo: LaLiga Hypermotion hoy en vivo",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liverpool - Tottenham en directo: Premier League hoy, en vivo",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Milan - Como, en directo: Serie A, hoy en vivo",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Osasuna - Villarreal, en directo | Sigue en vivo, el partido de LaLiga EA Sports de fútbol",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Sociedad B - Córdoba, en directo | LaLiga Hypermotion: Segunda división de fútbol",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "García Plaza: “Somos el cuarto equipo más ganador”",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "José Alberto López: \"Nos han superado en intensidad, contundencia y energía\"",
-   "at": "2026-12-19T17:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ex tenista argentino que ganó un viaje a Australia en cinco puntos y va por un millón de dólares",
-   "at": "2026-12-19T17:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Newcastle prolonga su dinámica ganadora en casa del Brentford",
-   "at": "2026-12-19T17:10:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La San Silvestre porteña vuelve a despedir corriendo el año: cuándo es, mapa e inscripciones",
-   "at": "2026-12-19T17:16:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Qué dicen en Chile sobre el pase de Carlos Palacios de Boca a Colo Colo",
-   "at": "2026-12-19T17:16:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
-   "at": "2026-12-19T17:20:53Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sarabia da un repaso en Mestalla",
-   "at": "2026-12-19T17:20:53Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Haaland siempre muerde",
-   "at": "2026-12-19T17:20:53Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Haaland siempre muerde",
-   "at": "2026-12-19T17:20:50Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Leipzig - Borussia Dortmund, en directo: Bundesliga, hoy en vivo",
-   "at": "2026-12-19T17:31:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liverpool - Tottenham, en directo",
-   "at": "2026-12-19T17:31:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Donnarumma hace la madre de todas las cantadas: ver para creer",
-   "at": "2026-12-19T17:31:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "3-0: Calvert-Lewin hunde al Fulham de Álvaro Arbeloa",
-   "at": "2026-12-19T17:31:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-1: El Bournemouth se mete en un lío en el último minuto",
-   "at": "2026-12-19T17:31:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Otro chasco para Arbeloa",
-   "at": "2026-12-19T17:31:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Donnarumma se viste de Papá Noel y hace sufrir al City con un cómico regalo",
-   "at": "2026-12-19T17:31:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "2-1: El Manchester City no falla ante el Hull con doblete de Haaland y presiona al Arsenal",
-   "at": "2026-12-19T17:31:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "0-2: Triunfazo del Espanyol para despedir 2026",
-   "at": "2026-12-19T17:31:00Z",
-   "status": "descartada"
-  },
   {
    "title": "Tercera RFEF Grupo 14: resultados, partidos y clasificación de la jornada 16",
    "at": "2026-12-19T17:40:40Z",
@@ -13378,6 +11704,46 @@
    "title": "En directo, El Bar: llega el parón de Navidad con el Barça imparable y con Vinicius suplente en el Madrid",
    "at": "2026-12-21T10:10:33Z",
    "status": "descartada"
+  },
+  {
+   "title": "Primeras excursiones de Lamine y Fermín en Dubai",
+   "at": "2026-12-21T17:33:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cumbre en Independiente: Álvarez se reunió con Nakis y Agüero",
+   "at": "2026-12-21T17:33:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Kofane, el canterano del Albacete por el que el Leverkusen ha rechazado 60 millones de euros",
+   "at": "2026-12-21T17:33:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La plantilla del Sevilla de gana una jornada extra en las vacaciones de Navidad",
+   "at": "2026-12-21T17:33:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Almería pone sus ojos en Abel Ruiz",
+   "at": "2026-12-21T17:33:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El año de Olimpia, con 55 partidos y dos estrellas ligueras",
+   "at": "2026-12-21T17:33:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La respuesta de Paredes a la prensa brasileña sobre el pase de Neymar a Boca",
+   "at": "2026-12-21T17:33:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Celta ofrece el parte médico de Starfelf",
+   "at": "2026-12-21T17:33:48Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -13770,6 +12136,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-20T20:50:29Z"
+    },
+    {
+     "key": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-21T10:30:37Z"
     }
    ],
    "previa": [
@@ -14102,7 +12474,7 @@
    "last": "2026-12-21"
   }
  },
- "tg_update_offset": 960378608,
+ "tg_update_offset": 960378613,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -14224,7 +12596,10 @@
   "Olimpia campeón Clausura 2015 - Celebración.jpg": "2026-12-20",
   "Patinhas esteve aqui - Estadio do Olimpia 5 - panoramio.jpg": "2026-12-20",
   "Arsenal supporters 2026-09-06.jpg": "2026-12-20",
-  "Arsenal-Chelsea 2026-09-06.jpg": "2026-12-20"
+  "Arsenal-Chelsea 2026-09-06.jpg": "2026-12-20",
+  "Corner kick Arsenal 2026-09-06.jpg": "2026-12-21",
+  "Arsenal FC 18-1964.jpg": "2026-12-21",
+  "Arsenal Stadium Highbury east facade.jpg": "2026-12-21"
  },
  "visual_feedback": {
   "partido": {
@@ -14255,9 +12630,31 @@
  },
  "first_live_date_py": "2026-12-13",
  "weekly_followers": {
-  "ig": 2,
+  "ig": 4,
   "fb": 0,
-  "at": "2026-12-14T12:30:59Z"
+  "at": "2026-12-21T17:34:19Z"
  },
- "calendario_partidos": {}
+ "calendario_partidos": {
+  "2026-12-22": [
+   {
+    "kick": "2026-12-22T18:45:00Z",
+    "home": "Braga",
+    "away": "Académico de Viseu",
+    "league": "Portuguese Primeira Liga",
+    "important": false
+   },
+   {
+    "kick": "2026-12-22T20:45:00Z",
+    "home": "Sporting CP",
+    "away": "Estoril Praia",
+    "league": "Portuguese Primeira Liga",
+    "important": false
+   }
+  ],
+  "2026-12-23": [],
+  "2026-12-24": [],
+  "2026-12-25": [],
+  "2026-12-26": [],
+  "2026-12-27": []
+ }
 }
