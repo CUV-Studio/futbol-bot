@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T23:57:48Z",
+ "updated_at": "2026-12-21T00:00:48Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 6,
@@ -181,7 +181,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-20",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -6646,6 +6646,41 @@
     "meta": {
      "fixture_id": 10002514063
     }
+   }
+  },
+  {
+   "dedupe_key": "HIST:jornada-2026-12-19:2026-12-20",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-21T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:jornada-2026-12-19:2026-12-20",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-21T01:30:00Z",
+    "title": "Los números de la jornada",
+    "high": false,
+    "topic_key": "jornada-2026-12-19",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "tema": "Los números de la jornada",
+     "facts": [
+      "Ayer se jugaron 5 partidos en las ligas que seguimos y hubo 11 goles.",
+      "El partido con más goles fue Sevilla 4-0 Racing de Santander (Spanish La Liga).",
+      "Hubo 2 empates."
+     ],
+     "fuente": "resultados oficiales cargados por el bot",
+     "foto": null,
+     "equipo": "Sevilla",
+     "entity": null,
+     "formato": "dato",
+     "fondos": [],
+     "topic_key": "jornada-2026-12-19"
+    },
+    "n_slides": 4,
+    "meta": {}
    }
   }
  ],
