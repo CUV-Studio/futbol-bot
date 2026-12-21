@@ -168,6 +168,13 @@ ai:
   hashtags_min: 5
   hashtags_max: 10
 
+# Fotos de internet con crédito (decisión del usuario, 21-dic-2026, por su cuenta y riesgo: sin exigir licencia libre).
+# true: si no hay foto libre de la persona, la portada de una noticia usa la imagen principal (og:image) del artículo
+# fuente, con el medio y el sitio en la imagen y el enlace en la caption. false: vuelve al modo solo-libres.
+# Instagram o el medio pueden reclamar derechos de autor (baja de la pieza o de la cuenta).
+fotos:
+  web_con_credito: true
+
 render:
   # Banco genérico de fondos (Wikimedia Commons, solo licencias libres; se rotan y no se repiten en 21 días).
   fondos_genericos:

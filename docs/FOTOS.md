@@ -1,8 +1,27 @@
 # Fotos por Telegram: cómo las elige el bot
 
-**El bot nunca baja fotos ajenas por su cuenta.** Solo usa fotos libres (Wikimedia/Openverse, con crédito) y las que
-manda el editor. Las fotos del editor y de las capturas son **decisión del editor, caso por caso**: él las elige y
-las manda; el bot no las busca.
+**Fotos de internet con crédito (opción `fotos.web_con_credito`, 21-dic-2026).** Por decisión del usuario, y por su
+cuenta y riesgo, las noticias pueden usar la imagen principal (`og:image`) del artículo fuente sin exigir licencia libre.
+Es una opción en `config/settings.yaml`:
+
+```yaml
+fotos:
+  web_con_credito: true   # false = vuelve a solo fotos libres y las del editor
+```
+
+Orden de prioridad para la portada de una noticia: foto propia/del editor > foto libre de la persona (Wikidata/Commons/
+Openverse) > **foto de la web (og:image del artículo, con crédito)** > foto libre del club > ilustración. La foto de la
+web se descarta si mide menos de 600 px de ancho o es un logo. No hay búsqueda de imágenes en buscadores (requiere
+claves de pago); la única fuente web es el artículo que originó la noticia.
+Crédito: en la imagen sale «Foto: <medio> · <sitio> · editada» y en la caption «📷 Foto (editada): <medio> (<enlace al
+artículo>)» (sin parámetros de seguimiento). El feedback de ❌ por foto se cuenta aparte (`visual_source = web`) y,
+si la rechazás seguido, el bot deja de usarla solo.
+**Riesgo:** Instagram y los medios pueden reclamar derechos de autor (baja de la pieza, strikes o de la cuenta). Se
+apaga con un cambio: `web_con_credito: false`.
+
+Sin esa opción, **el bot nunca baja fotos ajenas por su cuenta**: solo usa fotos libres (Wikimedia/Openverse, con
+crédito) y las que manda el editor. Las fotos del editor y de las capturas son **decisión del editor, caso por caso**:
+él las elige y las manda.
 
 ## Carpetas
 `fotos/<nombre>/` en la rama `bot-state` (o `assets/fotos/<nombre>/` en el repo), con un `.txt` de crédito por foto.
