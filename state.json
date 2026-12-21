@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T23:32:32Z",
+ "updated_at": "2026-12-21T23:40:44Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T23:21:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.047254,
+  "ia_costo_lista_usd": 0.048031,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 57
+  "news_classified": 58
  },
  "tasks": {
   "maintenance": {
@@ -5391,19 +5391,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3958f-vbHQHWNCgDKXX/GFyAzgsIUThBw\"",
-   "modified": "Mon, 21 Dec 2026 23:29:39 GMT",
+   "etag": "W/\"3958f-wobaupQ8G0XUMPrORAduSDhI0og\"",
+   "modified": "Mon, 21 Dec 2026 23:39:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b5-3himtyAaOH1sQxHrpPYMfBY0sC8\"",
+   "etag": "W/\"23b5-FlWV1jM27bCV2ss5ZHmmi48m8iI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -5411,7 +5411,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "as": {
@@ -5419,7 +5419,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -5435,7 +5435,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5443,7 +5443,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5451,7 +5451,7 @@
    "modified": "Mon, 21 Dec 2026 23:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5459,23 +5459,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-IjyPZCkezOuuw9jj55iuPGEyEM8\"",
-   "modified": "Mon, 21 Dec 2026 23:32:23 GMT",
+   "etag": "W/\"1cdfa-qE5VkoTErZO74iCBVJMpVHhWVLc\"",
+   "modified": "Mon, 21 Dec 2026 23:40:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ac3a-ogoVX43ObT6W19NBbvx7+SvcdEc\"",
-   "modified": "Mon, 21 Dec 2026 23:28:50 GMT",
+   "etag": "W/\"880b4-I/F1NMX8/doMQExrCOGakhrkgA0\"",
+   "modified": "Mon, 21 Dec 2026 23:40:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5483,7 +5483,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:32:27Z",
+   "last_try_at": "2026-12-21T23:40:36Z",
    "alerted": false
   }
  },
@@ -5916,7 +5916,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 34,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -7554,23 +7554,8 @@
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
   {
-   "title": "De lo mejor del año: la atajada top de Cardozo ante Driussi en Belgrano vs River",
-   "at": "2026-12-19T23:40:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Milan y Como empatan en San Siro en el cierre del año",
-   "at": "2026-12-19T23:40:33Z",
-   "status": "descartada"
-  },
-  {
    "title": "Racing venció a Boca en una  definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
    "at": "2026-12-19T23:40:38Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Racing venció a Boca en una  definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
-   "at": "2026-12-19T23:40:33Z",
    "status": "encolada"
   },
   {
@@ -10656,6 +10641,11 @@
   {
    "title": "2-1: El Betis firma en San Mamés una derrota inédita en su historia",
    "at": "2026-12-21T23:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+   "at": "2026-12-21T23:40:36Z",
    "status": "descartada"
   }
  ],
