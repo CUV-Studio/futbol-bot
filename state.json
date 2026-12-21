@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T18:21:06Z",
+ "updated_at": "2026-12-21T18:30:47Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
@@ -1219,117 +1219,6 @@
   }
  },
  "jobs": {
-  "PREVIA:10002494151": {
-   "dedupe_key": "PREVIA:10002494151",
-   "pillar": "PREVIA",
-   "state": "FAILED",
-   "created_at": "2026-12-19T15:47:55Z",
-   "updated_at": "2026-12-19T18:20:52Z",
-   "title": "Liverpool vs Tottenham Hotspur",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-19T22:10:38Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Liverpool vs Tottenham Hotspur",
-      "cuerpo": "Fecha 16 de la English Premier League en Anfield. El partido se juega a las 14:30.",
-      "dato_destacado": "14:30"
-     }
-    ],
-    "caption": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.",
-    "hashtags": [
-     "PremierLeague",
-     "Liverpool",
-     "TottenhamHotspur",
-     "Anfield",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Equipos: Liverpool y Tottenham Hotspur",
-     "Competición: English Premier League, Fecha 16",
-     "Estadio: Anfield",
-     "Fecha y hora: sábado 19/12 a las 14:30"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494151,
-    "status": "NS",
-    "kickoff_utc": "2026-12-19T17:30:00Z",
-    "hora_py": "14:30",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Anfield",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133602,
-     "name": "Liverpool",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
-    },
-    "away": {
-     "id": 133616,
-     "name": "Tottenham Hotspur",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.\n\n🔖 Guardalo para después.\n\n#PremierLeague #Liverpool #TottenhamHotspur #Anfield #FútbolInglés\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
-   "caption_fb": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.\n\n🔖 Guardalo para después.\n\n#PremierLeague #Liverpool #TottenhamHotspur\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
-   "ref": "DD1B",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494151/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/PREVIA-10002494151/1-1797695278.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "dd1be84b64f0",
-   "approval_msg_id": 1363,
-   "approval_sent_at": "2026-12-19T15:48:02Z",
-   "approval_decided_at": "2026-12-19T16:10:38Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "POST:10002506332": {
    "dedupe_key": "POST:10002506332",
    "pillar": "POST_PARTIDO",
@@ -6494,19 +6383,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31022-885CSsdfRrKy0sTyWszay8mndME\"",
-   "modified": "Mon, 21 Dec 2026 18:16:33 GMT",
+   "etag": "W/\"31022-GasoGd3xmuN2qu3esRaNbOCvx2U\"",
+   "modified": "Mon, 21 Dec 2026 18:28:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"225e-VWLlKthQYigirjVgdGuACOtylT0\"",
+   "etag": "W/\"225e-XvXh9mlOjkvDBcl9ijVxmI716W4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "marca": {
@@ -6514,7 +6403,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "as": {
@@ -6522,7 +6411,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "espn": {
@@ -6538,15 +6427,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40e2-GGJLijpRL4FhLS8R6NHpTPqT5r4\"",
+   "etag": "W/\"4095-slDtvlIl1oFuTZgBtvJJ0gXpmAI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6554,7 +6443,7 @@
    "modified": "Mon, 21 Dec 2026 18:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "bbc": {
@@ -6562,23 +6451,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15023-CoPa6HJEUKt31GSSAEN/l0Kx25c\"",
-   "modified": "Mon, 21 Dec 2026 18:17:15 GMT",
+   "etag": "W/\"15023-53qCkzXuQP5gKD3G200kJTLwdjM\"",
+   "modified": "Mon, 21 Dec 2026 18:29:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86400-+y6X7gdd7kSHDiBog6gSEY23K1M\"",
-   "modified": "Mon, 21 Dec 2026 18:19:48 GMT",
+   "etag": "W/\"86df5-fRj817e0H0167JIc1sVuyB6dAb8\"",
+   "modified": "Mon, 21 Dec 2026 18:29:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -6586,7 +6475,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T18:20:55Z",
+   "last_try_at": "2026-12-21T18:30:43Z",
    "alerted": false
   }
  },
