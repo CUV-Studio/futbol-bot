@@ -141,11 +141,13 @@ def _showcase_historias(settings: Any, renderer: Renderer, visuals: Any, notifie
     from .publish.jobs import build_captions
 
     writer = TemplateWriter()
-    for h in load_yaml("historias.yaml").get("historias", []) or []:
-        if not h.get("verified") or not (h.get("foto") or h.get("equipo")):
+    historias = list(load_yaml("historias.yaml").get("historias", []) or [])
+    historias.sort(key=lambda h: len(h.get("equipos") or []) < 2)   # primero las de dos clubes (dos escudos)
+    for h in historias:
+        if not h.get("verified") or not (h.get("foto") or h.get("equipo") or h.get("equipos")):
             continue
         data = {"tema": h.get("title"), "facts": list(h.get("facts", [])), "fuente": h.get("source"),
-                "foto": h.get("foto"), "equipo": h.get("equipo")}
+                "foto": h.get("foto"), "equipo": h.get("equipo"), "equipos": list(h.get("equipos") or [])}
         cand = Candidate(dedupe_key=f"SHOW:{h['topic_key']}", pillar="HISTORIA_DATO", priority_score=50,
                          expires_at=datetime.now().astimezone(), title=str(h.get("title")), template="historia", data=data,
                          n_slides=min(6, 1 + len(data["facts"])))

@@ -16,6 +16,7 @@ import io
 import json
 import logging
 import re
+import time
 import unicodedata
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -40,7 +41,7 @@ ORG_WORDS = re.compile(r"\b(liga|copa|campeonato|torneo|federacion|asociacion|co
                        r"seleccion|club|futbol|football|premier|serie|bundesliga|mundial|eliminatorias|clasico|"
                        r"libertadores|sudamericana|champions|division|real madrid|united|city|sporting|deportivo|fc|cf|sc|ac|"
                        r"athletic|atletico|juniors|rovers|wanderers|sundowns|boys|stars|rangers)\b")
-UA = "football-news-bot/1.0 (open-source; contacto en el repositorio)"
+UA = "football-news-bot/1.0 (https://github.com/CUV-Studio/futbol-bot; open-source) httpx"
 FOOTBALL_OCCUPATIONS = {"Q937857", "Q628099"}   # futbolista, entrenador de fútbol
 HUMAN = "Q5"
 # club de fútbol, club deportivo, selección nacional de fútbol
@@ -185,10 +186,28 @@ class PhotoFinder:
         self.index_path.write_text(json.dumps(self.index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
     def _get(self, url: str, params: dict[str, Any]) -> dict[str, Any]:
-        r = self.client.get(url, params={**params, "format": "json"})
-        r.raise_for_status()
+        r = self._get_retry(url, {**params, "format": "json"})
         data = r.json()
         return data if isinstance(data, dict) else {}
+
+    def _get_retry(self, url: str, params: dict[str, Any]) -> httpx.Response:
+        """GET con reintentos ante 429/5xx (Wikimedia limita los pedidos desde IPs de Actions): espera Retry-After o
+        2, 5 y 10 s. Deja el código HTTP en el log para saber por qué falló."""
+        waits = (2.0, 5.0, 10.0)
+        for i in range(len(waits) + 1):
+            r = self.client.get(url, params=params)
+            if r.status_code not in (429, 500, 502, 503, 504) or i == len(waits):
+                if r.status_code >= 400:
+                    log.info("HTTP %s en %s", r.status_code, url.split("/")[2])
+                r.raise_for_status()
+                return r
+            try:
+                wait = min(20.0, float(r.headers.get("Retry-After", waits[i])))
+            except ValueError:
+                wait = waits[i]
+            log.info("HTTP %s en %s: reintento %s en %.0fs", r.status_code, url.split("/")[2], i + 1, wait)
+            time.sleep(wait)
+        raise httpx.HTTPError("sin respuesta")   # inalcanzable
 
     # ---- búsqueda ---------------------------------------------------------------------
     def find(self, name: str, team_qid: str = "") -> Photo | None:
@@ -920,7 +939,9 @@ class Visuals:
             people, teams = ents, ents
         elif pillar == "HISTORIA_DATO":
             people = [str(data["foto"])] if data.get("foto") else []
-            teams = [str(data["equipo"])] if data.get("equipo") else []
+            teams = [str(t) for t in (data.get("equipos") or []) if t]   # historias con dos clubes: «equipos: [A, B]»
+            if data.get("equipo") and fold(str(data["equipo"])) not in {fold(t) for t in teams}:
+                teams.insert(0, str(data["equipo"]))
             ent = str(data.get("entity") or "")
             if not teams and ent.startswith(("club-", "seleccion-")):
                 teams = [re.sub(r"\s+\d{4}$", "", ent.split("-", 1)[1].replace("-", " ")).title()]
@@ -1090,29 +1111,26 @@ class Visuals:
                     continue
                 clubs[name] = self.photos.find_club(name)
         if not data.get("crest_logo"):
+            # hasta dos escudos (historias con dos clubes): propio > fuente de escudos > Wikimedia; el que falte se
+            # omite y la plantilla usa el que haya (o la ilustración), nunca un hueco vacío.
+            crest_list: list[dict[str, str]] = []
             for name in teams:
-                own = self.own_crest(name)
-                if own:
-                    extra["crest_logo"] = own
-                    extra["crest_team"] = name
+                if len(crest_list) >= 2:
                     break
-        if self.crests is not None and not data.get("crest_logo") and "crest_logo" not in extra:
-            for name in teams:
-                if "photo" in extra and fold(name) == fold(extra["photo"]["subject"]):
-                    continue
-                badge = self.crests.find(name)
-                if badge:
-                    extra["crest_logo"] = badge
-                    log.info("escudo para %s", name)
-                    break
-        if self.photos is not None and "crest_logo" not in extra and not data.get("crest_logo"):
-            for name, club in clubs.items():
-                logo = club.get("logo")
-                uri = self.photos.logo_uri(logo) if logo else None
+                uri = self.own_crest(name)
+                if not uri and self.crests is not None:
+                    uri = self.crests.find(name)
+                if not uri and self.photos is not None:
+                    club = clubs.get(name) or self.photos.find_club(name)
+                    logo = club.get("logo")
+                    uri = self.photos.logo_uri(logo) if logo else None
                 if uri:
-                    extra["crest_logo"] = uri
-                    log.info("escudo libre (Wikimedia) para %s", name)
-                    break
+                    crest_list.append({"uri": uri, "name": name})
+                    log.info("escudo para %s", name)
+            if crest_list:
+                extra["crest_logo"] = crest_list[0]["uri"]
+                extra["crest_team"] = crest_list[0]["name"]
+                extra["crest_logos"] = crest_list
         if self.photos is not None and "photo" not in extra and not has_photo and not own_folder:
             tiers = [[own_photos.slug(self.aliases.get(fold(t), t))] for t in teams]
             for club_ph in own_photos.choose(self.own_roots, tiers, used, 1):
