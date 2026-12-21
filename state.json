@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T23:30:45Z",
+ "updated_at": "2026-12-21T23:32:32Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
@@ -1227,206 +1227,6 @@
   }
  },
  "jobs": {
-  "POST:10002494150": {
-   "dedupe_key": "POST:10002494150",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-19T18:55:32Z",
-   "updated_at": "2026-12-19T23:31:27Z",
-   "title": "Bournemouth 1-1 Coventry City",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-20T05:30:46Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Empate 1-1 en el Vitality",
-      "cuerpo": "Bournemouth y Coventry City igualaron 1-1 por la fecha 16 de la Premier League.",
-      "dato_destacado": "1-1"
-     },
-     {
-      "titulo": "Apertura sobre el cierre",
-      "cuerpo": "António Silva anotó a los 45 minutos con asistencia de James Hill para el conjunto local.",
-      "dato_destacado": "45'"
-     },
-     {
-      "titulo": "La cima del torneo",
-      "cuerpo": "Arsenal lidera la tabla con 34 puntos, seguido por Manchester City con 28 unidades.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.",
-    "hashtags": [
-     "PremierLeague",
-     "Bournemouth",
-     "CoventryCity",
-     "FútbolInglés",
-     "VitalityStadium"
-    ],
-    "datos_usados": [
-     "Bournemouth 1-1 Coventry City",
-     "Vitality Stadium",
-     "Fecha 16 de la Premier League 2026-2027",
-     "Gol de António Silva al minuto 45 con asistencia de James Hill",
-     "Arsenal líder con 34 puntos y Manchester City segundo con 28"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494150,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T15:00:00Z",
-    "hora_py": "12:00",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Vitality Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 134301,
-     "name": "Bournemouth",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
-    },
-    "away": {
-     "id": 133625,
-     "name": "Coventry City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
-    },
-    "goals": {
-     "home": 1,
-     "away": 1
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "45",
-      "type": "goal",
-      "player": "António Silva",
-      "team": "home",
-      "assist": "James Hill"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "27",
-      "player": "Caleb Yirenkyi",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 34,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 28,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 27,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 26,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Brentford",
-      "team_id": 134355,
-      "points": 25,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Bournemouth #CoventryCity #FútbolInglés #VitalityStadium\n\n📷 Fotos (editadas): Ungry Young Man from Vienna; Austria (CC BY 2.0, Wikimedia Commons)",
-   "caption_fb": "Bournemouth 1-1 Coventry City por la fecha 16 de la Premier League.\nGol de António Silva a los 45' para el local en el Vitality Stadium.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Bournemouth #CoventryCity\n\n📷 Fotos (editadas): Ungry Young Man from Vienna; Austria (CC BY 2.0, Wikimedia Commons)",
-   "ref": "E42C",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494150/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494150/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494150/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494150/1-1797706539.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494150/2-1797706541.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494150/3-1797706542.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138148732651712",
-    "18138148765651712",
-    "18138148795651712"
-   ],
-   "ig_container": "18138148825651712",
-   "ig_media_id": "18123503689966265",
-   "ig_permalink": "https://www.instagram.com/p/DhJg3PECaq8/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105781051581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T23:31:21Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18103993421662941",
-   "story_at": "2026-12-20T03:01:13Z",
-   "approval": "APPROVED",
-   "approval_token": "e42ced02aa7f",
-   "approval_msg_id": 1388,
-   "approval_sent_at": "2026-12-19T18:55:46Z",
-   "approval_decided_at": "2026-12-19T23:30:46Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "AGENDA:2026-12-20": {
    "dedupe_key": "AGENDA:2026-12-20",
    "pillar": "AGENDA",
@@ -5595,7 +5395,7 @@
    "modified": "Mon, 21 Dec 2026 23:29:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "ole": {
@@ -5603,7 +5403,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "marca": {
@@ -5611,7 +5411,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "as": {
@@ -5619,7 +5419,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "espn": {
@@ -5635,7 +5435,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "as_int": {
@@ -5643,7 +5443,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5651,7 +5451,7 @@
    "modified": "Mon, 21 Dec 2026 23:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "bbc": {
@@ -5659,23 +5459,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-Lpx+8Oq2rctfCuDoelRHru8/6SA\"",
-   "modified": "Mon, 21 Dec 2026 23:28:36 GMT",
+   "etag": "W/\"1cdfa-IjyPZCkezOuuw9jj55iuPGEyEM8\"",
+   "modified": "Mon, 21 Dec 2026 23:32:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ac3a-JMvyig/GSdltzY5GVy3s9HpQsbo\"",
+   "etag": "W/\"8ac3a-ogoVX43ObT6W19NBbvx7+SvcdEc\"",
    "modified": "Mon, 21 Dec 2026 23:28:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -5683,7 +5483,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:30:40Z",
+   "last_try_at": "2026-12-21T23:32:27Z",
    "alerted": false
   }
  },
@@ -7753,51 +7553,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "4 encuentros inauguran la jornada 13 del grupo 1 de Primera Catalana",
-   "at": "2026-12-19T23:31:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aguirre, de entrar a última hora en la convocatoria a estrenarse este curso con la Real",
-   "at": "2026-12-19T23:31:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El manicomio necesita orden",
-   "at": "2026-12-19T23:31:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "3 partidos efectúan el pistoletazo de salida a la jornada 13 de la Lliga Elit",
-   "at": "2026-12-19T23:31:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Matarazzo: \"Estamos encajando demasiados goles, punto, es nuestro mayor problema\"",
-   "at": "2026-12-19T23:31:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Acierto en la roja de Gerard Martín",
-   "at": "2026-12-19T23:31:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El London City de Alexia Putellas conquista Villa Park con un golazo de Jana Fernández",
-   "at": "2026-12-19T23:31:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¡Dro, por fin Dro!",
-   "at": "2026-12-19T23:31:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El audio de la expulsión a Gerard: \"Pega una patada en la cara al defensor\"",
-   "at": "2026-12-19T23:31:29Z",
-   "status": "descartada"
-  },
   {
    "title": "De lo mejor del año: la atajada top de Cardozo ante Driussi en Belgrano vs River",
    "at": "2026-12-19T23:40:33Z",
