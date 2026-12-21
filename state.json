@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T09:00:45Z",
+ "updated_at": "2026-12-21T09:10:38Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
@@ -12,6 +12,10 @@
   "discarded": [
    {
     "key": "POST:10002514063",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:d65673b082ec527a91473431b685daac050e9787",
     "reason": "caducado en cola"
    }
   ],
@@ -6144,50 +6148,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:d65673b082ec527a91473431b685daac050e9787",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-21T09:08:32Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:d65673b082ec527a91473431b685daac050e9787",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-21T09:08:32Z",
-    "title": "Un diez perfecto para Gómez",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Un diez perfecto para Gómez",
-     "summary": "El mediocampista paraguayo del Brighton fue la gran figura del partido en la goleada 4-0 sobre el Ipswich Town de Julio Enciso.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "lanacion"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Brighton",
-      "Ipswich Town",
-      "Gómez",
-      "Julio Enciso"
-     ],
-     "published": "2026-12-21T03:08:32Z",
-     "texto_fuente": "El mediocampista paraguayo del Brighton fue la gran figura del partido en la goleada 4-0 sobre el Ipswich Town de Julio Enciso.\nUna espectacular goleada de 40 fue la que consiguió el Bri­ghton sobre el Ipswich Town, que lo consolida en el tercer lugar de la tabla en la Premier League de Inglaterra.\nY gran parte de esa notable actuación del equipo fue posible gracias a la no menos brillante gestión del para­guayo Diego Gómez, autor de un doblete (los dos pri­meros goles) y de un rendi­miento superlativo en los 80 minutos que estuvo en can­cha. Fue elegido Jugador del Partido con nota 10 por el sitio Sofascore.\nEl también volante de nues­tra Albirroja fue un verda­dero motor del mediocampo. Corrió, recuperó, peleó y siempre se posicionó en zona de ataque. Justamente pro­ducto de ese olfato goleador que tiene en su Adn, abrió el marcador del partido a los 36′, cuando definió de primera dentro del área.\nYa en el segundo tiempo, el Brighton comenzó a liquidar el expediente, con otro golazo de Gómez. Se destapó por el sector derecho del ataque y tras recibir el pase encaró decidido al arco para colo­car la pelota a un costado del arquero.\nEl alemán Pascal Gross puso el tercero a los 68’ y Yankuba Minteh. precisamente reem­plazante de Gómez, puso el cuarto tanto definitivo a los 82’.\nEl resultado eleva a 30 los puntos de las Gaviotas en la tabla. Superaron al Liverpool (29), se ubican a solo una uni­dad del escolta, Manchester City (31), y a siete del líder, Arsenal (37). El Ipswich sigue en zona de descenso, con ape­nas 12 puntos (puesto 19).\nLa otra cara de la moneda se dio con Julio Enciso. La Joya también arrancó de titular, pero si bien intentó imponer su juego, se vio totalmente absorbido por la marca y no pesó en la creación ni en el ata­que. Ya cansado y con el resto de sus compañeros ya resig­nados por la derrota, también fue cambiado a los 80’. Su DT, Gary O’Neill fue destituido tras la goleada.",
-     "fuente": "La Nación",
-     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/21/un-diez-perfecto-para-gomez/",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/21/un-diez-perfecto-para-gomez/"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -7206,19 +7167,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1debb-0t+nk6SHRzJNNSASIf4dgOqvCr8\"",
-   "modified": "Mon, 21 Dec 2026 08:58:44 GMT",
+   "etag": "W/\"1debb-6P1OZtuk9Wy3RXoSiDwSud03VM8\"",
+   "modified": "Mon, 21 Dec 2026 09:10:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2207-mr3xDtZ42bJZWlPsW5oW6OtLjyQ\"",
+   "etag": "W/\"220d-84/PJc7dPuUqdI4CS+oZYvIBqWo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -7226,7 +7187,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "as": {
@@ -7234,7 +7195,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -7250,7 +7211,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "as_int": {
@@ -7258,7 +7219,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7266,7 +7227,7 @@
    "modified": "Mon, 21 Dec 2026 09:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -7274,23 +7235,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ac1a-WihLkqvI34JhJ4xxbwveffUuHJI\"",
-   "modified": "Mon, 21 Dec 2026 08:59:12 GMT",
+   "etag": "W/\"ac1a-/aYOv6RaWDt57MGYxsQU9BN8eVg\"",
+   "modified": "Mon, 21 Dec 2026 09:10:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81c1b-KjOjck1OnRUemFvRFDNnqWgii4g\"",
-   "modified": "Mon, 21 Dec 2026 09:00:01 GMT",
+   "etag": "W/\"82bba-p4/3EcaAO4E8gEQWlfhPcJ8Yi7Y\"",
+   "modified": "Mon, 21 Dec 2026 09:07:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -7298,7 +7259,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T09:00:38Z",
+   "last_try_at": "2026-12-21T09:10:35Z",
    "alerted": false
   }
  },
@@ -9359,11 +9320,6 @@
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "Eder García vuelve a Zubieta sin camiseta ‘txuri-urdin’ ni rojiblanca",
-   "at": "2026-12-19T09:00:51Z",
-   "status": "descartada"
-  },
   {
    "title": "El Real Oviedo, un viejo conocido",
    "at": "2026-12-19T09:10:41Z",
