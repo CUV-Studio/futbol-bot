@@ -7,7 +7,7 @@
   "published_high_post": 1,
   "last_published_at": "2026-12-21T22:33:59Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044869,
+  "ia_costo_lista_usd": 0.046445,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -1227,205 +1227,6 @@
   }
  },
  "jobs": {
-  "POST:10002506332": {
-   "dedupe_key": "POST:10002506332",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-19T15:51:54Z",
-   "updated_at": "2026-12-19T23:11:11Z",
-   "title": "Sevilla 4-0 Racing de Santander",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-20T05:10:30Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Sevilla 4-0 Racing de Santander",
-      "cuerpo": "Goleada en el Estadio Ramón Sánchez Pizjuán por la fecha 17 de La Liga española.",
-      "dato_destacado": "4-0"
-     },
-     {
-      "titulo": "Efectividad sevillista",
-      "cuerpo": "Robert Ure abrió el marcador y Rubén Vargas amplió la ventaja con asistencia de Jon Guridi.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Pelea en la tabla",
-      "cuerpo": "Sevilla se ubica en el quinto puesto de la clasificación general.",
-      "dato_destacado": "5° puesto"
-     }
-    ],
-    "caption": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.",
-    "hashtags": [
-     "LaLiga",
-     "Sevilla",
-     "RacingDeSantander",
-     "FútbolEspañol",
-     "España"
-    ],
-    "datos_usados": [
-     "Sevilla 4 - Racing de Santander 0",
-     "Goles de Robert Ure al minuto 14 y Rubén Vargas al minuto 34",
-     "Asistencia de Jon Guridi",
-     "Estadio Ramón Sánchez Pizjuán",
-     "Fecha 17",
-     "Sevilla 5° puesto con 26 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002506332,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T13:00:00Z",
-    "hora_py": "10:00",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Estadio Ramón Sánchez Pizjuán",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133735,
-     "name": "Sevilla",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
-    },
-    "away": {
-     "id": 133726,
-     "name": "Racing de Santander",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/97kkiq1536575158.png"
-    },
-    "goals": {
-     "home": 4,
-     "away": 0
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "14",
-      "type": "goal",
-      "player": "Robert Ure",
-      "team": "home"
-     },
-     {
-      "minute": "34",
-      "type": "goal",
-      "player": "Rubén Vargas",
-      "team": "home",
-      "assist": "Jon Guridi"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "40",
-      "player": "Facundo González",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 2,
-      "team": "Real Madrid",
-      "team_id": 133738,
-      "points": 40,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Atlético Madrid",
-      "team_id": 133729,
-      "points": 35,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Real Betis",
-      "team_id": 133722,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Sevilla",
-      "team_id": 133735,
-      "points": 26,
-      "played": 16,
-      "highlight": true
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Sevilla #RacingDeSantander #FútbolEspañol #España\n\n📷 Foto (editada): Niels98 (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Sevilla 4-0 Racing de Santander con goleada y arco en cero.\nRobert Ure marcó a los 14' y Rubén Vargas anotó a los 34'.\nSevilla queda en el 5° puesto con 26 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Sevilla #RacingDeSantander\n\n📷 Foto (editada): Niels98 (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "6ABC",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506332/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506332/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506332/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506332/1-1797695519.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506332/2-1797695520.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506332/3-1797695522.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138144763651712",
-    "18138144781651712",
-    "18138144817651712"
-   ],
-   "ig_container": "18138144844651712",
-   "ig_media_id": "18102777449468069",
-   "ig_permalink": "https://www.instagram.com/p/DhJejABDdgw/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105766513581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T23:11:04Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18104466365415658",
-   "story_at": "2026-12-19T23:11:31Z",
-   "approval": "APPROVED",
-   "approval_token": "6abcb2d46ecd",
-   "approval_msg_id": 1367,
-   "approval_sent_at": "2026-12-19T15:52:10Z",
-   "approval_decided_at": "2026-12-19T23:10:30Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "POST:10002494154": {
    "dedupe_key": "POST:10002494154",
    "pillar": "POST_PARTIDO",
@@ -4923,138 +4724,214 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "POST:10002506330": {
    "dedupe_key": "POST:10002506330",
    "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-21T23:20:53Z",
+   "updated_at": "2026-12-21T23:21:15Z",
+   "title": "Athletic Bilbao 2-1 Real Betis",
    "priority_score": 60,
-   "expires_at": "2026-12-22T04:16:48Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002506330",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-22T04:16:48Z",
-    "title": "Athletic Bilbao 2-1 Real Betis",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002506330,
-     "status": "FT",
-     "kickoff_utc": "2026-12-21T20:00:00Z",
-     "hora_py": "17:00",
-     "fecha_py": "lunes 21/12",
-     "date_py": "2026-12-21",
-     "venue": "San Mamés Barria",
-     "city": null,
-     "league": {
-      "id": 140,
-      "name": "Spanish La Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "Spain"
+   "expires_at": "2026-12-22T04:16:48Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Athletic Bilbao 2 - Real Betis 1",
+      "cuerpo": "Triunfo en San Mamés Barria",
+      "dato_destacado": "2-1"
      },
-     "home": {
-      "id": 133727,
-      "name": "Athletic Bilbao",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+     {
+      "titulo": "Acciones clave",
+      "cuerpo": "Nelson Deossa abrió el marcador a los 10 minutos para la visita.",
+      "dato_destacado": "10 min"
      },
-     "away": {
-      "id": 133722,
-      "name": "Real Betis",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
-     },
-     "goals": {
-      "home": 2,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "10",
-       "type": "goal",
-       "player": "Nelson Deossa",
-       "team": "away",
-       "assist": "Aitor Ruibal"
-      },
-      {
-       "minute": "44",
-       "type": "red",
-       "player": "Iñaki Williams",
-       "team": "home"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "45",
-       "player": "Aymeric Laporte",
-       "team": "home"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Barcelona",
-       "team_id": 133739,
-       "points": 51,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Real Madrid",
-       "team_id": 133738,
-       "points": 43,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Atlético Madrid",
-       "team_id": 133729,
-       "points": 38,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Real Betis",
-       "team_id": 133722,
-       "points": 31,
-       "played": 16,
-       "highlight": true
-      },
-      {
-       "rank": 5,
-       "team": "Sevilla",
-       "team_id": 133735,
-       "points": 29,
-       "played": 17,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
+     {
+      "titulo": "Posiciones",
+      "cuerpo": "Real Betis quedó en el puesto 4 con 31 puntos.",
+      "dato_destacado": "Puesto 4"
+     }
+    ],
+    "caption": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.",
+    "hashtags": [
+     "SpanishLaLiga",
+     "AthleticBilbao",
+     "RealBetis",
+     "España",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Athletic Bilbao 2 Real Betis 1",
+     "San Mamés Barria",
+     "Nelson Deossa minuto 10",
+     "Real Betis puesto 4 con 31 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002506330,
+    "status": "FT",
+    "kickoff_utc": "2026-12-21T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 21/12",
+    "date_py": "2026-12-21",
+    "venue": "San Mamés Barria",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
     },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002506330
-    }
-   }
+    "home": {
+     "id": 133727,
+     "name": "Athletic Bilbao",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+    },
+    "away": {
+     "id": 133722,
+     "name": "Real Betis",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "10",
+      "type": "goal",
+      "player": "Nelson Deossa",
+      "team": "away",
+      "assist": "Aitor Ruibal"
+     },
+     {
+      "minute": "44",
+      "type": "red",
+      "player": "Iñaki Williams",
+      "team": "home"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "45",
+      "player": "Aymeric Laporte",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Barcelona",
+      "team_id": 133739,
+      "points": 51,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Real Madrid",
+      "team_id": 133738,
+      "points": 43,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Atlético Madrid",
+      "team_id": 133729,
+      "points": 38,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Real Betis",
+      "team_id": 133722,
+      "points": 31,
+      "played": 16,
+      "highlight": true
+     },
+     {
+      "rank": 5,
+      "team": "Sevilla",
+      "team_id": 133735,
+      "points": 29,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#SpanishLaLiga #AthleticBilbao #RealBetis #España #Fútbol",
+   "caption_fb": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#SpanishLaLiga #AthleticBilbao #RealBetis",
+   "ref": "5987",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506330/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506330/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506330/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002506330/1-1797895260.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002506330/2-1797895261.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002506330/3-1797895263.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18138738397651712",
+    "18138738433651712",
+    "18138738469651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-21",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "5987214d4f2b",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-21T23:21:05Z",
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -6130,19 +6007,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3a380-LdIPr9z04IIhBGaFfsYmWcq4pWk\"",
-   "modified": "Mon, 21 Dec 2026 23:09:13 GMT",
+   "etag": "W/\"3a380-KQGRu72zrNZ3mdIrS6HK8lTdfVU\"",
+   "modified": "Mon, 21 Dec 2026 23:17:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2317-gAR7PQcm3k1/azbu2cw3snela/s\"",
+   "etag": "W/\"23b5-bo8LTsqWmiy60lnOIIWtd+QmHXE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "marca": {
@@ -6150,15 +6027,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a76a-F8RsJ/Fiq6aDNDOQ62RmHfyAngk\"",
+   "etag": "W/\"a76a-Ow4CXVUi/eHn3Z2ZK6h+98th0H4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "espn": {
@@ -6174,7 +6051,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "as_int": {
@@ -6182,7 +6059,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6190,7 +6067,7 @@
    "modified": "Mon, 21 Dec 2026 23:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "bbc": {
@@ -6198,31 +6075,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-xYIpC88fcl1XwQDvrB9v0erKMRQ\"",
-   "modified": "Mon, 21 Dec 2026 23:10:15 GMT",
+   "etag": "W/\"1cdfa-fMJNapaKxRlXBFha0ERNVCQo3vU\"",
+   "modified": "Mon, 21 Dec 2026 23:16:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8abbd-1nfjnrtxv0IkOfwhtr1rL+b1dUk\"",
-   "modified": "Mon, 21 Dec 2026 23:09:21 GMT",
+   "etag": "W/\"8b05a-N7dl8oCIMKUOnWppGy49NNE+OCA\"",
+   "modified": "Mon, 21 Dec 2026 23:17:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 1,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:10:57Z",
+   "last_try_at": "2026-12-21T23:20:42Z",
    "alerted": false
   }
  },
@@ -6655,14 +6532,19 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 32
+    "clasificacion": 32,
+    "redaccion": 1
    },
    "gemini-3.8-flash": {
     "redaccion": 6
    }
   },
-  "agotado": {},
-  "eventos": {}
+  "agotado": {
+   "gemini-3.8-flash": "cupo diario"
+  },
+  "eventos": {
+   "429_dia": 1
+  }
  },
  "ai_usage_history": [
   {
@@ -6798,43 +6680,6 @@
   }
  ],
  "ai_cache": {
-  "0dddba0d6bb47de31e259694fdea81ba3a4c55f0": {
-   "at": "2026-12-15T21:20:34.660906+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Mamelodi Sundowns va por la hazaña ante el PSG",
-      "cuerpo": "El equipo africano enfrenta al PSG en la final de la Intercontinental.",
-      "dato_destacado": "PSG"
-     },
-     {
-      "titulo": "El camino del finalista en la Intercontinental",
-      "cuerpo": "Viene de eliminar por penales a Palmeiras en las semifinales del torneo.",
-      "dato_destacado": "Palmeiras"
-     },
-     {
-      "titulo": "Un gigante dominador en Sudáfrica",
-      "cuerpo": "Tiene 18 títulos de liga local y es la base de la selección nacional.",
-      "dato_destacado": "18 títulos"
-     }
-    ],
-    "caption": "Mamelodi Sundowns va por la final de la Intercontinental ante el PSG tras eliminar a Palmeiras por penales.\nEl gigante de Sudáfrica tiene 18 títulos de liga local y una plantilla con base en la selección nacional.",
-    "hashtags": [
-     "MamelodiSundowns",
-     "PSG",
-     "Palmeiras",
-     "CopaIntercontinental",
-     "Sudáfrica"
-    ],
-    "datos_usados": [
-     "Mamelodi Sundowns juega la final de la Intercontinental contra el PSG",
-     "Eliminó a Palmeiras por penales en semifinales",
-     "Es el máximo campeón de la liga local con 18 títulos",
-     "Su plantel es la base del seleccionado nacional de Sudáfrica"
-    ]
-   }
-  },
   "86190b29f44314769b0bb3357907d5d994ef6c72": {
    "at": "2026-12-15T21:27:50.756334+00:00",
    "pieza": {
@@ -8281,6 +8126,43 @@
      "Goles de Alysson en los minutos 9 y 37 con asistencias de Johan Manzambi",
      "Tarjetas amarillas a John McGinn (21'), Levi Colwill (36') y Zion Suzuki (36')",
      "Tabla: Arsenal 1° con 37 puntos y Manchester City 2° con 31 puntos en 16 partidos"
+    ]
+   }
+  },
+  "ef6b1bf95fbb5cce591f0c5dfdd90d344fd084a7": {
+   "at": "2026-12-21T23:20:53.870328+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Athletic Bilbao 2 - Real Betis 1",
+      "cuerpo": "Triunfo en San Mamés Barria",
+      "dato_destacado": "2-1"
+     },
+     {
+      "titulo": "Acciones clave",
+      "cuerpo": "Nelson Deossa abrió el marcador a los 10 minutos para la visita.",
+      "dato_destacado": "10 min"
+     },
+     {
+      "titulo": "Posiciones",
+      "cuerpo": "Real Betis quedó en el puesto 4 con 31 puntos.",
+      "dato_destacado": "Puesto 4"
+     }
+    ],
+    "caption": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.",
+    "hashtags": [
+     "SpanishLaLiga",
+     "AthleticBilbao",
+     "RealBetis",
+     "España",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Athletic Bilbao 2 Real Betis 1",
+     "San Mamés Barria",
+     "Nelson Deossa minuto 10",
+     "Real Betis puesto 4 con 31 puntos"
     ]
    }
   }
@@ -11421,6 +11303,21 @@
    "title": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
    "at": "2026-12-21T23:10:57Z",
    "status": "descartada"
+  },
+  {
+   "title": "El video de la intimidad de la despedida de Tevez, con Riquelme y Messi como protagonistas",
+   "at": "2026-12-21T23:20:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Quiénes son los posibles rivales de los cinco grandes en el debut en la Copa Argentina",
+   "at": "2026-12-21T23:20:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+   "at": "2026-12-21T23:20:51Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11907,7 +11804,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-21",
-   "n": 1
+   "n": 2
   }
  },
  "news_pending": [],
