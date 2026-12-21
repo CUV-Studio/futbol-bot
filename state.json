@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T20:20:51Z",
+ "updated_at": "2026-12-21T20:22:20Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
@@ -5517,7 +5517,8 @@
   "py-recoleta-fichajes": "2026-12-19",
   "barcelona-estudiantes-2009": "2026-12-19",
   "py-cal-apertura-2027-cerro-porteno-3": "2026-12-20",
-  "py-cal-apertura-2027-liga-b1-3": "2026-12-20"
+  "py-cal-apertura-2027-liga-b1-3": "2026-12-20",
+  "olimpia-libertadores-1979": "2027-04-20"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -6575,8 +6576,9 @@
     ],
     "feeds": [],
     "topic": "olimpia-libertadores-1979",
-    "motivo": "",
-    "nota": ""
+    "motivo": "tema",
+    "nota": "",
+    "bloqueado": true
    }
   ]
  },
@@ -6586,7 +6588,7 @@
    "modified": "Mon, 21 Dec 2026 20:19:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "ole": {
@@ -6594,7 +6596,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "marca": {
@@ -6602,15 +6604,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a8d4-eaT8CiuO1IpP2tijAY9rylqmi8c\"",
+   "etag": "W/\"a881-gD+5/k4cR4XozeyZ4a7BBQCgKbw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "espn": {
@@ -6626,7 +6628,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "as_int": {
@@ -6634,7 +6636,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6642,7 +6644,7 @@
    "modified": "Mon, 21 Dec 2026 20:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "bbc": {
@@ -6650,7 +6652,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -6658,23 +6660,23 @@
    "modified": "Mon, 21 Dec 2026 20:19:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87cd0-q06K3FqykmxOF20FEsVtgE/OdCw\"",
-   "modified": "Mon, 21 Dec 2026 20:17:00 GMT",
+   "etag": "W/\"87cd0-/zSE3gHttxpDhj6ywU1MgbK7MUc\"",
+   "modified": "Mon, 21 Dec 2026 20:21:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-21T20:20:48Z",
+   "last_try_at": "2026-12-21T20:22:16Z",
    "alerted": false
   }
  },
