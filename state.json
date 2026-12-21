@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T01:20:43Z",
+ "updated_at": "2026-12-21T01:30:39Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 6,
   "published_high_post": 3,
   "last_published_at": "2026-12-20T23:18:34Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.09885,
+  "ia_costo_lista_usd": 0.099632,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -93,11 +93,15 @@
    {
     "key": "NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce",
     "reason": "redacción: NEWS:e376a76b0d10c773bfecdec99f8e636326a443ce: nombres que no están en la fuente: Palabra"
+   },
+   {
+    "key": "HIST:jornada-2026-12-19:2026-12-20",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 105
+  "news_classified": 106
  },
  "tasks": {
   "maintenance": {
@@ -6520,41 +6524,6 @@
      "fixture_id": 10002514063
     }
    }
-  },
-  {
-   "dedupe_key": "HIST:jornada-2026-12-19:2026-12-20",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-21T01:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:jornada-2026-12-19:2026-12-20",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-21T01:30:00Z",
-    "title": "Los números de la jornada",
-    "high": false,
-    "topic_key": "jornada-2026-12-19",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "tema": "Los números de la jornada",
-     "facts": [
-      "Ayer se jugaron 5 partidos en las ligas que seguimos y hubo 11 goles.",
-      "El partido con más goles fue Sevilla 4-0 Racing de Santander (Spanish La Liga).",
-      "Hubo 2 empates."
-     ],
-     "fuente": "resultados oficiales cargados por el bot",
-     "foto": null,
-     "equipo": "Sevilla",
-     "entity": null,
-     "formato": "dato",
-     "fondos": [],
-     "topic_key": "jornada-2026-12-19"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -7575,19 +7544,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1f909-BHxvqMcMhWLn67IvV6zwiCSZomc\"",
-   "modified": "Mon, 21 Dec 2026 01:19:17 GMT",
+   "etag": "W/\"1f909-Q4KdJ1H1DgxZW0KDAFeddk9wENg\"",
+   "modified": "Mon, 21 Dec 2026 01:29:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21a6-nfCSasjeSOXXcxjAN6f466zfQ24\"",
+   "etag": "W/\"21a6-wtni3+VlcJNo8vFHGboSg1qQnkY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "marca": {
@@ -7595,7 +7564,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "as": {
@@ -7603,7 +7572,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "espn": {
@@ -7619,15 +7588,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ff9-84Em520KhpFfF/4W0WbTnYppYlY\"",
+   "etag": "W/\"3ffa-CFbPj2aTBnP3AWwW3cYsz0RpNKc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7635,7 +7604,7 @@
    "modified": "Mon, 21 Dec 2026 01:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "bbc": {
@@ -7643,23 +7612,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ac1a-EoNhBsxE3yHnlDST6vdyGHNAC4o\"",
-   "modified": "Mon, 21 Dec 2026 01:18:11 GMT",
+   "etag": "W/\"ac1a-2czBA8gbo0DWNrkhVHncV90e1To\"",
+   "modified": "Mon, 21 Dec 2026 01:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f389-ONWn87TLhPAIA/c9zsPiPz6HhAo\"",
-   "modified": "Mon, 21 Dec 2026 01:20:05 GMT",
+   "etag": "W/\"8f389-8OgS6S6qRSZsgXJLiubrwMJzjWk\"",
+   "modified": "Mon, 21 Dec 2026 01:28:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -7667,7 +7636,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T01:20:39Z",
+   "last_try_at": "2026-12-21T01:30:36Z",
    "alerted": false
   }
  },
@@ -8098,7 +8067,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59,
+    "clasificacion": 60,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -13903,6 +13872,11 @@
   {
    "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
    "at": "2026-12-21T01:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las perlas de Messi: hat-trick de golazos y hasta una asistencia ¡a su DT!",
+   "at": "2026-12-21T01:30:36Z",
    "status": "descartada"
   }
  ],
