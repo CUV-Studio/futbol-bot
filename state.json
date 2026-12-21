@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T02:19:49Z",
+ "updated_at": "2026-12-21T02:20:53Z",
  "daily": {
   "date_py": "2026-12-20",
   "published_count": 6,
@@ -104,6 +104,10 @@
    },
    {
     "key": "NEWS:1cdfbc41b751fb058a24cecb182aed8db63e7a47",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "POST:10002514068",
     "reason": "caducado en cola"
    }
   ],
@@ -1206,7 +1210,7 @@
    "away": "Marítimo",
    "finished_seen_at": "2026-12-20T20:20:36Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-20",
    "data": {
     "fixture_id": 10002514068,
@@ -6172,113 +6176,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "POST:10002514068",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-21T02:20:36Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002514068",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-21T02:20:36Z",
-    "title": "Estrela Amadora 1-1 Marítimo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002514068,
-     "status": "FT",
-     "kickoff_utc": "2026-12-20T18:00:00Z",
-     "hora_py": "15:00",
-     "fecha_py": "domingo 20/12",
-     "date_py": "2026-12-20",
-     "venue": "Estádio José Gomes",
-     "city": null,
-     "league": {
-      "id": 94,
-      "name": "Portuguese Primeira Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "Portugal"
-     },
-     "home": {
-      "id": 140008,
-      "name": "Estrela Amadora",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2tx5621626095555.png"
-     },
-     "away": {
-      "id": 134023,
-      "name": "Marítimo",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png"
-     },
-     "goals": {
-      "home": 1,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Porto",
-       "team_id": 134114,
-       "points": 40,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Benfica",
-       "team_id": 134108,
-       "points": 37,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Sporting CP",
-       "team_id": 135708,
-       "points": 30,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Santa Clara",
-       "team_id": 136192,
-       "points": 25,
-       "played": 14,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Gil Vicente",
-       "team_id": 134113,
-       "points": 24,
-       "played": 15,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "tabla"
-     ]
-    },
-    "n_slides": 2,
-    "meta": {
-     "fixture_id": 10002514068
-    }
-   }
-  },
-  {
    "dedupe_key": "POST:10002514063",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -7404,19 +7301,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1debb-PHgOPcswZt7FmdOVwhWNCIWuul0\"",
-   "modified": "Mon, 21 Dec 2026 02:11:44 GMT",
+   "etag": "W/\"1debb-VTn8tCtTB/58gB+EJ74msbyZx9Y\"",
+   "modified": "Mon, 21 Dec 2026 02:19:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21f2-8KQZw+j7II6ZatJ0Oa9yomtCxlA\"",
+   "etag": "W/\"21f2-Y77QEr6wK45BXmOpWIv2TZzUtIY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "marca": {
@@ -7424,7 +7321,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "as": {
@@ -7432,7 +7329,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "espn": {
@@ -7448,7 +7345,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "as_int": {
@@ -7456,7 +7353,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7464,7 +7361,7 @@
    "modified": "Mon, 21 Dec 2026 02:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "bbc": {
@@ -7472,7 +7369,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -7480,7 +7377,7 @@
    "modified": "Mon, 21 Dec 2026 02:19:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "lanacion": {
@@ -7488,15 +7385,15 @@
    "modified": "Mon, 21 Dec 2026 02:19:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-21T02:19:46Z",
+   "last_try_at": "2026-12-21T02:20:51Z",
    "alerted": false
   }
  },
