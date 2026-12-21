@@ -250,7 +250,7 @@ def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entida
         texto = ctx.rss.fetch_article(it.link, int(ctx.settings.get("news", "article_max_chars", 2500)))
     web_foto: dict[str, str] = {}
     if texto and ctx.rss is not None and ctx.settings.get("fotos", "web_con_credito", False) \
-            and ctx.rss.last_image:
+            and getattr(ctx.rss, "last_image", ""):
         web_foto = {"url": ctx.rss.last_image, "medio": ctx.rss.label(sources[0]) if sources else "", "link": it.link}
     body_len = len(texto) + len(it.summary)
     n_slides = 3 if body_len >= 900 else 2 if body_len >= 300 else 1
