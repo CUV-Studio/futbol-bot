@@ -29,6 +29,10 @@
    {
     "key": "PREVIA:10002494153",
     "reason": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy"
+   },
+   {
+    "key": "HIST:olimpia-libertadores-1979:2026-12-21",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -5329,9 +5333,9 @@
   "HIST:olimpia-libertadores-1979:2026-12-21": {
    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-21",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-21T20:01:58Z",
-   "updated_at": "2026-12-21T20:02:03Z",
+   "updated_at": "2026-12-21T20:10:43Z",
    "title": "Olimpia, primer campeón paraguayo de América",
    "priority_score": 40,
    "high": false,
@@ -5437,17 +5441,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "a740c4ff1455",
    "approval_msg_id": 1651,
    "approval_sent_at": "2026-12-21T20:02:14Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-21T20:10:42Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -12719,7 +12723,7 @@
    "last": "2026-12-21"
   }
  },
- "tg_update_offset": 960378616,
+ "tg_update_offset": 960378617,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12865,7 +12869,7 @@
   "bosquejo": {
    "ok": 21,
    "foto": 1,
-   "otro": 11
+   "otro": 12
   },
   "persona": {
    "ok": 2,
