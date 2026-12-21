@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T23:22:01Z",
+ "updated_at": "2026-12-21T23:30:45Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T23:21:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.046445,
+  "ia_costo_lista_usd": 0.047254,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 56
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -1227,422 +1227,6 @@
   }
  },
  "jobs": {
-  "POST:10002494154": {
-   "dedupe_key": "POST:10002494154",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-19T18:21:20Z",
-   "updated_at": "2026-12-19T23:21:14Z",
-   "title": "Manchester City 2-1 Hull City",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-20T05:20:35Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Manchester City 2-1 Hull City",
-      "cuerpo": "Victoria en el Etihad Stadium por la Fecha 16 de la Premier League.",
-      "dato_destacado": "2-1"
-     },
-     {
-      "titulo": "Acción clave en el Etihad",
-      "cuerpo": "Erling Haaland marcó a los 42 minutos con asistencia de Joško Gvardiol.",
-      "dato_destacado": "42'"
-     },
-     {
-      "titulo": "Así queda la tabla",
-      "cuerpo": "Manchester City se ubica en el puesto 2 de la tabla con 28 puntos.",
-      "dato_destacado": "2° puesto"
-     }
-    ],
-    "caption": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.",
-    "hashtags": [
-     "ManchesterCity",
-     "HullCity",
-     "PremierLeague",
-     "FútbolInglés",
-     "ErlingHaaland",
-     "EtihadStadium"
-    ],
-    "datos_usados": [
-     "Manchester City 2 - Hull City 1",
-     "Gol de Erling Haaland al minuto 42 asistido por Joško Gvardiol",
-     "Etihad Stadium",
-     "Fecha 16 de English Premier League",
-     "Manchester City puesto 2 con 28 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494154,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T15:00:00Z",
-    "hora_py": "12:00",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Etihad Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133613,
-     "name": "Manchester City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-    },
-    "away": {
-     "id": 133617,
-     "name": "Hull City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 1
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "42",
-      "type": "goal",
-      "player": "Erling Haaland",
-      "team": "home",
-      "assist": "Joško Gvardiol"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "35",
-      "player": "Sorba Thomas",
-      "team": "away"
-     },
-     {
-      "minute": "41",
-      "player": "Brooke Norton-Cuffy",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 34,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 28,
-      "played": 15,
-      "highlight": true
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 27,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 26,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Brentford",
-      "team_id": 134355,
-      "points": 25,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #HullCity #PremierLeague #FútbolInglés #ErlingHaaland #EtihadStadium\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #HullCity #PremierLeague\n\n📷 Foto (editada): Ardfern (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "8582",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494154/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494154/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494154/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494154/1-1797704484.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494154/2-1797704486.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494154/3-1797704487.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138146557651712",
-    "18138146590651712",
-    "18138146623651712"
-   ],
-   "ig_container": "18138146686651712",
-   "ig_media_id": "18463180960125829",
-   "ig_permalink": "https://www.instagram.com/p/DhJfsl-FjQ4/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105776041581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T23:21:05Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18441973075195893",
-   "story_at": "2026-12-19T23:21:32Z",
-   "approval": "APPROVED",
-   "approval_token": "858298b63ca4",
-   "approval_msg_id": 1377,
-   "approval_sent_at": "2026-12-19T18:21:32Z",
-   "approval_decided_at": "2026-12-19T23:20:35Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002508848": {
-   "dedupe_key": "POST:10002508848",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-19T18:51:19Z",
-   "updated_at": "2026-12-19T23:25:37Z",
-   "title": "Mainz 2-2 Köln",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-20T05:24:55Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Empate 2-2 en la Bundesliga",
-      "cuerpo": "Mainz y Köln igualaron en el MEWA ARENA por la fecha 14 del torneo alemán.",
-      "dato_destacado": "2-2"
-     },
-     {
-      "titulo": "Los goles del encuentro",
-      "cuerpo": "Tietz y Posch marcaron para el local, mientras que El Mala descontó en la primera etapa.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La cima del campeonato",
-      "cuerpo": "Borussia Dortmund lidera con 30 puntos, seguido por Bayern Munich con 29 y Bayer Leverkusen con 28.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.",
-    "hashtags": [
-     "Bundesliga",
-     "Mainz",
-     "Köln",
-     "FútbolAlemán",
-     "Alemania"
-    ],
-    "datos_usados": [
-     "Marcador final: Mainz 2 - 2 Köln",
-     "Fecha 14 de German Bundesliga",
-     "Estadio MEWA ARENA",
-     "Gol de Phillip Tietz al minuto 4",
-     "Gol de Stefan Posch al minuto 11",
-     "Gol de Said El Mala al minuto 21",
-     "Tabla: Borussia Dortmund 30 puntos, Bayern Munich 29 puntos, Bayer Leverkusen 28 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002508848,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T14:30:00Z",
-    "hora_py": "11:30",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "MEWA ARENA",
-    "city": null,
-    "league": {
-     "id": 78,
-     "name": "German Bundesliga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "Germany"
-    },
-    "home": {
-     "id": 133665,
-     "name": "Mainz",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fhm9v51552134916.png"
-    },
-    "away": {
-     "id": 133654,
-     "name": "Köln",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2j1sc91566049407.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 2
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "4",
-      "type": "goal",
-      "player": "Phillip Tietz",
-      "team": "home",
-      "assist": "Phillipp Mwene"
-     },
-     {
-      "minute": "11",
-      "type": "goal",
-      "player": "Stefan Posch",
-      "team": "home",
-      "assist": "Eric Martel"
-     },
-     {
-      "minute": "21",
-      "type": "goal",
-      "player": "Said El Mala",
-      "team": "away",
-      "assist": "Jahmai Simpson-Pusey"
-     }
-    ],
-    "yellows": [],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Borussia Dortmund",
-      "team_id": 133650,
-      "points": 30,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Bayern Munich",
-      "team_id": 133664,
-      "points": 29,
-      "played": 14,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Bayer Leverkusen",
-      "team_id": 133666,
-      "points": 28,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Freiburg",
-      "team_id": 133653,
-      "points": 27,
-      "played": 13,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "RB Leipzig",
-      "team_id": 134695,
-      "points": 22,
-      "played": 13,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.\n\n🔖 Guardalo para la charla de la semana.\n\n#Bundesliga #Mainz #Köln #FútbolAlemán #Alemania\n\n📷 Foto (editada): Martin Zeiller (Public domain) · Wikimedia Commons",
-   "caption_fb": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.\n\n🔖 Guardalo para la charla de la semana.\n\n#Bundesliga #Mainz #Köln\n\n📷 Foto (editada): Martin Zeiller (Public domain) · Wikimedia Commons",
-   "ref": "E02F",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002508848/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002508848/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002508848/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002508848/1-1797706285.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002508848/2-1797706287.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002508848/3-1797706288.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138147442651712",
-    "18138147460651712",
-    "18138147478651712"
-   ],
-   "ig_container": "18138147499651712",
-   "ig_media_id": "17962360134336132",
-   "ig_permalink": "https://www.instagram.com/p/DhJgMjtmuDD/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105778015581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T23:25:28Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18465959431135530",
-   "story_at": "2026-12-20T03:00:59Z",
-   "approval": "APPROVED",
-   "approval_token": "e02fe9c4ceed",
-   "approval_msg_id": 1384,
-   "approval_sent_at": "2026-12-19T18:51:33Z",
-   "approval_decided_at": "2026-12-19T23:24:55Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "POST:10002494150": {
    "dedupe_key": "POST:10002494150",
    "pillar": "POST_PARTIDO",
@@ -6007,19 +5591,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3a380-KQGRu72zrNZ3mdIrS6HK8lTdfVU\"",
-   "modified": "Mon, 21 Dec 2026 23:17:11 GMT",
+   "etag": "W/\"3958f-vbHQHWNCgDKXX/GFyAzgsIUThBw\"",
+   "modified": "Mon, 21 Dec 2026 23:29:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b5-bo8LTsqWmiy60lnOIIWtd+QmHXE\"",
+   "etag": "W/\"23b5-3himtyAaOH1sQxHrpPYMfBY0sC8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "marca": {
@@ -6027,15 +5611,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a76a-Ow4CXVUi/eHn3Z2ZK6h+98th0H4\"",
+   "etag": "W/\"a77a-xLtEaYfF2XAYFZypYKgeqLTIMRU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "espn": {
@@ -6051,7 +5635,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "as_int": {
@@ -6059,15 +5643,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"9eb52b10842bd2795827c5e853a33eda\"",
-   "modified": "Mon, 21 Dec 2026 23:00:09 GMT",
+   "etag": "W/\"aedc02d38364b6504cc971f566fcd505\"",
+   "modified": "Mon, 21 Dec 2026 23:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "bbc": {
@@ -6075,23 +5659,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-fMJNapaKxRlXBFha0ERNVCQo3vU\"",
-   "modified": "Mon, 21 Dec 2026 23:16:23 GMT",
+   "etag": "W/\"1cdfa-Lpx+8Oq2rctfCuDoelRHru8/6SA\"",
+   "modified": "Mon, 21 Dec 2026 23:28:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b05a-N7dl8oCIMKUOnWppGy49NNE+OCA\"",
-   "modified": "Mon, 21 Dec 2026 23:17:15 GMT",
+   "etag": "W/\"8ac3a-JMvyig/GSdltzY5GVy3s9HpQsbo\"",
+   "modified": "Mon, 21 Dec 2026 23:28:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -6099,7 +5683,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:20:42Z",
+   "last_try_at": "2026-12-21T23:30:40Z",
    "alerted": false
   }
  },
@@ -6532,7 +6116,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 32,
+    "clasificacion": 33,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -8169,11 +7753,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "La sutileza de Driussi para el primer gol de River ante Belgrano",
-   "at": "2026-12-19T23:25:42Z",
-   "status": "descartada"
-  },
   {
    "title": "4 encuentros inauguran la jornada 13 del grupo 1 de Primera Catalana",
    "at": "2026-12-19T23:31:29Z",
@@ -11317,6 +10896,11 @@
   {
    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
    "at": "2026-12-21T23:20:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-1: El Betis firma en San Mamés una derrota inédita en su historia",
+   "at": "2026-12-21T23:30:40Z",
    "status": "descartada"
   }
  ],
