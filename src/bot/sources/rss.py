@@ -66,6 +66,7 @@ def _published(entry: Any) -> datetime | None:
 class RSSReader:
     def __init__(self, feeds: list[dict[str, Any]], cfg: dict[str, Any], client: httpx.Client | None = None) -> None:
         self.feeds = feeds
+        self.last_image = ""
         self.cfg = cfg
         self.client = client or httpx.Client(
             timeout=float(cfg.get("feed_timeout_seconds", 10)),
@@ -81,7 +82,9 @@ class RSSReader:
         return feed
 
     def fetch_article(self, url: str, max_chars: int = 2500) -> str:
-        """Texto del artículo original (descripción + primeros párrafos) para escribir solo con hechos de la fuente."""
+        """Texto del artículo original (descripción + primeros párrafos) para escribir solo con hechos de la fuente.
+        Deja en `last_image` la imagen principal (og:image) de esa página, por si se usa con crédito."""
+        self.last_image = ""
         try:
             r = self.client.get(url)
         except httpx.HTTPError as exc:
@@ -89,6 +92,7 @@ class RSSReader:
             return ""
         if r.status_code != 200 or "html" not in r.headers.get("content-type", "html"):
             return ""
+        self.last_image = extract_og_image(r.text, str(r.url))
         return extract_article_text(r.text, max_chars)
 
     def fetch_all(self, feed_states: dict[str, FeedState], now: datetime) -> tuple[list[NewsItem], list[str]]:
@@ -152,6 +156,24 @@ _SCRIPT_RE = re.compile(r"<(script|style|noscript|aside|nav|footer|figure)\b.*?<
 _P_RE = re.compile(r"<p\b[^>]*>(.*?)</p>", re.S | re.I)
 _META_RE = re.compile(
     r"<meta[^>]+(?:property|name)=[\"'](?:og:description|description)[\"'][^>]+content=[\"']([^\"']+)", re.I)
+
+
+_OG_IMG_RES = [re.compile(rf"<meta[^>]+(?:property|name)=[\"']{k}[\"'][^>]*?content=[\"']([^\"']+)", re.I)
+               for k in ("og:image:secure_url", "og:image", "twitter:image")]
+_OG_IMG_REV = re.compile(r"<meta[^>]+content=[\"']([^\"']+)[\"'][^>]+(?:property|name)=[\"'](?:og:image|twitter:image)[\"']",
+                         re.I)
+
+
+def extract_og_image(page: str, base_url: str = "") -> str:
+    """Imagen principal del artículo (og:image / twitter:image) como URL absoluta http(s); "" si no hay o es un logo."""
+    from urllib.parse import urljoin
+
+    for rx in (*_OG_IMG_RES, _OG_IMG_REV):
+        if m := rx.search(page):
+            url = urljoin(base_url, html_lib.unescape(m.group(1)).strip())
+            if urlparse(url).scheme in ("http", "https") and "logo" not in url.lower().rsplit("/", 1)[-1]:
+                return url
+    return ""
 
 
 def extract_article_text(page: str, max_chars: int = 2500) -> str:

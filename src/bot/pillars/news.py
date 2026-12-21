@@ -248,6 +248,10 @@ def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entida
     texto = ""
     if ctx.rss is not None and it.link and ctx.settings.get("news", "fetch_article", True):
         texto = ctx.rss.fetch_article(it.link, int(ctx.settings.get("news", "article_max_chars", 2500)))
+    web_foto: dict[str, str] = {}
+    if texto and ctx.rss is not None and ctx.settings.get("fotos", "web_con_credito", False) \
+            and ctx.rss.last_image:
+        web_foto = {"url": ctx.rss.last_image, "medio": ctx.rss.label(sources[0]) if sources else "", "link": it.link}
     body_len = len(texto) + len(it.summary)
     n_slides = 3 if body_len >= 900 else 2 if body_len >= 300 else 1
     label = ctx.rss.label(sources[0]) if ctx.rss is not None and sources else ""
@@ -264,6 +268,7 @@ def _enqueue_item(ctx: Context, it: NewsItem, score: int, categoria: str, entida
             "fuentes": sources, "categoria": categoria, "entidades": entidades,
             "published": iso(it.published) if it.published and not isinstance(it.published, str) else it.published,
             "texto_fuente": texto, "fuente": label, "link": it.link, "women": women,
+            **({"web_foto": web_foto} if web_foto else {}),
         },
         n_slides=n_slides,
         meta={"link": it.link},

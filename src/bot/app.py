@@ -188,6 +188,7 @@ def wire_clients(ctx: Context) -> None:
                               covers={str(k): str(v) for k, v in (s.get("render", "portadas_club", {}) or {}).items()},
                               club_colors={str(k): list(v) for k, v in
                                            (s.get("render", "colores_clubes", {}) or {}).items()},
+                              web_credit=bool(s.get("fotos", "web_con_credito", False)),
                               own_roots=photo_roots(ctx))
     if ctx.artifacts_dir is None:
         ctx.artifacts_dir = Path(s.env.get("ARTIFACTS_DIR", str(ROOT / "out" / "artifacts")))

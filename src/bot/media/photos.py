@@ -21,6 +21,7 @@ import unicodedata
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse, urlunparse
 
 import httpx
 
@@ -107,6 +108,8 @@ class Photo:
 
     @property
     def credit(self) -> str:
+        if not self.license:   # foto de la web (fotos.web_con_credito): sin licencia, solo medio y sitio
+            return f"Foto: {self.author} · {self.source}"
         return f"Foto: {self.author} / {self.license} · {self.source}"
 
 
@@ -532,7 +535,7 @@ class PhotoFinder:
     # ---- imagen procesada -------------------------------------------------------------
     STYLES = ("duo", "gold", "mono", "soft")
 
-    def duotone_uri(self, photo: Photo, width: int = 1080, style: str = "duo") -> str | None:
+    def duotone_uri(self, photo: Photo, width: int = 1080, style: str = "duo", min_width: int = 0) -> str | None:
         """Baja la foto (con caché) y devuelve un data URI JPEG con un tratamiento de marca.
 
         Estilos (se alternan entre slides para que no se vean repetidas):
@@ -563,6 +566,8 @@ class PhotoFinder:
             try:
                 color: Image.Image = ImageOps.exif_transpose(Image.open(io.BytesIO(content))).convert("RGB")
             except (OSError, ValueError):
+                return None
+            if color.width < min_width:
                 return None
             if style == "natural":
                 natural_grade(color, width).save(out, "JPEG", quality=88, optimize=True)
@@ -756,8 +761,11 @@ class Visuals:
                  generic: list[str] | None = None, generic_pillars: list[str] | None = None,
                  styles: list[str] | None = None, cover_style: str = "natural",
                  aliases: dict[str, str] | None = None, own_roots: list[Path] | None = None,
-                 covers: dict[str, str] | None = None, club_colors: dict[str, list[str]] | None = None) -> None:
+                 covers: dict[str, str] | None = None, club_colors: dict[str, list[str]] | None = None,
+                 web_credit: bool = False) -> None:
         self.photos = photos
+        # fotos.web_con_credito: la imagen principal del artículo fuente, con el medio y el enlace como crédito.
+        self.web_credit = web_credit
         self.club_colors = {fold(k): [str(c) for c in v][:2] for k, v in (club_colors or {}).items()
                             if re.fullmatch(r"#[0-9A-Fa-f]{6}", str(v[0])) and len(v) >= 2}
         # Portada elegida a mano por club (archivo de Commons): pisa la foto de Wikidata, que puede estar vieja
@@ -930,6 +938,25 @@ class Visuals:
                 out[str(i)] = {"uri": "", "credit": "", "subject": str(name)}
                 log.info("sin foto segura de %s: slide %s con escudo e ilustración", name, i)
         return out
+
+    def web_photo(self, data: dict[str, Any]) -> dict[str, Any] | None:
+        """Imagen principal (og:image) del artículo fuente, con crédito visible al medio y enlace para la caption.
+        Decisión del usuario (21-dic-2026): sin exigir licencia libre; se apaga con fotos.web_con_credito: false."""
+        wf = data.get("web_foto") or {}
+        url, medio, link = str(wf.get("url") or ""), str(wf.get("medio") or "").strip(), str(wf.get("link") or "")
+        if not (self.web_credit and self.photos is not None and url and medio):
+            return None
+        host = (urlparse(link or url).hostname or "").removeprefix("www.")
+        photo = Photo(subject=str(data.get("title") or medio), file="", url=url, author=medio, license="",
+                      source=host or medio)
+        uri = self.photos.duotone_uri(photo, style=self.cover_style, min_width=600)
+        if not uri:
+            return None
+        clean = urlunparse(urlparse(link)._replace(query="", fragment=""))
+        if not clean.startswith("http") or any(c in clean for c in ",()"):
+            clean = f"https://{host}" if host else ""
+        return {"uri": uri, "credit": photo.credit + " · editada", "subject": photo.subject, "medio": medio,
+                "link": clean}
 
     def subjects(self, pillar: str, data: dict[str, Any]) -> tuple[list[str], list[str]]:
         people: list[str] = []
@@ -1104,6 +1131,13 @@ class Visuals:
                     extra["visual_source"] = "persona"
                     log.info("foto libre para %s: %s", name, photo.credit)
                     break
+        if self.photos is not None and not has_photo and "photo" not in extra and not own_folder \
+                and data.get("web_foto") and "web" not in self.avoid:
+            web = self.web_photo(data)   # 2º nivel: foto libre de la persona (arriba) > web con crédito > club > dibujo
+            if web:
+                extra["photo"] = web
+                extra["visual_source"] = "web"
+                log.info("foto de la web para la portada: %s", web["credit"])
         clubs: dict[str, dict[str, Any]] = {}
         if self.photos is not None:
             for name in teams:

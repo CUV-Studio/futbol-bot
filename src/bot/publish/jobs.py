@@ -106,7 +106,9 @@ def credit_chunks(data: dict[str, Any]) -> list[str]:
     chunks: list[str] = []
     for ph in [data.get("photo") or {}, *(data.get("backgrounds") or []), *(data.get("slide_photos") or {}).values()]:
         credit = str(ph.get("credit") or "")
-        if credit.startswith("Foto: "):
+        if ph.get("link") and ph.get("medio"):   # foto de la web: medio + enlace al artículo en la caption
+            chunks.append(f"{ph['medio']} ({ph['link']})")
+        elif credit.startswith("Foto: "):
             chunks.append(credit.removeprefix("Foto: ").replace(" · editada", "").replace(" · Wikimedia Commons",
                                                                                           " (Wikimedia Commons)"))
     return chunks
