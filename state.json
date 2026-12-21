@@ -21,6 +21,10 @@
    {
     "key": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:fecha-2026-12-19-2026-12-20:2026-12-21",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -5202,9 +5206,9 @@
   "HIST:fecha-2026-12-19-2026-12-20:2026-12-21": {
    "dedupe_key": "HIST:fecha-2026-12-19-2026-12-20:2026-12-21",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-21T17:34:06Z",
-   "updated_at": "2026-12-21T17:34:11Z",
+   "updated_at": "2026-12-21T18:09:41Z",
    "title": "Los números de la fecha",
    "priority_score": 40,
    "high": false,
@@ -5300,17 +5304,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "ba873ae9f0c6",
    "approval_msg_id": 1632,
    "approval_sent_at": "2026-12-21T17:34:19Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-21T18:09:41Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -5327,7 +5331,7 @@
    "title": "Chelsea vs Aston Villa",
    "priority_score": 70,
    "high": true,
-   "expires_at": "2026-12-21T19:45:00Z",
+   "expires_at": "2026-12-22T00:09:40Z",
    "topic_key": null,
    "entity": null,
    "template": "previa",
@@ -5417,11 +5421,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "f8102918a4c0",
    "approval_msg_id": 1636,
    "approval_sent_at": "2026-12-21T18:03:36Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-21T18:09:40Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -12693,7 +12697,7 @@
    "last": "2026-12-21"
   }
  },
- "tg_update_offset": 960378613,
+ "tg_update_offset": 960378615,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12827,9 +12831,9 @@
    "otro": 0
   },
   "club": {
-   "ok": 8,
+   "ok": 9,
    "foto": 0,
-   "otro": 9
+   "otro": 10
   },
   "bosquejo": {
    "ok": 21,
