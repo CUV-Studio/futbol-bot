@@ -17,6 +17,10 @@
    {
     "key": "NEWS:d65673b082ec527a91473431b685daac050e9787",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -6035,9 +6039,9 @@
   "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a": {
    "dedupe_key": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-21T03:10:06Z",
-   "updated_at": "2026-12-21T03:10:16Z",
+   "updated_at": "2026-12-21T10:30:38Z",
    "title": "Femenino: Bobadilla, campeona",
    "priority_score": 85,
    "high": false,
@@ -6125,17 +6129,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "681f27ee0959",
    "approval_msg_id": 1520,
    "approval_sent_at": "2026-12-21T03:10:24Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-21T10:30:37Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -14098,7 +14102,7 @@
    "last": "2026-12-21"
   }
  },
- "tg_update_offset": 960378607,
+ "tg_update_offset": 960378608,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -14236,7 +14240,7 @@
   "bosquejo": {
    "ok": 21,
    "foto": 1,
-   "otro": 10
+   "otro": 11
   },
   "persona": {
    "ok": 2,
