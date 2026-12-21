@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T06:20:37Z",
+ "updated_at": "2026-12-21T06:30:41Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.006958,
+  "ia_costo_lista_usd": 0.007676,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 11
+  "news_classified": 12
  },
  "tasks": {
   "maintenance": {
@@ -7206,19 +7206,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1debb-QiouQILhB9X1F+Or6cJkx4wzRK0\"",
-   "modified": "Mon, 21 Dec 2026 06:16:27 GMT",
+   "etag": "W/\"1debb-if637ZBg/uXrWTtNyQU3pKY148c\"",
+   "modified": "Mon, 21 Dec 2026 06:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2207-L8ypnRubvKodfcdtEgag92WtV9c\"",
+   "etag": "W/\"2207-sJtGmUsTko7ToUM1qaPT0qGFlW4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -7226,15 +7226,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b7c8-m5ChQo+cPiZxbBFbwURorA1Xqj0\"",
+   "etag": "W/\"b66b-Cr2chtNNsUoAi6vTHdQRy+3FST0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -7250,7 +7250,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "as_int": {
@@ -7258,7 +7258,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -7266,7 +7266,7 @@
    "modified": "Mon, 21 Dec 2026 06:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -7274,23 +7274,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ac1a-kk9WaEWaQN9huDs8hs4CTX05BlQ\"",
-   "modified": "Mon, 21 Dec 2026 06:20:13 GMT",
+   "etag": "W/\"ac1a-WzoQOzRVUb30rnblr0Cd/5d9kBw\"",
+   "modified": "Mon, 21 Dec 2026 06:26:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d164-6WRYPtNJWJnjaHkKZHxubfFstsM\"",
-   "modified": "Mon, 21 Dec 2026 06:16:07 GMT",
+   "etag": "W/\"7d164-GyyxKjNSHx02bhNNfZzSzy9F2aw\"",
+   "modified": "Mon, 21 Dec 2026 06:29:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -7298,7 +7298,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T06:20:34Z",
+   "last_try_at": "2026-12-21T06:30:37Z",
    "alerted": false
   }
  },
@@ -7730,7 +7730,7 @@
   "dia": "2026-12-20",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 64,
+    "clasificacion": 65,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -13492,6 +13492,11 @@
   {
    "title": "Saúl: “A muerte con Simeone y hasta que él decida”",
    "at": "2026-12-21T06:13:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En busca del mejor Mbappé",
+   "at": "2026-12-21T06:30:37Z",
    "status": "descartada"
   }
  ],
