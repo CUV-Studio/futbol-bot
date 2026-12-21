@@ -4,6 +4,7 @@ weekly-report."""
 from __future__ import annotations
 
 import argparse
+import contextlib
 import logging
 import os
 import sys
@@ -13,6 +14,19 @@ from .config import ConfigError, load_settings
 from .logging_setup import setup_logging
 
 log = logging.getLogger("bot")
+
+
+def _guardar_estado_al_cancelar() -> None:
+    """Si Actions cancela el job (timeout o relevo) llega SIGTERM/SIGINT: se lo convierte en excepción para que
+    el `finally` de app.run guarde el estado y no se pierdan piezas ya enviadas a Telegram."""
+    import signal
+
+    def _stop(signum: int, _frame: object) -> None:
+        raise KeyboardInterrupt(f"señal {signum}")
+
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        with contextlib.suppress(ValueError, OSError):   # fuera del hilo principal
+            signal.signal(sig, _stop)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -38,6 +52,7 @@ def main(argv: list[str] | None = None) -> int:
     d.add_argument("--ai", action="store_true", help="usar Claude de verdad si hay ANTHROPIC_API_KEY")
     d.add_argument("--telegram", action="store_true", help="mandar las vistas previas a Telegram (datos de demo)")
     args = p.parse_args(argv)
+    _guardar_estado_al_cancelar()
 
     if args.cmd in ("meta-setup", "token-check"):
         # No cargan la configuración del bot: solo usan variables de entorno.

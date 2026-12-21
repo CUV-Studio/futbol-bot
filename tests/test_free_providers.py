@@ -100,3 +100,26 @@ def test_redactor_sin_ia_pasa_validaciones() -> None:
     # sin estadísticas ni tabla: la pieza queda en marcador + goles (nunca un slide "no disponible")
     assert plan(data) == ["marcador", "goles"]
     validate_piece(p, expected_slides=(2,), data=data, cfg=load_settings({}).section("ai"))
+
+
+def test_thesportsdb_429_persistente_corta_el_resto_del_run() -> None:
+    import httpx
+    import pytest
+
+    from bot.sources.apifootball import ApiFootballError
+    from bot.sources.thesportsdb import TheSportsDB
+
+    sleeps: list[float] = []
+    calls = {"n": 0}
+
+    def handler(_req: httpx.Request) -> httpx.Response:
+        calls["n"] += 1
+        return httpx.Response(429)
+
+    api = TheSportsDB([], client=httpx.Client(transport=httpx.MockTransport(handler)), sleep=sleeps.append)
+    with pytest.raises(ApiFootballError):
+        api._get("eventsday.php", {})
+    hechos = calls["n"]
+    with pytest.raises(ApiFootballError):
+        api._get("eventsday.php", {})
+    assert calls["n"] == hechos   # no vuelve a pedir ni a esperar
