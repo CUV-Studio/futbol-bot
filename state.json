@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T19:40:43Z",
+ "updated_at": "2026-12-21T19:43:44Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.023544,
+  "ia_costo_lista_usd": 0.024338,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 34
+  "news_classified": 35
  },
  "tasks": {
   "maintenance": {
@@ -6387,19 +6387,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38df9-wI5/YcnlxExnmv1G0r6UnlCaC+4\"",
-   "modified": "Mon, 21 Dec 2026 19:37:10 GMT",
+   "etag": "W/\"38df9-QcxjRC6xHzfIGnRsyAys8iDeWEU\"",
+   "modified": "Mon, 21 Dec 2026 19:40:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2196-ueSbrYEKKfeTkENIgw3qGEYcxRo\"",
+   "etag": "W/\"21f3-yENVvtMyx+B0zRbSbvtPALdrl4s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "marca": {
@@ -6407,15 +6407,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a8ba-3g8O0ldVKV5+TI44kyypISXpTxE\"",
+   "etag": "W/\"a8ba-XAFzppVQDsQ3bgUWtHuvYMXYO+0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "espn": {
@@ -6431,15 +6431,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ffb-0a/g6NQWvoCJKBDy2IYs0KZ+K98\"",
+   "etag": "W/\"3ff7-WhHysNZwDvMK3ev+rFSynf4Ezak\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -6447,7 +6447,7 @@
    "modified": "Mon, 21 Dec 2026 19:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "bbc": {
@@ -6455,7 +6455,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -6463,15 +6463,15 @@
    "modified": "Mon, 21 Dec 2026 19:39:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b51c-fibjfCRMADJynC+ic1/k7Px8X4M\"",
-   "modified": "Mon, 21 Dec 2026 19:38:05 GMT",
+   "etag": "W/\"8b51c-uWl9z8VVgWFvWnd46I0fvn47EIE\"",
+   "modified": "Mon, 21 Dec 2026 19:42:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -6479,7 +6479,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T19:40:40Z",
+   "last_try_at": "2026-12-21T19:43:41Z",
    "alerted": false
   }
  },
@@ -6912,7 +6912,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 16
+    "clasificacion": 17
    },
    "gemini-3.8-flash": {
     "redaccion": 3
@@ -8541,46 +8541,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Almería - Valladolid, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-19T19:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Triunfazo de Demichelis en la Bundesliga: el Leipzig le ganó 2-0 al Borussia Dortmund",
-   "at": "2026-12-19T19:40:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Leverkusen vuela al liderato",
-   "at": "2026-12-19T19:40:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ancelotti no se toca",
-   "at": "2026-12-19T19:40:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Clement celebrates Norwich win on call with team",
-   "at": "2026-12-19T19:40:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gakpo mete al Liverpool en la pugna",
-   "at": "2026-12-19T19:40:52Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Gakpo mete al Liverpool en la pugna",
-   "at": "2026-12-19T19:40:49Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Nico Paz silencia San Siro y preocupa Mario Gila",
-   "at": "2026-12-19T19:40:49Z",
-   "status": "pendiente"
-  },
   {
    "title": "Resumen y goles del Burgos vs. Girona, jornada 19 de LaLiga Hypermotion",
    "at": "2026-12-19T19:50:49Z",
@@ -11894,6 +11854,16 @@
   {
    "title": "Arambarri y la puerta abierta a una salida, ¿sigue en River?",
    "at": "2026-12-21T19:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El delantero top que pidió Ruggeri para River",
+   "at": "2026-12-21T19:43:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La sentencia de Gennaro Gattuso sobre Messi, Maradona y el trono del fútbol",
+   "at": "2026-12-21T19:43:41Z",
    "status": "descartada"
   }
  ],
