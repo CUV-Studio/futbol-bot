@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T17:50:34Z",
+ "updated_at": "2026-12-21T18:03:36Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.014386,
+  "ia_costo_lista_usd": 0.017458,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,8 +24,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
-  "news_classified": 23
+  "approvals_sent": 3,
+  "news_classified": 24
  },
  "tasks": {
   "maintenance": {
@@ -49,9 +49,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
-   "last_attempt_at": "2026-12-20T18:00:56Z"
+   "last_attempt_at": "2026-12-21T18:00:39Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-20",
@@ -1106,6 +1106,104 @@
      "id": 134023,
      "name": "Marítimo",
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002494153": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "high",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-21T20:00:00Z",
+   "status": "NS",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "finished_seen_at": null,
+   "previa": "QUEUED",
+   "post": "PENDING",
+   "date_py": "2026-12-21",
+   "data": {
+    "fixture_id": 10002494153,
+    "status": "NS",
+    "kickoff_utc": "2026-12-21T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 21/12",
+    "date_py": "2026-12-21",
+    "venue": "Stamford Bridge",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133610,
+     "name": "Chelsea",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    "away": {
+     "id": 133601,
+     "name": "Aston Villa",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002506330": {
+   "league_id": 140,
+   "league_name": "Spanish La Liga",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-21T20:00:00Z",
+   "status": "NS",
+   "home": "Athletic Bilbao",
+   "away": "Real Betis",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-21",
+   "data": {
+    "fixture_id": 10002506330,
+    "status": "NS",
+    "kickoff_utc": "2026-12-21T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 21/12",
+    "date_py": "2026-12-21",
+    "venue": "San Mamés Barria",
+    "city": null,
+    "league": {
+     "id": 140,
+     "name": "Spanish La Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "Spain"
+    },
+    "home": {
+     "id": 133727,
+     "name": "Athletic Bilbao",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+    },
+    "away": {
+     "id": 133722,
+     "name": "Real Betis",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
     },
     "goals": {
      "home": null,
@@ -5219,6 +5317,117 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PREVIA:10002494153": {
+   "dedupe_key": "PREVIA:10002494153",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-21T18:03:29Z",
+   "updated_at": "2026-12-21T18:03:32Z",
+   "title": "Chelsea vs Aston Villa",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-21T19:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Chelsea vs Aston Villa",
+      "cuerpo": "Fecha 16 de la English Premier League. Se miden en Stamford Bridge este lunes 21/12 a las 17:00 de Paraguay.",
+      "dato_destacado": "17:00"
+     }
+    ],
+    "caption": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.",
+    "hashtags": [
+     "Chelsea",
+     "AstonVilla",
+     "PremierLeague",
+     "EnglishPremierLeague",
+     "StamfordBridge"
+    ],
+    "datos_usados": [
+     "Equipos: Chelsea vs Aston Villa",
+     "Competición: English Premier League, Fecha 16",
+     "Estadio: Stamford Bridge",
+     "Fecha y hora: lunes 21/12 a las 17:00 hora paraguaya"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494153,
+    "status": "NS",
+    "kickoff_utc": "2026-12-21T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "lunes 21/12",
+    "date_py": "2026-12-21",
+    "venue": "Stamford Bridge",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 16",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133610,
+     "name": "Chelsea",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    "away": {
+     "id": 133601,
+     "name": "Aston Villa",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Chelsea #AstonVilla #PremierLeague #EnglishPremierLeague #StamfordBridge\n\n📷 Foto (editada): talk ) (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Chelsea #AstonVilla #PremierLeague\n\n📷 Foto (editada): talk ) (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "F810",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494153/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/PREVIA-10002494153/1-1797876212.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "f8102918a4c0",
+   "approval_msg_id": 1636,
+   "approval_sent_at": "2026-12-21T18:03:36Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -6257,19 +6466,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"306c5-mhhHKaj2mDGJtI1HRBOQVBYHhNk\"",
-   "modified": "Mon, 21 Dec 2026 17:46:34 GMT",
+   "etag": "W/\"31022-tuuncx8kaNSJC2YVaWUSqX/c6cQ\"",
+   "modified": "Mon, 21 Dec 2026 17:58:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216e-DKqHqC/FO+/BaR1dbAtHr+EKNjQ\"",
+   "etag": "W/\"225e-DN62lnv3DDkITTSwE3PEBv6+KMM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "marca": {
@@ -6277,15 +6486,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"abbe-nzOZmeu47IX2iUrKq3VI1FKRjeQ\"",
+   "etag": "W/\"abbd-4V8y8NjLMjTeDR7C9t5tvgwn7pM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "espn": {
@@ -6301,23 +6510,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40e4-ZSS0X8PJYuzWh3PQ//TSlXRb3dk\"",
+   "etag": "W/\"40e3-aUgcA36UdReAO1gZ7/yU0C+gqvw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"998c1ff832386544f1a6d2adca47097c\"",
-   "modified": "Mon, 21 Dec 2026 17:30:27 GMT",
+   "etag": "W/\"bfb83176711ef496779952eee0912e5c\"",
+   "modified": "Mon, 21 Dec 2026 18:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "bbc": {
@@ -6325,23 +6534,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"146c6-mVxZp3OhyIq8MkUtpnHyc6gYcSk\"",
-   "modified": "Mon, 21 Dec 2026 17:46:42 GMT",
+   "etag": "W/\"15023-x4TOrPN8KuYEq5X9wer5Fy0wxAo\"",
+   "modified": "Mon, 21 Dec 2026 17:58:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e52f-tlhGl+/AsSRfFUZ+uT/cOX9XHMU\"",
-   "modified": "Mon, 21 Dec 2026 17:46:17 GMT",
+   "etag": "W/\"83174-ImB+6MzZAkNDfpYTZ32W6T5YfL0\"",
+   "modified": "Mon, 21 Dec 2026 18:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -6349,7 +6558,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T17:50:31Z",
+   "last_try_at": "2026-12-21T18:01:35Z",
    "alerted": false
   }
  },
@@ -6781,7 +6990,10 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 7
+    "clasificacion": 8
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 3
    }
   },
   "agotado": {},
@@ -6921,36 +7133,6 @@
   }
  ],
  "ai_cache": {
-  "9417808d7066a051e4670992744329c4c76cdea5": {
-   "at": "2026-12-15T14:46:10.385311+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Fixture de Cerro Porteño",
-      "cuerpo": "Fixture del Apertura 2027 publicado por la cuenta oficial.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Apertura 2027",
-      "cuerpo": "Ya se puede ver el camino de Cerro Porteño en el torneo.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Fixture del Apertura 2027 publicado por la cuenta oficial. Cerro Porteño ya conoce su camino. ⚽",
-    "hashtags": [
-     "CerroPorteño",
-     "FútbolParaguayo",
-     "Apertura2027",
-     "Paraguay",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "Fixture del Apertura 2027 publicado por la cuenta oficial",
-     "Cerro Porteño"
-    ]
-   }
-  },
   "1f68f58003b9655b99b739c3df9832d28fcfd5cc": {
    "at": "2026-12-15T21:02:31.752103+00:00",
    "pieza": {
@@ -8406,15 +8588,37 @@
      "Clasificación a la Copa Libertadores Femenina 2027"
     ]
    }
+  },
+  "a718ffd25c98165e29d24fe4fd9060ab8b259bfd": {
+   "at": "2026-12-21T18:03:29.121507+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Chelsea vs Aston Villa",
+      "cuerpo": "Fecha 16 de la English Premier League. Se miden en Stamford Bridge este lunes 21/12 a las 17:00 de Paraguay.",
+      "dato_destacado": "17:00"
+     }
+    ],
+    "caption": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.",
+    "hashtags": [
+     "Chelsea",
+     "AstonVilla",
+     "PremierLeague",
+     "EnglishPremierLeague",
+     "StamfordBridge"
+    ],
+    "datos_usados": [
+     "Equipos: Chelsea vs Aston Villa",
+     "Competición: English Premier League, Fecha 16",
+     "Estadio: Stamford Bridge",
+     "Fecha y hora: lunes 21/12 a las 17:00 hora paraguaya"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-20T22:11:06Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Manchester City vs Hull City, jornada 16 de Premier League",
-   "at": "2026-12-19T17:50:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del Valencia vs. Espanyol, jornada 17 de LaLiga EA Sports",
    "at": "2026-12-19T18:03:33Z",
@@ -11723,6 +11927,41 @@
   {
    "title": "Barcelona va por el hermano de un crack del PSG",
    "at": "2026-12-21T17:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nacional, con los regresos de Alfaro y Gómez",
+   "at": "2026-12-21T18:01:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Es argentino y analiza rivales para Kiribati, una selección que volvió a jugar después de 15 años y busca ser reconocida por FIFA",
+   "at": "2026-12-21T18:01:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La defensa del Barça en el derbi ya tiene a sus 4 candidatos",
+   "at": "2026-12-21T18:01:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paco López da descanso a la plantilla del Málaga hasta el próximo lunes",
+   "at": "2026-12-21T18:01:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tresoldi: \"Vaya, no están nada mal\"",
+   "at": "2026-12-21T18:01:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Estamos recuperando un poco el nivel positivo y estamos avanzando\"",
+   "at": "2026-12-21T18:01:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone: fichajes y exigencia para todos para su deseo de 2027",
+   "at": "2026-12-21T18:01:35Z",
    "status": "descartada"
   }
  ],
