@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T22:53:21Z",
+ "updated_at": "2026-12-21T23:01:21Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 1,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T22:33:59Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.042608,
+  "ia_costo_lista_usd": 0.044081,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 52
+  "news_classified": 55
  },
  "tasks": {
   "maintenance": {
@@ -116,7 +116,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1632,166 +1632,6 @@
    "fotos_preguntadas": [],
    "errors": 0
   },
-  "JORNADA:78:2026-12-19:10002508849": {
-   "dedupe_key": "JORNADA:78:2026-12-19:10002508849",
-   "pillar": "JORNADA",
-   "state": "FAILED",
-   "created_at": "2026-12-19T18:40:55Z",
-   "updated_at": "2026-12-19T22:57:47Z",
-   "title": "Resultados · German Bundesliga",
-   "priority_score": 65,
-   "high": false,
-   "expires_at": "2026-12-20T03:30:36Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "jornada",
-   "piece": {
-    "pilar": "JORNADA",
-    "slides": [
-     {
-      "titulo": "Resultados · German Bundesliga",
-      "cuerpo": "Así terminaron los partidos",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📅 Resultados · German Bundesliga\n\n• Bayer Leverkusen 4-1 Eintracht Frankfurt\n• Augsburg 3-2 Paderborn\n\n¿Cuál no te perdés? 👇",
-    "hashtags": [
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "fecha_py": "sábado 19/12",
-    "fixtures": [
-     {
-      "fixture_id": 10002508849,
-      "status": "FT",
-      "kickoff_utc": "2026-12-19T14:30:00Z",
-      "hora_py": "11:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "BayArena",
-      "city": null,
-      "league": {
-       "id": 78,
-       "name": "German Bundesliga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-       "round": "Fecha 14",
-       "season": "2026-2027",
-       "country": "Germany"
-      },
-      "home": {
-       "id": 133666,
-       "name": "Bayer Leverkusen",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
-      },
-      "away": {
-       "id": 133814,
-       "name": "Eintracht Frankfurt",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
-      },
-      "goals": {
-       "home": 4,
-       "away": 1
-      },
-      "penalties": null,
-      "women": false
-     },
-     {
-      "fixture_id": 10002508850,
-      "status": "FT",
-      "kickoff_utc": "2026-12-19T14:30:00Z",
-      "hora_py": "11:30",
-      "fecha_py": "sábado 19/12",
-      "date_py": "2026-12-19",
-      "venue": "WWK Arena",
-      "city": null,
-      "league": {
-       "id": 78,
-       "name": "German Bundesliga",
-       "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-       "round": "Fecha 14",
-       "season": "2026-2027",
-       "country": "Germany"
-      },
-      "home": {
-       "id": 133652,
-       "name": "Augsburg",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
-      },
-      "away": {
-       "id": 134551,
-       "name": "Paderborn",
-       "logo": "https://r2.thesportsdb.com/images/media/team/badge/kddvva1566048058.png"
-      },
-      "goals": {
-       "home": 3,
-       "away": 2
-      },
-      "penalties": null,
-      "women": false
-     }
-    ],
-    "league": {
-     "id": 78,
-     "name": "German Bundesliga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png",
-     "round": "Fecha 14",
-     "season": "2026-2027",
-     "country": "Germany"
-    },
-    "bajada": "Así terminaron los partidos"
-   },
-   "caption_ig": "📅 Resultados · German Bundesliga\n\n• Bayer Leverkusen 4-1 Eintracht Frankfurt\n• Augsburg 3-2 Paderborn\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
-   "caption_fb": "📅 Resultados · German Bundesliga\n\n• Bayer Leverkusen 4-1 Eintracht Frankfurt\n• Augsburg 3-2 Paderborn\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay",
-   "ref": "7F2D",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/JORNADA_78_2026-12-19_10002508849/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/JORNADA_78_2026-12-19_10002508849/slide_2.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/JORNADA-78-2026-12-19-10002508849/1-1797705658.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/JORNADA-78-2026-12-19-10002508849/2-1797705659.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "7f2d5d57657e",
-   "approval_msg_id": 1380,
-   "approval_sent_at": "2026-12-19T18:41:03Z",
-   "approval_decided_at": "2026-12-19T21:30:36Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "POST:10002508848": {
    "dedupe_key": "POST:10002508848",
    "pillar": "POST_PARTIDO",
@@ -2195,438 +2035,6 @@
    "approval_msg_id": 1388,
    "approval_sent_at": "2026-12-19T18:55:46Z",
    "approval_decided_at": "2026-12-19T23:30:46Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002506331": {
-   "dedupe_key": "POST:10002506331",
-   "pillar": "POST_PARTIDO",
-   "state": "FAILED",
-   "created_at": "2026-12-19T19:01:22Z",
-   "updated_at": "2026-12-19T22:57:49Z",
-   "title": "Valencia 0-2 Espanyol",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-19T23:50:35Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Espanyol venció 2-0 a Valencia",
-      "cuerpo": "Triunfo con valla invicta para la visita en el Estadio de Mestalla.",
-      "dato_destacado": "0-2"
-     },
-     {
-      "titulo": "Ventaja en la primera mitad",
-      "cuerpo": "Los goles llegaron antes del descanso para definir el encuentro de la Fecha 17.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La cima de la Liga Española",
-      "cuerpo": "Barcelona lidera con 48 puntos y Real Madrid es escolta con 40 tras 17 fechas.",
-      "dato_destacado": "Fecha 17"
-     }
-    ],
-    "caption": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.",
-    "hashtags": [
-     "LaLiga",
-     "Espanyol",
-     "Valencia",
-     "FútbolEspañol",
-     "Mestalla"
-    ],
-    "datos_usados": [
-     "Valencia 0-2 Espanyol",
-     "Estadio de Mestalla",
-     "Fecha 17",
-     "Gol de Roberto Fernández al minuto 9",
-     "Gol en contra de José Copete al minuto 45",
-     "Barcelona en puesto 1 con 48 puntos",
-     "Real Madrid en puesto 2 con 40 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002506331,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T15:15:00Z",
-    "hora_py": "12:15",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Estadio de Mestalla",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133725,
-     "name": "Valencia",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
-    },
-    "away": {
-     "id": 133734,
-     "name": "Espanyol",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
-    },
-    "goals": {
-     "home": 0,
-     "away": 2
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "9",
-      "type": "goal",
-      "player": "Roberto Fernández",
-      "team": "away",
-      "assist": "Bryan Zaragoza"
-     },
-     {
-      "minute": "45",
-      "type": "own_goal",
-      "player": "José Copete",
-      "team": "away"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "32",
-      "player": "César Tárrega Requeni",
-      "team": "home"
-     },
-     {
-      "minute": "37",
-      "player": "Umar Sadiq",
-      "team": "home"
-     },
-     {
-      "minute": "45",
-      "player": "Luis Rioja",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Barcelona",
-      "team_id": 133739,
-      "points": 48,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Real Madrid",
-      "team_id": 133738,
-      "points": 40,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Atlético Madrid",
-      "team_id": 133729,
-      "points": 35,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Real Betis",
-      "team_id": 133722,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Sevilla",
-      "team_id": 133735,
-      "points": 26,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Espanyol #Valencia #FútbolEspañol #Mestalla\n\n📷 Foto (editada): ZZ47 (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#LaLiga #Espanyol #Valencia\n\n📷 Foto (editada): ZZ47 (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "772C",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506331/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506331/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506331/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506331/1-1797706888.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506331/2-1797706890.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002506331/3-1797706892.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "772cbe4af901",
-   "approval_msg_id": 1392,
-   "approval_sent_at": "2026-12-19T19:01:36Z",
-   "approval_decided_at": "2026-12-19T21:40:36Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002494151": {
-   "dedupe_key": "POST:10002494151",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-19T22:58:27Z",
-   "updated_at": "2026-12-19T22:59:16Z",
-   "title": "Liverpool 2-1 Tottenham Hotspur",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-20T01:40:47Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Liverpool 2-1 Tottenham Hotspur",
-      "cuerpo": "Victoria en Anfield por la fecha 16 de la Premier League.",
-      "dato_destacado": "2-1"
-     },
-     {
-      "titulo": "Las emociones en Anfield",
-      "cuerpo": "Cody Gakpo y James Maddison marcaron los goles del compromiso.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así queda la tabla",
-      "cuerpo": "Liverpool se ubica en el puesto 4 con 26 puntos acumulados.",
-      "dato_destacado": "Puesto 4"
-     }
-    ],
-    "caption": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.",
-    "hashtags": [
-     "PremierLeague",
-     "Liverpool",
-     "TottenhamHotspur",
-     "Anfield",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Liverpool ganó 2-1 a Tottenham Hotspur",
-     "Estadio Anfield",
-     "Fecha 16 de English Premier League",
-     "Gol de Cody Gakpo al minuto 37",
-     "Gol de James Maddison al minuto 55",
-     "Liverpool puesto 4 con 26 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494151,
-    "status": "FT",
-    "kickoff_utc": "2026-12-19T17:30:00Z",
-    "hora_py": "14:30",
-    "fecha_py": "sábado 19/12",
-    "date_py": "2026-12-19",
-    "venue": "Anfield",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133602,
-     "name": "Liverpool",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
-    },
-    "away": {
-     "id": 133616,
-     "name": "Tottenham Hotspur",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 1
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "37",
-      "type": "goal",
-      "player": "Cody Gakpo",
-      "team": "home",
-      "assist": "Florian Wirtz"
-     },
-     {
-      "minute": "55",
-      "type": "goal",
-      "player": "James Maddison",
-      "team": "away",
-      "assist": "Mohammed Kudus"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "35",
-      "player": "Milos Kerkez",
-      "team": "home"
-     },
-     {
-      "minute": "48",
-      "player": "Jérémy Jacquet",
-      "team": "home"
-     },
-     {
-      "minute": "59",
-      "player": "Mohammed Kudus",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 34,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 28,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 27,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 26,
-      "played": 15,
-      "highlight": true
-     },
-     {
-      "rank": 5,
-      "team": "Brentford",
-      "team_id": 134355,
-      "points": 25,
-      "played": 16,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Liverpool #TottenhamHotspur #Anfield #FútbolInglés\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
-   "caption_fb": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Liverpool #TottenhamHotspur\n\n📷 Foto (editada): Bondyumyum (Public domain) · Wikimedia Commons",
-   "ref": "79B4",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494151/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494151/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494151/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494151/1-1797721110.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494151/2-1797721112.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-19/POST-10002494151/3-1797721113.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138143536651712",
-    "18138143557651712",
-    "18138143578651712"
-   ],
-   "ig_container": "18138143596651712",
-   "ig_media_id": "18114298730574960",
-   "ig_permalink": "https://www.instagram.com/p/DhJdLbaGqJy/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-19",
-   "fb_post_id": "1435915626279603_122105756577581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-19T22:59:08Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18476569357191805",
-   "story_at": "2026-12-19T23:01:27Z",
-   "approval": "AUTO",
-   "approval_token": "79b44aac8efa",
-   "approval_msg_id": 1403,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-19T22:58:35Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -6931,19 +6339,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3a374-q63rs0j9K0QTavx0dHvmMbcL2kE\"",
-   "modified": "Mon, 21 Dec 2026 22:52:24 GMT",
+   "etag": "W/\"3a374-a1/+WFr+h2pbHvJv0hnQVPml/a8\"",
+   "modified": "Mon, 21 Dec 2026 22:59:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"228a-ACEVkm13xL3ZBWv3cyWEfOuHGHI\"",
+   "etag": "W/\"22ef-GECFJ5Z3X2jYsCluDJkwuYY0xF4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "marca": {
@@ -6951,15 +6359,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"aa15-B9m2tZDP92JkvpVvohyIbnVh81w\"",
+   "etag": "W/\"aa15-jFPEphWux9InKwwBqPCzPR0Gdfk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "espn": {
@@ -6975,7 +6383,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "as_int": {
@@ -6983,15 +6391,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b57c46f4ff01eb602119562e8398e46d\"",
-   "modified": "Mon, 21 Dec 2026 22:30:14 GMT",
+   "etag": "W/\"9eb52b10842bd2795827c5e853a33eda\"",
+   "modified": "Mon, 21 Dec 2026 23:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "bbc": {
@@ -6999,7 +6407,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -7007,15 +6415,15 @@
    "modified": "Mon, 21 Dec 2026 22:51:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"857a1-gFLIxImfUBLl6umOwGcb3VkYKx0\"",
-   "modified": "Mon, 21 Dec 2026 22:50:23 GMT",
+   "etag": "W/\"8abbd-0ZDXPO/5CP3by61bZJ153EjQsa8\"",
+   "modified": "Mon, 21 Dec 2026 22:59:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   },
   "apf_news": {
@@ -7023,7 +6431,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T22:53:18Z",
+   "last_try_at": "2026-12-21T23:01:06Z",
    "alerted": false
   }
  },
@@ -7456,7 +6864,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 30
+    "clasificacion": 31
    },
    "gemini-3.8-flash": {
     "redaccion": 6
@@ -9088,16 +8496,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del FC Barcelona vs. Real Sociedad, jornada 17 de LaLiga EA Sports",
-   "at": "2026-12-19T22:57:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
-   "at": "2026-12-19T22:58:00Z",
-   "status": "descartada"
-  },
   {
    "title": "Flick ya tiene su gran racha de victorias seguidas",
    "at": "2026-12-19T23:02:16Z",
@@ -12216,6 +11614,36 @@
   {
    "title": "Cristian Pavón, la bandera de Talleres en busca de la reconstrucción",
    "at": "2026-12-21T22:50:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Athletic Club - Real Betis: el partido foto a foto",
+   "at": "2026-12-21T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El volante que debe volver a River, pero no sería tenido en cuenta",
+   "at": "2026-12-21T23:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bartra: \"No nos podemos permitir esta segunda parte\"",
+   "at": "2026-12-21T23:01:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+   "at": "2026-12-21T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Diablito Echeverri volvió a convertir y el Benfica goleó en la liga portuguesa",
+   "at": "2026-12-21T23:01:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Terzic: \"Hemos sido imparables\"",
+   "at": "2026-12-21T23:01:06Z",
    "status": "descartada"
   }
  ],
