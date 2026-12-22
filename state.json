@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T12:30:54Z",
+ "updated_at": "2026-12-22T12:40:51Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T11:21:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022455,
+  "ia_costo_lista_usd": 0.023604,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 33
+  "news_classified": 35
  },
  "tasks": {
   "maintenance": {
@@ -1283,161 +1283,6 @@
    "approval_sent_at": "2026-12-20T11:11:02Z",
    "approval_decided_at": "2026-12-20T12:40:38Z",
    "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219": {
-   "dedupe_key": "MONITOR:cal-apertura-2027-cerro-porteno-3:20261219",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-20T11:13:24Z",
-   "updated_at": "2026-12-20T12:31:10Z",
-   "title": "Fixture de Cerro Porteño: Apertura 2027",
-   "priority_score": 66,
-   "high": false,
-   "expires_at": "2026-12-20T20:00:46Z",
-   "topic_key": "py-cal-apertura-2027-cerro-porteno-3",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Fixture de Cerro Porteño: Apertura 2027",
-      "cuerpo": "3 partidos de Cerro Porteño · Apertura 2027",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📅 Fixture de Cerro Porteño: Apertura 2027\n\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 2: Sportivo Luqueño vs Cerro Porteño\n• Fecha 3: Cerro Porteño vs Nacional\n\n¿Cuál no te perdés? 👇",
-    "hashtags": [
-     "cerroporteno",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "calendario",
-    "tema": "Fixture de Cerro Porteño: Apertura 2027",
-    "facts": [
-     "Fecha 1: Cerro Porteño vs Deportivo Santaní",
-     "Fecha 2: Sportivo Luqueño vs Cerro Porteño",
-     "Fecha 3: Cerro Porteño vs Nacional"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "fixture",
-    "fuente": "TheSportsDB",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "",
-    "etiqueta": "Fixture",
-    "topic_key": "pedido-fixture-de-cerro-porteno-apertura-2027",
-    "fixtures": [
-     {
-      "home": {
-       "name": "Cerro Porteño",
-       "logo": ""
-      },
-      "away": {
-       "name": "Deportivo Santaní",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Sportivo Luqueño",
-       "logo": ""
-      },
-      "away": {
-       "name": "Cerro Porteño",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 2"
-      }
-     },
-     {
-      "home": {
-       "name": "Cerro Porteño",
-       "logo": ""
-      },
-      "away": {
-       "name": "Nacional",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 3"
-      }
-     }
-    ],
-    "fecha_py": "Apertura 2027",
-    "bajada": "3 partidos de Cerro Porteño · Apertura 2027",
-    "chip": "3 fechas",
-    "monitor": true,
-    "monitor_tema": "calendario",
-    "torneo": "Apertura 2027",
-    "fuentes": [
-     "TheSportsDB"
-    ]
-   },
-   "caption_ig": "📅 Fixture de Cerro Porteño: Apertura 2027\n\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 2: Sportivo Luqueño vs Cerro Porteño\n• Fecha 3: Cerro Porteño vs Nacional\n\n¿Cuál no te perdés? 👇\n\n📰 Fuente: TheSportsDB\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
-   "caption_fb": "📅 Fixture de Cerro Porteño: Apertura 2027\n\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 2: Sportivo Luqueño vs Cerro Porteño\n• Fecha 3: Cerro Porteño vs Nacional\n\n¿Cuál no te perdés? 👇\n\n📰 Fuente: TheSportsDB\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
-   "ref": "E237",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-cerro-porteno-3_20261219/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-cerro-porteno-3_20261219/slide_2.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-cerro-porteno-3-20261219/1-1797765206.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-cerro-porteno-3-20261219/2-1797765208.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138302155651712",
-    "18138302176651712"
-   ],
-   "ig_container": "18138302194651712",
-   "ig_media_id": "18291246835293158",
-   "ig_permalink": "https://www.instagram.com/p/DhK6GlYl7vj/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-20",
-   "fb_post_id": "1435915626279603_122106362355581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-20T12:31:04Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18083724119413185",
-   "story_at": "2026-12-20T12:31:31Z",
-   "approval": "APPROVED",
-   "approval_token": "e23796104bcf",
-   "approval_msg_id": 1445,
-   "approval_sent_at": "2026-12-20T11:13:32Z",
-   "approval_decided_at": "2026-12-20T12:30:39Z",
-   "visual_source": "propia",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -5097,19 +4942,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"34451-Ca9pZ6+MMte22EOrW7Ylr38bHOU\"",
-   "modified": "Tue, 22 Dec 2026 12:29:51 GMT",
+   "etag": "W/\"33835-hCKfgql3DBAK/Jq1fkZrgZ+2cB0\"",
+   "modified": "Tue, 22 Dec 2026 12:37:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"232f-nqu9ywAohyRfyvZx67bHxrN5aKY\"",
+   "etag": "W/\"232f-A73yP1lhB65MVK0l4DH/qnuLikY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "marca": {
@@ -5117,15 +4962,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ade4-hINRX2aTZl1/EQzhMLzQbuFlWGc\"",
+   "etag": "W/\"af52-A0PAD56/PUWRdsvXQLh7PTtXbFE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "espn": {
@@ -5141,7 +4986,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "as_int": {
@@ -5149,15 +4994,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3b4e93bc3ba9e02a4bd49e6bc6befd7c\"",
-   "modified": "Tue, 22 Dec 2026 12:00:59 GMT",
+   "etag": "W/\"ab70611e194ed3e2340467fcc6bdcbf3\"",
+   "modified": "Tue, 22 Dec 2026 12:30:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "bbc": {
@@ -5165,23 +5010,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ac95-ikvGxgKJRL+FUI47sO8ohOCe1NE\"",
-   "modified": "Tue, 22 Dec 2026 12:29:34 GMT",
+   "etag": "W/\"1ac95-93g0LmRm1+CZlPT+rXnvfVu1Wuo\"",
+   "modified": "Tue, 22 Dec 2026 12:40:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7062f-4Ko/S881je5cc8tEyGIkKhlskqg\"",
-   "modified": "Tue, 22 Dec 2026 12:29:12 GMT",
+   "etag": "W/\"70991-WSgNEAEih6GBG8UMPccJHnFN7IE\"",
+   "modified": "Tue, 22 Dec 2026 12:39:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5189,7 +5034,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:30:43Z",
+   "last_try_at": "2026-12-22T12:40:39Z",
    "alerted": false
   }
  },
@@ -5622,7 +5467,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14,
+    "clasificacion": 15,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -7268,26 +7113,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Rayo Vallecano - Málaga, en directo | Sigue el partido de LaLiga EA Sports, en vivo",
-   "at": "2026-12-20T12:31:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Espectacular dominio del Barça en LaLiga en 2026",
-   "at": "2026-12-20T12:31:12Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gerard Martín será sancionado con sólo un partido",
-   "at": "2026-12-20T12:31:15Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aitana Bonmatí y Caroline Graham, bajas del Barça en Logroño",
-   "at": "2026-12-20T12:31:12Z",
-   "status": "descartada"
-  },
   {
    "title": "Olimpia: Mateo Gamarra, con la misión de triunfar en el exterior",
    "at": "2026-12-20T12:41:17Z",
@@ -10241,6 +10066,41 @@
   {
    "title": "England superstar Bellingham honoured by hometown",
    "at": "2026-12-22T12:30:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El curioso juego al que se sometieron los jugadores del Real Madrid",
+   "at": "2026-12-22T12:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Villarreal mueve ficha: un extremo izquierdo y la posible salida de Akhomach",
+   "at": "2026-12-22T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El año 2026 se cierra con cifras de récord en el fútbol femenino",
+   "at": "2026-12-22T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 'acosador' de Kimmich vuelve a aparecer en escena",
+   "at": "2026-12-22T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Liga F incrementa un 127% las becas de formación y beneficia a 75 futbolistas esta temporada",
+   "at": "2026-12-22T12:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conflicto LaLiga-AFE: ya hay sentencia",
+   "at": "2026-12-22T12:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bisiwu: \"Gracias a Dios por este año, ¡ya deseo que llegue el próximo!\"",
+   "at": "2026-12-22T12:40:39Z",
    "status": "descartada"
   }
  ],
