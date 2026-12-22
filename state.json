@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T10:50:32Z",
+ "updated_at": "2026-12-22T11:04:13Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013594,
+  "ia_costo_lista_usd": 0.016125,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 22
  },
  "tasks": {
@@ -56,7 +56,7 @@
    "last_attempt_at": null
   },
   "monitor_08": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3874,6 +3874,120 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "MONITOR:recoleta:fichajes:20261222": {
+   "dedupe_key": "MONITOR:recoleta:fichajes:20261222",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T11:04:04Z",
+   "updated_at": "2026-12-22T11:04:07Z",
+   "title": "Recoleta: mercado de pases en los medios",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-23T01:00:49Z",
+   "topic_key": "py-recoleta-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Recoleta 2027",
+      "cuerpo": "El plantel se mueve pensando en el futuro con la llegada de nuevas caras.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Mercado activo",
+      "cuerpo": "Recoleta presenta a nuevos jugadores para el 2027 según D10.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.",
+    "hashtags": [
+     "Recoleta",
+     "MercadoDePases",
+     "FútbolParaguayo",
+     "Fútbol",
+     "Refuerzos",
+     "Deportes"
+    ],
+    "datos_usados": [
+     "Recoleta presenta a nuevos jugadores para el 2027",
+     "Información de D10"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Recoleta: mercado de pases en los medios",
+    "facts": [
+     "Recoleta presenta a nuevos jugadores para el 2027 (D10)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "ABC Color, D10",
+    "link": "",
+    "equipo": "Recoleta",
+    "carpeta_fotos": "",
+    "etiqueta": "Mercado de pases",
+    "topic_key": "py-recoleta-fichajes",
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX21Ba291SGN0QjZhS2FiNnAzU1lLLVl6ajVXOUlNXy0wd3d3Ty1MSUZGbWREWmUxeEFxb1hEa2xLd3BsR1RWNEFZTWFHT1BLejJuRktDSzl6UTg4X19QOGZpakE5UXJTS3BfVk80dGx4eVZ3NmFSQlFDNWk2TFZpcVBB0gGPAUFVX3lxTE1WS0p1WjdIZmg2ZVVUWTc5Z1hpbUdBNFRfVEhaLW1SUUMtdXV3SFpYaHRBa3BoN0pVc0xZR0stS3d3VlBjcGpyVks2WmhHN1RiTl9GaFg1RGpBczZseno5TDZBWVNUb1Y2UjZ2ZnR3MG50NW5mVDREY1ZicWlTUUFqeERHcU9xbFJWT29UMzdv?oc=5",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmJQZmhzeTJHNkRWQXRoVFNOTlQ4V1dyUGJ1eWhZRElIY2REWWZOZEQ5aGRWel9TZmdVMlhieUZOYUFSN3JqVDQ5c2E3cFJUY2ptTkRpOGJwUFVWQ0s5R3RxbFp0cGpmN29oMGY2VmFlYVV5OWZPaUkzS2dHamV5R0p6M0EtYlZxaXFxRXJIUlQ4MzBhczJLN3ZDR2tYV1ZTTk1NY2pXeDM3UVE?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "D10"
+    ],
+    "rumor": false
+   },
+   "caption_ig": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#Recoleta #MercadoDePases #FútbolParaguayo #Fútbol #Refuerzos #Deportes\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#Recoleta #MercadoDePases #FútbolParaguayo\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "39AA",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261222/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261222/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/MONITOR-recoleta-fichajes-20261222/1-1797937447.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/MONITOR-recoleta-fichajes-20261222/2-1797937449.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "39aabe038d20",
+   "approval_msg_id": 1673,
+   "approval_sent_at": "2026-12-22T11:04:13Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3882,12 +3996,12 @@
   "paraguay-mundial-2010": "2026-12-13",
   "paraguay-copa-america-1979": "2026-12-13",
   "man-united-crisis-2026": "2026-12-17",
-  "py-recoleta-fichajes": "2026-12-19",
   "barcelona-estudiantes-2009": "2026-12-19",
   "py-cal-apertura-2027-cerro-porteno-3": "2026-12-20",
   "py-cal-apertura-2027-liga-b1-3": "2026-12-20",
   "olimpia-libertadores-1979": "2027-04-20",
-  "jornada-2026-12-20": "2026-12-21"
+  "jornada-2026-12-20": "2026-12-21",
+  "py-recoleta-fichajes": "2026-12-22"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -4965,19 +5079,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-Z6qdlIU1jHmiF3KrlO0vjDVFNcU\"",
-   "modified": "Tue, 22 Dec 2026 10:49:38 GMT",
+   "etag": "W/\"3740a-r/BksPrTmkVq2An7jfgq0VO79rM\"",
+   "modified": "Tue, 22 Dec 2026 10:55:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21eb-9U/z5TNOJBFlVM+3t3uH4P95rzI\"",
+   "etag": "W/\"21eb-Izu88NVBI2GVwjIKAdsB7mgm3tA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "marca": {
@@ -4985,7 +5099,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "as": {
@@ -4993,7 +5107,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "espn": {
@@ -5009,7 +5123,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5017,7 +5131,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5025,7 +5139,7 @@
    "modified": "Tue, 22 Dec 2026 10:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5033,23 +5147,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-FFDsLqfKNqpfseauUTBmFzgtXxM\"",
-   "modified": "Tue, 22 Dec 2026 10:50:32 GMT",
+   "etag": "W/\"1c191-flgCCbzVFHHVqNJm4vYxEnjA2aI\"",
+   "modified": "Tue, 22 Dec 2026 11:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6ff20-4g8FsbP6zsLrHNVWHEdnP6uOTGo\"",
-   "modified": "Tue, 22 Dec 2026 10:46:13 GMT",
+   "etag": "W/\"6ff20-rH1gIEbtquFC3ewHYn/pdbXOfi4\"",
+   "modified": "Tue, 22 Dec 2026 11:00:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5171,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:50:30Z",
+   "last_try_at": "2026-12-22T11:00:36Z",
    "alerted": false
   }
  },
@@ -5490,7 +5604,11 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 6
+    "clasificacion": 6,
+    "redaccion": 3
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 5
    }
   },
   "agotado": {},
@@ -5648,58 +5766,6 @@
   }
  ],
  "ai_cache": {
-  "68bf512ef0845b2bccdcbc5698993e336943f6f5": {
-   "at": "2026-12-16T13:43:09.283652+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Racing campeón de Reserva",
-      "cuerpo": "El título de la Reserva se definió en una sufrida final en el Florencio Sola de Banfield.",
-      "dato_destacado": "Racing campeón"
-     },
-     {
-      "titulo": "Empate sin goles",
-      "cuerpo": "Racing y Talleres igualaron 0-0 en los 120 minutos de la final del Trofeo de Campeones de Reserva.",
-      "dato_destacado": "0-0"
-     },
-     {
-      "titulo": "Definición por penales",
-      "cuerpo": "Racing ganó 4-2 por penales con los goles de Felipe Schaare, Lalo Milito, Alex Balbuena y Alexis Yegros.",
-      "dato_destacado": "4-2"
-     },
-     {
-      "titulo": "El camino de Talleres",
-      "cuerpo": "Talleres, campeón del Clausura, convirtió con Sebastián Corradi y Giovanni Baroni; fallaron Joaquín Soria y Pedro González.",
-      "dato_destacado": "Talleres"
-     },
-     {
-      "titulo": "Gol anulado",
-      "cuerpo": "Benjamín González abrió el marcador en el alargue, pero el gol fue anulado por posición adelantada.",
-      "dato_destacado": "Anulado"
-     },
-     {
-      "titulo": "Nuevos talentos",
-      "cuerpo": "La nueva camada de juveniles busca meterse en Primera tras este torneo dirigido por Sebastián Romero.",
-      "dato_destacado": "Juveniles"
-     }
-    ],
-    "caption": "Racing se consagró campeón del Trofeo de Campeones de Reserva tras vencer 4-2 por penales a Talleres.\nEl partido se jugó el 15 de diciembre en el Florencio Sola de Banfield tras igualar 0-0 en los 120 minutos.",
-    "hashtags": [
-     "Racing",
-     "Talleres",
-     "FútbolArgentino",
-     "Reserva",
-     "Banfield"
-    ],
-    "datos_usados": [
-     "Racing y Talleres igualaron 0-0 en los 120 minutos",
-     "Racing ganó 4-2 por penales",
-     "Se jugó el 15 de diciembre en el Florencio Sola de Banfield",
-     "Racing campeón del Apertura y Talleres del Clausura"
-    ]
-   }
-  },
   "8c5ed807b25f56216b6f5ed5ce5a4483e484adf7": {
    "at": "2026-12-16T13:46:58.853797+00:00",
    "pieza": {
@@ -7147,6 +7213,37 @@
      "Arsenal 3-2 Manchester United fue el de más goles",
      "Brighton and Hove Albion 4-0 Ipswich Town fue la victoria más amplia",
      "Hubo 2 empates"
+    ]
+   }
+  },
+  "a8d892d87f400bf6362fadbe462e9a486fcff5ae": {
+   "at": "2026-12-22T11:04:04.488648+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Recoleta 2027",
+      "cuerpo": "El plantel se mueve pensando en el futuro con la llegada de nuevas caras.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Mercado activo",
+      "cuerpo": "Recoleta presenta a nuevos jugadores para el 2027 según D10.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.",
+    "hashtags": [
+     "Recoleta",
+     "MercadoDePases",
+     "FútbolParaguayo",
+     "Fútbol",
+     "Refuerzos",
+     "Deportes"
+    ],
+    "datos_usados": [
+     "Recoleta presenta a nuevos jugadores para el 2027",
+     "Información de D10"
     ]
    }
   }
@@ -10966,7 +11063,9 @@
   "Patinhas esteve aqui - Estadio do Olimpia 2 - panoramio.jpg": "2026-12-21",
   "GOC London Colney 216 No autographs (20344354750).jpg": "2026-12-21",
   "Pride in London 2016 - Gay Gooners in the parade passing Trafalgar Square.png": "2026-12-21",
-  "Estadio arsenal inaug 1964.jpg": "2026-12-21"
+  "Estadio arsenal inaug 1964.jpg": "2026-12-21",
+  "Estadio Municipal Leonel Sánchez Lineros, Recoleta, Santiago 20230325 05.jpg": "2026-12-22",
+  "Estadio Municipal Leonel Sánchez Lineros, Recoleta, Santiago 20230325 06.jpg": "2026-12-22"
  },
  "visual_feedback": {
   "partido": {
