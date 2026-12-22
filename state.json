@@ -17,6 +17,10 @@
    {
     "key": "HIST:olimpia-tres-libertadores:2026-12-22",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2708,9 +2712,9 @@
   "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b": {
    "dedupe_key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-22T22:51:02Z",
-   "updated_at": "2026-12-22T22:51:11Z",
+   "updated_at": "2026-12-22T23:00:45Z",
    "title": "Revancha de Gattuso",
    "priority_score": 85,
    "high": false,
@@ -2789,17 +2793,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "4455208188bc",
    "approval_msg_id": 1710,
    "approval_sent_at": "2026-12-22T22:51:15Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-22T23:00:45Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -9608,7 +9612,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378624,
+ "tg_update_offset": 960378626,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9775,7 +9779,7 @@
   "persona": {
    "ok": 3,
    "foto": 0,
-   "otro": 0
+   "otro": 1
   },
   "propia": {
    "ok": 2,
