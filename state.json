@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-21T23:50:41Z",
+ "updated_at": "2026-12-22T00:00:54Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T23:21:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.048031,
+  "ia_costo_lista_usd": 0.048873,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 58
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -121,7 +121,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -4315,7 +4315,45 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-22T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-22T01:30:00Z",
+    "title": "Los números de la jornada",
+    "high": false,
+    "topic_key": "jornada-2026-12-20",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "tema": "Los números de la jornada",
+     "facts": [
+      "Ayer se jugaron 6 partidos en las ligas que seguimos y hubo 16 goles.",
+      "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
+      "La victoria más amplia fue Brighton and Hove Albion 4-0 Ipswich Town (English Premier League).",
+      "Hubo 2 empates."
+     ],
+     "fuente": "resultados oficiales cargados por el bot",
+     "foto": null,
+     "equipo": "Arsenal",
+     "equipos": [],
+     "entity": null,
+     "formato": "dato",
+     "fondos": [],
+     "topic_key": "jornada-2026-12-20"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5391,19 +5429,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3958f-BosUURPc7OInUEF3t8OSJVPNpeA\"",
-   "modified": "Mon, 21 Dec 2026 23:47:41 GMT",
+   "etag": "W/\"3958f-CYwfMUhCnnmu2npoKmukP6Tgy9U\"",
+   "modified": "Mon, 21 Dec 2026 23:59:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b5-VGK/LO4LSmXxzEswfItGLvNNQ40\"",
+   "etag": "W/\"23b5-ntpZ/Mn5bW56UNqoRVkMbGsWN6s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "marca": {
@@ -5411,7 +5449,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "as": {
@@ -5419,7 +5457,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "espn": {
@@ -5435,7 +5473,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "as_int": {
@@ -5443,15 +5481,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"aedc02d38364b6504cc971f566fcd505\"",
-   "modified": "Mon, 21 Dec 2026 23:30:11 GMT",
+   "etag": "W/\"773ac2c0bf222c9cf9d9a3a8c2f7217c\"",
+   "modified": "Tue, 22 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "bbc": {
@@ -5459,23 +5497,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-1FxGMkH4Ef2f/eM8UmZO25eK0MU\"",
-   "modified": "Mon, 21 Dec 2026 23:46:52 GMT",
+   "etag": "W/\"1cdfa-MaHD3KM1N5FHf1TN27aux7RelaM\"",
+   "modified": "Mon, 21 Dec 2026 23:59:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"882c3-hRKNmFNnhFj3v4cLTOVEmirg//8\"",
-   "modified": "Mon, 21 Dec 2026 23:50:04 GMT",
+   "etag": "W/\"88470-HP21Uw84PFbvo8OpJgd+raimh2g\"",
+   "modified": "Mon, 21 Dec 2026 23:59:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   },
   "apf_news": {
@@ -5483,7 +5521,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-21T23:50:38Z",
+   "last_try_at": "2026-12-22T00:00:48Z",
    "alerted": false
   }
  },
@@ -5916,7 +5954,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 34,
+    "clasificacion": 35,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -10641,6 +10679,16 @@
   {
    "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
    "at": "2026-12-21T23:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 1x1 del Athletic ante el Betis",
+   "at": "2026-12-22T00:00:48Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Portada de MD Bizkaia-Araba de hoy martes",
+   "at": "2026-12-22T00:00:48Z",
    "status": "descartada"
   }
  ],
