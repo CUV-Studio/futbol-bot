@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T22:02:01Z",
+ "updated_at": "2026-12-22T22:10:56Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T22:01:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.06464,
+  "ia_costo_lista_usd": 0.065479,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 87
+  "news_classified": 88
  },
  "tasks": {
   "maintenance": {
@@ -4179,19 +4179,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38ce6-MCy0Cnk2pdpvI6cpn4uOkBqC10E\"",
-   "modified": "Tue, 22 Dec 2026 21:58:16 GMT",
+   "etag": "W/\"3981a-F47x9Z0ZgF9CQRIIv3ksjP0uk/Y\"",
+   "modified": "Tue, 22 Dec 2026 22:07:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"237f-+TKkQ2xV1a9WffzgVnaBGtUkyfU\"",
+   "etag": "W/\"22fa-NGc7SPDQORKkrgdxOvDCtg4cjkc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "marca": {
@@ -4199,15 +4199,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b956-wANpPnBxMnyexk+ZpRWIdlIEmY0\"",
+   "etag": "W/\"b954-9zup5ImRs25Dk96ogPKSWDZri4c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "espn": {
@@ -4223,7 +4223,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "as_int": {
@@ -4231,15 +4231,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f2d11f6541b4818334248f7871ddea80\"",
-   "modified": "Tue, 22 Dec 2026 21:30:09 GMT",
+   "etag": "W/\"624453390bb5bf82004ab1e618f8d90a\"",
+   "modified": "Tue, 22 Dec 2026 22:00:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "bbc": {
@@ -4247,23 +4247,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-4c57rx1crH+27mM7kvHr4myaJBk\"",
-   "modified": "Tue, 22 Dec 2026 21:56:30 GMT",
+   "etag": "W/\"1cc7b-LDLNJYQ2dUC30jUl5DcbB2X/1rs\"",
+   "modified": "Tue, 22 Dec 2026 22:09:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"860cc-RS/FwtMU2b0EMQ+JtrW8SDhQrkM\"",
-   "modified": "Tue, 22 Dec 2026 21:59:04 GMT",
+   "etag": "W/\"860cc-Iq9/BL+6Av2zQadZ3IuaJYx4LOg\"",
+   "modified": "Tue, 22 Dec 2026 22:04:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T22:10:52Z",
    "alerted": false
   },
   "apf_news": {
@@ -4705,7 +4705,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
+    "clasificacion": 59,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -6355,56 +6355,6 @@
  },
  "publish_blocked_until": "2026-12-22T21:01:04Z",
  "recent_titles": [
-  {
-   "title": "El Real Madrid acaba 2026 ganando en Riazor",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se completa la jornada 17 en el g. 2 de Primera Federación. El Nàstic ya gana fuera",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bundesliga",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Todas las crónicas del grupo 1 de Primera Federación. Jornada 17",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olave chicaneó a un hincha de River con el descenso: \"No te dio...\"",
-   "at": "2026-12-20T22:10:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Veníamos a intentar ser valientes\"",
-   "at": "2026-12-20T22:10:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Quique, rendido: \"Nos ha dado unas cuantas clases magistrales de cómo es un delantero\"",
-   "at": "2026-12-20T22:10:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un poco de Mbappé es mucho",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Regalos de cumpleaños",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vinicius manda a llorar a la a fición del Dépor y 'Mou' lo manda al banquillo de nuevo",
-   "at": "2026-12-20T22:10:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y gol del Castellón vs Granada, jornada 18 de LaLiga Hypermotion",
    "at": "2026-12-20T22:20:44Z",
@@ -8918,6 +8868,26 @@
   {
    "title": "Juega en el Federal A, tiene un estadio para 12 mil personas y una historia ligada a Paraguay: Sol de América, el rival de River en Copa Argentina",
    "at": "2026-12-22T21:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Felicidad en los ojos de los “burreros”, el domingo retornan las sueltas",
+   "at": "2026-12-22T22:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El camino de la Selección de básquet hacia Qatar 2027 ya tiene su documental",
+   "at": "2026-12-22T22:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-3: El Barça, a un paso de sellar el segundo puesto tras vencer al Noia",
+   "at": "2026-12-22T22:10:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Como escuchará ofertas por Baturina",
+   "at": "2026-12-22T22:10:52Z",
    "status": "descartada"
   }
  ],
