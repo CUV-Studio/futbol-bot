@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T14:32:11Z",
+ "updated_at": "2026-12-22T14:40:45Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T14:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.031459,
+  "ia_costo_lista_usd": 0.032527,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 45
+  "news_classified": 47
  },
  "tasks": {
   "maintenance": {
@@ -4309,24 +4309,38 @@
     "topic": "py-recoleta-fichajes",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:paraguay-sudamericano-1953:2026-12-22",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Paraguay campeón en Lima 1953",
+    "r": "ok",
+    "at": "2026-12-22T14:30:43Z",
+    "ents": [
+     "seleccion-paraguay"
+    ],
+    "feeds": [],
+    "topic": "paraguay-sudamericano-1953",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33a1b-qW5aIvvgJRFfy8RHlt5bfDPqv7k\"",
-   "modified": "Tue, 22 Dec 2026 14:27:21 GMT",
+   "etag": "W/\"343c0-Ve5V+cLZ/dGFdy+5x4OgfjvANtA\"",
+   "modified": "Tue, 22 Dec 2026 14:39:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"226c-vRTx9jJue1cVP+LpDXqbtSkPb24\"",
+   "etag": "W/\"2289-YUnKExy+WQZ/quLsqmm0unechxY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "marca": {
@@ -4334,15 +4348,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b023-3dt4fNQaLWJnuXOBp4pzRsO5MG4\"",
+   "etag": "W/\"b022-90/tPf+VucIHZNNNBKKYQDZ/Fyo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "espn": {
@@ -4358,7 +4372,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4366,7 +4380,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4374,7 +4388,7 @@
    "modified": "Tue, 22 Dec 2026 14:30:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4382,23 +4396,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"18c7f-im0yV9xzS5MKlIlW5qTZplmabV4\"",
-   "modified": "Tue, 22 Dec 2026 14:31:36 GMT",
+   "etag": "W/\"19624-s/YZkO/rr3Zib5QJT58Qcq5pH0Q\"",
+   "modified": "Tue, 22 Dec 2026 14:37:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6f9ab-eIP3eiglh4LCt0UAj50J8gQ0nH4\"",
-   "modified": "Tue, 22 Dec 2026 14:28:50 GMT",
+   "etag": "W/\"6fcf5-d2FSgHtQUeirqrx0vYq9kIEp8qs\"",
+   "modified": "Tue, 22 Dec 2026 14:40:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -4406,7 +4420,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:31:33Z",
+   "last_try_at": "2026-12-22T14:40:33Z",
    "alerted": false
   }
  },
@@ -4839,7 +4853,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 23,
+    "clasificacion": 24,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -6483,26 +6497,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "0-1. Dos minutos de gloria y gran sufrimiento para que el Atlético pase de ronda en Copa",
-   "at": "2026-12-20T14:35:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El último once del Atlético en 2026, con Arnau y sin '9'",
-   "at": "2026-12-20T14:35:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cata Coll impulsa el primer campus de fútbol femenino de Menorca tras ser elegida mejor portera del mundo",
-   "at": "2026-12-20T14:35:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Otro revés para el Espanyol",
-   "at": "2026-12-20T14:35:43Z",
-   "status": "descartada"
-  },
   {
    "title": "Celta vs. Atlético de Madrid, EN VIVO, por La Liga: con Cuti Romero y Giuliano, el Colchonero va por la victoria en el último partido del año",
    "at": "2026-12-20T14:40:36Z",
@@ -9441,6 +9435,21 @@
   {
    "title": "Un parón para recuperar efectivos, así está la enfermería del Atlético",
    "at": "2026-12-22T14:31:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+   "at": "2026-12-22T14:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Guaraní: la Nueva Toldería va cobrando forma",
+   "at": "2026-12-22T14:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La buena noticia que el Boletín Oficial le dio a River",
+   "at": "2026-12-22T14:40:33Z",
    "status": "descartada"
   }
  ],
