@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T22:51:15Z",
+ "updated_at": "2026-12-22T22:52:25Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T22:01:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.069494,
+  "ia_costo_lista_usd": 0.071238,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -20,7 +20,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
+  "approvals_sent": 6,
   "news_classified": 92
  },
  "tasks": {
@@ -2806,51 +2806,123 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5": {
    "dedupe_key": "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5",
    "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T22:52:12Z",
+   "updated_at": "2026-12-22T22:52:18Z",
+   "title": "1-2: El Lazio de Gattuso gana la Supercoppa al Inter y ya es una realidad",
    "priority_score": 85,
-   "expires_at": "2026-12-23T04:09:23Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5",
-    "pillar": "NOTICIA",
-    "priority_score": 85,
-    "expires_at": "2026-12-23T04:09:23Z",
+   "expires_at": "2026-12-23T04:09:23Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Lazio campeón de la Supercoppa",
+      "cuerpo": "El equipo de Gennaro Gattuso venció al Inter 1-2 en San Siro con un doblete de Gustav Isaksen.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "El doblete de Isaksen",
+      "cuerpo": "El delantero marcó a los 29 y 56 minutos para darle la sexta Supercoppa de Italia al conjunto romano.",
+      "dato_destacado": "Gustav Isaksen"
+     },
+     {
+      "titulo": "Confirmación en la cima",
+      "cuerpo": "El triunfo en la final ratifica el gran momento del líder invicto de la Serie A.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Gustav Isaksen anotó un doblete para darle la sexta Supercoppa de Italia al Lazio tras vencer 1-2 al Inter en San Siro.\nEl equipo dirigido por Gennaro Gattuso se quedó con el título entre los dos mejores de la Serie A.",
+    "hashtags": [
+     "Lazio",
+     "Inter",
+     "SupercoppaDeItalia",
+     "GennaroGattuso",
+     "GustavIsaksen",
+     "SerieA",
+     "FútbolItaliano"
+    ],
+    "datos_usados": [
+     "Lazio venció 1-2 al Inter en San Siro",
+     "Gobernado por Gennaro Gattuso",
+     "Doblete de Gustav Isaksen",
+     "Conquistan su sexta Supercoppa de Italia"
+    ]
+   },
+   "data": {
     "title": "1-2: El Lazio de Gattuso gana la Supercoppa al Inter y ya es una realidad",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "1-2: El Lazio de Gattuso gana la Supercoppa al Inter y ya es una realidad",
-     "summary": "Gennaro Gattuso ha transformado al Lazio, líder invicto en la mejor Serie A de su historia, y hoy le ha llevado a conquistar su sexta Supercoppa de Italia tras vencer al Inter en San Siro con un doblete de Gustav Isaksen, héroe de la final (1-2). Un título que, por si hacía falta, confirma que la gran temporada de los romanos no es fruto de la casualidad.&nbsp;",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Lazio",
-      "Inter",
-      "Gennaro Gattuso"
-     ],
-     "published": "2026-12-22T22:09:23Z",
-     "texto_fuente": "Gennaro Gattuso ha transformado al Lazio, líder invicto en la mejor Serie A de su historia, y hoy le ha llevado a conquistar su sexta Supercoppa de Italia tras vencer al\nGennaro Gattuso ha transformado al Lazio, líder invicto en la mejor Serie A de su historia, y hoy le ha llevado a conquistar su sexta Supercoppa de Italia tras vencer al Inter en San Siro con un doblete de Gustav Isaksen, héroe de la final (1-2). Un título que, por si hacía falta, confirma que la gran temporada de los romanos no es fruto de la casualidad.\nFue un pulso apasionante entre los dos primeros clasificados de la Serie A, los equipos más en forma del 'calcio'. El Inter empezó avisando con una triple ocasión que al final quedó anulado por un fuera de juego de Lautaro Martínez , pero el Lazio fue ahogando al Inter en un duelo disputado a un ritmo de máxima intensidad con una presión asfixiante, sin concederle el más mínimo espacio y llevándose la mayoría de duelos.\nEl Lazio empezó generando superioridad por la banda izquierda, donde el empuje de Nuno Tavares creaba problemas a Djed Spence , y su primera ocasión corrió a cargo Reda Belahyane , quien se internó por la línea de fondo y su chut lo tapó con poco ángulo lo tapó Ivan Provedel (19').\nEl Inter prodigó un par de llegadas por la izquierda de Federico Dimarco, pero cada vez estaba más maniatado por un Lazio que se avanzó a la media hora a base de empuje. Isaksen se internó a trompicones y recibió de Davide Frattesi para superar a Provedel con una espléndida picadita.\nEl partido era de color 'biancoceleste' pero el Inter encontró a balón parado la fórmula para inquietar al Lazio y estar a punto de empatar cuando Lautaro Martínez cabeceó al poste un lanzamiento de falta de Dimarco al primer palo.\nLa segunda parte empezó con susto para el Lazio ya que Christos Mandas tuvo que salir del área para despejar un balón al espacio ante Piotr Zielinski , pero lo dejó a pies del recién entrado Andy Diouf, quien chutó fuera con la portería desguarnecida.\nInter : Provedel; Pavard, Akanji, Bastoni; Spence, Barella (Curtis Jones, 83’), Zielinski (Çalhanoglu, 78’), Petar Sucic (Bonny, 61’), Dimarco (Andy Diouf, 46’); Lautaro, Marcus Thuram (Pio Esposito, 61’) ​ ​Lazio: Mandas; Floriani (Lazzari, 85’), Diogo Leite, Provstgaard, Nuno Tavares; Frattesi (Rovella, 69’), Belahyane, Taylor (Dele-Bashiru, 69’); Isaksen, Noslin (Pinamonti, 85’), Zaccagni (Gudmundsson, 79’) Goles: 0-1, Isaksen (29’); 0-2, Isaksen (56’); 1-2, Spence (76’) Árbitro: Marco Gu",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/serie-a/20261222/1004266156/lazio-inter.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/serie-a/20261222/1004266156/lazio-inter.html"
-    }
-   }
+    "summary": "Gennaro Gattuso ha transformado al Lazio, líder invicto en la mejor Serie A de su historia, y hoy le ha llevado a conquistar su sexta Supercoppa de Italia tras vencer al Inter en San Siro con un doblete de Gustav Isaksen, héroe de la final (1-2). Un título que, por si hacía falta, confirma que la gran temporada de los romanos no es fruto de la casualidad.&nbsp;",
+    "source_label": "Último momento",
+    "fuentes": [
+     "mundo_deportivo"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Lazio",
+     "Inter",
+     "Gennaro Gattuso"
+    ],
+    "published": "2026-12-22T22:09:23Z",
+    "texto_fuente": "Gennaro Gattuso ha transformado al Lazio, líder invicto en la mejor Serie A de su historia, y hoy le ha llevado a conquistar su sexta Supercoppa de Italia tras vencer al\nGennaro Gattuso ha transformado al Lazio, líder invicto en la mejor Serie A de su historia, y hoy le ha llevado a conquistar su sexta Supercoppa de Italia tras vencer al Inter en San Siro con un doblete de Gustav Isaksen, héroe de la final (1-2). Un título que, por si hacía falta, confirma que la gran temporada de los romanos no es fruto de la casualidad.\nFue un pulso apasionante entre los dos primeros clasificados de la Serie A, los equipos más en forma del 'calcio'. El Inter empezó avisando con una triple ocasión que al final quedó anulado por un fuera de juego de Lautaro Martínez , pero el Lazio fue ahogando al Inter en un duelo disputado a un ritmo de máxima intensidad con una presión asfixiante, sin concederle el más mínimo espacio y llevándose la mayoría de duelos.\nEl Lazio empezó generando superioridad por la banda izquierda, donde el empuje de Nuno Tavares creaba problemas a Djed Spence , y su primera ocasión corrió a cargo Reda Belahyane , quien se internó por la línea de fondo y su chut lo tapó con poco ángulo lo tapó Ivan Provedel (19').\nEl Inter prodigó un par de llegadas por la izquierda de Federico Dimarco, pero cada vez estaba más maniatado por un Lazio que se avanzó a la media hora a base de empuje. Isaksen se internó a trompicones y recibió de Davide Frattesi para superar a Provedel con una espléndida picadita.\nEl partido era de color 'biancoceleste' pero el Inter encontró a balón parado la fórmula para inquietar al Lazio y estar a punto de empatar cuando Lautaro Martínez cabeceó al poste un lanzamiento de falta de Dimarco al primer palo.\nLa segunda parte empezó con susto para el Lazio ya que Christos Mandas tuvo que salir del área para despejar un balón al espacio ante Piotr Zielinski , pero lo dejó a pies del recién entrado Andy Diouf, quien chutó fuera con la portería desguarnecida.\nInter : Provedel; Pavard, Akanji, Bastoni; Spence, Barella (Curtis Jones, 83’), Zielinski (Çalhanoglu, 78’), Petar Sucic (Bonny, 61’), Dimarco (Andy Diouf, 46’); Lautaro, Marcus Thuram (Pio Esposito, 61’) ​ ​Lazio: Mandas; Floriani (Lazzari, 85’), Diogo Leite, Provstgaard, Nuno Tavares; Frattesi (Rovella, 69’), Belahyane, Taylor (Dele-Bashiru, 69’); Isaksen, Noslin (Pinamonti, 85’), Zaccagni (Gudmundsson, 79’) Goles: 0-1, Isaksen (29’); 0-2, Isaksen (56’); 1-2, Spence (76’) Árbitro: Marco Gu",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/serie-a/20261222/1004266156/lazio-inter.html",
+    "women": false
+   },
+   "caption_ig": "Gustav Isaksen anotó un doblete para darle la sexta Supercoppa de Italia al Lazio tras vencer 1-2 al Inter en San Siro.\nEl equipo dirigido por Gennaro Gattuso se quedó con el título entre los dos mejores de la Serie A.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Mundo Deportivo\n\n#Lazio #Inter #SupercoppaDeItalia #GennaroGattuso #GustavIsaksen #SerieA #FútbolItaliano\n\n📷 Fotos (editadas): Рыбакова Елена (CC BY-SA 3.0); Fra Casa (CC BY 4.0) · Wikimedia Commons",
+   "caption_fb": "Gustav Isaksen anotó un doblete para darle la sexta Supercoppa de Italia al Lazio tras vencer 1-2 al Inter en San Siro.\nEl equipo dirigido por Gennaro Gattuso se quedó con el título entre los dos mejores de la Serie A.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Mundo Deportivo\n\n#Lazio #Inter #SupercoppaDeItalia\n\n📷 Fotos (editadas): Рыбакова Елена (CC BY-SA 3.0); Fra Casa (CC BY 4.0) · Wikimedia Commons",
+   "ref": "5F23",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6b1c948b2448db667cf11d8c98532f5e429d49c5/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6b1c948b2448db667cf11d8c98532f5e429d49c5/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6b1c948b2448db667cf11d8c98532f5e429d49c5/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/NEWS-6b1c948b2448db667cf11d8c98532f5e429d49c5/1-1797979938.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/NEWS-6b1c948b2448db667cf11d8c98532f5e429d49c5/2-1797979940.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/NEWS-6b1c948b2448db667cf11d8c98532f5e429d49c5/3-1797979941.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "5f23ca0c897c",
+   "approval_msg_id": 1714,
+   "approval_sent_at": "2026-12-22T22:52:25Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4005,11 +4077,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38cb0-hfFPy8jCO6L169aYOkQ+ZrmE22M\"",
-   "modified": "Tue, 22 Dec 2026 22:46:22 GMT",
+   "etag": "W/\"38cb0-QkNqSHLbWUvrLxx1SCJNVH4O/bg\"",
+   "modified": "Tue, 22 Dec 2026 22:51:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "ole": {
@@ -4017,7 +4089,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "marca": {
@@ -4025,7 +4097,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "as": {
@@ -4033,7 +4105,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "espn": {
@@ -4049,7 +4121,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "as_int": {
@@ -4057,7 +4129,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4065,7 +4137,7 @@
    "modified": "Tue, 22 Dec 2026 22:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "bbc": {
@@ -4073,7 +4145,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4081,15 +4153,15 @@
    "modified": "Tue, 22 Dec 2026 22:49:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86976-yBvlHa64tHa4hIcNwIkx28beSpE\"",
-   "modified": "Tue, 22 Dec 2026 22:49:49 GMT",
+   "etag": "W/\"86976-kQgXNlP0AMj/cbSuKb5rZBV7aXc\"",
+   "modified": "Tue, 22 Dec 2026 22:51:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:50:49Z",
+   "last_try_at": "2026-12-22T22:51:57Z",
    "alerted": false
   },
   "apf_news": {
@@ -4532,7 +4604,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 62,
-    "redaccion": 10
+    "redaccion": 12
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -4693,44 +4765,6 @@
   }
  ],
  "ai_cache": {
-  "dc23da569697fecab4de81464c7acd60ebe37c53": {
-   "at": "2026-12-16T22:53:23.673398+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Goleada y caída en Múnich",
-      "cuerpo": "El Barcelona cayó ante el Bayern en un partido donde las alemanas marcaron la diferencia en la primera parte.",
-      "dato_destacado": "Derrota"
-     },
-     {
-      "titulo": "Dos goles de Bühl",
-      "cuerpo": "El Bayern impuso condiciones con goles tempraneros y una gran presión que complicó al conjunto azulgrana.",
-      "dato_destacado": "2 goles"
-     },
-     {
-      "titulo": "Cuartas en la tabla",
-      "cuerpo": "Esta derrota deja al Barcelona en la cuarta posición de la clasificación tras la fase de grupos.",
-      "dato_destacado": "Cuartas"
-     }
-    ],
-    "caption": "El Bayern goleó al Barcelona con dos tantos de Bühl en la primera mitad y dejó a las azulgranas en la cuarta posición…\nde la tabla tras la fase de grupos.",
-    "hashtags": [
-     "Barcelona",
-     "BayernMúnich",
-     "FútbolFemenino",
-     "ChampionsLeague",
-     "Bühl",
-     "Alemania",
-     "Deportes"
-    ],
-    "datos_usados": [
-     "El Bayern goleó al Barcelona",
-     "Dos goles de Bühl",
-     "El Barcelona queda cuarto en la clasificación"
-    ]
-   }
-  },
   "edd94704e1b23f7c7c7ec43a7fb4138789d9e90e": {
    "at": "2026-12-17T14:04:43.639525+00:00",
    "pieza": {
@@ -6164,6 +6198,45 @@
      "Gennaro Gattuso dirige a Lazio",
      "Conquistaron la Supercopa de Italia",
      "Primer trofeo de la temporada"
+    ]
+   }
+  },
+  "da5d489e436da5aeb142a2a3e7371bb372ec8a33": {
+   "at": "2026-12-22T22:52:12.737229+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Lazio campeón de la Supercoppa",
+      "cuerpo": "El equipo de Gennaro Gattuso venció al Inter 1-2 en San Siro con un doblete de Gustav Isaksen.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "El doblete de Isaksen",
+      "cuerpo": "El delantero marcó a los 29 y 56 minutos para darle la sexta Supercoppa de Italia al conjunto romano.",
+      "dato_destacado": "Gustav Isaksen"
+     },
+     {
+      "titulo": "Confirmación en la cima",
+      "cuerpo": "El triunfo en la final ratifica el gran momento del líder invicto de la Serie A.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Gustav Isaksen anotó un doblete para darle la sexta Supercoppa de Italia al Lazio tras vencer 1-2 al Inter en San Siro.\nEl equipo dirigido por Gennaro Gattuso se quedó con el título entre los dos mejores de la Serie A.",
+    "hashtags": [
+     "Lazio",
+     "Inter",
+     "SupercoppaDeItalia",
+     "GennaroGattuso",
+     "GustavIsaksen",
+     "SerieA",
+     "FútbolItaliano"
+    ],
+    "datos_usados": [
+     "Lazio venció 1-2 al Inter en San Siro",
+     "Gobernado por Gennaro Gattuso",
+     "Doblete de Gustav Isaksen",
+     "Conquistan su sexta Supercoppa de Italia"
     ]
    }
   }
@@ -9679,7 +9752,9 @@
   "Patinhas esteve aqui - Estadio do Olimpia 4 - panoramio.jpg": "2026-12-22",
   "Patinhas esteve aqui - Estadio do Olimpia 1 - panoramio.jpg": "2026-12-22",
   "Gustavo-Gomez-Palmeiras-2021-2.jpg": "2026-12-22",
-  "Futebol olímpico de Argentina e Honduras no Mané Garrincha 1036629-10082016- dsc0200 1.jpg": "2026-12-22"
+  "Futebol olímpico de Argentina e Honduras no Mané Garrincha 1036629-10082016- dsc0200 1.jpg": "2026-12-22",
+  "Lazio-Cagliari Serie A 3 Nov 2025 3.jpg": "2026-12-22",
+  "Lazio Cagliari Serie A 3 Nov 2025 2.jpg": "2026-12-22"
  },
  "visual_feedback": {
   "partido": {
