@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T18:45:05Z",
+ "updated_at": "2026-12-22T18:50:47Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T14:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.050038,
+  "ia_costo_lista_usd": 0.050796,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 71
+  "news_classified": 72
  },
  "tasks": {
   "maintenance": {
@@ -4463,19 +4463,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"349db-52iw2bfPrnlFSxbeq/+P5dzaShg\"",
-   "modified": "Tue, 22 Dec 2026 18:41:06 GMT",
+   "etag": "W/\"35413-bVvtFfrGzCG07u8ed6xLenhjVU4\"",
+   "modified": "Tue, 22 Dec 2026 18:46:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"218d-9w9nwHVNJQHqyXt0hEX35RT0fuk\"",
+   "etag": "W/\"218d-SMZokQyqCOwBYdAcWVMhF8Ed8Ig\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "marca": {
@@ -4483,15 +4483,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bb05-S1G+pFoE3PF8TRnKm8XXOThVQRs\"",
+   "etag": "W/\"bb05-fp94kzXLrUHkuZ2Pan3zlPK0+qA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "espn": {
@@ -4507,7 +4507,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "as_int": {
@@ -4515,7 +4515,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4523,7 +4523,7 @@
    "modified": "Tue, 22 Dec 2026 18:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4531,23 +4531,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1adf2-9EglDXxB6/Gkbo2Yk+hEzF7j0JQ\"",
-   "modified": "Tue, 22 Dec 2026 18:45:03 GMT",
+   "etag": "W/\"1b82a-J2n72zNZBaNhcsJSh66wfasz2ro\"",
+   "modified": "Tue, 22 Dec 2026 18:48:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76057-GbEEEVldlCORcXYBn1SrypXjN4s\"",
-   "modified": "Tue, 22 Dec 2026 18:40:37 GMT",
+   "etag": "W/\"7a47d-TWMnjBAEX0HOJzeTQDKV1Gl0bUY\"",
+   "modified": "Tue, 22 Dec 2026 18:46:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4555,7 +4555,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T18:45:01Z",
+   "last_try_at": "2026-12-22T18:50:35Z",
    "alerted": false
   }
  },
@@ -4988,7 +4988,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 43,
+    "clasificacion": 44,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -6633,11 +6633,6 @@
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
   {
-   "title": "Resumen y goles del Arsenal vs M. United, jornada 16 de Premier League",
-   "at": "2026-12-20T18:50:34Z",
-   "status": "descartada"
-  },
-  {
    "title": "“Es culpa mía; volvería a tomar la misma decisión”",
    "at": "2026-12-20T18:50:37Z",
    "status": "descartada"
@@ -6645,11 +6640,6 @@
   {
    "title": "Caos histórico del United",
    "at": "2026-12-20T18:50:38Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Caos histórico del United",
-   "at": "2026-12-20T18:50:34Z",
    "status": "encolada"
   },
   {
@@ -9426,6 +9416,11 @@
    "title": "Murió el Flaco Poletti, leyenda del arco de Estudiantes",
    "at": "2026-12-22T18:40:58Z",
    "status": "descartada"
+  },
+  {
+   "title": "Libertad acuerda el fichaje de Santiago Arzamendia",
+   "at": "2026-12-22T18:50:35Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -9978,6 +9973,29 @@
     "published": "2026-12-22T17:39:33Z",
     "trusted": false,
     "weight": 0.9
+   }
+  },
+  {
+   "title": "Libertad acuerda el fichaje de Santiago Arzamendia",
+   "at": "2026-12-22T18:50:35Z",
+   "feeds": [
+    "abc_deportes"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Libertad",
+    "Santiago Arzamendia"
+   ],
+   "item": {
+    "feed": "abc_deportes",
+    "title": "Libertad acuerda el fichaje de Santiago Arzamendia",
+    "link": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/22/libertad-acuerda-el-fichaje-de-santiago-arzamendia/",
+    "canonical": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/22/libertad-acuerda-el-fichaje-de-santiago-arzamendia",
+    "summary": "",
+    "published": "2026-12-22T18:41:42Z",
+    "trusted": false,
+    "weight": 1.2
    }
   }
  ],
