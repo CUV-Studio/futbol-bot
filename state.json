@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:03:38Z",
+ "updated_at": "2026-12-22T00:11:29Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T23:21:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.048873,
+  "ia_costo_lista_usd": 0.05166,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,8 +36,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 59
+  "approvals_sent": 5,
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -4313,47 +4313,129 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:jornada-2026-12-20:2026-12-21": {
    "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T00:11:14Z",
+   "updated_at": "2026-12-22T00:11:19Z",
+   "title": "Los números de la jornada",
    "priority_score": 40,
-   "expires_at": "2026-12-22T01:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-22T01:30:00Z",
-    "title": "Los números de la jornada",
-    "high": false,
-    "topic_key": "jornada-2026-12-20",
+   "expires_at": "2026-12-22T01:30:00Z",
+   "topic_key": "jornada-2026-12-20",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "16 goles en la jornada",
+      "cuerpo": "Ayer se jugaron 6 partidos en las ligas que seguimos y se gritaron 16 tantos en total.",
+      "dato_destacado": "16 goles"
+     },
+     {
+      "titulo": "El partidazo en Inglaterra",
+      "cuerpo": "El encuentro con más goles fue el Arsenal 3-2 Manchester United por la English Premier League.",
+      "dato_destacado": "Arsenal 3-2 Manchester United"
+     },
+     {
+      "titulo": "La mayor goleada del día",
+      "cuerpo": "La victoria más amplia se dio con el Brighton and Hove Albion 4-0 Ipswich Town en la misma liga.",
+      "dato_destacado": "4-0"
+     },
+     {
+      "titulo": "Los partidos sin ganador",
+      "cuerpo": "Durante toda la fecha se registraron un total de 2 empates entre los equipos.",
+      "dato_destacado": "2 empates"
+     }
+    ],
+    "caption": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.",
+    "hashtags": [
+     "Arsenal",
+     "ManchesterUnited",
+     "Brighton",
+     "IpswichTown",
+     "EnglishPremierLeague",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Ayer se jugaron 6 partidos con 16 goles",
+     "Arsenal 3-2 Manchester United fue el de más goles",
+     "Brighton and Hove Albion 4-0 Ipswich Town fue la victoria más amplia",
+     "Hubo 2 empates"
+    ]
+   },
+   "data": {
+    "tema": "Los números de la jornada",
+    "facts": [
+     "Ayer se jugaron 6 partidos en las ligas que seguimos y hubo 16 goles.",
+     "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
+     "La victoria más amplia fue Brighton and Hove Albion 4-0 Ipswich Town (English Premier League).",
+     "Hubo 2 empates."
+    ],
+    "fuente": "resultados oficiales cargados por el bot",
+    "foto": null,
+    "equipo": "Arsenal",
+    "equipos": [],
     "entity": null,
-    "template": "historia",
-    "data": {
-     "tema": "Los números de la jornada",
-     "facts": [
-      "Ayer se jugaron 6 partidos en las ligas que seguimos y hubo 16 goles.",
-      "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
-      "La victoria más amplia fue Brighton and Hove Albion 4-0 Ipswich Town (English Premier League).",
-      "Hubo 2 empates."
-     ],
-     "fuente": "resultados oficiales cargados por el bot",
-     "foto": null,
-     "equipo": "Arsenal",
-     "equipos": [],
-     "entity": null,
-     "formato": "dato",
-     "fondos": [],
-     "topic_key": "jornada-2026-12-20"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
+    "formato": "dato",
+    "fondos": [],
+    "topic_key": "jornada-2026-12-20"
+   },
+   "caption_ig": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #ManchesterUnited #Brighton #IpswichTown #EnglishPremierLeague #FútbolInglés\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Peter O'Connor aka anemoneprojectors (CC BY-SA 2.0); Katy Blackwood (CC BY-SA 4.0); autor desconocido (Public domain) · Wikimedia Commons",
+   "caption_fb": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #ManchesterUnited #Brighton\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Peter O'Connor aka anemoneprojectors (CC BY-SA 2.0); Katy Blackwood (CC BY-SA 4.0); autor desconocido (Public domain) · Wikimedia Commons",
+   "ref": "B7BD",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/1-1797898280.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/2-1797898281.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/3-1797898283.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/4-1797898284.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "b7bded7fa2d8",
+   "approval_msg_id": 1664,
+   "approval_sent_at": "2026-12-22T00:11:29Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5429,19 +5511,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3958f-CYwfMUhCnnmu2npoKmukP6Tgy9U\"",
-   "modified": "Mon, 21 Dec 2026 23:59:12 GMT",
+   "etag": "W/\"3958f-iXs+deJelCCGI+K9cBT4q+Arpxk\"",
+   "modified": "Tue, 22 Dec 2026 00:07:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b5-ntpZ/Mn5bW56UNqoRVkMbGsWN6s\"",
+   "etag": "W/\"23b5-LGHmQ2dZUBPPStD0T0fk9n3zhLM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "marca": {
@@ -5449,7 +5531,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "as": {
@@ -5457,7 +5539,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "espn": {
@@ -5473,7 +5555,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "as_int": {
@@ -5481,7 +5563,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5489,7 +5571,7 @@
    "modified": "Tue, 22 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "bbc": {
@@ -5497,23 +5579,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-MaHD3KM1N5FHf1TN27aux7RelaM\"",
-   "modified": "Mon, 21 Dec 2026 23:59:03 GMT",
+   "etag": "W/\"1cdfa-zIyexnVRgUIrqQn+9yyvrLAcYB8\"",
+   "modified": "Tue, 22 Dec 2026 00:09:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88470-aaF759XHMa7hJNn8qvTOS/13+kE\"",
-   "modified": "Tue, 22 Dec 2026 00:03:05 GMT",
+   "etag": "W/\"88dde-p87Qep2MFni5nFyVXf8pcDOODhU\"",
+   "modified": "Tue, 22 Dec 2026 00:08:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   },
   "apf_news": {
@@ -5521,7 +5603,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:03:34Z",
+   "last_try_at": "2026-12-22T00:10:59Z",
    "alerted": false
   }
  },
@@ -5954,8 +6036,8 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35,
-    "redaccion": 1
+    "clasificacion": 36,
+    "redaccion": 2
    },
    "gemini-3.8-flash": {
     "redaccion": 6
@@ -6102,33 +6184,6 @@
   }
  ],
  "ai_cache": {
-  "86190b29f44314769b0bb3357907d5d994ef6c72": {
-   "at": "2026-12-15T21:27:50.756334+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Talleres Córdoba Res. vs Racing Club Res.",
-      "cuerpo": "Reserva League Final. Martes 15/12 a las 19:00 horas.",
-      "dato_destacado": "19:00"
-     }
-    ],
-    "caption": "Talleres Córdoba Res. contra Racing Club Res. por la final de la Reserve League.\nEl encuentro se juega el martes 15/12 a las 19:00.",
-    "hashtags": [
-     "ReserveLeague",
-     "TalleresCórdoba",
-     "RacingClub",
-     "Argentina",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "Talleres Córdoba Res. vs Racing Club Res.",
-     "Reserve League Final",
-     "martes 15/12",
-     "19:00"
-    ]
-   }
-  },
   "68bf512ef0845b2bccdcbc5698993e336943f6f5": {
    "at": "2026-12-16T13:43:09.283652+00:00",
    "pieza": {
@@ -7587,25 +7642,53 @@
      "Real Betis puesto 4 con 31 puntos"
     ]
    }
+  },
+  "b188e5641ad7382006297c35c868dfeac147d7e8": {
+   "at": "2026-12-22T00:11:14.356828+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "16 goles en la jornada",
+      "cuerpo": "Ayer se jugaron 6 partidos en las ligas que seguimos y se gritaron 16 tantos en total.",
+      "dato_destacado": "16 goles"
+     },
+     {
+      "titulo": "El partidazo en Inglaterra",
+      "cuerpo": "El encuentro con más goles fue el Arsenal 3-2 Manchester United por la English Premier League.",
+      "dato_destacado": "Arsenal 3-2 Manchester United"
+     },
+     {
+      "titulo": "La mayor goleada del día",
+      "cuerpo": "La victoria más amplia se dio con el Brighton and Hove Albion 4-0 Ipswich Town en la misma liga.",
+      "dato_destacado": "4-0"
+     },
+     {
+      "titulo": "Los partidos sin ganador",
+      "cuerpo": "Durante toda la fecha se registraron un total de 2 empates entre los equipos.",
+      "dato_destacado": "2 empates"
+     }
+    ],
+    "caption": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.",
+    "hashtags": [
+     "Arsenal",
+     "ManchesterUnited",
+     "Brighton",
+     "IpswichTown",
+     "EnglishPremierLeague",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Ayer se jugaron 6 partidos con 16 goles",
+     "Arsenal 3-2 Manchester United fue el de más goles",
+     "Brighton and Hove Albion 4-0 Ipswich Town fue la victoria más amplia",
+     "Hubo 2 empates"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Could Valdimarsson have saved Barnes' free-kick?",
-   "at": "2026-12-20T00:10:29Z",
-   "status": "descartada"
-  },
-  {
-   "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-   "at": "2026-12-20T00:10:27Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Why Spurs should have been given a penalty in Liverpool loss",
-   "at": "2026-12-20T00:10:27Z",
-   "status": "descartada"
-  },
   {
    "title": "Lo bajaron del micro y borró las redes: el caso Mauro Peinipil en Colón tras la derrota ante Madryn",
    "at": "2026-12-20T00:20:41Z",
@@ -10660,6 +10743,21 @@
    "title": "Portada de MD Bizkaia-Araba de hoy martes",
    "at": "2026-12-22T00:00:48Z",
    "status": "descartada"
+  },
+  {
+   "title": "Who has made Troy's Premier League team of the week?",
+   "at": "2026-12-22T00:11:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+   "at": "2026-12-22T00:10:59Z",
+   "status": "descartada"
+  },
+  {
+   "title": "One rushed and one overturned - Aston Villa's red card chaos",
+   "at": "2026-12-22T00:10:59Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11540,7 +11638,10 @@
   "Chapitas de campeon.jpg": "2026-12-21",
   "Patinhas esteve aqui - Estadio do Olimpia 6 - panoramio.jpg": "2026-12-21",
   "Club olimpia.jpg": "2026-12-21",
-  "Patinhas esteve aqui - Estadio do Olimpia 2 - panoramio.jpg": "2026-12-21"
+  "Patinhas esteve aqui - Estadio do Olimpia 2 - panoramio.jpg": "2026-12-21",
+  "GOC London Colney 216 No autographs (20344354750).jpg": "2026-12-21",
+  "Pride in London 2016 - Gay Gooners in the parade passing Trafalgar Square.png": "2026-12-21",
+  "Estadio arsenal inaug 1964.jpg": "2026-12-21"
  },
  "visual_feedback": {
   "partido": {
