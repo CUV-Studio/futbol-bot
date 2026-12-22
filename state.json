@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T22:52:25Z",
+ "updated_at": "2026-12-22T23:01:23Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T22:01:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.071238,
+  "ia_costo_lista_usd": 0.072,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,8 +24,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
-  "news_classified": 92
+  "approvals_sent": 7,
+  "news_classified": 93
  },
  "tasks": {
   "maintenance": {
@@ -89,7 +89,7 @@
    "last_attempt_at": null
   },
   "relato_1_20": {
-   "last_done_date_py": "2026-12-15",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -104,7 +104,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-21",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -728,7 +728,7 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-22T22:30:33Z",
+   "last_poll_at": "2026-12-22T23:00:47Z",
    "kickoff_utc": "2026-12-22T20:45:00Z",
    "status": "2H",
    "home": "Sporting CP",
@@ -2924,6 +2924,178 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "RELATO:romerito-fifa-100:2026-12-22": {
+   "dedupe_key": "RELATO:romerito-fifa-100:2026-12-22",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T23:01:00Z",
+   "updated_at": "2026-12-22T23:01:08Z",
+   "title": "Romerito, el paraguayo que eligió Pelé",
+   "priority_score": 45,
+   "high": false,
+   "expires_at": "2026-12-23T02:00:00Z",
+   "topic_key": "romerito-fifa-100",
+   "entity": "jugador-romerito",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Romerito, el paraguayo que eligió Pelé",
+      "cuerpo": "De Sportivo Luqueño a la lista de los mejores de Pelé",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Hecho en Luque",
+      "cuerpo": "Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Campeón de América",
+      "cuerpo": "Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Junto a Beckenbauer",
+      "cuerpo": "En el New York Cosmos jugó con Beckenbauer y Carlos Alberto, e hizo el gol del triunfo en el Soccer Bowl 1980.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Ídolo en Fluminense",
+      "cuerpo": "Con Fluminense ganó el Brasileirão 1984 y el Campeonato Carioca 1984 y 1985.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El mejor de América",
+      "cuerpo": "En 1985 fue elegido Futbolista Sudamericano del Año.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Elegido por Pelé",
+      "cuerpo": "En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "¿Quién es el mejor jugador paraguayo de la historia?",
+      "cuerpo": "Te leemos en comentarios",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📖 Romerito, el paraguayo que eligió Pelé\nDe Sportivo Luqueño a la lista de los mejores de Pelé\n\n• Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.\n• Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.\n• En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista.\n\n💬 ¿Quién es el mejor jugador paraguayo de la historia?",
+    "hashtags": [
+     "leyendas",
+     "historiasdelfutbol",
+     "futbol",
+     "futbolmundial",
+     "deportes",
+     "paraguay"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "formato": "relato",
+    "serie": "leyenda",
+    "serie_label": "Leyendas",
+    "tema": "Romerito, el paraguayo que eligió Pelé",
+    "gancho": "De Sportivo Luqueño a la lista de los mejores de Pelé",
+    "pregunta": "¿Quién es el mejor jugador paraguayo de la historia?",
+    "facts": [
+     "Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.",
+     "Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.",
+     "En el New York Cosmos jugó con Beckenbauer y Carlos Alberto, e hizo el gol del triunfo en el Soccer Bowl 1980.",
+     "Con Fluminense ganó el Brasileirão 1984 y el Campeonato Carioca 1984 y 1985.",
+     "En 1985 fue elegido Futbolista Sudamericano del Año.",
+     "En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista."
+    ],
+    "titulos": [
+     "Hecho en Luque",
+     "Campeón de América",
+     "Junto a Beckenbauer",
+     "Ídolo en Fluminense",
+     "El mejor de América",
+     "Elegido por Pelé"
+    ],
+    "fuente": "Wikipedia",
+    "urls": [
+     "https://en.wikipedia.org/wiki/Romerito",
+     "https://en.wikipedia.org/wiki/Romerito",
+     "https://en.wikipedia.org/wiki/Romerito",
+     "https://en.wikipedia.org/wiki/Romerito",
+     "https://en.wikipedia.org/wiki/Romerito",
+     "https://en.wikipedia.org/wiki/Romerito"
+    ],
+    "fecha_datos": "",
+    "foto": "Romerito",
+    "equipo": null,
+    "equipos": [],
+    "entity": "jugador-romerito",
+    "fondos": [
+     "Estadio Defensores del Chaco",
+     "New York Cosmos 1980",
+     "Estádio do Maracanã"
+    ],
+    "topic_key": "romerito-fifa-100"
+   },
+   "caption_ig": "📖 Romerito, el paraguayo que eligió Pelé\nDe Sportivo Luqueño a la lista de los mejores de Pelé\n\n• Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.\n• Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.\n• En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista.\n\n💬 ¿Quién es el mejor jugador paraguayo de la historia?\n\n📰 Fuente: Wikipedia\n\n#leyendas #historiasdelfutbol #fútbol #futbolmundial #deportes #paraguay\n\n📷 Foto (editada): autor desconocido (Public domain) · Wikimedia Commons",
+   "caption_fb": "📖 Romerito, el paraguayo que eligió Pelé\nDe Sportivo Luqueño a la lista de los mejores de Pelé\n\n• Julio César Romero, Romerito, jugó en Sportivo Luqueño de 1977 a 1979.\n• Fue clave en la Copa América 1979 que ganó Paraguay e hizo 3 goles.\n• En marzo de 2004 Pelé lo incluyó en el FIFA 100. Es el único paraguayo de esa lista.\n\n💬 ¿Quién es el mejor jugador paraguayo de la historia?\n\n📰 Fuente: Wikipedia\n\n#leyendas #historiasdelfutbol #fútbol\n\n📷 Foto (editada): autor desconocido (Public domain) · Wikimedia Commons",
+   "ref": "D1F6",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_5.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_6.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_7.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_romerito-fifa-100_2026-12-22/slide_8.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/1-1797980468.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/2-1797980470.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/3-1797980472.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/4-1797980473.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/5-1797980474.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/6-1797980476.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/7-1797980477.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/RELATO-romerito-fifa-100-2026-12-22/8-1797980479.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "d1f6e1d485cb",
+   "approval_msg_id": 1728,
+   "approval_sent_at": "2026-12-22T23:01:23Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4081,19 +4253,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38cb0-QkNqSHLbWUvrLxx1SCJNVH4O/bg\"",
-   "modified": "Tue, 22 Dec 2026 22:51:56 GMT",
+   "etag": "W/\"38cb0-qwHofXMiGcRnZuWYTrS/Qbct1xw\"",
+   "modified": "Tue, 22 Dec 2026 22:57:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22f2-rxObhkBFnsHopw0S5VuEzRzC144\"",
+   "etag": "W/\"22ff-9/yBxltVgB+EozKre1LxLFcttsI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "marca": {
@@ -4101,7 +4273,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "as": {
@@ -4109,7 +4281,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "espn": {
@@ -4125,7 +4297,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "as_int": {
@@ -4133,7 +4305,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4141,7 +4313,7 @@
    "modified": "Tue, 22 Dec 2026 22:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "bbc": {
@@ -4149,31 +4321,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-Y3dK6O4l+mHFPo8E+BSJdH/JAiA\"",
-   "modified": "Tue, 22 Dec 2026 22:49:03 GMT",
+   "etag": "W/\"1cc7b-1cinABoWvNnCGVTSYsGwngvIO9U\"",
+   "modified": "Tue, 22 Dec 2026 23:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86976-kQgXNlP0AMj/cbSuKb5rZBV7aXc\"",
-   "modified": "Tue, 22 Dec 2026 22:51:22 GMT",
+   "etag": "W/\"86976-9t9LbMSCwdSpjYy+gYc/rFKzLSg\"",
+   "modified": "Tue, 22 Dec 2026 22:57:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:51:57Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 7,
+   "fail_count": 8,
    "status": "degraded",
-   "last_try_at": "2026-12-22T22:00:45Z",
+   "last_try_at": "2026-12-22T23:00:47Z",
    "alerted": false
   }
  },
@@ -4607,7 +4779,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 62,
+    "clasificacion": 63,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -6247,36 +6419,6 @@
  },
  "publish_blocked_until": "2026-12-22T21:01:04Z",
  "recent_titles": [
-  {
-   "title": "Leo Román: \"Jugamos contra el Real Madrid, sabemos del talento individual\"",
-   "at": "2026-12-20T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mourinho denuncia una \"mano negra\"",
-   "at": "2026-12-20T23:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El particular momento que vivieron tres invitados en la despedida de Carlos Tevez",
-   "at": "2026-12-20T23:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Polvorín Nápoles",
-   "at": "2026-12-20T23:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gila, operado con éxito: temporada terminada",
-   "at": "2026-12-20T23:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Le salió del alma: la tajante respuesta de Mourinho sobre Vinicius",
-   "at": "2026-12-20T23:00:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Dani Vallejo conquista el Road to Australia y viaja como campeón a Oceanía",
    "at": "2026-12-20T23:10:30Z",
@@ -8756,6 +8898,11 @@
    "title": "Se queda sin manos: Gimnasia de Mendoza pierde a sus dos arqueros",
    "at": "2026-12-22T22:50:52Z",
    "status": "descartada"
+  },
+  {
+   "title": "Campeones del mundo, cracks argentinos y más: todas las figuras que se retiraron en 2026",
+   "at": "2026-12-22T23:00:47Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9184,6 +9331,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-22T20:50:34Z"
+    },
+    {
+     "key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-22T23:00:45Z"
     }
    ],
    "previa": [
