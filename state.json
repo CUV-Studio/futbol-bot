@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T19:30:38Z",
+ "updated_at": "2026-12-22T19:34:46Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T14:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.052751,
+  "ia_costo_lista_usd": 0.053546,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 75
+  "news_classified": 76
  },
  "tasks": {
   "maintenance": {
@@ -4463,11 +4463,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35413-liYCqPFUFpTzt8d6TDcEgimQ1og\"",
-   "modified": "Tue, 22 Dec 2026 19:28:58 GMT",
+   "etag": "W/\"35413-1dGFB30P0lI9NO08DUP8LukTTLY\"",
+   "modified": "Tue, 22 Dec 2026 19:33:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "ole": {
@@ -4475,7 +4475,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "marca": {
@@ -4483,15 +4483,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b90d-VlxxgaQ921vxztFbJCFx8eCjqSs\"",
+   "etag": "W/\"b8f1-XJNKSuMyVQNNMdONxP8aYZQquCU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "espn": {
@@ -4507,7 +4507,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "as_int": {
@@ -4515,15 +4515,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d926f78fc2a91adab5d34767ab1296bd\"",
-   "modified": "Tue, 22 Dec 2026 19:00:19 GMT",
+   "etag": "W/\"c6d5e5282524b5550999b8f0025e6761\"",
+   "modified": "Tue, 22 Dec 2026 19:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "bbc": {
@@ -4531,7 +4531,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4539,7 +4539,7 @@
    "modified": "Tue, 22 Dec 2026 19:30:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "lanacion": {
@@ -4547,15 +4547,15 @@
    "modified": "Tue, 22 Dec 2026 19:27:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 2,
+   "fail_count": 3,
    "status": "ok",
-   "last_try_at": "2026-12-22T19:30:34Z",
+   "last_try_at": "2026-12-22T19:34:23Z",
    "alerted": false
   }
  },
@@ -4988,7 +4988,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 48,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -9375,6 +9375,21 @@
   {
    "title": "Marruecos, de la mano de FIFA hacia el Mundial 2030",
    "at": "2026-12-22T19:20:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Inter - Lazio, en directo | Sigue la final de la Supercopa de Italia, en vivo",
+   "at": "2026-12-22T19:34:23Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Medio siglo de fidelidad txuri urdin reconocido con la Insignia de Oro en Anoeta",
+   "at": "2026-12-22T19:34:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barça puede soñar con otro título tras ser campeón de invierno",
+   "at": "2026-12-22T19:34:23Z",
    "status": "descartada"
   }
  ],
