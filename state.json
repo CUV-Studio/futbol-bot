@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T22:40:45Z",
+ "updated_at": "2026-12-22T22:51:15Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T22:01:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0683,
+  "ia_costo_lista_usd": 0.069494,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -20,7 +20,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
+  "approvals_sent": 5,
   "news_classified": 92
  },
  "tasks": {
@@ -2704,51 +2704,111 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b": {
+   "dedupe_key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T22:51:02Z",
+   "updated_at": "2026-12-22T22:51:11Z",
+   "title": "Revancha de Gattuso",
+   "priority_score": 85,
+   "high": false,
+   "expires_at": "2026-12-23T04:01:38Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Lazio campeón de la Supercopa",
+      "cuerpo": "Lazio le ganó al Inter en San Siro con un doblete de Isaksen y conquistó el primer trofeo de la temporada.",
+      "dato_destacado": "Supercopa de Italia"
+     }
+    ],
+    "caption": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.",
+    "hashtags": [
+     "Lazio",
+     "Inter",
+     "GennaroGattuso",
+     "GustavIsaksen",
+     "SupercopaDeItalia",
+     "FútbolItaliano",
+     "Italia"
+    ],
+    "datos_usados": [
+     "Lazio le ganó al Inter en San Siro",
+     "Doblete de Isaksen",
+     "Gennaro Gattuso dirige a Lazio",
+     "Conquistaron la Supercopa de Italia",
+     "Primer trofeo de la temporada"
+    ]
+   },
+   "data": {
+    "title": "Revancha de Gattuso",
+    "summary": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "as"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Lazio",
+     "Inter",
+     "Gennaro Gattuso",
+     "Gustav Isaksen"
+    ],
+    "published": "2026-12-22T22:01:38Z",
+    "texto_fuente": "",
+    "fuente": "AS",
+    "link": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/",
+    "women": false
+   },
+   "caption_ig": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Lazio #Inter #GennaroGattuso #GustavIsaksen #SupercopaDeItalia #FútbolItaliano #Italia\n\n📷 Foto (editada): Рыбакова Елена (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Lazio #Inter #GennaroGattuso\n\n📷 Foto (editada): Рыбакова Елена (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "4455",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_2ec109f9e2708ef07687c1f1203fe4badf56e83b/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/NEWS-2ec109f9e2708ef07687c1f1203fe4badf56e83b/1-1797979871.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "4455208188bc",
+   "approval_msg_id": 1710,
+   "approval_sent_at": "2026-12-22T22:51:15Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
-   "pillar": "NOTICIA",
-   "priority_score": 85,
-   "expires_at": "2026-12-23T04:01:38Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
-    "pillar": "NOTICIA",
-    "priority_score": 85,
-    "expires_at": "2026-12-23T04:01:38Z",
-    "title": "Revancha de Gattuso",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Revancha de Gattuso",
-     "summary": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Lazio",
-      "Inter",
-      "Gennaro Gattuso",
-      "Gustav Isaksen"
-     ],
-     "published": "2026-12-22T22:01:38Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/",
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5",
    "pillar": "NOTICIA",
@@ -3945,19 +4005,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3981a-ccBSyyIS2EURo51oWOkq+nAtVOM\"",
-   "modified": "Tue, 22 Dec 2026 22:39:01 GMT",
+   "etag": "W/\"38cb0-hfFPy8jCO6L169aYOkQ+ZrmE22M\"",
+   "modified": "Tue, 22 Dec 2026 22:46:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"228b-nSRDKvCVlch0ree+0gNNYitBIxk\"",
+   "etag": "W/\"22f2-rxObhkBFnsHopw0S5VuEzRzC144\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "marca": {
@@ -3965,7 +4025,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "as": {
@@ -3973,7 +4033,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "espn": {
@@ -3989,7 +4049,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "as_int": {
@@ -3997,7 +4057,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4005,7 +4065,7 @@
    "modified": "Tue, 22 Dec 2026 22:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "bbc": {
@@ -4013,23 +4073,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-3eZDSDs9e76ZBUXbphueAue5k9E\"",
-   "modified": "Tue, 22 Dec 2026 22:36:56 GMT",
+   "etag": "W/\"1cc7b-Y3dK6O4l+mHFPo8E+BSJdH/JAiA\"",
+   "modified": "Tue, 22 Dec 2026 22:49:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86976-cOpPPl0BRZqQjpzkIXKhg6FrEls\"",
-   "modified": "Tue, 22 Dec 2026 22:38:36 GMT",
+   "etag": "W/\"86976-yBvlHa64tHa4hIcNwIkx28beSpE\"",
+   "modified": "Tue, 22 Dec 2026 22:49:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:40:35Z",
+   "last_try_at": "2026-12-22T22:50:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -4472,7 +4532,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 62,
-    "redaccion": 9
+    "redaccion": 10
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -4633,47 +4693,6 @@
   }
  ],
  "ai_cache": {
-  "d6c1b755487b5d1a31a33fcaa894dc5fdb25bf06": {
-   "at": "2026-12-16T22:44:41.243008+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Cristiano Ronaldo llegó a 991 goles",
-      "cuerpo": "Anotó un doblete con Al Nassr ante Al Fayha y quedó a solo 9 tantos de alcanzar los 1.000.",
-      "dato_destacado": "991 goles"
-     },
-     {
-      "titulo": "Doblete y cima para Al Nassr",
-      "cuerpo": "Simakan y Samú Costa marcaron de cabeza antes de los dos tantos de Cristiano. Al Nassr quedó líder del torneo.",
-      "dato_destacado": "Líderes"
-     },
-     {
-      "titulo": "La meta de los 1.000 goles",
-      "cuerpo": "Le quedan 3 partidos antes de fin de año. Podría llegar al millar el 1 de enero frente a Al Hilal.",
-      "dato_destacado": "1 de enero"
-     }
-    ],
-    "caption": "Cristiano Ronaldo marcó un doblete, llegó a 991 goles y quedó a solo 9 del millar ⚽ Al Nassr venció a Al Fayha en…\nBuraidah y se ubicó como líder. Al portugués le quedan 3 partidos antes de terminar el año y asoma el cruce del 1 de enero ante Al Hilal.",
-    "hashtags": [
-     "CristianoRonaldo",
-     "AlNassr",
-     "CR7",
-     "AlFayha",
-     "AlHilal",
-     "FútbolInternacional"
-    ],
-    "datos_usados": [
-     "Cristiano Ronaldo anotó un doblete y llegó a 991 goles",
-     "Quedan nueve goles para los 1.000",
-     "Al Nassr venció a Al Fayha y se coloca líder",
-     "Simakan y Samú Costa marcaron los primeros goles",
-     "Partido jugado en Buraidah",
-     "Le quedan 3 partidos antes de fin de año",
-     "Posible fecha para los 1.000 goles: 1 de enero ante Al Hilal"
-    ]
-   }
-  },
   "dc23da569697fecab4de81464c7acd60ebe37c53": {
    "at": "2026-12-16T22:53:23.673398+00:00",
    "pieza": {
@@ -6117,40 +6136,40 @@
      "Posiciones: Porto 43 puntos, Benfica 40 puntos"
     ]
    }
+  },
+  "d93321a2ab3c0f33769c1697d1f911557be9d11c": {
+   "at": "2026-12-22T22:51:02.719738+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Lazio campeón de la Supercopa",
+      "cuerpo": "Lazio le ganó al Inter en San Siro con un doblete de Isaksen y conquistó el primer trofeo de la temporada.",
+      "dato_destacado": "Supercopa de Italia"
+     }
+    ],
+    "caption": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.",
+    "hashtags": [
+     "Lazio",
+     "Inter",
+     "GennaroGattuso",
+     "GustavIsaksen",
+     "SupercopaDeItalia",
+     "FútbolItaliano",
+     "Italia"
+    ],
+    "datos_usados": [
+     "Lazio le ganó al Inter en San Siro",
+     "Doblete de Isaksen",
+     "Gennaro Gattuso dirige a Lazio",
+     "Conquistaron la Supercopa de Italia",
+     "Primer trofeo de la temporada"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-22T21:01:04Z",
  "recent_titles": [
-  {
-   "title": "El 1X1 del Real Madrid ante el Deportivo",
-   "at": "2026-12-20T22:41:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Así queda la clasificación tras el triunfo del Real Madrid",
-   "at": "2026-12-20T22:41:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Deportivo - Real Madrid: las imágenes más espectaculares del duelo en Riazor",
-   "at": "2026-12-20T22:41:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La imagen más surrealista de la jornada: futbolistas y árbitro reptan para escapar de las abejas",
-   "at": "2026-12-20T22:42:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Roncero se rinde a Mbappé con un discurso que tienen que escuchar: lo tiene muy claro",
-   "at": "2026-12-20T22:41:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La resurrección de Arsenal: le ganó a Camioneros por penales y volvió a la Primera Nacional",
-   "at": "2026-12-20T22:50:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Leo Román: \"Jugamos contra el Real Madrid, sabemos del talento individual\"",
    "at": "2026-12-20T23:00:38Z",
@@ -8654,6 +8673,11 @@
   {
    "title": "Sarmiento puso primera en el mercado y presentó dos refuerzos",
    "at": "2026-12-22T22:40:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se queda sin manos: Gimnasia de Mendoza pierde a sus dos arqueros",
+   "at": "2026-12-22T22:50:52Z",
    "status": "descartada"
   }
  ],
