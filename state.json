@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:23:38Z",
+ "updated_at": "2026-12-22T05:31:27Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001918,
+  "ia_costo_lista_usd": 0.00316,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 3
+  "news_classified": 5
  },
  "tasks": {
   "maintenance": {
@@ -4965,19 +4965,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-3VuMU3TKqhWdnRyAMbiqQhMVMMQ\"",
-   "modified": "Tue, 22 Dec 2026 05:21:29 GMT",
+   "etag": "W/\"3740a-FKLiK+FrQJB5oPvFZ2U5bfIfdjk\"",
+   "modified": "Tue, 22 Dec 2026 05:24:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a7-2a/Nz9axPRrM7oRgFFMDUg5nAm8\"",
+   "etag": "W/\"20a7-SYu9vVHnvB1Zu4jhc2Vlg3QpIEQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "marca": {
@@ -4985,7 +4985,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "as": {
@@ -4993,7 +4993,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "espn": {
@@ -5009,7 +5009,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "as_int": {
@@ -5017,15 +5017,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"929d00e28b2cc20f6977ed6905a42f94\"",
-   "modified": "Tue, 22 Dec 2026 04:30:31 GMT",
+   "etag": "W/\"4433bc1826399aec09b5cb3399cbbed3\"",
+   "modified": "Tue, 22 Dec 2026 05:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "bbc": {
@@ -5033,23 +5033,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-6koLPcYKkc3VetAcNsW8RTad5PY\"",
-   "modified": "Tue, 22 Dec 2026 05:19:22 GMT",
+   "etag": "W/\"1c191-LN/h1qfi3tQgfBjXPLPkoV23JF4\"",
+   "modified": "Tue, 22 Dec 2026 05:31:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"749b6-Q8+OUVc7bBw3Wia8y3OBWNn/nfg\"",
-   "modified": "Tue, 22 Dec 2026 05:15:16 GMT",
+   "etag": "W/\"749b6-f8DdaUtuifOtpfpvE/y0ccM4W/U\"",
+   "modified": "Tue, 22 Dec 2026 05:29:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5057,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T05:23:34Z",
+   "last_try_at": "2026-12-22T05:31:21Z",
    "alerted": false
   }
  },
@@ -5490,7 +5490,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -10106,6 +10106,21 @@
   {
    "title": "Los regalos navideños de Flick, Raphinha y Fermín al staff",
    "at": "2026-12-22T04:40:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ahora sabemos por qué con Flick corría hasta Coutinho",
+   "at": "2026-12-22T05:31:25Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paciencia con las campeonas",
+   "at": "2026-12-22T05:31:21Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick ya tiene una fecha marcada para el regreso de De Jong",
+   "at": "2026-12-22T05:31:21Z",
    "status": "descartada"
   }
  ],
