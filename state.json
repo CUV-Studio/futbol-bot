@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T20:41:17Z",
+ "updated_at": "2026-12-22T20:51:09Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
@@ -2796,7 +2796,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2816,7 +2816,7 @@
    "fotos_preguntadas": [
     "Leila Pereira"
    ],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -3955,19 +3955,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35cb6-DYh6Gwkrhp3szg1qnVZXnwvIsko\"",
-   "modified": "Tue, 22 Dec 2026 20:36:44 GMT",
+   "etag": "W/\"351e0-cdTCMX9Zr+OxO180v/I2snhecq4\"",
+   "modified": "Tue, 22 Dec 2026 20:49:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"235c-kRnmROtpa+bL3nrftPNjnWY4YQw\"",
+   "etag": "W/\"2326-HCTROsNOj4KwC3K34iSnIY0Kz/4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "marca": {
@@ -3975,15 +3975,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b945-gTk9e+mnI/vKkJcCkGnKAwECEZ4\"",
+   "etag": "W/\"b961-qa8032wS3AYCsCSt6jlh+2d5Af4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "espn": {
@@ -3999,15 +3999,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"406e-BHMZLCjpEpQ6GSIV2PghOu5zN5g\"",
+   "etag": "W/\"406e-MSaqOFK2Qe2UJiNR7K0Q6ZLdvwU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4015,7 +4015,7 @@
    "modified": "Tue, 22 Dec 2026 20:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "bbc": {
@@ -4023,31 +4023,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-DwzpuRjqbDdwEBSqyzXbBiyIRvA\"",
-   "modified": "Tue, 22 Dec 2026 20:37:50 GMT",
+   "etag": "W/\"1cc7b-HpDOCw5TB2xexs/L13CashUqcOY\"",
+   "modified": "Tue, 22 Dec 2026 20:50:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85559-tXDlvpoWdSz7ksW1kJ1blYVtAGs\"",
-   "modified": "Tue, 22 Dec 2026 20:35:45 GMT",
+   "etag": "W/\"85a8f-IlfXtwWsDZkJIEmE7K0NuUKNPGQ\"",
+   "modified": "Tue, 22 Dec 2026 20:49:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:40:37Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 5,
+   "fail_count": 6,
    "status": "degraded",
-   "last_try_at": "2026-12-22T19:50:38Z",
+   "last_try_at": "2026-12-22T20:51:04Z",
    "alerted": false
   }
  },
@@ -4059,7 +4059,7 @@
   "breaker:NOTICIA": "2026-12-20T23:11:02Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-21T18:10:01Z",
+  "meta_rate_limit": "2026-12-22T20:51:04Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -6120,18 +6120,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-21T19:20:55Z",
+ "publish_blocked_until": "2026-12-22T21:01:04Z",
  "recent_titles": [
-  {
-   "title": "'The team is alive' - Pochettino on Arsenal defeat",
-   "at": "2026-12-20T20:50:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Importante experiencia de Daniel Pallarolas en el Mundial Juvenil de Vela de Portugal",
-   "at": "2026-12-20T20:50:57Z",
-   "status": "descartada"
-  },
   {
    "title": "Tragedia en Sudáfrica: Arthur Sales, jugador del Mamelodi Sundowns, en estado crítico",
    "at": "2026-12-20T21:00:40Z",
@@ -8781,6 +8771,11 @@
    "title": "General Caballero JLM incorpora dos futbolistas caagueceños",
    "at": "2026-12-22T20:40:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "El elogio de Ryan Giggs para Messi tras compartir equipo en la despedida de Tevez",
+   "at": "2026-12-22T20:51:04Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9368,8 +9363,7 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-21T18:10:01Z",
-  "2026-12-21T18:20:55Z"
+  "2026-12-22T20:51:04Z"
  ],
  "collab_pending": 17,
  "pedidos_voz": {},
