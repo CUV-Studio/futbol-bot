@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T17:57:53Z",
+ "updated_at": "2026-12-22T18:02:10Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T14:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045944,
+  "ia_costo_lista_usd": 0.047415,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 64
+  "news_classified": 67
  },
  "tasks": {
   "maintenance": {
@@ -45,9 +45,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-21",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
-   "last_attempt_at": "2026-12-21T18:00:39Z"
+   "last_attempt_at": "2026-12-22T18:00:56Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-21",
@@ -661,6 +661,104 @@
      "id": 133722,
      "name": "Real Betis",
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002514060": {
+   "league_id": 94,
+   "league_name": "Portuguese Primeira Liga",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-22T18:45:00Z",
+   "status": "NS",
+   "home": "Braga",
+   "away": "Académico de Viseu",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-22",
+   "data": {
+    "fixture_id": 10002514060,
+    "status": "NS",
+    "kickoff_utc": "2026-12-22T18:45:00Z",
+    "hora_py": "15:45",
+    "fecha_py": "martes 22/12",
+    "date_py": "2026-12-22",
+    "venue": "Estádio Municipal de Braga",
+    "city": null,
+    "league": {
+     "id": 94,
+     "name": "Portuguese Primeira Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "Portugal"
+    },
+    "home": {
+     "id": 134098,
+     "name": "Braga",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png"
+    },
+    "away": {
+     "id": 138856,
+     "name": "Académico de Viseu",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/l9okbc1593020122.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002514064": {
+   "league_id": 94,
+   "league_name": "Portuguese Primeira Liga",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-22T20:45:00Z",
+   "status": "NS",
+   "home": "Sporting CP",
+   "away": "Estoril Praia",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-22",
+   "data": {
+    "fixture_id": 10002514064,
+    "status": "NS",
+    "kickoff_utc": "2026-12-22T20:45:00Z",
+    "hora_py": "17:45",
+    "fecha_py": "martes 22/12",
+    "date_py": "2026-12-22",
+    "venue": "Estádio José Alvalade",
+    "city": null,
+    "league": {
+     "id": 94,
+     "name": "Portuguese Primeira Liga",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
+     "round": "Fecha 15",
+     "season": "2026-2027",
+     "country": "Portugal"
+    },
+    "home": {
+     "id": 135708,
+     "name": "Sporting CP",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png"
+    },
+    "away": {
+     "id": 134106,
+     "name": "Estoril Praia",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png"
     },
     "goals": {
      "home": null,
@@ -4365,19 +4463,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"336d7-NJQqwvrFhZOAE60pN8xi0luYTAg\"",
-   "modified": "Tue, 22 Dec 2026 17:56:06 GMT",
+   "etag": "W/\"336d7-V+cX00y/SmzGiVTUHnlmRmaRbYQ\"",
+   "modified": "Tue, 22 Dec 2026 18:01:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2333-R1VXfBaYVWUUpEuSs/4RgdfQN9M\"",
+   "etag": "W/\"2333-rYOlY26jKCp/5fbly8AC9DTJhrs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "marca": {
@@ -4385,15 +4483,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bdf7-R1dEuNJt7emcrVEggF2islnDAAY\"",
+   "etag": "W/\"bc6c-vsucFF1QCvohARTurBJl9PSIVPY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "espn": {
@@ -4409,7 +4507,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "as_int": {
@@ -4417,15 +4515,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"20b00d22da4778234e504fdb9712c5c6\"",
-   "modified": "Tue, 22 Dec 2026 17:30:10 GMT",
+   "etag": "W/\"9efceb62cc0e68b6a7530647bf42939d\"",
+   "modified": "Tue, 22 Dec 2026 18:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "bbc": {
@@ -4433,23 +4531,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1a3bc-RvVv0Ia1R/2kZEbnYBCU4DHIGM4\"",
-   "modified": "Tue, 22 Dec 2026 17:56:26 GMT",
+   "etag": "W/\"1a3bc-eE8bP4ay5sEWqzO2Qn3QtTGAlVU\"",
+   "modified": "Tue, 22 Dec 2026 17:59:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"761f4-As0YakbvbJAyxaOk1gBHYYShagc\"",
-   "modified": "Tue, 22 Dec 2026 17:57:29 GMT",
+   "etag": "W/\"76206-6M3CFU7nyNdfZjOtGscBG0wRYgQ\"",
+   "modified": "Tue, 22 Dec 2026 18:00:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   },
   "apf_news": {
@@ -4457,7 +4555,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:57:41Z",
+   "last_try_at": "2026-12-22T18:02:03Z",
    "alerted": false
   }
  },
@@ -4890,7 +4988,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 39,
+    "clasificacion": 40,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -9332,6 +9430,56 @@
   {
    "title": "Las bodas de oro de la avivada que le dio a Boca la primera final contra River de la historia",
    "at": "2026-12-22T17:57:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Preguntas y respuestas sobre la condena del Supremo a Luis Rubiales",
+   "at": "2026-12-22T18:02:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Junts pide una pantalla gigante en Gràcia para ver el Europa-Real Madrid",
+   "at": "2026-12-22T18:02:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Madrid también cierra la puerta a Militao",
+   "at": "2026-12-22T18:02:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El césped de Vallecas, protegido",
+   "at": "2026-12-22T18:02:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Angelito Arcos, forjado a fuego en A Madroa",
+   "at": "2026-12-22T18:02:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aguirre está subido en la montaña rusa del Valencia",
+   "at": "2026-12-22T18:02:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Error del árbitro Soto Grado al no pitar el penalti de Aleix Febas a Roberto",
+   "at": "2026-12-22T18:02:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cerezo y Gil Marín brindaron por un rojiblanco 2027 ante mil empleados",
+   "at": "2026-12-22T18:02:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
+   "at": "2026-12-22T18:02:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mbappé y su gesto cuando Mourinho le cambió en Riazor",
+   "at": "2026-12-22T18:02:03Z",
    "status": "descartada"
   }
  ],
