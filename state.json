@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T17:19:32Z",
+ "updated_at": "2026-12-22T17:20:59Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
@@ -780,120 +780,6 @@
    "approval_sent_at": "2026-12-20T14:12:27Z",
    "approval_decided_at": "2026-12-20T17:30:40Z",
    "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
-  "PREVIA:10002494152": {
-   "dedupe_key": "PREVIA:10002494152",
-   "pillar": "PREVIA",
-   "state": "FAILED",
-   "created_at": "2026-12-20T14:31:30Z",
-   "updated_at": "2026-12-20T17:20:33Z",
-   "title": "Arsenal vs Manchester United",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-20T21:00:45Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Arsenal vs Manchester United",
-      "cuerpo": "Fecha 16 de la English Premier League en el Emirates Stadium. Se juega este domingo 20/12 desde las 13:30.",
-      "dato_destacado": "13:30"
-     }
-    ],
-    "caption": "Arsenal recibe a Manchester United este domingo 20/12 a las 13:30 por la English Premier League.\nEl compromiso corresponde a la Fecha 16 de la temporada 2026-2027 y se disputa en el Emirates Stadium.",
-    "hashtags": [
-     "Arsenal",
-     "ManchesterUnited",
-     "PremierLeague",
-     "EnglishPremierLeague",
-     "EmiratesStadium",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Equipos: Arsenal vs Manchester United",
-     "Competición: English Premier League, Fecha 16, temporada 2026-2027",
-     "Estadio: Emirates Stadium",
-     "Fecha y hora de Paraguay: domingo 20/12 a las 13:30"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494152,
-    "status": "NS",
-    "kickoff_utc": "2026-12-20T16:30:00Z",
-    "hora_py": "13:30",
-    "fecha_py": "domingo 20/12",
-    "date_py": "2026-12-20",
-    "venue": "Emirates Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133604,
-     "name": "Arsenal",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-    },
-    "away": {
-     "id": 133612,
-     "name": "Manchester United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Arsenal recibe a Manchester United este domingo 20/12 a las 13:30 por la English Premier League.\nEl compromiso corresponde a la Fecha 16 de la temporada 2026-2027 y se disputa en el Emirates Stadium.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #ManchesterUnited #PremierLeague #EnglishPremierLeague #EmiratesStadium #FútbolInglés\n\n📷 Foto (editada): Matt Brown (CC BY 2.0) · Wikimedia Commons",
-   "caption_fb": "Arsenal recibe a Manchester United este domingo 20/12 a las 13:30 por la English Premier League.\nEl compromiso corresponde a la Fecha 16 de la temporada 2026-2027 y se disputa en el Emirates Stadium.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #ManchesterUnited #PremierLeague\n\n📷 Foto (editada): Matt Brown (CC BY 2.0) · Wikimedia Commons",
-   "ref": "2D26",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494152/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/PREVIA-10002494152/1-1797777093.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-20",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "2d26b52936e7",
-   "approval_msg_id": 1477,
-   "approval_sent_at": "2026-12-20T14:31:36Z",
-   "approval_decided_at": "2026-12-20T15:00:45Z",
-   "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -4483,7 +4369,7 @@
    "modified": "Tue, 22 Dec 2026 17:19:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "ole": {
@@ -4491,7 +4377,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "marca": {
@@ -4499,7 +4385,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "as": {
@@ -4507,7 +4393,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "espn": {
@@ -4523,7 +4409,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "as_int": {
@@ -4531,7 +4417,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4539,7 +4425,7 @@
    "modified": "Tue, 22 Dec 2026 17:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "bbc": {
@@ -4547,7 +4433,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4555,7 +4441,7 @@
    "modified": "Tue, 22 Dec 2026 17:16:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "lanacion": {
@@ -4563,7 +4449,7 @@
    "modified": "Tue, 22 Dec 2026 17:16:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   },
   "apf_news": {
@@ -4571,7 +4457,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T17:19:29Z",
+   "last_try_at": "2026-12-22T17:20:56Z",
    "alerted": false
   }
  },
@@ -6648,11 +6534,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Simeone recupera el cholismo",
-   "at": "2026-12-20T17:20:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Video: el festejo folklórico del River campeón que se repitió en el Kempes",
    "at": "2026-12-20T17:31:01Z",
