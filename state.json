@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:30:55Z",
+ "updated_at": "2026-12-22T02:40:53Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 3,
   "published_high_post": 1,
   "last_published_at": "2026-12-22T02:21:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.054958,
+  "ia_costo_lista_usd": 0.056165,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 67
+  "news_classified": 69
  },
  "tasks": {
   "maintenance": {
@@ -5529,19 +5529,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-CL26USeEPAYDxwMLCgu0BIvqt5I\"",
-   "modified": "Tue, 22 Dec 2026 02:30:27 GMT",
+   "etag": "W/\"3740a-XyXsFPs7It0IEpLFQQzuY5nrmeg\"",
+   "modified": "Tue, 22 Dec 2026 02:38:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d5-s2LzKq7mieDYcpY1XgNrfRTKL28\"",
+   "etag": "W/\"2073-REhLvoJMx8VFiAb8TQgh6UKD0fE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "marca": {
@@ -5549,7 +5549,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "as": {
@@ -5557,7 +5557,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "espn": {
@@ -5573,7 +5573,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "as_int": {
@@ -5581,7 +5581,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5589,7 +5589,7 @@
    "modified": "Tue, 22 Dec 2026 01:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "bbc": {
@@ -5597,23 +5597,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-V+C+qqTV1rGmPKP81u0XE5wltIM\"",
-   "modified": "Tue, 22 Dec 2026 02:30:44 GMT",
+   "etag": "W/\"1c191-wMyJPf82NkWmzgSi6h0VXIwYU7o\"",
+   "modified": "Tue, 22 Dec 2026 02:37:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8930a-JzhgYg3h3LdZ2OXKDNGea8XXDfE\"",
-   "modified": "Tue, 22 Dec 2026 02:27:30 GMT",
+   "etag": "W/\"8930a-BGIwsmUIe4NstaYxXZwwwCNfInM\"",
+   "modified": "Tue, 22 Dec 2026 02:39:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -5621,7 +5621,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:30:41Z",
+   "last_try_at": "2026-12-22T02:40:43Z",
    "alerted": false
   }
  },
@@ -6054,7 +6054,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 39,
+    "clasificacion": 40,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -10660,6 +10660,16 @@
   {
    "title": "Premio especial a Juan Román Riquelme: Olimpia de Brillantes",
    "at": "2026-12-22T02:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De Paredes y Messi a Colapinto: todos los ganadores de los Premios Olimpia 2026",
+   "at": "2026-12-22T02:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Leandro Paredes ganó el Olimpia de Oro que lo consagró como el mejor deportista argentino del 2026",
+   "at": "2026-12-22T02:40:43Z",
    "status": "descartada"
   }
  ],
