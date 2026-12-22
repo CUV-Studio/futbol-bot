@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T22:30:40Z",
+ "updated_at": "2026-12-22T22:40:45Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T22:01:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.067514,
+  "ia_costo_lista_usd": 0.0683,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 91
+  "news_classified": 92
  },
  "tasks": {
   "maintenance": {
@@ -3945,19 +3945,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3981a-ouzkfZhXxTnkG5LikFecqEvJpLE\"",
-   "modified": "Tue, 22 Dec 2026 22:29:10 GMT",
+   "etag": "W/\"3981a-ccBSyyIS2EURo51oWOkq+nAtVOM\"",
+   "modified": "Tue, 22 Dec 2026 22:39:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2352-d7MMqs0kdMd5Q1Vw9++v+2dGZ8E\"",
+   "etag": "W/\"228b-nSRDKvCVlch0ree+0gNNYitBIxk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "marca": {
@@ -3965,7 +3965,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "as": {
@@ -3973,7 +3973,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "espn": {
@@ -3989,7 +3989,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "as_int": {
@@ -3997,7 +3997,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4005,7 +4005,7 @@
    "modified": "Tue, 22 Dec 2026 22:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4013,23 +4013,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-zHhf9ht71TH8PQXgnuZmzyfkgBA\"",
-   "modified": "Tue, 22 Dec 2026 22:30:36 GMT",
+   "etag": "W/\"1cc7b-3eZDSDs9e76ZBUXbphueAue5k9E\"",
+   "modified": "Tue, 22 Dec 2026 22:36:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8671f-JIS5WGY96XP2R6xGYCp2mgw8aZo\"",
-   "modified": "Tue, 22 Dec 2026 22:26:52 GMT",
+   "etag": "W/\"86976-cOpPPl0BRZqQjpzkIXKhg6FrEls\"",
+   "modified": "Tue, 22 Dec 2026 22:38:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T22:30:33Z",
+   "last_try_at": "2026-12-22T22:40:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4471,7 +4471,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 61,
+    "clasificacion": 62,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -6121,21 +6121,6 @@
  },
  "publish_blocked_until": "2026-12-22T21:01:04Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Deportivo vs. Real Madrid, jornada 17 de LaLiga EA Sports",
-   "at": "2026-12-20T22:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lanzamiento del legado “Soy Pao Ferrari” será este martes, en Paseo La Galería",
-   "at": "2026-12-20T22:30:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mourinho: “Perdimos puntos por la mano negra”",
-   "at": "2026-12-20T22:30:40Z",
-   "status": "descartada"
-  },
   {
    "title": "El 1X1 del Real Madrid ante el Deportivo",
    "at": "2026-12-20T22:41:58Z",
@@ -8655,6 +8640,21 @@
    "title": "1-2: El Lazio de Gattuso gana la Supercoppa al Inter y ya es una realidad",
    "at": "2026-12-22T22:30:33Z",
    "status": "encolada"
+  },
+  {
+   "title": "Estudiantes busca un centrodelantero: por qué Milton Giménez podría interesar...",
+   "at": "2026-12-22T22:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Francescoli habló sobre el rol de Longoria: \"Es alguien que necesitábamos\" y la autocrítica que hizo sobre su gestión",
+   "at": "2026-12-22T22:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sarmiento puso primera en el mercado y presentó dos refuerzos",
+   "at": "2026-12-22T22:40:35Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
