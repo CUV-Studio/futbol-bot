@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T12:40:51Z",
+ "updated_at": "2026-12-22T12:50:50Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T11:21:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.023604,
+  "ia_costo_lista_usd": 0.024274,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 35
+  "news_classified": 36
  },
  "tasks": {
   "maintenance": {
@@ -1056,238 +1056,6 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 2
-  },
-  "MONITOR:cal-apertura-2027-liga-b1-3:20261219": {
-   "dedupe_key": "MONITOR:cal-apertura-2027-liga-b1-3:20261219",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-20T11:10:45Z",
-   "updated_at": "2026-12-20T12:41:15Z",
-   "title": "Fixture Apertura 2027: fechas 1 a 3",
-   "priority_score": 66,
-   "high": false,
-   "expires_at": "2026-12-20T20:00:46Z",
-   "topic_key": "py-cal-apertura-2027-liga-b1-3",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Fixture Apertura 2027: fechas 1 a 3",
-      "cuerpo": "8 partidos · Apertura 2027",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📅 Fixture Apertura 2027: fechas 1 a 3\n\n• Fecha 1: 2 de Mayo vs General Caballero JLM\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 1: Libertad vs Guaraní\n• Fecha 1: Olimpia vs Trinidense\n• Fecha 1: Recoleta vs Nacional\n• Fecha 1: Sportivo Luqueño vs Sportivo Ameliano\n• Fecha 2: Sportivo Ameliano vs 2 de Mayo\n• Fecha 2: General Caballero JLM vs Olimpia\n\n¿Cuál no te perdés? 👇",
-    "hashtags": [
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "calendario",
-    "tema": "Fixture Apertura 2027: fechas 1 a 3",
-    "facts": [
-     "Fecha 1: 2 de Mayo vs General Caballero JLM",
-     "Fecha 1: Cerro Porteño vs Deportivo Santaní",
-     "Fecha 1: Libertad vs Guaraní",
-     "Fecha 1: Olimpia vs Trinidense",
-     "Fecha 1: Recoleta vs Nacional",
-     "Fecha 1: Sportivo Luqueño vs Sportivo Ameliano",
-     "Fecha 2: Sportivo Ameliano vs 2 de Mayo",
-     "Fecha 2: General Caballero JLM vs Olimpia"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "fixture",
-    "fuente": "TheSportsDB",
-    "link": "",
-    "equipo": null,
-    "carpeta_fotos": "",
-    "etiqueta": "Fixture",
-    "topic_key": "pedido-fixture-apertura-2027-fechas-1-a-3",
-    "fixtures": [
-     {
-      "home": {
-       "name": "2 de Mayo",
-       "logo": ""
-      },
-      "away": {
-       "name": "General Caballero JLM",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Cerro Porteño",
-       "logo": ""
-      },
-      "away": {
-       "name": "Deportivo Santaní",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Libertad",
-       "logo": ""
-      },
-      "away": {
-       "name": "Guaraní",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Olimpia",
-       "logo": ""
-      },
-      "away": {
-       "name": "Trinidense",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Recoleta",
-       "logo": ""
-      },
-      "away": {
-       "name": "Nacional",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Sportivo Luqueño",
-       "logo": ""
-      },
-      "away": {
-       "name": "Sportivo Ameliano",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 1"
-      }
-     },
-     {
-      "home": {
-       "name": "Sportivo Ameliano",
-       "logo": ""
-      },
-      "away": {
-       "name": "2 de Mayo",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 2"
-      }
-     },
-     {
-      "home": {
-       "name": "General Caballero JLM",
-       "logo": ""
-      },
-      "away": {
-       "name": "Olimpia",
-       "logo": ""
-      },
-      "hora_py": "VS",
-      "league": {
-       "name": "Fecha 2"
-      }
-     }
-    ],
-    "fecha_py": "Apertura 2027",
-    "bajada": "8 partidos · Apertura 2027",
-    "chip": "8 fechas",
-    "monitor": true,
-    "monitor_tema": "calendario",
-    "torneo": "Apertura 2027",
-    "fuentes": [
-     "TheSportsDB"
-    ]
-   },
-   "caption_ig": "📅 Fixture Apertura 2027: fechas 1 a 3\n\n• Fecha 1: 2 de Mayo vs General Caballero JLM\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 1: Libertad vs Guaraní\n• Fecha 1: Olimpia vs Trinidense\n• Fecha 1: Recoleta vs Nacional\n• Fecha 1: Sportivo Luqueño vs Sportivo Ameliano\n• Fecha 2: Sportivo Ameliano vs 2 de Mayo\n• Fecha 2: General Caballero JLM vs Olimpia\n\n¿Cuál no te perdés? 👇\n\n📰 Fuente: TheSportsDB\n\n#fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
-   "caption_fb": "📅 Fixture Apertura 2027: fechas 1 a 3\n\n• Fecha 1: 2 de Mayo vs General Caballero JLM\n• Fecha 1: Cerro Porteño vs Deportivo Santaní\n• Fecha 1: Libertad vs Guaraní\n• Fecha 1: Olimpia vs Trinidense\n• Fecha 1: Recoleta vs Nacional\n• Fecha 1: Sportivo Luqueño vs Sportivo Ameliano\n• Fecha 2: Sportivo Ameliano vs 2 de Mayo\n• Fecha 2: General Caballero JLM vs Olimpia\n\n¿Cuál no te perdés? 👇\n\n📰 Fuente: TheSportsDB\n\n#fútbol #futbolparaguayo #paraguay",
-   "ref": "B370",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-liga-b1-3_20261219/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-liga-b1-3_20261219/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cal-apertura-2027-liga-b1-3_20261219/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-liga-b1-3-20261219/1-1797765054.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-liga-b1-3-20261219/2-1797765056.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-20/MONITOR-cal-apertura-2027-liga-b1-3-20261219/3-1797765057.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138303556651712",
-    "18138303574651712",
-    "18138303619651712"
-   ],
-   "ig_container": "18138303673651712",
-   "ig_media_id": "18113558855218520",
-   "ig_permalink": "https://www.instagram.com/p/DhK7QIWF3Xq/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-20",
-   "fb_post_id": "1435915626279603_122106371835581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-20T12:41:09Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18150039481719950",
-   "story_at": "2026-12-20T12:41:38Z",
-   "approval": "APPROVED",
-   "approval_token": "b3704e189df1",
-   "approval_msg_id": 1442,
-   "approval_sent_at": "2026-12-20T11:11:02Z",
-   "approval_decided_at": "2026-12-20T12:40:38Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
   },
   "PREVIA:10002506333": {
    "dedupe_key": "PREVIA:10002506333",
@@ -4942,19 +4710,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33835-hCKfgql3DBAK/Jq1fkZrgZ+2cB0\"",
-   "modified": "Tue, 22 Dec 2026 12:37:00 GMT",
+   "etag": "W/\"32d88-kiyO7u8CVatx7BajVYHt7pH8g3k\"",
+   "modified": "Tue, 22 Dec 2026 12:50:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"232f-A73yP1lhB65MVK0l4DH/qnuLikY\"",
+   "etag": "W/\"22d3-LzFsvztIdqO/WrGX8KgCaPxyowI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "marca": {
@@ -4962,15 +4730,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"af52-A0PAD56/PUWRdsvXQLh7PTtXbFE\"",
+   "etag": "W/\"af54-WG75YdPW9C6Dt9jbLGrAjUG4wfw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "espn": {
@@ -4986,15 +4754,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4136-Wtja95kcgT6QaRiVsa9Bk7HYCk8\"",
+   "etag": "W/\"4152-Ak8JjHcu2ID0qFS+yn2y9ugmclE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5002,7 +4770,7 @@
    "modified": "Tue, 22 Dec 2026 12:30:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "bbc": {
@@ -5010,23 +4778,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1ac95-93g0LmRm1+CZlPT+rXnvfVu1Wuo\"",
-   "modified": "Tue, 22 Dec 2026 12:40:03 GMT",
+   "etag": "W/\"1a079-EPULwQYC6yNyV6p7IGryBbPN9ZI\"",
+   "modified": "Tue, 22 Dec 2026 12:47:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"70991-WSgNEAEih6GBG8UMPccJHnFN7IE\"",
-   "modified": "Tue, 22 Dec 2026 12:39:00 GMT",
+   "etag": "W/\"70aeb-fjz18e1ktlW835i86tUmUlNtaS8\"",
+   "modified": "Tue, 22 Dec 2026 12:47:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -5034,7 +4802,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T12:40:39Z",
+   "last_try_at": "2026-12-22T12:50:43Z",
    "alerted": false
   }
  },
@@ -5467,7 +5235,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 15,
+    "clasificacion": 16,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -7113,11 +6881,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Olimpia: Mateo Gamarra, con la misión de triunfar en el exterior",
-   "at": "2026-12-20T12:41:17Z",
-   "status": "descartada"
-  },
   {
    "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
    "at": "2026-12-20T12:51:16Z",
@@ -10101,6 +9864,16 @@
   {
    "title": "Bisiwu: \"Gracias a Dios por este año, ¡ya deseo que llegue el próximo!\"",
    "at": "2026-12-22T12:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River, hoy EN VIVO: hablan Di Carlo y Ponzio, lo último del mercado y más noticias del martes 22 de diciembre",
+   "at": "2026-12-22T12:50:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paredes no eligió qué título es mejor pero le puso picante a la discusión: \"Me quedo con...\"",
+   "at": "2026-12-22T12:50:43Z",
    "status": "descartada"
   }
  ],
