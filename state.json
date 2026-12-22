@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:10:42Z",
+ "updated_at": "2026-12-22T06:20:13Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005086,
+  "ia_costo_lista_usd": 0.005879,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 9
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -4965,19 +4965,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-Tt0z6FZieSxVnsZExmZKAhAMiwM\"",
-   "modified": "Tue, 22 Dec 2026 06:08:59 GMT",
+   "etag": "W/\"3740a-FN0vTOXp/XvZ68ImOkJVKMMbtdc\"",
+   "modified": "Tue, 22 Dec 2026 06:19:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a7-staeeGB+TkTNI491tiaS/irBLec\"",
+   "etag": "W/\"20a7-copc2S3j54ngN1DoJEBKsT64mvo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "marca": {
@@ -4985,15 +4985,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a782-7EnwkITrbEAxg69t5zyE4h9pd4M\"",
+   "etag": "W/\"a54c-FEYfYHXUUidSePu6unbu5VtXVc0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "espn": {
@@ -5009,7 +5009,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "as_int": {
@@ -5017,7 +5017,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5025,7 +5025,7 @@
    "modified": "Tue, 22 Dec 2026 06:01:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "bbc": {
@@ -5033,23 +5033,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-57pYeW4sAe9VGOhmOkAypywkokQ\"",
-   "modified": "Tue, 22 Dec 2026 06:10:39 GMT",
+   "etag": "W/\"1c191-OTXJz4jJaOv8R0+XOyU5/JVZ+hc\"",
+   "modified": "Tue, 22 Dec 2026 06:17:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"749b6-PP+q/lZqwza738hg15u4rogUWWM\"",
-   "modified": "Tue, 22 Dec 2026 06:08:59 GMT",
+   "etag": "W/\"749b6-VB3BPpNhZ1vaUxU04DcS7+yua1c\"",
+   "modified": "Tue, 22 Dec 2026 06:15:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5057,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T06:10:37Z",
+   "last_try_at": "2026-12-22T06:20:01Z",
    "alerted": false
   }
  },
@@ -5490,7 +5490,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 48,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -7143,31 +7143,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "River, campeón sin piedad",
-   "at": "2026-12-20T06:18:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Entre ‘Gladiator’ y Latre",
-   "at": "2026-12-20T06:18:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Abdón Prats y Raíllo, ‘supervivientes’ de dos destinos opuestos",
-   "at": "2026-12-20T06:18:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
-   "at": "2026-12-20T06:18:55Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
-   "at": "2026-12-20T06:18:50Z",
-   "status": "encolada"
-  },
   {
    "title": "Amatucci: “Bellingham lo tiene todo, es de los jugadores más completos del mundo”",
    "at": "2026-12-20T06:30:35Z",
@@ -10111,6 +10086,16 @@
   {
    "title": "El Lloret se pone líder tras tropezar el Granollers",
    "at": "2026-12-22T06:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sarabia firma ya el tercer mejor debut en la historia del Espanyol",
+   "at": "2026-12-22T06:20:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
+   "at": "2026-12-22T06:20:01Z",
    "status": "descartada"
   }
  ],
