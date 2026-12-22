@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T23:30:44Z",
+ "updated_at": "2026-12-22T23:40:42Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T23:22:33Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.074005,
+  "ia_costo_lista_usd": 0.075228,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 96
+  "news_classified": 98
  },
  "tasks": {
   "maintenance": {
@@ -728,12 +728,12 @@
    "league_name": "Portuguese Primeira Liga",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-22T23:00:47Z",
+   "last_poll_at": "2026-12-22T23:40:34Z",
    "kickoff_utc": "2026-12-22T20:45:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Sporting CP",
    "away": "Estoril Praia",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-22T23:40:34Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-22",
@@ -4111,19 +4111,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"38dd6-hj84GQJbwdi/O+i3JL0M5oA/Rzk\"",
-   "modified": "Tue, 22 Dec 2026 23:26:22 GMT",
+   "etag": "W/\"36d72-nSBzl0H1NkdykCdAubuDcFqXt3I\"",
+   "modified": "Tue, 22 Dec 2026 23:39:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2310-dUo0hgeG0G5Wxf4+uP9McCn/ffs\"",
+   "etag": "W/\"2320-5bPBUR+bsqH9f1NECeaVfL2psMk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -4131,7 +4131,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "as": {
@@ -4139,7 +4139,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -4155,7 +4155,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -4163,15 +4163,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ebc37626203499df1e7e592e40408c17\"",
-   "modified": "Tue, 22 Dec 2026 23:00:15 GMT",
+   "etag": "W/\"56d714f51485f61176c885231d7f2324\"",
+   "modified": "Tue, 22 Dec 2026 23:30:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4179,23 +4179,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-AAfwwAX8kF8waFGiDb4p9rU1v/g\"",
-   "modified": "Tue, 22 Dec 2026 23:30:44 GMT",
+   "etag": "W/\"1cc7b-82HCrjJVw2tgyZ7YPrtROm2PEps\"",
+   "modified": "Tue, 22 Dec 2026 23:37:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8794c-PGKEvJ/ghrcZ1SrvKIbcHFWp2No\"",
-   "modified": "Tue, 22 Dec 2026 23:29:41 GMT",
+   "etag": "W/\"881ba-vi6CyZREM3ZCk8rvkS+IvrQnfnI\"",
+   "modified": "Tue, 22 Dec 2026 23:37:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:30:41Z",
+   "last_try_at": "2026-12-22T23:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4637,7 +4637,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 66,
+    "clasificacion": 67,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -8790,6 +8790,26 @@
   {
    "title": "El uno x uno del nuevo cuerpo técnico de Ponzio, con tres campeones de América",
    "at": "2026-12-22T23:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luifa Artime, sobre la final perdida con River: \"Es imposible, tenés que hacer el partido perfecto\"",
+   "at": "2026-12-22T23:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "3-1: Zalazar vuelve a ser decisivo para el Sporting",
+   "at": "2026-12-22T23:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los deseos de Laporta para 2027: \"Que esto siga con otra Liga y la Champions\"",
+   "at": "2026-12-22T23:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La IA hará posible la final que nunca se jugó por la tragedia del Chapecoense",
+   "at": "2026-12-22T23:40:34Z",
    "status": "descartada"
   }
  ],
