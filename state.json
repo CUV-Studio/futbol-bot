@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:00:44Z",
+ "updated_at": "2026-12-22T02:11:01Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T23:21:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.052831,
+  "ia_costo_lista_usd": 0.0542,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 63
+  "news_classified": 66
  },
  "tasks": {
   "maintenance": {
@@ -5511,19 +5511,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-3oJqAaitlVd/k25R70WKD6Ud6+o\"",
-   "modified": "Tue, 22 Dec 2026 01:59:32 GMT",
+   "etag": "W/\"3740a-1QBfVIOs/AJvz5vN3dAjqDH8G9A\"",
+   "modified": "Tue, 22 Dec 2026 02:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"219f-8orHhnfZy8GHVPwG+Q2LnOMleII\"",
+   "etag": "W/\"20ca-DpVaaqjwe/Not1ytdP0dHJHeWD4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "marca": {
@@ -5531,15 +5531,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a782-KjCneAO582OI9hlr3MPIdUsEGEY\"",
+   "etag": "W/\"a77a-xLtEaYfF2XAYFZypYKgeqLTIMRU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "espn": {
@@ -5555,7 +5555,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "as_int": {
@@ -5563,7 +5563,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5571,7 +5571,7 @@
    "modified": "Tue, 22 Dec 2026 01:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "bbc": {
@@ -5579,31 +5579,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-K5penThrTHacGfCbS/LoYiLAj0k\"",
-   "modified": "Tue, 22 Dec 2026 02:00:13 GMT",
+   "etag": "W/\"1c191-k6xCg0zIDbzqion6MStlo9eKc0Y\"",
+   "modified": "Tue, 22 Dec 2026 02:07:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8930a-mKxcaK2jgGZLvYlA5MDV6Sldj90\"",
-   "modified": "Tue, 22 Dec 2026 01:59:01 GMT",
+   "etag": "W/\"8930a-TR2gPgeTcKo8p8pX0A44Deir3s8\"",
+   "modified": "Tue, 22 Dec 2026 02:06:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:00:42Z",
+   "last_try_at": "2026-12-22T02:10:54Z",
    "alerted": false
   }
  },
@@ -6036,7 +6036,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 37,
+    "clasificacion": 38,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -7689,11 +7689,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Martínez Quarta, emocionado luego de ser campeón: \"Pensé hasta en dejar de jugar\"",
-   "at": "2026-12-20T02:09:04Z",
-   "status": "descartada"
-  },
   {
    "title": "La tremenda pregunta de Lucas Beltrán a Santi Beltrán",
    "at": "2026-12-20T02:20:35Z",
@@ -10642,6 +10637,21 @@
   {
    "title": "El Bocha Batista, a un paso de ser el coordinador de Inferiores de River",
    "at": "2026-12-22T01:40:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tapia recibió un reconocimiento en los Premios Olimpia y dejó un mensaje anti grieta para el fútbol argentino",
+   "at": "2026-12-22T02:10:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fangio es infinito: el tremendo reconocimiento que se le hizo en los Premios Olimpia 2026",
+   "at": "2026-12-22T02:10:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El jugador que rescindió su contrato con Vélez",
+   "at": "2026-12-22T02:10:54Z",
    "status": "descartada"
   }
  ],
