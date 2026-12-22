@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T20:10:36Z",
+ "updated_at": "2026-12-22T20:18:13Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T14:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.055083,
+  "ia_costo_lista_usd": 0.055876,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 78
+  "news_classified": 79
  },
  "tasks": {
   "maintenance": {
@@ -2710,7 +2710,8 @@
   "olimpia-libertadores-1979": "2027-04-20",
   "jornada-2026-12-20": "2026-12-21",
   "py-recoleta-fichajes": "2026-12-22",
-  "paraguay-sudamericano-1953": "2026-12-22"
+  "paraguay-sudamericano-1953": "2026-12-22",
+  "olimpia-tres-libertadores": "2027-04-21"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -3825,26 +3826,27 @@
     ],
     "feeds": [],
     "topic": "olimpia-tres-libertadores",
-    "motivo": "",
-    "nota": ""
+    "motivo": "tema",
+    "nota": "",
+    "bloqueado": true
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35de2-I35Ble2/VSSXCVYgWQk8jhH6pCw\"",
-   "modified": "Tue, 22 Dec 2026 20:09:07 GMT",
+   "etag": "W/\"35234-jdBBbjKFos0ewp6zdF3+MefMxFU\"",
+   "modified": "Tue, 22 Dec 2026 20:18:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bd-f2mD9CtBlZos0yZ2Ux8ts8Biphg\"",
+   "etag": "W/\"2370-aiyENEIMTa7DDpJO1v344LpWWZ4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "marca": {
@@ -3852,15 +3854,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b962-6VeTP6f5GV6tfA4d9ihqnvCLErQ\"",
+   "etag": "W/\"b944-TyV32eZEZMur50bGGw+a43WU5O4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "espn": {
@@ -3876,15 +3878,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4079-5g83MTwKkTwRR2+/vEXpyT6pFVA\"",
+   "etag": "W/\"4078-sCjfPvwhN0qc4A9ZbH+0fIEhl1A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3892,7 +3894,7 @@
    "modified": "Tue, 22 Dec 2026 20:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "bbc": {
@@ -3900,23 +3902,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c1f9-cLkPOBJuW4gytqQ8G6FZahgeK/0\"",
-   "modified": "Tue, 22 Dec 2026 20:07:24 GMT",
+   "etag": "W/\"1c1f9-5CjB3WpJrzAQgcCMJwVWocTn18w\"",
+   "modified": "Tue, 22 Dec 2026 20:13:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c4c0-3ymOMqtcZKEfKzRfyuazRP3TRjY\"",
-   "modified": "Tue, 22 Dec 2026 20:09:07 GMT",
+   "etag": "W/\"82e97-/R+gVGfkYT4GKaXUif3G8Hkq7t8\"",
+   "modified": "Tue, 22 Dec 2026 20:16:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T20:10:34Z",
+   "last_try_at": "2026-12-22T20:18:08Z",
    "alerted": false
   },
   "apf_news": {
@@ -4358,7 +4360,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
+    "clasificacion": 51,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -6002,46 +6004,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Colapinto encabezó un ranking de la Fórmula 1 y apareció en dos ocasiones",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El particular guiño millonario de Teo Gutiérrez en su despedida",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Navidad, dulce Navidad",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El plan de Insua en San Lorenzo ante la salida de Auzmendi: dos viejos conocidos y un tapado",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las mejores fotos del Deportivo Alavés - Elche CF",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-0: Enes Ünal hace justicia en el 91' y el Getafe sale del descenso",
-   "at": "2026-12-20T20:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arsenal edge out five-goal contest to leave Man Utd bottom at Christmas",
-   "at": "2026-12-20T20:10:39Z",
-   "status": "encolada"
-  },
   {
    "title": "Sofía García obtiene la tarjeta completa para el Ladies European Tour 2027",
    "at": "2026-12-20T20:20:37Z",
@@ -8700,6 +8662,21 @@
   {
    "title": "De Paul y Tini mostraron las primeras fotos íntimas de su casamiento",
    "at": "2026-12-22T20:10:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se terminó la espera: Guillermo Barros Schelotto selló su salida de Vélez y será presentado en Racing",
+   "at": "2026-12-22T20:18:08Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así se jugará la Primera Nacional en 2027: formato, fixture, zonas y promociones",
+   "at": "2026-12-22T20:18:11Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tiene la vaca atada: el padre de Lamine Yamal ganó 60.000 euros en la lotería",
+   "at": "2026-12-22T20:18:08Z",
    "status": "descartada"
   }
  ],
