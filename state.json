@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T13:50:45Z",
+ "updated_at": "2026-12-22T14:02:29Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T11:21:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.025826,
+  "ia_costo_lista_usd": 0.02805,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 38
+  "approvals_sent": 2,
+  "news_classified": 39
  },
  "tasks": {
   "maintenance": {
@@ -26,7 +26,7 @@
    "last_attempt_at": "2026-12-22T10:30:35Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -101,7 +101,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3604,6 +3604,127 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "HIST:paraguay-sudamericano-1953:2026-12-22": {
+   "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-22",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T14:02:12Z",
+   "updated_at": "2026-12-22T14:02:18Z",
+   "title": "Paraguay campeón en Lima 1953",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-22T15:30:00Z",
+   "topic_key": "paraguay-sudamericano-1953",
+   "entity": "seleccion-paraguay",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El primer título continental",
+      "cuerpo": "Paraguay ganó el Campeonato Sudamericano de 1953 disputado en Lima.",
+      "dato_destacado": "1953"
+     },
+     {
+      "titulo": "La gran final",
+      "cuerpo": "En el partido final de desempate le ganó 3-2 a Brasil.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Gloria en Lima",
+      "cuerpo": "Fue el primer título continental de la selección paraguaya.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Historia sudamericana",
+      "cuerpo": "El torneo se disputó en Lima y quedó en la historia del fútbol de Paraguay.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Paraguay campeón del Campeonato Sudamericano de 1953 en Lima.\nEn la final de desempate derrotó 3-2 a Brasil para conseguir su primer título continental.",
+    "hashtags": [
+     "Paraguay",
+     "SelecciónParaguaya",
+     "CopaAmérica",
+     "Brasil",
+     "FútbolSudamericano"
+    ],
+    "datos_usados": [
+     "Paraguay ganó el Campeonato Sudamericano de 1953 en Lima",
+     "En el partido final de desempate le ganó 3-2 a Brasil",
+     "Fue el primer título continental de la selección paraguaya"
+    ]
+   },
+   "data": {
+    "tema": "Paraguay campeón en Lima 1953",
+    "facts": [
+     "Paraguay ganó el Campeonato Sudamericano de 1953, disputado en Lima.",
+     "En el partido final de desempate le ganó 3-2 a Brasil.",
+     "Fue el primer título continental de la selección paraguaya."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa América",
+    "foto": null,
+    "equipo": null,
+    "equipos": [],
+    "entity": "seleccion-paraguay",
+    "formato": "historia",
+    "fondos": [
+     "1953 South American Championship",
+     "Estadio Nacional Lima 1950s",
+     "Paraguay national football team 1953"
+    ],
+    "topic_key": "paraguay-sudamericano-1953"
+   },
+   "caption_ig": "Paraguay campeón del Campeonato Sudamericano de 1953 en Lima.\nEn la final de desempate derrotó 3-2 a Brasil para conseguir su primer título continental.\n\n🔖 Guardalo para después.\n\n#Paraguay #SelecciónParaguaya #CopaAmérica #Brasil #FútbolSudamericano\n\n📷 Foto (editada): autor desconocido (Public domain) · Wikimedia Commons",
+   "caption_fb": "Paraguay campeón del Campeonato Sudamericano de 1953 en Lima.\nEn la final de desempate derrotó 3-2 a Brasil para conseguir su primer título continental.\n\n🔖 Guardalo para después.\n\n#Paraguay #SelecciónParaguaya #CopaAmérica\n\n📷 Foto (editada): autor desconocido (Public domain) · Wikimedia Commons",
+   "ref": "E477",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-22/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-22/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-22/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_paraguay-sudamericano-1953_2026-12-22/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-paraguay-sudamericano-1953-2026-12-22/1-1797948138.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-paraguay-sudamericano-1953-2026-12-22/2-1797948140.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-paraguay-sudamericano-1953-2026-12-22/3-1797948142.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-paraguay-sudamericano-1953-2026-12-22/4-1797948144.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e477c5b9fe66",
+   "approval_msg_id": 1682,
+   "approval_sent_at": "2026-12-22T14:02:29Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4710,19 +4831,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32666-E+7uHZ/28hB8ZN6zKjtUaHoszWI\"",
-   "modified": "Tue, 22 Dec 2026 13:50:10 GMT",
+   "etag": "W/\"32666-3Gjg0nvORXYbmchkqESI4dicKMk\"",
+   "modified": "Tue, 22 Dec 2026 13:58:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2351-UVHv8t0Hk1rRB9E78dVY62AlMyw\"",
+   "etag": "W/\"239b-Qqx9I7ZD+66HMPWi0e/v2cNAB7c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "marca": {
@@ -4730,7 +4851,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "as": {
@@ -4738,7 +4859,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "espn": {
@@ -4754,15 +4875,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"407b-BVGzQZuY9ASj/CnqiSOMpNemksA\"",
+   "etag": "W/\"4079-E3GISkP/j5Y0kkkpaQdzGLOrR1Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4770,7 +4891,7 @@
    "modified": "Tue, 22 Dec 2026 13:31:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4778,23 +4899,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"195c2-oy0WTgnKKI4lJyVP1Rgjgnmn4wY\"",
-   "modified": "Tue, 22 Dec 2026 13:49:07 GMT",
+   "etag": "W/\"195c2-q5LVNVlI4RwTgTG1TsqipsLePkg\"",
+   "modified": "Tue, 22 Dec 2026 14:00:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"70a7f-YHQZMwPl9pNbqd7RIjQi+FgtdXw\"",
-   "modified": "Tue, 22 Dec 2026 13:46:57 GMT",
+   "etag": "W/\"70a7f-4gnDmc+MUQNI2Sx1WfdwI++7uvo\"",
+   "modified": "Tue, 22 Dec 2026 13:52:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -4802,7 +4923,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T13:50:38Z",
+   "last_try_at": "2026-12-22T14:00:44Z",
    "alerted": false
   }
  },
@@ -5235,11 +5356,11 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18,
-    "redaccion": 3
+    "clasificacion": 19,
+    "redaccion": 5
    },
    "gemini-3.8-flash": {
-    "redaccion": 5
+    "redaccion": 8
    }
   },
   "agotado": {},
@@ -5397,49 +5518,6 @@
   }
  ],
  "ai_cache": {
-  "8c5ed807b25f56216b6f5ed5ce5a4483e484adf7": {
-   "at": "2026-12-16T13:46:58.853797+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Histórico Messi en la MLS",
-      "cuerpo": "El capitán del Inter de Miami fue elegido por tercera vez consecutiva como el mejor jugador de la liga estadounidense.",
-      "dato_destacado": "Tercera vez consecutiva"
-     },
-     {
-      "titulo": "Botín de Oro y números",
-      "cuerpo": "A sus 39 años sumó 26 goles y 17 asistencias, quedándose con el Botín de Oro de la temporada.",
-      "dato_destacado": "26 goles y 17 asistencias"
-     },
-     {
-      "titulo": "Récords en la liga",
-      "cuerpo": "Es el primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas.",
-      "dato_destacado": "40 contribuciones de gol"
-     },
-     {
-      "titulo": "El futuro del diez",
-      "cuerpo": "Declaró que a estas alturas tiene que pensar año a año para volver a disfrutar y prepararse de la mejor manera.",
-      "dato_destacado": "Pensar año a año"
-     }
-    ],
-    "caption": "Lionel Messi fue elegido mejor jugador de la MLS por tercera vez consecutiva.\nA sus 39 años, el capitán del Inter de Miami sumó 26 goles y 17 asistencias para quedarse con el Botín de Oro. El argentino además se convirtió en el primer futbolista de la historia en lograr al menos 40 contribuciones de gol en sus primeras tres temporadas.",
-    "hashtags": [
-     "LionelMessi",
-     "MLS",
-     "InterMiami",
-     "FútbolEstadounidense",
-     "BotínDeOro"
-    ],
-    "datos_usados": [
-     "El capitán del Inter de Miami sumó 26 goles y 17 asistencias en la temporada",
-     "A sus 39 años se quedó con el Botín de Oro de la liga estadounidense",
-     "Messi declaró que piensa año a año para volver a disfrutar y prepararse de la mejor manera",
-     "Elegido por tercera vez consecutiva como mejor jugador de la Major League Soccer",
-     "Primer futbolista de la historia en conseguir al menos 40 contribuciones de gol en sus primeras tres temporadas"
-    ]
-   }
-  },
   "de1a28ebe4b552337d0e5f04ac30cb7333a04f77": {
    "at": "2026-12-16T21:02:06.307561+00:00",
    "pieza": {
@@ -6877,20 +6955,51 @@
      "Información de D10"
     ]
    }
+  },
+  "3679894c73b3631ac8ba7398f77bc73647ff3be3": {
+   "at": "2026-12-22T14:02:12.391480+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El primer título continental",
+      "cuerpo": "Paraguay ganó el Campeonato Sudamericano de 1953 disputado en Lima.",
+      "dato_destacado": "1953"
+     },
+     {
+      "titulo": "La gran final",
+      "cuerpo": "En el partido final de desempate le ganó 3-2 a Brasil.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "Gloria en Lima",
+      "cuerpo": "Fue el primer título continental de la selección paraguaya.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Historia sudamericana",
+      "cuerpo": "El torneo se disputó en Lima y quedó en la historia del fútbol de Paraguay.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Paraguay campeón del Campeonato Sudamericano de 1953 en Lima.\nEn la final de desempate derrotó 3-2 a Brasil para conseguir su primer título continental.",
+    "hashtags": [
+     "Paraguay",
+     "SelecciónParaguaya",
+     "CopaAmérica",
+     "Brasil",
+     "FútbolSudamericano"
+    ],
+    "datos_usados": [
+     "Paraguay ganó el Campeonato Sudamericano de 1953 en Lima",
+     "En el partido final de desempate le ganó 3-2 a Brasil",
+     "Fue el primer título continental de la selección paraguaya"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Trinidense: Marcos Gómez, cerca de la Cruz amarilla",
-   "at": "2026-12-20T13:51:00Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La interacción entre Aguirre y un fan del Valencia con el fantasy de por medio: la reacción del mexicano no tiene pérdida",
-   "at": "2026-12-20T13:51:00Z",
-   "status": "descartada"
-  },
   {
    "title": "Las claves de la elogiada gestión táctica de Flick en un Barça con diez",
    "at": "2026-12-20T14:00:50Z",
@@ -9810,6 +9919,16 @@
    "title": "Supremo español confirma la condena a Rubiales por beso a jugadora no consentido",
    "at": "2026-12-22T13:50:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Se confirmó la condena a Luis Rubiales por el caso Jenni Hermoso",
+   "at": "2026-12-22T14:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine Yamal, con la camiseta de Boca: la lista de figuras mundiales seducida por el azul y oro",
+   "at": "2026-12-22T14:00:44Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10072,6 +10191,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-20T12:40:38Z"
+    },
+    {
+     "key": "MONITOR:recoleta:fichajes:20261222",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-22T11:20:34Z"
     }
    ],
    "agenda": [
@@ -10701,7 +10826,11 @@
   "Pride in London 2016 - Gay Gooners in the parade passing Trafalgar Square.png": "2026-12-21",
   "Estadio arsenal inaug 1964.jpg": "2026-12-21",
   "Estadio Municipal Leonel Sánchez Lineros, Recoleta, Santiago 20230325 05.jpg": "2026-12-22",
-  "Estadio Municipal Leonel Sánchez Lineros, Recoleta, Santiago 20230325 06.jpg": "2026-12-22"
+  "Estadio Municipal Leonel Sánchez Lineros, Recoleta, Santiago 20230325 06.jpg": "2026-12-22",
+  "Brasil v Paraguay, Estadio, 1954-03-27 (567) 01.jpg": "2026-12-22",
+  "Chile v Paraguay, Estadio, 1954-02-27 (563) 08.jpg": "2026-12-22",
+  "Chile v Paraguay, Estadio, 1954-02-27 (563) 07.jpg": "2026-12-22",
+  "Paraguay en el Sudamericano 1953, Estadio, 1955-02-26 (615).jpg": "2026-12-22"
  },
  "visual_feedback": {
   "partido": {
