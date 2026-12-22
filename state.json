@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T16:50:44Z",
+ "updated_at": "2026-12-22T17:01:01Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
+  "approvals_sent": 3,
   "news_classified": 59
  },
  "tasks": {
@@ -36,7 +36,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-21",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -86,7 +86,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-21",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3211,6 +3211,134 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "HIST:olimpia-tres-libertadores:2026-12-22": {
+   "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-22",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-22T17:00:48Z",
+   "updated_at": "2026-12-22T17:00:52Z",
+   "title": "Olimpia y sus tres Libertadores",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-22T18:30:00Z",
+   "topic_key": "olimpia-tres-libertadores",
+   "entity": "club-olimpia",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Olimpia es el club paraguayo con más Copas Libertadores.",
+      "cuerpo": "Comentá V o M y deslizá para ver la respuesta 👉",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "¡VERDAD!",
+      "cuerpo": "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Mirá esto",
+      "cuerpo": "En 2002 se consagró por penales ante São Caetano de Brasil.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La cifra",
+      "cuerpo": "Es el club paraguayo con más Copas Libertadores.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🤔 ¿Verdad o mentira?\n\n«Olimpia es el club paraguayo con más Copas Libertadores.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: CONMEBOL - historial de la Copa Libertadores",
+    "hashtags": [
+     "olimpia",
+     "verdadomentira",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "tema": "Olimpia y sus tres Libertadores",
+    "facts": [
+     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
+     "En 2002 se consagró por penales ante São Caetano de Brasil.",
+     "Es el club paraguayo con más Copas Libertadores."
+    ],
+    "fuente": "CONMEBOL - historial de la Copa Libertadores",
+    "foto": null,
+    "equipo": "Olimpia",
+    "equipos": [],
+    "entity": "club-olimpia",
+    "formato": "dato",
+    "fondos": [
+     "Club Olimpia supporters",
+     "Estadio Manuel Ferreira",
+     "Club Olimpia 2002",
+     "Estadio Defensores del Chaco"
+    ],
+    "topic_key": "olimpia-tres-libertadores",
+    "serie": "verdad_o_mentira",
+    "etiqueta": "¿Verdad o mentira?",
+    "vom": {
+     "afirmacion": "Olimpia es el club paraguayo con más Copas Libertadores.",
+     "es_verdad": true
+    }
+   },
+   "caption_ig": "🤔 ¿Verdad o mentira?\n\n«Olimpia es el club paraguayo con más Copas Libertadores.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: CONMEBOL - historial de la Copa Libertadores\n\n🔖 Guardalo para después.\n\n#olimpia #verdadomentira #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); Renato Patinhas (CC BY 3.0) · Wikimedia Commons",
+   "caption_fb": "🤔 ¿Verdad o mentira?\n\n«Olimpia es el club paraguayo con más Copas Libertadores.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: CONMEBOL - historial de la Copa Libertadores\n\n🔖 Guardalo para después.\n\n#olimpia #verdadomentira #fútbol\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); Renato Patinhas (CC BY 3.0) · Wikimedia Commons",
+   "ref": "8AB0",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-22/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-22/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-22/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_olimpia-tres-libertadores_2026-12-22/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-olimpia-tres-libertadores-2026-12-22/1-1797958852.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-olimpia-tres-libertadores-2026-12-22/2-1797958854.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-olimpia-tres-libertadores-2026-12-22/3-1797958856.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-olimpia-tres-libertadores-2026-12-22/4-1797958857.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "8ab08ae15304",
+   "approval_msg_id": 1691,
+   "approval_sent_at": "2026-12-22T17:01:01Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4333,19 +4461,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"329c9-bqEkgXgMa7I8oD1pJBnKBEuVrZQ\"",
-   "modified": "Tue, 22 Dec 2026 16:48:26 GMT",
+   "etag": "W/\"336d7-ur2grkXZPX4IT/01Oy4Pcwmo9Mo\"",
+   "modified": "Tue, 22 Dec 2026 16:56:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21e0-PP9fZPJPtUo69nXyR5rsKrPO9Xw\"",
+   "etag": "W/\"21e0-jq4soCof9GBd7U7IzCWxtgXn49Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "marca": {
@@ -4353,15 +4481,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bdee-hwoTKdd1FEmCJfgPOiz68iIJfoA\"",
+   "etag": "W/\"bdf7-wAQUD3/ROMRtkOmKzb102ISQ8g4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "espn": {
@@ -4377,15 +4505,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fb5-g1JUnBdP+qsribj/Fq0vAnjQqJ0\"",
+   "etag": "W/\"3fb7-dD0V0MK+mfywN/LoJwysQFEQB0U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4393,7 +4521,7 @@
    "modified": "Tue, 22 Dec 2026 16:30:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4401,31 +4529,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"196ae-4LbKvcBHXqy6I+cCEZHBZ79Z1NQ\"",
-   "modified": "Tue, 22 Dec 2026 16:46:02 GMT",
+   "etag": "W/\"1a3bc-P0OlseqlM10o/qsmTuo48S6ryx8\"",
+   "modified": "Tue, 22 Dec 2026 16:58:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"77a60-cbI1gZ/+QWt7Qcr8mmXWpY8i0u4\"",
-   "modified": "Tue, 22 Dec 2026 16:48:51 GMT",
+   "etag": "W/\"73eda-h8LTbijBrL/QeU6Nz4ixeCHdJ8U\"",
+   "modified": "Tue, 22 Dec 2026 16:59:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 0,
+   "fail_count": 1,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:50:39Z",
+   "last_try_at": "2026-12-22T17:00:37Z",
    "alerted": false
   }
  },
@@ -6502,16 +6630,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "El campeón descansa: vacaciones y el plan de Ponzio para el inicio de la pretemporada de River",
-   "at": "2026-12-20T16:50:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oficial: Cristian Pavón es refuerzo de Talleres de Córdoba",
-   "at": "2026-12-20T16:50:52Z",
-   "status": "pendiente"
-  },
   {
    "title": "Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo",
    "at": "2026-12-20T17:00:42Z",
@@ -9356,6 +9474,11 @@
    "title": "¿Cuándo se jugarán los clásicos en 2027?",
    "at": "2026-12-22T16:50:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "Polémica en Limpio por separación de seleccionado",
+   "at": "2026-12-22T17:00:39Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9402,6 +9525,12 @@
      "r": "no",
      "motivo": "tema",
      "at": "2026-12-21T20:10:42Z"
+    },
+    {
+     "key": "HIST:paraguay-sudamericano-1953:2026-12-22",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-22T14:30:43Z"
     }
    ],
    "dato_curioso": [
@@ -10257,7 +10386,10 @@
   "Brasil v Paraguay, Estadio, 1954-03-27 (567) 01.jpg": "2026-12-22",
   "Chile v Paraguay, Estadio, 1954-02-27 (563) 08.jpg": "2026-12-22",
   "Chile v Paraguay, Estadio, 1954-02-27 (563) 07.jpg": "2026-12-22",
-  "Paraguay en el Sudamericano 1953, Estadio, 1955-02-26 (615).jpg": "2026-12-22"
+  "Paraguay en el Sudamericano 1953, Estadio, 1955-02-26 (615).jpg": "2026-12-22",
+  "Patinhas esteve aqui - Estadio do Olimpia 7 - panoramio.jpg": "2026-12-22",
+  "Patinhas esteve aqui - Estadio do Olimpia 4 - panoramio.jpg": "2026-12-22",
+  "Patinhas esteve aqui - Estadio do Olimpia 1 - panoramio.jpg": "2026-12-22"
  },
  "visual_feedback": {
   "partido": {
