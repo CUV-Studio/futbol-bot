@@ -4317,13 +4317,13 @@
   "HIST:jornada-2026-12-20:2026-12-21": {
    "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-22T00:11:14Z",
-   "updated_at": "2026-12-22T00:11:19Z",
+   "updated_at": "2026-12-22T02:21:14Z",
    "title": "Los números de la jornada",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2026-12-22T01:30:00Z",
+   "expires_at": "2026-12-22T08:20:57Z",
    "topic_key": "jornada-2026-12-20",
    "entity": null,
    "template": "historia",
@@ -4403,14 +4403,19 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18138765784651712",
+    "18138765820651712",
+    "18138765847651712",
+    "18138765898651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-21",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -4422,11 +4427,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "b7bded7fa2d8",
    "approval_msg_id": 1664,
    "approval_sent_at": "2026-12-22T00:11:29Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-22T02:20:57Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -11403,7 +11408,7 @@
    "last": "2026-12-21"
   }
  },
- "tg_update_offset": 960378618,
+ "tg_update_offset": 960378619,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -11545,7 +11550,7 @@
    "otro": 0
   },
   "club": {
-   "ok": 9,
+   "ok": 10,
    "foto": 0,
    "otro": 10
   },
