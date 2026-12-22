@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:11:29Z",
+ "updated_at": "2026-12-22T00:20:37Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 2,
   "published_high_post": 1,
   "last_published_at": "2026-12-21T23:21:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.05166,
+  "ia_costo_lista_usd": 0.052831,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 61
+  "news_classified": 63
  },
  "tasks": {
   "maintenance": {
@@ -5511,19 +5511,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3958f-iXs+deJelCCGI+K9cBT4q+Arpxk\"",
-   "modified": "Tue, 22 Dec 2026 00:07:19 GMT",
+   "etag": "W/\"3958f-wEqQxzvzvz697FETNfJJIMV3Avo\"",
+   "modified": "Tue, 22 Dec 2026 00:12:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b5-LGHmQ2dZUBPPStD0T0fk9n3zhLM\"",
+   "etag": "W/\"237e-Oly1BuWEqSYrvwnJ333P8syR4dw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "marca": {
@@ -5531,15 +5531,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a77a-xLtEaYfF2XAYFZypYKgeqLTIMRU\"",
+   "etag": "W/\"a782-KjCneAO582OI9hlr3MPIdUsEGEY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "espn": {
@@ -5555,7 +5555,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "as_int": {
@@ -5563,7 +5563,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5571,7 +5571,7 @@
    "modified": "Tue, 22 Dec 2026 00:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5579,23 +5579,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cdfa-zIyexnVRgUIrqQn+9yyvrLAcYB8\"",
-   "modified": "Tue, 22 Dec 2026 00:09:47 GMT",
+   "etag": "W/\"1cdfa-z5rFl6M/Llzic8j3+wAG5w+yHp8\"",
+   "modified": "Tue, 22 Dec 2026 00:20:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88dde-p87Qep2MFni5nFyVXf8pcDOODhU\"",
-   "modified": "Tue, 22 Dec 2026 00:08:51 GMT",
+   "etag": "W/\"8942e-vkgRFVV3eVGDrN6FN2SulM33OK4\"",
+   "modified": "Tue, 22 Dec 2026 00:20:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5603,7 +5603,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T00:10:59Z",
+   "last_try_at": "2026-12-22T00:20:33Z",
    "alerted": false
   }
  },
@@ -6036,7 +6036,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
+    "clasificacion": 37,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -10757,6 +10757,26 @@
   {
    "title": "One rushed and one overturned - Aston Villa's red card chaos",
    "at": "2026-12-22T00:10:59Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Juicio por Maradona: Burlando le adelantó a Olé las posibles sentencias para los seis acusados",
+   "at": "2026-12-22T00:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Di Carlo, Francescoli y Ponzio hablarán en conferencia de prensa",
+   "at": "2026-12-22T00:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sofía Cairó con Olé en los Olimpia: \"Lo que estamos viviendo con Las Leonas es una locura\"",
+   "at": "2026-12-22T00:20:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El guiño inesperado de Vinicius a Boca por la  histórica camiseta que usó Tevez",
+   "at": "2026-12-22T00:20:33Z",
    "status": "descartada"
   }
  ],
