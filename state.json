@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:22:00Z",
+ "updated_at": "2026-12-22T02:30:55Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 3,
   "published_high_post": 1,
   "last_published_at": "2026-12-22T02:21:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0542,
+  "ia_costo_lista_usd": 0.054958,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 66
+  "news_classified": 67
  },
  "tasks": {
   "maintenance": {
@@ -71,7 +71,7 @@
    "last_attempt_at": null
   },
   "daily_summary": {
-   "last_done_date_py": "2026-12-20",
+   "last_done_date_py": "2026-12-21",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -5512,24 +5512,36 @@
     "motivo": "tema",
     "nota": "",
     "bloqueado": true
+   },
+   {
+    "key": "HIST:jornada-2026-12-20:2026-12-21",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Los números de la jornada",
+    "r": "ok",
+    "at": "2026-12-22T02:20:57Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "jornada-2026-12-20",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-16OtKHsxaR19UXUECU7chTiXOTM\"",
-   "modified": "Tue, 22 Dec 2026 02:15:51 GMT",
+   "etag": "W/\"3740a-CL26USeEPAYDxwMLCgu0BIvqt5I\"",
+   "modified": "Tue, 22 Dec 2026 02:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20ca-aMtk6WvEz8FigHWv13IlAZliMaI\"",
+   "etag": "W/\"20d5-s2LzKq7mieDYcpY1XgNrfRTKL28\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "marca": {
@@ -5537,15 +5549,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a77a-xLtEaYfF2XAYFZypYKgeqLTIMRU\"",
+   "etag": "W/\"a782-KjCneAO582OI9hlr3MPIdUsEGEY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "espn": {
@@ -5561,7 +5573,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "as_int": {
@@ -5569,7 +5581,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5577,7 +5589,7 @@
    "modified": "Tue, 22 Dec 2026 01:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "bbc": {
@@ -5585,31 +5597,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-A3ZqNUyjrh8ZSx4955TXQxQwLcw\"",
-   "modified": "Tue, 22 Dec 2026 02:19:26 GMT",
+   "etag": "W/\"1c191-V+C+qqTV1rGmPKP81u0XE5wltIM\"",
+   "modified": "Tue, 22 Dec 2026 02:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8930a-xgzKeo6T7DpE+aBrTTgGuG952C4\"",
-   "modified": "Tue, 22 Dec 2026 02:20:03 GMT",
+   "etag": "W/\"8930a-JzhgYg3h3LdZ2OXKDNGea8XXDfE\"",
+   "modified": "Tue, 22 Dec 2026 02:27:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 2,
+   "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:21:41Z",
+   "last_try_at": "2026-12-22T02:30:41Z",
    "alerted": false
   }
  },
@@ -6042,7 +6054,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 38,
+    "clasificacion": 39,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -10644,6 +10656,11 @@
    "title": "El jugador que rescindió su contrato con Vélez",
    "at": "2026-12-22T02:10:54Z",
    "status": "descartada"
+  },
+  {
+   "title": "Premio especial a Juan Román Riquelme: Olimpia de Brillantes",
+   "at": "2026-12-22T02:30:41Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10716,6 +10733,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-19T12:20:29Z"
+    },
+    {
+     "key": "HIST:jornada-2026-12-20:2026-12-21",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-22T02:20:57Z"
     }
    ],
    "resultado": [
