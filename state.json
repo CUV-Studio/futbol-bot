@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:00:47Z",
+ "updated_at": "2026-12-22T03:10:57Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.001104,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 2
  },
  "tasks": {
   "maintenance": {
@@ -4965,19 +4965,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-Aiyje2AmeuFwRUrRznjNCqj889g\"",
-   "modified": "Tue, 22 Dec 2026 02:59:29 GMT",
+   "etag": "W/\"3740a-U9G9LlSr5BTQ865Kknh3dDrfdnM\"",
+   "modified": "Tue, 22 Dec 2026 03:03:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20a7-KHJVVPAzOQhvheRJaemn/llbdnk\"",
+   "etag": "W/\"20a7-9Czg8fDNRAjkeju7rufm5rSnhn4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -4985,7 +4985,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "as": {
@@ -4993,7 +4993,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -5009,7 +5009,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5017,7 +5017,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5025,7 +5025,7 @@
    "modified": "Tue, 22 Dec 2026 01:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5033,23 +5033,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-1qhkvjtB0EDPKcDy5wI/h0gh8Sk\"",
-   "modified": "Tue, 22 Dec 2026 02:56:06 GMT",
+   "etag": "W/\"1c191-fxDI50J4A+JfjaZLS3QTpmlk+C0\"",
+   "modified": "Tue, 22 Dec 2026 03:05:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8930a-pEvIQ4VOjL991dlx8GNo3OGxW98\"",
-   "modified": "Tue, 22 Dec 2026 02:53:34 GMT",
+   "etag": "W/\"749b6-SztSkvAS26g2qCSJZLx+wqbX1Jc\"",
+   "modified": "Tue, 22 Dec 2026 03:07:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5057,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T03:00:43Z",
+   "last_try_at": "2026-12-22T03:10:36Z",
    "alerted": false
   }
  },
@@ -5490,7 +5490,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 41,
+    "clasificacion": 43,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -10117,6 +10117,31 @@
    "title": "Inter Miami y Messi conocen rival y el camino en la Concachampions 2027, uno de los pocos torneos que Leo no pudo ganar",
    "at": "2026-12-22T02:49:22Z",
    "status": "descartada"
+  },
+  {
+   "title": "El español Martínez es seleccionador de EE. UU.",
+   "at": "2026-12-22T03:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bittar: “Gatito tiene un año más de contrato”",
+   "at": "2026-12-22T03:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Invirtieron más de USD 96 millones",
+   "at": "2026-12-22T03:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Transferido en USD 4 millones",
+   "at": "2026-12-22T03:10:36Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "Jean Fernandes pide perdón",
+   "at": "2026-12-22T03:10:36Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10612,7 +10637,30 @@
    "n": 2
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Transferido en USD 4 millones",
+   "at": "2026-12-22T03:10:36Z",
+   "feeds": [
+    "lanacion"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "México"
+   ],
+   "item": {
+    "feed": "lanacion",
+    "title": "Transferido en USD 4 millones",
+    "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/22/transferido-en-usd-4-millones/",
+    "canonical": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/22/transferido-en-usd-4-millones",
+    "summary": "El defensor paraguayo realizó las pruebas y ya se instaló en México para seguir su carrera.",
+    "published": "2026-12-22T03:02:00Z",
+    "trusted": false,
+    "weight": 1.1
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-21T18:10:01Z",
   "2026-12-21T18:20:55Z"
