@@ -2814,13 +2814,13 @@
   "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5": {
    "dedupe_key": "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-22T22:52:12Z",
-   "updated_at": "2026-12-22T22:52:18Z",
+   "updated_at": "2026-12-22T23:10:53Z",
    "title": "1-2: El Lazio de Gattuso gana la Supercoppa al Inter y ya es una realidad",
    "priority_score": 85,
    "high": false,
-   "expires_at": "2026-12-23T04:09:23Z",
+   "expires_at": "2026-12-23T05:10:38Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -2894,14 +2894,18 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18139008580651712",
+    "18139008601651712",
+    "18139008634651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-22",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2913,11 +2917,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "5f23ca0c897c",
    "approval_msg_id": 1714,
    "approval_sent_at": "2026-12-22T22:52:25Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-22T23:10:38Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -2934,7 +2938,7 @@
    "title": "Romerito, el paraguayo que eligió Pelé",
    "priority_score": 45,
    "high": false,
-   "expires_at": "2026-12-23T02:00:00Z",
+   "expires_at": "2026-12-23T05:10:38Z",
    "topic_key": "romerito-fifa-100",
    "entity": "jugador-romerito",
    "template": "historia",
@@ -3085,11 +3089,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "d1f6e1d485cb",
    "approval_msg_id": 1728,
    "approval_sent_at": "2026-12-22T23:01:23Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-22T23:10:38Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -4244,6 +4248,25 @@
     ],
     "feeds": [
      "ole"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
+    "pilar": "NOTICIA",
+    "titulo": "Revancha de Gattuso",
+    "r": "no",
+    "at": "2026-12-22T23:00:45Z",
+    "ents": [
+     "lazio",
+     "inter",
+     "gennaro gattuso",
+     "gustav isaksen"
+    ],
+    "feeds": [
+     "as"
     ],
     "topic": "",
     "motivo": "",
@@ -9765,7 +9788,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378626,
+ "tg_update_offset": 960378628,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9930,7 +9953,7 @@
    "otro": 12
   },
   "persona": {
-   "ok": 3,
+   "ok": 5,
    "foto": 0,
    "otro": 1
   },
