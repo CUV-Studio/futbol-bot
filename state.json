@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T14:14:50Z",
+ "updated_at": "2026-12-22T14:20:45Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T11:21:04Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.029241,
+  "ia_costo_lista_usd": 0.030044,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 41
+  "news_classified": 42
  },
  "tasks": {
   "maintenance": {
@@ -4437,19 +4437,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"32a90-xRGgoaR5JtERJ+C3IUrdgwZPrmI\"",
-   "modified": "Tue, 22 Dec 2026 14:13:30 GMT",
+   "etag": "W/\"33a1b-YK8/wtFdYy9c4SJi2uuUTi8L43o\"",
+   "modified": "Tue, 22 Dec 2026 14:19:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"239b-qLhrVKgaXIOkY6xV5pZsmaU7TE0\"",
+   "etag": "W/\"2237-pU4RohtHS6L9RoElHvH4mHNXURk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "marca": {
@@ -4457,7 +4457,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "as": {
@@ -4465,7 +4465,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "espn": {
@@ -4481,7 +4481,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "as_int": {
@@ -4489,7 +4489,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4497,7 +4497,7 @@
    "modified": "Tue, 22 Dec 2026 14:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4505,15 +4505,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"18c7f-xqQbEHqQkoJ/R5jp5fL4lCbVi5g\"",
-   "modified": "Tue, 22 Dec 2026 14:13:34 GMT",
+   "etag": "W/\"18c7f-HXBrtX01zjHB/+QzfycNgfaKl1Q\"",
+   "modified": "Tue, 22 Dec 2026 14:19:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "lanacion": {
@@ -4521,7 +4521,7 @@
    "modified": "Tue, 22 Dec 2026 14:14:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -4529,7 +4529,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T14:14:46Z",
+   "last_try_at": "2026-12-22T14:20:38Z",
    "alerted": false
   }
  },
@@ -4962,7 +4962,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 20,
+    "clasificacion": 21,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -6606,16 +6606,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "El histórico récord que igualó Santiago Beltrán en el arco de River en Córdoba",
-   "at": "2026-12-20T14:20:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los futbolistas que se marchan del 2 de Mayo",
-   "at": "2026-12-20T14:20:28Z",
-   "status": "descartada"
-  },
   {
    "title": "Spinelli seguirá en el Brasileirao: ¿cuál será el nuevo club del delantero dirigido por Maradona en Gimnasia y que huyó de la guerra de Ucrania?",
    "at": "2026-12-20T14:30:41Z",
@@ -9529,6 +9519,21 @@
   {
    "title": "El crack caído en desgracia que pasa revisión y jugará con Salah",
    "at": "2026-12-22T14:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Doncic lanza becas para combatir el abandono en el deporte juvenil",
+   "at": "2026-12-22T14:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca renovó el contrato a un jugador que el Vasco considera importante para 2027",
+   "at": "2026-12-22T14:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De rivales a socios: Courtois se sumó al proyecto del Kun Agüero en el pádel",
+   "at": "2026-12-22T14:20:38Z",
    "status": "descartada"
   }
  ],
