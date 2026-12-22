@@ -1,18 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T16:32:26Z",
+ "updated_at": "2026-12-22T16:43:17Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-22T14:31:20Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.039394,
+  "ia_costo_lista_usd": 0.043069,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:263db09d8c8f48c440aafe28b4c90234da5d0493",
+    "reason": "redacción: NEWS:263db09d8c8f48c440aafe28b4c90234da5d0493: nombres que no están en la fuente: Presente"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 58
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -4328,11 +4333,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"329c9-2owO2n7QAFjWh3LT4o3DxEuW4hY\"",
-   "modified": "Tue, 22 Dec 2026 16:30:56 GMT",
+   "etag": "W/\"329c9-4Pdoi/ck809ceiAL+rHQBFUmE0s\"",
+   "modified": "Tue, 22 Dec 2026 16:38:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "ole": {
@@ -4340,7 +4345,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "marca": {
@@ -4348,15 +4353,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be5a-pYuE18oZGULLrzGormvCcmMFkgM\"",
+   "etag": "W/\"be5b-T8ucWhb3U1GvplJqUZSZMhvcv68\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "espn": {
@@ -4372,15 +4377,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4044-OCYwqy3RqO7eHonDIcXMHYoDM1A\"",
+   "etag": "W/\"4104-XRSeq5Gvdoj2uvRIfke1o10UH24\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4388,7 +4393,7 @@
    "modified": "Tue, 22 Dec 2026 16:30:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4396,23 +4401,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"196ae-MFII2nPQ5d/P/ap/P0/6woYiy6Y\"",
-   "modified": "Tue, 22 Dec 2026 16:32:10 GMT",
+   "etag": "W/\"196ae-EN6e6L8cgzWSP2Ds/bGCwKcTMO4\"",
+   "modified": "Tue, 22 Dec 2026 16:39:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"75f2f-ueMss0iCT09CgpcPPL8nWb+iemc\"",
-   "modified": "Tue, 22 Dec 2026 16:27:33 GMT",
+   "etag": "W/\"790ed-K3BMdMMRPJNbgqtOyF9FHmEAb8Y\"",
+   "modified": "Tue, 22 Dec 2026 16:39:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -4420,7 +4425,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T16:32:06Z",
+   "last_try_at": "2026-12-22T16:40:38Z",
    "alerted": false
   }
  },
@@ -4478,7 +4483,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-21T01:11:02Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-20"
@@ -4853,11 +4858,11 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 34,
-    "redaccion": 5
+    "clasificacion": 36,
+    "redaccion": 7
    },
    "gemini-3.8-flash": {
-    "redaccion": 8
+    "redaccion": 14
    }
   },
   "agotado": {},
@@ -6497,41 +6502,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Nottingham Forest vs Everton, jornada 16 de Premier League",
-   "at": "2026-12-20T16:39:13Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arsenal - Manchester United, en directo",
-   "at": "2026-12-20T16:39:13Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Llorente rompió, con un golazo en Balaídos, una sequía liguera de 847 días",
-   "at": "2026-12-20T16:39:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Delap y Ndoye dan al Nottingham Forest un triunfo sufrido ante el Everton",
-   "at": "2026-12-20T16:39:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "No habrá denuncia a Joao Cancelo por las gafas en la celebración de su gol",
-   "at": "2026-12-20T16:39:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Girona, mucho más que una cuestión de banquillo",
-   "at": "2026-12-20T16:39:16Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Crystal Palace tira por tierra la ventaja ante el Sunderland",
-   "at": "2026-12-20T16:39:16Z",
-   "status": "descartada"
-  },
   {
    "title": "El campeón descansa: vacaciones y el plan de Ponzio para el inicio de la pretemporada de River",
    "at": "2026-12-20T16:50:52Z",
@@ -9371,6 +9341,16 @@
    "title": "Dro pide sitio",
    "at": "2026-12-22T16:32:06Z",
    "status": "descartada"
+  },
+  {
+   "title": "Kerr to rejoin Chelsea - just six months after leaving",
+   "at": "2026-12-22T16:40:56Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Kerr to rejoin Chelsea - just six months after leaving",
+   "at": "2026-12-22T16:40:38Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
