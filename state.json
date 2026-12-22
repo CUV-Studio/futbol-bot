@@ -13,6 +13,10 @@
    {
     "key": "NEWS:263db09d8c8f48c440aafe28b4c90234da5d0493",
     "reason": "redacción: NEWS:263db09d8c8f48c440aafe28b4c90234da5d0493: nombres que no están en la fuente: Presente"
+   },
+   {
+    "key": "HIST:olimpia-tres-libertadores:2026-12-22",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -3215,9 +3219,9 @@
   "HIST:olimpia-tres-libertadores:2026-12-22": {
    "dedupe_key": "HIST:olimpia-tres-libertadores:2026-12-22",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-22T17:00:48Z",
-   "updated_at": "2026-12-22T17:00:52Z",
+   "updated_at": "2026-12-22T17:10:33Z",
    "title": "Olimpia y sus tres Libertadores",
    "priority_score": 40,
    "high": false,
@@ -3322,17 +3326,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "8ab08ae15304",
    "approval_msg_id": 1691,
    "approval_sent_at": "2026-12-22T17:01:01Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-22T17:10:32Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -10247,7 +10251,7 @@
    "last": "2026-12-21"
   }
  },
- "tg_update_offset": 960378621,
+ "tg_update_offset": 960378622,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10400,7 +10404,7 @@
   "club": {
    "ok": 10,
    "foto": 0,
-   "otro": 10
+   "otro": 11
   },
   "bosquejo": {
    "ok": 23,
