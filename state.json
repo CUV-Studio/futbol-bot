@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:40:53Z",
+ "updated_at": "2026-12-22T02:49:35Z",
  "daily": {
   "date_py": "2026-12-21",
   "published_count": 3,
   "published_high_post": 1,
   "last_published_at": "2026-12-22T02:21:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.056165,
+  "ia_costo_lista_usd": 0.056953,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 69
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -5529,19 +5529,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-XyXsFPs7It0IEpLFQQzuY5nrmeg\"",
-   "modified": "Tue, 22 Dec 2026 02:38:28 GMT",
+   "etag": "W/\"3740a-EJdfm5E81eRZYwf1gKZyWepS18M\"",
+   "modified": "Tue, 22 Dec 2026 02:45:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2073-REhLvoJMx8VFiAb8TQgh6UKD0fE\"",
+   "etag": "W/\"20a7-7mjPoM7JItQvCCPc/Ie7Szcxjqc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "marca": {
@@ -5549,7 +5549,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "as": {
@@ -5557,7 +5557,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "espn": {
@@ -5573,7 +5573,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "as_int": {
@@ -5581,7 +5581,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5589,7 +5589,7 @@
    "modified": "Tue, 22 Dec 2026 01:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "bbc": {
@@ -5597,23 +5597,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-wMyJPf82NkWmzgSi6h0VXIwYU7o\"",
-   "modified": "Tue, 22 Dec 2026 02:37:47 GMT",
+   "etag": "W/\"1c191-F06WZtP84glH3JcQf6G4HhUxBIQ\"",
+   "modified": "Tue, 22 Dec 2026 02:49:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8930a-BGIwsmUIe4NstaYxXZwwwCNfInM\"",
-   "modified": "Tue, 22 Dec 2026 02:39:46 GMT",
+   "etag": "W/\"8930a-BJYrS5StdrM4OnacAAg4GvbMW4I\"",
+   "modified": "Tue, 22 Dec 2026 02:47:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   },
   "apf_news": {
@@ -5621,7 +5621,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T02:40:43Z",
+   "last_try_at": "2026-12-22T02:49:22Z",
    "alerted": false
   }
  },
@@ -6054,7 +6054,7 @@
   "dia": "2026-12-21",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 40,
+    "clasificacion": 41,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -10670,6 +10670,16 @@
   {
    "title": "Leandro Paredes ganó el Olimpia de Oro que lo consagró como el mejor deportista argentino del 2026",
    "at": "2026-12-22T02:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Juan Manuel Azconzábal fue oficializado como técnico de Central Córdoba junto a tres refuerzos",
+   "at": "2026-12-22T02:49:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Inter Miami y Messi conocen rival y el camino en la Concachampions 2027, uno de los pocos torneos que Leo no pudo ganar",
+   "at": "2026-12-22T02:49:22Z",
    "status": "descartada"
   }
  ],
