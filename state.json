@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T10:00:38Z",
+ "updated_at": "2026-12-22T10:05:25Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.012898,
+  "ia_costo_lista_usd": 0.013594,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 21
+  "news_classified": 22
  },
  "tasks": {
   "maintenance": {
@@ -4965,19 +4965,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-0GZc95pKIPEHywj64g2/uBVtFI0\"",
-   "modified": "Tue, 22 Dec 2026 09:59:31 GMT",
+   "etag": "W/\"3740a-gumzztgo/FY4yvBmrgFPQ6qduxY\"",
+   "modified": "Tue, 22 Dec 2026 10:02:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21eb-sL4nq8S40EYC4Wh+V2hk34/MMqI\"",
+   "etag": "W/\"21eb-UmDbmd/6zcrZskboJwVXTEWl294\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "marca": {
@@ -4985,15 +4985,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"a88c-y7yfuZT6iUxRIYN0c6v7b9xaydA\"",
+   "etag": "W/\"a88d-alyO01UfTlvvAZkG5ejG6YzRpEI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "espn": {
@@ -5009,7 +5009,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "as_int": {
@@ -5017,15 +5017,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5b3db9f80c15ed5d13241f9e10b699a5\"",
-   "modified": "Tue, 22 Dec 2026 09:30:17 GMT",
+   "etag": "W/\"1eabb6c60dd337fc553ec374b09f0a59\"",
+   "modified": "Tue, 22 Dec 2026 10:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "bbc": {
@@ -5033,15 +5033,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-YEMSM6RPZ6krNJk4rK+EYHPaIYY\"",
-   "modified": "Tue, 22 Dec 2026 09:59:57 GMT",
+   "etag": "W/\"1c191-gWEe8rAp6f9ipqpb1PHfUSVwXPA\"",
+   "modified": "Tue, 22 Dec 2026 10:05:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "lanacion": {
@@ -5049,7 +5049,7 @@
    "modified": "Tue, 22 Dec 2026 09:58:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5057,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T10:00:36Z",
+   "last_try_at": "2026-12-22T10:05:08Z",
    "alerted": false
   }
  },
@@ -5490,7 +5490,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 4
+    "clasificacion": 6
    }
   },
   "agotado": {},
@@ -7153,11 +7153,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Materazzi, a Zidane antes de recibir el cabezazo en la final del Mundial de Alemania 2006: \"Preferiría a tu hermana\"",
-   "at": "2026-12-20T10:00:45Z",
-   "status": "descartada"
-  },
   {
    "title": "Partidos de HOY, domingo 20 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
    "at": "2026-12-20T10:10:45Z",
@@ -10116,6 +10111,21 @@
   {
    "title": "Lleva 4M de visualizaciones solo en ‘X’: El Día Después capta uno de sus vídeos más históricos de largo con esta pareja del Levante",
    "at": "2026-12-22T10:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Imps lost £1.9m in League One title-winning season",
+   "at": "2026-12-22T10:05:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un club iraní, multado y sancionado con un partido sin mujeres en la grada",
+   "at": "2026-12-22T10:05:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La batalla por Foden: estos son los grandes que le quieren",
+   "at": "2026-12-22T10:05:08Z",
    "status": "descartada"
   }
  ],
