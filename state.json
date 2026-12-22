@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T09:20:44Z",
+ "updated_at": "2026-12-22T09:30:45Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011735,
+  "ia_costo_lista_usd": 0.012898,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 19
+  "news_classified": 21
  },
  "tasks": {
   "maintenance": {
@@ -4965,19 +4965,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3740a-RqxAiHu5KSiuA1ubSERm7bdrVg8\"",
-   "modified": "Tue, 22 Dec 2026 09:20:18 GMT",
+   "etag": "W/\"3740a-aT6WHaiXYMaj6pWskKDU+Onvg7g\"",
+   "modified": "Tue, 22 Dec 2026 09:26:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21eb-LdnG9wtY3LXRnE+0luMiZqldq6c\"",
+   "etag": "W/\"21eb-tK/om3Wpx714YDSilwC719ZIa+c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "marca": {
@@ -4985,7 +4985,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "as": {
@@ -4993,7 +4993,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "espn": {
@@ -5009,7 +5009,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "as_int": {
@@ -5017,15 +5017,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b28acc1da52a1999c9cbffd5fa6a478b\"",
-   "modified": "Tue, 22 Dec 2026 09:00:38 GMT",
+   "etag": "W/\"5b3db9f80c15ed5d13241f9e10b699a5\"",
+   "modified": "Tue, 22 Dec 2026 09:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "bbc": {
@@ -5033,23 +5033,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c191-N7ukAsB1dp2xmRzLlwWxTl4DdMQ\"",
-   "modified": "Tue, 22 Dec 2026 09:20:14 GMT",
+   "etag": "W/\"1c191-RcTXYsM0GBOAqSIja2Lb0eHCP7Q\"",
+   "modified": "Tue, 22 Dec 2026 09:26:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"748dc-O9CiotTwaamrfztASmCz2LRqNmw\"",
-   "modified": "Tue, 22 Dec 2026 09:17:49 GMT",
+   "etag": "W/\"748dc-Ik53qxjDU02rG33JK3L6UldCLEE\"",
+   "modified": "Tue, 22 Dec 2026 09:29:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5057,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T09:20:40Z",
+   "last_try_at": "2026-12-22T09:30:41Z",
    "alerted": false
   }
  },
@@ -5490,7 +5490,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 3
+    "clasificacion": 4
    }
   },
   "agotado": {},
@@ -7153,16 +7153,6 @@
  },
  "publish_blocked_until": "2026-12-21T19:20:55Z",
  "recent_titles": [
-  {
-   "title": "Arbeloa estalla: “Árbitros perfectos y sin errores... ¡los mejores!”",
-   "at": "2026-12-20T09:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "¿Tiene el Barça encarrilada ya LaLiga?",
-   "at": "2026-12-20T09:30:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Los 10 datos clave del Celta-Atlético de Madrid",
    "at": "2026-12-20T09:40:38Z",
@@ -10101,6 +10091,36 @@
   {
    "title": "Nueve campeones en tres años: no siempre ganan los mismos en el fútbol argentino",
    "at": "2026-12-22T09:19:17Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad se va de Navidad fuera de Europa: así queda la clasificación",
+   "at": "2026-12-22T09:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los tres intocables del Sabadell",
+   "at": "2026-12-22T09:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pau Sans, la sonrisa del gol en el Real Zaragoza",
+   "at": "2026-12-22T09:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Araujo, entre los jugadores que se apuntan a las vacaciones navideñas antes de tiempo",
+   "at": "2026-12-22T09:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Más premios para Pau Cubarsí y Alexia Putellas",
+   "at": "2026-12-22T09:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Barrios y Oblak ponen deberes a 2027",
+   "at": "2026-12-22T09:30:41Z",
    "status": "descartada"
   }
  ],
