@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T14:21:21Z",
+ "updated_at": "2026-12-23T14:30:45Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.032861,
+  "ia_costo_lista_usd": 0.033625,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 45
+  "news_classified": 46
  },
  "tasks": {
   "maintenance": {
@@ -3897,24 +3897,40 @@
     "topic": "romerito-fifa-100",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:0d82bc9b2dfeee09066293c61a4d8ef55ac55b46",
+    "pilar": "NOTICIA",
+    "titulo": "General Caballero JLM presenta modestos fichajes",
+    "r": "ok",
+    "at": "2026-12-23T14:20:37Z",
+    "ents": [
+     "general caballero"
+    ],
+    "feeds": [
+     "abc_deportes"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"350b2-O14Wu34GxTpI+7Jfg10Z8/2PhKs\"",
-   "modified": "Wed, 23 Dec 2026 14:13:47 GMT",
+   "etag": "W/\"36463-V6Da/I5n0owwgwBsplskb0eAX0M\"",
+   "modified": "Wed, 23 Dec 2026 14:28:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23a7-eGBDQXtwbVOlDngdaOydnfH3ekQ\"",
+   "etag": "W/\"23a8-yHOyDVA4KCm5qrSPqdnJ4p2DfpE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -3922,7 +3938,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "as": {
@@ -3930,7 +3946,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -3946,7 +3962,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "as_int": {
@@ -3954,15 +3970,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b21405d76bd778716aed16c6bd699936\"",
-   "modified": "Wed, 23 Dec 2026 14:00:29 GMT",
+   "etag": "W/\"3ead7a78af14fa2274854dc5e7a2dbfb\"",
+   "modified": "Wed, 23 Dec 2026 14:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -3970,23 +3986,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cf55-7LK4uqKOfm+7gtFRXZv5wqUZvL4\"",
-   "modified": "Wed, 23 Dec 2026 14:20:01 GMT",
+   "etag": "W/\"1cf55-Zx3YucPSilnRi82vbEBIVPrHkSY\"",
+   "modified": "Wed, 23 Dec 2026 14:24:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6b9c4-e62Cz/e2f/2AhFjahLDelMa+z9Y\"",
-   "modified": "Wed, 23 Dec 2026 14:20:19 GMT",
+   "etag": "W/\"6e9cb-iipHHfnkwJJWvLaRHlMIJ+GUgJs\"",
+   "modified": "Wed, 23 Dec 2026 14:27:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T14:21:05Z",
+   "last_try_at": "2026-12-23T14:30:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -4428,7 +4444,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 26,
+    "clasificacion": 27,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -8849,6 +8865,21 @@
   {
    "title": "¿Se le cierra un destino a Julián? El motivo por el que el PSG descartaría su fichaje",
    "at": "2026-12-23T14:21:05Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sigue la crisis en Corinthians: el plantel se negó a volver a entrenar",
+   "at": "2026-12-23T14:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La asignatura pendiente del Betis en las dos áreas",
+   "at": "2026-12-23T14:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El vídeo de Ester Expósito y el Real Madrid que se ha vuelto viral",
+   "at": "2026-12-23T14:30:37Z",
    "status": "descartada"
   }
  ],
