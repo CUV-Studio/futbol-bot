@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T16:01:10Z",
+ "updated_at": "2026-12-23T16:10:42Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T14:40:42Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.038987,
+  "ia_costo_lista_usd": 0.040115,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 54
+  "news_classified": 56
  },
  "tasks": {
   "maintenance": {
@@ -3918,19 +3918,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27ec7-JwQLudrIZjuj23KCrmBR2Y9zHTg\"",
-   "modified": "Wed, 23 Dec 2026 15:55:50 GMT",
+   "etag": "W/\"27587-G8KAlsQ/i09Og823zzmwAhrdIv8\"",
+   "modified": "Wed, 23 Dec 2026 16:09:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2448-EihyowwU+Wk+dGeBgPo8yhf9MF0\"",
+   "etag": "W/\"23bc-s7Nrv7KCnskUta7aXd3+wvzFibo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -3938,15 +3938,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b822-6drrpFqzPWR2gweqwwrSWOtssAI\"",
+   "etag": "W/\"b822-ROBKvhv2KzRkwNOo0VICIilps8c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -3962,7 +3962,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -3970,15 +3970,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4e744f174a589483617b298dbeb98e81\"",
-   "modified": "Wed, 23 Dec 2026 15:30:09 GMT",
+   "etag": "W/\"bb5ac4db1279a8b3bbc9f193e825e434\"",
+   "modified": "Wed, 23 Dec 2026 16:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -3986,23 +3986,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15df0-m8iHJHdl0XDI0Bs46RR0oT9hRv8\"",
-   "modified": "Wed, 23 Dec 2026 15:57:41 GMT",
+   "etag": "W/\"154b0-hxtGypoX4Ulhm58vpuhF5hvrYYk\"",
+   "modified": "Wed, 23 Dec 2026 16:08:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"718e7-ZYZBZVgtRAziU0/uTaOhvzFDyVU\"",
-   "modified": "Wed, 23 Dec 2026 15:56:51 GMT",
+   "etag": "W/\"71567-/cQz8yBwCw1mGkTp9BNSRKAgQpo\"",
+   "modified": "Wed, 23 Dec 2026 16:08:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:00:43Z",
+   "last_try_at": "2026-12-23T16:10:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -4444,7 +4444,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 34,
+    "clasificacion": 35,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -9025,6 +9025,31 @@
   {
    "title": "Sunderland's Brobbey suffers 'significant' injury setback",
    "at": "2026-12-23T16:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El borrado de River que recuperó su nivel en Brasil y está a seis partidos de dejar un importante ingreso",
+   "at": "2026-12-23T16:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Manchester City, con diez millones de euros a por Junior",
+   "at": "2026-12-23T16:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Salto de gigante de la Real Sociedad fuera de casa en un 2026 marcado por la Copa",
+   "at": "2026-12-23T16:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid volverá al trabajo el 30 de diciembre",
+   "at": "2026-12-23T16:10:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+   "at": "2026-12-23T16:10:36Z",
    "status": "descartada"
   }
  ],
