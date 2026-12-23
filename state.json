@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T15:50:37Z",
+ "updated_at": "2026-12-23T16:01:10Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T14:40:42Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.038249,
+  "ia_costo_lista_usd": 0.038987,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 53
+  "news_classified": 54
  },
  "tasks": {
   "maintenance": {
@@ -3918,19 +3918,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27ec7-UgGn9s1MwCs2nuizaCrtlTlC9hA\"",
-   "modified": "Wed, 23 Dec 2026 15:50:00 GMT",
+   "etag": "W/\"27ec7-JwQLudrIZjuj23KCrmBR2Y9zHTg\"",
+   "modified": "Wed, 23 Dec 2026 15:55:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"248f-4UhOrxhwRRojJxTogNVgyZxNv5Y\"",
+   "etag": "W/\"2448-EihyowwU+Wk+dGeBgPo8yhf9MF0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -3938,15 +3938,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b81e-2cf7GlxQ31akPvZHpmMmpLWdVWo\"",
+   "etag": "W/\"b822-6drrpFqzPWR2gweqwwrSWOtssAI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -3962,15 +3962,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3e6d-28/SRdsOYzu068nFF5UwKGsU+EU\"",
+   "etag": "W/\"3e6b-vCB4ohIqtD7cui8IQmkYYy2Ug/o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3978,7 +3978,7 @@
    "modified": "Wed, 23 Dec 2026 15:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3986,23 +3986,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"15df0-yTbWstp2/7RbgbAtKr6CkRqX8GU\"",
-   "modified": "Wed, 23 Dec 2026 15:45:03 GMT",
+   "etag": "W/\"15df0-m8iHJHdl0XDI0Bs46RR0oT9hRv8\"",
+   "modified": "Wed, 23 Dec 2026 15:57:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"70e0a-srDZDJwObXL9VpeHpzcbbZdRt7g\"",
-   "modified": "Wed, 23 Dec 2026 15:48:50 GMT",
+   "etag": "W/\"718e7-ZYZBZVgtRAziU0/uTaOhvzFDyVU\"",
+   "modified": "Wed, 23 Dec 2026 15:56:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T15:50:34Z",
+   "last_try_at": "2026-12-23T16:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4444,7 +4444,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 34,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -9015,6 +9015,16 @@
   {
    "title": "El informe de un ex ingeniero de Fórmula 1 sobre el rendimiento del Alpine en 2026: \"El coche no era rápido\"",
    "at": "2026-12-23T15:48:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Xabi Alonso, sin excusas por el presente del Chelsea: \"Nos habría gustado ser más regulares\"",
+   "at": "2026-12-23T16:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+   "at": "2026-12-23T16:00:43Z",
    "status": "descartada"
   }
  ],
