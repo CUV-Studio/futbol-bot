@@ -21,6 +21,10 @@
    {
     "key": "NEWS:46c3c732b3a2eaaa5e9d6be4f0c83ebbfc9a7f9c",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:chilavert-arquero-goleador:2026-12-23",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2338,9 +2342,9 @@
   "HIST:chilavert-arquero-goleador:2026-12-23": {
    "dedupe_key": "HIST:chilavert-arquero-goleador:2026-12-23",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-23T14:02:43Z",
-   "updated_at": "2026-12-23T14:02:50Z",
+   "updated_at": "2026-12-23T18:46:17Z",
    "title": "Chilavert, el arquero que hacía goles",
    "priority_score": 40,
    "high": false,
@@ -2448,17 +2452,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "2a6b014d5ad1",
    "approval_msg_id": 1743,
    "approval_sent_at": "2026-12-23T14:03:02Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-23T18:46:17Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -10131,7 +10135,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378633,
+ "tg_update_offset": 960378634,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10308,7 +10312,7 @@
   "persona": {
    "ok": 5,
    "foto": 0,
-   "otro": 1
+   "otro": 2
   },
   "propia": {
    "ok": 2,
