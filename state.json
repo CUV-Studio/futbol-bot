@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T05:30:43Z",
+ "updated_at": "2026-12-23T05:40:36Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
@@ -9,7 +9,12 @@
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.001606,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "POST:10002514064",
+    "reason": "caducado en cola"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0,
   "news_classified": 2
@@ -281,7 +286,7 @@
    "away": "Estoril Praia",
    "finished_seen_at": "2026-12-22T23:40:34Z",
    "previa": "PENDING",
-   "post": "QUEUED",
+   "post": "EXPIRED",
    "date_py": "2026-12-22",
    "data": {
     "fixture_id": 10002514064,
@@ -2449,115 +2454,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "POST:10002514064",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 60,
-   "expires_at": "2026-12-23T05:40:34Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002514064",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-23T05:40:34Z",
-    "title": "Sporting CP 3-1 Estoril Praia",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002514064,
-     "status": "FT",
-     "kickoff_utc": "2026-12-22T20:45:00Z",
-     "hora_py": "17:45",
-     "fecha_py": "martes 22/12",
-     "date_py": "2026-12-22",
-     "venue": "Estádio José Alvalade",
-     "city": null,
-     "league": {
-      "id": 94,
-      "name": "Portuguese Primeira Liga",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-      "round": "Fecha 15",
-      "season": "2026-2027",
-      "country": "Portugal"
-     },
-     "home": {
-      "id": 135708,
-      "name": "Sporting CP",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png"
-     },
-     "away": {
-      "id": 134106,
-      "name": "Estoril Praia",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png"
-     },
-     "goals": {
-      "home": 3,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Porto",
-       "team_id": 134114,
-       "points": 43,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Benfica",
-       "team_id": 134108,
-       "points": 40,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Sporting CP",
-       "team_id": 135708,
-       "points": 30,
-       "played": 14,
-       "highlight": true
-      },
-      {
-       "rank": 4,
-       "team": "Santa Clara",
-       "team_id": 136192,
-       "points": 26,
-       "played": 15,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Gil Vicente",
-       "team_id": 134113,
-       "points": 24,
-       "played": 15,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "tabla"
-     ]
-    },
-    "n_slides": 2,
-    "meta": {
-     "fixture_id": 10002514064
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3765,19 +3662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-anZwdM6xmp5lyWLG+DAT8xj2NpA\"",
-   "modified": "Wed, 23 Dec 2026 05:30:10 GMT",
+   "etag": "W/\"376d7-M/SjStyPcMOleam4AJtBTDP3vQI\"",
+   "modified": "Wed, 23 Dec 2026 05:39:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-VP1X5hZBxl0sdnx2Y6TzHs3Q34s\"",
+   "etag": "W/\"2397-SoKNqEpkC7po6sxq8OR8Nwkw/5g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "marca": {
@@ -3785,7 +3682,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "as": {
@@ -3793,7 +3690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "espn": {
@@ -3809,15 +3706,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4115-+m+WkCIQFtGH7D3sjVY+h2v5oBc\"",
+   "etag": "W/\"411c-GxDSDjC1YfeWpzURr9+yG0UCZk0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3825,7 +3722,7 @@
    "modified": "Wed, 23 Dec 2026 05:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "bbc": {
@@ -3833,23 +3730,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-blzsjEQOD14m1tDUr2JkMgPrcs4\"",
-   "modified": "Wed, 23 Dec 2026 05:30:41 GMT",
+   "etag": "W/\"1cc7b-SgBkYqVQr6YK/eTvH63ELQBptRI\"",
+   "modified": "Wed, 23 Dec 2026 05:37:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ac96-bynf/MsFk6eUHZ7p8XEc5UA7hAc\"",
-   "modified": "Wed, 23 Dec 2026 05:29:24 GMT",
+   "etag": "W/\"7ac96-RcGN/OOwS1YKrEj0EfVlCmQjYaU\"",
+   "modified": "Wed, 23 Dec 2026 05:39:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:30:39Z",
+   "last_try_at": "2026-12-23T05:40:33Z",
    "alerted": false
   },
   "apf_news": {
