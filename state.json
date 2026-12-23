@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T22:53:18Z",
+ "updated_at": "2026-12-23T23:01:13Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T21:50:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.069689,
+  "ia_costo_lista_usd": 0.073316,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -40,8 +40,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
-  "news_classified": 88
+  "approvals_sent": 7,
+  "news_classified": 89
  },
  "tasks": {
   "maintenance": {
@@ -120,7 +120,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2482,6 +2482,127 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "MONITOR:cerro-porteno:fichajes:20261223": {
+   "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261223",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-23T23:01:02Z",
+   "updated_at": "2026-12-23T23:01:05Z",
+   "title": "Cerro Porteño: mercado de pases en los medios",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-24T13:00:56Z",
+   "topic_key": "py-cerro-porteno-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cerro Porteño: mercado de pases en los medios",
+      "cuerpo": "Lo que tenés que saber",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Otro punto",
+      "cuerpo": "Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Para la charla",
+      "cuerpo": "Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)\n• Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Cerro Porteño: mercado de pases en los medios",
+    "facts": [
+     "Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)",
+     "Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "ABC Color, VS Sports",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "cerro-porteno",
+    "etiqueta": "Mercado de pases",
+    "topic_key": "py-cerro-porteno-fichajes",
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDNhdFlrbWk0MjRZdTNzNGlTQjF1S1lyeGR6MXY1R3JkWmhJV0U0Ym5pUGhBRjB6WFROa1pWS3JUcTVUQWJ3amp6a2VEVzc5R2V5TUd0UzBFcW82ZDZHWWJqRkg5WWdRZlJNY3lmMmJOeGFyWjRhZVBHVGtqYUgyOFFXMVdXbUQwZHNic1ZpbWhrYW83YUZIdUpPUDdOSERWMlc3SENn?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONFB2c3dZN3gwbnJrMG5FR0ZfYnFLRkZ6NXQtSXpHNzAteDJabUxCRnFsN2FnWFo3RWN2ZnBpbDluNVRrVk1GZmthX1hheUtZcHM4YnhQc3QzZkpvVUp0N3JjT2NWSG9vcVRGeDVkQlFrNU5veF9oc1phbW5abzRnRjhqVGxHcUFpdFk0US02MlNIMTA2NFRYWDNHVTI3WGtnYmNTN0JleFM?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "VS Sports"
+    ],
+    "rumor": false
+   },
+   "caption_ig": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)\n• Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, VS Sports\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "caption_fb": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)\n• Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, VS Sports\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "ref": "3997",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261223/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261223/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261223/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/MONITOR-cerro-porteno-fichajes-20261223/1-1798066865.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/MONITOR-cerro-porteno-fichajes-20261223/2-1798066867.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/MONITOR-cerro-porteno-fichajes-20261223/3-1798066869.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "3997d7b8675f",
+   "approval_msg_id": 1795,
+   "approval_sent_at": "2026-12-23T23:01:13Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -2498,7 +2619,8 @@
   "olimpia-tres-libertadores": "2027-04-21",
   "romerito-fifa-100": "2026-12-22",
   "pele-tres-mundiales": "2026-12-23",
-  "chilavert-arquero-goleador": "2027-04-22"
+  "chilavert-arquero-goleador": "2027-04-22",
+  "py-cerro-porteno-fichajes": "2026-12-23"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -3790,15 +3912,15 @@
    "modified": "Wed, 23 Dec 2026 22:52:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22af-L0aRtJJRROveybyQf6KkcFAwzxA\"",
+   "etag": "W/\"21da-19O7+JUJbBQPEVYYU0D2PgrxwyA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -3806,7 +3928,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "as": {
@@ -3814,7 +3936,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -3830,7 +3952,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "as_int": {
@@ -3838,15 +3960,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"2e39677573a5ce810fb3b071cc7ccbb5\"",
-   "modified": "Wed, 23 Dec 2026 22:30:11 GMT",
+   "etag": "W/\"a3d8188e59b6fba73181d5bdfde7c3d0\"",
+   "modified": "Wed, 23 Dec 2026 23:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3854,23 +3976,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-L9l93pD+3rTSMwNmKJSfehcRrFw\"",
-   "modified": "Wed, 23 Dec 2026 22:52:49 GMT",
+   "etag": "W/\"d915-8sla7mM4xoqq2UPMnYzFQE6r0uw\"",
+   "modified": "Wed, 23 Dec 2026 23:00:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d26f-k3f+meXrs0EMdRriqm0cW8K0rRw\"",
-   "modified": "Wed, 23 Dec 2026 22:50:47 GMT",
+   "etag": "W/\"7d26f-E0k3FVB9n31pmRd8kJAUU2ZDubE\"",
+   "modified": "Wed, 23 Dec 2026 22:58:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T22:53:14Z",
+   "last_try_at": "2026-12-23T23:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4313,8 +4435,8 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 56,
-    "redaccion": 21
+    "clasificacion": 57,
+    "redaccion": 23
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -8796,6 +8918,16 @@
    "title": "Mercado de pases: Guillermo llegó a Racing con un refuerzo",
    "at": "2026-12-23T22:50:40Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Sporting rechaza una oferta de 45 millones de euros de la Premier",
+   "at": "2026-12-23T23:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Gustavo Quinteros es el nuevo entrenador de Vélez",
+   "at": "2026-12-23T23:00:43Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -9266,6 +9398,12 @@
      "r": "no",
      "motivo": "foto",
      "at": "2026-12-23T19:40:37Z"
+    },
+    {
+     "key": "NEWS:d41a3f467850bfa4878f5b329fedcbe7be14b480",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-23T21:34:53Z"
     }
    ],
    "previa": [
@@ -9387,6 +9525,29 @@
     "canonical": "https://www.ole.com.ar/futbol-internacional/inglaterra/arsenal-premierleague-pierohincapie-mikelarteta-talleresdecordoba-bayerleverkusen-gunners_0_l3bHGkrktM.html",
     "summary": "Los Gunners blindaron al central ecuatoriano para sostener la base del líder inglés junto a Declan Rice y ahuyentar los sondeos del Barcelona en el mercado.",
     "published": "2026-12-23T21:17:56Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  },
+  {
+   "title": "Oficial: Gustavo Quinteros es el nuevo entrenador de Vélez",
+   "at": "2026-12-23T23:00:43Z",
+   "feeds": [
+    "ole"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Gustavo Quinteros",
+    "Vélez Sarsfield"
+   ],
+   "item": {
+    "feed": "ole",
+    "title": "Oficial: Gustavo Quinteros es el nuevo entrenador de Vélez",
+    "link": "https://www.ole.com.ar/futbol-primera/oficial-gustavo-quinteros-nuevo-entrenador-dt-velez_0_c3aWJQeEwk.html",
+    "canonical": "https://www.ole.com.ar/futbol-primera/oficial-gustavo-quinteros-nuevo-entrenador-dt-velez_0_c3aWJQeEwk.html",
+    "summary": "El regreso del DT campeón con el Fortín en 2024 fue anunciado formalmente por el club de Liniers.",
+    "published": "2026-12-23T22:42:13Z",
     "trusted": false,
     "weight": 1.0
    }
@@ -9701,8 +9862,8 @@
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 28.JPG": "2026-12-14",
   "River Plate 2 - Cerro Porteño 0 190822-7884-jikatu (48607075861).jpg": "2026-12-14",
   "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14",
-  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-20",
-  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-18",
+  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-23",
+  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-23",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15",
   "Defensores del Chaco 6-10-2016 2.jpg": "2026-12-16",
   "Paraguay - Honduras - Amistoso junio2015 1.jpg": "2026-12-16",
@@ -9722,7 +9883,7 @@
   "GER München, Weinstraße 0001.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 02.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 01.jpg": "2026-12-17",
-  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-18",
+  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-23",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 26.JPG": "2026-12-17",
   "Manchester United Old Trafford.jpg": "2026-12-17",
   "Partridge Street, Old Trafford, Manchester, UK 02.jpg": "2026-12-17",
