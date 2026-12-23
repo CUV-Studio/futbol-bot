@@ -29,6 +29,10 @@
    {
     "key": "NEWS:dae9a15da5e3c745d7cc0d185b63fbea7e902ba5",
     "reason": "redacción: NEWS:dae9a15da5e3c745d7cc0d185b63fbea7e902ba5: números que no están en los datos: 77; nombres que no están en la fuente: Camino"
+   },
+   {
+    "key": "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2602,9 +2606,9 @@
   "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636": {
    "dedupe_key": "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-23T17:59:15Z",
-   "updated_at": "2026-12-23T17:59:18Z",
+   "updated_at": "2026-12-23T19:40:38Z",
    "title": "Gustavo Gómez: “Feliz por recibir un premio de mucho prestigio”",
    "priority_score": 75,
    "high": false,
@@ -2691,20 +2695,20 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "a539611f600f",
    "approval_msg_id": 1767,
    "approval_sent_at": "2026-12-23T17:59:25Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-23T19:40:37Z",
    "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
+   "reject_reason": "foto",
+   "reject_note": "Foto variar",
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
@@ -9952,7 +9956,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378636,
+ "tg_update_offset": 960378638,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10128,7 +10132,7 @@
   },
   "persona": {
    "ok": 5,
-   "foto": 0,
+   "foto": 1,
    "otro": 2
   },
   "propia": {
