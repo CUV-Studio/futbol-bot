@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T16:50:44Z",
+ "updated_at": "2026-12-23T17:01:50Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T14:40:42Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041544,
+  "ia_costo_lista_usd": 0.04312,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -20,7 +20,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
+  "approvals_sent": 4,
   "news_classified": 58
  },
  "tasks": {
@@ -40,7 +40,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -90,7 +90,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2694,6 +2694,127 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "HIST:pele-tres-mundiales:2026-12-23": {
+   "dedupe_key": "HIST:pele-tres-mundiales:2026-12-23",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-23T17:01:35Z",
+   "updated_at": "2026-12-23T17:01:40Z",
+   "title": "Pelé, campeón del mundo tres veces",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-23T18:30:00Z",
+   "topic_key": "pele-tres-mundiales",
+   "entity": "pele",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tres títulos mundiales",
+      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+      "dato_destacado": "1958, 1962 y 1970"
+     },
+     {
+      "titulo": "Un récord único",
+      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
+      "dato_destacado": "Tres Mundiales"
+     },
+     {
+      "titulo": "Campeón a los 17 años",
+      "cuerpo": "En 1958 fue campeón con la selección brasileña a los 17 años.",
+      "dato_destacado": "17 años"
+     },
+     {
+      "titulo": "El legado",
+      "cuerpo": "Su historia en la Copa del Mundo quedó marcada para siempre.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.",
+    "hashtags": [
+     "Pelé",
+     "Brasil",
+     "CopaDelMundo",
+     "Fútbol",
+     "Historia"
+    ],
+    "datos_usados": [
+     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
+     "Es el único futbolista que ganó tres Mundiales como jugador",
+     "En 1958 fue campeón con 17 años"
+    ]
+   },
+   "data": {
+    "tema": "Pelé, campeón del mundo tres veces",
+    "facts": [
+     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+     "Es el único futbolista que ganó tres Mundiales como jugador.",
+     "En 1958 fue campeón con 17 años."
+    ],
+    "fuente": "FIFA - historial de la Copa Mundial",
+    "foto": "Pelé",
+    "equipo": null,
+    "equipos": [],
+    "entity": "pele",
+    "formato": "dato",
+    "fondos": [
+     "Pelé 1970 FIFA World Cup",
+     "1958 FIFA World Cup Brazil",
+     "Estadio Azteca 1970"
+    ],
+    "topic_key": "pele-tres-mundiales"
+   },
+   "caption_ig": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Pelé #Brasil #CopaDelMundo #Fútbol #Historia\n\n📷 Fotos (editadas): Correio do Brasil, Dufo, Unknown - Distributed by the Associated Press (Public domain); Luicheto (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Pelé #Brasil #CopaDelMundo\n\n📷 Fotos (editadas): Correio do Brasil, Dufo, Unknown - Distributed by the Associated Press (Public domain); Luicheto (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "D3E5",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/1-1798045300.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/2-1798045302.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/3-1798045304.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/4-1798045306.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "d3e50060bd6d",
+   "approval_msg_id": 1759,
+   "approval_sent_at": "2026-12-23T17:01:50Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3918,19 +4039,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27815-Gx1/AklNqakICvQ81HwdYOCa1oQ\"",
-   "modified": "Wed, 23 Dec 2026 16:47:26 GMT",
+   "etag": "W/\"26dbf-eOf6Zp0NinkOFRTmq7xvobbrSzU\"",
+   "modified": "Wed, 23 Dec 2026 16:59:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"236b-oxn3k2koxEvBi6u3y1kPAX0F110\"",
+   "etag": "W/\"23e7-GSi1kKNVjO61ceiL7KwQaXwOWTs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "marca": {
@@ -3938,15 +4059,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8a0-XisbgPOKYWoMxGJO1AWxtCQyeSU\"",
+   "etag": "W/\"b894-pTvKuOH9coYlzF+WGtbuRA00gTc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "espn": {
@@ -3962,15 +4083,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ebb-1P0inDxC+zWzxIp2Z5NWXF5b42Y\"",
+   "etag": "W/\"3eb0-W2RyRocZBrpB0e8w+xT5rEmvS2s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3978,7 +4099,7 @@
    "modified": "Wed, 23 Dec 2026 16:31:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "bbc": {
@@ -3986,23 +4107,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1573e-YaQwfZ19N9n5MkiK30dK6HpIOjc\"",
-   "modified": "Wed, 23 Dec 2026 16:49:39 GMT",
+   "etag": "W/\"14ce8-wFADOfxOMVXsWqDoQYhUlc5xrHU\"",
+   "modified": "Wed, 23 Dec 2026 17:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"752e1-VHWPreqE9FbsHt7seIIGdhwm41g\"",
-   "modified": "Wed, 23 Dec 2026 16:46:44 GMT",
+   "etag": "W/\"76d8f-BMcn8mSUBzhmnqvgPVZgcPfmNyM\"",
+   "modified": "Wed, 23 Dec 2026 16:58:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:50:40Z",
+   "last_try_at": "2026-12-23T17:00:51Z",
    "alerted": false
   },
   "apf_news": {
@@ -4445,7 +4566,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 38,
-    "redaccion": 11
+    "redaccion": 14
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -4623,44 +4744,6 @@
   }
  ],
  "ai_cache": {
-  "24fca60f8658a71f6dd2099beb27943e1011cb6f": {
-   "at": "2026-12-17T17:56:54.697392+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Musiala más tiempo de baja y misterio con Neuer",
-      "cuerpo": "El Bayern de Múnich atraviesa semanas difíciles marcadas por lesiones y polémicas en el plantel.",
-      "dato_destacado": "Bayern"
-     },
-     {
-      "titulo": "La situación de Jamal Musiala",
-      "cuerpo": "El entrenador Vincent Kompany confirmó que la baja de Musiala será más prolongada de lo previsto inicialmente.",
-      "dato_destacado": "Musiala"
-     },
-     {
-      "titulo": "El caso de Manuel Neuer",
-      "cuerpo": "El capitán Manuel Neuer sigue sin plazo de vuelta a los terrenos de juego tras su lesión del 7 de noviembre.",
-      "dato_destacado": "Neuer"
-     }
-    ],
-    "caption": "Jamal Musiala estará más tiempo de baja en el Bayern y sigue el misterio con Manuel Neuer.\nEl técnico Vincent Kompany habló en rueda de prensa sobre la situación de ambos jugadores de cara a los próximos partidos del equipo alemán.",
-    "hashtags": [
-     "Bayern",
-     "Musiala",
-     "Neuer",
-     "Bundesliga",
-     "FútbolAleman"
-    ],
-    "datos_usados": [
-     "Musiala estará más tiempo de baja con el Bayern",
-     "Sigue el misterio con Neuer",
-     "Vincent Kompany habló en rueda de prensa",
-     "Musiala se lesionó ante el Lille",
-     "Neuer lleva sin jugar desde el 7 de noviembre"
-    ]
-   }
-  },
   "dff84f664fd8b0dc37ec7fb0a645ccbcf7849e8f": {
    "at": "2026-12-18T00:50:36.718298+00:00",
    "pieza": {
@@ -6106,6 +6189,47 @@
      "Especialista en tiros libres y penales",
      "Tres goles de penal a Ferro Carril Oeste en 1999 con Vélez Sarsfield",
      "Mundiales de 1998 y 2002 con Paraguay"
+    ]
+   }
+  },
+  "861269371a05f43b1908cf633d932b9433406347": {
+   "at": "2026-12-23T17:01:35.114042+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tres títulos mundiales",
+      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+      "dato_destacado": "1958, 1962 y 1970"
+     },
+     {
+      "titulo": "Un récord único",
+      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
+      "dato_destacado": "Tres Mundiales"
+     },
+     {
+      "titulo": "Campeón a los 17 años",
+      "cuerpo": "En 1958 fue campeón con la selección brasileña a los 17 años.",
+      "dato_destacado": "17 años"
+     },
+     {
+      "titulo": "El legado",
+      "cuerpo": "Su historia en la Copa del Mundo quedó marcada para siempre.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.",
+    "hashtags": [
+     "Pelé",
+     "Brasil",
+     "CopaDelMundo",
+     "Fútbol",
+     "Historia"
+    ],
+    "datos_usados": [
+     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
+     "Es el único futbolista que ganó tres Mundiales como jugador",
+     "En 1958 fue campeón con 17 años"
     ]
    }
   }
@@ -9081,6 +9205,11 @@
    "title": "Revolución Pochettino en el Manchester United: Senne Lammens reconoció que antes los jugadores hacían \"lo que querían\" en el gimnasio",
    "at": "2026-12-23T16:50:40Z",
    "status": "descartada"
+  },
+  {
+   "title": "Increíble coincidencia en el fixture del Apertura: el clásico Newell's - Central el día del cumple de Di María",
+   "at": "2026-12-23T17:00:54Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9521,6 +9650,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-22T23:10:38Z"
+    },
+    {
+     "key": "NEWS:0d82bc9b2dfeee09066293c61a4d8ef55ac55b46",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-23T14:20:37Z"
     }
    ],
    "previa": [
@@ -10049,7 +10184,11 @@
   "Stamford Bridge 2026.jpg": "2026-12-23",
   "Stamford Bridge Stadium 2026.jpg": "2026-12-23",
   "Graderías del estadio 26 de Febrero del Club General Caballero de Campo Grande, Luque, Paraguay.jpg": "2026-12-23",
-  "Vista panorámica del estadio Ka'arendy del Club General Caballero de Juan León Mallorquín, Alto Paraná, Paraguay.png": "2026-12-23"
+  "Vista panorámica del estadio Ka'arendy del Club General Caballero de Juan León Mallorquín, Alto Paraná, Paraguay.png": "2026-12-23",
+  "Selo da Copa de 1958 330.jpg": "2026-12-23",
+  "World cup appearances 2010.png": "2026-12-23",
+  "Pele celebrating 1970 (cropped).jpg": "2026-12-23",
+  "Placa partido del siglo.jpg": "2026-12-23"
  },
  "visual_feedback": {
   "partido": {
