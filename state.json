@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T13:50:43Z",
+ "updated_at": "2026-12-23T14:03:02Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022779,
+  "ia_costo_lista_usd": 0.026999,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 36
+  "approvals_sent": 2,
+  "news_classified": 42
  },
  "tasks": {
   "maintenance": {
@@ -31,7 +31,7 @@
    "last_attempt_at": "2026-12-23T10:30:43Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -106,7 +106,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2447,6 +2447,137 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "HIST:chilavert-arquero-goleador:2026-12-23": {
+   "dedupe_key": "HIST:chilavert-arquero-goleador:2026-12-23",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-23T14:02:43Z",
+   "updated_at": "2026-12-23T14:02:50Z",
+   "title": "Chilavert, el arquero que hacía goles",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-23T15:30:00Z",
+   "topic_key": "chilavert-arquero-goleador",
+   "entity": "jugador-chilavert",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tres veces en la cima",
+      "cuerpo": "José Luis Chilavert fue elegido mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998.",
+      "dato_destacado": "1995"
+     },
+     {
+      "titulo": "Especialista único",
+      "cuerpo": "Era especialista en tiros libres y penales, algo muy raro para un arquero.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Noche histórica",
+      "cuerpo": "Con Vélez Sarsfield le hizo tres goles de penal a Ferro Carril Oeste en 1999.",
+      "dato_destacado": "3 goles"
+     },
+     {
+      "titulo": "Mundiales con la Albirroja",
+      "cuerpo": "Defendió el arco de Paraguay en los Mundiales de 1998 y 2002.",
+      "dato_destacado": "1998"
+     },
+     {
+      "titulo": "Legado imborrable",
+      "cuerpo": "Su carrera dejó una marca gigante en el fútbol mundial como arquero goleador.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Tres veces elegido el mejor arquero del mundo por la IFFHS. José Luis Chilavert dejó una huella imborrable en el fútbol…\nmundial. Con Vélez Sarsfield marcó tres goles de penal en un partido y defendió a Paraguay en los Mundiales de 1998 y 2002.",
+    "hashtags": [
+     "JoséLuisChilavert",
+     "VélezSarsfield",
+     "Paraguay",
+     "Mundial",
+     "IFFHS",
+     "FútbolMundial"
+    ],
+    "datos_usados": [
+     "Mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998",
+     "Especialista en tiros libres y penales",
+     "Tres goles de penal a Ferro Carril Oeste en 1999 con Vélez Sarsfield",
+     "Mundiales de 1998 y 2002 con Paraguay"
+    ]
+   },
+   "data": {
+    "tema": "Chilavert, el arquero que hacía goles",
+    "facts": [
+     "José Luis Chilavert fue elegido mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998.",
+     "Era especialista en tiros libres y penales, algo muy raro para un arquero.",
+     "Con Vélez Sarsfield le hizo tres goles de penal a Ferro Carril Oeste en 1999.",
+     "Defendió el arco de Paraguay en los Mundiales de 1998 y 2002."
+    ],
+    "fuente": "IFFHS; FIFA (Mundiales 1998 y 2002)",
+    "foto": "José Luis Chilavert",
+    "equipo": null,
+    "equipos": [],
+    "entity": "jugador-chilavert",
+    "formato": "historia",
+    "fondos": [
+     "José Luis Chilavert",
+     "Vélez Sarsfield stadium José Amalfitani",
+     "1998 FIFA World Cup Paraguay"
+    ],
+    "topic_key": "chilavert-arquero-goleador"
+   },
+   "caption_ig": "Tres veces elegido el mejor arquero del mundo por la IFFHS. José Luis Chilavert dejó una huella imborrable en el fútbol…\nmundial. Con Vélez Sarsfield marcó tres goles de penal en un partido y defendió a Paraguay en los Mundiales de 1998 y 2002.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#JoséLuisChilavert #VélezSarsfield #Paraguay #Mundial #IFFHS #FútbolMundial\n\n📷 Foto (editada): autor desconocido (Public domain) · Wikimedia Commons",
+   "caption_fb": "Tres veces elegido el mejor arquero del mundo por la IFFHS. José Luis Chilavert dejó una huella imborrable en el fútbol…\nmundial. Con Vélez Sarsfield marcó tres goles de penal en un partido y defendió a Paraguay en los Mundiales de 1998 y 2002.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#JoséLuisChilavert #VélezSarsfield #Paraguay\n\n📷 Foto (editada): autor desconocido (Public domain) · Wikimedia Commons",
+   "ref": "2A6B",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_chilavert-arquero-goleador_2026-12-23/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_chilavert-arquero-goleador_2026-12-23/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_chilavert-arquero-goleador_2026-12-23/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_chilavert-arquero-goleador_2026-12-23/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_chilavert-arquero-goleador_2026-12-23/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-chilavert-arquero-goleador-2026-12-23/1-1798034570.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-chilavert-arquero-goleador-2026-12-23/2-1798034572.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-chilavert-arquero-goleador-2026-12-23/3-1798034574.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-chilavert-arquero-goleador-2026-12-23/4-1798034576.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-chilavert-arquero-goleador-2026-12-23/5-1798034578.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "2a6b014d5ad1",
+   "approval_msg_id": 1743,
+   "approval_sent_at": "2026-12-23T14:03:02Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3655,19 +3786,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35157-u4X8ic1WWm8oNwnS25mZtMRP5Cs\"",
-   "modified": "Wed, 23 Dec 2026 13:49:27 GMT",
+   "etag": "W/\"35157-VKjg9CQoFGP7wyHxEm2WkZutUdI\"",
+   "modified": "Wed, 23 Dec 2026 14:00:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"239b-OnMmVNk16OMGvRY809v8raKbX+4\"",
+   "etag": "W/\"2349-TLXlg8Y5K/lMkQ09lqdHyrkqGqs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -3675,15 +3806,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ba42-b6/Y/8DdEVjcMZXzEB1LEYjLZrQ\"",
+   "etag": "W/\"ba02-mT0n2Pb3yP2YNsTLV0F7tIW/p2Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -3699,15 +3830,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4205-mbpPygaHrjSN5XvM+Bg1b5+hLyc\"",
+   "etag": "W/\"3f1a-GItYDdKkbyPLwB3AY9V7DuVO8g8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3715,7 +3846,7 @@
    "modified": "Wed, 23 Dec 2026 13:30:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3723,23 +3854,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c19a-YPRMALBs8sJMyZF/lXIAkf3CjlE\"",
-   "modified": "Wed, 23 Dec 2026 13:49:27 GMT",
+   "etag": "W/\"1c19a-LaaqQnD/UQs22IApQoi60nJF3rA\"",
+   "modified": "Wed, 23 Dec 2026 14:00:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6ea37-CxrWP0k9+p3uTSpYjeYXgkFmK6U\"",
-   "modified": "Wed, 23 Dec 2026 13:47:48 GMT",
+   "etag": "W/\"6ea37-bz/iVlRDCLznsPvMgb47IDsgGAA\"",
+   "modified": "Wed, 23 Dec 2026 13:59:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T13:50:40Z",
+   "last_try_at": "2026-12-23T14:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4181,11 +4312,11 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 20,
-    "redaccion": 2
+    "clasificacion": 21,
+    "redaccion": 3
    },
    "gemini-3.8-flash": {
-    "redaccion": 3
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -4359,43 +4490,6 @@
   }
  ],
  "ai_cache": {
-  "14281ecfdf98d1fd5bf05f1b1f33d19dde14202c": {
-   "at": "2026-12-17T14:18:09.524682+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Cerveza en los estadios",
-      "cuerpo": "Javier Tebas habló sobre la venta de cerveza de cara al Mundial de 2030.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El debate por la venta",
-      "cuerpo": "El presidente de LaLiga afirmó que están en desventaja y se necesita una excepción para el torneo.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Ingresos millonarios",
-      "cuerpo": "La FIFA busca mantener las ventas como ocurrió en la edición de 2026.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Javier Tebas opinó sobre la venta de cerveza en los estadios para el Mundial 2030.\nEl presidente de LaLiga señaló que se encuentran en desventaja frente a otros países. La competición exige excepciones para cumplir con las condiciones del torneo.",
-    "hashtags": [
-     "Mundial2030",
-     "JavierTebas",
-     "LaLiga",
-     "España",
-     "FútbolInternacional",
-     "FIFA"
-    ],
-    "datos_usados": [
-     "Declaraciones de Javier Tebas sobre la venta de cerveza",
-     "Mundial de 2030 organizado por España, Portugal y Marruecos",
-     "Datos de ingresos por cerveza en el Mundial de 2026"
-    ]
-   }
-  },
   "24fca60f8658a71f6dd2099beb27943e1011cb6f": {
    "at": "2026-12-17T17:56:54.697392+00:00",
    "pieza": {
@@ -5831,6 +5925,54 @@
      "Su pareja Olivia Holder estaba dentro de la casa",
      "Ocurrió el lunes a las 20.30 en Cobham",
      "La Policía de Surrey investiga el robo de objetos de valor"
+    ]
+   }
+  },
+  "9581479130248c85979ea37e82550e05d320608f": {
+   "at": "2026-12-23T14:02:43.830646+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Tres veces en la cima",
+      "cuerpo": "José Luis Chilavert fue elegido mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998.",
+      "dato_destacado": "1995"
+     },
+     {
+      "titulo": "Especialista único",
+      "cuerpo": "Era especialista en tiros libres y penales, algo muy raro para un arquero.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Noche histórica",
+      "cuerpo": "Con Vélez Sarsfield le hizo tres goles de penal a Ferro Carril Oeste en 1999.",
+      "dato_destacado": "3 goles"
+     },
+     {
+      "titulo": "Mundiales con la Albirroja",
+      "cuerpo": "Defendió el arco de Paraguay en los Mundiales de 1998 y 2002.",
+      "dato_destacado": "1998"
+     },
+     {
+      "titulo": "Legado imborrable",
+      "cuerpo": "Su carrera dejó una marca gigante en el fútbol mundial como arquero goleador.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Tres veces elegido el mejor arquero del mundo por la IFFHS. José Luis Chilavert dejó una huella imborrable en el fútbol…\nmundial. Con Vélez Sarsfield marcó tres goles de penal en un partido y defendió a Paraguay en los Mundiales de 1998 y 2002.",
+    "hashtags": [
+     "JoséLuisChilavert",
+     "VélezSarsfield",
+     "Paraguay",
+     "Mundial",
+     "IFFHS",
+     "FútbolMundial"
+    ],
+    "datos_usados": [
+     "Mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998",
+     "Especialista en tiros libres y penales",
+     "Tres goles de penal a Ferro Carril Oeste en 1999 con Vélez Sarsfield",
+     "Mundiales de 1998 y 2002 con Paraguay"
     ]
    }
   }
@@ -8511,6 +8653,51 @@
    "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
    "at": "2026-12-23T13:50:43Z",
    "status": "descartada"
+  },
+  {
+   "title": "Cómo hace Di Carlo para no nombrar a Boca: chicanas por los hinchas, el rating y \"las donas\"",
+   "at": "2026-12-23T14:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: el gesto de Nico Paz con un hincha del Como",
+   "at": "2026-12-23T14:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rebelión en Corinthians: los jugadores se niegan a entrenar",
+   "at": "2026-12-23T14:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conmebol hizo oficial cuánto recaudó Boca por la Sudamericana: la comparación con Palmeiras",
+   "at": "2026-12-23T14:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Hincapié renueva con el Arsenal",
+   "at": "2026-12-23T14:00:43Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "El detalle de Diomande que explica a la perfección el gran jugador de equipo que es",
+   "at": "2026-12-23T14:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
+   "at": "2026-12-23T14:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Queiroz: “Lo ocurrido con Cristiano es una mancha en su carrera”",
+   "at": "2026-12-23T14:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bajonazo Rashford",
+   "at": "2026-12-23T14:00:43Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9050,7 +9237,31 @@
    "n": 1
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Oficial: Hincapié renueva con el Arsenal",
+   "at": "2026-12-23T14:00:43Z",
+   "feeds": [
+    "as_int"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Hincapié",
+    "Arsenal"
+   ],
+   "item": {
+    "feed": "as_int",
+    "title": "Oficial: Hincapié renueva con el Arsenal",
+    "link": "https://as.com/futbol/internacional/oficial-hincapie-renueva-con-el-arsenal-f202612-n/",
+    "canonical": "https://as.com/futbol/internacional/oficial-hincapie-renueva-con-el-arsenal-f202612-n",
+    "summary": "El ecuatoriano firma una mejora de contrato y ampliación hasta 2032, asegurando su continuidad a largo plazo en el conjunto dirigido por Mikel Arteta.",
+    "published": "2026-12-23T13:07:31Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-22T23:11:09Z"
  ],
