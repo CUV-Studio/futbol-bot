@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T17:50:43Z",
+ "updated_at": "2026-12-23T17:59:25Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T17:11:10Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.046799,
+  "ia_costo_lista_usd": 0.049188,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -20,8 +20,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 65
+  "approvals_sent": 5,
+  "news_classified": 66
  },
  "tasks": {
   "maintenance": {
@@ -2820,49 +2820,119 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636": {
    "dedupe_key": "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636",
    "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-23T17:59:15Z",
+   "updated_at": "2026-12-23T17:59:18Z",
+   "title": "Gustavo Gómez: “Feliz por recibir un premio de mucho prestigio”",
    "priority_score": 75,
-   "expires_at": "2026-12-23T23:33:02Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-23T23:33:02Z",
+   "expires_at": "2026-12-23T23:33:02Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Premio de mucho prestigio para Gustavo Gómez",
+      "cuerpo": "El capitán recibió el galardón al Futbolista Paraguayo del Año en la elección de periodistas.",
+      "dato_destacado": "Futbolista Paraguayo del Año"
+     },
+     {
+      "titulo": "Un año inolvidable en su carrera",
+      "cuerpo": "Fue campeón de la Copa Libertadores con Palmeiras y capitán de la selección en el Mundial.",
+      "dato_destacado": "33 años"
+     },
+     {
+      "titulo": "Metas y la mira en el futuro",
+      "cuerpo": "El defensor apunta a descansar, prepararse bien y encarar la Copa América 2028 con la base joven.",
+      "dato_destacado": "Copa América 2028"
+     }
+    ],
+    "caption": "Gustavo Gómez fue elegido como el Futbolista Paraguayo del Año tras un año inolvidable con el Palmeiras y la selección…\nnacional. El defensor destacó el prestigio del premio y palpitó lo que se viene para el combinado albirrojo.",
+    "hashtags": [
+     "GustavoGómez",
+     "Palmeiras",
+     "SelecciónParaguaya",
+     "FútbolParaguayo",
+     "CopaLibertadores"
+    ],
+    "datos_usados": [
+     "Gustavo Gómez recibió el premio de ABC como Futbolista Paraguayo del Año",
+     "Es capitán de Palmeiras y de la selección nacional",
+     "Tiene 33 años",
+     "Habló sobre la Copa América 2028 y las metas futuras"
+    ]
+   },
+   "data": {
     "title": "Gustavo Gómez: “Feliz por recibir un premio de mucho prestigio”",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Gustavo Gómez: “Feliz por recibir un premio de mucho prestigio”",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Gustavo Gómez"
-     ],
-     "published": "2026-12-23T17:33:02Z",
-     "texto_fuente": "Gustavo Raúl Gómez expresó su felicidad por recibir este miércoles “un premio de mucho prestigio”, el de ABC, por ser el Futbolista Paraguayo del Año en la elección de periodistas de nuestro país.\nCapitán del campeón de Copa Libertadores, Palmeiras, y de la mundialista selección nacional, Gustavo Gómez (33 años) acudió a la convocatoria de ABC para recibir su trofeo de Futbolista Paraguayo del Año , en las votaciones de nuestro staff periodístico.\nAntes de entrar a la cabina de la 730 AM para la charla con el Cardinal Deportivo , el zaguero central brindó unas breves consideraciones iniciales.\nLas sensaciones. “Muy feliz de recibir un premio de mucho prestigio. Me toca recibir por segunda vez, estoy muy feliz. Obviamente más feliz por el año ahora que tuve; fue uno de los mejores años de mi carrera por todo, por los premios o los campeonatos que conseguimos con mi equipo y lo máximo fue jugar el Mundial después de mucho tiempo. Así que todo el esfuerzo, todo el sacrificio, valió la pena”.\nCapitanía mundialista. “Fue lo que siempre soñé, mis compañeros y yo. Fue una experiencia increíble, algo que esperamos mucho tiempo; valió la pena. Volvería a hacer todo de nuevo, pasar todas las dificultades porque de verdad disfrutamos muchísimo. Nosotros, los jugadores, y creo que el país también, volver después de 16 años a una Copa del Mundo, es increíble, así que feliz por el año y por tener la oportunidad de jugar una Copa del Mundo”.\nEl gol más festejado. “Pude hacer varios goles, pero fue muy especial el último que pude hacer con la selección, que lastimosamente no se da tanto, pero se disfruta mucho, así que me voy a quedar con ese”.\nDe defensa a ataque. “Creo que de nueve estaría bien. Cuando era más chico me gustaba jugar, pero mejor vamos a quedarnos como defensa que estamos bien ahí”.\nPróximas metas. “Intentar por lo menos hacer un año parecido. Sabemos que es difícil porque todos los equipos se preparan para ganar todo. Sabemos que el fútbol es dinámico, ahora es solo descansar, prepararnos de la mejor manera para poder por lo menos llegar cerca a lo que fue este año, que fue increíble”.\nLa Copa América 2028. “La selección ha mostrado mucha mejoría post-Mundial también. Creo que hay una base y están apareciendo jugadores jóvenes con mucho talento. Hay que aprovechar eso, prepararnos de la mejor forma para poder conseguir los objetivos”.",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/2026/12/23/gustavo-gomez-feliz-por-recibir-un-premio-de-mucho-prestigio/",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/2026/12/23/gustavo-gomez-feliz-por-recibir-un-premio-de-mucho-prestigio/"
-    }
-   }
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Gustavo Gómez"
+    ],
+    "published": "2026-12-23T17:33:02Z",
+    "texto_fuente": "Gustavo Raúl Gómez expresó su felicidad por recibir este miércoles “un premio de mucho prestigio”, el de ABC, por ser el Futbolista Paraguayo del Año en la elección de periodistas de nuestro país.\nCapitán del campeón de Copa Libertadores, Palmeiras, y de la mundialista selección nacional, Gustavo Gómez (33 años) acudió a la convocatoria de ABC para recibir su trofeo de Futbolista Paraguayo del Año , en las votaciones de nuestro staff periodístico.\nAntes de entrar a la cabina de la 730 AM para la charla con el Cardinal Deportivo , el zaguero central brindó unas breves consideraciones iniciales.\nLas sensaciones. “Muy feliz de recibir un premio de mucho prestigio. Me toca recibir por segunda vez, estoy muy feliz. Obviamente más feliz por el año ahora que tuve; fue uno de los mejores años de mi carrera por todo, por los premios o los campeonatos que conseguimos con mi equipo y lo máximo fue jugar el Mundial después de mucho tiempo. Así que todo el esfuerzo, todo el sacrificio, valió la pena”.\nCapitanía mundialista. “Fue lo que siempre soñé, mis compañeros y yo. Fue una experiencia increíble, algo que esperamos mucho tiempo; valió la pena. Volvería a hacer todo de nuevo, pasar todas las dificultades porque de verdad disfrutamos muchísimo. Nosotros, los jugadores, y creo que el país también, volver después de 16 años a una Copa del Mundo, es increíble, así que feliz por el año y por tener la oportunidad de jugar una Copa del Mundo”.\nEl gol más festejado. “Pude hacer varios goles, pero fue muy especial el último que pude hacer con la selección, que lastimosamente no se da tanto, pero se disfruta mucho, así que me voy a quedar con ese”.\nDe defensa a ataque. “Creo que de nueve estaría bien. Cuando era más chico me gustaba jugar, pero mejor vamos a quedarnos como defensa que estamos bien ahí”.\nPróximas metas. “Intentar por lo menos hacer un año parecido. Sabemos que es difícil porque todos los equipos se preparan para ganar todo. Sabemos que el fútbol es dinámico, ahora es solo descansar, prepararnos de la mejor manera para poder por lo menos llegar cerca a lo que fue este año, que fue increíble”.\nLa Copa América 2028. “La selección ha mostrado mucha mejoría post-Mundial también. Creo que hay una base y están apareciendo jugadores jóvenes con mucho talento. Hay que aprovechar eso, prepararnos de la mejor forma para poder conseguir los objetivos”.",
+    "fuente": "ABC Color",
+    "link": "https://www.abc.com.py/deportes/futbol/2026/12/23/gustavo-gomez-feliz-por-recibir-un-premio-de-mucho-prestigio/",
+    "women": false
+   },
+   "caption_ig": "Gustavo Gómez fue elegido como el Futbolista Paraguayo del Año tras un año inolvidable con el Palmeiras y la selección…\nnacional. El defensor destacó el prestigio del premio y palpitó lo que se viene para el combinado albirrojo.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color\n\n#GustavoGómez #Palmeiras #SelecciónParaguaya #FútbolParaguayo #CopaLibertadores\n\n📷 Fotos (editadas): Bryan Berlin (CC BY-SA 4.0); Gustavo Gomes/Agência Brasil (CC BY 3.0 br) · Wikimedia Commons",
+   "caption_fb": "Gustavo Gómez fue elegido como el Futbolista Paraguayo del Año tras un año inolvidable con el Palmeiras y la selección…\nnacional. El defensor destacó el prestigio del premio y palpitó lo que se viene para el combinado albirrojo.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color\n\n#GustavoGómez #Palmeiras #SelecciónParaguaya\n\n📷 Fotos (editadas): Bryan Berlin (CC BY-SA 4.0); Gustavo Gomes/Agência Brasil (CC BY 3.0 br) · Wikimedia Commons",
+   "ref": "A539",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_08647da94334ba62fdbd92d4edd21124f5abf636/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_08647da94334ba62fdbd92d4edd21124f5abf636/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_08647da94334ba62fdbd92d4edd21124f5abf636/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/NEWS-08647da94334ba62fdbd92d4edd21124f5abf636/1-1798048758.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/NEWS-08647da94334ba62fdbd92d4edd21124f5abf636/2-1798048760.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/NEWS-08647da94334ba62fdbd92d4edd21124f5abf636/3-1798048762.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "a539611f600f",
+   "approval_msg_id": 1767,
+   "approval_sent_at": "2026-12-23T17:59:25Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4100,19 +4170,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"270e3-EImxTQ4Ni2jrpHfQCLbsNS+L6Lg\"",
-   "modified": "Wed, 23 Dec 2026 17:47:32 GMT",
+   "etag": "W/\"26786-cd4uaGgrNSbfn9Y9XDZT2p4GqZQ\"",
+   "modified": "Wed, 23 Dec 2026 17:55:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2312-j8kLnT/dHmEK0vsORs/Qs6T2Q0Q\"",
+   "etag": "W/\"2362-OzzH99B8U5qlFuD4Sxfv/OIbMi0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "marca": {
@@ -4120,15 +4190,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8d3-qHfePzig7u2lExrWO+tRoubTIa4\"",
+   "etag": "W/\"b8ca-g9aMVg0O/Ro1E10scY+ul9LvOy0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "espn": {
@@ -4144,15 +4214,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ede-mh8I4iuFtHjM2oJjG+U96frlZ8w\"",
+   "etag": "W/\"3ede-sKNNnEsskP9giZNx6gYtPPdB7AE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4160,7 +4230,7 @@
    "modified": "Wed, 23 Dec 2026 17:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "bbc": {
@@ -4168,23 +4238,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1500c-hO43CGeHm3wOrF4uGNhLDjcfjhA\"",
-   "modified": "Wed, 23 Dec 2026 17:47:40 GMT",
+   "etag": "W/\"146af-QoetO0o9Ptw1CKcXyCwt4bxIVlY\"",
+   "modified": "Wed, 23 Dec 2026 17:59:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"75ac9-14uLwBuuO+z+MBd4l0VkR6Mmq3s\"",
-   "modified": "Wed, 23 Dec 2026 17:46:06 GMT",
+   "etag": "W/\"7831f-8vxgBW9lF+JVqqugSNFfmRDGvfY\"",
+   "modified": "Wed, 23 Dec 2026 17:58:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:50:40Z",
+   "last_try_at": "2026-12-23T17:59:01Z",
    "alerted": false
   },
   "apf_news": {
@@ -4626,8 +4696,8 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 43,
-    "redaccion": 14
+    "clasificacion": 44,
+    "redaccion": 15
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -4805,47 +4875,6 @@
   }
  ],
  "ai_cache": {
-  "dff84f664fd8b0dc37ec7fb0a645ccbcf7849e8f": {
-   "at": "2026-12-18T00:50:36.718298+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres Copas Libertadores",
-      "cuerpo": "Olimpia es el club paraguayo con más títulos en esta competición internacional.",
-      "dato_destacado": "3"
-     },
-     {
-      "titulo": "El inicio de la gloria",
-      "cuerpo": "El club paraguayo conquistó su primera Copa Libertadores en el año 1979.",
-      "dato_destacado": "1979"
-     },
-     {
-      "titulo": "La segunda conquista",
-      "cuerpo": "Los hinchas celebraron una nueva consagración internacional en 1990.",
-      "dato_destacado": "1990"
-     },
-     {
-      "titulo": "La consagración en penales",
-      "cuerpo": "En 2002 se impuso ante São Caetano de Brasil para levantar el trofeo.",
-      "dato_destacado": "2002"
-     }
-    ],
-    "caption": "Tres Copas Libertadores para el club con más títulos internacionales en Paraguay.\nLa historia continental incluye los años 1979, 1990 y 2002. 🏆",
-    "hashtags": [
-     "Olimpia",
-     "CopaLibertadores",
-     "FútbolParaguayo",
-     "Conmebol",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Olimpia ganó la Copa Libertadores en 1979, 1990 y 2002.",
-     "En 2002 se consagró por penales ante São Caetano de Brasil.",
-     "Es el club paraguayo con más Copas Libertadores."
-    ]
-   }
-  },
   "f76ee98aa68550d6e69fad9a78db191b16dbb860": {
    "at": "2026-12-18T03:11:00.434792+00:00",
    "pieza": {
@@ -6291,6 +6320,43 @@
      "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
      "Es el único futbolista que ganó tres Mundiales como jugador",
      "En 1958 fue campeón con 17 años"
+    ]
+   }
+  },
+  "6d7d55b240ffe16792a1b66988a21d88fd2ecb74": {
+   "at": "2026-12-23T17:59:15.414480+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Premio de mucho prestigio para Gustavo Gómez",
+      "cuerpo": "El capitán recibió el galardón al Futbolista Paraguayo del Año en la elección de periodistas.",
+      "dato_destacado": "Futbolista Paraguayo del Año"
+     },
+     {
+      "titulo": "Un año inolvidable en su carrera",
+      "cuerpo": "Fue campeón de la Copa Libertadores con Palmeiras y capitán de la selección en el Mundial.",
+      "dato_destacado": "33 años"
+     },
+     {
+      "titulo": "Metas y la mira en el futuro",
+      "cuerpo": "El defensor apunta a descansar, prepararse bien y encarar la Copa América 2028 con la base joven.",
+      "dato_destacado": "Copa América 2028"
+     }
+    ],
+    "caption": "Gustavo Gómez fue elegido como el Futbolista Paraguayo del Año tras un año inolvidable con el Palmeiras y la selección…\nnacional. El defensor destacó el prestigio del premio y palpitó lo que se viene para el combinado albirrojo.",
+    "hashtags": [
+     "GustavoGómez",
+     "Palmeiras",
+     "SelecciónParaguaya",
+     "FútbolParaguayo",
+     "CopaLibertadores"
+    ],
+    "datos_usados": [
+     "Gustavo Gómez recibió el premio de ABC como Futbolista Paraguayo del Año",
+     "Es capitán de Palmeiras y de la selección nacional",
+     "Tiene 33 años",
+     "Habló sobre la Copa América 2028 y las metas futuras"
     ]
    }
   }
@@ -9296,6 +9362,16 @@
    "title": "Who is in Ballon d'Or contention at halfway point?",
    "at": "2026-12-23T17:50:43Z",
    "status": "descartada"
+  },
+  {
+   "title": "El arco de Boca: la decisión que analiza Arruabarrena para el 2027",
+   "at": "2026-12-23T17:59:04Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La FIFA anunció cambios en el reglamento de transferencias: qué modificaciones entrarán en vigencia en 2027",
+   "at": "2026-12-23T17:59:01Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9380,6 +9456,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-22T02:20:57Z"
+    },
+    {
+     "key": "HIST:pele-tres-mundiales:2026-12-23",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-23T17:10:32Z"
     }
    ],
    "resultado": [
@@ -10274,7 +10356,9 @@
   "Selo da Copa de 1958 330.jpg": "2026-12-23",
   "World cup appearances 2010.png": "2026-12-23",
   "Pele celebrating 1970 (cropped).jpg": "2026-12-23",
-  "Placa partido del siglo.jpg": "2026-12-23"
+  "Placa partido del siglo.jpg": "2026-12-23",
+  "Futebol olímpico de Argentina e Honduras no Mané Garrincha 1036627-10082016- dsc0198 1.jpg": "2026-12-23",
+  "Futebol olímpico de Argentina e Honduras no Mané Garrincha 1036628-10082016- dsc0199 1.jpg": "2026-12-23"
  },
  "visual_feedback": {
   "partido": {
