@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T18:10:47Z",
+ "updated_at": "2026-12-23T18:21:18Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T17:11:10Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.050604,
+  "ia_costo_lista_usd": 0.051402,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 68
+  "news_classified": 69
  },
  "tasks": {
   "maintenance": {
@@ -4049,19 +4049,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"277c3-CyTkN2q/vM2O8aR1mpFOqztyt2A\"",
-   "modified": "Wed, 23 Dec 2026 18:08:44 GMT",
+   "etag": "W/\"277c3-7zSIUy+ZtiixsmceC5r3+uQ/yRo\"",
+   "modified": "Wed, 23 Dec 2026 18:20:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"244f-AUVkTzLXN/PbB90gYxXD+r4IMtw\"",
+   "etag": "W/\"2445-XmTTkWATA5Zyhi/FI9CT5O4iRAk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "marca": {
@@ -4069,7 +4069,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "as": {
@@ -4077,7 +4077,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "espn": {
@@ -4093,15 +4093,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ede-sKNNnEsskP9giZNx6gYtPPdB7AE\"",
+   "etag": "W/\"3ede-CF7Aegh/nClb2G7AHBbmqaFgN0o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4109,7 +4109,7 @@
    "modified": "Wed, 23 Dec 2026 18:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4117,23 +4117,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"156ec-ai7+lWWtJzn23xbmTFHHbHvDalw\"",
-   "modified": "Wed, 23 Dec 2026 18:09:04 GMT",
+   "etag": "W/\"156ec-88lOu9dhhtSGQ2gqOlKsDEo0jSw\"",
+   "modified": "Wed, 23 Dec 2026 18:18:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"768de-OQCZlXG+YaYI01eGh1M72eUJ7Uc\"",
-   "modified": "Wed, 23 Dec 2026 18:08:59 GMT",
+   "etag": "W/\"7a4cf-LD5i0hDec0YcZ9c7N5ssb4WapCQ\"",
+   "modified": "Wed, 23 Dec 2026 18:17:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:10:39Z",
+   "last_try_at": "2026-12-23T18:20:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4575,7 +4575,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 49,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -9255,6 +9255,11 @@
   {
    "title": "Eduardo Delmás: “Siento el cariño de hasta hinchas que no son de Olimpia”",
    "at": "2026-12-23T18:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Messi vs Cristiano Ronaldo: ¿cómo está la pelea por llegar a los 1.000 goles?",
+   "at": "2026-12-23T18:20:35Z",
    "status": "descartada"
   }
  ],
