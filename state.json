@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T18:50:38Z",
+ "updated_at": "2026-12-23T19:00:43Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
@@ -2832,7 +2832,8 @@
   "paraguay-sudamericano-1953": "2026-12-22",
   "olimpia-tres-libertadores": "2027-04-21",
   "romerito-fifa-100": "2026-12-22",
-  "pele-tres-mundiales": "2026-12-23"
+  "pele-tres-mundiales": "2026-12-23",
+  "chilavert-arquero-goleador": "2027-04-22"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -4080,26 +4081,27 @@
     ],
     "feeds": [],
     "topic": "chilavert-arquero-goleador",
-    "motivo": "",
-    "nota": ""
+    "motivo": "tema",
+    "nota": "Ya se había hecho de ese tema",
+    "bloqueado": true
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"295f3-ufOMa8Xr3TtYzkEZ4BV84H3Gt0k\"",
-   "modified": "Wed, 23 Dec 2026 18:46:10 GMT",
+   "etag": "W/\"295f3-RUtyT1OGs80xFVNXst/4YpqlADk\"",
+   "modified": "Wed, 23 Dec 2026 18:58:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2354-jzbBtsFY5p0FB3eP/p4xKm6zzE4\"",
+   "etag": "W/\"2354-9O8YVCbF226X8cqIkunEyVHxTtU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "marca": {
@@ -4107,15 +4109,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b748-aZRq0KBLJ6c21naL0m7q5FV7DgA\"",
+   "etag": "W/\"b748-CtJC/plvIjJ/WyGLQehGOZkcNvQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "espn": {
@@ -4131,7 +4133,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "as_int": {
@@ -4139,7 +4141,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4147,7 +4149,7 @@
    "modified": "Wed, 23 Dec 2026 18:31:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "bbc": {
@@ -4155,23 +4157,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"156ec-ghWgwnn1XjA0V20RERVu+MKJ4Vk\"",
-   "modified": "Wed, 23 Dec 2026 18:48:49 GMT",
+   "etag": "W/\"156ec-bahaxZL353BWKxq0t2I/calj3s4\"",
+   "modified": "Wed, 23 Dec 2026 18:56:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7a7e9-IzB2bdQbPKfvqHOEen+2uL29+Wk\"",
-   "modified": "Wed, 23 Dec 2026 18:49:15 GMT",
+   "etag": "W/\"7cd02-T6sDDr7/ognGmvkuGZaPLoorgzw\"",
+   "modified": "Wed, 23 Dec 2026 19:00:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:50:35Z",
+   "last_try_at": "2026-12-23T19:00:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -6281,36 +6283,6 @@
  "publish_blocked_until": "2026-12-23T14:31:05Z",
  "recent_titles": [
   {
-   "title": "Celta Fortuna - CD Eldense, en directo: LaLiga Hypermotion, hoy en vivo",
-   "at": "2026-12-21T18:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un jugador de River le hizo un regalo a cada miembro del plantel: ¿quién fue y qué regaló?",
-   "at": "2026-12-21T18:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Indies Rojiblancos o como convertir la Sala Sol “en un pequeño Calderón”",
-   "at": "2026-12-21T18:50:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Monchi: “Sarabia era el traje perfecto para lo que queríamos”",
-   "at": "2026-12-21T18:50:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La confesión de Llorente con la que muchos no darán crédito: el título que elegiría por encima de todos",
-   "at": "2026-12-21T18:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Athletic Club - Betis en directo: LaLiga EA Sports hoy, en vivo",
-   "at": "2026-12-21T19:00:41Z",
-   "status": "descartada"
-  },
-  {
    "title": "Llorente: “Ganar la Champions en casa sería más especial que el Mundial”",
    "at": "2026-12-21T19:00:45Z",
    "status": "descartada"
@@ -6328,11 +6300,6 @@
   {
    "title": "Swansea agree fee for winger Ronald's Mexico move",
    "at": "2026-12-21T19:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Chelsea vs. Aston Villa, hoy EN VIVO por la Premier League: Dibu es titular frente a su ex club",
-   "at": "2026-12-21T19:00:41Z",
    "status": "descartada"
   },
   {
