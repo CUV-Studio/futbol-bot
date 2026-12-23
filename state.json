@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T16:40:55Z",
+ "updated_at": "2026-12-23T16:50:44Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T14:40:42Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040838,
+  "ia_costo_lista_usd": 0.041544,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 57
+  "news_classified": 58
  },
  "tasks": {
   "maintenance": {
@@ -3918,19 +3918,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27815-L46X5AlzOXr+WVo9e1CQDAWHpkw\"",
-   "modified": "Wed, 23 Dec 2026 16:39:57 GMT",
+   "etag": "W/\"27815-Gx1/AklNqakICvQ81HwdYOCa1oQ\"",
+   "modified": "Wed, 23 Dec 2026 16:47:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c7-yhumi33aR6EF36pJDLrFcSllYr4\"",
+   "etag": "W/\"236b-oxn3k2koxEvBi6u3y1kPAX0F110\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "marca": {
@@ -3938,15 +3938,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b89f-G3guVbPoAg5j+Wam1PpERHcL4Qw\"",
+   "etag": "W/\"b8a0-XisbgPOKYWoMxGJO1AWxtCQyeSU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "espn": {
@@ -3962,15 +3962,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3ebc-bTgoj86CvsHG8fOm9q81FH0klNE\"",
+   "etag": "W/\"3ebb-1P0inDxC+zWzxIp2Z5NWXF5b42Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3978,7 +3978,7 @@
    "modified": "Wed, 23 Dec 2026 16:31:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3986,23 +3986,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1573e-VHvHBtmSRMswlwnqPWxGXzK724g\"",
-   "modified": "Wed, 23 Dec 2026 16:40:02 GMT",
+   "etag": "W/\"1573e-YaQwfZ19N9n5MkiK30dK6HpIOjc\"",
+   "modified": "Wed, 23 Dec 2026 16:49:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"752e1-1K9XmBOmTWD8KXGNNAvmuRoBQQc\"",
-   "modified": "Wed, 23 Dec 2026 16:38:33 GMT",
+   "etag": "W/\"752e1-VHWPreqE9FbsHt7seIIGdhwm41g\"",
+   "modified": "Wed, 23 Dec 2026 16:46:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T16:40:53Z",
+   "last_try_at": "2026-12-23T16:50:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -4444,7 +4444,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 37,
+    "clasificacion": 38,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -9075,6 +9075,11 @@
   {
    "title": "Oxford given January transfer fee restriction",
    "at": "2026-12-23T16:40:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Revolución Pochettino en el Manchester United: Senne Lammens reconoció que antes los jugadores hacían \"lo que querían\" en el gimnasio",
+   "at": "2026-12-23T16:50:40Z",
    "status": "descartada"
   }
  ],
