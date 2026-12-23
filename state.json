@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T05:50:40Z",
+ "updated_at": "2026-12-23T06:01:10Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001606,
+  "ia_costo_lista_usd": 0.003043,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 2
+  "news_classified": 5
  },
  "tasks": {
   "maintenance": {
@@ -3662,19 +3662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-p0evbgYIZIk9wiigPt2LpUm/QMA\"",
-   "modified": "Wed, 23 Dec 2026 05:49:51 GMT",
+   "etag": "W/\"376d7-2KsTTmY8/EL3aAiARw+sxtMsXSM\"",
+   "modified": "Wed, 23 Dec 2026 05:59:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-jMqU0hVxnl/DXKzHvzdhwp257vc\"",
+   "etag": "W/\"2397-iSBt6oW3goH27naYlVIim8Akv0o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "marca": {
@@ -3682,7 +3682,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "as": {
@@ -3690,7 +3690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "espn": {
@@ -3706,7 +3706,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "as_int": {
@@ -3714,15 +3714,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5be66f5f242a166b38af61c1e59e6ad8\"",
-   "modified": "Wed, 23 Dec 2026 05:30:17 GMT",
+   "etag": "W/\"2c35f5998be11a4074c06605e8ccbfb2\"",
+   "modified": "Wed, 23 Dec 2026 06:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "bbc": {
@@ -3730,23 +3730,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-yjr04S9vVqyMlaGwTNkRvrCrOBo\"",
-   "modified": "Wed, 23 Dec 2026 05:50:09 GMT",
+   "etag": "W/\"1cc7b-SwK6DoxnB5ueVIdAn+xBjIHEYoo\"",
+   "modified": "Wed, 23 Dec 2026 06:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ac96-PCSFRjZOoQcPGSywgNDuZxiP5xo\"",
-   "modified": "Wed, 23 Dec 2026 05:47:06 GMT",
+   "etag": "W/\"7ac96-q6txuzOnGhpDi3h8PIVzw6pi0ug\"",
+   "modified": "Wed, 23 Dec 2026 06:00:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:50:38Z",
+   "last_try_at": "2026-12-23T06:00:53Z",
    "alerted": false
   },
   "apf_news": {
@@ -4188,7 +4188,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 71,
+    "clasificacion": 73,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -8331,6 +8331,61 @@
   {
    "title": "Malas noticias para Shane Kluivert y el filial",
    "at": "2026-12-23T05:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El objetivo del Real Madrid en 2027: renovar a Mbappé",
+   "at": "2026-12-23T06:00:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La gran felicidad de Flick",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El entrenador Ricard Farrés se pone en marcha en el Tona",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Xavier Bosch: me ha gustado, no me ha gustado",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Camp Nou, retrasos y milongas",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pasión en Elland Road",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La apuesta de Matarazzo por Sarr y Jon Martín marca el paso del centro de la defensa txuri urdin",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuando el resultado es lo de menos",
+   "at": "2026-12-23T06:00:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otro logro desbloqueado por el Athletic antes de acabar 2026",
+   "at": "2026-12-23T06:00:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho elige el titular",
+   "at": "2026-12-23T06:00:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La 'virtud' que comparten el Espanyol de Manolo González y el de Eder Sarabia",
+   "at": "2026-12-23T06:00:53Z",
    "status": "descartada"
   }
  ],
