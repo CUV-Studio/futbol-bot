@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T17:59:25Z",
+ "updated_at": "2026-12-23T18:01:55Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T17:11:10Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.049188,
+  "ia_costo_lista_usd": 0.049922,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 66
+  "news_classified": 67
  },
  "tasks": {
   "maintenance": {
@@ -45,9 +45,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
-   "last_attempt_at": "2026-12-22T18:00:56Z"
+   "last_attempt_at": "2026-12-23T18:00:47Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-22",
@@ -4170,11 +4170,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"26786-cd4uaGgrNSbfn9Y9XDZT2p4GqZQ\"",
-   "modified": "Wed, 23 Dec 2026 17:55:43 GMT",
+   "etag": "W/\"26786-abKyQ1g1qTH5HzxZ72C7BGPlo5k\"",
+   "modified": "Wed, 23 Dec 2026 18:00:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "ole": {
@@ -4182,7 +4182,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "marca": {
@@ -4190,7 +4190,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "as": {
@@ -4198,7 +4198,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "espn": {
@@ -4214,7 +4214,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "as_int": {
@@ -4222,15 +4222,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"507ac86e168db1656efa2f93d618871d\"",
-   "modified": "Wed, 23 Dec 2026 17:30:08 GMT",
+   "etag": "W/\"ba72cc388876cdf499d7bb4c2b518be8\"",
+   "modified": "Wed, 23 Dec 2026 18:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4238,7 +4238,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4246,7 +4246,7 @@
    "modified": "Wed, 23 Dec 2026 17:59:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "lanacion": {
@@ -4254,7 +4254,7 @@
    "modified": "Wed, 23 Dec 2026 17:58:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:59:01Z",
+   "last_try_at": "2026-12-23T18:01:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -4696,7 +4696,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 44,
+    "clasificacion": 45,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -6363,41 +6363,6 @@
  },
  "publish_blocked_until": "2026-12-23T14:31:05Z",
  "recent_titles": [
-  {
-   "title": "Nacional, con los regresos de Alfaro y Gómez",
-   "at": "2026-12-21T18:01:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Es argentino y analiza rivales para Kiribati, una selección que volvió a jugar después de 15 años y busca ser reconocida por FIFA",
-   "at": "2026-12-21T18:01:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La defensa del Barça en el derbi ya tiene a sus 4 candidatos",
-   "at": "2026-12-21T18:01:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Paco López da descanso a la plantilla del Málaga hasta el próximo lunes",
-   "at": "2026-12-21T18:01:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tresoldi: \"Vaya, no están nada mal\"",
-   "at": "2026-12-21T18:01:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Estamos recuperando un poco el nivel positivo y estamos avanzando\"",
-   "at": "2026-12-21T18:01:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Simeone: fichajes y exigencia para todos para su deseo de 2027",
-   "at": "2026-12-21T18:01:35Z",
-   "status": "descartada"
-  },
   {
    "title": "La defensa de Mbappé a Vinicius que terminó en trifulca con Casadó, al descubierto: se dijeron de todo",
    "at": "2026-12-21T18:20:55Z",
@@ -9371,6 +9336,31 @@
   {
    "title": "La FIFA anunció cambios en el reglamento de transferencias: qué modificaciones entrarán en vigencia en 2027",
    "at": "2026-12-23T17:59:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aspas se pronuncia sobre el bache del Celta",
+   "at": "2026-12-23T18:01:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gazzaniga, sancionado con dos encuentros",
+   "at": "2026-12-23T18:01:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Promes ve aumentada su pena de cárcel por tráfico de drogas",
+   "at": "2026-12-23T18:01:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gerard Martín, sancionado con un partido",
+   "at": "2026-12-23T18:01:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid, el club europeo más afectado económicamente por las lesiones la temporada pasada",
+   "at": "2026-12-23T18:01:44Z",
    "status": "descartada"
   }
  ],
