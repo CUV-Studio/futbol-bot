@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-23T21:50:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.063747,
+  "ia_costo_lista_usd": 0.065035,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 84
+  "news_classified": 86
  },
  "tasks": {
   "maintenance": {
@@ -2682,7 +2682,7 @@
    "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -4042,19 +4042,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1e942-D7Qxu478MyP9D+rcvO3i3imuTwQ\"",
-   "modified": "Wed, 23 Dec 2026 21:39:06 GMT",
+   "etag": "W/\"1e942-Mp/skiLXdSaRgPI2aeVexScblKs\"",
+   "modified": "Wed, 23 Dec 2026 21:48:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2398-KbDZjFWbWIQiByU0h8WB5j7FHIA\"",
+   "etag": "W/\"247a-Fls4/e+JJ3u/8w40RO48IudhPF4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "marca": {
@@ -4062,15 +4062,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b812-BCS4zd+eeDYGcVRdBOA54It79KE\"",
+   "etag": "W/\"b78d-NzTYTQu4Ch9sWUQTO0BMBUK2mIM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "espn": {
@@ -4086,15 +4086,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4117-v347JIOqLzu+KN/J2GYPRAKWAhU\"",
+   "etag": "W/\"40b6-zkPZFyWaK39+TEl2NI76sSzESFU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4102,7 +4102,7 @@
    "modified": "Wed, 23 Dec 2026 21:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "bbc": {
@@ -4110,23 +4110,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-LFPpb5r4KrWrv6EWMi443dMYV9U\"",
-   "modified": "Wed, 23 Dec 2026 21:35:01 GMT",
+   "etag": "W/\"d915-utfdIpH4DPOi0svEbQZ4bDarf4c\"",
+   "modified": "Wed, 23 Dec 2026 21:46:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8019b-60q7B9mQ+HOEab7DtL06r71A/Pk\"",
-   "modified": "Wed, 23 Dec 2026 21:39:28 GMT",
+   "etag": "W/\"8019b-P5mBOtl8/g0UvtpagZnYQcfiZJY\"",
+   "modified": "Wed, 23 Dec 2026 21:49:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:40:34Z",
+   "last_try_at": "2026-12-23T21:51:06Z",
    "alerted": false
   },
   "apf_news": {
@@ -4569,7 +4569,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 54,
+    "clasificacion": 55,
     "redaccion": 18
    },
    "gemini-3.8-flash": {
@@ -6238,16 +6238,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El pibe de River que Tigre y Nelson Vivas quieren retener",
-   "at": "2026-12-21T21:40:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El pedido del padre de Andrada que sorprendió a Di Carlo",
-   "at": "2026-12-21T21:50:32Z",
-   "status": "descartada"
-  },
   {
    "title": "\"Sería más especial ganar la Champions en el Metropolitano que el Mundial\"",
    "at": "2026-12-21T22:00:39Z",
@@ -9101,6 +9091,26 @@
   {
    "title": "Javier Milei: los detalles del encuentro con Palermo en la calle y \"el 5 de Boca tiene que ser un carnicero\"",
    "at": "2026-12-23T21:40:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gio González: de los elogios a Ponzio y el reconocimiento para Coudet a su competencia con Montiel por el puesto",
+   "at": "2026-12-23T21:51:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conmoción en el automovilismo: falleció a los 27 años un piloto que corrió en el TC",
+   "at": "2026-12-23T21:51:10Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+   "at": "2026-12-23T21:51:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bombazo en Nacional por un excompañero de Messi: ofertó por Renato Sanches, pero se desató la bronca por una filtración",
+   "at": "2026-12-23T21:51:06Z",
    "status": "descartada"
   }
  ],
