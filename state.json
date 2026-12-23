@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T21:30:58Z",
+ "updated_at": "2026-12-23T21:35:28Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T17:11:10Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.062928,
+  "ia_costo_lista_usd": 0.063747,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 83
+  "news_classified": 84
  },
  "tasks": {
   "maintenance": {
@@ -2679,7 +2679,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2695,10 +2695,52 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:b0f11175644a3252971e479ff57c2994626ba0cb",
+   "pillar": "NOTICIA",
+   "priority_score": 85,
+   "expires_at": "2026-12-24T01:20:34Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:b0f11175644a3252971e479ff57c2994626ba0cb",
+    "pillar": "NOTICIA",
+    "priority_score": 85,
+    "expires_at": "2026-12-24T01:20:34Z",
+    "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+     "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "bbc"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Cristiano Ronaldo",
+      "Al-Nassr",
+      "Al-Ahli"
+     ],
+     "published": "2026-12-23T19:20:34Z",
+     "texto_fuente": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.\nCristiano Ronaldo scored his 992nd career goal as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup in Kuwait City.\nThe 41-year-old forward converted a second-half penalty to restore his side's lead and move within eight goals of becoming the first player to reach the milestone of 1,000 competitive goals.\nBrazil and Santos legend Pele scored a world-record 1,279 goals between 1956 and 1977 - but that number counts friendlies and exhibition matches.\nThe victory on Wednesday secured Ronaldo's 38th career trophy, and his third since joining Al-Nassr in 2022 following his second spell at Manchester United.\nIn December 2025, Ronaldo said he will not end his playing career until he scores his 1,000th career goal.\nHe can try and add to his tally when Al-Nassr face Al Wasl in the group stages of the AFC Champions League on 27 December.\nAl-Nassr, who had lost the previous two Super Cup finals, took the lead on nine minutes through midfielder Rakan Al-Ghamdi, before ex-Brentford striker Ivan Toney – linked this week with a move to Manchester United – equalised for Al-Ahli with a 59th-minute penalty.\nRonaldo was then brought down inside the penalty area shortly after Toney had levelled the final, and the Portugal great, who retired from international football in November with a record 146 goals for his country, made no mistake with his spot-kick to put Al-Nassr back in front.\nHe was substituted by manager Ange Postecoglou to cheers from the crowd inside the Jaber Al-Ahmad International Stadium, as former Liverpool winger Sadio Mane, who was named Player of Tournament after the match, then added a third goal for Al-Nassr.",
+     "fuente": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3979,16 +4021,32 @@
     "topic": "",
     "motivo": "foto",
     "nota": "Foto variar"
+   },
+   {
+    "key": "NEWS:d41a3f467850bfa4878f5b329fedcbe7be14b480",
+    "pilar": "NOTICIA",
+    "titulo": "Femenino: Las tres últimas plazas del Mundial 2027 se decidirán en Rabat",
+    "r": "ok",
+    "at": "2026-12-23T21:34:53Z",
+    "ents": [
+     "fifa"
+    ],
+    "feeds": [
+     "mundo_deportivo"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1e942-VX4fIpOLZ4RXual7OHNfffLevDg\"",
-   "modified": "Wed, 23 Dec 2026 21:29:25 GMT",
+   "etag": "W/\"1e942-XQSQ3U9VQn+5K14vNSgUxtJQO0k\"",
+   "modified": "Wed, 23 Dec 2026 21:35:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "ole": {
@@ -3996,7 +4054,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "marca": {
@@ -4004,15 +4062,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b813-XeFWgymZ2b7SWWSYtZynX+xkLiM\"",
+   "etag": "W/\"b812-BCS4zd+eeDYGcVRdBOA54It79KE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "espn": {
@@ -4028,7 +4086,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "as_int": {
@@ -4036,7 +4094,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4044,7 +4102,7 @@
    "modified": "Wed, 23 Dec 2026 21:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "bbc": {
@@ -4052,23 +4110,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-RR0S2UR3h1KX/CVrPFvt0drEeFc\"",
-   "modified": "Wed, 23 Dec 2026 21:30:02 GMT",
+   "etag": "W/\"d915-LFPpb5r4KrWrv6EWMi443dMYV9U\"",
+   "modified": "Wed, 23 Dec 2026 21:35:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ffd9-k6frk+x8bfqYryHW5++0j/uxSIM\"",
-   "modified": "Wed, 23 Dec 2026 21:28:55 GMT",
+   "etag": "W/\"7ffdd-aJLlWWFuhMrqVNfFmgXCLbeSts4\"",
+   "modified": "Wed, 23 Dec 2026 21:32:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T21:30:35Z",
+   "last_try_at": "2026-12-23T21:35:24Z",
    "alerted": false
   },
   "apf_news": {
@@ -4088,7 +4146,7 @@
   "breaker:NOTICIA": "2026-12-23T19:10:54Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-23T14:21:05Z",
+  "meta_rate_limit": "2026-12-23T21:35:23Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -4511,7 +4569,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 53,
+    "clasificacion": 54,
     "redaccion": 18
    },
    "gemini-3.8-flash": {
@@ -6178,23 +6236,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-23T14:31:05Z",
+ "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El mapa de los técnicos de Primera: 13 equipos con nuevo entrenador, los que continúan y algunas incógnitas",
-   "at": "2026-12-21T21:30:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Horario confirmado: el Atlético jugará la Noche de Reyes en Majadahonda",
-   "at": "2026-12-21T21:30:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lautaro Martínez, sobre el desgaste de Argentina en el Mundial: \"El partido con Inglaterra nos sacó mucha energía\"",
-   "at": "2026-12-21T21:30:39Z",
-   "status": "descartada"
-  },
   {
    "title": "El pibe de River que Tigre y Nelson Vivas quieren retener",
    "at": "2026-12-21T21:40:41Z",
@@ -9044,6 +9087,16 @@
    "title": "El Benfica anuncia un acuerdo sobre el futuro de Prestianni",
    "at": "2026-12-23T21:30:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+   "at": "2026-12-23T21:35:28Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+   "at": "2026-12-23T21:35:24Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -9641,7 +9694,7 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-23T14:21:05Z"
+  "2026-12-23T21:35:23Z"
  ],
  "collab_pending": 11,
  "pedidos_voz": {},
