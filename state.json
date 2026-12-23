@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T06:50:38Z",
+ "updated_at": "2026-12-23T07:00:54Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003043,
+  "ia_costo_lista_usd": 0.003794,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 5
+  "news_classified": 6
  },
  "tasks": {
   "maintenance": {
@@ -3662,19 +3662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-Pz8kr2zfIcXUBnb8/9Aa0+ZzSHM\"",
-   "modified": "Wed, 23 Dec 2026 06:48:19 GMT",
+   "etag": "W/\"376d7-bilGJZzq9bCdAIlHb/bJO/zIlP4\"",
+   "modified": "Wed, 23 Dec 2026 06:59:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-9+6Yfdga4lYaqVjX7P5c1Smdtvs\"",
+   "etag": "W/\"2397-+/p66VB1a0Lik8iMSgBXLROXuJk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -3682,7 +3682,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "as": {
@@ -3690,7 +3690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -3706,7 +3706,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "as_int": {
@@ -3714,7 +3714,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3722,7 +3722,7 @@
    "modified": "Wed, 23 Dec 2026 06:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3730,23 +3730,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-aO4o5C0cfZq1yvJHexk4Fhu8s/E\"",
-   "modified": "Wed, 23 Dec 2026 06:50:37 GMT",
+   "etag": "W/\"1cc7b-Q45XkbJcqmLrknNMxP6eBSs4lR4\"",
+   "modified": "Wed, 23 Dec 2026 07:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ac96-UAlLa3YyqRUr45CSY3/ce1EmzGY\"",
-   "modified": "Wed, 23 Dec 2026 06:49:06 GMT",
+   "etag": "W/\"7ac96-KholLXmbOuqBQVQPNTYNNlvId70\"",
+   "modified": "Wed, 23 Dec 2026 06:58:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T06:50:35Z",
+   "last_try_at": "2026-12-23T07:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -4188,7 +4188,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 73,
+    "clasificacion": 74,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -8311,6 +8311,11 @@
   {
    "title": "La 'virtud' que comparten el Espanyol de Manolo González y el de Eder Sarabia",
    "at": "2026-12-23T06:00:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+   "at": "2026-12-23T07:00:45Z",
    "status": "descartada"
   }
  ],
