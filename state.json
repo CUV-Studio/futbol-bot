@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T05:22:29Z",
+ "updated_at": "2026-12-23T05:30:43Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.000812,
+  "ia_costo_lista_usd": 0.001606,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 1
+  "news_classified": 2
  },
  "tasks": {
   "maintenance": {
@@ -3765,19 +3765,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-PoXvzv9x5nev4vCy6NnbOdYj70c\"",
-   "modified": "Wed, 23 Dec 2026 05:19:47 GMT",
+   "etag": "W/\"376d7-anZwdM6xmp5lyWLG+DAT8xj2NpA\"",
+   "modified": "Wed, 23 Dec 2026 05:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-hTDsKZFgRZuZMVAr+Pd6Rtgnru4\"",
+   "etag": "W/\"2397-VP1X5hZBxl0sdnx2Y6TzHs3Q34s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -3785,7 +3785,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "as": {
@@ -3793,7 +3793,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -3809,23 +3809,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"411c-GxDSDjC1YfeWpzURr9+yG0UCZk0\"",
+   "etag": "W/\"4115-+m+WkCIQFtGH7D3sjVY+h2v5oBc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8299f68517087c45b8cfea05a99584cd\"",
-   "modified": "Wed, 23 Dec 2026 05:00:09 GMT",
+   "etag": "W/\"5be66f5f242a166b38af61c1e59e6ad8\"",
+   "modified": "Wed, 23 Dec 2026 05:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -3833,31 +3833,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-6rWXm2UuHfavuIFxhgLZKNjRrCE\"",
-   "modified": "Wed, 23 Dec 2026 05:19:33 GMT",
+   "etag": "W/\"1cc7b-blzsjEQOD14m1tDUr2JkMgPrcs4\"",
+   "modified": "Wed, 23 Dec 2026 05:30:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ac96-fry5cQbxVVhuCZh1dFdBGPbaAGE\"",
-   "modified": "Wed, 23 Dec 2026 05:15:29 GMT",
+   "etag": "W/\"7ac96-bynf/MsFk6eUHZ7p8XEc5UA7hAc\"",
+   "modified": "Wed, 23 Dec 2026 05:29:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T05:22:26Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 13,
+   "fail_count": 14,
    "status": "degraded",
-   "last_try_at": "2026-12-23T04:24:28Z",
+   "last_try_at": "2026-12-23T05:30:39Z",
    "alerted": false
   }
  },
@@ -4291,7 +4291,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 70,
+    "clasificacion": 71,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -8419,6 +8419,21 @@
   {
    "title": "La Real Sociedad, un palacio de cristal",
    "at": "2026-12-23T05:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En busca de la máscara perfecta para Joan Garcia con Yan Sommer como mejor ejemplo",
+   "at": "2026-12-23T05:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2027 puede llegar con una nueva defensa",
+   "at": "2026-12-23T05:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Malas noticias para Shane Kluivert y el filial",
+   "at": "2026-12-23T05:30:39Z",
    "status": "descartada"
   }
  ],
