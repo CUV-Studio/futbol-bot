@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T12:12:17Z",
+ "updated_at": "2026-12-23T12:20:42Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.016646,
+  "ia_costo_lista_usd": 0.017379,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 28
+  "news_classified": 29
  },
  "tasks": {
   "maintenance": {
@@ -3543,19 +3543,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35612-KZhytSgX0JuaZYHLr8w08rYirTY\"",
-   "modified": "Wed, 23 Dec 2026 12:08:11 GMT",
+   "etag": "W/\"34e20-Io2Ivk107IHb7Doo08CCDpMskJk\"",
+   "modified": "Wed, 23 Dec 2026 12:20:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"231a-yD/rpB9klH/6TRnf9SfFHqoRKLQ\"",
+   "etag": "W/\"23c4-z+74RZrLEXuO/IyVbNWkvlpYYuA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "marca": {
@@ -3563,15 +3563,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b9c1-syfOszepGhi4e01DVSJklFohi2Q\"",
+   "etag": "W/\"b9bf-C5DbUinIuRdMGeg71N/YQuw/Rwk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "espn": {
@@ -3587,7 +3587,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "as_int": {
@@ -3595,7 +3595,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3603,7 +3603,7 @@
    "modified": "Wed, 23 Dec 2026 12:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "bbc": {
@@ -3611,23 +3611,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c13b-qN0tL9it13wBuhzS9aSiplFuzDY\"",
-   "modified": "Wed, 23 Dec 2026 12:08:27 GMT",
+   "etag": "W/\"1cb80-HrC/ynlwZD4i11Bq9Ai1HoheRpA\"",
+   "modified": "Wed, 23 Dec 2026 12:20:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"71ab5-S/ViSDsTgUmdzdue0SEZ2eSGBnA\"",
-   "modified": "Wed, 23 Dec 2026 12:10:33 GMT",
+   "etag": "W/\"71439-3cKj2MX/qdsiHD4XBAsOiiZvZpI\"",
+   "modified": "Wed, 23 Dec 2026 12:19:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:12:13Z",
+   "last_try_at": "2026-12-23T12:20:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4069,7 +4069,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12
+    "clasificacion": 13
    }
   },
   "agotado": {},
@@ -8252,6 +8252,26 @@
   {
    "title": "Las vacaciones de Diomande: una camiseta de Vinicius y haciéndose fotos con aficionados del Barça",
    "at": "2026-12-23T12:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dayne Kelly, sancionado con cuatro años por uso y tráfico de sustancias prohibidas",
+   "at": "2026-12-23T12:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cómo está la pelea por la Bota de Oro en Europa",
+   "at": "2026-12-23T12:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La confesión de Materazzi sobre Boca: “Quiero ir a la Bombonera a buscar la camiseta de Paredes”",
+   "at": "2026-12-23T12:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia: Derlis González no piensa moverse de la Villa",
+   "at": "2026-12-23T12:20:39Z",
    "status": "descartada"
   }
  ],
