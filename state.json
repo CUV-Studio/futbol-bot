@@ -349,211 +349,6 @@
   }
  },
  "jobs": {
-  "POST:10002506330": {
-   "dedupe_key": "POST:10002506330",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-21T23:20:53Z",
-   "updated_at": "2026-12-21T23:21:44Z",
-   "title": "Athletic Bilbao 2-1 Real Betis",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-22T04:16:48Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Athletic Bilbao 2 - Real Betis 1",
-      "cuerpo": "Triunfo en San Mamés Barria",
-      "dato_destacado": "2-1"
-     },
-     {
-      "titulo": "Acciones clave",
-      "cuerpo": "Nelson Deossa abrió el marcador a los 10 minutos para la visita.",
-      "dato_destacado": "10 min"
-     },
-     {
-      "titulo": "Posiciones",
-      "cuerpo": "Real Betis quedó en el puesto 4 con 31 puntos.",
-      "dato_destacado": "Puesto 4"
-     }
-    ],
-    "caption": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.",
-    "hashtags": [
-     "SpanishLaLiga",
-     "AthleticBilbao",
-     "RealBetis",
-     "España",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "Athletic Bilbao 2 Real Betis 1",
-     "San Mamés Barria",
-     "Nelson Deossa minuto 10",
-     "Real Betis puesto 4 con 31 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002506330,
-    "status": "FT",
-    "kickoff_utc": "2026-12-21T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "lunes 21/12",
-    "date_py": "2026-12-21",
-    "venue": "San Mamés Barria",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133727,
-     "name": "Athletic Bilbao",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
-    },
-    "away": {
-     "id": 133722,
-     "name": "Real Betis",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 1
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "10",
-      "type": "goal",
-      "player": "Nelson Deossa",
-      "team": "away",
-      "assist": "Aitor Ruibal"
-     },
-     {
-      "minute": "44",
-      "type": "red",
-      "player": "Iñaki Williams",
-      "team": "home"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "45",
-      "player": "Aymeric Laporte",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Barcelona",
-      "team_id": 133739,
-      "points": 51,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Real Madrid",
-      "team_id": 133738,
-      "points": 43,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Atlético Madrid",
-      "team_id": 133729,
-      "points": 38,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Real Betis",
-      "team_id": 133722,
-      "points": 31,
-      "played": 16,
-      "highlight": true
-     },
-     {
-      "rank": 5,
-      "team": "Sevilla",
-      "team_id": 133735,
-      "points": 29,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#SpanishLaLiga #AthleticBilbao #RealBetis #España #Fútbol",
-   "caption_fb": "Athletic Bilbao 2 - Real Betis 1 en San Mamés Barria.\nNelson Deossa anotó a los 10.\nReal Betis quedó en el puesto 4 con 31 puntos.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#SpanishLaLiga #AthleticBilbao #RealBetis",
-   "ref": "5987",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506330/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506330/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002506330/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002506330/1-1797895260.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002506330/2-1797895261.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/POST-10002506330/3-1797895263.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138738397651712",
-    "18138738433651712",
-    "18138738469651712"
-   ],
-   "ig_container": "18138738523651712",
-   "ig_media_id": "18386140519211858",
-   "ig_permalink": "https://www.instagram.com/p/DhOpVrwjNcr/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-21T23:21:27Z",
-   "ig_attempts_date_py": "2026-12-21",
-   "fb_post_id": "1435915626279603_122107195179581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-21T23:21:37Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18296364952290164",
-   "story_at": "2026-12-21T23:22:01Z",
-   "approval": "AUTO",
-   "approval_token": "5987214d4f2b",
-   "approval_msg_id": 1658,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-21T23:21:05Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:jornada-2026-12-20:2026-12-21": {
    "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
    "pillar": "HISTORIA_DATO",
@@ -2486,9 +2281,9 @@
   "MONITOR:cerro-porteno:fichajes:20261223": {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261223",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-23T23:01:02Z",
-   "updated_at": "2026-12-23T23:01:05Z",
+   "updated_at": "2026-12-23T23:31:13Z",
    "title": "Cerro Porteño: mercado de pases en los medios",
    "priority_score": 62,
    "high": false,
@@ -2573,14 +2368,18 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18139307827651712",
+    "18139307851651712",
+    "18139307875651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-23",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2592,11 +2391,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "3997d7b8675f",
    "approval_msg_id": 1795,
    "approval_sent_at": "2026-12-23T23:01:13Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-23T23:31:00Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -9802,7 +9601,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378639,
+ "tg_update_offset": 960378643,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9975,7 +9774,7 @@
    "otro": 12
   },
   "bosquejo": {
-   "ok": 25,
+   "ok": 26,
    "foto": 1,
    "otro": 12
   },
