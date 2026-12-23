@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T11:01:07Z",
+ "updated_at": "2026-12-23T11:10:47Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.012149,
+  "ia_costo_lista_usd": 0.01438,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 19
+  "news_classified": 24
  },
  "tasks": {
   "maintenance": {
@@ -3543,19 +3543,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"36bef-rB3Pj9K28Hd5OTZVAPW6+odHKTM\"",
-   "modified": "Wed, 23 Dec 2026 10:58:07 GMT",
+   "etag": "W/\"36bef-M5TAaWTDwEIg6oCrUObosAQ0pqg\"",
+   "modified": "Wed, 23 Dec 2026 11:09:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"231a-oqpp6qaOPpheZHQa4qQnGMTLkwk\"",
+   "etag": "W/\"231a-KItO0fZKKmNivDO1/kyVg8IHe5Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "marca": {
@@ -3563,15 +3563,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b9bb-6mRcta4RrCLYRYs5GdCQAoIVvlc\"",
+   "etag": "W/\"b9c0-UjUeHq0chVJqwyTf6hy6W/vXo7A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "espn": {
@@ -3587,7 +3587,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "as_int": {
@@ -3595,15 +3595,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"c387d1954ef036d2d47381c1d5473e2f\"",
-   "modified": "Wed, 23 Dec 2026 10:30:27 GMT",
+   "etag": "W/\"f714d2466528501ff93d26126bdfb9bc\"",
+   "modified": "Wed, 23 Dec 2026 11:00:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3611,23 +3611,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c193-N/DRt0Xa6YdULivH4+Liv2G/e6A\"",
-   "modified": "Wed, 23 Dec 2026 10:58:29 GMT",
+   "etag": "W/\"1c193-MTXFwWH1LCaEp77XXGVxfZMOnz0\"",
+   "modified": "Wed, 23 Dec 2026 11:10:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7859e-AYvYD1elNaZNChWO0xb1GkwsMWE\"",
-   "modified": "Wed, 23 Dec 2026 10:59:44 GMT",
+   "etag": "W/\"747f2-uhRhg1/bCSHz0JrZx4QChyZPplc\"",
+   "modified": "Wed, 23 Dec 2026 11:07:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T11:00:57Z",
+   "last_try_at": "2026-12-23T11:10:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -4069,7 +4069,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 7
+    "clasificacion": 8
    }
   },
   "agotado": {},
@@ -8177,6 +8177,41 @@
   {
    "title": "15 años del Cholo: la etapa con más títulos en la historia del Atlético de Madrid",
    "at": "2026-12-23T10:31:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Sabadell afronta un mercado de invierno con varias carpetas abiertas",
+   "at": "2026-12-23T11:10:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Unas Navidades sin los 100 millones de Pitchwise",
+   "at": "2026-12-23T11:10:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Yo descendí con el Manchester United y ahora puede volver a pasar\"",
+   "at": "2026-12-23T11:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otro nombre en las quinielas del United para intentar salir de la crisis",
+   "at": "2026-12-23T11:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Valencia pidió la cesión de Arnau Ortiz",
+   "at": "2026-12-23T11:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Varapalo del TAS al Sevilla",
+   "at": "2026-12-23T11:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La redención de Gattuso: \"Es mi vida\"",
+   "at": "2026-12-23T11:10:40Z",
    "status": "descartada"
   }
  ],
