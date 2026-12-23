@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T03:00:51Z",
+ "updated_at": "2026-12-23T03:10:40Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.000812,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 1
  },
  "tasks": {
   "maintenance": {
@@ -3765,19 +3765,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-AgMMniybi3FhvEnYFcNDNZHUf54\"",
-   "modified": "Wed, 23 Dec 2026 02:57:16 GMT",
+   "etag": "W/\"376d7-gjXv80GDctLvO/bg3XWKRhABIy8\"",
+   "modified": "Wed, 23 Dec 2026 03:09:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-oxgqxYozov6ePnu620rAlvm6pcM\"",
+   "etag": "W/\"2397-/hN+fUs8wtu30DJG+9yHwK8n1l0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -3785,7 +3785,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "as": {
@@ -3793,7 +3793,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -3809,15 +3809,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"411c-GxDSDjC1YfeWpzURr9+yG0UCZk0\"",
+   "etag": "W/\"4115-+m+WkCIQFtGH7D3sjVY+h2v5oBc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3825,7 +3825,7 @@
    "modified": "Wed, 23 Dec 2026 00:00:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -3833,23 +3833,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-VB5Im3mDjEDMNN1UctsQALAPnWk\"",
-   "modified": "Wed, 23 Dec 2026 02:59:19 GMT",
+   "etag": "W/\"1cc7b-JHQdZ97Mx5jJUAO6FWKsPDyt1MY\"",
+   "modified": "Wed, 23 Dec 2026 03:10:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8952b-huCCgzgxTYQbmA2az/l+kKxaRM4\"",
-   "modified": "Wed, 23 Dec 2026 02:57:19 GMT",
+   "etag": "W/\"7c900-mY73zIH4yh+NH5eyCRZbYiZ9Lgg\"",
+   "modified": "Wed, 23 Dec 2026 03:08:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T03:00:47Z",
+   "last_try_at": "2026-12-23T03:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4291,7 +4291,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 69,
+    "clasificacion": 70,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -5931,26 +5931,6 @@
  },
  "publish_blocked_until": "2026-12-22T23:21:09Z",
  "recent_titles": [
-  {
-   "title": "Bobadilla, campeona",
-   "at": "2026-12-21T03:10:01Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Bobadilla, campeona",
-   "at": "2026-12-21T03:09:54Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Con Gill de titular, Lille logra clasificar",
-   "at": "2026-12-21T03:09:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Convocaron a Roque para despedir a Tévez",
-   "at": "2026-12-21T03:09:54Z",
-   "status": "descartada"
-  },
   {
    "title": "Un diez perfecto para Gómez",
    "at": "2026-12-21T03:20:38Z",
@@ -8410,6 +8390,31 @@
    "title": "Di Carlo, con piel de gallina: chanza por la mitad más uno y \"somos el club más popular\"",
    "at": "2026-12-23T03:00:51Z",
    "status": "descartada"
+  },
+  {
+   "title": "Con 25 torneos y premios top",
+   "at": "2026-12-23T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gran gesto de la presidenta",
+   "at": "2026-12-23T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Con Cardozo no corre y busca dos refuerzos",
+   "at": "2026-12-23T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otro reconocimiento a Gómez",
+   "at": "2026-12-23T03:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alex Arce vale 7 millones",
+   "at": "2026-12-23T03:10:35Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9147,16 +9152,6 @@
  "pedidos_investigar": {},
  "fotos_pendientes": {},
  "fotos_pedidas": {
-  "1521": {
-   "job": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
-   "persona": "Alicia Bobadilla",
-   "at": "2026-12-21T03:10:25Z"
-  },
-  "1520": {
-   "job": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
-   "persona": "Alicia Bobadilla",
-   "at": "2026-12-21T03:10:25Z"
-  },
   "1701": {
    "job": "NEWS:53a354da3b3c64ab4228d304856faf25569cad67",
    "persona": "Leila Pereira",
