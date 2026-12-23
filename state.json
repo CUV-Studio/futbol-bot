@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T10:00:50Z",
+ "updated_at": "2026-12-23T10:07:08Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.009821,
+  "ia_costo_lista_usd": 0.011019,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 15
+  "news_classified": 17
  },
  "tasks": {
   "maintenance": {
@@ -3662,19 +3662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-LeXY6hnOsUmdUGUiwXREHSuitDg\"",
-   "modified": "Wed, 23 Dec 2026 09:57:34 GMT",
+   "etag": "W/\"376d7-lZkb6yWWjA8FatjuhJvSpFtrjMs\"",
+   "modified": "Wed, 23 Dec 2026 10:06:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"237a-sPR+oMVYrXBLCIBoFOv1H/NBbdc\"",
+   "etag": "W/\"237a-mvs0phlIARW1w5CMTeRBprXjRjU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "marca": {
@@ -3682,7 +3682,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "as": {
@@ -3690,7 +3690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "espn": {
@@ -3706,7 +3706,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "as_int": {
@@ -3714,15 +3714,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"bed2c8b66c6108f35eccc6aa6bc736f1\"",
-   "modified": "Wed, 23 Dec 2026 09:30:29 GMT",
+   "etag": "W/\"d42c59ad0e76529c8370dc1368c10bd0\"",
+   "modified": "Wed, 23 Dec 2026 10:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "bbc": {
@@ -3730,23 +3730,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-8diqzW+3lWKFjZ2Zks6OEzHxpDQ\"",
-   "modified": "Wed, 23 Dec 2026 09:57:23 GMT",
+   "etag": "W/\"1cc7b-e3Bgf64yAXd7RqrziPcebDguOdM\"",
+   "modified": "Wed, 23 Dec 2026 10:03:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"769fc-k2/fmsWTya/gIbXCOinS9rvVQvQ\"",
-   "modified": "Wed, 23 Dec 2026 09:57:44 GMT",
+   "etag": "W/\"775b6-q5LmwcGgv5E411tLdsQTch30rcQ\"",
+   "modified": "Wed, 23 Dec 2026 10:07:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:00:45Z",
+   "last_try_at": "2026-12-23T10:07:01Z",
    "alerted": false
   },
   "apf_news": {
@@ -4188,7 +4188,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 6
    }
   },
   "agotado": {},
@@ -8281,6 +8281,16 @@
   {
    "title": "Simeone, un superviviente de otros tiempos",
    "at": "2026-12-23T09:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Malestar en la afición del Atlético por el precio las entradas de la Copa ante el Rayo Majadahonda",
+   "at": "2026-12-23T10:07:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Palmer's mansion burgled as Chelsea played Villa",
+   "at": "2026-12-23T10:07:01Z",
    "status": "descartada"
   }
  ],
