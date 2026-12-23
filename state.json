@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T19:20:32Z",
+ "updated_at": "2026-12-23T19:30:54Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
@@ -341,119 +341,6 @@
   }
  },
  "jobs": {
-  "PREVIA:10002494153": {
-   "dedupe_key": "PREVIA:10002494153",
-   "pillar": "PREVIA",
-   "state": "FAILED",
-   "created_at": "2026-12-21T18:03:29Z",
-   "updated_at": "2026-12-21T19:30:30Z",
-   "title": "Chelsea vs Aston Villa",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-22T00:09:40Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Chelsea vs Aston Villa",
-      "cuerpo": "Fecha 16 de la English Premier League. Se miden en Stamford Bridge este lunes 21/12 a las 17:00 de Paraguay.",
-      "dato_destacado": "17:00"
-     }
-    ],
-    "caption": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.",
-    "hashtags": [
-     "Chelsea",
-     "AstonVilla",
-     "PremierLeague",
-     "EnglishPremierLeague",
-     "StamfordBridge"
-    ],
-    "datos_usados": [
-     "Equipos: Chelsea vs Aston Villa",
-     "Competición: English Premier League, Fecha 16",
-     "Estadio: Stamford Bridge",
-     "Fecha y hora: lunes 21/12 a las 17:00 hora paraguaya"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494153,
-    "status": "NS",
-    "kickoff_utc": "2026-12-21T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "lunes 21/12",
-    "date_py": "2026-12-21",
-    "venue": "Stamford Bridge",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133610,
-     "name": "Chelsea",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
-    },
-    "away": {
-     "id": 133601,
-     "name": "Aston Villa",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Chelsea #AstonVilla #PremierLeague #EnglishPremierLeague #StamfordBridge\n\n📷 Foto (editada): talk ) (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Chelsea #AstonVilla #PremierLeague\n\n📷 Foto (editada): talk ) (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "F810",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494153/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/PREVIA-10002494153/1-1797876212.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 2,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": "2026-12-21",
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "se alcanzó el máximo de 2 intentos de creación de contenedores hoy",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "APPROVED",
-   "approval_token": "f8102918a4c0",
-   "approval_msg_id": 1636,
-   "approval_sent_at": "2026-12-21T18:03:36Z",
-   "approval_decided_at": "2026-12-21T18:09:40Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 2
-  },
   "HIST:olimpia-libertadores-1979:2026-12-21": {
    "dedupe_key": "HIST:olimpia-libertadores-1979:2026-12-21",
    "pillar": "HISTORIA_DATO",
