@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T19:00:43Z",
+ "updated_at": "2026-12-23T19:10:54Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T17:11:10Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.052376,
+  "ia_costo_lista_usd": 0.057093,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,11 +25,15 @@
    {
     "key": "HIST:chilavert-arquero-goleador:2026-12-23",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:dae9a15da5e3c745d7cc0d185b63fbea7e902ba5",
+    "reason": "redacción: NEWS:dae9a15da5e3c745d7cc0d185b63fbea7e902ba5: números que no están en los datos: 77; nombres que no están en la fuente: Camino"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 71
+  "news_classified": 73
  },
  "tasks": {
   "maintenance": {
@@ -4089,19 +4093,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"295f3-RUtyT1OGs80xFVNXst/4YpqlADk\"",
-   "modified": "Wed, 23 Dec 2026 18:58:29 GMT",
+   "etag": "W/\"295f3-yFSvYpzyFN1+ZycSyNMQbe2s7lQ\"",
+   "modified": "Wed, 23 Dec 2026 19:07:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2354-9O8YVCbF226X8cqIkunEyVHxTtU\"",
+   "etag": "W/\"23fb-4dFReKrxHzVYsYxgXSuxL7uLEx8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -4109,15 +4113,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b748-CtJC/plvIjJ/WyGLQehGOZkcNvQ\"",
+   "etag": "W/\"b745-oQBNfPGoPihGmwvXlNvj3tlaJGQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -4133,7 +4137,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -4141,15 +4145,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5ba42bbfb98e64151fb24a72c53fd6de\"",
-   "modified": "Wed, 23 Dec 2026 18:31:09 GMT",
+   "etag": "W/\"a89b52a96868bdf4daa686d1f512da19\"",
+   "modified": "Wed, 23 Dec 2026 19:00:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4157,23 +4161,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"156ec-bahaxZL353BWKxq0t2I/calj3s4\"",
-   "modified": "Wed, 23 Dec 2026 18:56:52 GMT",
+   "etag": "W/\"156ec-AfgliiIqNWAk9gvv6CHq2Ni2+P0\"",
+   "modified": "Wed, 23 Dec 2026 19:08:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7cd02-T6sDDr7/ognGmvkuGZaPLoorgzw\"",
-   "modified": "Wed, 23 Dec 2026 19:00:01 GMT",
+   "etag": "W/\"7d272-/hk2pKo3Ji7egIUG9t3GE8V26k8\"",
+   "modified": "Wed, 23 Dec 2026 19:07:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T19:00:41Z",
+   "last_try_at": "2026-12-23T19:10:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -4190,7 +4194,7 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-20T23:11:02Z",
+  "breaker:NOTICIA": "2026-12-23T19:10:54Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
   "meta_rate_limit": "2026-12-23T14:21:05Z",
@@ -4240,10 +4244,10 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-21T01:11:02Z",
+   "consecutive_failures": 0,
+   "open_until": "2026-12-23T21:10:54Z",
    "opens_today": 1,
-   "opens_date_py": "2026-12-20"
+   "opens_date_py": "2026-12-23"
   },
   "AGENDA": {
    "consecutive_failures": 1,
@@ -4615,8 +4619,8 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
-    "redaccion": 15
+    "clasificacion": 51,
+    "redaccion": 17
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -6282,71 +6286,6 @@
  },
  "publish_blocked_until": "2026-12-23T14:31:05Z",
  "recent_titles": [
-  {
-   "title": "Llorente: “Ganar la Champions en casa sería más especial que el Mundial”",
-   "at": "2026-12-21T19:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Milton Casco, cerca de Gimnasia: \"Sería muy lindo volver al club en el que debuté\"",
-   "at": "2026-12-21T19:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Thiago Almada, con confianza por los títulos: \"Va a ser hermoso jugar las finales contra Boca\"",
-   "at": "2026-12-21T19:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Swansea agree fee for winger Ronald's Mexico move",
-   "at": "2026-12-21T19:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Chelsea - Aston Villa, en directo | Premier League",
-   "at": "2026-12-21T19:03:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Athletic y Betis arrancan con cuatro cambios hoy en San Mamés",
-   "at": "2026-12-21T19:03:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Celta Fortuna - Eldense, en directo | LaLiga Hypermotion de fútbol: Segunda división",
-   "at": "2026-12-21T19:03:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ya hay horario del Athletic-Deportivo de Copa",
-   "at": "2026-12-21T19:03:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las cuatro horas por carretera que forjaron una portería a cero",
-   "at": "2026-12-21T19:03:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Todo sobre el juicio por la muerte de Maradona a la espera de su veredicto",
-   "at": "2026-12-21T19:03:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Raphinha lidera el cierre del año, Balde interesa en Italia y pendientes de Joan Garcia",
-   "at": "2026-12-21T19:03:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pedrosa cierra con gol sus primeros meses en el Rayo",
-   "at": "2026-12-21T19:03:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ya hay horario para el Sporting-Barça de Copa del Rey",
-   "at": "2026-12-21T19:03:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Burnley under transfer embargo for late accounts",
    "at": "2026-12-21T19:10:42Z",
@@ -9271,6 +9210,31 @@
    "title": "Jake Paul vs. Doumbé: cuando el boxeo se diluye en el show",
    "at": "2026-12-23T18:46:23Z",
    "status": "descartada"
+  },
+  {
+   "title": "NBA en Navidad 2026: cuáles son los partidos, los horarios y por dónde verlos en Argentina",
+   "at": "2026-12-23T19:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todas las definiciones de Diego Milito para el Racing 2027",
+   "at": "2026-12-23T19:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Blancas Navidades para Camavinga",
+   "at": "2026-12-23T19:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cristiano Ronaldo, título y otro gol más hacia los 1.000",
+   "at": "2026-12-23T19:10:43Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cristiano Ronaldo, título y otro gol más hacia los 1.000",
+   "at": "2026-12-23T19:10:38Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
