@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T07:20:36Z",
+ "updated_at": "2026-12-23T07:30:34Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003794,
+  "ia_costo_lista_usd": 0.004503,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 6
+  "news_classified": 7
  },
  "tasks": {
   "maintenance": {
@@ -3662,19 +3662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-Ka5IOsdOvYdar+vEorP33vNNoWc\"",
-   "modified": "Wed, 23 Dec 2026 07:18:58 GMT",
+   "etag": "W/\"376d7-mC0jf5zojj14OzyX5PIy7V/AyVw\"",
+   "modified": "Wed, 23 Dec 2026 07:29:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-2kciF4e0MjB30bRyMyDRuhg/NFQ\"",
+   "etag": "W/\"2397-SwUpB4tXCgcIPLwd/hKvhYflpy0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "marca": {
@@ -3682,15 +3682,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ba2b-x/ENKFnheIjn6c84gQiZEu987iA\"",
+   "etag": "W/\"ba4b-9KpbKJGeblnQNpd17xQ/qN98CM4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "espn": {
@@ -3706,7 +3706,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "as_int": {
@@ -3714,7 +3714,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3722,7 +3722,7 @@
    "modified": "Wed, 23 Dec 2026 07:00:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "bbc": {
@@ -3730,23 +3730,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-zxKIeV+RTrj74jclL4wAyGsPow4\"",
-   "modified": "Wed, 23 Dec 2026 07:20:35 GMT",
+   "etag": "W/\"1cc7b-BFKXWeL8/zNFkUKjwCnESRN6SSM\"",
+   "modified": "Wed, 23 Dec 2026 07:30:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ac96-PWi//CN0Sw/KbwNkWH/qHycCZuQ\"",
-   "modified": "Wed, 23 Dec 2026 07:19:22 GMT",
+   "etag": "W/\"7ac96-HL8Ywcdv9+Q/G+EzaSqf47NmU9Q\"",
+   "modified": "Wed, 23 Dec 2026 07:26:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:20:33Z",
+   "last_try_at": "2026-12-23T07:30:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -4188,7 +4188,7 @@
   "dia": "2026-12-22",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 74,
+    "clasificacion": 75,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -8301,6 +8301,11 @@
   {
    "title": "La segunda expulsión que sufre Iñaki Williams en toda su carrera",
    "at": "2026-12-23T07:10:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El triple remate del Inter que es increíble que no haya acabado dentro: al 99% era gol",
+   "at": "2026-12-23T07:30:27Z",
    "status": "descartada"
   }
  ],
