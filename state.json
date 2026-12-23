@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T12:00:47Z",
+ "updated_at": "2026-12-23T12:10:39Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.015565,
+  "ia_costo_lista_usd": 0.016646,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 26
+  "news_classified": 28
  },
  "tasks": {
   "maintenance": {
@@ -3543,19 +3543,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"35612-rSZ9ZWaA03bWa5J7Wd7NUPemSXo\"",
-   "modified": "Wed, 23 Dec 2026 11:59:49 GMT",
+   "etag": "W/\"35612-KZhytSgX0JuaZYHLr8w08rYirTY\"",
+   "modified": "Wed, 23 Dec 2026 12:08:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"231a-ZyhB7uI2/QneZCc/bTUEqeawMS0\"",
+   "etag": "W/\"231a-yD/rpB9klH/6TRnf9SfFHqoRKLQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -3563,7 +3563,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "as": {
@@ -3571,7 +3571,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -3587,23 +3587,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4206-EZLKdt1HGFaG+kx35aBwsN2cyrI\"",
+   "etag": "W/\"4203-B/nHQSzeULF/oRWWBiMnUaiHsTA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5ca750cbbf5202e6b8d1be71f383579f\"",
-   "modified": "Wed, 23 Dec 2026 11:31:02 GMT",
+   "etag": "W/\"65bf9e3279066cd46c84b73df5086d21\"",
+   "modified": "Wed, 23 Dec 2026 12:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -3611,23 +3611,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1c13b-xdxc+JrUThRS5tHTgEBwTNM9R6w\"",
-   "modified": "Wed, 23 Dec 2026 11:59:32 GMT",
+   "etag": "W/\"1c13b-qN0tL9it13wBuhzS9aSiplFuzDY\"",
+   "modified": "Wed, 23 Dec 2026 12:08:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"723f4-EsbXzLs1xHvMFpsJw707EZUzEpk\"",
-   "modified": "Wed, 23 Dec 2026 12:00:02 GMT",
+   "etag": "W/\"71ab5-jZK5H1CM66f/xR0tB+g5OVB3J5M\"",
+   "modified": "Wed, 23 Dec 2026 12:07:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T12:00:44Z",
+   "last_try_at": "2026-12-23T12:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4069,7 +4069,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 11
+    "clasificacion": 12
    }
   },
   "agotado": {},
@@ -8237,6 +8237,21 @@
   {
    "title": "Recoleta FC da la bienvenida a los Lucas",
    "at": "2026-12-23T12:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así afronta el Real Madrid el mercado de invierno",
+   "at": "2026-12-23T12:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Marc Bernal renueva hasta 2031",
+   "at": "2026-12-23T12:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las vacaciones de Diomande: una camiseta de Vinicius y haciéndose fotos con aficionados del Barça",
+   "at": "2026-12-23T12:10:35Z",
    "status": "descartada"
   }
  ],
