@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T10:20:41Z",
+ "updated_at": "2026-12-23T10:31:43Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011019,
+  "ia_costo_lista_usd": 0.012149,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 17
+  "news_classified": 19
  },
  "tasks": {
   "maintenance": {
@@ -26,9 +26,9 @@
    "last_attempt_at": null
   },
   "daily_fixtures": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
-   "last_attempt_at": "2026-12-22T10:30:35Z"
+   "last_attempt_at": "2026-12-23T10:30:43Z"
   },
   "historia_11": {
    "last_done_date_py": "2026-12-22",
@@ -325,123 +325,6 @@
   }
  },
  "jobs": {
-  "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a": {
-   "dedupe_key": "NEWS:6e74b2dd7d249dc956405b10910986bb0780bb0a",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-21T03:10:06Z",
-   "updated_at": "2026-12-21T10:30:38Z",
-   "title": "Femenino: Bobadilla, campeona",
-   "priority_score": 85,
-   "high": false,
-   "expires_at": "2026-12-21T09:02:00Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Femenino: Bobadilla, campeona",
-      "cuerpo": "Alicia Bobadilla se consagró campeona del Trofeo de Campeonas 2026 con Racing Club.",
-      "dato_destacado": "Alicia Bobadilla"
-     },
-     {
-      "titulo": "Penales y figura",
-      "cuerpo": "Racing Club venció a Boca Juniors por 7-6 en penales tras empatar 0-0 en los 90 minutos.",
-      "dato_destacado": "7-6"
-     },
-     {
-      "titulo": "Copa Libertadores 2027",
-      "cuerpo": "La arquera paraguaja atajó dos penales y convirtió uno para lograr la clasificación.",
-      "dato_destacado": "Copa Libertadores Femenina 2027"
-     }
-    ],
-    "caption": "Alicia Bobadilla se consagró campeona con Racing Club en el Trofeo de Campeonas 2026.\nLa arquera paraguaya venció a Boca Juniors por 7-6 en los penales tras el 0-0. Atajó dos disparos y convirtió su propio penal para lograr la clasificación a la Copa Libertadores Femenina 2027.",
-    "hashtags": [
-     "AliciaBobadilla",
-     "RacingClub",
-     "BocaJuniors",
-     "FútbolFemenino",
-     "CopaLibertadores",
-     "Paraguay"
-    ],
-    "datos_usados": [
-     "Alicia Bobadilla campeona Trofeo de Campeonas 2026 con Racing Club",
-     "Victoria ante Boca Juniors por 7-6 en penales tras 0-0",
-     "Atajó dos penales y convirtió uno",
-     "Clasificación a la Copa Libertadores Femenina 2027"
-    ]
-   },
-   "data": {
-    "title": "Bobadilla, campeona",
-    "summary": "En el fútbol profesional femenino de la Argentina, la arquera paraguaya Alicia Bobadilla se consagró campeona del Trofeo de Campeonas 2026 con Racing Club tras vencer a Boca Juniors por 7-6 en tanda de penales.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "lanacion"
-    ],
-    "categoria": "resultado",
-    "entidades": [
-     "Alicia Bobadilla",
-     "Racing Club",
-     "Boca Juniors"
-    ],
-    "published": "2026-12-21T03:02:00Z",
-    "texto_fuente": "En el fútbol profesional femenino de la Argentina, la arquera paraguaya Alicia Bobadilla se consagró campeona del Trofeo de Campeonas 2026 con Racing Club tras vencer a Boca Juniors por 7-6 en tanda de penales.\nEn una final histórica disputada en el estadio Centenario de Quilmes, la guardameta albirroja fue gran figura para darle a la Academia su segundo título del año y primera clasificación a la Copa Libertadores Femenina 2027.\nLuego de empatar 0-0 en los 90 minutos reglamentarios, la serie se extendió a 20 ejecuciones. Bobadilla atajó dos disparos (a Ruffini y Bralo) y además convirtió su propio penal.\nAdolfo Daniel Vallejo se consagró campeón este domingo del torneo Road to Australia 2026, tras vencer en la final sobre pita dura al argentino Camilo Ugo Carabelli por 2-6, 6-2 y 7-6 (1).\nDisputada en el Buenos Aires Lawn Tennis Club, la definición tuvo al tenista paraguayo remontando un primer set adverso para quedarse con el título en el supertiebreak decisivo.\nCon esta consagración, el guaraní se convirtió además en el primer jugador no argentino en ganar este certamen de exhibición organizado como antesala de la gira oceánica (torneos en Australia, incluido el primer Grand Slam del 2027).\nLa campaña de Vallejo también incluyó las victorias sobre los argentinos Francisco Comesaña (octavos de final/0-6, 6-3 y 7-3) y Mariano Navone (cuartos de final/6-4, 3-6 y 7-3) y ante el chileno Alejandro Tabilo (semifinal/7-6, 6-7 y 7-5).\nLa segunda edición del torneo de exhibición consagró como campeona a la argentina Solana Sierra en la femenina, quien se impuso a su compatriota Julia Riera por 7-5, 4-6 y 7-6 (2) (match tie-break 7-2).\nEl certamen reunió a 12 tenistas hombres y 4 mujeres de la región bajo un formato de eliminación directa con súper tiebreak a 7 puntos en caso de empate en sets.",
-    "fuente": "La Nación",
-    "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/21/bobadilla-campeona/",
-    "women": true
-   },
-   "caption_ig": "Alicia Bobadilla se consagró campeona con Racing Club en el Trofeo de Campeonas 2026.\nLa arquera paraguaya venció a Boca Juniors por 7-6 en los penales tras el 0-0. Atajó dos disparos y convirtió su propio penal para lograr la clasificación a la Copa Libertadores Femenina 2027.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: La Nación\n\n#AliciaBobadilla #RacingClub #BocaJuniors #FútbolFemenino #CopaLibertadores #Paraguay",
-   "caption_fb": "Alicia Bobadilla se consagró campeona con Racing Club en el Trofeo de Campeonas 2026.\nLa arquera paraguaya venció a Boca Juniors por 7-6 en los penales tras el 0-0. Atajó dos disparos y convirtió su propio penal para lograr la clasificación a la Copa Libertadores Femenina 2027.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: La Nación\n\n#AliciaBobadilla #RacingClub #BocaJuniors",
-   "ref": "681F",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6e74b2dd7d249dc956405b10910986bb0780bb0a/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6e74b2dd7d249dc956405b10910986bb0780bb0a/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6e74b2dd7d249dc956405b10910986bb0780bb0a/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/NEWS-6e74b2dd7d249dc956405b10910986bb0780bb0a/1-1797822616.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/NEWS-6e74b2dd7d249dc956405b10910986bb0780bb0a/2-1797822618.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/NEWS-6e74b2dd7d249dc956405b10910986bb0780bb0a/3-1797822620.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "681f27ee0959",
-   "approval_msg_id": 1520,
-   "approval_sent_at": "2026-12-21T03:10:24Z",
-   "approval_decided_at": "2026-12-21T10:30:37Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [
-    "Alicia Bobadilla"
-   ],
-   "fotos_preguntadas": [
-    "Alicia Bobadilla"
-   ],
-   "errors": 0
-  },
   "HIST:fecha-2026-12-19-2026-12-20:2026-12-21": {
    "dedupe_key": "HIST:fecha-2026-12-19-2026-12-20:2026-12-21",
    "pillar": "HISTORIA_DATO",
@@ -3662,19 +3545,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-9wEhHTTG+J2mjOa9R0jjGVKCD2E\"",
-   "modified": "Wed, 23 Dec 2026 10:13:57 GMT",
+   "etag": "W/\"376d7-YN+1SZUNl+8RbHzhV9+/QrFvbhA\"",
+   "modified": "Wed, 23 Dec 2026 10:27:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"231a-WfNCfA9wJS113K1VP2vWeXUOhq0\"",
+   "etag": "W/\"231a-Vz+HwBOLHvgMYu0bNt3rvUSO5Qg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "marca": {
@@ -3682,7 +3565,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "as": {
@@ -3690,7 +3573,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "espn": {
@@ -3706,7 +3589,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "as_int": {
@@ -3714,15 +3597,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d42c59ad0e76529c8370dc1368c10bd0\"",
-   "modified": "Wed, 23 Dec 2026 10:00:26 GMT",
+   "etag": "W/\"c387d1954ef036d2d47381c1d5473e2f\"",
+   "modified": "Wed, 23 Dec 2026 10:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3730,23 +3613,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-6CeH/d1US7eCfchVPHrOBgKE1Sc\"",
-   "modified": "Wed, 23 Dec 2026 10:20:03 GMT",
+   "etag": "W/\"1cc7b-04e4ebZVBB7daSRubtbIB2z2pCM\"",
+   "modified": "Wed, 23 Dec 2026 10:30:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7735a-Wdh0Zfde0RHCrnWvehm1FJgaf9o\"",
-   "modified": "Wed, 23 Dec 2026 10:18:38 GMT",
+   "etag": "W/\"7735a-XhbkzDtnhSG1s11OxxAwprCWrbM\"",
+   "modified": "Wed, 23 Dec 2026 10:30:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T10:20:38Z",
+   "last_try_at": "2026-12-23T10:31:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -4188,7 +4071,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 6
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -8281,6 +8164,21 @@
   {
    "title": "Con Icardi, Pogba y Sterling: el 11 ideal de jugadores que se encuentran libres",
    "at": "2026-12-23T10:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad abrirá las puertas de Zubieta este lunes en su regreso al trabajo",
+   "at": "2026-12-23T10:31:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Crecí rodeado de violencia, solía pedir dinero en los semáforos y secuestraron a mi hermana\"",
+   "at": "2026-12-23T10:31:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "15 años del Cholo: la etapa con más títulos en la historia del Atlético de Madrid",
+   "at": "2026-12-23T10:31:40Z",
    "status": "descartada"
   }
  ],
