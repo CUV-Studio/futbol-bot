@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T23:53:23Z",
+ "updated_at": "2026-12-23T00:00:54Z",
  "daily": {
   "date_py": "2026-12-22",
   "published_count": 6,
@@ -109,7 +109,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-21",
+   "last_done_date_py": "2026-12-22",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3010,6 +3010,46 @@
      "fixture_id": 10002514064
     }
    }
+  },
+  {
+   "dedupe_key": "HIST:pele-tres-mundiales:2026-12-22",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-23T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:pele-tres-mundiales:2026-12-22",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-23T01:30:00Z",
+    "title": "Pelé, campeón del mundo tres veces",
+    "high": false,
+    "topic_key": "pele-tres-mundiales",
+    "entity": "pele",
+    "template": "historia",
+    "data": {
+     "tema": "Pelé, campeón del mundo tres veces",
+     "facts": [
+      "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
+      "Es el único futbolista que ganó tres Mundiales como jugador.",
+      "En 1958 fue campeón con 17 años."
+     ],
+     "fuente": "FIFA - historial de la Copa Mundial",
+     "foto": "Pelé",
+     "equipo": null,
+     "equipos": [],
+     "entity": "pele",
+     "formato": "dato",
+     "fondos": [
+      "Pelé 1970 FIFA World Cup",
+      "1958 FIFA World Cup Brazil",
+      "Estadio Azteca 1970"
+     ],
+     "topic_key": "pele-tres-mundiales"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -4219,19 +4259,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"36d72-THcFpHq0A4FpSJftjU/25NRzW7A\"",
-   "modified": "Tue, 22 Dec 2026 23:49:52 GMT",
+   "etag": "W/\"36d73-jK3kfNNhqgUlLO2Ic5up2RUocPk\"",
+   "modified": "Wed, 23 Dec 2026 00:00:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2442-M7crfwNTYdPSOYJz8OUr4AoNbUI\"",
+   "etag": "W/\"2442-AHyOZk9Lgv7C0ZgRGZxKYMD1nAc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "marca": {
@@ -4239,7 +4279,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "as": {
@@ -4247,7 +4287,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "espn": {
@@ -4263,7 +4303,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "as_int": {
@@ -4271,15 +4311,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"56d714f51485f61176c885231d7f2324\"",
-   "modified": "Tue, 22 Dec 2026 23:30:33 GMT",
+   "etag": "W/\"9373cabaf61484a85ed060d6fccc8050\"",
+   "modified": "Wed, 23 Dec 2026 00:00:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "bbc": {
@@ -4287,31 +4327,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-Hx8rex39ySWLmMv0EraJO1LHy2w\"",
-   "modified": "Tue, 22 Dec 2026 23:50:04 GMT",
+   "etag": "W/\"1cc7b-EwkbfgmA9QRiksKsv0Npg4CPKYU\"",
+   "modified": "Wed, 23 Dec 2026 00:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8879f-ccE030pAITAbwdlfjpncrKhVWsQ\"",
-   "modified": "Tue, 22 Dec 2026 23:51:14 GMT",
+   "etag": "W/\"8879f-vULzfB0GUHjzCP7wjAyWema8DeQ\"",
+   "modified": "Tue, 22 Dec 2026 23:56:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-22T23:53:19Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 8,
+   "fail_count": 9,
    "status": "degraded",
-   "last_try_at": "2026-12-22T23:00:47Z",
+   "last_try_at": "2026-12-23T00:00:51Z",
    "alerted": false
   }
  },
