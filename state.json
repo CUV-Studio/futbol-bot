@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T17:12:19Z",
+ "updated_at": "2026-12-23T17:20:54Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
@@ -4041,24 +4041,38 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:pele-tres-mundiales:2026-12-23",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Pelé, campeón del mundo tres veces",
+    "r": "ok",
+    "at": "2026-12-23T17:10:32Z",
+    "ents": [
+     "pele"
+    ],
+    "feeds": [],
+    "topic": "pele-tres-mundiales",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"26dbf-+xcmx8btk8gjt4freEiOZC63504\"",
-   "modified": "Wed, 23 Dec 2026 17:10:56 GMT",
+   "etag": "W/\"26dc3-a2JeASZ2lhc8u8CQ5nA5Vi4DUIc\"",
+   "modified": "Wed, 23 Dec 2026 17:19:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ee-j2bjvUtSEmh7HjD9GZWl4z3If50\"",
+   "etag": "W/\"23ee-UhXiuVw4gda6jtLCj0QIiALHu1g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "marca": {
@@ -4066,15 +4080,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b894-xuWLw6fY6/FczV2F47j9b5+tX6Q\"",
+   "etag": "W/\"b892-O+ESKxLkIwBK07jPdYGrAwJiUZ4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "espn": {
@@ -4090,15 +4104,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3eb0-W2RyRocZBrpB0e8w+xT5rEmvS2s\"",
+   "etag": "W/\"3eaf-Pga9o0aJI/2W0AabjtHO6khCxNM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4106,7 +4120,7 @@
    "modified": "Wed, 23 Dec 2026 17:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "bbc": {
@@ -4114,31 +4128,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"14ce8-Stv1UZ9H5uDGdWWMpVl4cVP8Xrw\"",
-   "modified": "Wed, 23 Dec 2026 17:11:05 GMT",
+   "etag": "W/\"14cec-6sn4nJLfoZY9/fc1mJ4FUzEnRdU\"",
+   "modified": "Wed, 23 Dec 2026 17:20:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76f9a-ew3v8jA3/E2BEBl+lIr/+k5/ZNA\"",
-   "modified": "Wed, 23 Dec 2026 17:09:47 GMT",
+   "etag": "W/\"76f9a-nMLa/Oefvpia+o1FzX/r48bUUZw\"",
+   "modified": "Wed, 23 Dec 2026 17:19:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T17:11:24Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 24,
+   "fail_count": 25,
    "status": "degraded",
-   "last_try_at": "2026-12-23T16:20:39Z",
+   "last_try_at": "2026-12-23T17:20:48Z",
    "alerted": false
   }
  },
