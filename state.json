@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T07:50:37Z",
+ "updated_at": "2026-12-23T08:00:46Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005239,
+  "ia_costo_lista_usd": 0.006049,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 8
+  "news_classified": 9
  },
  "tasks": {
   "maintenance": {
@@ -3662,19 +3662,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"376d7-PTx+GM/Jlgdba4meeXT2bKqyuG8\"",
-   "modified": "Wed, 23 Dec 2026 07:47:35 GMT",
+   "etag": "W/\"376d7-PFf7E2PBgwQgQlCe9HKvQZlZsXs\"",
+   "modified": "Wed, 23 Dec 2026 07:58:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2397-ksVCETYCIQgDhxXdTm+cBiI2Dt0\"",
+   "etag": "W/\"2397-ijHlEnC3qbo/Bysfxb1ZXQ7mMTI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -3682,7 +3682,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "as": {
@@ -3690,7 +3690,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -3706,7 +3706,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "as_int": {
@@ -3714,15 +3714,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ecfdb710e318c04b6a259827a0c111ce\"",
-   "modified": "Wed, 23 Dec 2026 07:30:34 GMT",
+   "etag": "W/\"697f1c46f51b2a13be1b0ffb152cffa1\"",
+   "modified": "Wed, 23 Dec 2026 08:00:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -3730,23 +3730,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1cc7b-zav2zOPrtJ5jzxhume07B2BPaVo\"",
-   "modified": "Wed, 23 Dec 2026 07:50:37 GMT",
+   "etag": "W/\"1cc7b-4A3NCq8YHVKoEohPDT0sPSjxn9o\"",
+   "modified": "Wed, 23 Dec 2026 07:55:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ac96-EFF3cnTeEvNe0RfawivP/mKbXzU\"",
-   "modified": "Wed, 23 Dec 2026 07:45:46 GMT",
+   "etag": "W/\"7ac96-0qbFMLlPwRWBvU5bKcudVoH9bBc\"",
+   "modified": "Wed, 23 Dec 2026 07:58:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T07:50:35Z",
+   "last_try_at": "2026-12-23T08:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4185,14 +4185,10 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-22",
+  "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 77,
-    "redaccion": 12
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 14
+    "clasificacion": 1
    }
   },
   "agotado": {},
@@ -4347,6 +4343,20 @@
    "eventos": {
     "429_dia": 1
    }
+  },
+  {
+   "dia": "2026-12-22",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 77,
+     "redaccion": 12
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 14
+    }
+   },
+   "agotado": {},
+   "eventos": {}
   }
  ],
  "ai_cache": {
@@ -8291,6 +8301,16 @@
   {
    "title": "El Barça avanza en otras tres renovaciones tras atar a Patri",
    "at": "2026-12-23T07:31:07Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Error arbitral al pitar el penalti del Getafe-Levante",
+   "at": "2026-12-23T08:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ya hay fecha definida para el sorteo de cuartos de Copa de la Reina",
+   "at": "2026-12-23T08:00:42Z",
    "status": "descartada"
   }
  ],
