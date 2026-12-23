@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T18:01:55Z",
+ "updated_at": "2026-12-23T18:10:47Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-23T17:11:10Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.049922,
+  "ia_costo_lista_usd": 0.050604,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 67
+  "news_classified": 68
  },
  "tasks": {
   "maintenance": {
@@ -329,127 +329,6 @@
   }
  },
  "jobs": {
-  "HIST:fecha-2026-12-19-2026-12-20:2026-12-21": {
-   "dedupe_key": "HIST:fecha-2026-12-19-2026-12-20:2026-12-21",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-21T17:34:06Z",
-   "updated_at": "2026-12-21T18:09:41Z",
-   "title": "Los números de la fecha",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-21T18:30:00Z",
-   "topic_key": "fecha-2026-12-19-2026-12-20",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Los números de la fecha",
-      "cuerpo": "Del 19/12 al 20/12",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Partidos y goles",
-      "cuerpo": "El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El más goleador",
-      "cuerpo": "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La goleada",
-      "cuerpo": "La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📊 Los números de la fecha\n\n• El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.\n• El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).\n• La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).\n• Hubo 4 empates.\n\n¿Qué número te sorprendió más? 👇\nFuente: resultados oficiales cargados por el bot",
-    "hashtags": [
-     "arsenal",
-     "numerosdelafecha",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "tema": "Los números de la fecha",
-    "facts": [
-     "El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.",
-     "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
-     "La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).",
-     "Hubo 4 empates."
-    ],
-    "fuente": "resultados oficiales cargados por el bot",
-    "foto": null,
-    "equipo": "Arsenal",
-    "entity": null,
-    "formato": "dato",
-    "fondos": [],
-    "topic_key": "fecha-2026-12-19-2026-12-20",
-    "serie": "numeros_de_la_fecha",
-    "etiqueta": "Números de la fecha",
-    "desde": "2026-12-19",
-    "hasta": "2026-12-20"
-   },
-   "caption_ig": "📊 Los números de la fecha\n\n• El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.\n• El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).\n• La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).\n• Hubo 4 empates.\n\n¿Qué número te sorprendió más? 👇\nFuente: resultados oficiales cargados por el bot\n\n🔖 Guardalo para después.\n\n#arsenal #numerosdelafecha #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Erik Cleves Kristensen (CC BY 4.0); Eskil Malmberg (Public domain); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "📊 Los números de la fecha\n\n• El fin de semana se jugaron 11 partidos en las ligas que seguimos y hubo 27 goles.\n• El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).\n• La victoria más amplia fue Sevilla 4-0 Racing de Santander (Spanish La Liga).\n• Hubo 4 empates.\n\n¿Qué número te sorprendió más? 👇\nFuente: resultados oficiales cargados por el bot\n\n🔖 Guardalo para después.\n\n#arsenal #numerosdelafecha #fútbol\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Erik Cleves Kristensen (CC BY 4.0); Eskil Malmberg (Public domain); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "BA87",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_fecha-2026-12-19-2026-12-20_2026-12-21/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/1-1797874451.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/2-1797874453.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/3-1797874455.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-21/HIST-fecha-2026-12-19-2026-12-20-2026-12-21/4-1797874456.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "ba873ae9f0c6",
-   "approval_msg_id": 1632,
-   "approval_sent_at": "2026-12-21T17:34:19Z",
-   "approval_decided_at": "2026-12-21T18:09:41Z",
-   "visual_source": "club",
-   "reject_reason": "diseno",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "PREVIA:10002494153": {
    "dedupe_key": "PREVIA:10002494153",
    "pillar": "PREVIA",
@@ -4170,19 +4049,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"26786-abKyQ1g1qTH5HzxZ72C7BGPlo5k\"",
-   "modified": "Wed, 23 Dec 2026 18:00:43 GMT",
+   "etag": "W/\"277c3-CyTkN2q/vM2O8aR1mpFOqztyt2A\"",
+   "modified": "Wed, 23 Dec 2026 18:08:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2362-OzzH99B8U5qlFuD4Sxfv/OIbMi0\"",
+   "etag": "W/\"244f-AUVkTzLXN/PbB90gYxXD+r4IMtw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "marca": {
@@ -4190,15 +4069,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8ca-g9aMVg0O/Ro1E10scY+ul9LvOy0\"",
+   "etag": "W/\"b7b6-gqMDeid5s7e0NeINYOwonOcvZeg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "espn": {
@@ -4214,7 +4093,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "as_int": {
@@ -4222,7 +4101,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4230,7 +4109,7 @@
    "modified": "Wed, 23 Dec 2026 18:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4238,23 +4117,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"146af-QoetO0o9Ptw1CKcXyCwt4bxIVlY\"",
-   "modified": "Wed, 23 Dec 2026 17:59:03 GMT",
+   "etag": "W/\"156ec-ai7+lWWtJzn23xbmTFHHbHvDalw\"",
+   "modified": "Wed, 23 Dec 2026 18:09:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7831f-8vxgBW9lF+JVqqugSNFfmRDGvfY\"",
-   "modified": "Wed, 23 Dec 2026 17:58:56 GMT",
+   "etag": "W/\"768de-OQCZlXG+YaYI01eGh1M72eUJ7Uc\"",
+   "modified": "Wed, 23 Dec 2026 18:08:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T18:01:44Z",
+   "last_try_at": "2026-12-23T18:10:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4696,7 +4575,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -9361,6 +9240,21 @@
   {
    "title": "El Real Madrid, el club europeo más afectado económicamente por las lesiones la temporada pasada",
    "at": "2026-12-23T18:01:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aspas extrae el lado positivo de la crisis: “Esto nos viene bien para el futuro”",
+   "at": "2026-12-23T18:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las Navidades de Paco López",
+   "at": "2026-12-23T18:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Eduardo Delmás: “Siento el cariño de hasta hinchas que no son de Olimpia”",
+   "at": "2026-12-23T18:10:39Z",
    "status": "descartada"
   }
  ],
