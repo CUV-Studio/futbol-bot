@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T08:30:36Z",
+ "updated_at": "2026-12-24T08:31:30Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005551,
+  "ia_costo_lista_usd": 0.00629,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 9
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -3616,7 +3616,7 @@
    "modified": "Thu, 24 Dec 2026 08:29:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "ole": {
@@ -3624,7 +3624,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "marca": {
@@ -3632,7 +3632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "as": {
@@ -3640,7 +3640,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,15 +3664,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"af5dc922258732e224c50b76dd208873\"",
-   "modified": "Thu, 24 Dec 2026 08:00:09 GMT",
+   "etag": "W/\"9ecc2207cbe5bb8630d39b90d9cbac6e\"",
+   "modified": "Thu, 24 Dec 2026 08:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,7 +3680,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -3688,7 +3688,7 @@
    "modified": "Thu, 24 Dec 2026 08:29:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "lanacion": {
@@ -3696,7 +3696,7 @@
    "modified": "Thu, 24 Dec 2026 08:29:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T08:30:34Z",
+   "last_try_at": "2026-12-24T08:31:25Z",
    "alerted": false
   },
   "apf_news": {
@@ -4139,7 +4139,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 1
+    "clasificacion": 2
    }
   },
   "agotado": {},
@@ -8536,6 +8536,11 @@
   {
    "title": "Berenguer se pierde el primer partido de Liga con Terzic en el Athletic",
    "at": "2026-12-24T08:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Olise fichará por el Real Madrid\"",
+   "at": "2026-12-24T08:31:25Z",
    "status": "descartada"
   }
  ],
