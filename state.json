@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T22:01:26Z",
+ "updated_at": "2026-12-24T22:10:44Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
@@ -222,211 +222,6 @@
   }
  },
  "jobs": {
-  "POST:10002514060": {
-   "dedupe_key": "POST:10002514060",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-22T22:00:53Z",
-   "updated_at": "2026-12-22T22:01:45Z",
-   "title": "Braga 3-2 Académico de Viseu",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-23T03:00:39Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Braga 3-2 Académico de Viseu",
-      "cuerpo": "Triunfo ajustado en el Estádio Municipal de Braga.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Los goles del partido",
-      "cuerpo": "Gabriel Silva anotó a los 44 minutos para el local. Nils Mortimer igualó a los 69 para la visita.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La tabla de posiciones",
-      "cuerpo": "Se disputó una nueva jornada de la Primeira Liga.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Braga 3-2 Académico de Viseu en la Primeira Liga.\nGabriel Silva (44) y Nils Mortimer (69) marcaron los goles.\nPorto lidera con 43 puntos y Benfica es segundo con 40.",
-    "hashtags": [
-     "PortuguesePrimeiraLiga",
-     "Braga",
-     "AcadémicodeViseu",
-     "FútbolPortugués",
-     "Portugal"
-    ],
-    "datos_usados": [
-     "Braga 3 - Académico de Viseu 2",
-     "Goles de Gabriel Silva a los 44 y Nils Mortimer a los 69",
-     "Posiciones: Porto 43 puntos, Benfica 40 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002514060,
-    "status": "FT",
-    "kickoff_utc": "2026-12-22T18:45:00Z",
-    "hora_py": "15:45",
-    "fecha_py": "martes 22/12",
-    "date_py": "2026-12-22",
-    "venue": "Estádio Municipal de Braga",
-    "city": null,
-    "league": {
-     "id": 94,
-     "name": "Portuguese Primeira Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/3tgdke1782689102.png",
-     "round": "Fecha 15",
-     "season": "2026-2027",
-     "country": "Portugal"
-    },
-    "home": {
-     "id": 134098,
-     "name": "Braga",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png"
-    },
-    "away": {
-     "id": 138856,
-     "name": "Académico de Viseu",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/l9okbc1593020122.png"
-    },
-    "goals": {
-     "home": 3,
-     "away": 2
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "44",
-      "type": "goal",
-      "player": "Gabriel Silva",
-      "team": "home",
-      "assist": "Joao Moutinho"
-     },
-     {
-      "minute": "69",
-      "type": "goal",
-      "player": "Nils Mortimer",
-      "team": "away",
-      "assist": "Cihan Kahraman"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "51",
-      "player": "Pau Víctor",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Porto",
-      "team_id": 134114,
-      "points": 43,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Benfica",
-      "team_id": 134108,
-      "points": 40,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Sporting CP",
-      "team_id": 135708,
-      "points": 30,
-      "played": 14,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Santa Clara",
-      "team_id": 136192,
-      "points": 26,
-      "played": 15,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Gil Vicente",
-      "team_id": 134113,
-      "points": 24,
-      "played": 15,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Braga 3-2 Académico de Viseu en la Primeira Liga.\nGabriel Silva (44) y Nils Mortimer (69) marcaron los goles.\nPorto lidera con 43 puntos y Benfica es segundo con 40.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PortuguesePrimeiraLiga #Braga #AcadémicodeViseu #FútbolPortugués #Portugal",
-   "caption_fb": "Braga 3-2 Académico de Viseu en la Primeira Liga.\nGabriel Silva (44) y Nils Mortimer (69) marcaron los goles.\nPorto lidera con 43 puntos y Benfica es segundo con 40.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PortuguesePrimeiraLiga #Braga #AcadémicodeViseu",
-   "ref": "DB90",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002514060/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002514060/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002514060/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/POST-10002514060/1-1797976859.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/POST-10002514060/2-1797976861.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/POST-10002514060/3-1797976863.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138999379651712",
-    "18138999415651712",
-    "18138999460651712"
-   ],
-   "ig_container": "18138999487651712",
-   "ig_media_id": "18139578508755113",
-   "ig_permalink": "https://www.instagram.com/p/DhRE-86DYWR/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-22T22:01:29Z",
-   "ig_attempts_date_py": "2026-12-22",
-   "fb_post_id": "1435915626279603_122107578843581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-22T22:01:38Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18322059067304807",
-   "story_at": "2026-12-22T22:02:01Z",
-   "approval": "AUTO",
-   "approval_token": "db9055c5ce15",
-   "approval_msg_id": 1707,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-22T22:01:04Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b": {
    "dedupe_key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
    "pillar": "NOTICIA",
@@ -3264,19 +3059,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22cd5-KTSs5ZDcqP9/Jp3Q13p8gPj7Cnw\"",
-   "modified": "Thu, 24 Dec 2026 22:00:50 GMT",
+   "etag": "W/\"221a1-A5EF+RNHtQfmxXvUqwjfzG3ekPc\"",
+   "modified": "Thu, 24 Dec 2026 22:09:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21bd-qwa3MEYJOTOtm/zLw/J2Qcob/9I\"",
+   "etag": "W/\"21bd-wY+5o1YjVxvipL2DZ+8uJt+Scas\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "marca": {
@@ -3284,7 +3079,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "as": {
@@ -3292,7 +3087,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "espn": {
@@ -3308,7 +3103,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "as_int": {
@@ -3316,7 +3111,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3324,7 +3119,7 @@
    "modified": "Thu, 24 Dec 2026 19:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "bbc": {
@@ -3332,31 +3127,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-LzvxMY9mQ5tIlGCkSkbOtgLGYMM\"",
-   "modified": "Thu, 24 Dec 2026 21:58:03 GMT",
+   "etag": "W/\"fea1-lDT6BJzOGg6MtMmiV4u/ZjsRrew\"",
+   "modified": "Thu, 24 Dec 2026 22:10:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81c49-MA6D0dpCsHIPmUnWhpcE/oWESxw\"",
-   "modified": "Thu, 24 Dec 2026 22:00:52 GMT",
+   "etag": "W/\"8244f-IvESyzy9PPNyzqXHycRtbFRIjYk\"",
+   "modified": "Thu, 24 Dec 2026 22:07:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:01:24Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 49,
+   "fail_count": 50,
    "status": "degraded",
-   "last_try_at": "2026-12-24T21:10:40Z",
+   "last_try_at": "2026-12-24T22:10:41Z",
    "alerted": false
   }
  },
