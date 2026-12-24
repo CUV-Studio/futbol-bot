@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T11:20:37Z",
+ "updated_at": "2026-12-24T11:30:43Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.015057,
+  "ia_costo_lista_usd": 0.016442,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 25
+  "news_classified": 28
  },
  "tasks": {
   "maintenance": {
@@ -222,123 +222,6 @@
   }
  },
  "jobs": {
-  "MONITOR:recoleta:fichajes:20261222": {
-   "dedupe_key": "MONITOR:recoleta:fichajes:20261222",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-22T11:04:04Z",
-   "updated_at": "2026-12-22T11:21:12Z",
-   "title": "Recoleta: mercado de pases en los medios",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-23T01:00:49Z",
-   "topic_key": "py-recoleta-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Recoleta 2027",
-      "cuerpo": "El plantel se mueve pensando en el futuro con la llegada de nuevas caras.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Mercado activo",
-      "cuerpo": "Recoleta presenta a nuevos jugadores para el 2027 según D10.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.",
-    "hashtags": [
-     "Recoleta",
-     "MercadoDePases",
-     "FútbolParaguayo",
-     "Fútbol",
-     "Refuerzos",
-     "Deportes"
-    ],
-    "datos_usados": [
-     "Recoleta presenta a nuevos jugadores para el 2027",
-     "Información de D10"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Recoleta: mercado de pases en los medios",
-    "facts": [
-     "Recoleta presenta a nuevos jugadores para el 2027 (D10)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "ABC Color, D10",
-    "link": "",
-    "equipo": "Recoleta",
-    "carpeta_fotos": "",
-    "etiqueta": "Mercado de pases",
-    "topic_key": "py-recoleta-fichajes",
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX21Ba291SGN0QjZhS2FiNnAzU1lLLVl6ajVXOUlNXy0wd3d3Ty1MSUZGbWREWmUxeEFxb1hEa2xLd3BsR1RWNEFZTWFHT1BLejJuRktDSzl6UTg4X19QOGZpakE5UXJTS3BfVk80dGx4eVZ3NmFSQlFDNWk2TFZpcVBB0gGPAUFVX3lxTE1WS0p1WjdIZmg2ZVVUWTc5Z1hpbUdBNFRfVEhaLW1SUUMtdXV3SFpYaHRBa3BoN0pVc0xZR0stS3d3VlBjcGpyVks2WmhHN1RiTl9GaFg1RGpBczZseno5TDZBWVNUb1Y2UjZ2ZnR3MG50NW5mVDREY1ZicWlTUUFqeERHcU9xbFJWT29UMzdv?oc=5",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmJQZmhzeTJHNkRWQXRoVFNOTlQ4V1dyUGJ1eWhZRElIY2REWWZOZEQ5aGRWel9TZmdVMlhieUZOYUFSN3JqVDQ5c2E3cFJUY2ptTkRpOGJwUFVWQ0s5R3RxbFp0cGpmN29oMGY2VmFlYVV5OWZPaUkzS2dHamV5R0p6M0EtYlZxaXFxRXJIUlQ4MzBhczJLN3ZDR2tYV1ZTTk1NY2pXeDM3UVE?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "D10"
-    ],
-    "rumor": false
-   },
-   "caption_ig": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#Recoleta #MercadoDePases #FútbolParaguayo #Fútbol #Refuerzos #Deportes\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color, D10\n\n#Recoleta #MercadoDePases #FútbolParaguayo\n\n📷 Foto (editada): Carlos Figueroa Rojas (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "39AA",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261222/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_recoleta_fichajes_20261222/slide_2.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/MONITOR-recoleta-fichajes-20261222/1-1797937447.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/MONITOR-recoleta-fichajes-20261222/2-1797937449.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138863242651712",
-    "18138863287651712"
-   ],
-   "ig_container": "18138863314651712",
-   "ig_media_id": "18082875254441819",
-   "ig_permalink": "https://www.instagram.com/p/DhP7rXMmvoP/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-22T11:20:55Z",
-   "ig_attempts_date_py": "2026-12-22",
-   "fb_post_id": "1435915626279603_122107391919581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-22T11:21:06Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18136486075839505",
-   "story_at": "2026-12-22T11:21:34Z",
-   "approval": "APPROVED",
-   "approval_token": "39aabe038d20",
-   "approval_msg_id": 1673,
-   "approval_sent_at": "2026-12-22T11:04:13Z",
-   "approval_decided_at": "2026-12-22T11:20:34Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:paraguay-sudamericano-1953:2026-12-22": {
    "dedupe_key": "HIST:paraguay-sudamericano-1953:2026-12-22",
    "pillar": "HISTORIA_DATO",
@@ -3612,19 +3495,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21917-5L/zj3tNncLR1D1EaBz1gfpaZCw\"",
-   "modified": "Thu, 24 Dec 2026 11:18:00 GMT",
+   "etag": "W/\"22477-dYV7C+NAZ+AEtTVG04LMGg3RrJw\"",
+   "modified": "Thu, 24 Dec 2026 11:29:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2322-zXVy3yWu1dNu7qxbfRywHxWqLJ8\"",
+   "etag": "W/\"2322-+JNaqRewhdXPZI9Qs4bI3Sokqvo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -3632,15 +3515,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b579-nWTqLhfxtgqM8ot/0rYJonfGhjA\"",
+   "etag": "W/\"b5b4-snZ8MXUNUHzC1dHKJU3KwWw2SAY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3539,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,15 +3547,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"61161953fefba14f514993a158d8325f\"",
-   "modified": "Thu, 24 Dec 2026 11:00:18 GMT",
+   "etag": "W/\"82bad6f99d5e3a776cfe9c4bb7ddbafa\"",
+   "modified": "Thu, 24 Dec 2026 11:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,23 +3563,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e723-HeFvJj7DqcftZkXRO0wNiovwlvM\"",
-   "modified": "Thu, 24 Dec 2026 11:20:04 GMT",
+   "etag": "W/\"f283-qETGIXein43leUUDTYV/6zgWQEo\"",
+   "modified": "Thu, 24 Dec 2026 11:26:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6b58e-cj/3Jj849DIrUa7C3fZqB9YECqc\"",
-   "modified": "Thu, 24 Dec 2026 11:19:37 GMT",
+   "etag": "W/\"6c3d4-LamKjIjPy+Kql2daiqGoYMP3vZA\"",
+   "modified": "Thu, 24 Dec 2026 11:27:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T11:20:34Z",
+   "last_try_at": "2026-12-24T11:30:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4139,7 +4022,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12
+    "clasificacion": 13
    }
   },
   "agotado": {},
@@ -5823,16 +5706,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Seguí EN VIVO los sorteos de la Liga Profesional y de la Copa Argentina: horario, cómo ver y fixture",
-   "at": "2026-12-22T11:21:14Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Neymar renovó en el Santos y apunta a un importante objetivo en 2027: \"El sueño del tetra\"",
-   "at": "2026-12-22T11:21:18Z",
-   "status": "descartada"
-  },
   {
    "title": "El fútbol chino desembarca en Elche de la mano de Aarón y Saúl Ñíguez",
    "at": "2026-12-22T11:31:05Z",
@@ -8581,6 +8454,66 @@
   {
    "title": "Se prohibieron las apuestas online en Chile: el reclamo de los clubes y cómo les afecta",
    "at": "2026-12-24T11:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Olise fichará por el Madrid”",
+   "at": "2026-12-24T11:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Liverpool quiere a Fajardo",
+   "at": "2026-12-24T11:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Brindis rojiblanco para felicitar la Navidad y recibir un 2027 de retos",
+   "at": "2026-12-24T11:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las entradas para el Europa-Real Madrid, a la venta del 28 de diciembre",
+   "at": "2026-12-24T11:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Garnacho, juguete roto",
+   "at": "2026-12-24T11:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuatro meses de rodaje para los refuerzos de agosto",
+   "at": "2026-12-24T11:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Debate abierto en la portería del Málaga",
+   "at": "2026-12-24T11:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Getafe necesita recuperar sus bandas",
+   "at": "2026-12-24T11:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fofana no para ni en vacaciones",
+   "at": "2026-12-24T11:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "General Caballero JLM cuenta con el regreso de un campeón",
+   "at": "2026-12-24T11:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Raphinha, lanzado a por la Bota de Oro 2027",
+   "at": "2026-12-24T11:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine afina la puntería para el derbi con Bono de portero y la camiseta de Calafiori",
+   "at": "2026-12-24T11:30:39Z",
    "status": "descartada"
   }
  ],
