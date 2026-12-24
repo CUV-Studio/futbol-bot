@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T10:06:45Z",
+ "updated_at": "2026-12-24T10:10:38Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.01072,
+  "ia_costo_lista_usd": 0.011785,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 18
+  "news_classified": 20
  },
  "tasks": {
   "maintenance": {
@@ -3612,19 +3612,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-E0zOBdePsB0hAehJjh1f1hq8IW8\"",
-   "modified": "Thu, 24 Dec 2026 10:01:50 GMT",
+   "etag": "W/\"1ef80-TSjAZMhnTzDejTPXPnY7v5XIxsw\"",
+   "modified": "Thu, 24 Dec 2026 10:09:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"221a-uAW9hpFAVD20MGcmmr/tdTPbbGc\"",
+   "etag": "W/\"221a-L7S9hjMAUMU0gJwkrK/2/nB1tt0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -3632,15 +3632,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b606-IscQPNnBpHWXYParKtNZaYEPV+U\"",
+   "etag": "W/\"b7ed-TRUiN+mHTQDIC+mo1m/des2YKwY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,7 +3664,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3672,7 +3672,7 @@
    "modified": "Thu, 24 Dec 2026 10:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,7 +3680,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -3688,15 +3688,15 @@
    "modified": "Thu, 24 Dec 2026 10:06:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6d9d0-Dw8dxEot+TKnK6TGDYDOPfWyR6k\"",
-   "modified": "Thu, 24 Dec 2026 10:05:24 GMT",
+   "etag": "W/\"69bd5-vwAB9KpvPHrIt97K7oh4XG3JP78\"",
+   "modified": "Thu, 24 Dec 2026 10:07:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:06:41Z",
+   "last_try_at": "2026-12-24T10:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4139,7 +4139,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 7
+    "clasificacion": 8
    }
   },
   "agotado": {},
@@ -8511,6 +8511,26 @@
   {
    "title": "Lookman, entre los deseos de Gasperini y las cuentas del Atlético",
    "at": "2026-12-24T10:06:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Caso Negreira, fase clave",
+   "at": "2026-12-24T10:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Futuro incierto para Hamza Abdelkarim",
+   "at": "2026-12-24T10:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "UEFA, FIFA y los 50.000 folios del Real Madrid sobre el Caso Negreira",
+   "at": "2026-12-24T10:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
+   "at": "2026-12-24T10:10:34Z",
    "status": "descartada"
   }
  ],
