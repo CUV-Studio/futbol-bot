@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T22:30:41Z",
+ "updated_at": "2026-12-24T22:40:37Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-24T17:11:11Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.047417,
+  "ia_costo_lista_usd": 0.048195,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 73
+  "news_classified": 74
  },
  "tasks": {
   "maintenance": {
@@ -3059,19 +3059,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"221a1-8P5Kvpwz33D+RpdeVMc2qEIODv0\"",
-   "modified": "Thu, 24 Dec 2026 22:27:51 GMT",
+   "etag": "W/\"221a1-nyC51wvomLuvi8qedMQ5pIEhtlI\"",
+   "modified": "Thu, 24 Dec 2026 22:39:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2129-mS/2IsyL7CnHz7e0uipz7FoX44Q\"",
+   "etag": "W/\"2108-3w9iFz19soMhwXKAfDi2MG0J7oQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -3079,7 +3079,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "as": {
@@ -3087,7 +3087,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -3103,7 +3103,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3111,7 +3111,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3119,7 +3119,7 @@
    "modified": "Thu, 24 Dec 2026 19:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3127,23 +3127,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-BkgZpjUxuCh5ttRvfESBlNud8hg\"",
-   "modified": "Thu, 24 Dec 2026 22:28:35 GMT",
+   "etag": "W/\"fea1-9I4+5qFSTdisR9CEskK/5x+gQAg\"",
+   "modified": "Thu, 24 Dec 2026 22:40:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8244f-C58ItYjSKDoKZzJGvzoucopOyrk\"",
-   "modified": "Thu, 24 Dec 2026 22:29:50 GMT",
+   "etag": "W/\"8244f-LYYd9wyOk1BAGJR/88tC7jXx6pk\"",
+   "modified": "Thu, 24 Dec 2026 22:37:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T22:30:39Z",
+   "last_try_at": "2026-12-24T22:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -3586,7 +3586,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -7848,6 +7848,11 @@
   {
    "title": "Los hinchas votaron: quién fue el MVP de River en el año",
    "at": "2026-12-24T22:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Faustino Oro dona su Olimpia de Oro: el descargo",
+   "at": "2026-12-24T22:40:34Z",
    "status": "descartada"
   }
  ],
