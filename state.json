@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T16:20:59Z",
+ "updated_at": "2026-12-24T16:30:47Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03098,
+  "ia_costo_lista_usd": 0.032109,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 54
+  "news_classified": 56
  },
  "tasks": {
   "maintenance": {
@@ -3369,19 +3369,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2469b-X+s4TlP+Gn4hTYzvb7l6FKVvWqA\"",
-   "modified": "Thu, 24 Dec 2026 16:17:37 GMT",
+   "etag": "W/\"23cbd-OQh0wkfc4zydbhMhRXMjiFDA14c\"",
+   "modified": "Thu, 24 Dec 2026 16:28:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"232c-r9g9MPm6q2y8L1/QJrB3sTgoG5U\"",
+   "etag": "W/\"232c-kF/xTUpDIqrMXqGQ6EaIsuKFJrs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "marca": {
@@ -3389,7 +3389,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "as": {
@@ -3397,7 +3397,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "espn": {
@@ -3413,23 +3413,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"425c-jjjKSyysiTut5wCIMc5YLBgNmKM\"",
+   "etag": "W/\"4252-lZ8S2VfTQQdmaZpTkrQV89CR4n8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ff9d37866d73cbc7ccbce17477bc33c1\"",
-   "modified": "Thu, 24 Dec 2026 16:00:32 GMT",
+   "etag": "W/\"a3301ee8bb006f5b9dfd444cd03fa189\"",
+   "modified": "Thu, 24 Dec 2026 16:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3437,23 +3437,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12220-HqZP3MlO0D9i7D+3Fb+q0ZDcnP4\"",
-   "modified": "Thu, 24 Dec 2026 16:19:21 GMT",
+   "etag": "W/\"11842-M6ZQhd5hEC08RjIxlaoNN0Epm98\"",
+   "modified": "Thu, 24 Dec 2026 16:30:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6cba5-xxZwpcwQgmVUov4IEQqAH8Rt0cU\"",
-   "modified": "Thu, 24 Dec 2026 16:18:28 GMT",
+   "etag": "W/\"6cbb7-uQ7+BUhhHwD7zFD0eOQeSyy3pdI\"",
+   "modified": "Thu, 24 Dec 2026 16:26:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:20:52Z",
+   "last_try_at": "2026-12-24T16:30:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -3896,7 +3896,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 28
+    "clasificacion": 29
    }
   },
   "agotado": {},
@@ -5580,26 +5580,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Las repercusiones mundiales por el fallo del juicio por la muerte de Diego Maradona",
-   "at": "2026-12-22T16:30:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El médico de Maradona es condenado a 10 años de prisión",
-   "at": "2026-12-22T16:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia: instancias agotadas con Cardozo y Lezcano",
-   "at": "2026-12-22T16:30:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Boca ata a su estrella por miedo a Europa",
-   "at": "2026-12-22T16:30:35Z",
-   "status": "descartada"
-  },
   {
    "title": "El fuerte respaldo de los hinchas de Boca a Merentiel en medio de la novela por su renovación de contrato",
    "at": "2026-12-22T16:32:11Z",
@@ -8399,6 +8379,16 @@
    "title": "Gustavo Álvarez fue presentado en Independiente: \"Voy a ofrecer un equipo protagonista\"",
    "at": "2026-12-24T16:20:52Z",
    "status": "pendiente"
+  },
+  {
+   "title": "El refuerzo que anhela Cesc Fàbregas para 2027",
+   "at": "2026-12-24T16:30:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone, un aniversario espectacular y un debate sobre la mesa",
+   "at": "2026-12-24T16:30:43Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
