@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T07:20:35Z",
+ "updated_at": "2026-12-24T07:30:42Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003573,
+  "ia_costo_lista_usd": 0.004362,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 6
+  "news_classified": 7
  },
  "tasks": {
   "maintenance": {
@@ -3612,19 +3612,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-GsdDlOf0141gwzGBtfCORASg5II\"",
-   "modified": "Thu, 24 Dec 2026 07:15:27 GMT",
+   "etag": "W/\"1ef80-GrsiwlKe/S7ywsdV0mO6u9KZIJU\"",
+   "modified": "Thu, 24 Dec 2026 07:23:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"221a-zRUJPbPV1TAPpMzmusDsOS0gJuM\"",
+   "etag": "W/\"221a-LwJ9Lz06v3tIfxra/AVswaM7lPU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "marca": {
@@ -3632,7 +3632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "as": {
@@ -3640,7 +3640,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,15 +3664,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f24909e4087801eb483568cde7a8821f\"",
-   "modified": "Thu, 24 Dec 2026 07:00:14 GMT",
+   "etag": "W/\"6f3d2625d322a34f225a761201a0b524\"",
+   "modified": "Thu, 24 Dec 2026 07:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,23 +3680,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-xtXlylY5ZT+LNNqtBlGFxNjQbH4\"",
-   "modified": "Thu, 24 Dec 2026 07:20:34 GMT",
+   "etag": "W/\"d915-0LPLFRDd0jFJcuOin3q5BRgi4rU\"",
+   "modified": "Thu, 24 Dec 2026 07:30:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6d9d0-mX60N630pup7/BQlGgpMdfoqQdI\"",
-   "modified": "Thu, 24 Dec 2026 07:16:06 GMT",
+   "etag": "W/\"6d9d0-aJR9XgwdJTIwvi3fFxU/BDw4MJA\"",
+   "modified": "Thu, 24 Dec 2026 07:29:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T07:20:31Z",
+   "last_try_at": "2026-12-24T07:30:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4139,7 +4139,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 68,
+    "clasificacion": 69,
     "redaccion": 24
    },
    "gemini-3.8-flash": {
@@ -8516,6 +8516,16 @@
   {
    "title": "El mercado le ofrece una opción al Athletic",
    "at": "2026-12-24T07:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Laporte figura entre los nominados de LaLiga para ser elegido mejor jugador del mes",
+   "at": "2026-12-24T07:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Comunicado del Real Madrid sobre Cristiano Ronaldo",
+   "at": "2026-12-24T07:30:35Z",
    "status": "descartada"
   }
  ],
