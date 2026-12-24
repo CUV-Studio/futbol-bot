@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T17:50:46Z",
+ "updated_at": "2026-12-24T18:01:45Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-24T17:11:11Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.038224,
+  "ia_costo_lista_usd": 0.038917,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 60
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -36,9 +36,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-23",
+   "last_done_date_py": "2026-12-24",
    "attempts": 0,
-   "last_attempt_at": "2026-12-23T18:00:47Z"
+   "last_attempt_at": "2026-12-24T18:00:44Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-23",
@@ -3385,19 +3385,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2611a-Hxiv/gftKnU8jgD5XKJZvu3td3g\"",
-   "modified": "Thu, 24 Dec 2026 17:50:17 GMT",
+   "etag": "W/\"2611a-lRAjVcDEzMw+4R1vPEchFevIl3I\"",
+   "modified": "Thu, 24 Dec 2026 17:59:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2271-dJmWMzVes7FPTtRXwNJ2QUjWwrY\"",
+   "etag": "W/\"2300-TDEKaRApWc2LcuBk7wwVtN0SowU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "marca": {
@@ -3405,7 +3405,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "as": {
@@ -3413,7 +3413,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "espn": {
@@ -3429,7 +3429,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "as_int": {
@@ -3437,15 +3437,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"16e064e4745bdad67d40c5f5ed0ea801\"",
-   "modified": "Thu, 24 Dec 2026 17:30:19 GMT",
+   "etag": "W/\"cb52d4d29bb6d83cf93e9ce03dc2f0fa\"",
+   "modified": "Thu, 24 Dec 2026 18:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "bbc": {
@@ -3453,31 +3453,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"113bd-h1kKadrlDHvdLwt2HIT2gwt+L0s\"",
-   "modified": "Thu, 24 Dec 2026 17:50:45 GMT",
+   "etag": "W/\"113bd-eTFT3QUHRXmu3TfcyrK4zEbE/yI\"",
+   "modified": "Thu, 24 Dec 2026 17:59:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6f743-AUgQ71kEQbdWjcjiiwbK1PNNYCg\"",
-   "modified": "Thu, 24 Dec 2026 17:49:29 GMT",
+   "etag": "W/\"6f743-/qdUSgjuWTZOTQHCMCWdH9QcXmQ\"",
+   "modified": "Thu, 24 Dec 2026 17:59:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:50:42Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 45,
+   "fail_count": 46,
    "status": "degraded",
-   "last_try_at": "2026-12-24T17:00:38Z",
+   "last_try_at": "2026-12-24T18:01:41Z",
    "alerted": false
   }
  },
@@ -3912,7 +3912,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 34,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -5606,16 +5606,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Las declaraciones de Burlando tras el fallo: \"Nos vamos lamentablemente conformes\"",
-   "at": "2026-12-22T17:57:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las bodas de oro de la avivada que le dio a Boca la primera final contra River de la historia",
-   "at": "2026-12-22T17:57:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Preguntas y respuestas sobre la condena del Supremo a Luis Rubiales",
    "at": "2026-12-22T18:02:03Z",
@@ -8369,6 +8359,31 @@
   {
    "title": "Por qué a Robinho le permitieron salir de la cárcel en Brasil",
    "at": "2026-12-24T17:50:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Al Nassr responde al Real Madrid por Cristiano Ronaldo",
+   "at": "2026-12-24T18:01:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Falleció Georgina Melatini, figura argentina del surf adaptado",
+   "at": "2026-12-24T18:01:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Me marcho profundamente orgulloso del camino recorrido\"",
+   "at": "2026-12-24T18:01:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oblak, candidato a uno de los galardones del mes de diciembre en LaLiga",
+   "at": "2026-12-24T18:01:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De campeón de América a piloto: Abel Ferreira estrenó su kartcross con los colores del Palmeiras en Portugal",
+   "at": "2026-12-24T18:01:41Z",
    "status": "descartada"
   }
  ],
