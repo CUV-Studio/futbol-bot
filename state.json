@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T06:20:45Z",
+ "updated_at": "2026-12-24T06:30:49Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002375,
+  "ia_costo_lista_usd": 0.003573,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 4
+  "news_classified": 6
  },
  "tasks": {
   "maintenance": {
@@ -3612,19 +3612,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-IK68Q1cESsRpiDdKyDJFba7m7mY\"",
-   "modified": "Thu, 24 Dec 2026 06:14:44 GMT",
+   "etag": "W/\"1ef80-a2K8kUkEOlpAnl7l8nShh15SehM\"",
+   "modified": "Thu, 24 Dec 2026 06:29:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"221a-amAYZYX5F4fD0wYnn56MoIoB5XI\"",
+   "etag": "W/\"221a-DwPTkyUbjaaZCfaNID8iQzX6Jak\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "marca": {
@@ -3632,7 +3632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "as": {
@@ -3640,7 +3640,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,15 +3664,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"57282ed9daadd2f08480db430d516fe6\"",
-   "modified": "Thu, 24 Dec 2026 06:00:24 GMT",
+   "etag": "W/\"a3e473220eddefda24406fcc3e0cb366\"",
+   "modified": "Thu, 24 Dec 2026 06:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,23 +3680,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-rLCS+7fn64a4ZEdiVvBc7j1EUPg\"",
-   "modified": "Thu, 24 Dec 2026 06:20:09 GMT",
+   "etag": "W/\"d915-W3pFjhcpGQ4DHQA4C5AjzCEr/Sg\"",
+   "modified": "Thu, 24 Dec 2026 06:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6d9d0-oBAlyjeCCsoHC+hNhk5b9kZa3RE\"",
-   "modified": "Thu, 24 Dec 2026 06:15:23 GMT",
+   "etag": "W/\"6d9d0-TU1SJiJSh6aLn3fVzrDTK6BpDOs\"",
+   "modified": "Thu, 24 Dec 2026 06:26:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:20:42Z",
+   "last_try_at": "2026-12-24T06:30:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4139,7 +4139,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 67,
+    "clasificacion": 68,
     "redaccion": 24
    },
    "gemini-3.8-flash": {
@@ -8531,6 +8531,51 @@
   {
    "title": "Así cerraron el 2026 los cedidos del Barça",
    "at": "2026-12-24T06:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Premier League cult heroes - tell us your stories",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jürgen Klopp y su método 'El último empujón' para adelgazar: \"He perdido 20 kilos, es increíble\"",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 'lifting' de la retaguardia perica en apenas un año",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic pasa de seis a tres en el centro del campo",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"A Diego Maradona lo mataron\" pero nadie entrará en prisión",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La continuidad de Patri Guijarro es más que una renovación",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las excusas o los resultados",
+   "at": "2026-12-24T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se rifan a Lewandowski a los 38 años",
+   "at": "2026-12-24T06:30:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Xavi Espart: la Navidad, la familia y el Barça desde antes de la cuna",
+   "at": "2026-12-24T06:30:43Z",
    "status": "descartada"
   }
  ],
