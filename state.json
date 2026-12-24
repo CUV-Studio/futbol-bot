@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T10:31:33Z",
+ "updated_at": "2026-12-24T10:40:37Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.01358,
+  "ia_costo_lista_usd": 0.014279,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 23
+  "news_classified": 24
  },
  "tasks": {
   "maintenance": {
@@ -3612,19 +3612,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-FZer6ghIGYFKDT+bqfpYoOpJIbI\"",
-   "modified": "Thu, 24 Dec 2026 10:28:10 GMT",
+   "etag": "W/\"1fcaa-OS+U8pUs1e/EmIO72x5A8oMylnA\"",
+   "modified": "Thu, 24 Dec 2026 10:38:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22c0-ZL9u01dK9vsmfb8g3eK4b+E9TFs\"",
+   "etag": "W/\"22c0-O4G76sK3G/gdif7Dv1obs7femyg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "marca": {
@@ -3632,15 +3632,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b730-gqc6dcubfikO5/oj87RUCrfA+J0\"",
+   "etag": "W/\"b77c-PyEV35w2gIAp+xX4Egpjp/+ud3E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,7 +3664,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3672,7 +3672,7 @@
    "modified": "Thu, 24 Dec 2026 10:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,23 +3680,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-tFp8gtBMPqe3H/MVPZJCbFG3jT0\"",
-   "modified": "Thu, 24 Dec 2026 10:31:17 GMT",
+   "etag": "W/\"d915-xSOiCLs4BOelKTSM2c3q9H9MdH0\"",
+   "modified": "Thu, 24 Dec 2026 10:37:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"69bd5-gdicaZRF60FUQtRW4ngeVJBv75g\"",
-   "modified": "Thu, 24 Dec 2026 10:28:36 GMT",
+   "etag": "W/\"69bd5-6RUnMsBjWTcS0ybecpUqUyBvPDA\"",
+   "modified": "Thu, 24 Dec 2026 10:38:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T10:31:29Z",
+   "last_try_at": "2026-12-24T10:40:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -4139,7 +4139,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10
+    "clasificacion": 11
    }
   },
   "agotado": {},
@@ -5823,11 +5823,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El Metropolitano cambia el anillo de hielo por otro plan navideño",
-   "at": "2026-12-22T10:31:32Z",
-   "status": "descartada"
-  },
   {
    "title": "Una jornada aciaga para el Betis",
    "at": "2026-12-22T11:10:35Z",
@@ -8566,6 +8561,16 @@
   {
    "title": "El Atlético puede echar mano de la 'fórmula Mouriño' con Adrián Niño",
    "at": "2026-12-24T10:31:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Norwich to appoint Tomasson as interim head coach",
+   "at": "2026-12-24T10:40:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La CBS dicta sentencia sobre lo que necesita el Madrid para ganar la ’16′: de escucha obligada para el madridista",
+   "at": "2026-12-24T10:40:32Z",
    "status": "descartada"
   }
  ],
