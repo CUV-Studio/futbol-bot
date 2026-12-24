@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T16:50:44Z",
+ "updated_at": "2026-12-24T17:03:13Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.032109,
+  "ia_costo_lista_usd": 0.036055,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 0,
-  "news_classified": 56
+  "approvals_sent": 1,
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -31,7 +31,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-23",
+   "last_done_date_py": "2026-12-24",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -81,7 +81,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-23",
+   "last_done_date_py": "2026-12-24",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2033,6 +2033,129 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "HIST:real-madrid-cinco-copas-europa:2026-12-24": {
+   "dedupe_key": "HIST:real-madrid-cinco-copas-europa:2026-12-24",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-24T17:02:51Z",
+   "updated_at": "2026-12-24T17:03:03Z",
+   "title": "Las cinco primeras Copas de Europa",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-24T18:30:00Z",
+   "topic_key": "real-madrid-cinco-copas-europa",
+   "entity": "club-real-madrid",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cinco títulos seguidos",
+      "cuerpo": "Real Madrid ganó las cinco primeras ediciones de la Copa de Europa, desde la temporada 1955-56 y de 1956 a 1960.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El inicio en 1955-56",
+      "cuerpo": "La Copa de Europa comenzó en la temporada 1955-56 con el dominio inicial del conjunto blanco.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La definición en Glasgow",
+      "cuerpo": "En la final de 1960 el equipo español se enfrentó al Eintracht Frankfurt en la ciudad de Glasgow.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Goleada y cierre de racha",
+      "cuerpo": "El resultado final de aquel partido decisivo fue 7-3 a favor del Real Madrid para completar su quinta copa.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Cinco títulos consecutivos y un 7-3 en la final de 1960 marcaron el inicio histórico de la Copa de Europa para el Real…\nMadrid. El torneo comenzó en la temporada 1955-56.",
+    "hashtags": [
+     "RealMadrid",
+     "CopaDeEuropa",
+     "UEFA",
+     "Glasgow",
+     "EintrachtFrankfurt",
+     "FútbolEuropeo",
+     "HistoriaDelFútbol"
+    ],
+    "datos_usados": [
+     "La Copa de Europa empezó en la temporada 1955-56.",
+     "Real Madrid ganó las cinco primeras ediciones, de 1956 a 1960.",
+     "En la final de 1960 le ganó 7-3 al Eintracht Frankfurt en Glasgow."
+    ]
+   },
+   "data": {
+    "tema": "Las cinco primeras Copas de Europa",
+    "facts": [
+     "La Copa de Europa empezó en la temporada 1955-56.",
+     "Real Madrid ganó las cinco primeras ediciones, de 1956 a 1960.",
+     "En la final de 1960 le ganó 7-3 al Eintracht Frankfurt en Glasgow."
+    ],
+    "fuente": "UEFA - historial de la Copa de Europa",
+    "foto": null,
+    "equipo": "Real Madrid",
+    "equipos": [],
+    "entity": "club-real-madrid",
+    "formato": "dato",
+    "fondos": [
+     "Real Madrid 1960 European Cup",
+     "Hampden Park 1960",
+     "Santiago Bernabéu stadium"
+    ],
+    "topic_key": "real-madrid-cinco-copas-europa"
+   },
+   "caption_ig": "Cinco títulos consecutivos y un 7-3 en la final de 1960 marcaron el inicio histórico de la Copa de Europa para el Real…\nMadrid. El torneo comenzó en la temporada 1955-56.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#RealMadrid #CopaDeEuropa #UEFA #Glasgow #EintrachtFrankfurt #FútbolEuropeo #HistoriaDelFútbol\n\n📷 Fotos (editadas): FouPic (CC BY 2.0); Alejandro Bermúdez Cano (CC BY-SA 4.0); Roberto, Carlos Delgado (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Cinco títulos consecutivos y un 7-3 en la final de 1960 marcaron el inicio histórico de la Copa de Europa para el Real…\nMadrid. El torneo comenzó en la temporada 1955-56.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#RealMadrid #CopaDeEuropa #UEFA\n\n📷 Fotos (editadas): FouPic (CC BY 2.0); Alejandro Bermúdez Cano (CC BY-SA 4.0); Roberto, Carlos Delgado (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "8B38",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_real-madrid-cinco-copas-europa_2026-12-24/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_real-madrid-cinco-copas-europa_2026-12-24/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_real-madrid-cinco-copas-europa_2026-12-24/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_real-madrid-cinco-copas-europa_2026-12-24/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-real-madrid-cinco-copas-europa-2026-12-24/1-1798131784.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-real-madrid-cinco-copas-europa-2026-12-24/2-1798131785.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-real-madrid-cinco-copas-europa-2026-12-24/3-1798131787.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-real-madrid-cinco-copas-europa-2026-12-24/4-1798131789.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "8b38f37bddf2",
+   "approval_msg_id": 1819,
+   "approval_sent_at": "2026-12-24T17:03:13Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3369,19 +3492,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23cbd-3eBdOIKhb7XUMsmQq56ZQSQKRHA\"",
-   "modified": "Thu, 24 Dec 2026 16:45:25 GMT",
+   "etag": "W/\"244d3-GP3WfarqFckmFDDfG8Y/yqX3wZI\"",
+   "modified": "Thu, 24 Dec 2026 17:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"238d-b2/8AwabBZAxQ9I0+E7T/e0hloA\"",
+   "etag": "W/\"23d5-OK5LMmMd/pCW7XfP7wC1jqxgdsI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -3389,7 +3512,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "as": {
@@ -3397,7 +3520,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -3413,7 +3536,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "as_int": {
@@ -3421,15 +3544,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a3301ee8bb006f5b9dfd444cd03fa189\"",
-   "modified": "Thu, 24 Dec 2026 16:30:21 GMT",
+   "etag": "W/\"28bf5602767bd110b47c4955dc32a6f7\"",
+   "modified": "Thu, 24 Dec 2026 17:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -3437,31 +3560,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11842-8v/TBfchp2VCQu5jWd7/hVIfuRE\"",
-   "modified": "Thu, 24 Dec 2026 16:49:56 GMT",
+   "etag": "W/\"11842-8QkRBwJirGVaN9fSResoAAXc8AU\"",
+   "modified": "Thu, 24 Dec 2026 16:59:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6cf1e-8BFMl8LR/deEkHTviUs9fCrR43s\"",
-   "modified": "Thu, 24 Dec 2026 16:46:53 GMT",
+   "etag": "W/\"6d320-l3vt6unt2s6tZvFHYZNopPwBYeI\"",
+   "modified": "Thu, 24 Dec 2026 17:00:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T16:50:41Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 44,
+   "fail_count": 45,
    "status": "degraded",
-   "last_try_at": "2026-12-24T15:50:50Z",
+   "last_try_at": "2026-12-24T17:00:38Z",
    "alerted": false
   }
  },
@@ -3896,7 +4019,11 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29
+    "clasificacion": 30,
+    "redaccion": 2
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -4085,43 +4212,6 @@
   }
  ],
  "ai_cache": {
-  "a57284ed516599d43e464430f8570afe723cac08": {
-   "at": "2026-12-18T15:42:52.422870+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Boca apunta a Alan Franco para 2027",
-      "cuerpo": "El lateral derecho y volante ecuatoriano está en la carpeta de Juan Román Riquelme y el Vasco Arruabarrena.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Experiencia y pasado argentino",
-      "cuerpo": "Alan Franco tiene 28 años, es jugador de la selección de Ecuador, pasó por Talleres y juega en Atlético Mineiro.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Su situación contractual",
-      "cuerpo": "Su contrato con el club brasileño vence el 31 de diciembre de 2027 y aún no hubo conversaciones formales.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Alan Franco, el ecuatoriano de 28 años que juega en Atlético Mineiro, es el nuevo nombre que Boca tiene en carpeta para…\nla temporada 2027. El cuerpo técnico lo apunta para reforzar el lateral derecho de cara a la Copa Libertadores. Por ahora no hubo charlas formales por el jugador de selección.",
-    "hashtags": [
-     "BocaJuniors",
-     "AlanFranco",
-     "CopaLibertadores",
-     "AtléticoMineiro",
-     "FútbolArgentino"
-    ],
-    "datos_usados": [
-     "Alan Franco es el jugador apuntado por Boca para el 2027",
-     "Tiene 28 años y es de la selección de Ecuador",
-     "Su contrato con Atlético Mineiro vence el 31 de diciembre de 2027",
-     "Aún no hubo conversaciones formales ni cotización"
-    ]
-   }
-  },
   "ed0b6fdefdab2e2f371e54009fc88a2237d8604b": {
    "at": "2026-12-18T20:14:19.494951+00:00",
    "pieza": {
@@ -5576,15 +5666,53 @@
      "En la final de 2002 levantó la copa como capitán"
     ]
    }
+  },
+  "c2e28c9d5c13d3dd592ce1a3385e0c1c78b3c653": {
+   "at": "2026-12-24T17:02:51.194774+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cinco títulos seguidos",
+      "cuerpo": "Real Madrid ganó las cinco primeras ediciones de la Copa de Europa, desde la temporada 1955-56 y de 1956 a 1960.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El inicio en 1955-56",
+      "cuerpo": "La Copa de Europa comenzó en la temporada 1955-56 con el dominio inicial del conjunto blanco.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La definición en Glasgow",
+      "cuerpo": "En la final de 1960 el equipo español se enfrentó al Eintracht Frankfurt en la ciudad de Glasgow.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Goleada y cierre de racha",
+      "cuerpo": "El resultado final de aquel partido decisivo fue 7-3 a favor del Real Madrid para completar su quinta copa.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Cinco títulos consecutivos y un 7-3 en la final de 1960 marcaron el inicio histórico de la Copa de Europa para el Real…\nMadrid. El torneo comenzó en la temporada 1955-56.",
+    "hashtags": [
+     "RealMadrid",
+     "CopaDeEuropa",
+     "UEFA",
+     "Glasgow",
+     "EintrachtFrankfurt",
+     "FútbolEuropeo",
+     "HistoriaDelFútbol"
+    ],
+    "datos_usados": [
+     "La Copa de Europa empezó en la temporada 1955-56.",
+     "Real Madrid ganó las cinco primeras ediciones, de 1956 a 1960.",
+     "En la final de 1960 le ganó 7-3 al Eintracht Frankfurt en Glasgow."
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "¿Cuándo se jugarán los clásicos en 2027?",
-   "at": "2026-12-22T16:50:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Polémica en Limpio por separación de seleccionado",
    "at": "2026-12-22T17:00:39Z",
@@ -8379,6 +8507,21 @@
    "title": "Insólito ranking en Inglaterra: sólo un argentino se encuentra entre los 20 mejores del mundo",
    "at": "2026-12-24T16:50:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "Carlos Sainz y la entrada de Rafa Nadal en la Junta Directiva del Real Madrid: \"Va a ayudar a que el Real Madrid sea mejor cada día\"",
+   "at": "2026-12-24T17:00:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fórmula 1: promocionó a Franco Colapinto en Williams y podría perder su puesto en 2027",
+   "at": "2026-12-24T17:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia lamenta la partida de un símbolo de la institución",
+   "at": "2026-12-24T17:00:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9432,7 +9575,11 @@
   "2002 FIFA World Cup qualification.png": "2026-12-23",
   "Qualification for the 2002 FIFA World Cup.png": "2026-12-23",
   "Nissan International Stadium Yokohama.jpg": "2026-12-23",
-  "International Stadium Yokohama aerial shot.jpg": "2026-12-23"
+  "International Stadium Yokohama aerial shot.jpg": "2026-12-23",
+  "Santiago Bernabeu - estadio del Real Madrid.jpg": "2026-12-24",
+  "Estadio del Real Madrid C.F, Santiago Bernabeu.jpg": "2026-12-24",
+  "Estadio Santiago Bernabéu (2014).JPG": "2026-12-24",
+  "Bernabéu-Madrid-Valladolid-09.jpg": "2026-12-24"
  },
  "visual_feedback": {
   "partido": {
