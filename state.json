@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T23:00:52Z",
+ "updated_at": "2026-12-24T23:10:40Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
@@ -222,108 +222,6 @@
   }
  },
  "jobs": {
-  "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b": {
-   "dedupe_key": "NEWS:2ec109f9e2708ef07687c1f1203fe4badf56e83b",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-22T22:51:02Z",
-   "updated_at": "2026-12-22T23:00:45Z",
-   "title": "Revancha de Gattuso",
-   "priority_score": 85,
-   "high": false,
-   "expires_at": "2026-12-23T04:01:38Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Lazio campeón de la Supercopa",
-      "cuerpo": "Lazio le ganó al Inter en San Siro con un doblete de Isaksen y conquistó el primer trofeo de la temporada.",
-      "dato_destacado": "Supercopa de Italia"
-     }
-    ],
-    "caption": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.",
-    "hashtags": [
-     "Lazio",
-     "Inter",
-     "GennaroGattuso",
-     "GustavIsaksen",
-     "SupercopaDeItalia",
-     "FútbolItaliano",
-     "Italia"
-    ],
-    "datos_usados": [
-     "Lazio le ganó al Inter en San Siro",
-     "Doblete de Isaksen",
-     "Gennaro Gattuso dirige a Lazio",
-     "Conquistaron la Supercopa de Italia",
-     "Primer trofeo de la temporada"
-    ]
-   },
-   "data": {
-    "title": "Revancha de Gattuso",
-    "summary": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "as"
-    ],
-    "categoria": "resultado",
-    "entidades": [
-     "Lazio",
-     "Inter",
-     "Gennaro Gattuso",
-     "Gustav Isaksen"
-    ],
-    "published": "2026-12-22T22:01:38Z",
-    "texto_fuente": "",
-    "fuente": "AS",
-    "link": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/",
-    "women": false
-   },
-   "caption_ig": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Lazio #Inter #GennaroGattuso #GustavIsaksen #SupercopaDeItalia #FútbolItaliano #Italia\n\n📷 Foto (editada): Рыбакова Елена (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: AS\n\n#Lazio #Inter #GennaroGattuso\n\n📷 Foto (editada): Рыбакова Елена (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "4455",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_2ec109f9e2708ef07687c1f1203fe4badf56e83b/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/NEWS-2ec109f9e2708ef07687c1f1203fe4badf56e83b/1-1797979871.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "4455208188bc",
-   "approval_msg_id": 1710,
-   "approval_sent_at": "2026-12-22T22:51:15Z",
-   "approval_decided_at": "2026-12-22T23:00:45Z",
-   "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5": {
    "dedupe_key": "NEWS:6b1c948b2448db667cf11d8c98532f5e429d49c5",
    "pillar": "NOTICIA",
@@ -3059,19 +2957,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"221a1-5Fan/rRLHOeV/8m2OoE71BovCuQ\"",
-   "modified": "Thu, 24 Dec 2026 22:58:03 GMT",
+   "etag": "W/\"221a1-lAY53NXXQPp3dJY8u0PzbrozdDk\"",
+   "modified": "Thu, 24 Dec 2026 23:10:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2108-Oc+FvxnAB8Jj21rWqUQCeqfZyT0\"",
+   "etag": "W/\"2108-jd9z9MA3i81b8isuWi73IxjO1/c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "marca": {
@@ -3079,7 +2977,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "as": {
@@ -3087,7 +2985,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "espn": {
@@ -3103,7 +3001,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "as_int": {
@@ -3111,7 +3009,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3119,7 +3017,7 @@
    "modified": "Thu, 24 Dec 2026 19:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "bbc": {
@@ -3127,23 +3025,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-61t2neaMWPQtpZQUk1Roe2tevX4\"",
-   "modified": "Thu, 24 Dec 2026 23:00:14 GMT",
+   "etag": "W/\"fea1-47gjVzdij9vGELCrTlQROt8MGQQ\"",
+   "modified": "Thu, 24 Dec 2026 23:08:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"828de-LC19AYOViqQRlRyHXTWcn02UvlQ\"",
-   "modified": "Thu, 24 Dec 2026 23:00:34 GMT",
+   "etag": "W/\"828de-4OlTMdMYCEC2EBPELL4WRL6dGHI\"",
+   "modified": "Thu, 24 Dec 2026 23:03:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:00:41Z",
+   "last_try_at": "2026-12-24T23:10:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5280,11 +5178,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Campeones del mundo, cracks argentinos y más: todas las figuras que se retiraron en 2026",
-   "at": "2026-12-22T23:00:47Z",
-   "status": "descartada"
-  },
   {
    "title": "El insólito encuentro entre Palermo y Milei: el presidente le cantó \"vos nos diste los goles\" y se abrazaron en una esquina",
    "at": "2026-12-22T23:11:12Z",
@@ -7833,6 +7726,11 @@
   {
    "title": "Faustino Oro dona su Olimpia de Oro: el descargo",
    "at": "2026-12-24T22:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "at": "2026-12-24T23:10:40Z",
    "status": "descartada"
   }
  ],
