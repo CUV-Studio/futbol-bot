@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T06:00:53Z",
+ "updated_at": "2026-12-24T06:10:43Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001503,
+  "ia_costo_lista_usd": 0.002375,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 3
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -3612,19 +3612,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-UmIZGWZDEN06VN/RcCUqwK4zR+I\"",
-   "modified": "Thu, 24 Dec 2026 05:57:54 GMT",
+   "etag": "W/\"1ef80-TkVS1fitkFmVscj1sJlfQ1JsmXA\"",
+   "modified": "Thu, 24 Dec 2026 06:07:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"221a-2Cffg4RP5+hpd3Y28hnopS+eS3M\"",
+   "etag": "W/\"221a-g7+bx7wdX9imcJEomSUv4U2k3qY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "marca": {
@@ -3632,7 +3632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "as": {
@@ -3640,7 +3640,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "espn": {
@@ -3656,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "as_int": {
@@ -3664,15 +3664,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"7e423d8647b4bbb9573a5a7b1248a4d7\"",
-   "modified": "Thu, 24 Dec 2026 05:30:10 GMT",
+   "etag": "W/\"57282ed9daadd2f08480db430d516fe6\"",
+   "modified": "Thu, 24 Dec 2026 06:00:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "bbc": {
@@ -3680,31 +3680,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-B7t8NYvdRgYUhbrifoktP/W6Mng\"",
-   "modified": "Thu, 24 Dec 2026 05:59:46 GMT",
+   "etag": "W/\"d915-CIU5YOBI2KOGCMtXCEYKJZsBf5Q\"",
+   "modified": "Thu, 24 Dec 2026 06:08:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6d9d0-nzeLHxv9jTituDhjnJznmM/OlM4\"",
-   "modified": "Thu, 24 Dec 2026 06:00:05 GMT",
+   "etag": "W/\"6d9d0-wQNxVQYmpGTf77sLTYab1coSd/g\"",
+   "modified": "Thu, 24 Dec 2026 06:08:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T06:00:37Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 34,
+   "fail_count": 35,
    "status": "degraded",
-   "last_try_at": "2026-12-24T05:01:03Z",
+   "last_try_at": "2026-12-24T06:10:37Z",
    "alerted": false
   }
  },
@@ -4139,7 +4139,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 66,
+    "clasificacion": 67,
     "redaccion": 24
    },
    "gemini-3.8-flash": {
@@ -5814,11 +5814,6 @@
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
   {
-   "title": "El Athletic suma tres puntos frente al Betis a un alto precio",
-   "at": "2026-12-22T06:10:37Z",
-   "status": "descartada"
-  },
-  {
    "title": "Para el Mollerussa, las disculpas llegan tarde",
    "at": "2026-12-22T06:10:40Z",
    "status": "descartada"
@@ -5851,26 +5846,6 @@
   {
    "title": "Los 10 futbolistas cuyo valor de mercado más ha subido en 2026",
    "at": "2026-12-22T06:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sorteada la Copa del Rey de juveniles",
-   "at": "2026-12-22T06:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Manresa pierde pero espera volver por el buen camino",
-   "at": "2026-12-22T06:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ganan todos los equipos que juegan en su casa",
-   "at": "2026-12-22T06:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Lloret se pone líder tras tropezar el Granollers",
-   "at": "2026-12-22T06:10:37Z",
    "status": "descartada"
   },
   {
@@ -8581,6 +8556,26 @@
   {
    "title": "El Barça abrirá su tercera tienda en Madrid",
    "at": "2026-12-24T05:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mucha paz",
+   "at": "2026-12-24T06:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ligera mejora de la Real Sociedad en Anoeta en 2026",
+   "at": "2026-12-24T06:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Navidad en rojiblanco",
+   "at": "2026-12-24T06:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así cerraron el 2026 los cedidos del Barça",
+   "at": "2026-12-24T06:10:37Z",
    "status": "descartada"
   }
  ],
