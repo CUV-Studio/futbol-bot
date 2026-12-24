@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T00:31:37Z",
+ "updated_at": "2026-12-24T00:40:44Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-24T00:31:05Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.07822,
+  "ia_costo_lista_usd": 0.078998,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -41,7 +41,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 93
+  "news_classified": 94
  },
  "tasks": {
   "maintenance": {
@@ -3845,24 +3845,38 @@
     "topic": "py-cerro-porteno-fichajes",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:cafu-tres-finales:2026-12-23",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Cafu y las tres finales seguidas",
+    "r": "ok",
+    "at": "2026-12-24T00:30:34Z",
+    "ents": [
+     "cafu"
+    ],
+    "feeds": [],
+    "topic": "cafu-tres-finales",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-hLCFw+NlmRYj/BlEWDsft2es0ns\"",
-   "modified": "Thu, 24 Dec 2026 00:30:22 GMT",
+   "etag": "W/\"1ef80-h2xRNKqePJxNzLUFFSel/RP3tCA\"",
+   "modified": "Thu, 24 Dec 2026 00:35:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21b3-8YsajAU6vJWRZztPc9TFRd8Fj5Q\"",
+   "etag": "W/\"21aa-+ZfXe3Y1EC8+RP6c33K6/G/6g94\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "marca": {
@@ -3870,7 +3884,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "as": {
@@ -3878,7 +3892,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "espn": {
@@ -3894,7 +3908,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "as_int": {
@@ -3902,7 +3916,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3910,7 +3924,7 @@
    "modified": "Wed, 23 Dec 2026 23:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3918,31 +3932,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-tKA4jTgshW5IMK+g1Vb7bEVHqUM\"",
-   "modified": "Thu, 24 Dec 2026 00:27:22 GMT",
+   "etag": "W/\"d915-iMVKzMyXTBtrUbr7Ni7vwRQA6eo\"",
+   "modified": "Thu, 24 Dec 2026 00:39:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ec51-6C8LFccAvCIFlc1HX+wZFsWRhjg\"",
-   "modified": "Thu, 24 Dec 2026 00:27:42 GMT",
+   "etag": "W/\"7f458-VU56fapXHRWo9445QIEYSXnLOJI\"",
+   "modified": "Thu, 24 Dec 2026 00:39:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T00:31:18Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 29,
+   "fail_count": 30,
    "status": "degraded",
-   "last_try_at": "2026-12-23T23:31:51Z",
+   "last_try_at": "2026-12-24T00:40:40Z",
    "alerted": false
   }
  },
@@ -4377,7 +4391,7 @@
   "dia": "2026-12-23",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 61,
+    "clasificacion": 62,
     "redaccion": 24
    },
    "gemini-3.8-flash": {
@@ -6051,11 +6065,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Central confirmó la renovación de Jorge Almirón",
-   "at": "2026-12-22T00:40:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Juicio por la muerte de Diego: que haya justicia",
    "at": "2026-12-22T00:50:37Z",
@@ -8840,6 +8849,16 @@
    "title": "Platense confirmó la vuelta de Favio Orsi y Sergio Gómez tras la salida de Martín Palermo",
    "at": "2026-12-24T00:20:33Z",
    "status": "pendiente"
+  },
+  {
+   "title": "El micrófono de Tevez en su despedida: chicanas, bromas y un particular pedido por Palermo",
+   "at": "2026-12-24T00:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia: no hay debate en el error",
+   "at": "2026-12-24T00:40:40Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
