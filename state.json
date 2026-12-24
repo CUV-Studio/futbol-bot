@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T23:50:42Z",
+ "updated_at": "2026-12-24T00:00:43Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 4,
@@ -125,7 +125,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2404,7 +2404,48 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:cafu-tres-finales:2026-12-23",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-24T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:cafu-tres-finales:2026-12-23",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-24T01:30:00Z",
+    "title": "Cafu y las tres finales seguidas",
+    "high": false,
+    "topic_key": "cafu-tres-finales",
+    "entity": "cafu",
+    "template": "historia",
+    "data": {
+     "tema": "Cafu y las tres finales seguidas",
+     "facts": [
+      "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil: 1994, 1998 y 2002.",
+      "Ganó las de 1994 y 2002.",
+      "En la final de 2002 levantó la copa como capitán."
+     ],
+     "fuente": "FIFA - historial de la Copa Mundial",
+     "foto": "Cafu",
+     "equipo": null,
+     "equipos": [],
+     "entity": "cafu",
+     "formato": "dato",
+     "fondos": [
+      "2002 FIFA World Cup final",
+      "1994 FIFA World Cup final Rose Bowl",
+      "International Stadium Yokohama"
+     ],
+     "topic_key": "cafu-tres-finales"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3722,19 +3763,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-Cfz/522ZflVkrpt9nowJL/ZTwmY\"",
-   "modified": "Wed, 23 Dec 2026 23:47:25 GMT",
+   "etag": "W/\"1ef80-JXMFEZncXD8vlJ6uFH+sGusieC4\"",
+   "modified": "Wed, 23 Dec 2026 23:59:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2188-ZmNZlghPHwa0BKxn7CXKR5UQWhE\"",
+   "etag": "W/\"2162-nUtLL7f14WOLuEuZrwkEluQyvaU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "marca": {
@@ -3742,7 +3783,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "as": {
@@ -3750,7 +3791,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "espn": {
@@ -3766,7 +3807,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "as_int": {
@@ -3774,7 +3815,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3782,7 +3823,7 @@
    "modified": "Wed, 23 Dec 2026 23:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "bbc": {
@@ -3790,23 +3831,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-BKMl36racNtW7fxj0uucgWtyf3A\"",
-   "modified": "Wed, 23 Dec 2026 23:50:01 GMT",
+   "etag": "W/\"d915-LB9PqzDJwkf3JMuj5VunLZJGboA\"",
+   "modified": "Wed, 23 Dec 2026 23:59:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f315-IwBfbTQFvVeYDi3lv1NKetk14VI\"",
-   "modified": "Wed, 23 Dec 2026 23:48:58 GMT",
+   "etag": "W/\"7ff5c-tJApEY6omsYOE0xFYIwoEPBolKA\"",
+   "modified": "Wed, 23 Dec 2026 23:56:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-23T23:50:38Z",
+   "last_try_at": "2026-12-24T00:00:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -8731,6 +8772,11 @@
   {
    "title": "Juventud Tobateña se queda con el cetro en el certamen de la Federación salonística",
    "at": "2026-12-23T23:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La emotiva carta de despedida de Rodrigo Rey tras su salida de Independiente",
+   "at": "2026-12-24T00:00:43Z",
    "status": "descartada"
   }
  ],
