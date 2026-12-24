@@ -1,47 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T02:50:38Z",
+ "updated_at": "2026-12-24T03:00:42Z",
  "daily": {
-  "date_py": "2026-12-23",
-  "published_count": 5,
+  "date_py": "2026-12-24",
+  "published_count": 0,
   "published_high_post": 0,
-  "last_published_at": "2026-12-24T00:31:05Z",
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.081337,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [
-   {
-    "key": "POST:10002514064",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:e8a7307a49f6350e0f55c85beb39810f39be3cfd",
-    "reason": "redacción: NEWS:e8a7307a49f6350e0f55c85beb39810f39be3cfd: nombres que no están en la fuente: Buscan"
-   },
-   {
-    "key": "NEWS:46c3c732b3a2eaaa5e9d6be4f0c83ebbfc9a7f9c",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:chilavert-arquero-goleador:2026-12-23",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "NEWS:dae9a15da5e3c745d7cc0d185b63fbea7e902ba5",
-    "reason": "redacción: NEWS:dae9a15da5e3c745d7cc0d185b63fbea7e902ba5: números que no están en los datos: 77; nombres que no están en la fuente: Camino"
-   },
-   {
-    "key": "NEWS:08647da94334ba62fdbd92d4edd21124f5abf636",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "NEWS:b0f11175644a3252971e479ff57c2994626ba0cb",
-    "reason": "redacción: NEWS:b0f11175644a3252971e479ff57c2994626ba0cb: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Jugador"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 8,
-  "news_classified": 97
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -151,104 +122,6 @@
   }
  },
  "fixtures": {
-  "10002494153": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-21T22:30:38Z",
-   "kickoff_utc": "2026-12-21T20:00:00Z",
-   "status": "FT",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "finished_seen_at": "2026-12-21T22:16:48Z",
-   "previa": "FAILED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-21",
-   "data": {
-    "fixture_id": 10002494153,
-    "status": "NS",
-    "kickoff_utc": "2026-12-21T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "lunes 21/12",
-    "date_py": "2026-12-21",
-    "venue": "Stamford Bridge",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 16",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133610,
-     "name": "Chelsea",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
-    },
-    "away": {
-     "id": 133601,
-     "name": "Aston Villa",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
-  "10002506330": {
-   "league_id": 140,
-   "league_name": "Spanish La Liga",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-21T22:30:38Z",
-   "kickoff_utc": "2026-12-21T20:00:00Z",
-   "status": "FT",
-   "home": "Athletic Bilbao",
-   "away": "Real Betis",
-   "finished_seen_at": "2026-12-21T22:16:48Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-21",
-   "data": {
-    "fixture_id": 10002506330,
-    "status": "NS",
-    "kickoff_utc": "2026-12-21T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "lunes 21/12",
-    "date_py": "2026-12-21",
-    "venue": "San Mamés Barria",
-    "city": null,
-    "league": {
-     "id": 140,
-     "name": "Spanish La Liga",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "Spain"
-    },
-    "home": {
-     "id": 133727,
-     "name": "Athletic Bilbao",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
-    },
-    "away": {
-     "id": 133722,
-     "name": "Real Betis",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
   "10002514060": {
    "league_id": 94,
    "league_name": "Portuguese Primeira Liga",
@@ -3739,19 +3612,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-0p2kCluqeXYq+eUgxjEQ9gtvqTM\"",
-   "modified": "Thu, 24 Dec 2026 02:50:07 GMT",
+   "etag": "W/\"1ef80-22mwA+ZpepI7Kl85vv8IOTTVAG4\"",
+   "modified": "Thu, 24 Dec 2026 02:59:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"221a-sfXpB8t9Vro5lvQRFdeAkmTyVF4\"",
+   "etag": "W/\"221a-PwuNGBKSZ27iM3ypG/sWsc+sNsI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -3759,7 +3632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "as": {
@@ -3767,7 +3640,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -3783,7 +3656,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "as_int": {
@@ -3791,7 +3664,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3799,7 +3672,7 @@
    "modified": "Wed, 23 Dec 2026 23:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -3807,23 +3680,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-EumOSuEmSi5x6ES16aVU6FwazN8\"",
-   "modified": "Thu, 24 Dec 2026 02:47:31 GMT",
+   "etag": "W/\"d915-xHgvqmaB4AogwObOqWaVXIHXwL8\"",
+   "modified": "Thu, 24 Dec 2026 02:59:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f223-aIeJZloMLmYL1GFq+Yr4a+2Z8UM\"",
-   "modified": "Thu, 24 Dec 2026 02:49:33 GMT",
+   "etag": "W/\"7f223-6UY3VSqB0z5n1ZG97Sa0A8468Xk\"",
+   "modified": "Thu, 24 Dec 2026 02:59:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:50:36Z",
+   "last_try_at": "2026-12-24T03:00:38Z",
    "alerted": false
   },
   "apf_news": {
