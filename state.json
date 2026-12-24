@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T02:20:44Z",
+ "updated_at": "2026-12-24T02:30:48Z",
  "daily": {
   "date_py": "2026-12-23",
   "published_count": 5,
@@ -75,7 +75,7 @@
    "last_attempt_at": null
   },
   "daily_summary": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-23",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -349,131 +349,6 @@
   }
  },
  "jobs": {
-  "HIST:jornada-2026-12-20:2026-12-21": {
-   "dedupe_key": "HIST:jornada-2026-12-20:2026-12-21",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-22T00:11:14Z",
-   "updated_at": "2026-12-22T02:21:39Z",
-   "title": "Los números de la jornada",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-22T08:20:57Z",
-   "topic_key": "jornada-2026-12-20",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "16 goles en la jornada",
-      "cuerpo": "Ayer se jugaron 6 partidos en las ligas que seguimos y se gritaron 16 tantos en total.",
-      "dato_destacado": "16 goles"
-     },
-     {
-      "titulo": "El partidazo en Inglaterra",
-      "cuerpo": "El encuentro con más goles fue el Arsenal 3-2 Manchester United por la English Premier League.",
-      "dato_destacado": "Arsenal 3-2 Manchester United"
-     },
-     {
-      "titulo": "La mayor goleada del día",
-      "cuerpo": "La victoria más amplia se dio con el Brighton and Hove Albion 4-0 Ipswich Town en la misma liga.",
-      "dato_destacado": "4-0"
-     },
-     {
-      "titulo": "Los partidos sin ganador",
-      "cuerpo": "Durante toda la fecha se registraron un total de 2 empates entre los equipos.",
-      "dato_destacado": "2 empates"
-     }
-    ],
-    "caption": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.",
-    "hashtags": [
-     "Arsenal",
-     "ManchesterUnited",
-     "Brighton",
-     "IpswichTown",
-     "EnglishPremierLeague",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Ayer se jugaron 6 partidos con 16 goles",
-     "Arsenal 3-2 Manchester United fue el de más goles",
-     "Brighton and Hove Albion 4-0 Ipswich Town fue la victoria más amplia",
-     "Hubo 2 empates"
-    ]
-   },
-   "data": {
-    "tema": "Los números de la jornada",
-    "facts": [
-     "Ayer se jugaron 6 partidos en las ligas que seguimos y hubo 16 goles.",
-     "El partido con más goles fue Arsenal 3-2 Manchester United (English Premier League).",
-     "La victoria más amplia fue Brighton and Hove Albion 4-0 Ipswich Town (English Premier League).",
-     "Hubo 2 empates."
-    ],
-    "fuente": "resultados oficiales cargados por el bot",
-    "foto": null,
-    "equipo": "Arsenal",
-    "equipos": [],
-    "entity": null,
-    "formato": "dato",
-    "fondos": [],
-    "topic_key": "jornada-2026-12-20"
-   },
-   "caption_ig": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #ManchesterUnited #Brighton #IpswichTown #EnglishPremierLeague #FútbolInglés\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Peter O'Connor aka anemoneprojectors (CC BY-SA 2.0); Katy Blackwood (CC BY-SA 4.0); autor desconocido (Public domain) · Wikimedia Commons",
-   "caption_fb": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #ManchesterUnited #Brighton\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); Peter O'Connor aka anemoneprojectors (CC BY-SA 2.0); Katy Blackwood (CC BY-SA 4.0); autor desconocido (Public domain) · Wikimedia Commons",
-   "ref": "B7BD",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_jornada-2026-12-20_2026-12-21/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/1-1797898280.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/2-1797898281.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/3-1797898283.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-22/HIST-jornada-2026-12-20-2026-12-21/4-1797898284.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18138765784651712",
-    "18138765820651712",
-    "18138765847651712",
-    "18138765898651712"
-   ],
-   "ig_container": "18138765916651712",
-   "ig_media_id": "17907449649612611",
-   "ig_permalink": "https://www.instagram.com/p/DhO976LjS5B/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-22T02:21:23Z",
-   "ig_attempts_date_py": "2026-12-21",
-   "fb_post_id": "1435915626279603_122107231851581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-22T02:21:32Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18114903548631172",
-   "story_at": "2026-12-22T02:22:00Z",
-   "approval": "APPROVED",
-   "approval_token": "b7bded7fa2d8",
-   "approval_msg_id": 1664,
-   "approval_sent_at": "2026-12-22T00:11:29Z",
-   "approval_decided_at": "2026-12-22T02:20:57Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "MONITOR:recoleta:fichajes:20261222": {
    "dedupe_key": "MONITOR:recoleta:fichajes:20261222",
    "pillar": "HISTORIA_DATO",
@@ -3864,19 +3739,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1ef80-FqnFhfOIsqHQc4TF0DrYduB5fvc\"",
-   "modified": "Thu, 24 Dec 2026 02:14:36 GMT",
+   "etag": "W/\"1ef80-KkGYcrkeQtn/9gl26QacuY59Yxk\"",
+   "modified": "Thu, 24 Dec 2026 02:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2186-IsAbefUqtwU+jjoZAbEjhMbJocg\"",
+   "etag": "W/\"221a-urYDM8EzE3sSAUOKITVYQbFPjSI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "marca": {
@@ -3884,7 +3759,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "as": {
@@ -3892,7 +3767,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "espn": {
@@ -3908,7 +3783,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "as_int": {
@@ -3916,7 +3791,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3924,7 +3799,7 @@
    "modified": "Wed, 23 Dec 2026 23:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "bbc": {
@@ -3932,23 +3807,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d915-B+rJEairlro1IertbANxYJ6dw34\"",
-   "modified": "Thu, 24 Dec 2026 02:20:43 GMT",
+   "etag": "W/\"d915-/Cu/98rIlkjjVqnCUhzyFbQWNKA\"",
+   "modified": "Thu, 24 Dec 2026 02:29:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f223-bwtGKHRzscm5svQF5vRELsTb7r8\"",
-   "modified": "Thu, 24 Dec 2026 02:18:27 GMT",
+   "etag": "W/\"7f223-I4hOtjcOCoxlSZdUMGXFSdpDvNA\"",
+   "modified": "Thu, 24 Dec 2026 02:30:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T02:20:40Z",
+   "last_try_at": "2026-12-24T02:30:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -6065,11 +5940,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Premio especial a Juan Román Riquelme: Olimpia de Brillantes",
-   "at": "2026-12-22T02:30:41Z",
-   "status": "descartada"
-  },
   {
    "title": "De Paredes y Messi a Colapinto: todos los ganadores de los Premios Olimpia 2026",
    "at": "2026-12-22T02:40:43Z",
@@ -8864,6 +8734,11 @@
    "title": "¿Tiene razón Di Carlo? ¿River es el club más convocante del mundo?",
    "at": "2026-12-24T01:50:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Ferrari habló de su salida de Central y su llegada a River para trabajar con Ponzio: \"Hubo desinformación que me dolió, se dijeron pavadas\"",
+   "at": "2026-12-24T02:30:48Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8960,6 +8835,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-23T17:10:32Z"
+    },
+    {
+     "key": "HIST:cafu-tres-finales:2026-12-23",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-24T00:30:34Z"
     }
    ],
    "resultado": [
