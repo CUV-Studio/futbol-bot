@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T15:20:37Z",
+ "updated_at": "2026-12-24T15:31:20Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.027315,
+  "ia_costo_lista_usd": 0.028789,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 47
+  "news_classified": 50
  },
  "tasks": {
   "maintenance": {
@@ -3369,19 +3369,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22df3-uvj0Nl29zyWtdxNL9mUzLMm/f6c\"",
-   "modified": "Thu, 24 Dec 2026 15:18:57 GMT",
+   "etag": "W/\"22df3-C5+gl2QR066MKeUtxAV4zQfaFeA\"",
+   "modified": "Thu, 24 Dec 2026 15:28:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24a7-9be3lo0iV17XAcwDOYk8b/lkaz8\"",
+   "etag": "W/\"24a7-GvuRUz5k35MnA21oHWFSmK34iIU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "marca": {
@@ -3389,7 +3389,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "as": {
@@ -3397,7 +3397,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "espn": {
@@ -3413,7 +3413,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "as_int": {
@@ -3421,15 +3421,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"0d713f5c1b23e1ca7a77d254b11f932c\"",
-   "modified": "Thu, 24 Dec 2026 15:00:09 GMT",
+   "etag": "W/\"0d78ed7e989a427e7c8a88743231c8e4\"",
+   "modified": "Thu, 24 Dec 2026 15:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "bbc": {
@@ -3437,23 +3437,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11586-ClychpI87z51OE673wNhNzIVAY0\"",
-   "modified": "Thu, 24 Dec 2026 15:19:51 GMT",
+   "etag": "W/\"11586-U8eD9N7p0uTss/IRiJ/IRzSK+xg\"",
+   "modified": "Thu, 24 Dec 2026 15:30:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6b1b5-TzQ8fQxNR3dctCrwmhqSHdW3jOk\"",
-   "modified": "Thu, 24 Dec 2026 15:17:06 GMT",
+   "etag": "W/\"6b576-IIjmlS5df2eIjcc5XBeGMekfuQU\"",
+   "modified": "Thu, 24 Dec 2026 15:28:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T15:20:34Z",
+   "last_try_at": "2026-12-24T15:31:04Z",
    "alerted": false
   },
   "apf_news": {
@@ -3896,7 +3896,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 24
+    "clasificacion": 26
    }
   },
   "agotado": {},
@@ -5580,41 +5580,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Liga Nacional: Gimnasia CR sigue en racha y Ferro sorprendió a Boca",
-   "at": "2026-12-22T15:20:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Blackburn post loss of £15.8m despite player sales",
-   "at": "2026-12-22T15:20:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Valencia negocia con el Betis por Riquelme",
-   "at": "2026-12-22T15:31:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mamadou Sarr entra en el podio europeo de centrales sub23 más precisos",
-   "at": "2026-12-22T15:31:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Estos son los líderes de las grandes ligas antes de Navidad",
-   "at": "2026-12-22T15:30:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lamine entra en el exclusivo club de cracks que tienen un set propio de LEGO",
-   "at": "2026-12-22T15:30:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Barça llega líder al parón navideño, la Liga F está más abierta que nunca y Patri Guijarro deja claro su futuro",
-   "at": "2026-12-22T15:30:57Z",
-   "status": "descartada"
-  },
   {
    "title": "Cucurella se emociona hablando de su familia: “Me estoy aguantando”",
    "at": "2026-12-22T15:41:01Z",
@@ -8398,6 +8363,21 @@
   {
    "title": "Walter Samuel se lanza como entrenador: \"Me picó el bichito...\"",
    "at": "2026-12-24T15:19:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pochettino: \"Quiero guerreros\"",
+   "at": "2026-12-24T15:31:04Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El sorprendente mensaje navideño de Haaland",
+   "at": "2026-12-24T15:31:04Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Una leyenda de la Juventus, a un paso de entrenar en la Serie A",
+   "at": "2026-12-24T15:31:04Z",
    "status": "descartada"
   }
  ],
