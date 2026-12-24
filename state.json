@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T20:00:53Z",
+ "updated_at": "2026-12-24T20:10:36Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-24T17:11:11Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044232,
+  "ia_costo_lista_usd": 0.045019,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 69
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -3385,19 +3385,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27174-00ODCndyAV3ljCMVbHytVo+hjZs\"",
-   "modified": "Thu, 24 Dec 2026 19:59:14 GMT",
+   "etag": "W/\"27174-RARdYnKV3yJnd8eItUoBZLyt3v8\"",
+   "modified": "Thu, 24 Dec 2026 20:09:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23d7-deld3vnhsDV3dndjxAp5S6u+dYo\"",
+   "etag": "W/\"2459-XaYo/2UhdOhw5ZSoDljV4qppIqM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "marca": {
@@ -3405,7 +3405,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "as": {
@@ -3413,7 +3413,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "espn": {
@@ -3429,7 +3429,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "as_int": {
@@ -3437,7 +3437,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3445,7 +3445,7 @@
    "modified": "Thu, 24 Dec 2026 19:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "bbc": {
@@ -3453,31 +3453,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fec3-QvNv/qpAauFAE2wu9A08fGOU8a8\"",
-   "modified": "Thu, 24 Dec 2026 19:55:57 GMT",
+   "etag": "W/\"fec3-L6/FO4nuX+mGQt3NiUbuSBop3DE\"",
+   "modified": "Thu, 24 Dec 2026 20:08:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"6e273-EtjL9GS3tpslbackhj5j8q95t38\"",
-   "modified": "Thu, 24 Dec 2026 19:59:13 GMT",
+   "etag": "W/\"70fc5-huvXfJeK263UDIYw2Nk3uLqQ3fU\"",
+   "modified": "Thu, 24 Dec 2026 20:07:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T20:00:41Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 47,
+   "fail_count": 48,
    "status": "degraded",
-   "last_try_at": "2026-12-24T19:02:07Z",
+   "last_try_at": "2026-12-24T20:10:31Z",
    "alerted": false
   }
  },
@@ -3912,7 +3912,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 41,
+    "clasificacion": 42,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -5606,16 +5606,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Boca puso en números su interés por Tiago Palacios: primera oferta formal",
-   "at": "2026-12-22T20:00:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Noia - Barça, en directo | Liga Prime Futsal: Torneo Apertura",
-   "at": "2026-12-22T20:00:44Z",
-   "status": "descartada"
-  },
   {
    "title": "De Paul y Tini mostraron las primeras fotos íntimas de su casamiento",
    "at": "2026-12-22T20:10:36Z",
@@ -8314,6 +8304,21 @@
   {
    "title": "Navidad a lo River: el espacio especial en el Monumental para seguir festejando",
    "at": "2026-12-24T19:50:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mejores jugadores del mundo Sub 20: 14 argentinos fueron destacados por un prestigioso informe",
+   "at": "2026-12-24T20:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Susto en la NBA: una bailarina se descompensó en pleno show y debió ser retirada en camilla",
+   "at": "2026-12-24T20:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuándo y dónde es el sorteo de la Copa Libertadores 2027",
+   "at": "2026-12-24T20:10:31Z",
    "status": "descartada"
   }
  ],
