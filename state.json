@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T17:20:39Z",
+ "updated_at": "2026-12-24T17:25:08Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-24T17:11:11Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.036811,
+  "ia_costo_lista_usd": 0.037527,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 58
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -3385,19 +3385,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"244d3-fY0I+YurbzTfbscJjlPmT7/RNuk\"",
-   "modified": "Thu, 24 Dec 2026 17:11:48 GMT",
+   "etag": "W/\"24b60-6t95aOy27ZCU7/jidPFBAQ+bsEc\"",
+   "modified": "Thu, 24 Dec 2026 17:19:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"235a-frkGyZvLBXwrznc+PHhkuQRiqnU\"",
+   "etag": "W/\"235a-nE2NxcLHXDZhelM6c1/MfS1qPZg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "marca": {
@@ -3405,7 +3405,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "as": {
@@ -3413,7 +3413,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "espn": {
@@ -3429,7 +3429,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "as_int": {
@@ -3437,7 +3437,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3445,7 +3445,7 @@
    "modified": "Thu, 24 Dec 2026 17:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "bbc": {
@@ -3453,7 +3453,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -3461,15 +3461,15 @@
    "modified": "Thu, 24 Dec 2026 17:19:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"70aea-EQsoeRo2s7riC/nX3CobFZU8pQI\"",
-   "modified": "Thu, 24 Dec 2026 17:19:47 GMT",
+   "etag": "W/\"70aea-NhklvRXnacYQjRrHOc3JkVrRZKo\"",
+   "modified": "Thu, 24 Dec 2026 17:24:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T17:20:35Z",
+   "last_try_at": "2026-12-24T17:25:00Z",
    "alerted": false
   },
   "apf_news": {
@@ -3912,7 +3912,7 @@
   "dia": "2026-12-24",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31,
+    "clasificacion": 32,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -8384,6 +8384,11 @@
   {
    "title": "El mapa de los técnicos de Primera: uno por uno, los 13 nuevos para el 2027",
    "at": "2026-12-24T17:20:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El PSG tiene una cita con la historia en 2027",
+   "at": "2026-12-24T17:25:00Z",
    "status": "descartada"
   }
  ],
