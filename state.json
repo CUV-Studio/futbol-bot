@@ -2406,13 +2406,13 @@
   "HIST:cafu-tres-finales:2026-12-23": {
    "dedupe_key": "HIST:cafu-tres-finales:2026-12-23",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-24T00:20:46Z",
-   "updated_at": "2026-12-24T00:20:51Z",
+   "updated_at": "2026-12-24T00:30:49Z",
    "title": "Cafu y las tres finales seguidas",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2026-12-24T01:30:00Z",
+   "expires_at": "2026-12-24T06:30:34Z",
    "topic_key": "cafu-tres-finales",
    "entity": "cafu",
    "template": "historia",
@@ -2493,14 +2493,19 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18139316113651712",
+    "18139316134651712",
+    "18139316155651712",
+    "18139316227651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-23",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2512,11 +2517,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "d4c9f038b952",
    "approval_msg_id": 1807,
    "approval_sent_at": "2026-12-24T00:21:00Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-24T00:30:34Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -9759,7 +9764,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378643,
+ "tg_update_offset": 960378644,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -9936,7 +9941,7 @@
    "otro": 12
   },
   "bosquejo": {
-   "ok": 26,
+   "ok": 27,
    "foto": 1,
    "otro": 12
   },
