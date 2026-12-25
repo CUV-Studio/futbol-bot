@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T16:55:35Z",
+ "updated_at": "2026-12-25T17:03:10Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.02355,
+  "ia_costo_lista_usd": 0.025863,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0,
-  "news_classified": 38
+  "approvals_sent": 1,
+  "news_classified": 39
  },
  "tasks": {
   "maintenance": {
@@ -36,7 +36,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-24",
+   "last_done_date_py": "2026-12-25",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -86,7 +86,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-24",
+   "last_done_date_py": "2026-12-25",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1221,6 +1221,127 @@
    "approval_sent_at": "2026-12-25T00:05:23Z",
    "approval_decided_at": "2026-12-25T00:10:31Z",
    "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
+  },
+  "HIST:leicester-campeon-2016:2026-12-25": {
+   "dedupe_key": "HIST:leicester-campeon-2016:2026-12-25",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-25T17:02:57Z",
+   "updated_at": "2026-12-25T17:03:03Z",
+   "title": "El milagro del Leicester",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-25T18:30:00Z",
+   "topic_key": "leicester-campeon-2016",
+   "entity": "club-leicester",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "De pelear abajo a la gloria",
+      "cuerpo": "La temporada anterior a la hazaña, el club había peleado por no descender en la Premier League.",
+      "dato_destacado": "Premier League"
+     },
+     {
+      "titulo": "El milagro del Leicester City",
+      "cuerpo": "El equipo se consagró campeón de la temporada 2015-16 del fútbol inglés.",
+      "dato_destacado": "2015-16"
+     },
+     {
+      "titulo": "Primera vez en la historia",
+      "cuerpo": "Significó el primer título de liga de primera división para la institución.",
+      "dato_destacado": "Primer título"
+     },
+     {
+      "titulo": "Una campaña inolvidable",
+      "cuerpo": "Quedó grabado para siempre en la Premier League tras coronarse en la temporada 2015-16.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.",
+    "hashtags": [
+     "LeicesterCity",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra",
+     "Leicester"
+    ],
+    "datos_usados": [
+     "Leicester City ganó la Premier League 2015-16",
+     "Fue el primer título de liga de primera división en la historia del club",
+     "La temporada anterior había peleado por no descender"
+    ]
+   },
+   "data": {
+    "tema": "El milagro del Leicester",
+    "facts": [
+     "Leicester City ganó la Premier League 2015-16.",
+     "Fue el primer título de liga de primera división en la historia del club.",
+     "La temporada anterior había peleado por no descender."
+    ],
+    "fuente": "Premier League - temporada 2015-16",
+    "foto": null,
+    "equipo": "Leicester City",
+    "equipos": [],
+    "entity": "club-leicester",
+    "formato": "dato",
+    "fondos": [
+     "Leicester City 2016 champions",
+     "King Power Stadium",
+     "Leicester City fans"
+    ],
+    "topic_key": "leicester-campeon-2016"
+   },
+   "caption_ig": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#LeicesterCity #PremierLeague #FútbolInglés #Inglaterra #Leicester",
+   "caption_fb": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#LeicesterCity #PremierLeague #FútbolInglés",
+   "ref": "693D",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/1-1798218184.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/2-1798218185.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/3-1798218187.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/4-1798218188.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "693d2b9172db",
+   "approval_msg_id": null,
+   "approval_sent_at": "2026-12-25T17:03:10Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -2593,19 +2714,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"246ec-Y+RcbTXh4R6wF4BJm0IQp8MiAGU\"",
-   "modified": "Fri, 25 Dec 2026 16:54:34 GMT",
+   "etag": "W/\"246ec-RrapG2zvpynd1PG4weyrYFSjGhA\"",
+   "modified": "Fri, 25 Dec 2026 16:58:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ba-1PvkUQtxsHw1j+CRJ92hLzBTJk4\"",
+   "etag": "W/\"23ba-MqXCCunHso3p8G3gVA5GiWsu8Mg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "marca": {
@@ -2613,15 +2734,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b793-lcs+RQAEa+XyewItXDl8AWAMw8Y\"",
+   "etag": "W/\"b8d8-qAIDzN3KL1FBvZCNmCKcc7neQak\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "espn": {
@@ -2637,23 +2758,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4347-Axz6VCGc2rUenObpr7q5gzrXkPY\"",
+   "etag": "W/\"4348-iOnghPNJ9K4SALJvmAmShqksGI4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"48c010622cb89ac5d65ab3013d93866b\"",
-   "modified": "Fri, 25 Dec 2026 16:31:00 GMT",
+   "etag": "W/\"8a1f58477a0988bbd045e0647905d34f\"",
+   "modified": "Fri, 25 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "bbc": {
@@ -2661,23 +2782,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"106b0-eaApSxHIyGzQ5VjkwyVWHukG5ow\"",
-   "modified": "Fri, 25 Dec 2026 16:55:34 GMT",
+   "etag": "W/\"106b0-/TW4XhVgcRe9FCWsPw3ogx2E50Q\"",
+   "modified": "Fri, 25 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d724-NxS3DLuVY2BUPGuK5SoP6j+25fk\"",
-   "modified": "Fri, 25 Dec 2026 16:54:22 GMT",
+   "etag": "W/\"8c7a4-fZcxCtvwljf7390SBuNB4O834cw\"",
+   "modified": "Fri, 25 Dec 2026 16:59:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:55:32Z",
+   "last_try_at": "2026-12-25T17:00:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -3120,7 +3241,11 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 25
+    "clasificacion": 26,
+    "redaccion": 1
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 2
    }
   },
   "agotado": {},
@@ -3323,53 +3448,6 @@
   }
  ],
  "ai_cache": {
-  "e87562eae7054bcd8651d4c12ff0261f300d6cb9": {
-   "at": "2026-12-18T20:19:35.011977+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tercera Copa del Mundo",
-      "cuerpo": "El 18 de diciembre de 2022, Argentina se consagró campeona en Qatar.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Empate en Lusail",
-      "cuerpo": "La final contra Francia en el Estadio de Lusail terminó 3-3 tras los minutos de juego.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Definición por penales",
-      "cuerpo": "En la tanda desde los doce pasos, Argentina se impuso por 4-2 para lograr el título.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El antecedente histórico",
-      "cuerpo": "De esta manera, la albiceleste sumó su tercera estrella mundial tras los títulos de 1978 y 1986.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Cierre en Qatar",
-      "cuerpo": "Una definición inolvidable en suelo qatarí que quedó grabada en la historia del fútbol.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "3-3 en la final y 4-2 por penales ante Francia para alzar la Copa del Mundo el 18 de diciembre de 2022.\nLa tercera consagración de Argentina tras los títulos de 1978 y 1986 en una definición inolvidable en el Estadio de Lusail.",
-    "hashtags": [
-     "Argentina",
-     "CopaDelMundo",
-     "Qatar2022",
-     "Francia",
-     "FútbolInternacional"
-    ],
-    "datos_usados": [
-     "18 de diciembre de 2022 Argentina campeona del mundo en Qatar",
-     "Final ante Francia en el Estadio de Lusail terminó 3-3",
-     "Argentina ganó 4-2 en penales",
-     "Tercera Copa del Mundo después de 1978 y 1986"
-    ]
-   }
-  },
   "d9178b3b365afb6ec7f8e71caa9e5d3642798a7d": {
    "at": "2026-12-19T00:01:43.651103+00:00",
    "pieza": {
@@ -4824,6 +4902,47 @@
      "Arsenal ganó la Premier League 2003-04 sin perder ningún partido",
      "Terminó con 26 victorias y 12 empates en 38 fechas",
      "Por eso a ese equipo se lo llama Los Invencibles"
+    ]
+   }
+  },
+  "7913f591bb51b86b851f33a8caee419908419292": {
+   "at": "2026-12-25T17:02:57.625271+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "De pelear abajo a la gloria",
+      "cuerpo": "La temporada anterior a la hazaña, el club había peleado por no descender en la Premier League.",
+      "dato_destacado": "Premier League"
+     },
+     {
+      "titulo": "El milagro del Leicester City",
+      "cuerpo": "El equipo se consagró campeón de la temporada 2015-16 del fútbol inglés.",
+      "dato_destacado": "2015-16"
+     },
+     {
+      "titulo": "Primera vez en la historia",
+      "cuerpo": "Significó el primer título de liga de primera división para la institución.",
+      "dato_destacado": "Primer título"
+     },
+     {
+      "titulo": "Una campaña inolvidable",
+      "cuerpo": "Quedó grabado para siempre en la Premier League tras coronarse en la temporada 2015-16.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.",
+    "hashtags": [
+     "LeicesterCity",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra",
+     "Leicester"
+    ],
+    "datos_usados": [
+     "Leicester City ganó la Premier League 2015-16",
+     "Fue el primer título de liga de primera división en la historia del club",
+     "La temporada anterior había peleado por no descender"
     ]
    }
   }
@@ -6983,6 +7102,31 @@
   {
    "title": "Un grande de Italia interfiere en uno de los objetivos del Atlético",
    "at": "2026-12-25T16:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Manchester United: retrato de una crisis anunciada",
+   "at": "2026-12-25T17:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marruecos 2030: reunión clave",
+   "at": "2026-12-25T17:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Garcés, aniversario en el ojo del huracán",
+   "at": "2026-12-25T17:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los cinco retos de la Real Sociedad para 2027",
+   "at": "2026-12-25T17:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿El mejor Boxing Day de la historia?: 66 goles en 10 partidos y de mal recuerdo para el Manchester United",
+   "at": "2026-12-25T17:00:39Z",
    "status": "descartada"
   }
  ],
