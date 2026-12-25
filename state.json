@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T14:30:44Z",
+ "updated_at": "2026-12-25T14:40:42Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.016946,
+  "ia_costo_lista_usd": 0.017686,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 28
+  "news_classified": 29
  },
  "tasks": {
   "maintenance": {
@@ -2705,19 +2705,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"218cb-WTZVnpsLSQgW66Vpesc1oAGEfJw\"",
-   "modified": "Fri, 25 Dec 2026 14:28:58 GMT",
+   "etag": "W/\"218cb-dgcHdqKmqstTxd+jNOlDSG6KeO4\"",
+   "modified": "Fri, 25 Dec 2026 14:36:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2190-wrTN8lskhQX9AqDmH/RINa3sPx8\"",
+   "etag": "W/\"218a-6uhq/3aJUkduir2FydIRRjwsVrM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "marca": {
@@ -2725,7 +2725,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "as": {
@@ -2733,7 +2733,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "espn": {
@@ -2749,7 +2749,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "as_int": {
@@ -2757,7 +2757,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2765,7 +2765,7 @@
    "modified": "Fri, 25 Dec 2026 13:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "bbc": {
@@ -2773,23 +2773,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"105b6-dtSM5bVfUq/puS00bxwrEUOSBk4\"",
-   "modified": "Fri, 25 Dec 2026 14:26:05 GMT",
+   "etag": "W/\"faf6-U1lGn1j4Fl2ms4drmBMKyZQ8kCw\"",
+   "modified": "Fri, 25 Dec 2026 14:40:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9363a-0JMTQN00B+37kPk0F30+I5OB+iw\"",
-   "modified": "Fri, 25 Dec 2026 14:30:08 GMT",
+   "etag": "W/\"919f7-s7lI2Ck2PpWLmKdQyFK9o4tuEEo\"",
+   "modified": "Fri, 25 Dec 2026 14:37:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T14:30:41Z",
+   "last_try_at": "2026-12-25T14:40:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -3232,7 +3232,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 16
+    "clasificacion": 17
    }
   },
   "agotado": {},
@@ -7215,6 +7215,11 @@
   {
    "title": "Salió campeón con Belgrano, pero no se quedará en Alberdi para jugar la Copa: una pérdida para Zielinski",
    "at": "2026-12-25T14:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Navidad del campeón: Ponzio en sus pagos y el que puso \"te amo River\" en la pared de la casa",
+   "at": "2026-12-25T14:40:37Z",
    "status": "descartada"
   }
  ],
