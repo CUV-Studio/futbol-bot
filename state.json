@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T21:40:44Z",
+ "updated_at": "2026-12-25T21:50:36Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03982,
+  "ia_costo_lista_usd": 0.040695,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 60
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -2235,19 +2235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29698-LQ7ZD9XTI3QOLsoSKB/2TUVMl7k\"",
-   "modified": "Fri, 25 Dec 2026 21:36:44 GMT",
+   "etag": "W/\"29698-S4TnyS+0Milie7s94h2vEuVeVTk\"",
+   "modified": "Fri, 25 Dec 2026 21:47:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21b3-xc0hXu62aRFE6U3O4XEml7oYM60\"",
+   "etag": "W/\"21f0-gW9a8+qSL7ftRSObB0AeJTha2cY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "marca": {
@@ -2255,7 +2255,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "as": {
@@ -2263,7 +2263,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "espn": {
@@ -2279,15 +2279,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"449f-n3W/LBXURrOprmPOZkSMq5xM5Lo\"",
+   "etag": "W/\"4469-ebuE0IsHeXHnhNIupJbRi2w9s3Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2295,7 +2295,7 @@
    "modified": "Fri, 25 Dec 2026 21:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "bbc": {
@@ -2303,23 +2303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-u0+p0XEEW/naKEKjk+9BUpUb3Ig\"",
-   "modified": "Fri, 25 Dec 2026 21:39:33 GMT",
+   "etag": "W/\"dc38-AjEly0kN61+VaMj6uxu7mKgB0Ag\"",
+   "modified": "Fri, 25 Dec 2026 21:50:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a0e52-IWm/dNIpyhzj+zQpwgFDQpPemPg\"",
-   "modified": "Fri, 25 Dec 2026 21:38:38 GMT",
+   "etag": "W/\"a1ef8-Yvut+wEVW9OSX1xFOVrDkDaQjV0\"",
+   "modified": "Fri, 25 Dec 2026 21:50:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T21:40:41Z",
+   "last_try_at": "2026-12-25T21:50:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -2762,7 +2762,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 41,
+    "clasificacion": 42,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6553,6 +6553,11 @@
   {
    "title": "El optimismo de Raphinha con alcanzar un récord de Messi: \"Si sigo así, no es ninguna locura\"",
    "at": "2026-12-25T21:34:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial",
+   "at": "2026-12-25T21:50:31Z",
    "status": "descartada"
   }
  ],
