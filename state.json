@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T18:01:39Z",
+ "updated_at": "2026-12-25T18:08:02Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.028543,
+  "ia_costo_lista_usd": 0.03034,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 43
+  "news_classified": 47
  },
  "tasks": {
   "maintenance": {
@@ -2588,19 +2588,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23e48-lc72edfjixRf+BfykqLejeFhCso\"",
-   "modified": "Fri, 25 Dec 2026 17:56:24 GMT",
+   "etag": "W/\"23e48-q3vMTr5oLD0562jIRhwqOr8Pm8w\"",
+   "modified": "Fri, 25 Dec 2026 18:07:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"243c-z4i4xU7GinQFWpe5T5b4Hi38pMw\"",
+   "etag": "W/\"243c-J85kZmsghnfVR6ZGXuQApiOTuUE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "marca": {
@@ -2608,15 +2608,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8eb-7saUW+ZV3eEFZvASiA3RSpzndOo\"",
+   "etag": "W/\"b990-uYB1NmH8suauGqhlWCsidjCC7Lk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "espn": {
@@ -2632,7 +2632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "as_int": {
@@ -2640,15 +2640,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"27a71e882ae0698d0338b3c59ba1e8ef\"",
-   "modified": "Fri, 25 Dec 2026 17:30:09 GMT",
+   "etag": "W/\"02f7350c2ccb212e91898166804e1853\"",
+   "modified": "Fri, 25 Dec 2026 18:00:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "bbc": {
@@ -2656,23 +2656,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ec75-7+jKIivQJ92gD461P4iUI9qUwT0\"",
-   "modified": "Fri, 25 Dec 2026 17:59:53 GMT",
+   "etag": "W/\"ec75-sbRya5H26erbzKof9dvD4Ze+PA0\"",
+   "modified": "Fri, 25 Dec 2026 18:03:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e374-ZkLodnGn4RQWAEcuEZ5eypw4vtw\"",
-   "modified": "Fri, 25 Dec 2026 17:59:16 GMT",
+   "etag": "W/\"8d068-PWi9tgyMzM3ibNm+PLyCuNhZByE\"",
+   "modified": "Fri, 25 Dec 2026 18:06:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:01:37Z",
+   "last_try_at": "2026-12-25T18:07:57Z",
    "alerted": false
   },
   "apf_news": {
@@ -3115,7 +3115,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29,
+    "clasificacion": 30,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -4823,31 +4823,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Aspas se pronuncia sobre el bache del Celta",
-   "at": "2026-12-23T18:01:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gazzaniga, sancionado con dos encuentros",
-   "at": "2026-12-23T18:01:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Promes ve aumentada su pena de cárcel por tráfico de drogas",
-   "at": "2026-12-23T18:01:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gerard Martín, sancionado con un partido",
-   "at": "2026-12-23T18:01:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Real Madrid, el club europeo más afectado económicamente por las lesiones la temporada pasada",
-   "at": "2026-12-23T18:01:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Aspas extrae el lado positivo de la crisis: “Esto nos viene bien para el futuro”",
    "at": "2026-12-23T18:10:41Z",
@@ -6961,6 +6936,36 @@
   {
    "title": "El mapa del mercado de pases de Boca: refuerzos cerca, renovaciones y salidas confirmadas",
    "at": "2026-12-25T17:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rakan Al-Thani, hijo del máximo accionista del Málaga, seguirá en prisión",
+   "at": "2026-12-25T18:07:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Emiliano Buendía, 'villano' hasta 2029",
+   "at": "2026-12-25T18:08:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marruecos examina el avance de los preparativos del Mundial de fútbol de 2030",
+   "at": "2026-12-25T18:07:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Derbi Atlético-Real Madrid por la sensación de la portería de la Serie A",
+   "at": "2026-12-25T18:07:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Superordenador da estos campeones en las ligas europeas y ve un final de infarto para el United",
+   "at": "2026-12-25T18:07:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine Yamal, estrella en el combate de boxeo de Jake Paul",
+   "at": "2026-12-25T18:07:57Z",
    "status": "descartada"
   }
  ],
