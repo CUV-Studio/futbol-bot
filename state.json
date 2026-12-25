@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T11:10:43Z",
+ "updated_at": "2026-12-25T11:20:42Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.010289,
+  "ia_costo_lista_usd": 0.011492,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 18
+  "news_classified": 20
  },
  "tasks": {
   "maintenance": {
@@ -2705,19 +2705,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"20d3e-LYczesgnvGl2yo66wol94zUydSo\"",
-   "modified": "Fri, 25 Dec 2026 11:09:22 GMT",
+   "etag": "W/\"20d3e-GHcdlaWKgTXgLXF6Kifpd0Lqz5c\"",
+   "modified": "Fri, 25 Dec 2026 11:20:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20de-0lVss/A6TRnFGwu2LhJtWU3eE+M\"",
+   "etag": "W/\"20de-NhIWmtQNYkjA0qbnQ03EzLyXgK0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "marca": {
@@ -2725,15 +2725,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be35-paUb+qJgriLQrFaZUzvrC67b+CQ\"",
+   "etag": "W/\"be7c-sJo286vXUWPE3F3E9jsrzAQypk0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "espn": {
@@ -2749,15 +2749,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"42b2-u638SWyb73snHopDidzhqNsvjFI\"",
+   "etag": "W/\"4442-A1dagd4rt79OgjzOgKTk+3IZLgc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2765,7 +2765,7 @@
    "modified": "Fri, 25 Dec 2026 11:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "bbc": {
@@ -2773,23 +2773,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-zm5HZmlLGb9oeIrcy9ahWF0RaK0\"",
-   "modified": "Fri, 25 Dec 2026 11:08:05 GMT",
+   "etag": "W/\"fea1-cD6QzWOud4qOh7gDlWriMf+XzyI\"",
+   "modified": "Fri, 25 Dec 2026 11:13:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"91c12-oyGVDRUgVOJ+eGtkKe16LtsAusw\"",
-   "modified": "Fri, 25 Dec 2026 11:04:51 GMT",
+   "etag": "W/\"920f8-bzl7edvyf4fqGc81nxnYQKrWS28\"",
+   "modified": "Fri, 25 Dec 2026 11:20:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T11:10:41Z",
+   "last_try_at": "2026-12-25T11:20:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -3232,7 +3232,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 8
+    "clasificacion": 9
    }
   },
   "agotado": {},
@@ -4942,16 +4942,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El Sabadell afronta un mercado de invierno con varias carpetas abiertas",
-   "at": "2026-12-23T11:10:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Unas Navidades sin los 100 millones de Pitchwise",
-   "at": "2026-12-23T11:10:46Z",
-   "status": "descartada"
-  },
   {
    "title": "Leo Gugiel descarta su fichaje por el Barça",
    "at": "2026-12-23T11:40:44Z",
@@ -7325,6 +7315,26 @@
   {
    "title": "Le Normand, a expensas del plan del Inter de Milán",
    "at": "2026-12-25T11:00:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El otro negocio de los deportistas: las inversiones en la que las estrellas ponen su dinero",
+   "at": "2026-12-25T11:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A Carles Martínez se le pone cara de Xabi Alonso",
+   "at": "2026-12-25T11:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine y Fermín, a penaltis contra Bono: trae loco a ‘X’ y en Marruecos celebran",
+   "at": "2026-12-25T11:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carles Planchart: “Guardiola tiene que reencontrarse con la vida para volver”",
+   "at": "2026-12-25T11:20:36Z",
    "status": "descartada"
   }
  ],
