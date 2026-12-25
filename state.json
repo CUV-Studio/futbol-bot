@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T22:51:33Z",
+ "updated_at": "2026-12-25T23:00:53Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041846,
+  "ia_costo_lista_usd": 0.04265,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 63
+  "news_classified": 64
  },
  "tasks": {
   "maintenance": {
@@ -96,7 +96,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-24",
+   "last_done_date_py": "2026-12-25",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2120,19 +2120,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29698-74+YbwGspdUNJjh9YgGA5YSSxpY\"",
-   "modified": "Fri, 25 Dec 2026 22:50:43 GMT",
+   "etag": "W/\"29698-usquCHGhir98qzkc9oMeUNgDAK0\"",
+   "modified": "Fri, 25 Dec 2026 22:58:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"218b-7f0iDaqFyj3WZKVEguKFVqdRogA\"",
+   "etag": "W/\"2207-cFW5dHx6lA8H/eoKE6ZMwrotbsU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "marca": {
@@ -2140,15 +2140,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c539-7GWlIP8c0CbC54v7yf5v4yL1Dkk\"",
+   "etag": "W/\"c38b-qsNAyd6dCqkSWRcbPXXTU3mJy6s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "espn": {
@@ -2164,7 +2164,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "as_int": {
@@ -2172,7 +2172,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2180,7 +2180,7 @@
    "modified": "Fri, 25 Dec 2026 22:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "bbc": {
@@ -2188,23 +2188,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-5fKoXygmpoN2VSIRZVTgctG+Oo0\"",
-   "modified": "Fri, 25 Dec 2026 22:51:33 GMT",
+   "etag": "W/\"dc38-9kcePplAi/xtvMIAmMsS42Xy0Rs\"",
+   "modified": "Fri, 25 Dec 2026 22:58:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a220d-R3jxBLU2VYqtlv8G88Eb/hBsLrc\"",
-   "modified": "Fri, 25 Dec 2026 22:48:47 GMT",
+   "etag": "W/\"a2a93-z4zkC+O86AUBRjhY2QXPwvQ08QI\"",
+   "modified": "Fri, 25 Dec 2026 22:58:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:51:30Z",
+   "last_try_at": "2026-12-25T23:00:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -2647,7 +2647,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 43,
+    "clasificacion": 44,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6403,6 +6403,21 @@
   {
    "title": "Otro a la lista: ya son ocho los juveniles que River dejó libres",
    "at": "2026-12-25T22:40:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: el golazo de un argentino en plena Navidad",
+   "at": "2026-12-25T23:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Llegó Papá Leonel: cómo Ponzio proyecta el 2027 de River",
+   "at": "2026-12-25T23:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El posteo navideño de Salah que desató la polémica y la banca de un ex Liverpool",
+   "at": "2026-12-25T23:00:39Z",
    "status": "descartada"
   }
  ],
