@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T13:20:39Z",
+ "updated_at": "2026-12-25T13:30:44Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.014423,
+  "ia_costo_lista_usd": 0.01558,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 24
+  "news_classified": 26
  },
  "tasks": {
   "maintenance": {
@@ -2705,19 +2705,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"20e53-UrctbIiU7Durf0c8heN5pElp0JE\"",
-   "modified": "Fri, 25 Dec 2026 13:14:07 GMT",
+   "etag": "W/\"203c0-N+k74iKmcZ31AJ/aVJpak8xHigY\"",
+   "modified": "Fri, 25 Dec 2026 13:27:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"229e-ilrsI6vCa1MJBhaSIkXsJAySjE8\"",
+   "etag": "W/\"229e-hdpkZpjykpFjenc1x+HkYiNy+ac\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -2725,15 +2725,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be85-iUnQ6qoNOCdhfKU4+CJ4/Q0Ny6U\"",
+   "etag": "W/\"c135-tg9YAVhpCAcfD0+/l9twyb5TbP0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -2749,15 +2749,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4301-8atpb30uO1KldunRXvxS61tfjPA\"",
+   "etag": "W/\"4322-5Nc/suSdWDN+sd66MVDALdfCOJo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2765,7 +2765,7 @@
    "modified": "Fri, 25 Dec 2026 13:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -2773,23 +2773,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fb0a-jCilQzKcmZVvhJ4dVFAr7iWSiUA\"",
-   "modified": "Fri, 25 Dec 2026 13:19:01 GMT",
+   "etag": "W/\"fb0a-0ck6qBZbEKpR0i6BU5WUqFRzMFA\"",
+   "modified": "Fri, 25 Dec 2026 13:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"937a3-a701Kkn965DnA448I/Oe026nfWM\"",
-   "modified": "Fri, 25 Dec 2026 13:20:36 GMT",
+   "etag": "W/\"93666-1PltM/uRKid5s6T5g6BXLrLh5Uc\"",
+   "modified": "Fri, 25 Dec 2026 13:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T13:20:36Z",
+   "last_try_at": "2026-12-25T13:30:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -3232,7 +3232,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 13
+    "clasificacion": 14
    }
   },
   "agotado": {},
@@ -4943,23 +4943,8 @@
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
   {
-   "title": "El gran gesto de Raphinha: envió un camión cargado de regalos para las familias de su ciudad natal",
-   "at": "2026-12-23T13:30:38Z",
-   "status": "descartada"
-  },
-  {
    "title": "La historia de Yussif Saidu: el corazón de África que late en el Real Zaragoza",
    "at": "2026-12-23T13:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ex jugador del Manchester City que pasará la Navidad en la cárcel",
-   "at": "2026-12-23T13:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Desmond 5.0, el último spot navideño del Atlético deja un recado a la inteligencia artificial",
-   "at": "2026-12-23T13:30:38Z",
    "status": "descartada"
   },
   {
@@ -7250,6 +7235,56 @@
   {
    "title": "Insólito: un refuerzo del Gremio tuvo que cambiar el rojo navideño por azul tras las críticas de los hinchas",
    "at": "2026-12-25T13:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La afición está con Mou",
+   "at": "2026-12-25T13:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Revés para los Al-Thani: Rakan seguirá en prisión",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Agoumé, en su ‘prime’",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todo le sale al revés al Ceuta",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Expediente Lo Celso",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Málaga se frota las manos con Roberto",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fichajes, las primeras notas",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "‘One Club Man’: ¿en peligro o realidad?",
+   "at": "2026-12-25T13:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un Mundial de cómic: Ferran, “el más difícil”; un Lamine diestro...",
+   "at": "2026-12-25T13:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El año en el que Oyarzabal tocó el cielo",
+   "at": "2026-12-25T13:30:39Z",
    "status": "descartada"
   }
  ],
