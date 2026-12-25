@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T22:00:40Z",
+ "updated_at": "2026-12-25T22:08:38Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040695,
+  "ia_costo_lista_usd": 0.041846,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 61
+  "news_classified": 63
  },
  "tasks": {
   "maintenance": {
@@ -2120,19 +2120,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29698-1KTZ1bzTFURhCtrxaxtrTzfmZ4A\"",
-   "modified": "Fri, 25 Dec 2026 21:58:54 GMT",
+   "etag": "W/\"29698-JFr1RXATPScBlWeTUvPt4Bv54ps\"",
+   "modified": "Fri, 25 Dec 2026 22:08:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"227b-UG+WAN9P2WOHqJkAf2a9iGxVx2w\"",
+   "etag": "W/\"225f-XQIGeXBNPWbOFqH83zAxMarcO5A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "marca": {
@@ -2140,15 +2140,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c38b-qsNAyd6dCqkSWRcbPXXTU3mJy6s\"",
+   "etag": "W/\"c539-7GWlIP8c0CbC54v7yf5v4yL1Dkk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "espn": {
@@ -2164,7 +2164,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "as_int": {
@@ -2172,15 +2172,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"fc36316d816344df92afb2375621fe66\"",
-   "modified": "Fri, 25 Dec 2026 21:00:12 GMT",
+   "etag": "W/\"623f4c2fd8112a25ccb7d950db07c932\"",
+   "modified": "Fri, 25 Dec 2026 22:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "bbc": {
@@ -2188,23 +2188,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-/rqjwmh0BZ/iJwIteNLt977TmWA\"",
-   "modified": "Fri, 25 Dec 2026 21:57:50 GMT",
+   "etag": "W/\"dc38-Ny935sIujE3KFqn1PdJqC4B2jMA\"",
+   "modified": "Fri, 25 Dec 2026 22:03:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a2516-fd5gj/jUXMiQR6VSebDwZ0si1l8\"",
-   "modified": "Fri, 25 Dec 2026 21:58:08 GMT",
+   "etag": "W/\"a2516-VbiTB5WMoQRF/fdn4wLl2cOcfOk\"",
+   "modified": "Fri, 25 Dec 2026 22:04:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T22:00:38Z",
+   "last_try_at": "2026-12-25T22:08:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -2647,7 +2647,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 42,
+    "clasificacion": 43,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6428,6 +6428,31 @@
   {
    "title": "Más del Ascenso que de Primera: el Top 10 de los goleadores 2026 en todo el fútbol argentino y los dos asteriscos...",
    "at": "2026-12-25T22:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así han celebrado los Messi la Navidad",
+   "at": "2026-12-25T22:08:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El laberinto de Rachad",
+   "at": "2026-12-25T22:08:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las Palmas cierra el 2026 con un boquete defensivo",
+   "at": "2026-12-25T22:08:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El juvenil de River que seguirá jugando en Flamengo",
+   "at": "2026-12-25T22:08:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un Mundial y otro certamen clave para la Selección Argentina: ¿qué torneos top se jugarán en 2027?",
+   "at": "2026-12-25T22:08:35Z",
    "status": "descartada"
   }
  ],
