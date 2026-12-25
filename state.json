@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T23:30:40Z",
+ "updated_at": "2026-12-25T23:40:36Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
@@ -128,131 +128,6 @@
  },
  "fixtures": {},
  "jobs": {
-  "MONITOR:cerro-porteno:fichajes:20261223": {
-   "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261223",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-23T23:01:02Z",
-   "updated_at": "2026-12-23T23:31:48Z",
-   "title": "Cerro Porteño: mercado de pases en los medios",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-24T13:00:56Z",
-   "topic_key": "py-cerro-porteno-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Cerro Porteño: mercado de pases en los medios",
-      "cuerpo": "Lo que tenés que saber",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Otro punto",
-      "cuerpo": "Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Para la charla",
-      "cuerpo": "Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)\n• Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)\n\n¿Qué opinás? Contanos 👇",
-    "hashtags": [
-     "cerroporteno",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Cerro Porteño: mercado de pases en los medios",
-    "facts": [
-     "Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)",
-     "Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "ABC Color, VS Sports",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "cerro-porteno",
-    "etiqueta": "Mercado de pases",
-    "topic_key": "py-cerro-porteno-fichajes",
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNDNhdFlrbWk0MjRZdTNzNGlTQjF1S1lyeGR6MXY1R3JkWmhJV0U0Ym5pUGhBRjB6WFROa1pWS3JUcTVUQWJ3amp6a2VEVzc5R2V5TUd0UzBFcW82ZDZHWWJqRkg5WWdRZlJNY3lmMmJOeGFyWjRhZVBHVGtqYUgyOFFXMVdXbUQwZHNic1ZpbWhrYW83YUZIdUpPUDdOSERWMlc3SENn?oc=5",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONFB2c3dZN3gwbnJrMG5FR0ZfYnFLRkZ6NXQtSXpHNzAteDJabUxCRnFsN2FnWFo3RWN2ZnBpbDluNVRrVk1GZmthX1hheUtZcHM4YnhQc3QzZkpvVUp0N3JjT2NWSG9vcVRGeDVkQlFrNU5veF9oc1phbW5abzRnRjhqVGxHcUFpdFk0US02MlNIMTA2NFRYWDNHVTI3WGtnYmNTN0JleFM?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "VS Sports"
-    ],
-    "rumor": false
-   },
-   "caption_ig": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)\n• Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, VS Sports\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
-   "caption_fb": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (ABC Color)\n• Los 5 refuerzos que Cerro Porteño tiene listo para anunciar (VS Sports)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, VS Sports\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
-   "ref": "3997",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261223/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261223/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261223/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/MONITOR-cerro-porteno-fichajes-20261223/1-1798066865.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/MONITOR-cerro-porteno-fichajes-20261223/2-1798066867.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/MONITOR-cerro-porteno-fichajes-20261223/3-1798066869.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18139307827651712",
-    "18139307851651712",
-    "18139307875651712"
-   ],
-   "ig_container": "18139307893651712",
-   "ig_media_id": "18105718607449219",
-   "ig_permalink": "https://www.instagram.com/p/DhT0Ecsj9QA/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-23T23:31:31Z",
-   "ig_attempts_date_py": "2026-12-23",
-   "fb_post_id": "1435915626279603_122108006421581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-23T23:31:41Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17905765056388766",
-   "story_at": "2026-12-23T23:32:13Z",
-   "approval": "APPROVED",
-   "approval_token": "3997d7b8675f",
-   "approval_msg_id": 1795,
-   "approval_sent_at": "2026-12-23T23:01:13Z",
-   "approval_decided_at": "2026-12-23T23:31:00Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:cafu-tres-finales:2026-12-23": {
    "dedupe_key": "HIST:cafu-tres-finales:2026-12-23",
    "pillar": "HISTORIA_DATO",
@@ -2120,19 +1995,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27c82-eBAYbjXJ7vmtNk769un/mwZudfU\"",
-   "modified": "Fri, 25 Dec 2026 23:28:36 GMT",
+   "etag": "W/\"27259-D/KmMg0CZDFiYE4YLBNxLc6FF8c\"",
+   "modified": "Fri, 25 Dec 2026 23:40:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2207-S0QKYttzTlljL+Pg4e6f0hqKW0A\"",
+   "etag": "W/\"2207-gmdaVBkVKQiZscS5E6zEfTEeFD8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -2140,15 +2015,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c539-7GWlIP8c0CbC54v7yf5v4yL1Dkk\"",
+   "etag": "W/\"c866-taoOrSTHpTdgTPbQpKq8ud3vW08\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -2164,7 +2039,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -2172,15 +2047,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"623f4c2fd8112a25ccb7d950db07c932\"",
-   "modified": "Fri, 25 Dec 2026 22:00:09 GMT",
+   "etag": "W/\"3435fe6df16d10ce195dd2e2f2b1efce\"",
+   "modified": "Fri, 25 Dec 2026 23:30:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -2188,23 +2063,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-3Q1TQdnTcB451P3vQ3PJ5gXT8Pc\"",
-   "modified": "Fri, 25 Dec 2026 23:28:32 GMT",
+   "etag": "W/\"dc38-RRO8Qkx4FU16IIbbZ8rN/R5yUyc\"",
+   "modified": "Fri, 25 Dec 2026 23:35:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a8d28-eOCWmB/KG0r65Nt3ixlSrMc5cvQ\"",
-   "modified": "Fri, 25 Dec 2026 23:26:47 GMT",
+   "etag": "W/\"a8d28-3LPeMto4hiwoNRoxcKsbJPOuvRo\"",
+   "modified": "Fri, 25 Dec 2026 23:38:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:30:37Z",
+   "last_try_at": "2026-12-25T23:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4356,21 +4231,6 @@
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
   {
-   "title": "Portada de MD Bizkaia-Araba de hoy jueves",
-   "at": "2026-12-23T23:31:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La queja de Excursionistas porque no hay clásico y el ninguneo de Defensores de Belgrano",
-   "at": "2026-12-23T23:31:56Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Barça de Flick, con cifras de récords históricos",
-   "at": "2026-12-23T23:31:51Z",
-   "status": "descartada"
-  },
-  {
    "title": "Juventud Tobateña se queda con el cetro en el certamen de la Federación salonística",
    "at": "2026-12-23T23:40:37Z",
    "status": "descartada"
@@ -6373,6 +6233,11 @@
   {
    "title": "El posteo navideño de Salah que desató la polémica y la banca de un ex Liverpool",
    "at": "2026-12-25T23:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Portada de MD Bizkaia-Araba de hoy sábado",
+   "at": "2026-12-25T23:40:36Z",
    "status": "descartada"
   }
  ],
