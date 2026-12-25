@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T17:10:32Z",
+ "updated_at": "2026-12-25T17:20:47Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.025863,
+  "ia_costo_lista_usd": 0.026955,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 39
+  "news_classified": 41
  },
  "tasks": {
   "maintenance": {
@@ -367,132 +367,6 @@
    "visual_source": "persona",
    "reject_reason": "tema",
    "reject_note": "Ya se había hecho de ese tema",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "HIST:pele-tres-mundiales:2026-12-23": {
-   "dedupe_key": "HIST:pele-tres-mundiales:2026-12-23",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-23T17:01:35Z",
-   "updated_at": "2026-12-23T17:11:21Z",
-   "title": "Pelé, campeón del mundo tres veces",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-23T23:10:32Z",
-   "topic_key": "pele-tres-mundiales",
-   "entity": "pele",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres títulos mundiales",
-      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
-      "dato_destacado": "1958, 1962 y 1970"
-     },
-     {
-      "titulo": "Un récord único",
-      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
-      "dato_destacado": "Tres Mundiales"
-     },
-     {
-      "titulo": "Campeón a los 17 años",
-      "cuerpo": "En 1958 fue campeón con la selección brasileña a los 17 años.",
-      "dato_destacado": "17 años"
-     },
-     {
-      "titulo": "El legado",
-      "cuerpo": "Su historia en la Copa del Mundo quedó marcada para siempre.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.",
-    "hashtags": [
-     "Pelé",
-     "Brasil",
-     "CopaDelMundo",
-     "Fútbol",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
-     "Es el único futbolista que ganó tres Mundiales como jugador",
-     "En 1958 fue campeón con 17 años"
-    ]
-   },
-   "data": {
-    "tema": "Pelé, campeón del mundo tres veces",
-    "facts": [
-     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
-     "Es el único futbolista que ganó tres Mundiales como jugador.",
-     "En 1958 fue campeón con 17 años."
-    ],
-    "fuente": "FIFA - historial de la Copa Mundial",
-    "foto": "Pelé",
-    "equipo": null,
-    "equipos": [],
-    "entity": "pele",
-    "formato": "dato",
-    "fondos": [
-     "Pelé 1970 FIFA World Cup",
-     "1958 FIFA World Cup Brazil",
-     "Estadio Azteca 1970"
-    ],
-    "topic_key": "pele-tres-mundiales"
-   },
-   "caption_ig": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Pelé #Brasil #CopaDelMundo #Fútbol #Historia\n\n📷 Fotos (editadas): Correio do Brasil, Dufo, Unknown - Distributed by the Associated Press (Public domain); Luicheto (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Pelé #Brasil #CopaDelMundo\n\n📷 Fotos (editadas): Correio do Brasil, Dufo, Unknown - Distributed by the Associated Press (Public domain); Luicheto (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "D3E5",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_pele-tres-mundiales_2026-12-23/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/1-1798045300.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/2-1798045302.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/3-1798045304.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-23/HIST-pele-tres-mundiales-2026-12-23/4-1798045306.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18139238581651712",
-    "18139238599651712",
-    "18139238623651712",
-    "18139238653651712"
-   ],
-   "ig_container": "18139238767651712",
-   "ig_media_id": "18086410430741558",
-   "ig_permalink": "https://www.instagram.com/p/DhTIiT3jt87/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-23T17:11:01Z",
-   "ig_attempts_date_py": "2026-12-23",
-   "fb_post_id": "1435915626279603_122107896933581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-23T17:11:12Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18129337459902118",
-   "story_at": "2026-12-23T17:12:19Z",
-   "approval": "APPROVED",
-   "approval_token": "d3e50060bd6d",
-   "approval_msg_id": 1759,
-   "approval_sent_at": "2026-12-23T17:01:50Z",
-   "approval_decided_at": "2026-12-23T17:10:32Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
@@ -2714,19 +2588,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"246ec-zF39jRbMgT6c3qtQzx3Bo/7gwz4\"",
-   "modified": "Fri, 25 Dec 2026 17:05:14 GMT",
+   "etag": "W/\"24c97-eUeb3HgobL1JxzSuCWcNr6p10As\"",
+   "modified": "Fri, 25 Dec 2026 17:17:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ba-mELscs6nrT5O2FE2/dJQ7phZqjo\"",
+   "etag": "W/\"23c3-UxTRr6ZZWOXfk7LV/bboByBK8kU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "marca": {
@@ -2734,15 +2608,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b8d9-NkzeBfBVc7Fn/fHWSXvgjPZqwd4\"",
+   "etag": "W/\"b8e6-C2O2fguljFtoEgZmkKkY2cI0cjw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "espn": {
@@ -2758,15 +2632,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4348-iOnghPNJ9K4SALJvmAmShqksGI4\"",
+   "etag": "W/\"4447-X/z1t1APVs5qUAOeNMZ8TD16TDE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2774,7 +2648,7 @@
    "modified": "Fri, 25 Dec 2026 17:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2782,31 +2656,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"106b0-S9bs3mUqLV/xrPV+4mjBU1kY6G4\"",
-   "modified": "Fri, 25 Dec 2026 17:07:55 GMT",
+   "etag": "W/\"fac4-2RaPI+AtHFHnOYFVSW4QOla4V9c\"",
+   "modified": "Fri, 25 Dec 2026 17:20:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8da4f-2DKB+nPEIaZpnhjfM04iHdtPIhY\"",
-   "modified": "Fri, 25 Dec 2026 17:05:48 GMT",
+   "etag": "W/\"8da02-jFzzBq8LKr42L9BTjiw1jGshmLw\"",
+   "modified": "Fri, 25 Dec 2026 17:19:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:10:30Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 67,
+   "fail_count": 68,
    "status": "degraded",
-   "last_try_at": "2026-12-25T16:20:33Z",
+   "last_try_at": "2026-12-25T17:20:38Z",
    "alerted": false
   }
  },
@@ -3241,7 +3115,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 26,
+    "clasificacion": 27,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -4949,31 +4823,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Marcelo Culotta, contundente tras la reunión de la CD de San Lorenzo: \"Nunca pensé en renunciar\"",
-   "at": "2026-12-23T17:11:26Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Enrique impulsa en Gavà la 'Casa de las Xanas', un proyecto para acompañar a niños con enfermedades graves",
-   "at": "2026-12-23T17:11:24Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La aparición de Mourinho en el mensaje de Navidad del Real Madrid con una promesa que encantará al madridismo",
-   "at": "2026-12-23T17:11:24Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gregor Kobel, portero del Dortmund, en la órbita del Real Madrid",
-   "at": "2026-12-23T17:11:24Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La reacción de Gavi a un \"Hala Madrid\" de un aficiónado: \"No nunca, cabrón\"",
-   "at": "2026-12-23T17:11:24Z",
-   "status": "descartada"
-  },
   {
    "title": "Guillermo a Olé en su presentación: \"No sé qué pasó para atrás, yo arranco de 0 y apuntamos alto\"",
    "at": "2026-12-23T17:30:44Z",
@@ -7122,6 +6971,26 @@
   {
    "title": "¿El mejor Boxing Day de la historia?: 66 goles en 10 partidos y de mal recuerdo para el Manchester United",
    "at": "2026-12-25T17:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Navidad de la Scaloneta: ¿cómo celebraron los jugadores de la Selección Argentina?",
+   "at": "2026-12-25T17:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El nuevo e irreconocible look de Felipe Melo que sorprendió en las redes",
+   "at": "2026-12-25T17:20:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ajedrez: Faustino Oro cuestionó el silencio de los deportistas tras la polémica y donará el Olimpia de Oro",
+   "at": "2026-12-25T17:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El premio que les dio Ponzio a los jugadores de River en el medio de las vacaciones",
+   "at": "2026-12-25T17:20:38Z",
    "status": "descartada"
   }
  ],
