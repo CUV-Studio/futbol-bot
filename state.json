@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T18:59:29Z",
+ "updated_at": "2026-12-25T19:00:42Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03221,
+  "ia_costo_lista_usd": 0.033011,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 50
+  "news_classified": 51
  },
  "tasks": {
   "maintenance": {
@@ -2349,7 +2349,7 @@
    "modified": "Fri, 25 Dec 2026 18:58:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "ole": {
@@ -2357,7 +2357,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -2365,7 +2365,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "as": {
@@ -2373,7 +2373,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -2389,7 +2389,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -2397,15 +2397,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"02f7350c2ccb212e91898166804e1853\"",
-   "modified": "Fri, 25 Dec 2026 18:30:19 GMT",
+   "etag": "W/\"ee7eeae4482f7d14787817866306eea7\"",
+   "modified": "Fri, 25 Dec 2026 19:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -2413,7 +2413,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -2421,15 +2421,15 @@
    "modified": "Fri, 25 Dec 2026 18:57:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9bffc-cH4NMOwGvPjDhwyZ5dxygt1sf3Y\"",
-   "modified": "Fri, 25 Dec 2026 18:53:51 GMT",
+   "etag": "W/\"9d5f0-sQWE2NeNYCkJjxxKtT4sE4TEJmw\"",
+   "modified": "Fri, 25 Dec 2026 19:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:59:27Z",
+   "last_try_at": "2026-12-25T19:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -2872,7 +2872,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 32,
+    "clasificacion": 33,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6698,6 +6698,11 @@
   {
    "title": "Comenzó el sueño de la Ciudad Deportiva de Independiente: cómo será el proyecto",
    "at": "2026-12-25T18:41:00Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Con Messi no, pero con Cristiano, no tenía nada que envidiarle en cuanto a calidad\"",
+   "at": "2026-12-25T19:00:40Z",
    "status": "descartada"
   }
  ],
