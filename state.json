@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T16:30:44Z",
+ "updated_at": "2026-12-25T16:40:35Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022398,
+  "ia_costo_lista_usd": 0.02355,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 36
+  "news_classified": 38
  },
  "tasks": {
   "maintenance": {
@@ -2593,19 +2593,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23e1a-6Dmk0Cyn7pg8thJQ8Js7JATu2IA\"",
-   "modified": "Fri, 25 Dec 2026 16:28:44 GMT",
+   "etag": "W/\"246ec-05ikYydTa6K6fapKGE2NO4+Zwcg\"",
+   "modified": "Fri, 25 Dec 2026 16:37:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ba-0/f9yFjRGK+kouZvT2QdVhcCMOE\"",
+   "etag": "W/\"23ba-Faikf1PZLage/cRnaQiWbRBIPzk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "marca": {
@@ -2613,15 +2613,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b791-IIuvwdQJGRleTVUgtwdO95pb1kc\"",
+   "etag": "W/\"b793-xXST7UtripXh85lA3lXSv5TkRsU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "espn": {
@@ -2637,7 +2637,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "as_int": {
@@ -2645,15 +2645,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"29e85b8dc2ec5312a2b39df3ad716274\"",
-   "modified": "Fri, 25 Dec 2026 15:00:09 GMT",
+   "etag": "W/\"48c010622cb89ac5d65ab3013d93866b\"",
+   "modified": "Fri, 25 Dec 2026 16:31:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "bbc": {
@@ -2661,23 +2661,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"106b0-h0HG6vxfRwX81l9cXBYSkqyg08A\"",
-   "modified": "Fri, 25 Dec 2026 16:28:20 GMT",
+   "etag": "W/\"106b0-N18ejICX6wmPCQx+gBMCBWOl8NM\"",
+   "modified": "Fri, 25 Dec 2026 16:39:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e5d7-03XKV+g92czYf54RKYXtfIF1NHA\"",
-   "modified": "Fri, 25 Dec 2026 16:29:33 GMT",
+   "etag": "W/\"8e5d7-Tir7am3H0Gcjy3GGNrRr9HUSZaM\"",
+   "modified": "Fri, 25 Dec 2026 16:39:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T16:30:40Z",
+   "last_try_at": "2026-12-25T16:40:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -3120,7 +3120,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 24
+    "clasificacion": 25
    }
   },
   "agotado": {},
@@ -4830,21 +4830,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El gesto de amor de la mamá de Paredes: se tatuó a su hijo en la espalda",
-   "at": "2026-12-23T16:30:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Enrique, Laporta y el futuro del Barça",
-   "at": "2026-12-23T16:31:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mensaje de Navidad de Florentino Pérez",
-   "at": "2026-12-23T16:31:20Z",
-   "status": "descartada"
-  },
   {
    "title": "Oxford given January transfer fee restriction",
    "at": "2026-12-23T16:40:55Z",
@@ -6998,6 +6983,16 @@
   {
    "title": "Jugará en Primera en 2027, pero el club se convirtió en un polvorín porque abandonará una disciplina que lo hizo múltiples veces campeón",
    "at": "2026-12-25T16:20:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El paraguayo Fernández ficha por club costarricense",
+   "at": "2026-12-25T16:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un grande de Italia interfiere en uno de los objetivos del Atlético",
+   "at": "2026-12-25T16:40:31Z",
    "status": "descartada"
   }
  ],
