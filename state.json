@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T00:11:37Z",
+ "updated_at": "2026-12-25T00:20:37Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 2,
@@ -2781,24 +2781,38 @@
     "topic": "real-madrid-cinco-copas-europa",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:arsenal-invencibles:2026-12-24",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Los Invencibles del Arsenal",
+    "r": "ok",
+    "at": "2026-12-25T00:10:31Z",
+    "ents": [
+     "club-arsenal"
+    ],
+    "feeds": [],
+    "topic": "arsenal-invencibles",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"216a2-qabDuyPqEYW4Hgggr73ZzpQqIJ0\"",
-   "modified": "Fri, 25 Dec 2026 00:10:32 GMT",
+   "etag": "W/\"216a2-UMiNV8SXBBxa18e8caQAQy+OpWM\"",
+   "modified": "Fri, 25 Dec 2026 00:18:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2108-41pzPX6MiJYzM+uzpE2YxMgPAeY\"",
+   "etag": "W/\"2108-mgoXo14xFhzLtGnF/6YhUC89nDk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "marca": {
@@ -2806,7 +2820,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "as": {
@@ -2814,7 +2828,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "espn": {
@@ -2830,7 +2844,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "as_int": {
@@ -2838,7 +2852,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2846,7 +2860,7 @@
    "modified": "Fri, 25 Dec 2026 00:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "bbc": {
@@ -2854,31 +2868,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-Lmgclii0YNgYp2PCzfgZ3j1Bv+Y\"",
-   "modified": "Fri, 25 Dec 2026 00:06:12 GMT",
+   "etag": "W/\"fea1-yX+qFV1qpbMeKxVp+F+y13d5XJY\"",
+   "modified": "Fri, 25 Dec 2026 00:20:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"82a45-lp21DblS2w8NCfSfK/dyVtPR8AY\"",
-   "modified": "Fri, 25 Dec 2026 00:10:02 GMT",
+   "etag": "W/\"82bc5-nYRM0K3XL3R57QyBZ9UQ3YsgvPo\"",
+   "modified": "Fri, 25 Dec 2026 00:11:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T00:11:21Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 51,
+   "fail_count": 52,
    "status": "degraded",
-   "last_try_at": "2026-12-24T23:14:17Z",
+   "last_try_at": "2026-12-25T00:20:34Z",
    "alerted": false
   }
  },
