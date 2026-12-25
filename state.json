@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T20:01:01Z",
+ "updated_at": "2026-12-25T20:10:44Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03745,
+  "ia_costo_lista_usd": 0.038221,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 57
+  "news_classified": 58
  },
  "tasks": {
   "maintenance": {
@@ -2235,19 +2235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28bbc-JZt4kJ3XIvims0z6BTZvHRJ8fEc\"",
-   "modified": "Fri, 25 Dec 2026 19:58:35 GMT",
+   "etag": "W/\"28bc8-H8poUgwBliWH0QkV8VeT0zy0zbU\"",
+   "modified": "Fri, 25 Dec 2026 20:03:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2209-zm+UWJGttOY2Yzb+iV7TJa5NYEI\"",
+   "etag": "W/\"21b1-X2pvCXmvQ2qFPnv1WIDZMRzG1fk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -2255,15 +2255,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"b992-f0WkN5lTwxq8HGQwEP+8Es5pIKI\"",
+   "etag": "W/\"b995-wPWFn84TDhs+CBDnP74EqiJzAR8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -2279,7 +2279,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -2287,7 +2287,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2295,7 +2295,7 @@
    "modified": "Fri, 25 Dec 2026 20:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -2303,23 +2303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-TBH7fqzPFPKuytXs+TBd8TWD+eE\"",
-   "modified": "Fri, 25 Dec 2026 19:57:53 GMT",
+   "etag": "W/\"dc38-NejQnU5H8Q/oAc74lqo4wka2H2s\"",
+   "modified": "Fri, 25 Dec 2026 20:10:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a1a9e-zc/OL4nH4DQoibeVVuixVHmNFq8\"",
-   "modified": "Fri, 25 Dec 2026 19:58:53 GMT",
+   "etag": "W/\"a1669-zJ3rAIjQ3GvWkQldU6XQfbvbuo0\"",
+   "modified": "Fri, 25 Dec 2026 20:08:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T20:00:44Z",
+   "last_try_at": "2026-12-25T20:10:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -2762,7 +2762,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 38,
+    "clasificacion": 39,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6633,6 +6633,16 @@
   {
    "title": "Haaland presume de regalo de Navidad en el que se convierte en 'protagonista' del GTA VI",
    "at": "2026-12-25T20:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alerta en Gimnasia por Miramón: el gigante mexicano que busca sacárselo al Lobo",
+   "at": "2026-12-25T20:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Premios de la Fórmula 1: polémica con el mejor piloto y una distinción para el Alpine de Colapinto",
+   "at": "2026-12-25T20:10:36Z",
    "status": "descartada"
   }
  ],
