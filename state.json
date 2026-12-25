@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T23:50:46Z",
+ "updated_at": "2026-12-25T00:05:23Z",
  "daily": {
   "date_py": "2026-12-24",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-24T17:11:11Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.048195,
+  "ia_costo_lista_usd": 0.051195,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 1,
+  "approvals_sent": 2,
   "news_classified": 74
  },
  "tasks": {
@@ -96,7 +96,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-23",
+   "last_done_date_py": "2026-12-24",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1301,6 +1301,127 @@
    "approval_sent_at": "2026-12-24T17:03:13Z",
    "approval_decided_at": "2026-12-24T17:10:35Z",
    "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
+  },
+  "HIST:arsenal-invencibles:2026-12-24": {
+   "dedupe_key": "HIST:arsenal-invencibles:2026-12-24",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-25T00:05:07Z",
+   "updated_at": "2026-12-25T00:05:14Z",
+   "title": "Los Invencibles del Arsenal",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-25T01:30:00Z",
+   "topic_key": "arsenal-invencibles",
+   "entity": "club-arsenal",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Invencibles en la Premier",
+      "cuerpo": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.",
+      "dato_destacado": "2003-04"
+     },
+     {
+      "titulo": "Números de campeón",
+      "cuerpo": "Terminó con 26 victorias y 12 empates en 38 fechas disputadas.",
+      "dato_destacado": "26 victorias"
+     },
+     {
+      "titulo": "El origen del apodo",
+      "cuerpo": "Por eso a ese equipo histórico se lo llama Los Invencibles.",
+      "dato_destacado": "Los Invencibles"
+     },
+     {
+      "titulo": "Temporada perfecta",
+      "cuerpo": "Completó todo el torneo de la Premier League sin conocer la derrota.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.",
+    "hashtags": [
+     "Arsenal",
+     "PremierLeague",
+     "FútbolInglés",
+     "LosInvencibles",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Arsenal ganó la Premier League 2003-04 sin perder ningún partido",
+     "Terminó con 26 victorias y 12 empates en 38 fechas",
+     "Por eso a ese equipo se lo llama Los Invencibles"
+    ]
+   },
+   "data": {
+    "tema": "Los Invencibles del Arsenal",
+    "facts": [
+     "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.",
+     "Terminó con 26 victorias y 12 empates en 38 fechas.",
+     "Por eso a ese equipo se lo llama 'Los Invencibles'."
+    ],
+    "fuente": "Premier League - temporada 2003-04",
+    "foto": null,
+    "equipo": "Arsenal",
+    "equipos": [],
+    "entity": "club-arsenal",
+    "formato": "dato",
+    "fondos": [
+     "Arsenal Highbury stadium",
+     "Arsenal 2004 Premier League",
+     "Highbury North Bank"
+    ],
+    "topic_key": "arsenal-invencibles"
+   },
+   "caption_ig": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #PremierLeague #FútbolInglés #LosInvencibles #Fútbol\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); N509FZ (CC BY-SA 4.0); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #PremierLeague #FútbolInglés\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); N509FZ (CC BY-SA 4.0); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "CA0B",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/1-1798157114.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/2-1798157116.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/3-1798157117.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/4-1798157119.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "ca0b40490337",
+   "approval_msg_id": 1828,
+   "approval_sent_at": "2026-12-25T00:05:23Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -2658,19 +2779,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"221a1-wK8E0nUoS15Rq6UyfsH2H4kp8/k\"",
-   "modified": "Thu, 24 Dec 2026 23:46:53 GMT",
+   "etag": "W/\"216a2-IAqUDGrZoEJ7icRPc7o9W4vIOik\"",
+   "modified": "Thu, 24 Dec 2026 23:58:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2108-kcTRue1IlaMNG2G0d5CCKR2jx8Y\"",
+   "etag": "W/\"2108-KRAiJXf3O66xylZc2HWJQGapLSo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "marca": {
@@ -2678,7 +2799,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "as": {
@@ -2686,7 +2807,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "espn": {
@@ -2702,7 +2823,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "as_int": {
@@ -2710,15 +2831,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
    "etag": "W/\"7349fb89eaf626cf6a14c6be9f07c6a6\"",
-   "modified": "Thu, 24 Dec 2026 23:30:12 GMT",
+   "modified": "Fri, 25 Dec 2026 00:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "bbc": {
@@ -2726,23 +2847,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-oRDgUL3WHtlBTdxWPwMKgKToX2g\"",
-   "modified": "Thu, 24 Dec 2026 23:47:49 GMT",
+   "etag": "W/\"fea1-VE1V5uKI8QJiDedqSwurH4BGleA\"",
+   "modified": "Fri, 25 Dec 2026 00:00:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"828de-YvcQwcMIQAgjUTjrHAnIVQGQAUU\"",
-   "modified": "Thu, 24 Dec 2026 23:46:09 GMT",
+   "etag": "W/\"828de-jb4usawr/1c5Cp7dXwlXco73kfA\"",
+   "modified": "Thu, 24 Dec 2026 23:51:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-24T23:50:43Z",
+   "last_try_at": "2026-12-25T00:00:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -3186,10 +3307,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 46,
-    "redaccion": 2
+    "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 6
+    "redaccion": 10
    }
   },
   "agotado": {},
@@ -3378,41 +3499,6 @@
   }
  ],
  "ai_cache": {
-  "ed0b6fdefdab2e2f371e54009fc88a2237d8604b": {
-   "at": "2026-12-18T20:14:19.494951+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Sportivo Luqueño en el mercado",
-      "cuerpo": "El movimiento del plantel auriazul con sus incorporaciones para la temporada.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Primera incorporación",
-      "cuerpo": "Sportivo Luqueño presentó a su primer refuerzo para encarar la competencia.",
-      "dato_destacado": "1° refuerzo"
-     },
-     {
-      "titulo": "Segundo refuerzo confirmado",
-      "cuerpo": "El club anunció la llegada de su segunda cara nueva en este periodo.",
-      "dato_destacado": "2° refuerzo"
-     }
-    ],
-    "caption": "Sportivo Luqueño ya suma dos caras nuevas en el mercado de pases.\n\nEl club presentó a su primera incorporación y también anunció al segundo refuerzo del plantel.",
-    "hashtags": [
-     "SportivoLuqueño",
-     "Luqueño",
-     "FútbolParaguayo",
-     "MercadoDePases",
-     "Fichajes"
-    ],
-    "datos_usados": [
-     "Sportivo Luqueño presenta su primera incorporación",
-     "Luqueño anuncia su segundo refuerzo"
-    ]
-   }
-  },
   "e87562eae7054bcd8651d4c12ff0261f300d6cb9": {
    "at": "2026-12-18T20:19:35.011977+00:00",
    "pieza": {
@@ -4875,25 +4961,51 @@
      "En la final de 1960 le ganó 7-3 al Eintracht Frankfurt en Glasgow."
     ]
    }
+  },
+  "111c521ec68f84c212f256907497d72096198ce8": {
+   "at": "2026-12-25T00:05:07.231745+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Invencibles en la Premier",
+      "cuerpo": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.",
+      "dato_destacado": "2003-04"
+     },
+     {
+      "titulo": "Números de campeón",
+      "cuerpo": "Terminó con 26 victorias y 12 empates en 38 fechas disputadas.",
+      "dato_destacado": "26 victorias"
+     },
+     {
+      "titulo": "El origen del apodo",
+      "cuerpo": "Por eso a ese equipo histórico se lo llama Los Invencibles.",
+      "dato_destacado": "Los Invencibles"
+     },
+     {
+      "titulo": "Temporada perfecta",
+      "cuerpo": "Completó todo el torneo de la Premier League sin conocer la derrota.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.",
+    "hashtags": [
+     "Arsenal",
+     "PremierLeague",
+     "FútbolInglés",
+     "LosInvencibles",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Arsenal ganó la Premier League 2003-04 sin perder ningún partido",
+     "Terminó con 26 victorias y 12 empates en 38 fechas",
+     "Por eso a ese equipo se lo llama Los Invencibles"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Colapinto fue a su kiosco, no lo reconoció y le contó a Olé: \"Él mismo me ofreció la foto\"",
-   "at": "2026-12-22T23:50:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Malaspina y un mensaje optimista para Boca por Francisco Álvarez: \"Va a salir algo bueno\"",
-   "at": "2026-12-22T23:53:23Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las claves de la Liga Profesional 2027",
-   "at": "2026-12-22T23:53:23Z",
-   "status": "descartada"
-  },
   {
    "title": "San Lorenzo recibió una nueva inhibición por la deuda con el Torito Rodríguez",
    "at": "2026-12-23T00:20:41Z",
@@ -7485,6 +7597,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-24T00:30:34Z"
+    },
+    {
+     "key": "HIST:real-madrid-cinco-copas-europa:2026-12-24",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-24T17:10:35Z"
     }
    ],
    "resultado": [
@@ -8405,7 +8523,10 @@
   "Santiago Bernabeu - estadio del Real Madrid.jpg": "2026-12-24",
   "Estadio del Real Madrid C.F, Santiago Bernabeu.jpg": "2026-12-24",
   "Estadio Santiago Bernabéu (2014).JPG": "2026-12-24",
-  "Bernabéu-Madrid-Valladolid-09.jpg": "2026-12-24"
+  "Bernabéu-Madrid-Valladolid-09.jpg": "2026-12-24",
+  "A6-EES@PEK (20160426152323).jpg": "2026-12-24",
+  "A6-EES@PEK (20160426152321).jpg": "2026-12-24",
+  "Arsenal Stadium interior North Bank.jpg": "2026-12-24"
  },
  "visual_feedback": {
   "partido": {
