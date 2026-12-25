@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T17:20:47Z",
+ "updated_at": "2026-12-25T17:30:45Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.026955,
+  "ia_costo_lista_usd": 0.027777,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 41
+  "news_classified": 42
  },
  "tasks": {
   "maintenance": {
@@ -2588,19 +2588,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"24c97-eUeb3HgobL1JxzSuCWcNr6p10As\"",
-   "modified": "Fri, 25 Dec 2026 17:17:38 GMT",
+   "etag": "W/\"24c97-dY1zw2wl4d6PoLsCozG+CmjCQnI\"",
+   "modified": "Fri, 25 Dec 2026 17:29:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c3-UxTRr6ZZWOXfk7LV/bboByBK8kU\"",
+   "etag": "W/\"24ed-x61WRKnpD9gX+M0EZTRaVEPw/2Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -2608,7 +2608,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "as": {
@@ -2616,7 +2616,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -2632,23 +2632,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4447-X/z1t1APVs5qUAOeNMZ8TD16TDE\"",
+   "etag": "W/\"4448-a+JiEX98Jq2NMB4PApyTuM6nlsg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8a1f58477a0988bbd045e0647905d34f\"",
-   "modified": "Fri, 25 Dec 2026 17:00:11 GMT",
+   "etag": "W/\"27a71e882ae0698d0338b3c59ba1e8ef\"",
+   "modified": "Fri, 25 Dec 2026 17:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -2656,23 +2656,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fac4-2RaPI+AtHFHnOYFVSW4QOla4V9c\"",
-   "modified": "Fri, 25 Dec 2026 17:20:10 GMT",
+   "etag": "W/\"fac4-bjoqvr/t6eRd2NFKeFkhL6iF30w\"",
+   "modified": "Fri, 25 Dec 2026 17:29:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8da02-jFzzBq8LKr42L9BTjiw1jGshmLw\"",
-   "modified": "Fri, 25 Dec 2026 17:19:14 GMT",
+   "etag": "W/\"8da0d-BjYSaXnpEgfqMYKv5hUam8HVYz8\"",
+   "modified": "Fri, 25 Dec 2026 17:30:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T17:20:38Z",
+   "last_try_at": "2026-12-25T17:30:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -3115,7 +3115,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 27,
+    "clasificacion": 28,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -4826,16 +4826,6 @@
   {
    "title": "Guillermo a Olé en su presentación: \"No sé qué pasó para atrás, yo arranco de 0 y apuntamos alto\"",
    "at": "2026-12-23T17:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De jugar en River a cantar en la calle Corrientes: cómo le fue a Pipino Cuevas en la final de un reality musical",
-   "at": "2026-12-23T17:30:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Mundial de Fútbol Amateur de Río: un éxito total",
-   "at": "2026-12-23T17:30:39Z",
    "status": "descartada"
   },
   {
@@ -6991,6 +6981,16 @@
   {
    "title": "El premio que les dio Ponzio a los jugadores de River en el medio de las vacaciones",
    "at": "2026-12-25T17:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atajó en el Ascenso, fue récord y le diagnosticaron \"depresión\" en 2026: \"El año me cagó a palos pero me paré de manos\"",
+   "at": "2026-12-25T17:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Más del polémico Olimpia de Oro: por qué Paredes no estuvo en la votación y se nombró a Messi, y cuándo premiarán a Faustino",
+   "at": "2026-12-25T17:30:39Z",
    "status": "descartada"
   }
  ],
