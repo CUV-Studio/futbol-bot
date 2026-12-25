@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T18:08:02Z",
+ "updated_at": "2026-12-25T18:10:44Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03034,
+  "ia_costo_lista_usd": 0.031131,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 47
+  "news_classified": 48
  },
  "tasks": {
   "maintenance": {
@@ -2588,19 +2588,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23e48-q3vMTr5oLD0562jIRhwqOr8Pm8w\"",
-   "modified": "Fri, 25 Dec 2026 18:07:01 GMT",
+   "etag": "W/\"22e0b-zrpQ6ypN1pe3X/OF9OqMS9aNgBc\"",
+   "modified": "Fri, 25 Dec 2026 18:10:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"243c-J85kZmsghnfVR6ZGXuQApiOTuUE\"",
+   "etag": "W/\"2418-lIRvJhMF67srigNUVUKgogEaEaQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -2608,7 +2608,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "as": {
@@ -2616,7 +2616,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -2632,7 +2632,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -2640,7 +2640,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2648,7 +2648,7 @@
    "modified": "Fri, 25 Dec 2026 18:00:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2656,23 +2656,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ec75-sbRya5H26erbzKof9dvD4Ze+PA0\"",
-   "modified": "Fri, 25 Dec 2026 18:03:57 GMT",
+   "etag": "W/\"dc38-XX64oPK1Vkq7DfEjUncaTkwgqcE\"",
+   "modified": "Fri, 25 Dec 2026 18:09:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d068-PWi9tgyMzM3ibNm+PLyCuNhZByE\"",
-   "modified": "Fri, 25 Dec 2026 18:06:57 GMT",
+   "etag": "W/\"8d068-3LBbz6XWhWx4RhfoJF1ef2FYGb8\"",
+   "modified": "Fri, 25 Dec 2026 18:06:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T18:07:57Z",
+   "last_try_at": "2026-12-25T18:10:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -3115,7 +3115,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 30,
+    "clasificacion": 31,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6966,6 +6966,11 @@
   {
    "title": "Lamine Yamal, estrella en el combate de boxeo de Jake Paul",
    "at": "2026-12-25T18:07:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Navidad de Messi: foto con Antonella y su detalle de la Selección",
+   "at": "2026-12-25T18:10:38Z",
    "status": "descartada"
   }
  ],
