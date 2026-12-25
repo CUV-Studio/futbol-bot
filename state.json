@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T10:10:44Z",
+ "updated_at": "2026-12-25T10:17:39Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008081,
+  "ia_costo_lista_usd": 0.008802,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 15
+  "news_classified": 16
  },
  "tasks": {
   "maintenance": {
@@ -2710,15 +2710,15 @@
    "modified": "Fri, 25 Dec 2026 10:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2108-qa3iWmTRWxd5lFsiq8m/88DoSRU\"",
+   "etag": "W/\"20de-3Sv5rO0pQipnLlW6nmAAOGnOGXo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "marca": {
@@ -2726,15 +2726,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be30-msIdxPWawCf4RhHVF4G+qC8W1kw\"",
+   "etag": "W/\"be2f-nqH5pPCwXHDwZq9OyVt6mmsdBzs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "espn": {
@@ -2750,7 +2750,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "as_int": {
@@ -2758,7 +2758,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2766,7 +2766,7 @@
    "modified": "Fri, 25 Dec 2026 10:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "bbc": {
@@ -2774,23 +2774,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fea1-oUr8TeHW8tZTXgAyit6Wib7M4GA\"",
-   "modified": "Fri, 25 Dec 2026 10:07:06 GMT",
+   "etag": "W/\"fea1-tbpnshhcYGldlvYpZHmasUIxxUI\"",
+   "modified": "Fri, 25 Dec 2026 10:13:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90941-VzPSeBUwkr7MPBDvl+jj6LuUAzA\"",
-   "modified": "Fri, 25 Dec 2026 10:09:45 GMT",
+   "etag": "W/\"90f4f-CeHlnrZGixGSJBo4kK5XEPIajK0\"",
+   "modified": "Fri, 25 Dec 2026 10:15:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T10:10:41Z",
+   "last_try_at": "2026-12-25T10:17:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -3233,7 +3233,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 6
    }
   },
   "agotado": {},
@@ -7331,6 +7331,11 @@
   {
    "title": "LaLiga vuelve a denunciar cánticos ofensivos en San Mamés",
    "at": "2026-12-25T10:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Navidad en la que la Selección fue campeona de la Copa América ante Brasil",
+   "at": "2026-12-25T10:17:36Z",
    "status": "descartada"
   }
  ],
