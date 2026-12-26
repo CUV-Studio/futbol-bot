@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T00:30:50Z",
+ "updated_at": "2026-12-26T00:40:42Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 1,
@@ -128,132 +128,6 @@
  },
  "fixtures": {},
  "jobs": {
-  "HIST:cafu-tres-finales:2026-12-23": {
-   "dedupe_key": "HIST:cafu-tres-finales:2026-12-23",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-24T00:20:46Z",
-   "updated_at": "2026-12-24T00:31:15Z",
-   "title": "Cafu y las tres finales seguidas",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-24T06:30:34Z",
-   "topic_key": "cafu-tres-finales",
-   "entity": "cafu",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres finales de Copa del Mundo",
-      "cuerpo": "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil en 1994, 1998 y 2002.",
-      "dato_destacado": "1994, 1998 y 2002"
-     },
-     {
-      "titulo": "Las copas que levantó",
-      "cuerpo": "El lateral brasileño ganó las finales de los años 1994 y 2002.",
-      "dato_destacado": "1994 y 2002"
-     },
-     {
-      "titulo": "Capitán en Yokohama",
-      "cuerpo": "En la definición del año 2002, Cafu levantó la copa como capitán de la selección.",
-      "dato_destacado": "Capitán"
-     },
-     {
-      "titulo": "Historial mundialista",
-      "cuerpo": "Un registro único en la historia de la Copa del Mundo para el defensor.",
-      "dato_destacado": "Finales seguidas"
-     }
-    ],
-    "caption": "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil en 1994, 1998 y 2002.\nGanó las ediciones de 1994 y 2002, levantando el trofeo como capitán en la última.",
-    "hashtags": [
-     "Cafu",
-     "Brasil",
-     "CopaDelMundo",
-     "FútbolInternacional",
-     "Mundial"
-    ],
-    "datos_usados": [
-     "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil: 1994, 1998 y 2002",
-     "Ganó las de 1994 y 2002",
-     "En la final de 2002 levantó la copa como capitán"
-    ]
-   },
-   "data": {
-    "tema": "Cafu y las tres finales seguidas",
-    "facts": [
-     "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil: 1994, 1998 y 2002.",
-     "Ganó las de 1994 y 2002.",
-     "En la final de 2002 levantó la copa como capitán."
-    ],
-    "fuente": "FIFA - historial de la Copa Mundial",
-    "foto": "Cafu",
-    "equipo": null,
-    "equipos": [],
-    "entity": "cafu",
-    "formato": "dato",
-    "fondos": [
-     "2002 FIFA World Cup final",
-     "1994 FIFA World Cup final Rose Bowl",
-     "International Stadium Yokohama"
-    ],
-    "topic_key": "cafu-tres-finales"
-   },
-   "caption_ig": "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil en 1994, 1998 y 2002.\nGanó las ediciones de 1994 y 2002, levantando el trofeo como capitán en la última.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Cafu #Brasil #CopaDelMundo #FútbolInternacional #Mundial\n\n📷 Fotos (editadas): WiJG? at English Wikipedia (CC BY-SA 3.0); User:Dufo (CC BY 3.0); Arne Müseler (CC BY-SA 3.0 de); ブルーノ・プラス (CC BY 4.0) · Wikimedia Commons",
-   "caption_fb": "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil en 1994, 1998 y 2002.\nGanó las ediciones de 1994 y 2002, levantando el trofeo como capitán en la última.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Cafu #Brasil #CopaDelMundo\n\n📷 Fotos (editadas): WiJG? at English Wikipedia (CC BY-SA 3.0); User:Dufo (CC BY 3.0); Arne Müseler (CC BY-SA 3.0 de); ブルーノ・プラス (CC BY 4.0) · Wikimedia Commons",
-   "ref": "D4C9",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_cafu-tres-finales_2026-12-23/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_cafu-tres-finales_2026-12-23/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_cafu-tres-finales_2026-12-23/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_cafu-tres-finales_2026-12-23/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-cafu-tres-finales-2026-12-23/1-1798071651.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-cafu-tres-finales-2026-12-23/2-1798071653.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-cafu-tres-finales-2026-12-23/3-1798071655.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-24/HIST-cafu-tres-finales-2026-12-23/4-1798071656.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18139316113651712",
-    "18139316134651712",
-    "18139316155651712",
-    "18139316227651712"
-   ],
-   "ig_container": "18139316251651712",
-   "ig_media_id": "17961764745322865",
-   "ig_permalink": "https://www.instagram.com/p/DhT647LjAw2/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-24T00:30:58Z",
-   "ig_attempts_date_py": "2026-12-23",
-   "fb_post_id": "1435915626279603_122108022297581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-24T00:31:07Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17919159378594268",
-   "story_at": "2026-12-24T00:31:37Z",
-   "approval": "APPROVED",
-   "approval_token": "d4c9f038b952",
-   "approval_msg_id": 1807,
-   "approval_sent_at": "2026-12-24T00:21:00Z",
-   "approval_decided_at": "2026-12-24T00:30:34Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:real-madrid-cinco-copas-europa:2026-12-24": {
    "dedupe_key": "HIST:real-madrid-cinco-copas-europa:2026-12-24",
    "pillar": "HISTORIA_DATO",
@@ -2138,19 +2012,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-0raq6fbhoN7phyWRhT51wwSBN4E\"",
-   "modified": "Sat, 26 Dec 2026 00:27:01 GMT",
+   "etag": "W/\"27259-nrH0Jc8eHh6pkLIaPUhmESqMjAg\"",
+   "modified": "Sat, 26 Dec 2026 00:38:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"220e-GAio6rg98XG2+vTQw1How5803Xc\"",
+   "etag": "W/\"220e-fJF1sC0zlVGDxLyMcpWyRsFFYOY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "marca": {
@@ -2158,7 +2032,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "as": {
@@ -2166,7 +2040,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "espn": {
@@ -2182,7 +2056,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "as_int": {
@@ -2190,7 +2064,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2198,7 +2072,7 @@
    "modified": "Fri, 25 Dec 2026 23:30:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "bbc": {
@@ -2206,23 +2080,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-oQ9Joy9fVMmk2TVY1Ywlhm+SStA\"",
-   "modified": "Sat, 26 Dec 2026 00:30:39 GMT",
+   "etag": "W/\"dc38-6k1izg+rBGpMJTQNv82nYVc/VJ8\"",
+   "modified": "Sat, 26 Dec 2026 00:36:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a823b-ohqWoYuztJAHtmNL9lUoNS7j6s0\"",
-   "modified": "Sat, 26 Dec 2026 00:29:12 GMT",
+   "etag": "W/\"ab3fa-igN5p5aQmhTglDD+x9kbgJYoNQE\"",
+   "modified": "Sat, 26 Dec 2026 00:36:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T00:30:48Z",
+   "last_try_at": "2026-12-26T00:40:39Z",
    "alerted": false
   },
   "apf_news": {
