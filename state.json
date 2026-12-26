@@ -654,13 +654,13 @@
   "HIST:azteca-dos-finales:2026-12-25": {
    "dedupe_key": "HIST:azteca-dos-finales:2026-12-25",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-26T00:02:08Z",
-   "updated_at": "2026-12-26T00:02:16Z",
+   "updated_at": "2026-12-26T11:00:53Z",
    "title": "El estadio de dos finales del mundo",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2026-12-26T01:30:00Z",
+   "expires_at": "2026-12-26T17:00:35Z",
    "topic_key": "azteca-dos-finales",
    "entity": "estadio-azteca",
    "template": "historia",
@@ -742,14 +742,19 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18140146477651712",
+    "18140146510651712",
+    "18140146543651712",
+    "18140146564651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-26",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -761,11 +766,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "8ead12453e6c",
    "approval_msg_id": 1840,
    "approval_sent_at": "2026-12-26T00:02:26Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-26T11:00:35Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -7114,7 +7119,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378648,
+ "tg_update_offset": 960378649,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -7302,7 +7307,7 @@
    "otro": 12
   },
   "bosquejo": {
-   "ok": 29,
+   "ok": 30,
    "foto": 1,
    "otro": 12
   },
