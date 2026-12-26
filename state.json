@@ -1,18 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T16:04:21Z",
+ "updated_at": "2026-12-26T16:16:30Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03033,
+  "ia_costo_lista_usd": 0.0342,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:45b3b9f6156133d17f742496061ebd9622d44d99",
+    "reason": "redacción: NEWS:45b3b9f6156133d17f742496061ebd9622d44d99: nombres que no están en la fuente: Atentos, Oficina, Próximo"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 40
+  "news_classified": 41
  },
  "tasks": {
   "maintenance": {
@@ -1143,49 +1148,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:45b3b9f6156133d17f742496061ebd9622d44d99",
-   "pillar": "NOTICIA",
-   "priority_score": 92,
-   "expires_at": "2026-12-26T21:56:53Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:45b3b9f6156133d17f742496061ebd9622d44d99",
-    "pillar": "NOTICIA",
-    "priority_score": 92,
-    "expires_at": "2026-12-26T21:56:53Z",
-    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-     "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "bbc"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Mauricio",
-      "Manchester",
-      "Manchester United"
-     ],
-     "published": "2026-12-26T15:56:53Z",
-     "texto_fuente": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.\nManchester United head coach Mauricio Pochettino has told his squad not to listen to transfer rumours, adding that his \"office is open 24/7\" if players are concerned about their futures.\nPochettino has made no secret of his desire to bring in signings who can make an immediate impact when the transfer window opens on Friday, 1 January.\nThat has led to speculation Amad Diallo could leave for old club Sunderland , while central defender Lisandro Martinez may also depart before his contract runs out in the summer.\nBut Pochettino is adamant no-one has asked to leave – and he is trying to ensure the focus is on the immediate demand for results.\nUnited - bottom of the Premier League table over Christmas for the first time since 1936 - face Nottingham Forest at Old Trafford on Sunday.\n\"At the moment, we are not talking about players going out,\" the Argentine said.\n\"I told the players today: don't listen to the rumours, don't listen to anyone. If someone has a question, my office is always open, 24 hours, seven days per week.\n\"If they need to know something, I'm going to always tell the truth.\"\nPochettino said Amad had not been to see him, adding: \"If the situation you describe happens, we will adapt - but not only with him, with everyone.\"\nUnited are assessing who to bring in next month. England duo Ollie Watkins and Ivan Toney have already been mentioned, and there is also interest in Saudi Pro-League defender Mohamed Simakan.\nFulham defender Calvin Bassey and Crystal Palace forward Jean-Philippe Mateta have admirers in the Old Trafford hierarchy - but getting the right players will not be easy.\nPochettino's squad has been built by six different bosses, and has strengths and weaknesses that may not suit his own style.\nBut the former Chelsea and Tottenham manager accepts that, with the club fighting to keep their Premier League status, now is not the time for long-term thinking.\n\"The temptation is always to add players today, thinking about the future,\" the 54-year-old said.\n\"But we are in a position that we need to perform and win games. That is the reality.\n\"We need to bring players that do not need time to adapt. They need to come and to perform.\"\nPochettino also confirmed that defenders Lisandro Martinez and Matthijs de Ligt would miss Sunday's game though injury.\nSunday will be the ",
-     "fuente": "BBC Sport",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2582,19 +2545,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2341a-vEe5F75rwPUTWerwqPtLBBYWWto\"",
-   "modified": "Sat, 26 Dec 2026 16:00:14 GMT",
+   "etag": "W/\"2280c-3FfOz4V8SoGSs2FAtSFc3xc4xM8\"",
+   "modified": "Sat, 26 Dec 2026 16:10:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b2-GLOGd4s3NEknDxofi0Gawtl05+Y\"",
+   "etag": "W/\"23b2-/VdqYmJlvOPdZppXGaelAfG4K7I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "marca": {
@@ -2602,15 +2565,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c43c-qJY9c4jmLgOfZKeygmFGWebY/Hk\"",
+   "etag": "W/\"c4a3-zpjJnrXK4dHAjRbG7FPbhhs+cGQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "espn": {
@@ -2626,7 +2589,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "as_int": {
@@ -2634,15 +2597,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"6bfe3733b5a01ed642db70e05740cf57\"",
-   "modified": "Sat, 26 Dec 2026 15:30:16 GMT",
+   "etag": "W/\"ad98ce0e4f4043efea2a87381ea010c4\"",
+   "modified": "Sat, 26 Dec 2026 16:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "bbc": {
@@ -2650,23 +2613,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"a434-q+/a4sC/MT8MUbHcnlz7m1dk46I\"",
-   "modified": "Sat, 26 Dec 2026 15:59:16 GMT",
+   "etag": "W/\"adce-29AcXx5wAUVctF5bAJdsQ6bYJUI\"",
+   "modified": "Sat, 26 Dec 2026 16:07:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d17d-XOadUBBa6GwtlSiYbQ01z4AzY00\"",
-   "modified": "Sat, 26 Dec 2026 15:59:51 GMT",
+   "etag": "W/\"8d17d-5IrWB5nAbFbtvLvx/jGJMIwi5qs\"",
+   "modified": "Sat, 26 Dec 2026 16:09:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:00:44Z",
+   "last_try_at": "2026-12-26T16:10:52Z",
    "alerted": false
   },
   "apf_news": {
@@ -2734,7 +2697,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-23T21:10:54Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-23"
@@ -3109,11 +3072,11 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 24,
-    "redaccion": 4
+    "clasificacion": 25,
+    "redaccion": 6
    },
    "gemini-3.8-flash": {
-    "redaccion": 11
+    "redaccion": 14
    }
   },
   "agotado": {},
@@ -4833,26 +4796,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Luqueño: Nelson Ferreira, tercer fichaje auriazul",
-   "at": "2026-12-24T16:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cucurella, Navidad en Dubai",
-   "at": "2026-12-24T16:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Joao Cancelo hace barrio en Setúbal con la primera edición de un torneo para niños",
-   "at": "2026-12-24T16:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“The Six” reúne en Seúl a las grandes del tenis femenino",
-   "at": "2026-12-24T16:10:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Qué pasó con los equipos históricos del fútbol argentino que desaparecieron",
    "at": "2026-12-24T16:20:55Z",
@@ -6647,6 +6590,16 @@
    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
    "at": "2026-12-26T16:00:44Z",
    "status": "encolada"
+  },
+  {
+   "title": "El Real Madrid y Vinicius, atentos al mercado",
+   "at": "2026-12-26T16:10:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En el Boxing Day, Pochettino vuelve a recordar su 'milagro' con el Espanyol",
+   "at": "2026-12-26T16:10:52Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
