@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T08:27:58Z",
+ "updated_at": "2026-12-26T08:30:45Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.004351,
+  "ia_costo_lista_usd": 0.005082,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 6
+  "news_classified": 7
  },
  "tasks": {
   "maintenance": {
@@ -2007,19 +2007,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-nSJAlaFS3lEGTA2RNGPIx9vsdRE\"",
-   "modified": "Sat, 26 Dec 2026 08:25:50 GMT",
+   "etag": "W/\"27259-kQjExCqlJ+yHYCzsAuz8fh+/EJ0\"",
+   "modified": "Sat, 26 Dec 2026 08:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d1-Z6OdJtLzYy5uoTNfI8b/aML1uRw\"",
+   "etag": "W/\"20d1-wLC/6KZF8LR7uxZrGCZ3NkBnfyg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "marca": {
@@ -2027,7 +2027,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "as": {
@@ -2035,7 +2035,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "espn": {
@@ -2051,7 +2051,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "as_int": {
@@ -2059,7 +2059,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2067,7 +2067,7 @@
    "modified": "Sat, 26 Dec 2026 08:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "bbc": {
@@ -2075,7 +2075,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -2083,7 +2083,7 @@
    "modified": "Sat, 26 Dec 2026 08:26:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "lanacion": {
@@ -2091,7 +2091,7 @@
    "modified": "Sat, 26 Dec 2026 08:27:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:27:56Z",
+   "last_try_at": "2026-12-26T08:30:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -2534,7 +2534,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 1
+    "clasificacion": 2
    }
   },
   "agotado": {},
@@ -6156,6 +6156,16 @@
   {
    "title": "Huntelaar empieza a salir del pozo",
    "at": "2026-12-26T08:27:58Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+   "at": "2026-12-26T08:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Why Donnarumma is struggling - and what Man City should do",
+   "at": "2026-12-26T08:30:40Z",
    "status": "descartada"
   }
  ],
