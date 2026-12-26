@@ -1906,13 +1906,13 @@
   "RELATO:serie-a-perdio-brillo:2026-12-26": {
    "dedupe_key": "RELATO:serie-a-perdio-brillo:2026-12-26",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-26T21:50:39Z",
-   "updated_at": "2026-12-26T21:50:49Z",
+   "updated_at": "2026-12-26T22:01:18Z",
    "title": "Serie A: de dueña de Europa a mirar de lejos",
    "priority_score": 45,
    "high": false,
-   "expires_at": "2026-12-26T22:00:00Z",
+   "expires_at": "2026-12-27T04:00:40Z",
    "topic_key": "serie-a-perdio-brillo",
    "entity": "liga-serie-a",
    "template": "historia",
@@ -2045,14 +2045,23 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18140299480651712",
+    "18140299501651712",
+    "18140299525651712",
+    "18140299546651712",
+    "18140299564651712",
+    "18140299606651712",
+    "18140299624651712",
+    "18140299645651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-26",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2064,11 +2073,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "af696d27c7b1",
    "approval_msg_id": 1905,
    "approval_sent_at": "2026-12-26T21:51:06Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-26T22:00:40Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -8646,7 +8655,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378653,
+ "tg_update_offset": 960378654,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -8851,7 +8860,7 @@
    "otro": 12
   },
   "bosquejo": {
-   "ok": 32,
+   "ok": 33,
    "foto": 1,
    "otro": 12
   },
