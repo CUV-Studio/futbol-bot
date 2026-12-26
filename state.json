@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T14:02:34Z",
+ "updated_at": "2026-12-26T14:11:03Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.020635,
+  "ia_costo_lista_usd": 0.021816,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 28
+  "approvals_sent": 2,
+  "news_classified": 30
  },
  "tasks": {
   "maintenance": {
@@ -898,54 +898,140 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:boxing-day-1963:2026-12-26": {
    "dedupe_key": "HIST:boxing-day-1963:2026-12-26",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T14:10:44Z",
+   "updated_at": "2026-12-26T14:10:51Z",
+   "title": "El Boxing Day de los 66 goles",
    "priority_score": 40,
-   "expires_at": "2026-12-26T15:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:boxing-day-1963:2026-12-26",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-26T15:30:00Z",
-    "title": "El Boxing Day de los 66 goles",
-    "high": false,
-    "topic_key": "boxing-day-1963",
+   "expires_at": "2026-12-26T15:30:00Z",
+   "topic_key": "boxing-day-1963",
+   "entity": "boxing-day-1963",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El Boxing Day de los 66 goles",
+      "cuerpo": "Tal día como hoy, un 26 de diciembre",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Cómo empezó",
+      "cuerpo": "El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El momento clave",
+      "cuerpo": "Entre todos hubo 66 goles.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La clave del partido",
+      "cuerpo": "Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Lo que pasó después",
+      "cuerpo": "Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📅 Tal día como hoy: El Boxing Day de los 66 goles\n\n• El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.\n• Entre todos hubo 66 goles.\n• Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.\n• Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: ESPN y National Football Museum: Boxing Day 1963",
+    "hashtags": [
+     "taldiacomohoy",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "tema": "El Boxing Day de los 66 goles",
+    "facts": [
+     "El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.",
+     "Entre todos hubo 66 goles.",
+     "Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.",
+     "Blackburn, que era líder, le ganó 8-2 a West Ham en Londres."
+    ],
+    "fuente": "ESPN y National Football Museum: Boxing Day 1963",
+    "foto": null,
+    "equipo": null,
+    "equipos": [],
     "entity": "boxing-day-1963",
-    "template": "historia",
-    "data": {
-     "tema": "El Boxing Day de los 66 goles",
-     "facts": [
-      "El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.",
-      "Entre todos hubo 66 goles.",
-      "Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.",
-      "Blackburn, que era líder, le ganó 8-2 a West Ham en Londres."
-     ],
-     "fuente": "ESPN y National Football Museum: Boxing Day 1963",
-     "foto": null,
-     "equipo": null,
-     "equipos": [],
-     "entity": "boxing-day-1963",
-     "formato": "historia",
-     "fondos": [
-      "Craven Cottage",
-      "Boxing Day football",
-      "English football 1960s"
-     ],
-     "topic_key": "boxing-day-1963",
-     "serie": "tal_dia_como_hoy",
-     "etiqueta": "Tal día como hoy",
-     "fecha_larga": "26 de diciembre"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
+    "formato": "historia",
+    "fondos": [
+     "Craven Cottage",
+     "Boxing Day football",
+     "English football 1960s"
+    ],
+    "topic_key": "boxing-day-1963",
+    "serie": "tal_dia_como_hoy",
+    "etiqueta": "Tal día como hoy",
+    "fecha_larga": "26 de diciembre"
+   },
+   "caption_ig": "📅 Tal día como hoy: El Boxing Day de los 66 goles\n\n• El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.\n• Entre todos hubo 66 goles.\n• Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.\n• Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: ESPN y National Football Museum: Boxing Day 1963\n\n🔖 Guardalo para después.\n\n#taldiacomohoy #fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
+   "caption_fb": "📅 Tal día como hoy: El Boxing Day de los 66 goles\n\n• El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.\n• Entre todos hubo 66 goles.\n• Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.\n• Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: ESPN y National Football Museum: Boxing Day 1963\n\n🔖 Guardalo para después.\n\n#taldiacomohoy #fútbol #futbolparaguayo",
+   "ref": "25ED",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/1-1798294251.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/2-1798294253.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/3-1798294255.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/4-1798294257.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/5-1798294258.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "25edd3a57c7e",
+   "approval_msg_id": 1859,
+   "approval_sent_at": "2026-12-26T14:11:03Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2342,19 +2428,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"248fd-Zk9zxzEmJsi5w21Uw6jbgryvZKY\"",
-   "modified": "Sat, 26 Dec 2026 13:59:21 GMT",
+   "etag": "W/\"23fcd-APA6AkpmE4pmaRF9+c9xDQ8Bi1s\"",
+   "modified": "Sat, 26 Dec 2026 14:09:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2424-O5SPuJlMweXTVgaOqh3MpOwZXZo\"",
+   "etag": "W/\"24c7-f3Gav86mrnPr/HevpOcqh4Mq/Pk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -2362,15 +2448,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c5fb-3VQIMZq99z3F0veoct4pt4s94i4\"",
+   "etag": "W/\"c601-MnEU53vZUePrkCZ2bSVWv4oYGAI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -2386,7 +2472,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -2394,15 +2480,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"40e6cfbb02350e215c2b8f72b0105599\"",
-   "modified": "Sat, 26 Dec 2026 13:30:12 GMT",
+   "etag": "W/\"aa8162dea3f62727e470a1494e231e12\"",
+   "modified": "Sat, 26 Dec 2026 14:00:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2410,23 +2496,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b89c-bHpulrYU3wwSAJflKE2aJlOCvnE\"",
-   "modified": "Sat, 26 Dec 2026 13:59:07 GMT",
+   "etag": "W/\"af6c-76gDeQdkpqNsHddcULkvKFwIUiU\"",
+   "modified": "Sat, 26 Dec 2026 14:10:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9e4d0-IAOeUpy14gBEc6zVPzwdMeJCKWw\"",
-   "modified": "Sat, 26 Dec 2026 13:59:10 GMT",
+   "etag": "W/\"9e4d0-BJRZAYPlpDg1t+pqfABn5oOY2UE\"",
+   "modified": "Sat, 26 Dec 2026 14:07:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T14:00:42Z",
+   "last_try_at": "2026-12-26T14:10:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -2869,7 +2955,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14,
+    "clasificacion": 15,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -4592,31 +4678,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Cero vergüenza: la ‘pillada’ a Lamine que publicó su novia en redes y que tiene las redes revolucionadas",
-   "at": "2026-12-24T14:00:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con tres clubes sudamericanos, cuáles son los equipos que ganaron más títulos durante el 2026",
-   "at": "2026-12-24T14:00:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-   "at": "2026-12-24T14:00:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Libertad se arma con todo y encamina un retorno",
-   "at": "2026-12-24T14:00:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las cifras oficiales de hinchas de Boca en la final de la Sudamericana que ratifican un fenómeno continental",
-   "at": "2026-12-24T14:00:46Z",
-   "status": "descartada"
-  },
   {
    "title": "Recoleta FC oficializa contrataciones foráneas",
    "at": "2026-12-24T14:10:43Z",
@@ -6450,6 +6511,36 @@
   {
    "title": "La millonaria apuesta que casi no jugó en River y tiene avanzada su salida en este mercado de pases",
    "at": "2026-12-26T14:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Everton - Sunderland, en directo | Premier League",
+   "at": "2026-12-26T14:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tottenham Hotspur - Bournemouth, en directo | Premier League",
+   "at": "2026-12-26T14:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ipswich Town - Brentford, en directo | Premier League",
+   "at": "2026-12-26T14:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fulham - Brighton and Hove Albion, en directo | Premier League",
+   "at": "2026-12-26T14:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La surrealista escena de Militao con Vinicius: \"Si me dejan, agarro un filete y vuelvo a casa\"",
+   "at": "2026-12-26T14:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Antonio Pérez, tras ser nombrado Mejor jugador del Mundo: \"Quiero la Champions con el Barça\"",
+   "at": "2026-12-26T14:10:38Z",
    "status": "descartada"
   }
  ],
