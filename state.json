@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T12:10:46Z",
+ "updated_at": "2026-12-26T12:17:29Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013752,
+  "ia_costo_lista_usd": 0.014431,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 22
+  "news_classified": 23
  },
  "tasks": {
   "maintenance": {
@@ -2175,19 +2175,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2494c-S3THPC+rHOg9OqkwY0ICU3QXPkA\"",
-   "modified": "Sat, 26 Dec 2026 12:06:37 GMT",
+   "etag": "W/\"2494c-7EH1iGg20kS/LCnV0CaO0moucnw\"",
+   "modified": "Sat, 26 Dec 2026 12:13:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2395-p15gUmvvbbB0x63LbMaQtjJTZH8\"",
+   "etag": "W/\"23cd-/kC6w4aozz5B1k83i5fEotIaD5s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "marca": {
@@ -2195,15 +2195,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ca7c-w9R79HeGIycsaeNZ/Kpi0MdOR38\"",
+   "etag": "W/\"caa6-iF+DcAKkXC7BXUh7JnOvlE1PALA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "espn": {
@@ -2219,15 +2219,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"46af-XKHd1CL64r6ninSnM0ZguFJkZqk\"",
+   "etag": "W/\"46b7-5C/8PJ4CfexGC77aihZ2IToLyw8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2235,7 +2235,7 @@
    "modified": "Sat, 26 Dec 2026 12:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "bbc": {
@@ -2243,23 +2243,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c2ca-rI6a3pIixO2cBdi43MHi73LMkgo\"",
-   "modified": "Sat, 26 Dec 2026 12:09:19 GMT",
+   "etag": "W/\"c2ca-6SuWKjEcpN3K8FMtgf65DpL13mg\"",
+   "modified": "Sat, 26 Dec 2026 12:15:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9cc77-zkIU131iNYgqfSBViRqgqTjxRfc\"",
-   "modified": "Sat, 26 Dec 2026 12:09:24 GMT",
+   "etag": "W/\"9d6b4-6SwRcvOkBqaHLsdGl+saaMoQLQk\"",
+   "modified": "Sat, 26 Dec 2026 12:17:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:10:41Z",
+   "last_try_at": "2026-12-26T12:17:25Z",
    "alerted": false
   },
   "apf_news": {
@@ -2702,7 +2702,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10
+    "clasificacion": 11
    }
   },
   "agotado": {},
@@ -4421,26 +4421,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El Rayo protege el césped de su estadio del frío antes de la San Silvestre",
-   "at": "2026-12-24T12:10:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fernando Roig saca pecho por el Submarino",
-   "at": "2026-12-24T12:10:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Laporte se somete a un tratamiento en su rodilla derecha",
-   "at": "2026-12-24T12:10:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Santiago Lencina, amonestado por mostrar una camiseta",
-   "at": "2026-12-24T12:10:43Z",
-   "status": "descartada"
-  },
   {
    "title": "DAZN podría cambiar de dueño",
    "at": "2026-12-24T12:20:35Z",
@@ -6269,6 +6249,46 @@
   {
    "title": "Se habla mucho de Olise y el Real Madrid y aparece junto a Camavinga",
    "at": "2026-12-26T12:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los seis mandamientos de Mou",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Laburantes Episodio 3: La vida de Federico y Lorena, los hermanos cocineros de Defensa y Justicia",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Chile quiere pescar a Pellegrini en el río revuelto del Betis",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A falta de francotiradores, un pelotón de fusilamiento",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Zubieta sigue marcando la pauta en el primer año de Matarazzo",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Ceuta tiene que jugar a ascender para no descender",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Corona y lo que se le atragantó a Loren",
+   "at": "2026-12-26T12:17:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dumfries: “Juego menos de lo que me gustaría”",
+   "at": "2026-12-26T12:17:25Z",
    "status": "descartada"
   }
  ],
