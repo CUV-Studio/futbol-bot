@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T18:01:56Z",
+ "updated_at": "2026-12-26T18:11:03Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T17:17:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045526,
+  "ia_costo_lista_usd": 0.047419,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
-  "news_classified": 52
+  "approvals_sent": 6,
+  "news_classified": 53
  },
  "tasks": {
   "maintenance": {
@@ -1468,65 +1468,122 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PREVIA:10002494161": {
+   "dedupe_key": "PREVIA:10002494161",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T18:10:55Z",
+   "updated_at": "2026-12-26T18:10:59Z",
+   "title": "Newcastle United vs Manchester City",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-26T19:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Newcastle United vs Manchester City",
+      "cuerpo": "Fecha 17 de la English Premier League. Sábado 26/12 a las 17:00 en St James Park.",
+      "dato_destacado": "Fecha 17"
+     }
+    ],
+    "caption": "Newcastle United y Manchester City se enfrentan por la English Premier League.\nEl encuentro se juega el sábado 26/12 a las 17:00 en St James Park por la Fecha 17.",
+    "hashtags": [
+     "PremierLeague",
+     "NewcastleUnited",
+     "ManchesterCity",
+     "FútbolInglés",
+     "Fecha17"
+    ],
+    "datos_usados": [
+     "Newcastle United vs Manchester City",
+     "English Premier League Fecha 17",
+     "St James Park",
+     "sábado 26/12 17:00"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494161,
+    "status": "NS",
+    "kickoff_utc": "2026-12-26T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "sábado 26/12",
+    "date_py": "2026-12-26",
+    "venue": "St James Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 134777,
+     "name": "Newcastle United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+    },
+    "away": {
+     "id": 133613,
+     "name": "Manchester City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Newcastle United y Manchester City se enfrentan por la English Premier League.\nEl encuentro se juega el sábado 26/12 a las 17:00 en St James Park por la Fecha 17.\n\n🔖 Guardalo para después.\n\n#PremierLeague #NewcastleUnited #ManchesterCity #FútbolInglés #Fecha17\n\n📷 Foto (editada): Steve Gardner (CC BY 2.0) · Wikimedia Commons",
+   "caption_fb": "Newcastle United y Manchester City se enfrentan por la English Premier League.\nEl encuentro se juega el sábado 26/12 a las 17:00 en St James Park por la Fecha 17.\n\n🔖 Guardalo para después.\n\n#PremierLeague #NewcastleUnited #ManchesterCity\n\n📷 Foto (editada): Steve Gardner (CC BY 2.0) · Wikimedia Commons",
+   "ref": "BCC6",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494161/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/PREVIA-10002494161/1-1798308659.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "bcc6ff8c64d4",
+   "approval_msg_id": 1877,
+   "approval_sent_at": "2026-12-26T18:11:03Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "PREVIA:10002494161",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-26T19:45:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002494161",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-26T19:45:00Z",
-    "title": "Newcastle United vs Manchester City",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002494161,
-     "status": "NS",
-     "kickoff_utc": "2026-12-26T20:00:00Z",
-     "hora_py": "17:00",
-     "fecha_py": "sábado 26/12",
-     "date_py": "2026-12-26",
-     "venue": "St James Park",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 134777,
-      "name": "Newcastle United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
-     },
-     "away": {
-      "id": 133613,
-      "name": "Manchester City",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002494161
-    }
-   }
-  },
   {
    "dedupe_key": "POST:10002494163",
    "pillar": "POST_PARTIDO",
@@ -3051,19 +3108,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"20999-8uev5IGxh9cFIKm+GbqNjozWzpQ\"",
-   "modified": "Sat, 26 Dec 2026 17:59:02 GMT",
+   "etag": "W/\"1db0c-Tth/KEXYwxuqvPyDz2TjWEtPLiI\"",
+   "modified": "Sat, 26 Dec 2026 18:09:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c2-+46LhulEpuUKEEXtz3UnTPyN6e0\"",
+   "etag": "W/\"23c2-05M3UM4dbzUvNcI0QMGmfrT+dYM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "marca": {
@@ -3071,15 +3128,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd34-cT7hhkafMt2qZwhy2sdxsceqA0w\"",
+   "etag": "W/\"bd59-UUDF8LWiISC48lOq3Jb3dcsSAk4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "espn": {
@@ -3095,7 +3152,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "as_int": {
@@ -3103,7 +3160,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3111,7 +3168,7 @@
    "modified": "Sat, 26 Dec 2026 18:00:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3119,23 +3176,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b83d-0KV4rtmRsBn69UCsDORuGVtvC2o\"",
-   "modified": "Sat, 26 Dec 2026 18:00:11 GMT",
+   "etag": "W/\"b83d-sEaS7iZKmUa8RDcnAw9SAzrJXQg\"",
+   "modified": "Sat, 26 Dec 2026 18:06:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87bdb-vQv39ZkLzFkz12P0CEoI6TvoFK8\"",
-   "modified": "Sat, 26 Dec 2026 18:00:37 GMT",
+   "etag": "W/\"87bdb-nhqEI+31bmcyvUKjX/pntzeyu18\"",
+   "modified": "Sat, 26 Dec 2026 18:06:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:01:51Z",
+   "last_try_at": "2026-12-26T18:10:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -3578,8 +3635,8 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 32,
-    "redaccion": 9
+    "clasificacion": 33,
+    "redaccion": 10
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -3801,45 +3858,6 @@
   }
  ],
  "ai_cache": {
-  "edd1b788f0cd05e5b6bce5548856600663c8da61": {
-   "at": "2026-12-19T18:21:20.867148+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Manchester City 2-1 Hull City",
-      "cuerpo": "Victoria en el Etihad Stadium por la Fecha 16 de la Premier League.",
-      "dato_destacado": "2-1"
-     },
-     {
-      "titulo": "Acción clave en el Etihad",
-      "cuerpo": "Erling Haaland marcó a los 42 minutos con asistencia de Joško Gvardiol.",
-      "dato_destacado": "42'"
-     },
-     {
-      "titulo": "Así queda la tabla",
-      "cuerpo": "Manchester City se ubica en el puesto 2 de la tabla con 28 puntos.",
-      "dato_destacado": "2° puesto"
-     }
-    ],
-    "caption": "Manchester City se impuso 2-1 ante Hull City.\nErling Haaland anotó a los 42 minutos con asistencia de Joško Gvardiol.\nManchester City figura en el puesto 2 con 28 puntos en la tabla.",
-    "hashtags": [
-     "ManchesterCity",
-     "HullCity",
-     "PremierLeague",
-     "FútbolInglés",
-     "ErlingHaaland",
-     "EtihadStadium"
-    ],
-    "datos_usados": [
-     "Manchester City 2 - Hull City 1",
-     "Gol de Erling Haaland al minuto 42 asistido por Joško Gvardiol",
-     "Etihad Stadium",
-     "Fecha 16 de English Premier League",
-     "Manchester City puesto 2 con 28 puntos"
-    ]
-   }
-  },
   "c8235b4c4f5563309370773a5175097e8e767329": {
    "at": "2026-12-19T18:51:19.935902+00:00",
    "pieza": {
@@ -5321,30 +5339,37 @@
      "Diego Gómez amonestado al minuto 33"
     ]
    }
+  },
+  "655f2931cf6e752906969d8550b75c973f911c2c": {
+   "at": "2026-12-26T18:10:55.006437+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Newcastle United vs Manchester City",
+      "cuerpo": "Fecha 17 de la English Premier League. Sábado 26/12 a las 17:00 en St James Park.",
+      "dato_destacado": "Fecha 17"
+     }
+    ],
+    "caption": "Newcastle United y Manchester City se enfrentan por la English Premier League.\nEl encuentro se juega el sábado 26/12 a las 17:00 en St James Park por la Fecha 17.",
+    "hashtags": [
+     "PremierLeague",
+     "NewcastleUnited",
+     "ManchesterCity",
+     "FútbolInglés",
+     "Fecha17"
+    ],
+    "datos_usados": [
+     "Newcastle United vs Manchester City",
+     "English Premier League Fecha 17",
+     "St James Park",
+     "sábado 26/12 17:00"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Baja la afluencia del Heliodoro",
-   "at": "2026-12-24T18:09:51Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Endrick no tira la toalla",
-   "at": "2026-12-24T18:09:48Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El atletismo sudamericano cerró 2026 con una amplia lista de récords",
-   "at": "2026-12-24T18:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia: foto grupal navideña del “único grande”",
-   "at": "2026-12-24T18:10:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Preocupación en Gimnasia: se postergó la pretemporada por deudas",
    "at": "2026-12-24T18:30:46Z",
@@ -7194,6 +7219,11 @@
    "title": "Cuando un tío abuelo de la reina Letizia marcó al Barça el día de Navidad",
    "at": "2026-12-26T18:01:51Z",
    "status": "descartada"
+  },
+  {
+   "title": "Performance made me proud - Ipswich  caretaker head coach Aluko",
+   "at": "2026-12-26T18:10:45Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8265,7 +8295,8 @@
   "MetLife Stadium 2022.jpg": "2026-12-26",
   "New Meadowlands Stadium Mezz Corner.jpg": "2026-12-26",
   "MetLife Stadium Exterior.jpg": "2026-12-26",
-  "MetLife Stadium, East Rutherford NJ.jpg": "2026-12-26"
+  "MetLife Stadium, East Rutherford NJ.jpg": "2026-12-26",
+  "Estadio da Luz, Lisbon.png": "2026-12-26"
  },
  "visual_feedback": {
   "partido": {
