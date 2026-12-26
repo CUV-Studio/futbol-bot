@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T13:50:35Z",
+ "updated_at": "2026-12-26T14:02:34Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.017743,
+  "ia_costo_lista_usd": 0.020635,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 28
  },
  "tasks": {
@@ -26,7 +26,7 @@
    "last_attempt_at": "2026-12-26T10:30:40Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -101,7 +101,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -777,9 +777,175 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "MONITOR:cerro-porteno:fichajes:20261226": {
+   "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261226",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T14:02:24Z",
+   "updated_at": "2026-12-26T14:02:27Z",
+   "title": "Cerro Porteño: mercado de pases en los medios",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-27T04:00:54Z",
+   "topic_key": "py-cerro-porteno-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cerro Porteño: mercado de pases en los medios",
+      "cuerpo": "Lo que tenés que saber",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Para la charla",
+      "cuerpo": "Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (Última Hora)",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El contexto",
+      "cuerpo": "Bobadilla, una transferencia que puede representar millones para Cerro Porteño (VS Sports)",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (Última Hora)\n• Bobadilla, una transferencia que puede representar millones para Cerro Porteño (VS Sports)\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "cerroporteno",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Cerro Porteño: mercado de pases en los medios",
+    "facts": [
+     "Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (Última Hora)",
+     "Bobadilla, una transferencia que puede representar millones para Cerro Porteño (VS Sports)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "VS Sports, Última Hora",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "cerro-porteno",
+    "etiqueta": "Mercado de pases",
+    "topic_key": "py-cerro-porteno-fichajes",
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNlBiX1IzVGJIRzlxNVJ5Zm81MHFVa1RDUGJ2bWRnZWQ1cGgxVERQVVpJQmFnREJHSjhrZ2FmbDBJMXdzc2kwc1UtdHoybFVCVER1SWNUT2ZuMkhNSkJnd2wzc3pTN2dQU3RKeTNYZHpxeUdmdVNXVGI3cnJjUTVOekpGUmdFdXJTNDRBM3V1ONIBnAFBVV95cUxPZ3phQ3RIR25UMHRkamc4UDhnVTR1c1dkeE83ZmZLRUpwb1lmT1A5Q1JFUTRFR2RCV2NVajJvUTBEVDB2c1dGaVJyNXBmWk5OUVI0ai1FZEtDS0VFTy1ZeTROYmxWc3o2a3ItNWtEaGs5eWFvQmVaMDZDaEthM1AtMXhPOTl5UUJhQlpMWGJ1OTJyTW1WMFJYaXJfSnI?oc=5",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxORDBiTzV6YWZ5cEtOV1FTQUdGMlhjd3dwRm9ZM21tUVNKeWJXQWFFNkpFSldsM2VzTG5jdDJPMWlDR0tCZHJBdTBDNi1CWVJXeXNhWV9FVlgzUHpjeXBhck56RU5jYWhBT0pKZ1ZxckE2MGJHRGxJZ0JrY3l3ejVqMV9PTEREWXNNejBRNERTN0ZacUg4RTJqbjZILVNlaGxUdjR6bEFjY1E0WFBRVVdtT3FsYjJFWW9CZXp2bTg4czVTZnVjRmVkVUtB?oc=5"
+    ],
+    "fuentes": [
+     "VS Sports",
+     "Última Hora"
+    ],
+    "rumor": false
+   },
+   "caption_ig": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (Última Hora)\n• Bobadilla, una transferencia que puede representar millones para Cerro Porteño (VS Sports)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: VS Sports, Última Hora\n\n#cerroporteno #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "caption_fb": "⚽ Cerro Porteño: mercado de pases en los medios\n\n• Bristol vuelve a ser sponsor oficial del Club Cerro Porteño (Última Hora)\n• Bobadilla, una transferencia que puede representar millones para Cerro Porteño (VS Sports)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: VS Sports, Última Hora\n\n#cerroporteno #fútbol #futbolparaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "ref": "FC09",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261226/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261226/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261226/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/MONITOR-cerro-porteno-fichajes-20261226/1-1798293747.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/MONITOR-cerro-porteno-fichajes-20261226/2-1798293749.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/MONITOR-cerro-porteno-fichajes-20261226/3-1798293750.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "fc09520536d7",
+   "approval_msg_id": 1853,
+   "approval_sent_at": "2026-12-26T14:02:34Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:boxing-day-1963:2026-12-26",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-26T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:boxing-day-1963:2026-12-26",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-26T15:30:00Z",
+    "title": "El Boxing Day de los 66 goles",
+    "high": false,
+    "topic_key": "boxing-day-1963",
+    "entity": "boxing-day-1963",
+    "template": "historia",
+    "data": {
+     "tema": "El Boxing Day de los 66 goles",
+     "facts": [
+      "El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.",
+      "Entre todos hubo 66 goles.",
+      "Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.",
+      "Blackburn, que era líder, le ganó 8-2 a West Ham en Londres."
+     ],
+     "fuente": "ESPN y National Football Museum: Boxing Day 1963",
+     "foto": null,
+     "equipo": null,
+     "equipos": [],
+     "entity": "boxing-day-1963",
+     "formato": "historia",
+     "fondos": [
+      "Craven Cottage",
+      "Boxing Day football",
+      "English football 1960s"
+     ],
+     "topic_key": "boxing-day-1963",
+     "serie": "tal_dia_como_hoy",
+     "etiqueta": "Tal día como hoy",
+     "fecha_larga": "26 de diciembre"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -797,7 +963,8 @@
   "real-madrid-cinco-copas-europa": "2026-12-24",
   "arsenal-invencibles": "2026-12-24",
   "leicester-campeon-2016": "2026-12-25",
-  "azteca-dos-finales": "2026-12-26"
+  "azteca-dos-finales": "2026-12-26",
+  "py-cerro-porteno-fichajes": "2026-12-26"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -2175,19 +2342,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"248fd-fe3zxti58QuG6fLD2p6a/1yuNqc\"",
-   "modified": "Sat, 26 Dec 2026 13:48:50 GMT",
+   "etag": "W/\"248fd-Zk9zxzEmJsi5w21Uw6jbgryvZKY\"",
+   "modified": "Sat, 26 Dec 2026 13:59:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24a7-u/95ENl1TT6u9AAh+130Mq7/NCU\"",
+   "etag": "W/\"2424-O5SPuJlMweXTVgaOqh3MpOwZXZo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -2195,15 +2362,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c5fe-DGKdMeEJ1mpdtUa+StA+pUf7nSI\"",
+   "etag": "W/\"c5fb-3VQIMZq99z3F0veoct4pt4s94i4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -2219,7 +2386,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "as_int": {
@@ -2227,7 +2394,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2235,7 +2402,7 @@
    "modified": "Sat, 26 Dec 2026 13:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -2243,23 +2410,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b89c-DMu++nHpRp7mW6g5IZPJRGVEaLc\"",
-   "modified": "Sat, 26 Dec 2026 13:49:57 GMT",
+   "etag": "W/\"b89c-bHpulrYU3wwSAJflKE2aJlOCvnE\"",
+   "modified": "Sat, 26 Dec 2026 13:59:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9e26f-EuwR81p9zbJzEbetQJRyVSNCs70\"",
-   "modified": "Sat, 26 Dec 2026 13:45:43 GMT",
+   "etag": "W/\"9e4d0-IAOeUpy14gBEc6zVPzwdMeJCKWw\"",
+   "modified": "Sat, 26 Dec 2026 13:59:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T13:50:32Z",
+   "last_try_at": "2026-12-26T14:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -2702,7 +2869,11 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14
+    "clasificacion": 14,
+    "redaccion": 2
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -6275,6 +6446,11 @@
    "title": "Aston Villa - Leeds, en directo: Premier League, hoy en vivo",
    "at": "2026-12-26T13:50:32Z",
    "status": "descartada"
+  },
+  {
+   "title": "La millonaria apuesta que casi no jugó en River y tiene avanzada su salida en este mercado de pases",
+   "at": "2026-12-26T14:00:45Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -6395,6 +6571,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-26T00:19:02Z"
+    },
+    {
+     "key": "HIST:azteca-dos-finales:2026-12-25",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-26T11:00:35Z"
     }
    ],
    "resultado": [
@@ -7204,8 +7386,8 @@
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 28.JPG": "2026-12-14",
   "River Plate 2 - Cerro Porteño 0 190822-7884-jikatu (48607075861).jpg": "2026-12-14",
   "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14",
-  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-23",
-  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-23",
+  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-26",
+  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-26",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15",
   "Defensores del Chaco 6-10-2016 2.jpg": "2026-12-16",
   "Paraguay - Honduras - Amistoso junio2015 1.jpg": "2026-12-16",
@@ -7225,7 +7407,7 @@
   "GER München, Weinstraße 0001.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 02.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 01.jpg": "2026-12-17",
-  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-23",
+  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-26",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 26.JPG": "2026-12-17",
   "Manchester United Old Trafford.jpg": "2026-12-17",
   "Partridge Street, Old Trafford, Manchester, UK 02.jpg": "2026-12-17",
