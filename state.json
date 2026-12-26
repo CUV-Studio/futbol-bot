@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T20:40:38Z",
+ "updated_at": "2026-12-26T20:50:41Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T19:41:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.063259,
+  "ia_costo_lista_usd": 0.064817,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 80
+  "news_classified": 83
  },
  "tasks": {
   "maintenance": {
@@ -3319,19 +3319,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1d234-+sVj+k8f52Un9SNPOUlud1nptiE\"",
-   "modified": "Sat, 26 Dec 2026 20:39:46 GMT",
+   "etag": "W/\"1d234-t+LdhhlY9xrY0oEOfs8tBKpnZIA\"",
+   "modified": "Sat, 26 Dec 2026 20:47:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"249a-IDVUzmjtIFR1EfpHC7snboi86N0\"",
+   "etag": "W/\"248a-JFvjWThIM310sNJcVzD5xQ/cRnc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "marca": {
@@ -3339,15 +3339,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bf6a-IVxC+JnolGSI7/VAlNVtt5HUZpE\"",
+   "etag": "W/\"bf6a-NQFVa5hu7duDN2UPyvp7ulubn0M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "espn": {
@@ -3363,15 +3363,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4732-YnHl9Qrpw5IMQv4R4hL/42nSrfI\"",
+   "etag": "W/\"483a-iR3qVsWk9hONsl+CTKPXtvWNDlY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3379,7 +3379,7 @@
    "modified": "Sat, 26 Dec 2026 20:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3387,23 +3387,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"aefa-4LZf7saIHb8FHh6avSMAAaz7l5U\"",
-   "modified": "Sat, 26 Dec 2026 20:38:44 GMT",
+   "etag": "W/\"aefa-piDb88OgOiApi7OvKUjVOFJeIPo\"",
+   "modified": "Sat, 26 Dec 2026 20:44:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89cbc-qz9fHQOoAIo8wGKuvVQppmJyF+U\"",
-   "modified": "Sat, 26 Dec 2026 20:37:44 GMT",
+   "etag": "W/\"88de4-ZhVZRwAMUXEVFuOsSZ96vQVjfJU\"",
+   "modified": "Sat, 26 Dec 2026 20:46:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:40:34Z",
+   "last_try_at": "2026-12-26T20:50:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -3846,7 +3846,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -5578,16 +5578,6 @@
  },
  "publish_blocked_until": "2026-12-26T18:30:52Z",
  "recent_titles": [
-  {
-   "title": "Mercado de pases de Navidad: todos los refuerzos y las bajas para el 2027",
-   "at": "2026-12-24T20:40:56Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lalo Maradona recordó los últimos días de Diego: “Ya no era mi hermano”",
-   "at": "2026-12-24T20:40:56Z",
-   "status": "descartada"
-  },
   {
    "title": "El gesto navideño de Sebastián Villa en Colombia",
    "at": "2026-12-24T21:10:47Z",
@@ -7536,6 +7526,26 @@
   {
    "title": "Gomez unsure why he was asked to leave pitch",
    "at": "2026-12-26T20:29:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
+   "at": "2026-12-26T20:50:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Iraola: “Encontrarán la manera de justificarlo”",
+   "at": "2026-12-26T20:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+   "at": "2026-12-26T20:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De ser campeón con San Lorenzo y jugar en la Selección a ser el dueño de un bar en Río Cuarto",
+   "at": "2026-12-26T20:50:34Z",
    "status": "descartada"
   }
  ],
