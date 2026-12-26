@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T20:10:40Z",
+ "updated_at": "2026-12-26T20:20:38Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T19:41:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.060555,
+  "ia_costo_lista_usd": 0.061659,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 75
+  "news_classified": 77
  },
  "tasks": {
   "maintenance": {
@@ -3319,19 +3319,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1db0c-zD9kuFrAS4sEcQKcf1lfMryKiMo\"",
-   "modified": "Sat, 26 Dec 2026 20:02:37 GMT",
+   "etag": "W/\"1d234-GHKzNOEDmALC2uEcQa1rL/GINvY\"",
+   "modified": "Sat, 26 Dec 2026 20:18:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24b4-d6gfrzM3L2HZ/NbF7fl8kYuwsws\"",
+   "etag": "W/\"249a-7KQnmlUgX2eDnYecfJxAnZyVtvg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "marca": {
@@ -3339,15 +3339,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c00c-itZ24ORVGq7oy+rGatU20YGkosM\"",
+   "etag": "W/\"c01f-wVrngyHvpOg4D5XGl9Xc4Q3F0ss\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "espn": {
@@ -3363,15 +3363,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"47e5-4JeJm2T2Asev00rPx3p8wEYtmfI\"",
+   "etag": "W/\"47f4-w+FmbqljN/iVT/E6bweIoQ0y/ws\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3379,7 +3379,7 @@
    "modified": "Sat, 26 Dec 2026 20:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "bbc": {
@@ -3387,23 +3387,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"aefa-st4cdYPFYRNG1jxTg0QxjNchK2o\"",
-   "modified": "Sat, 26 Dec 2026 20:08:19 GMT",
+   "etag": "W/\"aefa-akN8Nv+rI3su4N/Iac78MBxxsIM\"",
+   "modified": "Sat, 26 Dec 2026 20:20:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8aa8e-Fd/MgRmuze8+XWDcRtV6HOXbJYI\"",
-   "modified": "Sat, 26 Dec 2026 20:10:07 GMT",
+   "etag": "W/\"8ae21-JR/kep+ihBZ01W/QIj+DsAPghww\"",
+   "modified": "Sat, 26 Dec 2026 20:17:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:10:37Z",
+   "last_try_at": "2026-12-26T20:20:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -3846,7 +3846,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 42,
+    "clasificacion": 43,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -7511,6 +7511,16 @@
   {
    "title": "Gerard Martín, la sorpresa para los niños en el Campus Àlex Cano",
    "at": "2026-12-26T20:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La jugada de Pochettino para salvar al Manchester United: ¿va por el delantero de la gran polémica del Mundial 2026?",
+   "at": "2026-12-26T20:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Crystal Palace vs. Arsenal, por la Premier League: día, horario, posibles formaciones y dónde ver",
+   "at": "2026-12-26T20:20:32Z",
    "status": "descartada"
   }
  ],
