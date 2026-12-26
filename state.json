@@ -7,12 +7,12 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.009288,
+  "ia_costo_lista_usd": 0.011171,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 14
+  "news_classified": 18
  },
  "tasks": {
   "maintenance": {
@@ -56,7 +56,7 @@
    "last_attempt_at": null
   },
   "monitor_08": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -763,7 +763,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -793,7 +793,6 @@
   "romerito-fifa-100": "2026-12-22",
   "pele-tres-mundiales": "2026-12-23",
   "chilavert-arquero-goleador": "2027-04-22",
-  "py-cerro-porteno-fichajes": "2026-12-23",
   "cafu-tres-finales": "2026-12-23",
   "real-madrid-cinco-copas-europa": "2026-12-24",
   "arsenal-invencibles": "2026-12-24",
@@ -2162,19 +2161,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2652f-Sfb8lXleSzxRBEDGlikrTrrOK0Y\"",
-   "modified": "Sat, 26 Dec 2026 10:50:37 GMT",
+   "etag": "W/\"25721-eCc7ZjWQGL9lh6yvSJZxTzlsMtU\"",
+   "modified": "Sat, 26 Dec 2026 11:00:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22ec-q+96IpeGJHH8XnKoKmma0tDcEAE\"",
+   "etag": "W/\"22ec-uzNPPzx2HJEgYJbRRXs0ODjGCaw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "marca": {
@@ -2182,15 +2181,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c928-ma6DLbzM4qsFCxmOK/Y1n5/xs7w\"",
+   "etag": "W/\"c928-y6auPBEval5KODFbYQyf7WVZELI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "espn": {
@@ -2206,23 +2205,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"46f5-anSRWC/PYG9cK+ptRynbzv9GKYM\"",
+   "etag": "W/\"46f4-aYQC+/pRY5/474ZPwDQBB3JW5jk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a107d7adb1fe02ecadfa36fc496dd0ff\"",
-   "modified": "Sat, 26 Dec 2026 10:31:00 GMT",
+   "etag": "W/\"ce5901b175ee14628530d32f88088069\"",
+   "modified": "Sat, 26 Dec 2026 11:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "bbc": {
@@ -2230,23 +2229,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-sd1XeyIxq4RlNxDZcOs40K+ZA3E\"",
-   "modified": "Sat, 26 Dec 2026 10:49:55 GMT",
+   "etag": "W/\"ce2a-hyDcRu2YQ+mh/MVdfDRAJEM+S0c\"",
+   "modified": "Sat, 26 Dec 2026 11:01:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"99b22-5TMx9f45qQOGN9IsD9lpL4ZkKLg\"",
-   "modified": "Sat, 26 Dec 2026 10:48:07 GMT",
+   "etag": "W/\"99b22-oAbGjpkYsmXItDEUQHTbMWx7rkQ\"",
+   "modified": "Sat, 26 Dec 2026 10:59:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:51:20Z",
+   "last_try_at": "2026-12-26T11:01:24Z",
    "alerted": false
   },
   "apf_news": {
@@ -2689,7 +2688,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 6
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -4408,11 +4407,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Tito Torres anuncia el cierre de su carrera futbolística",
-   "at": "2026-12-24T11:01:12Z",
-   "status": "descartada"
-  },
   {
    "title": "La Liga F acelera para cerrar la llegada de un nuevo inversor y podría anunciarlo en enero",
    "at": "2026-12-24T11:10:37Z",
@@ -6271,6 +6265,31 @@
   {
    "title": "Simeone: en Italia ven un dominó de fichas que afecta a Atlético, Juventus, Nápoles y Al-Hilal",
    "at": "2026-12-26T10:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad encara un mercado de invierno de mínimos con una sola ficha libre",
+   "at": "2026-12-26T11:01:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ferran Torres, fenómeno mundial",
+   "at": "2026-12-26T11:01:24Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pedri sigue cogiendo peso a nivel comercial",
+   "at": "2026-12-26T11:01:24Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético recupera valor, pero sigue lejos de la élite",
+   "at": "2026-12-26T11:01:24Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Problemas en el Levante",
+   "at": "2026-12-26T11:01:24Z",
    "status": "descartada"
   }
  ],
