@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T08:10:43Z",
+ "updated_at": "2026-12-26T08:20:32Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003566,
+  "ia_costo_lista_usd": 0.004351,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 5
+  "news_classified": 6
  },
  "tasks": {
   "maintenance": {
@@ -2007,19 +2007,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-KdZLOAbyZ+n61CMr5GwIUlnIyN0\"",
-   "modified": "Sat, 26 Dec 2026 08:09:06 GMT",
+   "etag": "W/\"27259-q2qP5wBQm6Z3QGDKel1x+8aBPOQ\"",
+   "modified": "Sat, 26 Dec 2026 08:18:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d1-RDWR6zaxE14NJa7ChMR2x1WPUE0\"",
+   "etag": "W/\"20d1-h+tcQ8ZXpgsY1C6vwj07PRwGo7A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "marca": {
@@ -2027,15 +2027,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c852-4xEBLSZIsA2Eikknr/+PnuX2c4U\"",
+   "etag": "W/\"c837-RobmqC+wSrzrS/nwwbufDvhk1K4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "espn": {
@@ -2051,15 +2051,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"456f-rag4AdgndlxeWpU9VQMSXb8mQTc\"",
+   "etag": "W/\"44c7-RFHiJqLnFlEDZMdEWFe8JJn72qc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2067,7 +2067,7 @@
    "modified": "Sat, 26 Dec 2026 08:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "bbc": {
@@ -2075,23 +2075,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-4i5ajgj43IhgojDBI4fcKT4eC9o\"",
-   "modified": "Sat, 26 Dec 2026 08:08:16 GMT",
+   "etag": "W/\"dc38-TXh00lVwMRKJECG/8WLUD2oCTQA\"",
+   "modified": "Sat, 26 Dec 2026 08:20:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"98cad-3v+4m4mWbCcYEKRpM0xfuLJ4Xbo\"",
-   "modified": "Sat, 26 Dec 2026 08:08:19 GMT",
+   "etag": "W/\"98cad-bGzZl258va0KT2lEXBPN3q/qjLY\"",
+   "modified": "Sat, 26 Dec 2026 08:15:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T08:10:40Z",
+   "last_try_at": "2026-12-26T08:20:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -2532,7 +2532,11 @@
  },
  "ai_quota": {
   "dia": "2026-12-26",
-  "usado": {},
+  "usado": {
+   "gemini-3.5-flash-lite": {
+    "clasificacion": 1
+   }
+  },
   "agotado": {},
   "eventos": {}
  },
@@ -6142,6 +6146,11 @@
   {
    "title": "Alemania se rinde a Carles Martínez : \"Algunos afirman que algún día superará al legendario Pep\"",
    "at": "2026-12-26T08:00:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
+   "at": "2026-12-26T08:20:29Z",
    "status": "descartada"
   }
  ],
