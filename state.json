@@ -511,13 +511,13 @@
   "HIST:leicester-campeon-2016:2026-12-25": {
    "dedupe_key": "HIST:leicester-campeon-2016:2026-12-25",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-25T17:02:57Z",
-   "updated_at": "2026-12-25T17:03:03Z",
+   "updated_at": "2026-12-26T00:19:20Z",
    "title": "El milagro del Leicester",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2026-12-25T18:30:00Z",
+   "expires_at": "2026-12-26T06:19:02Z",
    "topic_key": "leicester-campeon-2016",
    "entity": "club-leicester",
    "template": "historia",
@@ -598,14 +598,19 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18139995568651712",
+    "18139995589651712",
+    "18139995607651712",
+    "18139995631651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-25",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -617,11 +622,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "693d2b9172db",
    "approval_msg_id": null,
    "approval_sent_at": "2026-12-25T17:03:10Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-26T00:19:02Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -7195,7 +7200,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378646,
+ "tg_update_offset": 960378648,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -7383,7 +7388,7 @@
    "otro": 12
   },
   "bosquejo": {
-   "ok": 28,
+   "ok": 29,
    "foto": 1,
    "otro": 12
   },
