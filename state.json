@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T17:50:55Z",
+ "updated_at": "2026-12-26T18:01:56Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T17:17:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.043731,
+  "ia_costo_lista_usd": 0.045526,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 48
+  "news_classified": 52
  },
  "tasks": {
   "maintenance": {
@@ -41,9 +41,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
-   "last_attempt_at": "2026-12-25T18:00:42Z"
+   "last_attempt_at": "2026-12-26T18:00:56Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-25",
@@ -138,7 +138,7 @@
    "home": "Newcastle United",
    "away": "Manchester City",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-26",
    "data": {
@@ -192,7 +192,7 @@
    "date_py": "2026-12-26",
    "data": {
     "fixture_id": 10002494162,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-26T15:00:00Z",
     "hora_py": "12:00",
     "fecha_py": "sábado 26/12",
@@ -218,8 +218,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 4
     },
     "penalties": null,
     "women": false
@@ -241,7 +241,7 @@
    "date_py": "2026-12-26",
    "data": {
     "fixture_id": 10002494163,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-26T15:00:00Z",
     "hora_py": "12:00",
     "fecha_py": "sábado 26/12",
@@ -267,8 +267,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 0,
+     "away": 2
     },
     "penalties": null,
     "women": false
@@ -1471,6 +1471,62 @@
   }
  },
  "queue": [
+  {
+   "dedupe_key": "PREVIA:10002494161",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-26T19:45:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:10002494161",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-26T19:45:00Z",
+    "title": "Newcastle United vs Manchester City",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 10002494161,
+     "status": "NS",
+     "kickoff_utc": "2026-12-26T20:00:00Z",
+     "hora_py": "17:00",
+     "fecha_py": "sábado 26/12",
+     "date_py": "2026-12-26",
+     "venue": "St James Park",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 17",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 134777,
+      "name": "Newcastle United",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+     },
+     "away": {
+      "id": 133613,
+      "name": "Manchester City",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": null,
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 10002494161
+    }
+   }
+  },
   {
    "dedupe_key": "POST:10002494163",
    "pillar": "POST_PARTIDO",
@@ -2995,19 +3051,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"20999-q58GZUUQC3ODjHqtxRkyj90Irqw\"",
-   "modified": "Sat, 26 Dec 2026 17:50:41 GMT",
+   "etag": "W/\"20999-8uev5IGxh9cFIKm+GbqNjozWzpQ\"",
+   "modified": "Sat, 26 Dec 2026 17:59:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c2-B1Tfe9FaDloa1BWAC0p2boYg/h0\"",
+   "etag": "W/\"23c2-+46LhulEpuUKEEXtz3UnTPyN6e0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "marca": {
@@ -3015,15 +3071,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd2d-7+RnZXtuSsq5cb51urMmV8SmK9w\"",
+   "etag": "W/\"bd34-cT7hhkafMt2qZwhy2sdxsceqA0w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "espn": {
@@ -3039,23 +3095,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4594-GQvCoS6UiHsSWHA6cCq1Zv2uPKc\"",
+   "etag": "W/\"4507-VbGn3dDFjUM/hHfLDiGP1mml55w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"314898d681a6e5f0fa641a6c214f8bb5\"",
-   "modified": "Sat, 26 Dec 2026 17:30:13 GMT",
+   "etag": "W/\"b5749b33e0461edcfe8cc20cb6074a4e\"",
+   "modified": "Sat, 26 Dec 2026 18:00:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "bbc": {
@@ -3063,23 +3119,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b83d-tUUdr/zXYAw1BdJx0CzJUFiQpD4\"",
-   "modified": "Sat, 26 Dec 2026 17:48:09 GMT",
+   "etag": "W/\"b83d-0KV4rtmRsBn69UCsDORuGVtvC2o\"",
+   "modified": "Sat, 26 Dec 2026 18:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89c3a-ju5ht4M/CJTqIUbZuWbtoOJNY+A\"",
-   "modified": "Sat, 26 Dec 2026 17:49:04 GMT",
+   "etag": "W/\"87bdb-vQv39ZkLzFkz12P0CEoI6TvoFK8\"",
+   "modified": "Sat, 26 Dec 2026 18:00:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:50:50Z",
+   "last_try_at": "2026-12-26T18:01:51Z",
    "alerted": false
   },
   "apf_news": {
@@ -3522,7 +3578,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31,
+    "clasificacion": 32,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -5269,31 +5325,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "El Al Nassr responde al Real Madrid por Cristiano Ronaldo",
-   "at": "2026-12-24T18:01:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Falleció Georgina Melatini, figura argentina del surf adaptado",
-   "at": "2026-12-24T18:01:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Me marcho profundamente orgulloso del camino recorrido\"",
-   "at": "2026-12-24T18:01:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oblak, candidato a uno de los galardones del mes de diciembre en LaLiga",
-   "at": "2026-12-24T18:01:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De campeón de América a piloto: Abel Ferreira estrenó su kartcross con los colores del Palmeiras en Portugal",
-   "at": "2026-12-24T18:01:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Baja la afluencia del Heliodoro",
    "at": "2026-12-24T18:09:51Z",
@@ -7127,6 +7158,41 @@
   {
    "title": "Resumen y goles del Tottenham vs. Bournemouth de la jornada 17 de la Premier League",
    "at": "2026-12-26T17:50:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estos son las candidatos a mejor entrenador de América",
+   "at": "2026-12-26T18:01:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Girona y el Almería se interesan por Iker Losada",
+   "at": "2026-12-26T18:01:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-0: Ipswich y Brentford, sin goles en el Boxing Day",
+   "at": "2026-12-26T18:01:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vieri y Tassotti avisan a Endrick sobre su futuro",
+   "at": "2026-12-26T18:01:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Xavi Espart, ante el año de su vida: \"Si me lo dicen, me hubiera costado creérmelo\"",
+   "at": "2026-12-26T18:01:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Louzán avisa de nuevo a Marruecos: \"El Mundial 2030 pertenece al continente europeo\"",
+   "at": "2026-12-26T18:01:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cuando un tío abuelo de la reina Letizia marcó al Barça el día de Navidad",
+   "at": "2026-12-26T18:01:51Z",
    "status": "descartada"
   }
  ],
