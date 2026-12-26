@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T21:40:42Z",
+ "updated_at": "2026-12-26T21:51:06Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 5,
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 7,
+  "approvals_sent": 8,
   "news_classified": 89
  },
  "tasks": {
@@ -1902,75 +1902,182 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "RELATO:serie-a-perdio-brillo:2026-12-26": {
    "dedupe_key": "RELATO:serie-a-perdio-brillo:2026-12-26",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T21:50:39Z",
+   "updated_at": "2026-12-26T21:50:49Z",
+   "title": "Serie A: de dueña de Europa a mirar de lejos",
    "priority_score": 45,
-   "expires_at": "2026-12-26T22:00:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "RELATO:serie-a-perdio-brillo:2026-12-26",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 45,
-    "expires_at": "2026-12-26T22:00:00Z",
-    "title": "Serie A: de dueña de Europa a mirar de lejos",
-    "high": false,
-    "topic_key": "serie-a-perdio-brillo",
+   "expires_at": "2026-12-26T22:00:00Z",
+   "topic_key": "serie-a-perdio-brillo",
+   "entity": "liga-serie-a",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Serie A: de dueña de Europa a mirar de lejos",
+      "cuerpo": "Fue la liga que todo el mundo quería ver. ¿Qué pasó?",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La década dorada",
+      "cuerpo": "Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Hasta la final era italiana",
+      "cuerpo": "En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La última copa",
+      "cuerpo": "El último club italiano campeón de Europa fue el Inter, en 2010, ante el Bayern Múnich.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Cuatro finales perdidas",
+      "cuerpo": "Desde entonces perdió 4 finales: Juventus en 2015 y 2017, e Inter en 2023 y 2025, esta última 5-0 ante el PSG.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La selección, afuera",
+      "cuerpo": "Italia, 4 veces campeona del mundo, no jugó los Mundiales 2018, 2022 ni 2026.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El golpe de 2026",
+      "cuerpo": "El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "¿La Serie A puede volver a ser la mejor liga del mundo?",
+      "cuerpo": "Te leemos en comentarios",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📖 Serie A: de dueña de Europa a mirar de lejos\nFue la liga que todo el mundo quería ver. ¿Qué pasó?\n\n• Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.\n• En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.\n• El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1.\n\n💬 ¿La Serie A puede volver a ser la mejor liga del mundo?",
+    "hashtags": [
+     "ligas",
+     "historiasdelfutbol",
+     "futbol",
+     "futbolmundial",
+     "deportes",
+     "paraguay"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "formato": "relato",
+    "serie": "liga",
+    "serie_label": "Ligas en caída",
+    "tema": "Serie A: de dueña de Europa a mirar de lejos",
+    "gancho": "Fue la liga que todo el mundo quería ver. ¿Qué pasó?",
+    "pregunta": "¿La Serie A puede volver a ser la mejor liga del mundo?",
+    "facts": [
+     "Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.",
+     "En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.",
+     "El último club italiano campeón de Europa fue el Inter, en 2010, ante el Bayern Múnich.",
+     "Desde entonces perdió 4 finales: Juventus en 2015 y 2017, e Inter en 2023 y 2025, esta última 5-0 ante el PSG.",
+     "Italia, 4 veces campeona del mundo, no jugó los Mundiales 2018, 2022 ni 2026.",
+     "El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1."
+    ],
+    "titulos": [
+     "La década dorada",
+     "Hasta la final era italiana",
+     "La última copa",
+     "Cuatro finales perdidas",
+     "La selección, afuera",
+     "El golpe de 2026"
+    ],
+    "fuente": "Wikipedia, Sky Sports, Al Jazeera",
+    "urls": [
+     "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+     "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+     "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+     "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+     "https://www.skysports.com/football/news/23827/13526666/italy-miss-out-on-third-world-cup-in-a-row-after-penalties-defeat-to-bosn",
+     "https://www.aljazeera.com/amp/sports/2026/3/31/bosnia-and-herzegovina-dump-italy-out-of-world-cup-2026-qualifier"
+    ],
+    "fecha_datos": "",
+    "foto": null,
+    "equipo": null,
+    "equipos": [],
     "entity": "liga-serie-a",
-    "template": "historia",
-    "data": {
-     "formato": "relato",
-     "serie": "liga",
-     "serie_label": "Ligas en caída",
-     "tema": "Serie A: de dueña de Europa a mirar de lejos",
-     "gancho": "Fue la liga que todo el mundo quería ver. ¿Qué pasó?",
-     "pregunta": "¿La Serie A puede volver a ser la mejor liga del mundo?",
-     "facts": [
-      "Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.",
-      "En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.",
-      "El último club italiano campeón de Europa fue el Inter, en 2010, ante el Bayern Múnich.",
-      "Desde entonces perdió 4 finales: Juventus en 2015 y 2017, e Inter en 2023 y 2025, esta última 5-0 ante el PSG.",
-      "Italia, 4 veces campeona del mundo, no jugó los Mundiales 2018, 2022 ni 2026.",
-      "El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1."
-     ],
-     "titulos": [
-      "La década dorada",
-      "Hasta la final era italiana",
-      "La última copa",
-      "Cuatro finales perdidas",
-      "La selección, afuera",
-      "El golpe de 2026"
-     ],
-     "fuente": "Wikipedia, Sky Sports, Al Jazeera",
-     "urls": [
-      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
-      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
-      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
-      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
-      "https://www.skysports.com/football/news/23827/13526666/italy-miss-out-on-third-world-cup-in-a-row-after-penalties-defeat-to-bosn",
-      "https://www.aljazeera.com/amp/sports/2026/3/31/bosnia-and-herzegovina-dump-italy-out-of-world-cup-2026-qualifier"
-     ],
-     "fecha_datos": "",
-     "foto": null,
-     "equipo": null,
-     "equipos": [],
-     "entity": "liga-serie-a",
-     "fondos": [
-      "San Siro",
-      "Stadio Olimpico Rome",
-      "Juventus Stadium",
-      "Italy national football team"
-     ],
-     "topic_key": "serie-a-perdio-brillo"
-    },
-    "n_slides": 8,
-    "meta": {}
-   }
+    "fondos": [
+     "San Siro",
+     "Stadio Olimpico Rome",
+     "Juventus Stadium",
+     "Italy national football team"
+    ],
+    "topic_key": "serie-a-perdio-brillo"
+   },
+   "caption_ig": "📖 Serie A: de dueña de Europa a mirar de lejos\nFue la liga que todo el mundo quería ver. ¿Qué pasó?\n\n• Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.\n• En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.\n• El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1.\n\n💬 ¿La Serie A puede volver a ser la mejor liga del mundo?\n\n📰 Fuente: Wikipedia, Sky Sports, Al Jazeera\n\n#ligas #historiasdelfutbol #fútbol #futbolmundial #deportes #paraguay\n\n📷 Fotos (editadas): forzaq8 from kuwait; kuwait (CC BY 2.0, Wikimedia Commons); Roberto Pezzali, Francesco Prota, Gioele (CC BY-SA 2.0 it, Wikimedia Commons); Gabriele Barberis, Roberto Gearfil Lombardi (CC BY-SA 3.0 it, Wikimedia Commons); Валерий Дед (CC BY 3.0, Wikimedia Commons)",
+   "caption_fb": "📖 Serie A: de dueña de Europa a mirar de lejos\nFue la liga que todo el mundo quería ver. ¿Qué pasó?\n\n• Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.\n• En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.\n• El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1.\n\n💬 ¿La Serie A puede volver a ser la mejor liga del mundo?\n\n📰 Fuente: Wikipedia, Sky Sports, Al Jazeera\n\n#ligas #historiasdelfutbol #fútbol\n\n📷 Fotos (editadas): forzaq8 from kuwait; kuwait (CC BY 2.0, Wikimedia Commons); Roberto Pezzali, Francesco Prota, Gioele (CC BY-SA 2.0 it, Wikimedia Commons); Gabriele Barberis, Roberto Gearfil Lombardi (CC BY-SA 3.0 it, Wikimedia Commons); Валерий Дед (CC BY 3.0, Wikimedia Commons)",
+   "ref": "AF69",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_5.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_6.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_7.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_serie-a-perdio-brillo_2026-12-26/slide_8.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/1-1798321849.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/2-1798321851.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/3-1798321853.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/4-1798321855.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/5-1798321856.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/6-1798321858.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/7-1798321859.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/RELATO-serie-a-perdio-brillo-2026-12-26/8-1798321861.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "af696d27c7b1",
+   "approval_msg_id": 1905,
+   "approval_sent_at": "2026-12-26T21:51:06Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3395,19 +3502,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1c7d4-JhwVeFAFOD11sxqN4B3sEpYAB5c\"",
-   "modified": "Sat, 26 Dec 2026 21:39:47 GMT",
+   "etag": "W/\"1c7d4-cdLamzxP/RHOP0bv+IEDu6WJ3cU\"",
+   "modified": "Sat, 26 Dec 2026 21:49:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bf-xqE+j+JmI47pBPv+sLob0lkSXc0\"",
+   "etag": "W/\"231e-Z7lFkJ8X81jWRQhyCdS8k/CzSyM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "marca": {
@@ -3415,15 +3522,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c04b-NjTlZQFMewU1lN/JDmXBRsj2YWI\"",
+   "etag": "W/\"c046-Lwtda8iLG+VVcq1cn86DmMimBwQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "espn": {
@@ -3439,7 +3546,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "as_int": {
@@ -3447,7 +3554,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3455,7 +3562,7 @@
    "modified": "Sat, 26 Dec 2026 21:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "bbc": {
@@ -3463,23 +3570,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"a49a-RcJ+0b32rQQm8CkD89l6Sb6lxTo\"",
-   "modified": "Sat, 26 Dec 2026 21:40:38 GMT",
+   "etag": "W/\"a49a-Fdgp6EryskVuw6WqHLkPyah2faE\"",
+   "modified": "Sat, 26 Dec 2026 21:48:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8742e-3JUMcBV33hWl7Kep3XCVj6rXv1o\"",
-   "modified": "Sat, 26 Dec 2026 21:39:25 GMT",
+   "etag": "W/\"86945-GumFUoOepRGy6Rok6XbmBgMW0CU\"",
+   "modified": "Sat, 26 Dec 2026 21:47:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:40:37Z",
+   "last_try_at": "2026-12-26T21:50:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -7651,6 +7758,16 @@
    "title": "Asencio copa los focos en la inauguración de LaLiga Futures",
    "at": "2026-12-26T21:40:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Encuesta Olé: Arruabarrena es el mejor DT del 2026, por encima de Scaloni y Ponzio",
+   "at": "2026-12-26T21:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La psiquiatra que fue condenada por la muerte de Maradona cuestionó el fallo: \"Es totalmente injusto...\"",
+   "at": "2026-12-26T21:50:39Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8712,7 +8829,15 @@
   "MetLife Stadium, East Rutherford NJ.jpg": "2026-12-26",
   "Estadio da Luz, Lisbon.png": "2026-12-26",
   "Craven Cottage view from Johnny Haynes Stand.jpg": "2026-12-26",
-  "All Elite Wrestling CEO, GM and Head of Creative - Tony Khan.jpg": "2026-12-26"
+  "All Elite Wrestling CEO, GM and Head of Creative - Tony Khan.jpg": "2026-12-26",
+  "Juventus v Real Madrid, Champions League, Stadium, Turin, 2013.jpg": "2026-12-26",
+  "Juventus Stadium inauguration.jpg": "2026-12-26",
+  "Inside Juventus Stadium (3).jpg": "2026-12-26",
+  "Juventus Stadium (tribuna est).jpg": "2026-12-26",
+  "Juventus Stadium (Est).jpg": "2026-12-26",
+  "Juventus Stadium (seggiolini).jpg": "2026-12-26",
+  "Inside Juventus Stadium.jpg": "2026-12-26",
+  "Turin Juventus Stadium 1.jpg": "2026-12-26"
  },
  "visual_feedback": {
   "partido": {
