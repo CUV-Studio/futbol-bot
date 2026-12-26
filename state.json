@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T15:00:47Z",
+ "updated_at": "2026-12-26T15:10:53Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.023312,
+  "ia_costo_lista_usd": 0.024509,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 32
+  "news_classified": 34
  },
  "tasks": {
   "maintenance": {
@@ -2428,19 +2428,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2354b-ySK1euX6Ngb2ZpC1PtXtPEN3sI4\"",
-   "modified": "Sat, 26 Dec 2026 14:53:30 GMT",
+   "etag": "W/\"2354b-EPiJh1v4wcT4GN9GKPVq2eQ9m7I\"",
+   "modified": "Sat, 26 Dec 2026 15:07:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2318-a07ntYXzDqD2aZXjywH9QvoLf0g\"",
+   "etag": "W/\"2318-PBXlheD4koFQZD21JXNH6U5etig\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "marca": {
@@ -2448,15 +2448,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c4f8-LEio3/66JMceF4lZYhdDcWzb7X0\"",
+   "etag": "W/\"c58a-HqYYVF+KXi65BUKCjp8w+iSm4nA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "espn": {
@@ -2472,7 +2472,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "as_int": {
@@ -2480,15 +2480,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"9dd6513b64d5acc83ce80382d6ac255e\"",
-   "modified": "Sat, 26 Dec 2026 14:30:11 GMT",
+   "etag": "W/\"c3008accffa0ea32bb4137fd8fb55bba\"",
+   "modified": "Sat, 26 Dec 2026 15:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "bbc": {
@@ -2496,23 +2496,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"aeff-Yt532mx/kgmYr4UkFaInRaXmIbE\"",
-   "modified": "Sat, 26 Dec 2026 14:59:59 GMT",
+   "etag": "W/\"aeff-cDndyAYhAeloKdOdvB49dLuIyfY\"",
+   "modified": "Sat, 26 Dec 2026 15:05:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9c707-EpCPB1kWA8vNel9enlvho5YFbUI\"",
-   "modified": "Sat, 26 Dec 2026 14:54:09 GMT",
+   "etag": "W/\"9db21-mxyd5C/Q3hK3BOoyIbrocYf7S5I\"",
+   "modified": "Sat, 26 Dec 2026 15:08:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T15:00:40Z",
+   "last_try_at": "2026-12-26T15:10:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -2955,7 +2955,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 17,
+    "clasificacion": 19,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -4678,26 +4678,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Encuesta Olé: ¿Quién fue el mejor entrenador argentino del año?",
-   "at": "2026-12-24T15:00:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champions",
-   "at": "2026-12-24T15:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un equipo de la Premier League llega al Boxing Day sin entrenador",
-   "at": "2026-12-24T15:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oficial: Frank Darío Kudelka regresó a Talleres",
-   "at": "2026-12-24T15:10:33Z",
-   "status": "pendiente"
-  },
   {
    "title": "\"Como jugador, es un buen piloto\": el divertido cruce entre Paredes y Colapinto tras la despedida de Tevez",
    "at": "2026-12-24T15:19:49Z",
@@ -6496,6 +6476,31 @@
   {
    "title": "En el Olimpia de Francia, el fútbol casi no existe: Mbappé terminó noveno",
    "at": "2026-12-26T15:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fulham - Brighton, en directo: Premier League, hoy en vivo",
+   "at": "2026-12-26T15:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Prudencia y prioridad para las cesiones: así ha operado la Real Sociedad en los últimos mercados de invierno",
+   "at": "2026-12-26T15:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-0: Manzambi, el primer rey de este Boxing Day y Unai Emery derrota al Leeds",
+   "at": "2026-12-26T15:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rolfö: “Pasé de sufrir un aborto a jugar una final de la Champions y ganarla”",
+   "at": "2026-12-26T15:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Diomande vuelve a casa por Navidad",
+   "at": "2026-12-26T15:10:37Z",
    "status": "descartada"
   }
  ],
