@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T16:51:12Z",
+ "updated_at": "2026-12-26T17:01:14Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.036094,
+  "ia_costo_lista_usd": 0.038919,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
-  "news_classified": 44
+  "approvals_sent": 4,
+  "news_classified": 46
  },
  "tasks": {
   "maintenance": {
@@ -36,7 +36,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -86,7 +86,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1146,9 +1146,165 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092": {
+   "dedupe_key": "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T17:01:02Z",
+   "updated_at": "2026-12-26T17:01:06Z",
+   "title": "El Brighton de Diego Gómez golea y escala al segundo lugar de la Premier",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-26T22:56:02Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Brighton goleó 4-0 al Fulham",
+      "cuerpo": "El equipo de Diego Gómez se impuso de visitante y escala al segundo lugar de la Premier League.",
+      "dato_destacado": "4-0"
+     },
+     {
+      "titulo": "Goleada con protagonismo paraguayo",
+      "cuerpo": "Diego Gómez fue titular y salió a los 71 minutos. Jack Hinshelwood marcó dos goles, Charalampos Kostoulas anotó uno y Yasin Ayari cerró la cuenta.",
+      "dato_destacado": "Diego Gómez titular"
+     },
+     {
+      "titulo": "Segundo puesto en la tabla",
+      "cuerpo": "Brighton llegó a 33 puntos en la fecha 17, desplazando al Manchester City. El líder es el Arsenal con 37 unidades.",
+      "dato_destacado": "33 puntos"
+     }
+    ],
+    "caption": "Brighton goleó 4-0 al Fulham con Diego Gómez como titular y alcanzó el segundo puesto en la Premier League.\nEl paraguayo fue reemplazado a los 71 minutos por Yasin Ayari. Las Gaviotas llegaron a 33 unidades en el arranque de la fecha 17.",
+    "hashtags": [
+     "Brighton",
+     "DiegoGómez",
+     "PremierLeague",
+     "FútbolInglés",
+     "Fulham"
+    ],
+    "datos_usados": [
+     "Brighton goleó 4-0 al Fulham",
+     "Diego Gómez fue titular y salió a los 71 minutos",
+     "Goles de Jack Hinshelwood, Charalampos Kostoulas y Yasin Ayari",
+     "Brighton llegó a 33 puntos y es segundo en la Premier League"
+    ]
+   },
+   "data": {
+    "title": "El Brighton de Diego Gómez golea y escala al segundo lugar de la Premier",
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Brighton",
+     "Diego Gómez"
+    ],
+    "published": "2026-12-26T16:56:02Z",
+    "texto_fuente": "El Brighton, con el mundialista paraguayo Diego Alexander Gómez, goleó este sábado por 4-0 al Fulham, en Londres, para situarse de manera provisoria en el segundo puesto de la Premier League.\nEn el estadio Craven Cottage de la capital inglesa, el Brighton dio una demostración de la fuerza de su fútbol para vencer con claridad al local Fulham por 4-0 , en el inicio de la decimoséptima fecha de la Premier League .\nLea más : Paraguayos Gómez y Enciso entran en acción en la Premier League\nEl joven Jack Hinshelwood , de 21 años, se destacó en Las Gaviotas al señalar en los minutos 6 y 50, mientras que Charalampos Kostoulas (19) configuró con su conquista la goleada al 57, completando Yasin Ayari , al 90, la fiesta de Las Gaviotas.\nDiego Gómez fue titular, siendo reemplazado al 71 precisamente por el autor del cuarto tanto, Ayari.\nBrighton llegó a 33 puntos y desplazó del segundo lugar al Manchester City (31), que a las 17:00 (hora paraguaya) enfrenta al Newcaste. El líder de la competición es el Arsenal, que cuenta con 37 unidades.",
+    "fuente": "ABC Color",
+    "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/26/el-brighton-de-diego-gomez-golea-y-escala-al-segundo-lugar-de-la-premier/",
+    "women": false
+   },
+   "caption_ig": "Brighton goleó 4-0 al Fulham con Diego Gómez como titular y alcanzó el segundo puesto en la Premier League.\nEl paraguayo fue reemplazado a los 71 minutos por Yasin Ayari. Las Gaviotas llegaron a 33 unidades en el arranque de la fecha 17.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color\n\n#Brighton #DiegoGómez #PremierLeague #FútbolInglés #Fulham\n\n📷 Foto (editada): James Boyes from UK (CC BY 2.0) · Wikimedia Commons",
+   "caption_fb": "Brighton goleó 4-0 al Fulham con Diego Gómez como titular y alcanzó el segundo puesto en la Premier League.\nEl paraguayo fue reemplazado a los 71 minutos por Yasin Ayari. Las Gaviotas llegaron a 33 unidades en el arranque de la fecha 17.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: ABC Color\n\n#Brighton #DiegoGómez #PremierLeague\n\n📷 Foto (editada): James Boyes from UK (CC BY 2.0) · Wikimedia Commons",
+   "ref": "5566",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_8d7cd321484356ca6db7fd89392e548698f2c092/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_8d7cd321484356ca6db7fd89392e548698f2c092/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_8d7cd321484356ca6db7fd89392e548698f2c092/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/NEWS-8d7cd321484356ca6db7fd89392e548698f2c092/1-1798304467.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/NEWS-8d7cd321484356ca6db7fd89392e548698f2c092/2-1798304469.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/NEWS-8d7cd321484356ca6db7fd89392e548698f2c092/3-1798304470.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "55667ac13ead",
+   "approval_msg_id": 1867,
+   "approval_sent_at": "2026-12-26T17:01:14Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Diego Gómez"
+   ],
+   "fotos_preguntadas": [
+    "Diego Gómez"
+   ],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:mundial-2026-48:2026-12-26",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-26T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:mundial-2026-48:2026-12-26",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-26T18:30:00Z",
+    "title": "El primer Mundial con 48 selecciones",
+    "high": false,
+    "topic_key": "mundial-2026-48",
+    "entity": "mundial-2026",
+    "template": "historia",
+    "data": {
+     "tema": "El primer Mundial con 48 selecciones",
+     "facts": [
+      "La Copa del Mundo 2026 fue la primera con 48 selecciones.",
+      "Se jugó en tres países: Estados Unidos, México y Canadá.",
+      "Hasta Qatar 2022 participaban 32 selecciones."
+     ],
+     "fuente": "FIFA - Copa Mundial 2026",
+     "foto": null,
+     "equipo": null,
+     "equipos": [],
+     "entity": "mundial-2026",
+     "formato": "dato",
+     "fondos": [
+      "2026 FIFA World Cup",
+      "MetLife Stadium",
+      "Estadio Azteca"
+     ],
+     "topic_key": "mundial-2026-48"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2545,19 +2701,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23201-vvRps8tQU+F09X61EestEa6lau4\"",
-   "modified": "Sat, 26 Dec 2026 16:46:12 GMT",
+   "etag": "W/\"23b04-1MfDeB+T19jwppeFuLHJLGtAQY8\"",
+   "modified": "Sat, 26 Dec 2026 16:58:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2336-Hg+CHr+CZaDOosZo3gjOCtl8EEs\"",
+   "etag": "W/\"23aa-OXgeafGgfbfp2ZcgsN2uWdlxmaY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "marca": {
@@ -2565,15 +2721,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c00f-W5vKHZLkGbhjmUeb46YxJKRHjns\"",
+   "etag": "W/\"c01e-RpNKy+nrkovkqm6maKu0YBq1H0c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "espn": {
@@ -2589,15 +2745,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4691-9H1t3TMG8jzgU1wspg3OX3W8o+U\"",
+   "etag": "W/\"46e9-06OtxQcXI9WL7Kv2V84gFyxtssE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2605,7 +2761,7 @@
    "modified": "Sat, 26 Dec 2026 16:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "bbc": {
@@ -2613,23 +2769,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b7c3-WczzlOW2D4nJZj9qHnAj9iQmUVs\"",
-   "modified": "Sat, 26 Dec 2026 16:47:03 GMT",
+   "etag": "W/\"c0c6-UOHhuMp6K0+Kha0pMUk+m2CLWxg\"",
+   "modified": "Sat, 26 Dec 2026 16:58:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c955-1YEgnBbg2gYILFHVWKCOJGQJ5fU\"",
-   "modified": "Sat, 26 Dec 2026 16:47:38 GMT",
+   "etag": "W/\"8c955-sFharZbYpBZTc4EBruuza1/4Pko\"",
+   "modified": "Sat, 26 Dec 2026 16:59:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T16:51:10Z",
+   "last_try_at": "2026-12-26T17:00:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -3072,8 +3228,8 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 28,
-    "redaccion": 6
+    "clasificacion": 29,
+    "redaccion": 7
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -3295,33 +3451,6 @@
   }
  ],
  "ai_cache": {
-  "04827dbf75c88bf15bc0ce1c243add46ee5be246": {
-   "at": "2026-12-19T14:15:03.766372+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Manchester City vs Hull City",
-      "cuerpo": "English Premier League, Fecha 16. Se juega en el Etihad Stadium este sábado 19/12 a las 12:00.",
-      "dato_destacado": "12:00"
-     }
-    ],
-    "caption": "Manchester City recibe a Hull City este sábado 19/12 a las 12:00.\nEl cruce corresponde a la Fecha 16 de la English Premier League temporada 2026-2027.\nEl escenario confirmado para este encuentro es el Etihad Stadium.",
-    "hashtags": [
-     "ManchesterCity",
-     "HullCity",
-     "PremierLeague",
-     "EtihadStadium",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Equipos: Manchester City vs Hull City",
-     "Competición: English Premier League, Fecha 16, temporada 2026-2027",
-     "Estadio: Etihad Stadium",
-     "Fecha y hora: sábado 19/12 a las 12:00"
-    ]
-   }
-  },
   "5e7261e682c954ca37884550e31ff81cbfdcae13": {
    "at": "2026-12-19T15:47:55.153556+00:00",
    "pieza": {
@@ -4792,25 +4921,47 @@
      "Apertura 2027 arranca el viernes 29 de enero"
     ]
    }
+  },
+  "73053a9c338b2f53ccdb65e7bf8a0869212e5fdf": {
+   "at": "2026-12-26T17:01:02.249867+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Brighton goleó 4-0 al Fulham",
+      "cuerpo": "El equipo de Diego Gómez se impuso de visitante y escala al segundo lugar de la Premier League.",
+      "dato_destacado": "4-0"
+     },
+     {
+      "titulo": "Goleada con protagonismo paraguayo",
+      "cuerpo": "Diego Gómez fue titular y salió a los 71 minutos. Jack Hinshelwood marcó dos goles, Charalampos Kostoulas anotó uno y Yasin Ayari cerró la cuenta.",
+      "dato_destacado": "Diego Gómez titular"
+     },
+     {
+      "titulo": "Segundo puesto en la tabla",
+      "cuerpo": "Brighton llegó a 33 puntos en la fecha 17, desplazando al Manchester City. El líder es el Arsenal con 37 unidades.",
+      "dato_destacado": "33 puntos"
+     }
+    ],
+    "caption": "Brighton goleó 4-0 al Fulham con Diego Gómez como titular y alcanzó el segundo puesto en la Premier League.\nEl paraguayo fue reemplazado a los 71 minutos por Yasin Ayari. Las Gaviotas llegaron a 33 unidades en el arranque de la fecha 17.",
+    "hashtags": [
+     "Brighton",
+     "DiegoGómez",
+     "PremierLeague",
+     "FútbolInglés",
+     "Fulham"
+    ],
+    "datos_usados": [
+     "Brighton goleó 4-0 al Fulham",
+     "Diego Gómez fue titular y salió a los 71 minutos",
+     "Goles de Jack Hinshelwood, Charalampos Kostoulas y Yasin Ayari",
+     "Brighton llegó a 33 puntos y es segundo en la Premier League"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "Carlos Sainz y la entrada de Rafa Nadal en la Junta Directiva del Real Madrid: \"Va a ayudar a que el Real Madrid sea mejor cada día\"",
-   "at": "2026-12-24T17:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fórmula 1: promocionó a Franco Colapinto en Williams y podría perder su puesto en 2027",
-   "at": "2026-12-24T17:00:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia lamenta la partida de un símbolo de la institución",
-   "at": "2026-12-24T17:00:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Argentina hizo historia en el circuito challenger  2026 y Facundo Díaz Acosta fue el gran protagonista",
    "at": "2026-12-24T17:11:30Z",
@@ -6600,6 +6751,36 @@
    "title": "Borja Iglesias, operación derbi",
    "at": "2026-12-26T16:50:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
+   "at": "2026-12-26T17:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Surgió en Racing, jugó en la Selección, participó de los Juegos Olímpicos y fue presentado como refuerzo en Deportivo Madryn",
+   "at": "2026-12-26T17:00:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Garnacho wants to leave Villa in January - Emery",
+   "at": "2026-12-26T17:00:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Brighton de Diego Gómez golea y escala al segundo lugar de la Premier",
+   "at": "2026-12-26T17:00:51Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El Brighton de Diego Gómez golea y escala al segundo lugar de la Premier",
+   "at": "2026-12-26T17:00:46Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El Lobo Cordone vuelve a dirigir a Alem y tendrá su tercer ciclo al mando del club en el que se retiró",
+   "at": "2026-12-26T17:00:46Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7408,7 +7589,18 @@
  },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "fotos_pedidas": {},
+ "fotos_pedidas": {
+  "1868": {
+   "job": "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092",
+   "persona": "Diego Gómez",
+   "at": "2026-12-26T17:01:14Z"
+  },
+  "1867": {
+   "job": "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092",
+   "persona": "Diego Gómez",
+   "at": "2026-12-26T17:01:14Z"
+  }
+ },
  "fotos_orden": {},
  "fotos_lote": {
   "folder": "cerro-porteno",
@@ -7466,8 +7658,8 @@
   },
   "diego-gomez": {
    "name": "Diego Gómez",
-   "count": 1,
-   "last": "2026-12-20"
+   "count": 2,
+   "last": "2026-12-26"
   },
   "alicia-bobadilla": {
    "name": "Alicia Bobadilla",
