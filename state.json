@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T12:00:42Z",
+ "updated_at": "2026-12-26T12:10:46Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013036,
+  "ia_costo_lista_usd": 0.013752,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 21
+  "news_classified": 22
  },
  "tasks": {
   "maintenance": {
@@ -2175,19 +2175,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2494c-5+ICM+aFfyebfXcGHuwfzTpsTNI\"",
-   "modified": "Sat, 26 Dec 2026 11:59:17 GMT",
+   "etag": "W/\"2494c-S3THPC+rHOg9OqkwY0ICU3QXPkA\"",
+   "modified": "Sat, 26 Dec 2026 12:06:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d7-FVuR25zWR9xIGT4I8zbitY5SU7I\"",
+   "etag": "W/\"2395-p15gUmvvbbB0x63LbMaQtjJTZH8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "marca": {
@@ -2195,15 +2195,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c998-/d1MJOLwRFysCoQyYDrqswyc4Tc\"",
+   "etag": "W/\"ca7c-w9R79HeGIycsaeNZ/Kpi0MdOR38\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "espn": {
@@ -2219,7 +2219,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "as_int": {
@@ -2227,15 +2227,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"dc22a9a3de7f397ede58644da9b84071\"",
-   "modified": "Sat, 26 Dec 2026 11:30:14 GMT",
+   "etag": "W/\"50d6e30d4c5d3222c813ed297ce6ec2a\"",
+   "modified": "Sat, 26 Dec 2026 12:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "bbc": {
@@ -2243,23 +2243,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c2ca-TMpoSz5XvwligbP7WOZ2UDZDwa4\"",
-   "modified": "Sat, 26 Dec 2026 12:00:02 GMT",
+   "etag": "W/\"c2ca-rI6a3pIixO2cBdi43MHi73LMkgo\"",
+   "modified": "Sat, 26 Dec 2026 12:09:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9cc77-2IsSqaVX/UsEH+zigwcz1vpkJs8\"",
-   "modified": "Sat, 26 Dec 2026 11:59:38 GMT",
+   "etag": "W/\"9cc77-zkIU131iNYgqfSBViRqgqTjxRfc\"",
+   "modified": "Sat, 26 Dec 2026 12:09:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T12:00:40Z",
+   "last_try_at": "2026-12-26T12:10:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -2702,7 +2702,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 9
+    "clasificacion": 10
    }
   },
   "agotado": {},
@@ -4422,26 +4422,6 @@
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
   {
-   "title": "¿Olise al Real Madrid? El bombazo que pronostican desde Alemania",
-   "at": "2026-12-24T12:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Liverpool favour Fajardo as new technical director",
-   "at": "2026-12-24T12:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bellingham elige al mejor futbolista con el que ha jugado",
-   "at": "2026-12-24T12:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "García Plaza, nominado al mejor entrenador en diciembre",
-   "at": "2026-12-24T12:10:40Z",
-   "status": "descartada"
-  },
-  {
    "title": "El Rayo protege el césped de su estadio del frío antes de la San Silvestre",
    "at": "2026-12-24T12:10:43Z",
    "status": "descartada"
@@ -4459,11 +4439,6 @@
   {
    "title": "Santiago Lencina, amonestado por mostrar una camiseta",
    "at": "2026-12-24T12:10:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Caminero: \"Simeone se ha ganado el derecho a ser escuchado\"",
-   "at": "2026-12-24T12:10:40Z",
    "status": "descartada"
   },
   {
@@ -6269,6 +6244,31 @@
   {
    "title": "Sabalenka remonta a Rybakina, cumple su revancha y alcanza la final de \"The Six\"",
    "at": "2026-12-26T11:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Buendía, titular en el Aston Villa por el primer partido del Boxing Day de la Premier League",
+   "at": "2026-12-26T12:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Trent no pierde el tiempo en vacaciones",
+   "at": "2026-12-26T12:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El vídeo del año ha llegado a cinco días de que termine: el narrador casi ‘muere’ de la risa",
+   "at": "2026-12-26T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad renueva hasta 2030 a la mayor joya de Zubieta",
+   "at": "2026-12-26T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se habla mucho de Olise y el Real Madrid y aparece junto a Camavinga",
+   "at": "2026-12-26T12:10:41Z",
    "status": "descartada"
   }
  ],
