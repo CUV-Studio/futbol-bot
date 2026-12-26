@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T23:50:46Z",
+ "updated_at": "2026-12-26T00:02:26Z",
  "daily": {
   "date_py": "2026-12-25",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.04265,
+  "ia_costo_lista_usd": 0.045762,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1,
+  "approvals_sent": 2,
   "news_classified": 64
  },
  "tasks": {
@@ -101,7 +101,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-24",
+   "last_done_date_py": "2026-12-25",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -621,6 +621,128 @@
    "approval_token": "693d2b9172db",
    "approval_msg_id": null,
    "approval_sent_at": "2026-12-25T17:03:10Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
+  },
+  "HIST:azteca-dos-finales:2026-12-25": {
+   "dedupe_key": "HIST:azteca-dos-finales:2026-12-25",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T00:02:08Z",
+   "updated_at": "2026-12-26T00:02:16Z",
+   "title": "El estadio de dos finales del mundo",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-26T01:30:00Z",
+   "topic_key": "azteca-dos-finales",
+   "entity": "estadio-azteca",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "¿Qué estadio albergó dos finales mundiales?",
+      "cuerpo": "Un escenario icónico que definió dos ediciones de la Copa del Mundo.",
+      "dato_destacado": "2 finales"
+     },
+     {
+      "titulo": "Sede de 1970 y 1986",
+      "cuerpo": "El Estadio Azteca, ubicado en Ciudad de México, albergó los partidos decisivos en ambas citas mundiales.",
+      "dato_destacado": "Estadio Azteca"
+     },
+     {
+      "titulo": "La consagración de Brasil",
+      "cuerpo": "En la final del Mundial 1970, Brasil derrotó 4-1 a Italia sobre este césped.",
+      "dato_destacado": "4-1"
+     },
+     {
+      "titulo": "El festejo de Argentina",
+      "cuerpo": "En la definición de 1986, Argentina se impuso 3-2 sobre Alemania Federal.",
+      "dato_destacado": "3-2"
+     }
+    ],
+    "caption": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.",
+    "hashtags": [
+     "EstadioAzteca",
+     "Mundial1970",
+     "Mundial1986",
+     "CopaMundial",
+     "Brasil",
+     "Argentina"
+    ],
+    "datos_usados": [
+     "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986",
+     "En 1970 Brasil le ganó la final a Italia 4-1",
+     "En 1986 Argentina le ganó la final a Alemania Federal 3-2"
+    ]
+   },
+   "data": {
+    "tema": "El estadio de dos finales del mundo",
+    "facts": [
+     "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986.",
+     "En 1970 Brasil le ganó la final a Italia 4-1.",
+     "En 1986 Argentina le ganó la final a Alemania Federal 3-2."
+    ],
+    "fuente": "FIFA - historial de la Copa Mundial",
+    "foto": null,
+    "equipo": null,
+    "equipos": [],
+    "entity": "estadio-azteca",
+    "formato": "dato",
+    "fondos": [
+     "Estadio Azteca",
+     "1986 FIFA World Cup final",
+     "1970 FIFA World Cup final"
+    ],
+    "topic_key": "azteca-dos-finales"
+   },
+   "caption_ig": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.\n\n🔖 Guardalo para después.\n\n#EstadioAzteca #Mundial1970 #Mundial1986 #CopaMundial #Brasil #Argentina\n\n📷 Fotos (editadas): Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri, User:Dufo Map from Image:BlankMap-World-1970.png (CC BY 3.0); autor desconocido (Public domain); Smurrayinchester (CC BY-SA 3.0) · Wikimedia Commons",
+   "caption_fb": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.\n\n🔖 Guardalo para después.\n\n#EstadioAzteca #Mundial1970 #Mundial1986\n\n📷 Fotos (editadas): Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri, User:Dufo Map from Image:BlankMap-World-1970.png (CC BY 3.0); autor desconocido (Public domain); Smurrayinchester (CC BY-SA 3.0) · Wikimedia Commons",
+   "ref": "8EAD",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/1-1798243336.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/2-1798243338.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/3-1798243340.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/4-1798243341.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "8ead12453e6c",
+   "approval_msg_id": 1840,
+   "approval_sent_at": "2026-12-26T00:02:26Z",
    "approval_decided_at": null,
    "visual_source": "bosquejo",
    "reject_reason": "",
@@ -1995,19 +2117,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-P7Smoaiz9ny2pu8okl+v75iIIrw\"",
-   "modified": "Fri, 25 Dec 2026 23:48:14 GMT",
+   "etag": "W/\"27259-UoC7amkIB52VQiE/Bv19kfzxaAg\"",
+   "modified": "Fri, 25 Dec 2026 23:57:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2207-5iUHnePvXcBxQ7P1hovi2qyv2RY\"",
+   "etag": "W/\"2207-2AkSIx1j9GW3zS+MVnhZpSQr8OY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "marca": {
@@ -2015,7 +2137,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "as": {
@@ -2023,7 +2145,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "espn": {
@@ -2039,15 +2161,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4469-ebuE0IsHeXHnhNIupJbRi2w9s3Y\"",
+   "etag": "W/\"4555-kQorJXqRFkLxx+xEhckPVU01t/E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2055,7 +2177,7 @@
    "modified": "Fri, 25 Dec 2026 23:30:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "bbc": {
@@ -2063,23 +2185,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-YVy8HR8po4vSV+cv0IBBqsvVBzs\"",
-   "modified": "Fri, 25 Dec 2026 23:47:46 GMT",
+   "etag": "W/\"dc38-ko5O3WCi+oFnWgw1JgvSJvqWiF8\"",
+   "modified": "Fri, 25 Dec 2026 23:57:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"a8d28-JZBD2XlvwKvqMHD1/jXKU7vUzMc\"",
-   "modified": "Fri, 25 Dec 2026 23:48:15 GMT",
+   "etag": "W/\"a8a4b-dwZ5/KrNogUme2bPbNYe8SJlMPs\"",
+   "modified": "Fri, 25 Dec 2026 23:59:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-25T23:50:42Z",
+   "last_try_at": "2026-12-26T00:00:52Z",
    "alerted": false
   },
   "apf_news": {
@@ -2526,7 +2648,7 @@
     "redaccion": 1
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 3
    }
   },
   "agotado": {},
@@ -2729,47 +2851,6 @@
   }
  ],
  "ai_cache": {
-  "d9178b3b365afb6ec7f8e71caa9e5d3642798a7d": {
-   "at": "2026-12-19T00:01:43.651103+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres veces campeón",
-      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
-      "dato_destacado": "1958, 1962 y 1970"
-     },
-     {
-      "titulo": "Récord histórico",
-      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
-      "dato_destacado": "Único jugador"
-     },
-     {
-      "titulo": "Gloria con 17 años",
-      "cuerpo": "En 1958 fue campeón con la selección brasileña a esa edad.",
-      "dato_destacado": "17 años"
-     },
-     {
-      "titulo": "Legado mundial",
-      "cuerpo": "Su historia quedó marcada en los torneos de 1958, 1962 y 1970.",
-      "dato_destacado": "FIFA"
-     }
-    ],
-    "caption": "Pelé es el único futbolista que ganó tres Mundiales como jugador con Brasil.\nGanó los torneos de 1958, 1962 y 1970, siendo campeón en 1958 con 17 años. ⚽",
-    "hashtags": [
-     "Pelé",
-     "Brasil",
-     "CopaDelMundo",
-     "FútbolMundial",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
-     "Es el único futbolista que ganó tres Mundiales como jugador",
-     "En 1958 fue campeón con 17 años"
-    ]
-   }
-  },
   "839e91ea4ee5d8876501703a778f5c4450b12e45": {
    "at": "2026-12-19T02:01:39.262595+00:00",
    "pieza": {
@@ -4226,15 +4307,52 @@
      "La temporada anterior había peleado por no descender"
     ]
    }
+  },
+  "ad7bfaf8ea01a7bcde3175f2f7e81eff69066b26": {
+   "at": "2026-12-26T00:02:08.870426+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "¿Qué estadio albergó dos finales mundiales?",
+      "cuerpo": "Un escenario icónico que definió dos ediciones de la Copa del Mundo.",
+      "dato_destacado": "2 finales"
+     },
+     {
+      "titulo": "Sede de 1970 y 1986",
+      "cuerpo": "El Estadio Azteca, ubicado en Ciudad de México, albergó los partidos decisivos en ambas citas mundiales.",
+      "dato_destacado": "Estadio Azteca"
+     },
+     {
+      "titulo": "La consagración de Brasil",
+      "cuerpo": "En la final del Mundial 1970, Brasil derrotó 4-1 a Italia sobre este césped.",
+      "dato_destacado": "4-1"
+     },
+     {
+      "titulo": "El festejo de Argentina",
+      "cuerpo": "En la definición de 1986, Argentina se impuso 3-2 sobre Alemania Federal.",
+      "dato_destacado": "3-2"
+     }
+    ],
+    "caption": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.",
+    "hashtags": [
+     "EstadioAzteca",
+     "Mundial1970",
+     "Mundial1986",
+     "CopaMundial",
+     "Brasil",
+     "Argentina"
+    ],
+    "datos_usados": [
+     "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986",
+     "En 1970 Brasil le ganó la final a Italia 4-1",
+     "En 1986 Argentina le ganó la final a Alemania Federal 3-2"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "La emotiva carta de despedida de Rodrigo Rey tras su salida de Independiente",
-   "at": "2026-12-24T00:00:43Z",
-   "status": "descartada"
-  },
   {
    "title": "Lautaro Salazar, de un aro improvisado en el monte a debutar en Liga Argentina",
    "at": "2026-12-24T00:07:15Z",
@@ -6234,6 +6352,11 @@
    "title": "Portada de MD Bizkaia-Araba de hoy sábado",
    "at": "2026-12-25T23:40:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Hermoso, giro de guión",
+   "at": "2026-12-26T00:00:56Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7247,7 +7370,11 @@
   "Bernabéu-Madrid-Valladolid-09.jpg": "2026-12-24",
   "A6-EES@PEK (20160426152323).jpg": "2026-12-24",
   "A6-EES@PEK (20160426152321).jpg": "2026-12-24",
-  "Arsenal Stadium interior North Bank.jpg": "2026-12-24"
+  "Arsenal Stadium interior North Bank.jpg": "2026-12-24",
+  "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (5).jpg": "2026-12-25",
+  "Burruchaga v germany.jpg": "2026-12-25",
+  "Qualification for the 1970 FIFA World Cup.png": "2026-12-25",
+  "FIFA World cup hosts.png": "2026-12-25"
  },
  "visual_feedback": {
   "partido": {
