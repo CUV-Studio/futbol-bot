@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-26T22:01:38Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.072739,
+  "ia_costo_lista_usd": 0.075239,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 93
+  "news_classified": 94
  },
  "tasks": {
   "maintenance": {
@@ -132,14 +132,14 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-26T22:20:58Z",
+   "last_poll_at": "2026-12-26T22:30:07Z",
    "kickoff_utc": "2026-12-26T20:00:00Z",
    "status": "FT",
    "home": "Newcastle United",
    "away": "Manchester City",
    "finished_seen_at": "2026-12-26T22:20:58Z",
    "previa": "PUBLISHED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-26",
    "data": {
     "fixture_id": 10002494161,
@@ -2084,9 +2084,257 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494161": {
+   "dedupe_key": "POST:10002494161",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-26T22:30:25Z",
+   "updated_at": "2026-12-26T22:30:47Z",
+   "title": "Newcastle United 1-2 Manchester City",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-27T04:20:58Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Newcastle 1 - 2 Manchester City",
+      "cuerpo": "Triunfo visitante en St James Park por la fecha 17 de la Premier League.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "Goles y emociones",
+      "cuerpo": "Erling Haaland, Jacob Murphy y Jérémy Doku marcaron en la primera mitad del encuentro.",
+      "dato_destacado": "17, 41 y 44"
+     },
+     {
+      "titulo": "Posiciones en la tabla",
+      "cuerpo": "Manchester City quedó en el tercer puesto con 31 puntos tras este compromiso.",
+      "dato_destacado": "3° puesto"
+     }
+    ],
+    "caption": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.",
+    "hashtags": [
+     "ManchesterCity",
+     "NewcastleUnited",
+     "PremierLeague",
+     "ErlingHaaland",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Newcastle United 1 - 2 Manchester City",
+     "Goles de Erling Haaland, Jacob Murphy y Jérémy Doku",
+     "Manchester City tercero con 31 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494161,
+    "status": "FT",
+    "kickoff_utc": "2026-12-26T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "sábado 26/12",
+    "date_py": "2026-12-26",
+    "venue": "St James Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 134777,
+     "name": "Newcastle United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+    },
+    "away": {
+     "id": 133613,
+     "name": "Manchester City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "17",
+      "type": "goal",
+      "player": "Erling Haaland",
+      "team": "away",
+      "assist": "Joško Gvardiol"
+     },
+     {
+      "minute": "41",
+      "type": "goal",
+      "player": "Jacob Murphy",
+      "team": "home"
+     },
+     {
+      "minute": "44",
+      "type": "goal",
+      "player": "Jérémy Doku",
+      "team": "away",
+      "assist": "Erling Haaland"
+     }
+    ],
+    "yellows": [],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 37,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 33,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 31,
+      "played": 16,
+      "highlight": true
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 29,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Aston Villa",
+      "team_id": 133601,
+      "points": 28,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#ManchesterCity #NewcastleUnited #PremierLeague #ErlingHaaland #FútbolInglés",
+   "caption_fb": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#ManchesterCity #NewcastleUnited #PremierLeague",
+   "ref": "4E07",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494161/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494161/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494161/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494161/1-1798324228.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494161/2-1798324230.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494161/3-1798324232.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18140304559651712",
+    "18140304649651712",
+    "18140304694651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-26",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "4e07e29928f2",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-26T22:30:33Z",
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:55a933668ddc40bbd4b8f82e739c242d95a4902b",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-27T04:15:54Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:55a933668ddc40bbd4b8f82e739c242d95a4902b",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-27T04:15:54Z",
+    "title": "Doku redime a Donnarumma",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Doku redime a Donnarumma",
+     "summary": "Un nuevo error del italiano pudo costarle caro al Manchester City, que vio perder su ventaja cuando su portero regaló el balón a Murphy. Doku volvió a poner por delante al City dos minutos más tarde para ganar el duelo y redimir a su compañero.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Manchester City",
+      "Newcastle",
+      "Gianluigi Donnarumma",
+      "Jérémy Doku"
+     ],
+     "published": "2026-12-26T22:15:54Z",
+     "texto_fuente": "Un nuevo error del italiano pudo costarle caro al Manchester City, que vio perder su ventaja cuando su portero regaló el balón a Murphy.\nUn nuevo error del italiano pudo costarle caro al Manchester City, que vio perder su ventaja cuando su portero regaló el balón a Murphy. Doku volvió a poner por delante al City dos minutos más tarde para ganar el duelo y redimir a su compañero.\nCuestionado en su distribución, Donnarumma le costó un gol a su equipo en la última jornada , frente al Hull City . No pareció aprender del error. Ante el Newcastle volvió a ser castigado después de entregar un balón directamente a Murphy , que aprovechó la tesitura para empatar el partido. Fue el segundo regaló que Donnarumma ofreció a los geordies , aunque Barnes no supo aprovechar el primero de ellos. Doku redimió al portero italiano restableciendo la ventaja del Manchester City dos minutos más tarde. Haaland abrió la lata tras el primer cuarto de hora, y pese a la insistencia de las urracas en el segundo tiempo, los mancunianos retomaron el control en los minutos finales para dormir el partido, afianzarse en el segundo puesto y ponerse a tres puntos del Arsenal, que el domingo visita al Crystal Palace .\nEstuvo más despierto el Newcastle en el tramo inicial, empujando al City atrás. Sin embargo, se durmió en el minuto 17, y Haaland los castigó . Recuperando el esférico en el centro del campo, y mientras sus compañeros movían el balón, el noruego aprovechó la pasividad local para acercarse a la frontal. Allí recibió de Gvardiol antes de plantarse ante Hornícek y abrir la lata. Como demostró con su carrera hacia el área rival, Haaland está intratable. Marcó por séptimo partido consecutivo , cerrando de paso una etapa de cuatro años sin batir a las urracas.\nÉstas no se vinieron abajo. Aceptaron el reto, y empezó un duelo físico y concentrado en el centro del campo. Se sucedieron los parones y las quejas. Ganaba en confianza el Newcastle , se desquiciaba el City . Especialmente cuando Donnarumma trató de picar un balón a un compañero y acabó entregándoselo a Barnes . Aunque detuvo el disparo del inglés, el italiano declinó aprender la lección. Y terminó liándola, otra vez. Salió a por un balón colgado en su área, y cuando lo atrapó, lo mandó con la mano directamente a las botas de Murphy . El inglés no se lo pensó dos veces y picó el esférico por encima del guardameta para empatar el partido.\nSe echó las manos a la cara Donnarumma , mientras recibía los ánimos de sus compañeros. Dos",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3527,19 +3775,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1c7d4-tMfz2f6hMCd1boW0X4XoOtgMu5o\"",
-   "modified": "Sat, 26 Dec 2026 22:18:14 GMT",
+   "etag": "W/\"211ec-D6Xsfe4mm1c7oCC4EpRkX8xEMNs\"",
+   "modified": "Sat, 26 Dec 2026 22:29:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2391-hkDzxTgvYva4/cv7Ip7qPTHGPzU\"",
+   "etag": "W/\"2391-cWMem0DEOkCOWnjMWozWY/vOijQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "marca": {
@@ -3547,15 +3795,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c054-sYrLo4wK/2O9S559vgsUgJrigVk\"",
+   "etag": "W/\"c087-lihcguVUo1d8kjohhxoU9Y0xIeU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "espn": {
@@ -3571,15 +3819,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4975-BUNGT4JvXGBWgIaQeQKyMQCfc50\"",
+   "etag": "W/\"4b05-L6I/BlzT1NoNhWv+7t9SARYA/xg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3587,7 +3835,7 @@
    "modified": "Sat, 26 Dec 2026 22:01:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "bbc": {
@@ -3595,23 +3843,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"a49a-npt0ttEtOO8AW9pxP1Ppgg2t8Wg\"",
-   "modified": "Sat, 26 Dec 2026 22:20:16 GMT",
+   "etag": "W/\"a49a-D9RlPOBOF2A0KXh0UBPzvnhpra0\"",
+   "modified": "Sat, 26 Dec 2026 22:25:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86a05-fID6Kvhu0JvDNcC/Y/Hz8/quWgI\"",
-   "modified": "Sat, 26 Dec 2026 22:16:56 GMT",
+   "etag": "W/\"86a05-yNu/2RTgQiGdFzlzuSCUC4NzK9w\"",
+   "modified": "Sat, 26 Dec 2026 22:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T22:20:58Z",
+   "last_try_at": "2026-12-26T22:30:14Z",
    "alerted": false
   },
   "apf_news": {
@@ -4054,8 +4302,8 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 54,
-    "redaccion": 12
+    "clasificacion": 55,
+    "redaccion": 13
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -4277,46 +4525,6 @@
   }
  ],
  "ai_cache": {
-  "1690aa3f0012a971f2b5a0d6d5a6413ce1a7801a": {
-   "at": "2026-12-19T19:01:22.364366+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Espanyol venció 2-0 a Valencia",
-      "cuerpo": "Triunfo con valla invicta para la visita en el Estadio de Mestalla.",
-      "dato_destacado": "0-2"
-     },
-     {
-      "titulo": "Ventaja en la primera mitad",
-      "cuerpo": "Los goles llegaron antes del descanso para definir el encuentro de la Fecha 17.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La cima de la Liga Española",
-      "cuerpo": "Barcelona lidera con 48 puntos y Real Madrid es escolta con 40 tras 17 fechas.",
-      "dato_destacado": "Fecha 17"
-     }
-    ],
-    "caption": "Espanyol se impuso 2-0 ante Valencia manteniendo su arco en cero.\nRoberto Fernández abrió la cuenta al minuto 9 y José Copete anotó en contra al 45.\nEn la tabla de posiciones, Barcelona marcha en el puesto 1 con 48 puntos.",
-    "hashtags": [
-     "LaLiga",
-     "Espanyol",
-     "Valencia",
-     "FútbolEspañol",
-     "Mestalla"
-    ],
-    "datos_usados": [
-     "Valencia 0-2 Espanyol",
-     "Estadio de Mestalla",
-     "Fecha 17",
-     "Gol de Roberto Fernández al minuto 9",
-     "Gol en contra de José Copete al minuto 45",
-     "Barcelona en puesto 1 con 48 puntos",
-     "Real Madrid en puesto 2 con 40 puntos"
-    ]
-   }
-  },
   "e2ea218acecf945839466eebdcf2efdbff4d3516": {
    "at": "2026-12-19T22:58:27.479148+00:00",
    "pieza": {
@@ -5778,6 +5986,42 @@
      "Resultado Everton 0-2 Sunderland",
      "Gol de Nilson Angulo en el minuto 41",
      "Posiciones de Arsenal y Brighton en la tabla"
+    ]
+   }
+  },
+  "94e9470f713e6362e131ae320184045ee2be544a": {
+   "at": "2026-12-26T22:30:25.596733+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Newcastle 1 - 2 Manchester City",
+      "cuerpo": "Triunfo visitante en St James Park por la fecha 17 de la Premier League.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "Goles y emociones",
+      "cuerpo": "Erling Haaland, Jacob Murphy y Jérémy Doku marcaron en la primera mitad del encuentro.",
+      "dato_destacado": "17, 41 y 44"
+     },
+     {
+      "titulo": "Posiciones en la tabla",
+      "cuerpo": "Manchester City quedó en el tercer puesto con 31 puntos tras este compromiso.",
+      "dato_destacado": "3° puesto"
+     }
+    ],
+    "caption": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.",
+    "hashtags": [
+     "ManchesterCity",
+     "NewcastleUnited",
+     "PremierLeague",
+     "ErlingHaaland",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Newcastle United 1 - 2 Manchester City",
+     "Goles de Erling Haaland, Jacob Murphy y Jérémy Doku",
+     "Manchester City tercero con 31 puntos"
     ]
    }
   }
@@ -7798,6 +8042,21 @@
    "title": "En un Boxing Day picante para Enzo Fernández, Manchester City le ganó 2-1 al Newcastle",
    "at": "2026-12-26T22:20:58Z",
    "status": "descartada"
+  },
+  {
+   "title": "Nani Roma: \"Tenemos el mejor equipo y un coche ganador; toca ganar ya\"",
+   "at": "2026-12-26T22:30:19Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Doku redime a Donnarumma",
+   "at": "2026-12-26T22:30:20Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Doku redime a Donnarumma",
+   "at": "2026-12-26T22:30:14Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -8380,6 +8639,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-22T23:10:38Z"
+    },
+    {
+     "key": "RELATO:serie-a-perdio-brillo:2026-12-26",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-26T22:00:40Z"
     }
    ],
    "tal_dia_como_hoy": [
@@ -8418,7 +8683,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-26",
-   "n": 2
+   "n": 3
   }
  },
  "news_pending": [],
