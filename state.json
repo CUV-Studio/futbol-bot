@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T20:20:38Z",
+ "updated_at": "2026-12-26T20:30:06Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T19:41:30Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061659,
+  "ia_costo_lista_usd": 0.063259,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 77
+  "news_classified": 80
  },
  "tasks": {
   "maintenance": {
@@ -3319,19 +3319,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1d234-GHKzNOEDmALC2uEcQa1rL/GINvY\"",
-   "modified": "Sat, 26 Dec 2026 20:18:09 GMT",
+   "etag": "W/\"1d234-Rj/dwjkz9yh2uKzCzuPcXsyZpIQ\"",
+   "modified": "Sat, 26 Dec 2026 20:27:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"249a-7KQnmlUgX2eDnYecfJxAnZyVtvg\"",
+   "etag": "W/\"249a-/0xRgcGbRgfQPDv2dJii0/1UI4k\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "marca": {
@@ -3339,15 +3339,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c01f-wVrngyHvpOg4D5XGl9Xc4Q3F0ss\"",
+   "etag": "W/\"c01a-+QYewAbvPT9jgsQtnEWBHfaMfdU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "espn": {
@@ -3363,15 +3363,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"47f4-w+FmbqljN/iVT/E6bweIoQ0y/ws\"",
+   "etag": "W/\"4732-YnHl9Qrpw5IMQv4R4hL/42nSrfI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3379,7 +3379,7 @@
    "modified": "Sat, 26 Dec 2026 20:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "bbc": {
@@ -3387,23 +3387,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"aefa-akN8Nv+rI3su4N/Iac78MBxxsIM\"",
-   "modified": "Sat, 26 Dec 2026 20:20:21 GMT",
+   "etag": "W/\"aefa-P5UtbKJmZkBz6FYI5IU2BuSO9tg\"",
+   "modified": "Sat, 26 Dec 2026 20:26:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ae21-JR/kep+ihBZ01W/QIj+DsAPghww\"",
-   "modified": "Sat, 26 Dec 2026 20:17:44 GMT",
+   "etag": "W/\"8ae21-Cjcx0ERh6hcsTrmglm5GwWfG4LI\"",
+   "modified": "Sat, 26 Dec 2026 20:29:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T20:20:32Z",
+   "last_try_at": "2026-12-26T20:29:49Z",
    "alerted": false
   },
   "apf_news": {
@@ -3846,7 +3846,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 43,
+    "clasificacion": 45,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -5578,11 +5578,6 @@
  },
  "publish_blocked_until": "2026-12-26T18:30:52Z",
  "recent_titles": [
-  {
-   "title": "El gran desafío que tendrá Montero en el arco de Boca en 2027",
-   "at": "2026-12-24T20:23:55Z",
-   "status": "descartada"
-  },
   {
    "title": "Mercado de pases de Navidad: todos los refuerzos y las bajas para el 2027",
    "at": "2026-12-24T20:40:56Z",
@@ -7521,6 +7516,26 @@
   {
    "title": "Crystal Palace vs. Arsenal, por la Premier League: día, horario, posibles formaciones y dónde ver",
    "at": "2026-12-26T20:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Hull City vs Liverpool, jornada 17 de Premier League",
+   "at": "2026-12-26T20:29:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
+   "at": "2026-12-26T20:29:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+   "at": "2026-12-26T20:29:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gomez unsure why he was asked to leave pitch",
+   "at": "2026-12-26T20:29:49Z",
    "status": "descartada"
   }
  ],
