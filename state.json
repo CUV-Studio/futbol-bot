@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T23:40:50Z",
+ "updated_at": "2026-12-26T23:50:47Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 7,
   "published_high_post": 1,
   "last_published_at": "2026-12-26T22:31:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.078237,
+  "ia_costo_lista_usd": 0.079648,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 99
+  "news_classified": 102
  },
  "tasks": {
   "maintenance": {
@@ -3775,19 +3775,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"21c51-WKfxLm1zSXNVVjiYdWWqGNRJLls\"",
-   "modified": "Sat, 26 Dec 2026 23:40:15 GMT",
+   "etag": "W/\"22ea1-3pjMF+ujyAITc2QpwX20CE0Ps+A\"",
+   "modified": "Sat, 26 Dec 2026 23:50:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22d5-fh34Ntf5A2p6inIDob9B+wrs4zQ\"",
+   "etag": "W/\"2316-JHaF0xxFM41DQn0Ggm5tD5lfiKQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "marca": {
@@ -3795,7 +3795,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "as": {
@@ -3803,7 +3803,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "espn": {
@@ -3819,7 +3819,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "as_int": {
@@ -3827,7 +3827,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3835,7 +3835,7 @@
    "modified": "Sat, 26 Dec 2026 23:30:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "bbc": {
@@ -3843,23 +3843,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"af00-/+o/wOQhheptc5y8JVtzcXQNm1A\"",
-   "modified": "Sat, 26 Dec 2026 23:40:48 GMT",
+   "etag": "W/\"af07-akxlTKCcmsdepdd1mA299tVDfXQ\"",
+   "modified": "Sat, 26 Dec 2026 23:47:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"83eb5-OJNDAZFoNtcWStAVv2cHuEsqTsY\"",
-   "modified": "Sat, 26 Dec 2026 23:39:02 GMT",
+   "etag": "W/\"84a7b-lwopOlF7YQyeWQqLHNBv/r1TLO4\"",
+   "modified": "Sat, 26 Dec 2026 23:42:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:40:44Z",
+   "last_try_at": "2026-12-26T23:50:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4302,7 +4302,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
+    "clasificacion": 59,
     "redaccion": 13
    },
    "gemini-3.8-flash": {
@@ -8121,6 +8121,21 @@
   {
    "title": "Maresca pierde la paciencia con Donnarumma",
    "at": "2026-12-26T23:40:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Torita BJJ, referente del jiu-jitsu infantil en Paraguay y la región",
+   "at": "2026-12-26T23:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+   "at": "2026-12-26T23:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tomás Palacios fue operado de la rodilla: se pierde el inicio de la pretemporada",
+   "at": "2026-12-26T23:50:39Z",
    "status": "descartada"
   }
  ],
