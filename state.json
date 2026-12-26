@@ -1137,9 +1137,9 @@
   "HIST:mundial-2026-48:2026-12-26": {
    "dedupe_key": "HIST:mundial-2026-48:2026-12-26",
    "pillar": "HISTORIA_DATO",
-   "state": "PUBLISHED_IG",
+   "state": "DONE",
    "created_at": "2026-12-26T17:10:48Z",
-   "updated_at": "2026-12-26T19:41:30Z",
+   "updated_at": "2026-12-26T19:50:49Z",
    "title": "El primer Mundial con 48 selecciones",
    "priority_score": 40,
    "high": false,
@@ -1238,10 +1238,10 @@
    "ig_publish_attempts": 1,
    "ig_publish_last_at": "2026-12-26T19:41:22Z",
    "ig_attempts_date_py": "2026-12-26",
-   "fb_post_id": null,
-   "fb_attempts": 1,
+   "fb_post_id": "1435915626279603_122108971155581349",
+   "fb_attempts": 2,
    "fb_first_attempt_at": "2026-12-26T19:41:32Z",
-   "fb_status": "PENDING",
+   "fb_status": "DONE",
    "ig_status": "DONE",
    "last_error": "[fb.photo_unpublished] HTTP 400 code=324 subcode=2069019 kind=transient: Missing or invalid image file",
    "render_attempts": 0,
@@ -1913,7 +1913,8 @@
   "arsenal-invencibles": "2026-12-24",
   "leicester-campeon-2016": "2026-12-25",
   "azteca-dos-finales": "2026-12-26",
-  "py-cerro-porteno-fichajes": "2026-12-26"
+  "py-cerro-porteno-fichajes": "2026-12-26",
+  "mundial-2026-48": "2026-12-26"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -1928,7 +1929,8 @@
   "club-real-madrid": "2026-12-24",
   "club-arsenal": "2026-12-24",
   "club-leicester": "2026-12-25",
-  "estadio-azteca": "2026-12-26"
+  "estadio-azteca": "2026-12-26",
+  "mundial-2026": "2026-12-26"
  },
  "aprendizaje": {
   "decisiones": [
@@ -3298,6 +3300,20 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:mundial-2026-48:2026-12-26",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "El primer Mundial con 48 selecciones",
+    "r": "ok",
+    "at": "2026-12-26T19:40:55Z",
+    "ents": [
+     "mundial-2026"
+    ],
+    "feeds": [],
+    "topic": "mundial-2026-48",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
@@ -3443,7 +3459,7 @@
    "opens_date_py": null
   },
   "fb": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
