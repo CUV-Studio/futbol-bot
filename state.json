@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T18:57:43Z",
+ "updated_at": "2026-12-26T19:00:43Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 3,
@@ -116,7 +116,7 @@
    "last_attempt_at": null
   },
   "relato_5_16": {
-   "last_done_date_py": "2026-12-19",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1710,6 +1710,71 @@
      "fixture_id": 10002494163
     }
    }
+  },
+  {
+   "dedupe_key": "RELATO:serie-a-perdio-brillo:2026-12-26",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 45,
+   "expires_at": "2026-12-26T22:00:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "RELATO:serie-a-perdio-brillo:2026-12-26",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 45,
+    "expires_at": "2026-12-26T22:00:00Z",
+    "title": "Serie A: de dueña de Europa a mirar de lejos",
+    "high": false,
+    "topic_key": "serie-a-perdio-brillo",
+    "entity": "liga-serie-a",
+    "template": "historia",
+    "data": {
+     "formato": "relato",
+     "serie": "liga",
+     "serie_label": "Ligas en caída",
+     "tema": "Serie A: de dueña de Europa a mirar de lejos",
+     "gancho": "Fue la liga que todo el mundo quería ver. ¿Qué pasó?",
+     "pregunta": "¿La Serie A puede volver a ser la mejor liga del mundo?",
+     "facts": [
+      "Entre 1989 y 1998, clubes italianos jugaron 9 de las 10 finales de la Copa de Campeones y la Champions League.",
+      "En 2003 la final fue entre dos italianos: Milan le ganó por penales a Juventus.",
+      "El último club italiano campeón de Europa fue el Inter, en 2010, ante el Bayern Múnich.",
+      "Desde entonces perdió 4 finales: Juventus en 2015 y 2017, e Inter en 2023 y 2025, esta última 5-0 ante el PSG.",
+      "Italia, 4 veces campeona del mundo, no jugó los Mundiales 2018, 2022 ni 2026.",
+      "El 31 de marzo de 2026 quedó eliminada por Bosnia y Herzegovina en los penales, tras empatar 1-1."
+     ],
+     "titulos": [
+      "La década dorada",
+      "Hasta la final era italiana",
+      "La última copa",
+      "Cuatro finales perdidas",
+      "La selección, afuera",
+      "El golpe de 2026"
+     ],
+     "fuente": "Wikipedia, Sky Sports, Al Jazeera",
+     "urls": [
+      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+      "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+      "https://www.skysports.com/football/news/23827/13526666/italy-miss-out-on-third-world-cup-in-a-row-after-penalties-defeat-to-bosn",
+      "https://www.aljazeera.com/amp/sports/2026/3/31/bosnia-and-herzegovina-dump-italy-out-of-world-cup-2026-qualifier"
+     ],
+     "fecha_datos": "",
+     "foto": null,
+     "equipo": null,
+     "equipos": [],
+     "entity": "liga-serie-a",
+     "fondos": [
+      "San Siro",
+      "Stadio Olimpico Rome",
+      "Juventus Stadium",
+      "Italy national football team"
+     ],
+     "topic_key": "serie-a-perdio-brillo"
+    },
+    "n_slides": 8,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -3124,15 +3189,15 @@
    "modified": "Sat, 26 Dec 2026 18:57:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23b0-t+ZxBY9aGOl+B8YLN2CNlmLl0yU\"",
+   "etag": "W/\"238f-NCA5iQ+i98BbMc4lmJ/THBzLnbY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -3140,7 +3205,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "as": {
@@ -3148,7 +3213,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -3164,15 +3229,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"476e-JkbIQJA3yr3qyQlEQYoAIYnyN+o\"",
+   "etag": "W/\"474e-0tBdlWPSKLxs/IKvJ083eRamuP8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3180,7 +3245,7 @@
    "modified": "Sat, 26 Dec 2026 18:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3188,15 +3253,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"aefa-s5XbVuhY6Hw9p6IptZ3KtMxIy/Q\"",
-   "modified": "Sat, 26 Dec 2026 18:54:51 GMT",
+   "etag": "W/\"aefa-A5+YVsbzOzBDPpd1dmqrHjPgdoE\"",
+   "modified": "Sat, 26 Dec 2026 19:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "lanacion": {
@@ -3204,7 +3269,7 @@
    "modified": "Sat, 26 Dec 2026 18:56:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T18:57:39Z",
+   "last_try_at": "2026-12-26T19:00:40Z",
    "alerted": false
   },
   "apf_news": {
