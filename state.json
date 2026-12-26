@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T10:31:38Z",
+ "updated_at": "2026-12-26T10:40:40Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.007769,
+  "ia_costo_lista_usd": 0.009288,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 11
+  "news_classified": 14
  },
  "tasks": {
   "maintenance": {
@@ -2155,19 +2155,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-K3GHv+hZ9KiEXRzpWZICfYaUpf4\"",
-   "modified": "Sat, 26 Dec 2026 10:31:14 GMT",
+   "etag": "W/\"2652f-siiabNfwmpBjZQ5cdqj1xZ5owHo\"",
+   "modified": "Sat, 26 Dec 2026 10:38:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22ec-vdC9L34W63Dnqd18ZLOPnIxts/U\"",
+   "etag": "W/\"22ec-KNVy6YnlP2vRIK9TApquQRHDeL0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -2175,7 +2175,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "as": {
@@ -2183,7 +2183,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -2199,7 +2199,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -2207,15 +2207,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e8b9d7d89fb619b5677f4c3439419fb9\"",
-   "modified": "Sat, 26 Dec 2026 10:00:10 GMT",
+   "etag": "W/\"a107d7adb1fe02ecadfa36fc496dd0ff\"",
+   "modified": "Sat, 26 Dec 2026 10:31:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -2223,23 +2223,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-MCc17HQl5yOS89YVtpnHlVk+zkQ\"",
-   "modified": "Sat, 26 Dec 2026 10:31:33 GMT",
+   "etag": "W/\"dc38-T0JK1iT0Q3akOEfMjL4po7Ivx78\"",
+   "modified": "Sat, 26 Dec 2026 10:37:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9a2cd-XUT8mbkUmQDiLqbHzt/h+kBIQJY\"",
-   "modified": "Sat, 26 Dec 2026 10:31:03 GMT",
+   "etag": "W/\"99fa9-4E8Kak5VOhDlvqPteWbO23e9G48\"",
+   "modified": "Sat, 26 Dec 2026 10:36:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:31:34Z",
+   "last_try_at": "2026-12-26T10:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -2682,7 +2682,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 6
    }
   },
   "agotado": {},
@@ -4404,11 +4404,6 @@
   {
    "title": "Norwich to appoint Tomasson as interim head coach",
    "at": "2026-12-24T10:40:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La CBS dicta sentencia sobre lo que necesita el Madrid para ganar la ’16′: de escucha obligada para el madridista",
-   "at": "2026-12-24T10:40:32Z",
    "status": "descartada"
   },
   {
@@ -6254,6 +6249,26 @@
   {
    "title": "¡A pura copa! La Navidad soñada de los nueve campeones del Ascenso",
    "at": "2026-12-26T10:31:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Desde un trineo tirado por renos a la cima del Hernio: así pasan la Navidad los jugadores de la Real Sociedad",
+   "at": "2026-12-26T10:40:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vinicius no descansa ni en Navidad: entrenamiento intenso para recuperar su mejor versión",
+   "at": "2026-12-26T10:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las promesas del Barça a seguir en este 2027",
+   "at": "2026-12-26T10:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone: en Italia ven un dominó de fichas que afecta a Atlético, Juventus, Nápoles y Al-Hilal",
+   "at": "2026-12-26T10:40:34Z",
    "status": "descartada"
   }
  ],
