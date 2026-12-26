@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T19:20:47Z",
+ "updated_at": "2026-12-26T19:31:10Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T18:40:33Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.054161,
+  "ia_costo_lista_usd": 0.057454,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
-  "news_classified": 66
+  "approvals_sent": 7,
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -1581,51 +1581,122 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "NEWS:76a527e981329bcaa33c6316cadd6846501b65f6": {
+   "dedupe_key": "NEWS:76a527e981329bcaa33c6316cadd6846501b65f6",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T19:30:56Z",
+   "updated_at": "2026-12-26T19:31:02Z",
+   "title": "Arbeloa, tras el 0-4: \"Esto es inaceptable, pero soy el responsable\"",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-27T00:34:32Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Derrota 0-4 y autocrítica",
+      "cuerpo": "Álvaro Arbeloa asumió toda la responsabilidad tras la dura caída del Fulham ante el Brighton.",
+      "dato_destacado": "0-4"
+     },
+     {
+      "titulo": "Un duro golpe en casa",
+      "cuerpo": "El equipo encajó cuatro goles este sábado en Craven Cottage durante el Boxing Day.",
+      "dato_destacado": "Craven Cottage"
+     },
+     {
+      "titulo": "Mirando hacia enero",
+      "cuerpo": "El técnico señaló que evaluarán opciones en el mercado y destacó el respaldo del propietario.",
+      "dato_destacado": "enero"
+     }
+    ],
+    "caption": "Álvaro Arbeloa tras el 0-4: \"Esto es inaceptable, pero soy el responsable\".\nEl Fulham cayó este sábado contra el Brighton en Craven Cottage y quedó cuarto por la cola. El técnico llegó al club en julio y señaló que evaluarán qué hacer en enero.",
+    "hashtags": [
+     "ÁlvaroArbeloa",
+     "Fulham",
+     "Brighton",
+     "PremierLeague",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Derrota del Fulham 0-4 ante el Brighton",
+     "Declaraciones de Álvaro Arbeloa",
+     "Partido en Craven Cottage por el Boxing Day",
+     "Fulham cuarto por la cola"
+    ]
+   },
+   "data": {
+    "title": "Arbeloa, tras el 0-4: \"Esto es inaceptable, pero soy el responsable\"",
+    "summary": "El Boxing Day resultó muy duro para Álvaro Arbeloa , cuyo Fulham encajó un 0-4 este sábado contra el Brighton en Craven Cottage. Está por ver si esta derrota le cuesta el cargo al ex entrenador del Real Madrid , que llegó al Fulham en julio.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "mundo_deportivo"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Álvaro Arbeloa",
+     "Fulham",
+     "Brighton",
+     "Real Madrid"
+    ],
+    "published": "2026-12-26T18:34:32Z",
+    "texto_fuente": "El Boxing Day resultó muy duro para Álvaro Arbeloa, cuyo Fulham encajó un 0-4 este sábado contra el Brighton en Craven Cottage. Está por ver si esta derrota le\nEl Boxing Day resultó muy duro para Álvaro Arbeloa , cuyo Fulham encajó un 0-4 este sábado contra el Brighton en Craven Cottage. Está por ver si esta derrota le cuesta el cargo al ex entrenador del Real Madrid , que llegó al Fulham en julio.\nEstas fueron las declaraciones de Arbeloa al programa Match of the Day de la BBC tras el tremendo varapalo: \"Fue nuestro peor partido de la temporada. Podemos ganar, empatar o perder, pero no podemos aceptar una actuación así. Ese no es nuestro equipo\".\nY siguió así Arbeloa : \"La responsabilidad es toda mía; cuando un equipo rinde de esa manera, la culpa recae en el entrenador. Debo asumir mi responsabilidad. Les he dicho a mis jugadores que ese no es el equipo que son en realidad y que debemos volver a jugar como lo hemos hecho anteriormente\".\nPor úlrimo, el técnico del Fulham añadio al citado medio: \"Estamos en una situación difícil; ya sabíamos en verano lo que buscábamos. Ahora, en enero, veremos qué podemos hacer. Siento que cuento con el respaldo del propietario y sabemos lo que debemos hacer en enero\".\nEl Fulham sigue cuarto por la cola, ahora con los mismos puntos que el Ipswich Town , antepenúltimo y en zona de descenso. El Brighton , que ascendió de forma provisional al segundo puesto, decidió con un doblete de Jack Hinshelwood y sendos tantos de Charalampos Kostoulas y Yasin Ayari .",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267026/arbeloa-0-4-esto-inaceptable-responsable.html",
+    "women": false
+   },
+   "caption_ig": "Álvaro Arbeloa tras el 0-4: \"Esto es inaceptable, pero soy el responsable\".\nEl Fulham cayó este sábado contra el Brighton en Craven Cottage y quedó cuarto por la cola. El técnico llegó al club en julio y señaló que evaluarán qué hacer en enero.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Mundo Deportivo\n\n#ÁlvaroArbeloa #Fulham #Brighton #PremierLeague #FútbolInglés\n\n📷 Fotos (editadas): Timmy96 (CC0); Nick C, All Elite Wrestling (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Álvaro Arbeloa tras el 0-4: \"Esto es inaceptable, pero soy el responsable\".\nEl Fulham cayó este sábado contra el Brighton en Craven Cottage y quedó cuarto por la cola. El técnico llegó al club en julio y señaló que evaluarán qué hacer en enero.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Mundo Deportivo\n\n#ÁlvaroArbeloa #Fulham #Brighton\n\n📷 Fotos (editadas): Timmy96 (CC0); Nick C, All Elite Wrestling (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "3193",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_76a527e981329bcaa33c6316cadd6846501b65f6/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_76a527e981329bcaa33c6316cadd6846501b65f6/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_76a527e981329bcaa33c6316cadd6846501b65f6/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/NEWS-76a527e981329bcaa33c6316cadd6846501b65f6/1-1798313463.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/NEWS-76a527e981329bcaa33c6316cadd6846501b65f6/2-1798313464.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/NEWS-76a527e981329bcaa33c6316cadd6846501b65f6/3-1798313466.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "3193973907fd",
+   "approval_msg_id": 1888,
+   "approval_sent_at": "2026-12-26T19:31:10Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:76a527e981329bcaa33c6316cadd6846501b65f6",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-27T00:34:32Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:76a527e981329bcaa33c6316cadd6846501b65f6",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-27T00:34:32Z",
-    "title": "Arbeloa, tras el 0-4: \"Esto es inaceptable, pero soy el responsable\"",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Arbeloa, tras el 0-4: \"Esto es inaceptable, pero soy el responsable\"",
-     "summary": "El Boxing Day resultó muy duro para Álvaro Arbeloa , cuyo Fulham encajó un 0-4 este sábado contra el Brighton en Craven Cottage. Está por ver si esta derrota le cuesta el cargo al ex entrenador del Real Madrid , que llegó al Fulham en julio.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Álvaro Arbeloa",
-      "Fulham",
-      "Brighton",
-      "Real Madrid"
-     ],
-     "published": "2026-12-26T18:34:32Z",
-     "texto_fuente": "El Boxing Day resultó muy duro para Álvaro Arbeloa, cuyo Fulham encajó un 0-4 este sábado contra el Brighton en Craven Cottage. Está por ver si esta derrota le\nEl Boxing Day resultó muy duro para Álvaro Arbeloa , cuyo Fulham encajó un 0-4 este sábado contra el Brighton en Craven Cottage. Está por ver si esta derrota le cuesta el cargo al ex entrenador del Real Madrid , que llegó al Fulham en julio.\nEstas fueron las declaraciones de Arbeloa al programa Match of the Day de la BBC tras el tremendo varapalo: \"Fue nuestro peor partido de la temporada. Podemos ganar, empatar o perder, pero no podemos aceptar una actuación así. Ese no es nuestro equipo\".\nY siguió así Arbeloa : \"La responsabilidad es toda mía; cuando un equipo rinde de esa manera, la culpa recae en el entrenador. Debo asumir mi responsabilidad. Les he dicho a mis jugadores que ese no es el equipo que son en realidad y que debemos volver a jugar como lo hemos hecho anteriormente\".\nPor úlrimo, el técnico del Fulham añadio al citado medio: \"Estamos en una situación difícil; ya sabíamos en verano lo que buscábamos. Ahora, en enero, veremos qué podemos hacer. Siento que cuento con el respaldo del propietario y sabemos lo que debemos hacer en enero\".\nEl Fulham sigue cuarto por la cola, ahora con los mismos puntos que el Ipswich Town , antepenúltimo y en zona de descenso. El Brighton , que ascendió de forma provisional al segundo puesto, decidió con un doblete de Jack Hinshelwood y sendos tantos de Charalampos Kostoulas y Yasin Ayari .",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267026/arbeloa-0-4-esto-inaceptable-responsable.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267026/arbeloa-0-4-esto-inaceptable-responsable.html"
-    }
-   }
-  },
   {
    "dedupe_key": "POST:10002494163",
    "pillar": "POST_PARTIDO",
@@ -3227,19 +3298,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1db0c-SSosCV9zK7ghUntYqwE5kuBkXmI\"",
-   "modified": "Sat, 26 Dec 2026 19:13:32 GMT",
+   "etag": "W/\"1db0c-fZV4XMLtBivrcmYlDjKqUvOtMHM\"",
+   "modified": "Sat, 26 Dec 2026 19:29:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2372-DjUbqV/nK0fv4IHM0mhhl8VQLgI\"",
+   "etag": "W/\"23bc-ecAUojaRDxFw65vEJb/A47cUjeY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "marca": {
@@ -3247,15 +3318,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bffb-lTvEClHapWP90WLOCFrKj8yU3MU\"",
+   "etag": "W/\"be90-G0mmxJ4llyrTk1PN2GQEIllmR68\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "espn": {
@@ -3271,23 +3342,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"46a3-YU/9ilNCw7CZ91rl8oxWrl6noeo\"",
+   "etag": "W/\"4660-vdzVQykrswsLs6hyM7RUVAV6upY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8fe85e55695d06b0285f02520e9659bd\"",
-   "modified": "Sat, 26 Dec 2026 19:00:14 GMT",
+   "etag": "W/\"109d3765726a783e74b866c2d804a7a2\"",
+   "modified": "Sat, 26 Dec 2026 19:30:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3295,23 +3366,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"aefa-rLaujkRoyn4ATYYrjuGKnD3sF4U\"",
-   "modified": "Sat, 26 Dec 2026 19:13:29 GMT",
+   "etag": "W/\"aefa-7SD7knL8g9vEytiyXP57QboZLRw\"",
+   "modified": "Sat, 26 Dec 2026 19:30:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8911b-5bs/PeN8p7/c6Yeo4BU2fMdGpgI\"",
-   "modified": "Sat, 26 Dec 2026 19:19:37 GMT",
+   "etag": "W/\"88ee4-9dDz7yf5dV+C7ciVi98IW9yUMYM\"",
+   "modified": "Sat, 26 Dec 2026 19:27:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T19:20:44Z",
+   "last_try_at": "2026-12-26T19:30:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -3754,8 +3825,8 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 38,
-    "redaccion": 10
+    "clasificacion": 39,
+    "redaccion": 11
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -3977,46 +4048,6 @@
   }
  ],
  "ai_cache": {
-  "c8235b4c4f5563309370773a5175097e8e767329": {
-   "at": "2026-12-19T18:51:19.935902+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Empate 2-2 en la Bundesliga",
-      "cuerpo": "Mainz y Köln igualaron en el MEWA ARENA por la fecha 14 del torneo alemán.",
-      "dato_destacado": "2-2"
-     },
-     {
-      "titulo": "Los goles del encuentro",
-      "cuerpo": "Tietz y Posch marcaron para el local, mientras que El Mala descontó en la primera etapa.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La cima del campeonato",
-      "cuerpo": "Borussia Dortmund lidera con 30 puntos, seguido por Bayern Munich con 29 y Bayer Leverkusen con 28.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Mainz 2-2 Köln por la fecha 14 de la Bundesliga ⚽\nPhillip Tietz al minuto 4 y Stefan Posch al 11 anotaron para Mainz; Said El Mala marcó al 21 para Köln.",
-    "hashtags": [
-     "Bundesliga",
-     "Mainz",
-     "Köln",
-     "FútbolAlemán",
-     "Alemania"
-    ],
-    "datos_usados": [
-     "Marcador final: Mainz 2 - 2 Köln",
-     "Fecha 14 de German Bundesliga",
-     "Estadio MEWA ARENA",
-     "Gol de Phillip Tietz al minuto 4",
-     "Gol de Stefan Posch al minuto 11",
-     "Gol de Said El Mala al minuto 21",
-     "Tabla: Borussia Dortmund 30 puntos, Bayern Munich 29 puntos, Bayer Leverkusen 28 puntos"
-    ]
-   }
-  },
   "b184df1cd59775648827f09566140e1393d1d5ec": {
    "at": "2026-12-19T18:55:32.926703+00:00",
    "pieza": {
@@ -5485,25 +5516,47 @@
      "sábado 26/12 17:00"
     ]
    }
+  },
+  "8212833df12f0f2c10aba31cd2ba4dfcefd0f6ea": {
+   "at": "2026-12-26T19:30:56.229547+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Derrota 0-4 y autocrítica",
+      "cuerpo": "Álvaro Arbeloa asumió toda la responsabilidad tras la dura caída del Fulham ante el Brighton.",
+      "dato_destacado": "0-4"
+     },
+     {
+      "titulo": "Un duro golpe en casa",
+      "cuerpo": "El equipo encajó cuatro goles este sábado en Craven Cottage durante el Boxing Day.",
+      "dato_destacado": "Craven Cottage"
+     },
+     {
+      "titulo": "Mirando hacia enero",
+      "cuerpo": "El técnico señaló que evaluarán opciones en el mercado y destacó el respaldo del propietario.",
+      "dato_destacado": "enero"
+     }
+    ],
+    "caption": "Álvaro Arbeloa tras el 0-4: \"Esto es inaceptable, pero soy el responsable\".\nEl Fulham cayó este sábado contra el Brighton en Craven Cottage y quedó cuarto por la cola. El técnico llegó al club en julio y señaló que evaluarán qué hacer en enero.",
+    "hashtags": [
+     "ÁlvaroArbeloa",
+     "Fulham",
+     "Brighton",
+     "PremierLeague",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Derrota del Fulham 0-4 ante el Brighton",
+     "Declaraciones de Álvaro Arbeloa",
+     "Partido en Craven Cottage por el Boxing Day",
+     "Fulham cuarto por la cola"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-26T18:30:52Z",
  "recent_titles": [
-  {
-   "title": "El juvenil de Boca que Gago hizo debutar y que quiere llevarse a Chile",
-   "at": "2026-12-24T19:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Atlético Tucumán sumó a Gerónimo Poblete y Gonzalo Carneiro, los primeros refuerzos de Pedro Troglio",
-   "at": "2026-12-24T19:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se definió oficialmente el futuro del Pity Martínez: ¿se queda en Tigre?",
-   "at": "2026-12-24T19:30:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Efecto Max Verstappen: furor por las entradas de las 24 horas de Daytona",
    "at": "2026-12-24T19:40:45Z",
@@ -7383,6 +7436,46 @@
    "title": "Saltaron chispas: el momento tenso de Arbeloa con los fans del Fulham tras una nueva dolorosa derrota",
    "at": "2026-12-26T19:20:47Z",
    "status": "descartada"
+  },
+  {
+   "title": "La mudanza de fin de año que disfrutan en River",
+   "at": "2026-12-26T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Newcastle - Manchester City, en directo: sigue el partido del Boxing Day de la Premier League de fútbol",
+   "at": "2026-12-26T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La medida que tomó el gobierno inglés sobre las casas de apuestas que afectará a varios equipos de la Premier",
+   "at": "2026-12-26T19:30:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Koundé, aclamado en Benín, la tierra de su padre",
+   "at": "2026-12-26T19:30:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Le costó 150M€ al Liverpool y hoy protagoniza el fallo del año: es incomprensible el error",
+   "at": "2026-12-26T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jornada completa de Lamine en Abu Dhabi: mezquita, Ferrari y dunas",
+   "at": "2026-12-26T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone esquiva un problema con Kang-in Lee",
+   "at": "2026-12-26T19:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Fórmula 1 confirmó que habrá una segunda parte de su película: ¿cuándo se estrenaría?",
+   "at": "2026-12-26T19:30:45Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7939,6 +8032,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-21T18:09:40Z"
+    },
+    {
+     "key": "PREVIA:10002494161",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-26T18:20:34Z"
     }
    ],
    "relato": [
@@ -7994,32 +8093,7 @@
    "n": 1
   }
  },
- "news_pending": [
-  {
-   "title": "Oficial: Gio van Bronckhorst ya tiene sucesor en el Feyenoord",
-   "at": "2026-12-26T13:30:37Z",
-   "feeds": [
-    "mundo_deportivo"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Feyenoord",
-    "Pascal Jansen",
-    "Gio van Bronckhorst"
-   ],
-   "item": {
-    "feed": "mundo_deportivo",
-    "title": "Oficial: Gio van Bronckhorst ya tiene sucesor en el Feyenoord",
-    "link": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261226/1004266947/oficial-gio-bronckhorst-sucesor-feyenoord.html",
-    "canonical": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261226/1004266947/oficial-gio-bronckhorst-sucesor-feyenoord.html",
-    "summary": "Es oficial: el Feyenoord nombró nuevo entrenador a Pascal Jansen , diez días después de la dimisión del ex barcelonista Giovanni van Bronckhorst tras una racha de 11 partidos sin conocer la victoria.",
-    "published": "2026-12-26T13:03:47Z",
-    "trusted": false,
-    "weight": 0.9
-   }
-  }
- ],
+ "news_pending": [],
  "rate_limit_hits": [
   "2026-12-26T18:20:52Z"
  ],
@@ -8455,7 +8529,9 @@
   "New Meadowlands Stadium Mezz Corner.jpg": "2026-12-26",
   "MetLife Stadium Exterior.jpg": "2026-12-26",
   "MetLife Stadium, East Rutherford NJ.jpg": "2026-12-26",
-  "Estadio da Luz, Lisbon.png": "2026-12-26"
+  "Estadio da Luz, Lisbon.png": "2026-12-26",
+  "Craven Cottage view from Johnny Haynes Stand.jpg": "2026-12-26",
+  "All Elite Wrestling CEO, GM and Head of Creative - Tony Khan.jpg": "2026-12-26"
  },
  "visual_feedback": {
   "partido": {
