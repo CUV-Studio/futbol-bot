@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T06:20:51Z",
+ "updated_at": "2026-12-26T06:30:46Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001436,
+  "ia_costo_lista_usd": 0.002127,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 2
+  "news_classified": 3
  },
  "tasks": {
   "maintenance": {
@@ -2007,19 +2007,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-u6UbwQ28thD3G3jqvoU8UpkSh9Q\"",
-   "modified": "Sat, 26 Dec 2026 06:20:07 GMT",
+   "etag": "W/\"27259-6LUPhgXAfgDvmiOCwroZYfn94PI\"",
+   "modified": "Sat, 26 Dec 2026 06:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d1-QTk+0/o3ZC566YW9Wila2tLymyM\"",
+   "etag": "W/\"20d1-IBaNdFBi3m+OUPbF2tbiatljRE8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "marca": {
@@ -2027,7 +2027,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "as": {
@@ -2035,7 +2035,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "espn": {
@@ -2051,7 +2051,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "as_int": {
@@ -2059,7 +2059,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -2067,7 +2067,7 @@
    "modified": "Sat, 26 Dec 2026 06:00:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "bbc": {
@@ -2075,23 +2075,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-tCi2OL4QtadPOSpR2EsycH84JpY\"",
-   "modified": "Sat, 26 Dec 2026 06:17:45 GMT",
+   "etag": "W/\"dc38-/UEupEviLdLjqm2WNUUXjGmdxek\"",
+   "modified": "Sat, 26 Dec 2026 06:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"98cad-pPzDpPWAiq+AwFVKBNnM1Ku2mBg\"",
-   "modified": "Sat, 26 Dec 2026 06:18:17 GMT",
+   "etag": "W/\"98cad-tnpqih8YC5YOoQcKhXRO+ALF2gI\"",
+   "modified": "Sat, 26 Dec 2026 06:24:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T06:20:50Z",
+   "last_try_at": "2026-12-26T06:30:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -2534,7 +2534,7 @@
   "dia": "2026-12-25",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 47,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6191,6 +6191,11 @@
   {
    "title": "Unlicensed betting sponsors to be banned from Premier League",
    "at": "2026-12-26T06:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "The reasons behind Liverpool's curious running stats",
+   "at": "2026-12-26T06:30:36Z",
    "status": "descartada"
   }
  ],
