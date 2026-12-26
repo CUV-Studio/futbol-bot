@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T17:01:14Z",
+ "updated_at": "2026-12-26T17:11:02Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T11:01:12Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.038919,
+  "ia_costo_lista_usd": 0.041199,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 46
+  "approvals_sent": 5,
+  "news_classified": 47
  },
  "tasks": {
   "maintenance": {
@@ -181,12 +181,12 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": true,
-   "last_poll_at": "2026-12-26T16:51:07Z",
+   "last_poll_at": "2026-12-26T17:10:36Z",
    "kickoff_utc": "2026-12-26T15:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Fulham",
    "away": "Brighton and Hove Albion",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-26T17:10:36Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-26",
@@ -230,12 +230,12 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": true,
-   "last_poll_at": "2026-12-26T16:51:07Z",
+   "last_poll_at": "2026-12-26T17:10:36Z",
    "kickoff_utc": "2026-12-26T15:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Everton",
    "away": "Sunderland",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-26T17:10:36Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-26",
@@ -1261,50 +1261,131 @@
     "Diego Gómez"
    ],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:mundial-2026-48:2026-12-26": {
    "dedupe_key": "HIST:mundial-2026-48:2026-12-26",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-26T17:10:48Z",
+   "updated_at": "2026-12-26T17:10:54Z",
+   "title": "El primer Mundial con 48 selecciones",
    "priority_score": 40,
-   "expires_at": "2026-12-26T18:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:mundial-2026-48:2026-12-26",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-26T18:30:00Z",
-    "title": "El primer Mundial con 48 selecciones",
-    "high": false,
-    "topic_key": "mundial-2026-48",
+   "expires_at": "2026-12-26T18:30:00Z",
+   "topic_key": "mundial-2026-48",
+   "entity": "mundial-2026",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "48 selecciones",
+      "cuerpo": "La Copa del Mundo 2026 fue la primera con cuarenta y ocho selecciones.",
+      "dato_destacado": "48 selecciones"
+     },
+     {
+      "titulo": "Tres países sedes",
+      "cuerpo": "El torneo se jugó en tres países: Estados Unidos, México y Canadá.",
+      "dato_destacado": "3 países"
+     },
+     {
+      "titulo": "El cambio histórico",
+      "cuerpo": "Hasta Qatar 2022 participaban solamente treinta y dos selecciones en total.",
+      "dato_destacado": "32 selecciones"
+     },
+     {
+      "titulo": "Nueva etapa",
+      "cuerpo": "La Copa Mundial 2026 marcó un nuevo formato organizado por la FIFA.",
+      "dato_destacado": "FIFA"
+     }
+    ],
+    "caption": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.",
+    "hashtags": [
+     "Mundial2026",
+     "CopaDelMundo",
+     "FIFA",
+     "EstadosUnidos",
+     "México",
+     "Canadá"
+    ],
+    "datos_usados": [
+     "Copa del Mundo 2026 con 48 selecciones",
+     "Se jugó en Estados Unidos, México y Canadá",
+     "Hasta Qatar 2022 participaban 32 selecciones"
+    ]
+   },
+   "data": {
+    "tema": "El primer Mundial con 48 selecciones",
+    "facts": [
+     "La Copa del Mundo 2026 fue la primera con 48 selecciones.",
+     "Se jugó en tres países: Estados Unidos, México y Canadá.",
+     "Hasta Qatar 2022 participaban 32 selecciones."
+    ],
+    "fuente": "FIFA - Copa Mundial 2026",
+    "foto": null,
+    "equipo": null,
+    "equipos": [],
     "entity": "mundial-2026",
-    "template": "historia",
-    "data": {
-     "tema": "El primer Mundial con 48 selecciones",
-     "facts": [
-      "La Copa del Mundo 2026 fue la primera con 48 selecciones.",
-      "Se jugó en tres países: Estados Unidos, México y Canadá.",
-      "Hasta Qatar 2022 participaban 32 selecciones."
-     ],
-     "fuente": "FIFA - Copa Mundial 2026",
-     "foto": null,
-     "equipo": null,
-     "equipos": [],
-     "entity": "mundial-2026",
-     "formato": "dato",
-     "fondos": [
-      "2026 FIFA World Cup",
-      "MetLife Stadium",
-      "Estadio Azteca"
-     ],
-     "topic_key": "mundial-2026-48"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
+    "formato": "dato",
+    "fondos": [
+     "2026 FIFA World Cup",
+     "MetLife Stadium",
+     "Estadio Azteca"
+    ],
+    "topic_key": "mundial-2026-48"
+   },
+   "caption_ig": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial2026 #CopaDelMundo #FIFA #EstadosUnidos #México #Canadá\n\n📷 Fotos (editadas): Thecoolone1223 (CC BY 4.0); babyknight (CC BY 2.0); gargudojr (CC BY-SA 2.0); Kenneth C. Zirkel (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial2026 #CopaDelMundo #FIFA\n\n📷 Fotos (editadas): Thecoolone1223 (CC BY 4.0); babyknight (CC BY 2.0); gargudojr (CC BY-SA 2.0); Kenneth C. Zirkel (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "D69A",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/1-1798305054.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/2-1798305056.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/3-1798305057.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/4-1798305058.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "d69af252cc49",
+   "approval_msg_id": 1873,
+   "approval_sent_at": "2026-12-26T17:11:02Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2701,19 +2782,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23b04-1MfDeB+T19jwppeFuLHJLGtAQY8\"",
-   "modified": "Sat, 26 Dec 2026 16:58:42 GMT",
+   "etag": "W/\"23b04-x1XLLrTUb/b5P/j8tYCBXI0fxnM\"",
+   "modified": "Sat, 26 Dec 2026 17:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23aa-OXgeafGgfbfp2ZcgsN2uWdlxmaY\"",
+   "etag": "W/\"23ac-eXh6SxnB8j1jHVheGxq+rKRYQuM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -2721,15 +2802,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c01e-RpNKy+nrkovkqm6maKu0YBq1H0c\"",
+   "etag": "W/\"beee-2zcaHwsIR/gNv02fFtKbVJ7lWuk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -2745,7 +2826,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -2753,15 +2834,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b13d6bdbe7f3d449d35340bd88acfa7b\"",
-   "modified": "Sat, 26 Dec 2026 16:30:12 GMT",
+   "etag": "W/\"3a524a8b52ee927f30fe772281ab4c4a\"",
+   "modified": "Sat, 26 Dec 2026 17:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -2769,23 +2850,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c0c6-UOHhuMp6K0+Kha0pMUk+m2CLWxg\"",
-   "modified": "Sat, 26 Dec 2026 16:58:34 GMT",
+   "etag": "W/\"c0c6-U0K09dDKGR25w7KmEsE0FUjagXQ\"",
+   "modified": "Sat, 26 Dec 2026 17:10:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c955-sFharZbYpBZTc4EBruuza1/4Pko\"",
-   "modified": "Sat, 26 Dec 2026 16:59:53 GMT",
+   "etag": "W/\"8c78d-qOnlteJ6DANMK7gn9ZuWngkrfxg\"",
+   "modified": "Sat, 26 Dec 2026 17:09:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T17:00:46Z",
+   "last_try_at": "2026-12-26T17:10:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -3228,8 +3309,8 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29,
-    "redaccion": 7
+    "clasificacion": 30,
+    "redaccion": 8
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -3451,33 +3532,6 @@
   }
  ],
  "ai_cache": {
-  "5e7261e682c954ca37884550e31ff81cbfdcae13": {
-   "at": "2026-12-19T15:47:55.153556+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Liverpool vs Tottenham Hotspur",
-      "cuerpo": "Fecha 16 de la English Premier League en Anfield. El partido se juega a las 14:30.",
-      "dato_destacado": "14:30"
-     }
-    ],
-    "caption": "Liverpool recibe a Tottenham Hotspur este sábado 19/12 a las 14:30 en Anfield.\nEl duelo corresponde a la Fecha 16 de la English Premier League.",
-    "hashtags": [
-     "PremierLeague",
-     "Liverpool",
-     "TottenhamHotspur",
-     "Anfield",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Equipos: Liverpool y Tottenham Hotspur",
-     "Competición: English Premier League, Fecha 16",
-     "Estadio: Anfield",
-     "Fecha y hora: sábado 19/12 a las 14:30"
-    ]
-   }
-  },
   "c89191ce6b5a2699e5835c48b6a47cb78911a851": {
    "at": "2026-12-19T15:51:54.232277+00:00",
    "pieza": {
@@ -4956,6 +5010,48 @@
      "Diego Gómez fue titular y salió a los 71 minutos",
      "Goles de Jack Hinshelwood, Charalampos Kostoulas y Yasin Ayari",
      "Brighton llegó a 33 puntos y es segundo en la Premier League"
+    ]
+   }
+  },
+  "e017ab16d37b9b017c19d22d9479e91e021ae893": {
+   "at": "2026-12-26T17:10:48.999094+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "48 selecciones",
+      "cuerpo": "La Copa del Mundo 2026 fue la primera con cuarenta y ocho selecciones.",
+      "dato_destacado": "48 selecciones"
+     },
+     {
+      "titulo": "Tres países sedes",
+      "cuerpo": "El torneo se jugó en tres países: Estados Unidos, México y Canadá.",
+      "dato_destacado": "3 países"
+     },
+     {
+      "titulo": "El cambio histórico",
+      "cuerpo": "Hasta Qatar 2022 participaban solamente treinta y dos selecciones en total.",
+      "dato_destacado": "32 selecciones"
+     },
+     {
+      "titulo": "Nueva etapa",
+      "cuerpo": "La Copa Mundial 2026 marcó un nuevo formato organizado por la FIFA.",
+      "dato_destacado": "FIFA"
+     }
+    ],
+    "caption": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.",
+    "hashtags": [
+     "Mundial2026",
+     "CopaDelMundo",
+     "FIFA",
+     "EstadosUnidos",
+     "México",
+     "Canadá"
+    ],
+    "datos_usados": [
+     "Copa del Mundo 2026 con 48 selecciones",
+     "Se jugó en Estados Unidos, México y Canadá",
+     "Hasta Qatar 2022 participaban 32 selecciones"
     ]
    }
   }
@@ -6781,6 +6877,51 @@
    "title": "El Lobo Cordone vuelve a dirigir a Alem y tendrá su tercer ciclo al mando del club en el que se retiró",
    "at": "2026-12-26T17:00:46Z",
    "status": "descartada"
+  },
+  {
+   "title": "El mayor desafío de Franco Colapinto en la Fórmula 1 para el 2027",
+   "at": "2026-12-26T17:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El consejo de Asencio a Endrick",
+   "at": "2026-12-26T17:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-4: El Brighton golea a Arbeloa y le pone al borde del abismo",
+   "at": "2026-12-26T17:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Emery destapa el deseo de Garnacho",
+   "at": "2026-12-26T17:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Maddison, objetivo Europa",
+   "at": "2026-12-26T17:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arbeloa, al borde del abismo",
+   "at": "2026-12-26T17:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "0-2: El Sunderland agrava la crisis del Everton",
+   "at": "2026-12-26T17:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Gobierno cierra el grifo a determinados patrocinios en la Premier",
+   "at": "2026-12-26T17:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oblak cerró su año con otro récord particular",
+   "at": "2026-12-26T17:10:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -7848,7 +7989,11 @@
   "Qualification for the 1970 FIFA World Cup.png": "2026-12-25",
   "FIFA World cup hosts.png": "2026-12-25",
   "Patinhas esteve aqui - Estadio do Olimpia 8 - panoramio.jpg": "2026-12-26",
-  "Estadio Olimpia.jpg": "2026-12-26"
+  "Estadio Olimpia.jpg": "2026-12-26",
+  "MetLife Stadium 2022.jpg": "2026-12-26",
+  "New Meadowlands Stadium Mezz Corner.jpg": "2026-12-26",
+  "MetLife Stadium Exterior.jpg": "2026-12-26",
+  "MetLife Stadium, East Rutherford NJ.jpg": "2026-12-26"
  },
  "visual_feedback": {
   "partido": {
