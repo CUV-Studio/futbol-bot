@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T10:00:41Z",
+ "updated_at": "2026-12-26T10:10:36Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005777,
+  "ia_costo_lista_usd": 0.006907,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 8
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -2007,19 +2007,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27259-JYdc7r2FrH/ijxCgu2dSiTk5fvk\"",
-   "modified": "Sat, 26 Dec 2026 09:58:46 GMT",
+   "etag": "W/\"27259-e5wWlS7x6AqoYwCKxxIchysXP7U\"",
+   "modified": "Sat, 26 Dec 2026 10:09:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2124-z0dLOo4HS2S2pfB4k3tbxnPFrpk\"",
+   "etag": "W/\"2124-lcPJ3gOnVyPsDbYrGHUZcL7YS1w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "marca": {
@@ -2027,15 +2027,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c838-agPTDZaMJiktYO/PA0shmVEVW8o\"",
+   "etag": "W/\"c777-u6sVarkibibWVXVqq0oPZYqGYFA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "espn": {
@@ -2051,7 +2051,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "as_int": {
@@ -2059,15 +2059,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f6bb7261220dadf3a2bc7cb4381e705f\"",
-   "modified": "Sat, 26 Dec 2026 09:30:12 GMT",
+   "etag": "W/\"e8b9d7d89fb619b5677f4c3439419fb9\"",
+   "modified": "Sat, 26 Dec 2026 10:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "bbc": {
@@ -2075,23 +2075,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"dc38-D06DC2ooPS+11gtRZUp3MiSboPw\"",
-   "modified": "Sat, 26 Dec 2026 09:58:01 GMT",
+   "etag": "W/\"dc38-DgAla3V7FOCdPSNiuejZMW7Vf2g\"",
+   "modified": "Sat, 26 Dec 2026 10:10:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"98cad-KoQ1E+3u27E3uRXmNFt+CbYZUeg\"",
-   "modified": "Sat, 26 Dec 2026 09:54:44 GMT",
+   "etag": "W/\"98cad-pw4sTJUrw4C11HyJ7C3CqKD+5z4\"",
+   "modified": "Sat, 26 Dec 2026 10:03:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T10:00:39Z",
+   "last_try_at": "2026-12-26T10:10:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -2534,7 +2534,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 3
+    "clasificacion": 4
    }
   },
   "agotado": {},
@@ -4253,36 +4253,6 @@
  },
  "publish_blocked_until": "2026-12-23T21:45:23Z",
  "recent_titles": [
-  {
-   "title": "La ilusión arlequinada viaja a Montilivi",
-   "at": "2026-12-24T10:06:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un ex del Liverpool campeón de la Premier en la órbita de Pochettino",
-   "at": "2026-12-24T10:06:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Liverpool quiere fichar en el Betis",
-   "at": "2026-12-24T10:06:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Antiviolencia entra en los cánticos de Balaídos: \"Puta España y puta Madrid\"",
-   "at": "2026-12-24T10:06:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fernando Hierro: \"Cubarsí es extraordinario\"",
-   "at": "2026-12-24T10:06:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lookman, entre los deseos de Gasperini y las cuentas del Atlético",
-   "at": "2026-12-24T10:06:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Caso Negreira, fase clave",
    "at": "2026-12-24T10:10:37Z",
@@ -6141,6 +6111,46 @@
   {
    "title": "Partidos de HOY, sábado 26 de diciembre: horario y por dónde ver fútbol en vivo",
    "at": "2026-12-26T09:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El precio de un sueño",
+   "at": "2026-12-26T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pavlidis: el único que iguala a Raphinha",
+   "at": "2026-12-26T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los fichajes de Deco tienen mucho peso en el Barça de Flick",
+   "at": "2026-12-26T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
+   "at": "2026-12-26T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El One Club Woman 2026 del Athletic ya está en manos de Mo Marley",
+   "at": "2026-12-26T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Para nosotros es fundamental que el período de Navidad sea de descanso, de conciliación con la familia\"",
+   "at": "2026-12-26T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De tunear bambas con típex a diseñarlas para Lamine, Vicky López y más estrellas",
+   "at": "2026-12-26T10:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Julián Alvarez pierde el colmillo",
+   "at": "2026-12-26T10:10:32Z",
    "status": "descartada"
   }
  ],
