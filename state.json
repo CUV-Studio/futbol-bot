@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T21:30:38Z",
+ "updated_at": "2026-12-26T21:40:42Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-26T21:01:31Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.068649,
+  "ia_costo_lista_usd": 0.069851,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 7,
-  "news_classified": 87
+  "news_classified": 89
  },
  "tasks": {
   "maintenance": {
@@ -132,9 +132,9 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2026-12-26T21:40:37Z",
    "kickoff_utc": "2026-12-26T20:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Newcastle United",
    "away": "Manchester City",
    "finished_seen_at": null,
@@ -3395,19 +3395,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1c7d4-CEBqnTr37ZMc62F44UJ8eOi8YFA\"",
-   "modified": "Sat, 26 Dec 2026 21:30:08 GMT",
+   "etag": "W/\"1c7d4-JhwVeFAFOD11sxqN4B3sEpYAB5c\"",
+   "modified": "Sat, 26 Dec 2026 21:39:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bf-d+qywa/3cdadofHnD1X/2niZxOU\"",
+   "etag": "W/\"23bf-xqE+j+JmI47pBPv+sLob0lkSXc0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "marca": {
@@ -3415,15 +3415,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c06d-3HqjDf5g0wsLfpreZ2ug1x7kc3A\"",
+   "etag": "W/\"c04b-NjTlZQFMewU1lN/JDmXBRsj2YWI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "espn": {
@@ -3439,7 +3439,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "as_int": {
@@ -3447,7 +3447,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3455,7 +3455,7 @@
    "modified": "Sat, 26 Dec 2026 21:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "bbc": {
@@ -3463,23 +3463,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"a49a-zgb2a9BRi6zIVWITZM0NijHmUxA\"",
-   "modified": "Sat, 26 Dec 2026 21:29:33 GMT",
+   "etag": "W/\"a49a-RcJ+0b32rQQm8CkD89l6Sb6lxTo\"",
+   "modified": "Sat, 26 Dec 2026 21:40:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88158-ed/QrMzmIyUfC/OtVPrlox1xr/E\"",
-   "modified": "Sat, 26 Dec 2026 21:29:36 GMT",
+   "etag": "W/\"8742e-3JUMcBV33hWl7Kep3XCVj6rXv1o\"",
+   "modified": "Sat, 26 Dec 2026 21:39:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T21:30:35Z",
+   "last_try_at": "2026-12-26T21:40:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -3922,7 +3922,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48,
+    "clasificacion": 49,
     "redaccion": 12
    },
    "gemini-3.8-flash": {
@@ -7640,6 +7640,16 @@
   {
    "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
    "at": "2026-12-26T21:20:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Louzán: “Canarias se merece ser sede del Mundial 2030″",
+   "at": "2026-12-26T21:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Asencio copa los focos en la inauguración de LaLiga Futures",
+   "at": "2026-12-26T21:40:37Z",
    "status": "descartada"
   }
  ],
