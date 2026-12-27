@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T21:00:49Z",
+ "updated_at": "2026-12-27T21:04:39Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 5,
   "published_high_post": 2,
   "last_published_at": "2026-12-27T18:41:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061111,
+  "ia_costo_lista_usd": 0.062156,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 82
+  "news_classified": 84
  },
  "tasks": {
   "maintenance": {
@@ -4591,19 +4591,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"1f705-SUo1dBJANh6xxpS38pVnOTSE71Y\"",
-   "modified": "Sun, 27 Dec 2026 20:56:40 GMT",
+   "etag": "W/\"201e7-9BzEelQNCQhZWrcUATTd8HQp2ws\"",
+   "modified": "Sun, 27 Dec 2026 21:04:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c0-XBjD+mj3jgHP7VqzZ0oATeP34ho\"",
+   "etag": "W/\"2442-FzpyFqGrN4wEu1O0lJR6r/DXvqE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "marca": {
@@ -4611,15 +4611,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"da53-iNbcBserPDcAhjnCe027om0Nm8c\"",
+   "etag": "W/\"da54-T285Pqf0uGp2eJkt16GnI4TcJaQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "espn": {
@@ -4635,7 +4635,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4643,7 +4643,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4651,7 +4651,7 @@
    "modified": "Sun, 27 Dec 2026 21:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4659,7 +4659,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4667,7 +4667,7 @@
    "modified": "Sun, 27 Dec 2026 20:56:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "lanacion": {
@@ -4675,7 +4675,7 @@
    "modified": "Sun, 27 Dec 2026 20:59:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:00:46Z",
+   "last_try_at": "2026-12-27T21:04:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5118,7 +5118,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 48,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -6846,11 +6846,6 @@
  },
  "publish_blocked_until": "2026-12-27T17:40:55Z",
  "recent_titles": [
-  {
-   "title": "Los personajes de Disney jugaron un partido real de NBA: ¿de qué se trata?",
-   "at": "2026-12-25T21:00:51Z",
-   "status": "descartada"
-  },
   {
    "title": "Lo que hay: Clubes toman la posta en el salonismo del Amambay",
    "at": "2026-12-25T21:20:41Z",
@@ -9299,6 +9294,16 @@
   {
    "title": "Xavi Espart y Laia Aleixandri, en el Palau",
    "at": "2026-12-27T21:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Libertad inicia las evaluaciones de pretemporada y prepara el viaje a Minga Guazú",
+   "at": "2026-12-27T21:04:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Musetti bajó a Medvedev e irá ante Alcaraz por un lugar en la final de los seis palos verdes en Riad",
+   "at": "2026-12-27T21:04:33Z",
    "status": "descartada"
   }
  ],
