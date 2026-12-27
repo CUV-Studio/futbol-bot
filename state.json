@@ -2,26 +2,17 @@
  "schema_version": 1,
  "updated_at": "2026-12-27T02:50:43Z",
  "daily": {
-  "date_py": "2026-12-26",
-  "published_count": 7,
-  "published_high_post": 1,
-  "last_published_at": "2026-12-26T22:31:07Z",
+  "date_py": "2026-12-27",
+  "published_count": 0,
+  "published_high_post": 0,
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.084595,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [
-   {
-    "key": "NEWS:45b3b9f6156133d17f742496061ebd9622d44d99",
-    "reason": "redacción: NEWS:45b3b9f6156133d17f742496061ebd9622d44d99: nombres que no están en la fuente: Atentos, Oficina, Próximo"
-   },
-   {
-    "key": "HIST:maradona-gol-del-siglo:2026-12-26",
-    "reason": "caducado en cola"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 8,
-  "news_classified": 109
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -2153,7 +2144,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "AUTO",
@@ -3653,19 +3644,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22ea1-F/ck5t5LFP4bkEx+qN9HIk/0vfA\"",
-   "modified": "Sun, 27 Dec 2026 02:47:49 GMT",
+   "etag": "W/\"22ea1-mCDC77/GtIA3Ht7mmlmnz4F8dns\"",
+   "modified": "Sun, 27 Dec 2026 02:59:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"234e-sJXNIlP1jjDBe4B/x6cI8GmHSfM\"",
+   "etag": "W/\"234e-d9t1M5+y8kHq5z1Bc06muhSuFVE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -3673,7 +3664,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "as": {
@@ -3681,7 +3672,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -3697,7 +3688,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "as_int": {
@@ -3705,15 +3696,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a7e22ed69fea6718842d1aa909332a53\"",
-   "modified": "Sun, 27 Dec 2026 00:00:14 GMT",
+   "etag": "W/\"8ab7323ac1f6f4dbab49c06945518895\"",
+   "modified": "Sun, 27 Dec 2026 03:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -3721,23 +3712,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-ZerPpmP32tzKiROMw9kej7lVXYA\"",
-   "modified": "Sun, 27 Dec 2026 02:50:42 GMT",
+   "etag": "W/\"ae2f-yUhMrH2W8W1YlQI3OBiA/d871vo\"",
+   "modified": "Sun, 27 Dec 2026 03:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850e3-BgO8sCkgZ7hHTcB2J9F+3eqBSAM\"",
-   "modified": "Sun, 27 Dec 2026 02:49:26 GMT",
+   "etag": "W/\"850e3-Pw68czESWyYEJKndNmIzhJvTfSM\"",
+   "modified": "Sun, 27 Dec 2026 02:56:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:50:40Z",
+   "last_try_at": "2026-12-27T03:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -8059,6 +8050,11 @@
   {
    "title": "Oficial: Argentinos Juniors presentó a su primer refuerzo para 2027",
    "at": "2026-12-27T02:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arranca el cuento navideño en Las Palmas",
+   "at": "2026-12-27T03:00:42Z",
    "status": "descartada"
   }
  ],
