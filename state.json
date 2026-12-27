@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T05:20:44Z",
+ "updated_at": "2026-12-27T05:30:43Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.007225,
+  "ia_costo_lista_usd": 0.007986,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 9
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -3651,19 +3651,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f783-mDI4w3mBfyvKnwr+n0flqbmrTeo\"",
-   "modified": "Sun, 27 Dec 2026 05:20:33 GMT",
+   "etag": "W/\"2f783-YlQYJNM994JtzK9+oYV8u+rdCLE\"",
+   "modified": "Sun, 27 Dec 2026 05:30:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"233e-MaQHVdVoYRQtsTjbg9sU+QPP2u0\"",
+   "etag": "W/\"233e-mTFEUMX4O+BjFN2a2iFGO3ntT9M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "marca": {
@@ -3671,15 +3671,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cf97-dkc9MYadeEGQZnSjKI/dOL8aUoU\"",
+   "etag": "W/\"cf97-EWFn6Q6MdCD4+lgc/suc5QobRmI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "espn": {
@@ -3695,7 +3695,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "as_int": {
@@ -3703,15 +3703,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a1bb684e42bc86d7acf6d1e570f32d80\"",
-   "modified": "Sun, 27 Dec 2026 05:00:19 GMT",
+   "etag": "W/\"517661ab97f2912b9431c85f31402f07\"",
+   "modified": "Sun, 27 Dec 2026 05:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "bbc": {
@@ -3719,23 +3719,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-XWPHNYI/4cyLOH0/7F8peQzXHCI\"",
-   "modified": "Sun, 27 Dec 2026 05:18:40 GMT",
+   "etag": "W/\"ae2f-CVaH0Aroc1rm730wu2mQZWKjwEM\"",
+   "modified": "Sun, 27 Dec 2026 05:29:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8925b-H96resBs/xGO7bF0imO4uDFBWNY\"",
-   "modified": "Sun, 27 Dec 2026 05:19:15 GMT",
+   "etag": "W/\"8925b-EjaQ4S3xULrX/MJLCMW+00Bu8nw\"",
+   "modified": "Sun, 27 Dec 2026 05:29:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T05:20:33Z",
+   "last_try_at": "2026-12-27T05:30:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -4178,7 +4178,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 68,
+    "clasificacion": 69,
     "redaccion": 15
    },
    "gemini-3.8-flash": {
@@ -8092,6 +8092,36 @@
   {
    "title": "Abril: el Superclásico terminó suspendido y Paraguay fue escenario de grandes citas internacionales",
    "at": "2026-12-27T05:20:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marzo: los clubes conocieron su ruta en las copas y Cerro cambió de técnico",
+   "at": "2026-12-27T05:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mostaza Merlo, con Olé, a 25 años del título: de \"en la décima fecha dije que seríamos campeones\" a \"cada frase que digo se cumple\"",
+   "at": "2026-12-27T05:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Joan Manuel Serrat: feliz 83 aniversario",
+   "at": "2026-12-27T05:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los 'fichajes' de enero para Hansi Flick",
+   "at": "2026-12-27T05:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deseos (o quizás deberes) para 2027",
+   "at": "2026-12-27T05:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así rescató el Madrid a José Plaza: el 'caso Guruceta' y el aviso de Camacho",
+   "at": "2026-12-27T05:30:38Z",
    "status": "descartada"
   }
  ],
