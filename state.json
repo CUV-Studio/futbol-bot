@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T04:10:35Z",
+ "updated_at": "2026-12-27T04:20:38Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
@@ -13,6 +13,10 @@
    {
     "key": "NEWS:9b5d1a458213e6e51c2cbfdf010168989b53e183",
     "reason": "redacción: NEWS:9b5d1a458213e6e51c2cbfdf010168989b53e183: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Récord, Alcanzó"
+   },
+   {
+    "key": "NEWS:55a933668ddc40bbd4b8f82e739c242d95a4902b",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -2165,50 +2169,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:55a933668ddc40bbd4b8f82e739c242d95a4902b",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-27T04:15:54Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:55a933668ddc40bbd4b8f82e739c242d95a4902b",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-27T04:15:54Z",
-    "title": "Doku redime a Donnarumma",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Doku redime a Donnarumma",
-     "summary": "Un nuevo error del italiano pudo costarle caro al Manchester City, que vio perder su ventaja cuando su portero regaló el balón a Murphy. Doku volvió a poner por delante al City dos minutos más tarde para ganar el duelo y redimir a su compañero.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Manchester City",
-      "Newcastle",
-      "Gianluigi Donnarumma",
-      "Jérémy Doku"
-     ],
-     "published": "2026-12-26T22:15:54Z",
-     "texto_fuente": "Un nuevo error del italiano pudo costarle caro al Manchester City, que vio perder su ventaja cuando su portero regaló el balón a Murphy.\nUn nuevo error del italiano pudo costarle caro al Manchester City, que vio perder su ventaja cuando su portero regaló el balón a Murphy. Doku volvió a poner por delante al City dos minutos más tarde para ganar el duelo y redimir a su compañero.\nCuestionado en su distribución, Donnarumma le costó un gol a su equipo en la última jornada , frente al Hull City . No pareció aprender del error. Ante el Newcastle volvió a ser castigado después de entregar un balón directamente a Murphy , que aprovechó la tesitura para empatar el partido. Fue el segundo regaló que Donnarumma ofreció a los geordies , aunque Barnes no supo aprovechar el primero de ellos. Doku redimió al portero italiano restableciendo la ventaja del Manchester City dos minutos más tarde. Haaland abrió la lata tras el primer cuarto de hora, y pese a la insistencia de las urracas en el segundo tiempo, los mancunianos retomaron el control en los minutos finales para dormir el partido, afianzarse en el segundo puesto y ponerse a tres puntos del Arsenal, que el domingo visita al Crystal Palace .\nEstuvo más despierto el Newcastle en el tramo inicial, empujando al City atrás. Sin embargo, se durmió en el minuto 17, y Haaland los castigó . Recuperando el esférico en el centro del campo, y mientras sus compañeros movían el balón, el noruego aprovechó la pasividad local para acercarse a la frontal. Allí recibió de Gvardiol antes de plantarse ante Hornícek y abrir la lata. Como demostró con su carrera hacia el área rival, Haaland está intratable. Marcó por séptimo partido consecutivo , cerrando de paso una etapa de cuatro años sin batir a las urracas.\nÉstas no se vinieron abajo. Aceptaron el reto, y empezó un duelo físico y concentrado en el centro del campo. Se sucedieron los parones y las quejas. Ganaba en confianza el Newcastle , se desquiciaba el City . Especialmente cuando Donnarumma trató de picar un balón a un compañero y acabó entregándoselo a Barnes . Aunque detuvo el disparo del inglés, el italiano declinó aprender la lección. Y terminó liándola, otra vez. Salió a por un balón colgado en su área, y cuando lo atrapó, lo mandó con la mano directamente a las botas de Murphy . El inglés no se lo pensó dos veces y picó el esférico por encima del guardameta para empatar el partido.\nSe echó las manos a la cara Donnarumma , mientras recibía los ánimos de sus compañeros. Dos",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
