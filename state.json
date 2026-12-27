@@ -7,7 +7,7 @@
   "published_high_post": 2,
   "last_published_at": "2026-12-27T18:41:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.064208,
+  "ia_costo_lista_usd": 0.067653,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 87
+  "news_classified": 88
  },
  "tasks": {
   "maintenance": {
@@ -356,14 +356,14 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-27T21:20:38Z",
+   "last_poll_at": "2026-12-27T21:30:37Z",
    "kickoff_utc": "2026-12-27T19:00:00Z",
    "status": "FT",
    "home": "Crystal Palace",
    "away": "Arsenal",
    "finished_seen_at": "2026-12-27T21:20:38Z",
    "previa": "PUBLISHED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-27",
    "data": {
     "fixture_id": 10002494165,
@@ -3108,6 +3108,206 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494165": {
+   "dedupe_key": "POST:10002494165",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-27T21:30:58Z",
+   "updated_at": "2026-12-27T21:31:11Z",
+   "title": "Crystal Palace 1-1 Arsenal",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-28T03:20:38Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Crystal Palace 1-1 Arsenal",
+      "cuerpo": "Empate en Selhurst Park por la fecha 17 de la Premier League.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Así quedó la tabla",
+      "cuerpo": "Arsenal lidera con 37 puntos en 16 partidos jugados.",
+      "dato_destacado": "1"
+     }
+    ],
+    "caption": "Crystal Palace 1-1 Arsenal en Selhurst Park. Arsenal sigue en la cima del torneo con 37 puntos tras 16 fechas jugadas.",
+    "hashtags": [
+     "Arsenal",
+     "CrystalPalace",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra"
+    ],
+    "datos_usados": [
+     "Crystal Palace 1-1 Arsenal",
+     "Arsenal puesto 1 con 37 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494165,
+    "status": "FT",
+    "kickoff_utc": "2026-12-27T19:00:00Z",
+    "hora_py": "16:00",
+    "fecha_py": "domingo 27/12",
+    "date_py": "2026-12-27",
+    "venue": "Selhurst Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133632,
+     "name": "Crystal Palace",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
+    },
+    "away": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [],
+    "yellows": [
+     {
+      "minute": "9",
+      "player": "Chris Richards",
+      "team": "home"
+     },
+     {
+      "minute": "48",
+      "player": "Darío Osorio",
+      "team": "home"
+     },
+     {
+      "minute": "48",
+      "player": "Ben White",
+      "team": "away"
+     },
+     {
+      "minute": "50",
+      "player": "Riccardo Calafiori",
+      "team": "away"
+     },
+     {
+      "minute": "54",
+      "player": "Max Dowman",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 37,
+      "played": 16,
+      "highlight": true
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 34,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 33,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 30,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Aston Villa",
+      "team_id": 133601,
+      "points": 28,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Crystal Palace 1-1 Arsenal en Selhurst Park. Arsenal sigue en la cima del torneo con 37 puntos tras 16 fechas jugadas.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#Arsenal #CrystalPalace #PremierLeague #FútbolInglés #Inglaterra\n\n📷 Fotos (editadas): Ronnie Macdonald from Chelmsford; United Kingdom (CC BY 2.0, Wikimedia Commons)",
+   "caption_fb": "Crystal Palace 1-1 Arsenal en Selhurst Park. Arsenal sigue en la cima del torneo con 37 puntos tras 16 fechas jugadas.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#Arsenal #CrystalPalace #PremierLeague\n\n📷 Fotos (editadas): Ronnie Macdonald from Chelmsford; United Kingdom (CC BY 2.0, Wikimedia Commons)",
+   "ref": "16DE",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494165/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494165/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/POST-10002494165/1-1798407060.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/POST-10002494165/2-1798407062.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18140597695651712",
+    "18140597722651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-27",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "16de17b7a366",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-27T21:31:03Z",
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4591,19 +4791,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"201e7-rRClf80CKWjNdsEp65zAzw3SMas\"",
-   "modified": "Sun, 27 Dec 2026 21:14:50 GMT",
+   "etag": "W/\"1f717-qUNKERWnAr1gldQZ3Ir7+5JtHXQ\"",
+   "modified": "Sun, 27 Dec 2026 21:28:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2590-qWya4lyv0eMeZHarGRyc6X/aQYw\"",
+   "etag": "W/\"25cd-70Aw9XnWk9+xYplffh5MVbOXiO4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "marca": {
@@ -4611,15 +4811,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d9dd-u9ifFQCGjsWCXr8kg+RsObs9Biw\"",
+   "etag": "W/\"da18-dkhvNxQu5hr+Tbj0tUaatT53VBQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "espn": {
@@ -4635,7 +4835,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "as_int": {
@@ -4643,15 +4843,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4fd3e899f3ed8a41c0d0ded3c2aedc35\"",
-   "modified": "Sun, 27 Dec 2026 21:00:14 GMT",
+   "etag": "W/\"19acdbea7d94cfa868c67e1ee1f1a74c\"",
+   "modified": "Sun, 27 Dec 2026 21:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4659,31 +4859,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"7ff1-4r4xBOqiXpOryNox+JuWOA+eMdY\"",
-   "modified": "Sun, 27 Dec 2026 21:20:40 GMT",
+   "etag": "W/\"7ff1-l5hRqjq9JIoSiBcz5j7TF1V9Ztk\"",
+   "modified": "Sun, 27 Dec 2026 21:26:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"85b9a-4jk3dNP9aXTsgk8Ng3/oASPvwBs\"",
-   "modified": "Sun, 27 Dec 2026 21:17:37 GMT",
+   "etag": "W/\"85c02-fW+cb06aF4ZCzDgmd6uyOyAuhRk\"",
+   "modified": "Sun, 27 Dec 2026 21:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:20:38Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 114,
+   "fail_count": 115,
    "status": "degraded",
-   "last_try_at": "2026-12-27T20:30:40Z",
+   "last_try_at": "2026-12-27T21:30:44Z",
    "alerted": false
   }
  },
@@ -5118,8 +5318,8 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
-    "redaccion": 8
+    "clasificacion": 51,
+    "redaccion": 10
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -5355,38 +5555,6 @@
   }
  ],
  "ai_cache": {
-  "66647b6b2c82a7cc117ecbf9081af0acdf90667c": {
-   "at": "2026-12-20T19:50:47.947321+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Atlético Madrid 2-0 Celta Vigo",
-      "cuerpo": "Victoria a domicilio con el arco en cero en el Estadio Abanca-Balaídos por la Fecha 17 de La Liga.",
-      "dato_destacado": "0-2"
-     },
-     {
-      "titulo": "Tercero en la tabla",
-      "cuerpo": "Atlético Madrid alcanza 35 puntos en 17 partidos jugados y se consolida en el tercer puesto.",
-      "dato_destacado": "35 PTS"
-     }
-    ],
-    "caption": "Atlético Madrid se impuso 2-0 frente a Celta Vigo con valla invicta como visitante.\nEl conjunto colchonero suma de a tres en Balaídos en esta fecha 17.\nAtlético Madrid se ubica en el puesto 3 con 35 puntos.",
-    "hashtags": [
-     "LaLiga",
-     "AtléticoMadrid",
-     "CeltaVigo",
-     "FútbolEspañol",
-     "España"
-    ],
-    "datos_usados": [
-     "Atlético Madrid venció 2-0 a Celta Vigo en condición de visitante",
-     "Partido correspondiente a la Fecha 17 de Spanish La Liga",
-     "Se jugó en el Estadio Abanca-Balaídos",
-     "Atlético Madrid figura en el puesto 3 con 35 puntos y 17 partidos jugados"
-    ]
-   }
-  },
   "7563f08b746bd32e04fac20459d6acab6c615963": {
    "at": "2026-12-20T19:51:44.648784+00:00",
    "pieza": {
@@ -6842,15 +7010,40 @@
      "Posiciones: Arsenal 1 con 37 puntos, Manchester City 2 con 34 puntos"
     ]
    }
+  },
+  "8290ebb972ae76883444d5a47e73e9d83639e3d7": {
+   "at": "2026-12-27T21:30:58.034028+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Crystal Palace 1-1 Arsenal",
+      "cuerpo": "Empate en Selhurst Park por la fecha 17 de la Premier League.",
+      "dato_destacado": "1-1"
+     },
+     {
+      "titulo": "Así quedó la tabla",
+      "cuerpo": "Arsenal lidera con 37 puntos en 16 partidos jugados.",
+      "dato_destacado": "1"
+     }
+    ],
+    "caption": "Crystal Palace 1-1 Arsenal en Selhurst Park. Arsenal sigue en la cima del torneo con 37 puntos tras 16 fechas jugadas.",
+    "hashtags": [
+     "Arsenal",
+     "CrystalPalace",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra"
+    ],
+    "datos_usados": [
+     "Crystal Palace 1-1 Arsenal",
+     "Arsenal puesto 1 con 37 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-27T17:40:55Z",
  "recent_titles": [
-  {
-   "title": "Lo que hay: Clubes toman la posta en el salonismo del Amambay",
-   "at": "2026-12-25T21:20:41Z",
-   "status": "descartada"
-  },
   {
    "title": "El optimismo de Raphinha con alcanzar un récord de Messi: \"Si sigo así, no es ninguna locura\"",
    "at": "2026-12-25T21:34:38Z",
@@ -9345,6 +9538,16 @@
    "title": "Tropezón del Arsenal",
    "at": "2026-12-27T21:20:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Enzo Henrique crea un cisma",
+   "at": "2026-12-27T21:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mauricio Pochettino se abrazó a sus jugadores en el triunfo del Manchester United: \"Se lo merecían, porque están sufriendo\"",
+   "at": "2026-12-27T21:30:44Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9989,7 +10192,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-27",
-   "n": 2
+   "n": 3
   }
  },
  "news_pending": [
