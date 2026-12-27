@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T15:10:38Z",
+ "updated_at": "2026-12-27T15:16:30Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.034437,
+  "ia_costo_lista_usd": 0.035166,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 47
+  "news_classified": 48
  },
  "tasks": {
   "maintenance": {
@@ -4031,19 +4031,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27a28-k3cayY4fsBF4qv5HjZsEkXqOe0E\"",
-   "modified": "Sun, 27 Dec 2026 15:03:17 GMT",
+   "etag": "W/\"27a28-aloHVOEgXkGIiR29d4SxpGxesCM\"",
+   "modified": "Sun, 27 Dec 2026 15:15:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2340-0IamIxF8GwslOk5SR9cdGTPXQYQ\"",
+   "etag": "W/\"22bd-Ssi5nDxGB91pBBpIxoI+9zvF8Ec\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "marca": {
@@ -4051,15 +4051,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"dd59-zbEFToBNx/evmCgwoPNI5gABaOE\"",
+   "etag": "W/\"dcad-j4eNFeWO/TqVx1SbGy5uFZll4ng\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "espn": {
@@ -4075,15 +4075,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4517-mQXtFHOuBsF044NeYTPCwOGeatE\"",
+   "etag": "W/\"44d5-y7bQ1Rs+IjqBLw31KxGkZumWe2o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4091,7 +4091,7 @@
    "modified": "Sun, 27 Dec 2026 15:00:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "bbc": {
@@ -4099,23 +4099,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"6e29-AKqhBjqjl321uV/921loDjFNBvw\"",
-   "modified": "Sun, 27 Dec 2026 15:06:09 GMT",
+   "etag": "W/\"6e29-FLDqV5S500gbnF7T6sNdpb8nWGY\"",
+   "modified": "Sun, 27 Dec 2026 15:12:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90b69-gPR3hozXqAWBRxf0fERVVj1ubdA\"",
-   "modified": "Sun, 27 Dec 2026 15:09:36 GMT",
+   "etag": "W/\"8f08c-Ql/98moD8/otOSsOy7lcDDnSQzU\"",
+   "modified": "Sun, 27 Dec 2026 15:15:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T15:10:35Z",
+   "last_try_at": "2026-12-27T15:16:21Z",
    "alerted": false
   },
   "apf_news": {
@@ -4558,7 +4558,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 23,
+    "clasificacion": 24,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -8614,6 +8614,11 @@
   {
    "title": "Werner, del dolor por los títulos perdidos con River y Boca al Central 2027: \"Lo imagino jugando todas las finales\"",
    "at": "2026-12-27T15:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Claudio Ubeda, capitán del Racing campeón de 2001, con Olé: \"Teníamos un convencimiento atroz\"",
+   "at": "2026-12-27T15:16:21Z",
    "status": "descartada"
   }
  ],
