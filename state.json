@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-27T16:10:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.039148,
+  "ia_costo_lista_usd": 0.042561,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -393,14 +393,14 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-27T16:18:05Z",
+   "last_poll_at": "2026-12-27T16:30:38Z",
    "kickoff_utc": "2026-12-27T14:00:00Z",
    "status": "FT",
    "home": "Coventry City",
    "away": "Chelsea",
    "finished_seen_at": "2026-12-27T16:18:05Z",
    "previa": "QUEUED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-27",
    "data": {
     "fixture_id": 10002494169,
@@ -2560,6 +2560,220 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "POST:10002494169": {
+   "dedupe_key": "POST:10002494169",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-27T16:32:12Z",
+   "updated_at": "2026-12-27T16:32:31Z",
+   "title": "Coventry City 1-3 Chelsea",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-27T22:18:05Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Chelsea se impone 3-1",
+      "cuerpo": "Victoria de Chelsea como visitante ante Coventry City por la fecha 17.",
+      "dato_destacado": "1-3"
+     },
+     {
+      "titulo": "Triplete de João Pedro",
+      "cuerpo": "João Pedro marcó a los 7', 56' y 62' para sentenciar el triunfo visitante.",
+      "dato_destacado": "3 goles"
+     },
+     {
+      "titulo": "La cima de la Premier League",
+      "cuerpo": "Arsenal lidera la tabla con 37 puntos en 16 partidos jugados.",
+      "dato_destacado": "Fecha 17"
+     }
+    ],
+    "caption": "Chelsea 3-1 Coventry City con triplete de João Pedro ⚽\nLos goles del triunfo llegaron a los minutos 7, 56 y 62 mediante João Pedro.\nArsenal comanda las posiciones con 37 unidades en 16 encuentros.",
+    "hashtags": [
+     "PremierLeague",
+     "Chelsea",
+     "CoventryCity",
+     "JoãoPedro",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Coventry City 1 - Chelsea 3",
+     "Fecha 17 de English Premier League",
+     "Triplete de João Pedro a los minutos 7, 56 y 62",
+     "Asistencias de Malo Gusto, Cole Palmer y Morgan Rogers",
+     "Arsenal lidera la tabla con 37 puntos en 16 jugados"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494169,
+    "status": "FT",
+    "kickoff_utc": "2026-12-27T14:00:00Z",
+    "hora_py": "11:00",
+    "fecha_py": "domingo 27/12",
+    "date_py": "2026-12-27",
+    "venue": "The Coventry Building Society Arena",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133625,
+     "name": "Coventry City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
+    },
+    "away": {
+     "id": 133610,
+     "name": "Chelsea",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 3
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "7",
+      "type": "goal",
+      "player": "João Pedro",
+      "team": "away",
+      "assist": "Malo Gusto"
+     },
+     {
+      "minute": "56",
+      "type": "goal",
+      "player": "João Pedro",
+      "team": "away",
+      "assist": "Cole Palmer"
+     },
+     {
+      "minute": "62",
+      "type": "goal",
+      "player": "João Pedro",
+      "team": "away",
+      "assist": "Morgan Rogers"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "50",
+      "player": "Malo Gusto",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 37,
+      "played": 16,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 34,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 33,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 30,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Aston Villa",
+      "team_id": 133601,
+      "points": 28,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Chelsea 3-1 Coventry City con triplete de João Pedro ⚽\nLos goles del triunfo llegaron a los minutos 7, 56 y 62 mediante João Pedro.\nArsenal comanda las posiciones con 37 unidades en 16 encuentros.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Chelsea #CoventryCity #JoãoPedro #FútbolInglés\n\n📷 Foto (editada): Gloworm 44 at English Wikipedia (Public domain) · Wikimedia Commons",
+   "caption_fb": "Chelsea 3-1 Coventry City con triplete de João Pedro ⚽\nLos goles del triunfo llegaron a los minutos 7, 56 y 62 mediante João Pedro.\nArsenal comanda las posiciones con 37 unidades en 16 encuentros.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #Chelsea #CoventryCity\n\n📷 Foto (editada): Gloworm 44 at English Wikipedia (Public domain) · Wikimedia Commons",
+   "ref": "C89F",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494169/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494169/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494169/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/POST-10002494169/1-1798389135.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/POST-10002494169/2-1798389137.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/POST-10002494169/3-1798389138.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18140535256651712",
+    "18140535283651712",
+    "18140535307651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-27",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "c89f29faf67e",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-27T16:32:20Z",
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4031,19 +4245,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23eff-k4rX75V1Xze14hoXfcOhvHP/Vpk\"",
-   "modified": "Sun, 27 Dec 2026 16:18:00 GMT",
+   "etag": "W/\"23eff-JOMhZ6MR1WlEelFKInG7NSm4Nqk\"",
+   "modified": "Sun, 27 Dec 2026 16:29:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2279-W2nOHYF7SPUriT75jxsorjm7tx0\"",
+   "etag": "W/\"21ec-MgdBqHbVoUGVD120b0FQrhTyDy4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "marca": {
@@ -4051,15 +4265,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d92c-Rm5MZ8VF0FjTCFwcwdHhtwvJZ1o\"",
+   "etag": "W/\"dab6-YWLVIfZUxSzoaq9IUi4KNrcNor8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "espn": {
@@ -4075,23 +4289,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4412-Ry1G/GEfGwiydoQenfg21qxHvek\"",
+   "etag": "W/\"4479-AAF/mTYZ/GD7tFH5BHHdGjc3p5s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d35928b743de27e0e4cb813aacefbcd0\"",
-   "modified": "Sun, 27 Dec 2026 16:00:14 GMT",
+   "etag": "W/\"1b0236b5c2627320797facde42247411\"",
+   "modified": "Sun, 27 Dec 2026 16:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "bbc": {
@@ -4099,23 +4313,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"5755-iycvjhevqUYMSbH5gBfB968N2Wk\"",
-   "modified": "Sun, 27 Dec 2026 16:19:53 GMT",
+   "etag": "W/\"5755-WI1Nmd1iBBtkTtXBf/6tbdCcck8\"",
+   "modified": "Sun, 27 Dec 2026 16:28:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90e54-l4TWPVJxrKZuIo/Cbbu7FdaG1rY\"",
-   "modified": "Sun, 27 Dec 2026 16:20:08 GMT",
+   "etag": "W/\"90e54-yjaFNKKUQumlpUdNcze16CT3FCk\"",
+   "modified": "Sun, 27 Dec 2026 16:27:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T16:20:31Z",
+   "last_try_at": "2026-12-27T16:30:47Z",
    "alerted": false
   },
   "apf_news": {
@@ -4278,7 +4492,7 @@
    ]
   },
   "39": {
-   "date_py": "2026-12-26",
+   "date_py": "2026-12-27",
    "raw": [
     {
      "league": {
@@ -4299,6 +4513,17 @@
         {
          "rank": 2,
          "team": {
+          "id": 133613,
+          "name": "Manchester City"
+         },
+         "points": 34,
+         "all": {
+          "played": 17
+         }
+        },
+        {
+         "rank": 3,
+         "team": {
           "id": 133619,
           "name": "Brighton and Hove Albion"
          },
@@ -4308,25 +4533,14 @@
          }
         },
         {
-         "rank": 3,
-         "team": {
-          "id": 133613,
-          "name": "Manchester City"
-         },
-         "points": 31,
-         "all": {
-          "played": 16
-         }
-        },
-        {
          "rank": 4,
          "team": {
           "id": 133602,
           "name": "Liverpool"
          },
-         "points": 29,
+         "points": 30,
          "all": {
-          "played": 16
+          "played": 17
          }
         },
         {
@@ -4562,7 +4776,7 @@
     "redaccion": 6
    },
    "gemini-3.8-flash": {
-    "redaccion": 11
+    "redaccion": 12
    }
   },
   "agotado": {},
@@ -4795,34 +5009,6 @@
   }
  ],
  "ai_cache": {
-  "1651c381bc618e1397dba933e0208c8b45030e98": {
-   "at": "2026-12-20T14:12:18.324090+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Celta Vigo vs Atlético Madrid",
-      "cuerpo": "Spanish La Liga, Fecha 17. Se enfrentan en el Estadio Abanca-Balaídos este domingo 20/12 a las 12:15.",
-      "dato_destacado": "12:15"
-     }
-    ],
-    "caption": "Celta Vigo recibe a Atlético Madrid a las 12:15 por Spanish La Liga.\nEl choque corresponde a la Fecha 17 de la temporada 2026-2027.\nLa acción tendrá lugar en el Estadio Abanca-Balaídos este domingo 20/12.",
-    "hashtags": [
-     "CeltaVigo",
-     "AtléticoMadrid",
-     "LaLiga",
-     "SpanishLaLiga",
-     "España",
-     "FútbolEspañol"
-    ],
-    "datos_usados": [
-     "Equipos: Celta Vigo vs Atlético Madrid",
-     "Competición: Spanish La Liga, Fecha 17, temporada 2026-2027",
-     "Estadio: Estadio Abanca-Balaídos",
-     "Fecha y hora: domingo 20/12 a las 12:15"
-    ]
-   }
-  },
   "520e2ed1ec0ee98b9766b687b944117b11aad713": {
    "at": "2026-12-20T14:31:30.867759+00:00",
    "pieza": {
@@ -6272,20 +6458,48 @@
      "13:30"
     ]
    }
+  },
+  "995ea2da9040c6071ebbb06cbfd72a9bc35465db": {
+   "at": "2026-12-27T16:32:12.019152+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Chelsea se impone 3-1",
+      "cuerpo": "Victoria de Chelsea como visitante ante Coventry City por la fecha 17.",
+      "dato_destacado": "1-3"
+     },
+     {
+      "titulo": "Triplete de João Pedro",
+      "cuerpo": "João Pedro marcó a los 7', 56' y 62' para sentenciar el triunfo visitante.",
+      "dato_destacado": "3 goles"
+     },
+     {
+      "titulo": "La cima de la Premier League",
+      "cuerpo": "Arsenal lidera la tabla con 37 puntos en 16 partidos jugados.",
+      "dato_destacado": "Fecha 17"
+     }
+    ],
+    "caption": "Chelsea 3-1 Coventry City con triplete de João Pedro ⚽\nLos goles del triunfo llegaron a los minutos 7, 56 y 62 mediante João Pedro.\nArsenal comanda las posiciones con 37 unidades en 16 encuentros.",
+    "hashtags": [
+     "PremierLeague",
+     "Chelsea",
+     "CoventryCity",
+     "JoãoPedro",
+     "FútbolInglés"
+    ],
+    "datos_usados": [
+     "Coventry City 1 - Chelsea 3",
+     "Fecha 17 de English Premier League",
+     "Triplete de João Pedro a los minutos 7, 56 y 62",
+     "Asistencias de Malo Gusto, Cole Palmer y Morgan Rogers",
+     "Arsenal lidera la tabla con 37 puntos en 16 jugados"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-27T16:01:18Z",
  "recent_titles": [
-  {
-   "title": "La Navidad de Villa en Colombia: cantó con Blessd ante una multitud y repartió regalos en un barrio popular",
-   "at": "2026-12-25T16:20:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jugará en Primera en 2027, pero el club se convirtió en un polvorín porque abandonará una disciplina que lo hizo múltiples veces campeón",
-   "at": "2026-12-25T16:20:33Z",
-   "status": "descartada"
-  },
   {
    "title": "El paraguayo Fernández ficha por club costarricense",
    "at": "2026-12-25T16:40:31Z",
@@ -8645,6 +8859,21 @@
    "title": "El lindo gesto de Espíndola en su pueblo tras ser figura en el campeón",
    "at": "2026-12-27T16:18:05Z",
    "status": "descartada"
+  },
+  {
+   "title": "Manchester United -Nottingham Forest, en directo",
+   "at": "2026-12-27T16:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Año Bestial: Merentiel y su logro en el fútbol argentino",
+   "at": "2026-12-27T16:30:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real Sociedad podría llegar a jugar 23 partidos en 12 semanas: este es el duro calendario",
+   "at": "2026-12-27T16:30:50Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9163,6 +9392,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-23T21:34:53Z"
+    },
+    {
+     "key": "NEWS:b189daf7b9a4d291351e208d2d872c5342a6497a",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-27T14:49:36Z"
     }
    ],
    "previa": [
@@ -9213,6 +9448,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-26T18:20:34Z"
+    },
+    {
+     "key": "PREVIA:10002494160",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-27T14:40:31Z"
     }
    ],
    "relato": [
@@ -9270,8 +9511,8 @@
   },
   "pausado": "",
   "hoy": {
-   "dia": "2026-12-26",
-   "n": 3
+   "dia": "2026-12-27",
+   "n": 1
   }
  },
  "news_pending": [
