@@ -1,18 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T03:10:43Z",
+ "updated_at": "2026-12-27T03:20:24Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.000778,
+  "ia_costo_lista_usd": 0.004767,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:9b5d1a458213e6e51c2cbfdf010168989b53e183",
+    "reason": "redacción: NEWS:9b5d1a458213e6e51c2cbfdf010168989b53e183: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Récord, Alcanzó"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 1
+  "news_classified": 2
  },
  "tasks": {
   "maintenance": {
@@ -3644,19 +3649,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22ea1-TkPdyNtBzzjK21PrikKh4gzcwAY\"",
-   "modified": "Sun, 27 Dec 2026 03:05:49 GMT",
+   "etag": "W/\"22ea1-+m/pjWKKh8QVXFp9KJaKgdHmZtc\"",
+   "modified": "Sun, 27 Dec 2026 03:19:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"234e-EI5HqeAhVv8QlM9l7mfVwRsL+KA\"",
+   "etag": "W/\"234e-eFH4lAuwlArI4jzyTh4AKGHsbjY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "marca": {
@@ -3664,7 +3669,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "as": {
@@ -3672,7 +3677,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "espn": {
@@ -3688,7 +3693,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "as_int": {
@@ -3696,7 +3701,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3704,7 +3709,7 @@
    "modified": "Sun, 27 Dec 2026 03:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "bbc": {
@@ -3712,23 +3717,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-3BBqGCr+jsQF2Olm8sl/JqxGKQ8\"",
-   "modified": "Sun, 27 Dec 2026 03:06:18 GMT",
+   "etag": "W/\"ae2f-AbJTdDLpzPA605Z4KYqSkXb1bBE\"",
+   "modified": "Sun, 27 Dec 2026 03:19:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a0d2-P+0qCcTrzWO7dDrVtgDrYYectto\"",
-   "modified": "Sun, 27 Dec 2026 03:08:31 GMT",
+   "etag": "W/\"898ea-HgNv7jSecIWWrBBdQweVY55yVIo\"",
+   "modified": "Sun, 27 Dec 2026 03:20:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T03:10:38Z",
+   "last_try_at": "2026-12-27T03:20:09Z",
    "alerted": false
   },
   "apf_news": {
@@ -3745,7 +3750,7 @@
   "fail:HIST:paraguay-sudamericano-1953:2026-12-13": "2026-12-13T12:30:41Z",
   "breaker:HISTORIA_DATO": "2026-12-13T12:30:41Z",
   "ai_budget": "2026-12-13T23:20:35Z",
-  "breaker:NOTICIA": "2026-12-23T19:10:54Z",
+  "breaker:NOTICIA": "2026-12-27T03:20:23Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
   "meta_rate_limit": "2026-12-26T18:20:52Z",
@@ -3796,10 +3801,10 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 2,
-   "open_until": "2026-12-23T21:10:54Z",
+   "consecutive_failures": 0,
+   "open_until": "2026-12-27T05:20:23Z",
    "opens_today": 1,
-   "opens_date_py": "2026-12-23"
+   "opens_date_py": "2026-12-27"
   },
   "AGENDA": {
    "consecutive_failures": 1,
@@ -4171,8 +4176,8 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 66,
-    "redaccion": 13
+    "clasificacion": 67,
+    "redaccion": 15
    },
    "gemini-3.8-flash": {
     "redaccion": 14
@@ -5897,11 +5902,6 @@
  },
  "publish_blocked_until": "2026-12-26T18:30:52Z",
  "recent_titles": [
-  {
-   "title": "El año que Paraguay volvió a una copa del mundo",
-   "at": "2026-12-25T03:10:39Z",
-   "status": "encolada"
-  },
   {
    "title": "Cuando te respetas",
    "at": "2026-12-25T04:00:33Z",
@@ -8041,6 +8041,21 @@
    "title": "Damián Bobadilla visitó la escuela de sus inicios",
    "at": "2026-12-27T03:10:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Brighton golea de visitante",
+   "at": "2026-12-27T03:20:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Bicampeón con 100 puntos",
+   "at": "2026-12-27T03:20:13Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Bicampeón con 100 puntos",
+   "at": "2026-12-27T03:20:09Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
