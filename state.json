@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T14:34:25Z",
+ "updated_at": "2026-12-27T14:41:10Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.032146,
+  "ia_costo_lista_usd": 0.032934,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 44
+  "news_classified": 45
  },
  "tasks": {
   "maintenance": {
@@ -2539,7 +2539,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2555,7 +2555,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -3999,19 +3999,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"290f7-MOYQvpDtNLumnsAuOQHK6Stt0JY\"",
-   "modified": "Sun, 27 Dec 2026 14:26:25 GMT",
+   "etag": "W/\"285b7-7gQ5ajsWbfbuXZB79pGxx+ai1rM\"",
+   "modified": "Sun, 27 Dec 2026 14:37:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"228b-rPdn9N5HkzHJUh8BndM3DKFEs2g\"",
+   "etag": "W/\"228b-d/WQiGty0f6WGidG/AR0Iz0iCsw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "marca": {
@@ -4019,7 +4019,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "as": {
@@ -4027,7 +4027,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "espn": {
@@ -4043,7 +4043,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "as_int": {
@@ -4051,15 +4051,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d00ba64bcdf9cccb86874abf4a74425f\"",
-   "modified": "Sun, 27 Dec 2026 14:00:29 GMT",
+   "etag": "W/\"2b52a6db9af5c15824d981b4e730bf2e\"",
+   "modified": "Sun, 27 Dec 2026 14:30:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "bbc": {
@@ -4067,23 +4067,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"79b8-pYjHePTw2Ucu+dAh9Jwy0bvuv1s\"",
-   "modified": "Sun, 27 Dec 2026 14:30:32 GMT",
+   "etag": "W/\"79b8-HUQKjUaeoWIJUPevrbwXWOr1yM0\"",
+   "modified": "Sun, 27 Dec 2026 14:40:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e131-8c9NzTVmCo4lbeLaOWGoj81mDeg\"",
-   "modified": "Sun, 27 Dec 2026 14:27:59 GMT",
+   "etag": "W/\"8e276-FN1ENu/Rgnc0yob0JO9ekCOT5KI\"",
+   "modified": "Sun, 27 Dec 2026 14:37:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T14:30:30Z",
+   "last_try_at": "2026-12-27T14:40:56Z",
    "alerted": false
   },
   "apf_news": {
@@ -4103,7 +4103,7 @@
   "breaker:NOTICIA": "2026-12-27T03:20:23Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-26T18:20:52Z",
+  "meta_rate_limit": "2026-12-27T14:40:55Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -4526,7 +4526,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18,
+    "clasificacion": 20,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -6242,23 +6242,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-26T18:30:52Z",
+ "publish_blocked_until": "2026-12-27T14:50:55Z",
  "recent_titles": [
-  {
-   "title": "Karl-Anthony Towns renueva con los Knicks por 220 millones de dólares",
-   "at": "2026-12-25T14:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Salió campeón con Belgrano, pero no se quedará en Alberdi para jugar la Copa: una pérdida para Zielinski",
-   "at": "2026-12-25T14:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Navidad del campeón: Ponzio en sus pagos y el que puso \"te amo River\" en la pared de la casa",
-   "at": "2026-12-25T14:40:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Por qué Faustino Oro hizo historia en los Olimpia y el hito que consiguió para el ajedrez argentino",
    "at": "2026-12-25T14:50:36Z",
@@ -8543,6 +8528,16 @@
    "title": "Recepción institucional con honores a Lamine Yamal en Abu Dhabi",
    "at": "2026-12-27T14:10:40Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Málaga vuelve al trabajo este lunes con una novedad importante",
+   "at": "2026-12-27T14:40:59Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así ha sido el cambio de discurso de Flick sobre Balde",
+   "at": "2026-12-27T14:40:56Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9199,7 +9194,7 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-26T18:20:52Z"
+  "2026-12-27T14:40:55Z"
  ],
  "collab_pending": 8,
  "pedidos_voz": {},
