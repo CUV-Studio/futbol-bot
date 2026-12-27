@@ -41,10 +41,18 @@ def test_gancho_con_marcador_y_tabla_real() -> None:
     assert _table_line([], ("A", "B")) == ""
 
 
-def test_teclado_se_esconde_al_tocar() -> None:
+def test_teclado_no_se_esconde_al_tocar() -> None:
     from types import SimpleNamespace
     job = SimpleNamespace(approval_token="efea1234", title="Real Madrid 5-0 Osasuna", dedupe_key="k")
     kb = keyboard([job])  # type: ignore[list-item]
-    assert kb["one_time_keyboard"] is True and "is_persistent" not in kb
+    assert "one_time_keyboard" not in kb and kb["is_persistent"] is True
+    job2 = SimpleNamespace(approval_token="abcd1234", title="Otra pieza", dedupe_key="k2")
+    kb2 = keyboard([job, job2])  # type: ignore[list-item]
+    texts = [b["text"] for row in kb2["keyboard"] for b in row]  # type: ignore[union-attr]
+    assert "❌ #efea" in texts and "❌ #abcd" in texts
+    # al resolver una, el teclado nuevo conserva solo las que quedan
+    kb3 = keyboard([job2])  # type: ignore[list-item]
+    texts3 = [b["text"] for row in kb3["keyboard"] for b in row]  # type: ignore[union-attr]
+    assert "❌ #abcd" in texts3 and "❌ #efea" not in texts3
     kb = keyboard([])
     assert kb["keyboard"] == [[{"text": "🗓️ calendario de posteo"}]] and kb["is_persistent"]
