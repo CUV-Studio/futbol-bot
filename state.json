@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T17:50:38Z",
+ "updated_at": "2026-12-27T18:01:40Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 4,
   "published_high_post": 1,
   "last_published_at": "2026-12-27T17:45:25Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045811,
+  "ia_costo_lista_usd": 0.047212,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 58
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -61,9 +61,9 @@
    "last_attempt_at": null
   },
   "fixtures_refresh": {
-   "last_done_date_py": "2026-12-26",
+   "last_done_date_py": "2026-12-27",
    "attempts": 0,
-   "last_attempt_at": "2026-12-26T18:00:56Z"
+   "last_attempt_at": "2026-12-27T18:00:41Z"
   },
   "historia_17": {
    "last_done_date_py": "2026-12-26",
@@ -301,7 +301,7 @@
    "paraguayo": false,
    "last_poll_at": null,
    "kickoff_utc": "2026-12-27T16:30:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Manchester United",
    "away": "Nottingham Forest",
    "finished_seen_at": null,
@@ -310,7 +310,7 @@
    "date_py": "2026-12-27",
    "data": {
     "fixture_id": 10002494160,
-    "status": "NS",
+    "status": "2H",
     "kickoff_utc": "2026-12-27T16:30:00Z",
     "hora_py": "13:30",
     "fecha_py": "domingo 27/12",
@@ -336,8 +336,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 2,
+     "away": 0
     },
     "penalties": null,
     "women": false
@@ -408,7 +408,7 @@
    "date_py": "2026-12-27",
    "data": {
     "fixture_id": 10002494169,
-    "status": "NS",
+    "status": "FT",
     "kickoff_utc": "2026-12-27T14:00:00Z",
     "hora_py": "11:00",
     "fecha_py": "domingo 27/12",
@@ -434,8 +434,8 @@
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
     },
     "goals": {
-     "home": null,
-     "away": null
+     "home": 1,
+     "away": 3
     },
     "penalties": null,
     "women": false
@@ -4422,19 +4422,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22d68-xs5K+FIPW/4jC4nRgAL1kFrer9c\"",
-   "modified": "Sun, 27 Dec 2026 17:49:33 GMT",
+   "etag": "W/\"22d68-74AdBA6juhxn7B5hV/qCAmVgqPk\"",
+   "modified": "Sun, 27 Dec 2026 17:59:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"212d-t0f6YixXEqbE0l+dDmPo6f+723Y\"",
+   "etag": "W/\"20d0-wjpNQLe5ZhiHjXu9j5j4Y2Tf0Kw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "marca": {
@@ -4442,15 +4442,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"dbbf-8MBnjGqJ6aCXDgBtGSPGqFUKgpU\"",
+   "etag": "W/\"d9ab-RRpIJyJjYI3zFRlDvAAwict6ad0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "espn": {
@@ -4466,23 +4466,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"455d-wRgfm7jqv/80PcZe76+aP5CSzIU\"",
+   "etag": "W/\"4582-sREACqd0t6qwqmMpGiictEnCTZw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1a109ce069458640ad27471079bec3c1\"",
-   "modified": "Sun, 27 Dec 2026 17:30:09 GMT",
+   "etag": "W/\"0507494789c0c2e22bad361d04394f66\"",
+   "modified": "Sun, 27 Dec 2026 18:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4490,23 +4490,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"5755-VExi7AkeL4Rc/6NUzqOXByq0iGU\"",
-   "modified": "Sun, 27 Dec 2026 17:50:36 GMT",
+   "etag": "W/\"5755-ucGvDATuk/Lb45Vq7YYumEREr70\"",
+   "modified": "Sun, 27 Dec 2026 17:56:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89145-b7gRdBP14YRhgaO58dt7uNs9lz0\"",
-   "modified": "Sun, 27 Dec 2026 17:47:12 GMT",
+   "etag": "W/\"89145-i3JBBBE24sKGmrIvOpN8YC+XAww\"",
+   "modified": "Sun, 27 Dec 2026 17:58:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:50:33Z",
+   "last_try_at": "2026-12-27T18:01:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -4949,7 +4949,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 32,
+    "clasificacion": 33,
     "redaccion": 7
    },
    "gemini-3.8-flash": {
@@ -6676,16 +6676,6 @@
  },
  "publish_blocked_until": "2026-12-27T17:40:55Z",
  "recent_titles": [
-  {
-   "title": "El cambio de look de Vincius Junior que ya es viral en redes",
-   "at": "2026-12-25T17:50:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mapa del mercado de pases de Boca: refuerzos cerca, renovaciones y salidas confirmadas",
-   "at": "2026-12-25T17:50:40Z",
-   "status": "descartada"
-  },
   {
    "title": "Rakan Al-Thani, hijo del máximo accionista del Málaga, seguirá en prisión",
    "at": "2026-12-25T18:07:57Z",
@@ -9024,6 +9014,51 @@
   {
    "title": "El blooper del arquero de Al Nassr en la Champions League de Asia",
    "at": "2026-12-27T17:50:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La mala noticia que da Xabi Alonso sobre Joao Pedro",
+   "at": "2026-12-27T18:01:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: la emotiva cena de fin de año de Lucas Silva en su pueblo con el Ogro Fabbiani",
+   "at": "2026-12-27T18:01:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dani Martínez, vigilado desde Italia, apunta a Osasuna",
+   "at": "2026-12-27T18:01:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Coudet ya está en Elche para inicia su nueva aventura",
+   "at": "2026-12-27T18:01:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético Madrileño afronta un mes clave, cinco partidos para cambiar el rumbo",
+   "at": "2026-12-27T18:01:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Valencia acelera por Ilias Akhomach y está cerca de cerrar su fichaje",
+   "at": "2026-12-27T18:01:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rashford marca con el United dos años después",
+   "at": "2026-12-27T18:01:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Endrick aprieta para dejar el Real Madrid en enero",
+   "at": "2026-12-27T18:01:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hubo que esperar más de dos años pero mereció la pena: Rashford enloquece Old Trafford",
+   "at": "2026-12-27T18:01:36Z",
    "status": "descartada"
   }
  ],
