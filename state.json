@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T21:20:45Z",
+ "updated_at": "2026-12-27T21:31:47Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 6,
@@ -3281,17 +3281,17 @@
    ],
    "ig_container": "18140597749651712",
    "ig_media_id": "17921566932515345",
-   "ig_permalink": null,
+   "ig_permalink": "https://www.instagram.com/p/Dhd5g65nWxa/",
    "ig_container_attempts": 1,
    "ig_publish_attempts": 1,
    "ig_publish_last_at": "2026-12-27T21:31:22Z",
    "ig_attempts_date_py": "2026-12-27",
    "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
+   "fb_attempts": 1,
+   "fb_first_attempt_at": "2026-12-27T21:31:31Z",
    "fb_status": "PENDING",
    "ig_status": "DONE",
-   "last_error": null,
+   "last_error": "[fb.photo_unpublished] HTTP 400 code=324 subcode=2069019 kind=transient: Missing or invalid image file",
    "render_attempts": 0,
    "counted": true,
    "story_status": "",
@@ -4931,7 +4931,7 @@
    "opens_date_py": null
   },
   "fb": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": null,
    "opens_today": 0,
    "opens_date_py": null
