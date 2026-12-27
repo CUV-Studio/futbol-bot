@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T01:00:42Z",
+ "updated_at": "2026-12-27T01:10:48Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 7,
   "published_high_post": 1,
   "last_published_at": "2026-12-26T22:31:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.081604,
+  "ia_costo_lista_usd": 0.08231,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 105
+  "news_classified": 106
  },
  "tasks": {
   "maintenance": {
@@ -3689,19 +3689,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22ea1-UebWnhkEMMX79lzacv5T1ngIK1c\"",
-   "modified": "Sun, 27 Dec 2026 00:57:53 GMT",
+   "etag": "W/\"22ea1-EZpxPngx+FbKOPAWH/w7cfF7SW8\"",
+   "modified": "Sun, 27 Dec 2026 01:09:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2321-IlfOHDYyMRFglcjpImrv02ZQ9Zs\"",
+   "etag": "W/\"235a-/oS1DPcwNxpQL7CfmvJD9FyyyCk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "marca": {
@@ -3709,15 +3709,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cf97-EWFn6Q6MdCD4+lgc/suc5QobRmI\"",
+   "etag": "W/\"cf97-dkc9MYadeEGQZnSjKI/dOL8aUoU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "espn": {
@@ -3733,7 +3733,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "as_int": {
@@ -3741,7 +3741,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3749,7 +3749,7 @@
    "modified": "Sun, 27 Dec 2026 00:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "bbc": {
@@ -3757,23 +3757,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-lq76MaXHnMdXtHqzyTa48neK4xM\"",
-   "modified": "Sun, 27 Dec 2026 00:58:06 GMT",
+   "etag": "W/\"ae2f-1XeEm2C3ZuVoOXG4o9qoMYG6hRA\"",
+   "modified": "Sun, 27 Dec 2026 01:07:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850e3-+pvTbXhSit4DJS7kHsqhxqYVqBg\"",
-   "modified": "Sun, 27 Dec 2026 00:56:08 GMT",
+   "etag": "W/\"850e3-jGVNj6VrFtyo8mRTAntZpaPzG7Q\"",
+   "modified": "Sun, 27 Dec 2026 01:03:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T01:00:39Z",
+   "last_try_at": "2026-12-27T01:10:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -4216,7 +4216,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 61,
+    "clasificacion": 62,
     "redaccion": 13
    },
    "gemini-3.8-flash": {
@@ -8075,6 +8075,11 @@
   {
    "title": "Pablo Lavallén con Olé: \"Hoy mi único sueño es devolver a Ferro a Primera\"",
    "at": "2026-12-27T00:50:59Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Berti palpitó el cruce de Independiente Rivadavia en la Fase Previa de Libertadores: \"Va a ser una llave difícil\"",
+   "at": "2026-12-27T01:10:41Z",
    "status": "descartada"
   }
  ],
