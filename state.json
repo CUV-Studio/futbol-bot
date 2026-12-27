@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T07:50:35Z",
+ "updated_at": "2026-12-27T08:00:49Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
@@ -3651,19 +3651,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f783-RIvqVrRiRiIo9lMVDiu6eolgfN8\"",
-   "modified": "Sun, 27 Dec 2026 07:49:59 GMT",
+   "etag": "W/\"2f783-wGZegveZSkRCx6zZTzWNiiXr1iA\"",
+   "modified": "Sun, 27 Dec 2026 07:57:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"233e-jdCCl94qC5KWhoB6rCVV2ur0i7o\"",
+   "etag": "W/\"233e-zXinnMYvSCrgtIiEWLBFNIAZr6A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "marca": {
@@ -3671,7 +3671,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "as": {
@@ -3679,7 +3679,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "espn": {
@@ -3695,7 +3695,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "as_int": {
@@ -3703,7 +3703,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3711,7 +3711,7 @@
    "modified": "Sun, 27 Dec 2026 07:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "bbc": {
@@ -3719,23 +3719,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-Srpnj0NEm/zK/68hTWzgmkSFvvI\"",
-   "modified": "Sun, 27 Dec 2026 07:49:56 GMT",
+   "etag": "W/\"ae2f-VvG49IcpCajwkrUR7XGZOJpJlt0\"",
+   "modified": "Sun, 27 Dec 2026 07:56:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8925b-v7yFLr2kOve14KGIk5inxigfbTg\"",
-   "modified": "Sun, 27 Dec 2026 07:43:31 GMT",
+   "etag": "W/\"8925b-OKm5SnKL2RBmcGADmWVh9aXa0sU\"",
+   "modified": "Sun, 27 Dec 2026 07:59:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T07:50:33Z",
+   "last_try_at": "2026-12-27T08:00:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -4175,20 +4175,10 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-26",
-  "usado": {
-   "gemini-3.5-flash-lite": {
-    "clasificacion": 73,
-    "redaccion": 15
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 14
-   }
-  },
+  "dia": "2026-12-27",
+  "usado": {},
   "agotado": {},
-  "eventos": {
-   "heuristica": 2
-  }
+  "eventos": {}
  },
  "ai_usage_history": [
   {
@@ -4398,6 +4388,22 @@
    },
    "agotado": {},
    "eventos": {}
+  },
+  {
+   "dia": "2026-12-26",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 73,
+     "redaccion": 15
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 14
+    }
+   },
+   "agotado": {},
+   "eventos": {
+    "heuristica": 2
+   }
   }
  ],
  "ai_cache": {
