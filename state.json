@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T21:50:37Z",
+ "updated_at": "2026-12-27T22:00:38Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 6,
   "published_high_post": 3,
   "last_published_at": "2026-12-27T21:31:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.067653,
+  "ia_costo_lista_usd": 0.069067,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 88
+  "news_classified": 91
  },
  "tasks": {
   "maintenance": {
@@ -4791,19 +4791,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"20594-rbcRLSnUfNcoJ1IEQkRSplcri9Q\"",
-   "modified": "Sun, 27 Dec 2026 21:44:20 GMT",
+   "etag": "W/\"21715-U0EhdQtecugc6Bf82pJHRnXxUzs\"",
+   "modified": "Sun, 27 Dec 2026 21:59:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"25dd-yD1kPb1yQ44DDu6z6AxR4FBXjVQ\"",
+   "etag": "W/\"25bf-cjKUgPHir9KJruLjC+UZ2giTp2U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "marca": {
@@ -4811,7 +4811,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "as": {
@@ -4819,7 +4819,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "espn": {
@@ -4835,7 +4835,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "as_int": {
@@ -4843,7 +4843,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4851,7 +4851,7 @@
    "modified": "Sun, 27 Dec 2026 21:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4859,23 +4859,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8e6e-fIcVtgcTfypGXZxlBHpRMrLC5As\"",
-   "modified": "Sun, 27 Dec 2026 21:45:47 GMT",
+   "etag": "W/\"8e6e-WA7ec8wg5UXrXn03y79QGiT46VY\"",
+   "modified": "Sun, 27 Dec 2026 22:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"83150-WxDh5WHifJ0bKsborgZ078A2xnA\"",
-   "modified": "Sun, 27 Dec 2026 21:48:18 GMT",
+   "etag": "W/\"83150-37Ozih0KdDT57PZTG/x6JBTsjbQ\"",
+   "modified": "Sun, 27 Dec 2026 21:57:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:50:34Z",
+   "last_try_at": "2026-12-27T22:00:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5318,7 +5318,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 51,
+    "clasificacion": 52,
     "redaccion": 10
    },
    "gemini-3.8-flash": {
@@ -9547,6 +9547,31 @@
   {
    "title": "Perruzzi, con poca participación con Insua por una lesión, en la mira de dos equipos de Primera",
    "at": "2026-12-27T21:33:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El gran reconocimiento de Boca al semestre de Álvaro Montero",
+   "at": "2026-12-27T22:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Watch: Match of the Day",
+   "at": "2026-12-27T22:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal goal was handball - Frank",
+   "at": "2026-12-27T22:00:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arteta unhappy with 'messy' Arsenal performance",
+   "at": "2026-12-27T22:00:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los mejores del Ranking Oficial de Salto 2026 de la Fedepa",
+   "at": "2026-12-27T22:00:34Z",
    "status": "descartada"
   }
  ],
