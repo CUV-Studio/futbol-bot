@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T02:30:41Z",
+ "updated_at": "2026-12-27T02:40:40Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 7,
   "published_high_post": 1,
   "last_published_at": "2026-12-26T22:31:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.083854,
+  "ia_costo_lista_usd": 0.084595,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 108
+  "news_classified": 109
  },
  "tasks": {
   "maintenance": {
@@ -3653,19 +3653,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22ea1-yUD0vLFg50QZm3o5WveHY0Ifup4\"",
-   "modified": "Sun, 27 Dec 2026 02:28:47 GMT",
+   "etag": "W/\"22ea1-oCg0RKgC0sYNjSWGXsRDf5W+3NU\"",
+   "modified": "Sun, 27 Dec 2026 02:38:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2376-Gtv1W5JNSCcMBmXpyw2BPYBLoUc\"",
+   "etag": "W/\"234e-2BScrdNqq8lkRBizZ3McCtLFRoM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -3673,15 +3673,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cf97-dkc9MYadeEGQZnSjKI/dOL8aUoU\"",
+   "etag": "W/\"cf97-EWFn6Q6MdCD4+lgc/suc5QobRmI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -3697,7 +3697,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3705,7 +3705,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3713,7 +3713,7 @@
    "modified": "Sun, 27 Dec 2026 00:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3721,23 +3721,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-HQvTXNvYmEDTWaNUcWyHcIPk7Bg\"",
-   "modified": "Sun, 27 Dec 2026 02:29:39 GMT",
+   "etag": "W/\"ae2f-v1Q0L8lnyxgeNyXnHny/nOmWeaA\"",
+   "modified": "Sun, 27 Dec 2026 02:40:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850e3-8CO4qUV+ouSVce5IHDnki43fKvc\"",
-   "modified": "Sun, 27 Dec 2026 02:28:04 GMT",
+   "etag": "W/\"850e3-dGSVxBwad7qAUXTdeMju7yOWGMU\"",
+   "modified": "Sun, 27 Dec 2026 02:39:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T02:30:38Z",
+   "last_try_at": "2026-12-27T02:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4180,7 +4180,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 64,
+    "clasificacion": 65,
     "redaccion": 13
    },
    "gemini-3.8-flash": {
@@ -8054,6 +8054,11 @@
   {
    "title": "Video: el jugador del Real Madrid que tuvo que ser evacuado de un recital por una avalancha de fanáticos",
    "at": "2026-12-27T02:20:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Argentinos Juniors presentó a su primer refuerzo para 2027",
+   "at": "2026-12-27T02:40:34Z",
    "status": "descartada"
   }
  ],
