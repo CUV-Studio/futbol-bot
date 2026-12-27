@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T09:20:42Z",
+ "updated_at": "2026-12-27T09:30:37Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.01293,
+  "ia_costo_lista_usd": 0.014064,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 18
+  "news_classified": 20
  },
  "tasks": {
   "maintenance": {
@@ -3651,19 +3651,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f783-x5q6lmICqSxFsAMAS+2tK2fO7Dg\"",
-   "modified": "Sun, 27 Dec 2026 09:20:27 GMT",
+   "etag": "W/\"2f783-Lpae52KcQ93TQJo5k1q8od2R+qU\"",
+   "modified": "Sun, 27 Dec 2026 09:27:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2418-0jESzkykxfWTICNP0kp4HN3Jx0s\"",
+   "etag": "W/\"2418-0W8AM4UtS6ugEhTUqXcn2B9isMw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "marca": {
@@ -3671,15 +3671,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cec1-mwy2/IucmUo2bvE9Lg/TbLYhMWc\"",
+   "etag": "W/\"ce88-JlaJyyqKncAgcRNgHZpHxadsBVY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "espn": {
@@ -3695,7 +3695,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3703,15 +3703,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"36189a6658398872aeffe2c2feaa0fe3\"",
-   "modified": "Sun, 27 Dec 2026 09:00:17 GMT",
+   "etag": "W/\"1b374bec5d9932dbd296b9a9fd3cfbfb\"",
+   "modified": "Sun, 27 Dec 2026 09:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3719,23 +3719,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-nOA1pI2a0TWF8Ga1aE1XV4Gxwts\"",
-   "modified": "Sun, 27 Dec 2026 09:16:55 GMT",
+   "etag": "W/\"ae2f-Mdxey/E44VAfugMjeuGu3tskl04\"",
+   "modified": "Sun, 27 Dec 2026 09:27:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8925b-I3ElFAOusp+OtWDMBx0FBAssDb4\"",
-   "modified": "Sun, 27 Dec 2026 09:20:05 GMT",
+   "etag": "W/\"8925b-3Ma2LzxxphKA4Ba7clK62AkK6Pk\"",
+   "modified": "Sun, 27 Dec 2026 09:30:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T09:20:39Z",
+   "last_try_at": "2026-12-27T09:30:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4178,7 +4178,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 2
+    "clasificacion": 3
    }
   },
   "agotado": {},
@@ -8132,6 +8132,26 @@
   {
    "title": "El mapa del mercado de River: quiénes pueden llegar y de qué depende",
    "at": "2026-12-27T09:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alexia Putellas y Alessia Russo, entre las 50 deportistas con mayor valor comercial del mundo",
+   "at": "2026-12-27T09:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Levante ficha en el Porto",
+   "at": "2026-12-27T09:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Todas las cantadas de Donnarumma: el recopilatorio es tremendo",
+   "at": "2026-12-27T09:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "XXX Torneo Internacional LaLiga FC Futures",
+   "at": "2026-12-27T09:30:34Z",
    "status": "descartada"
   }
  ],
