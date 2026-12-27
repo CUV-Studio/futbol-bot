@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T12:30:45Z",
+ "updated_at": "2026-12-27T12:40:33Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022612,
+  "ia_costo_lista_usd": 0.024369,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 30
+  "news_classified": 34
  },
  "tasks": {
   "maintenance": {
@@ -3875,19 +3875,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2d1aa-SZ6XhTDHqjRyWh4dA24o0Ku716g\"",
-   "modified": "Sun, 27 Dec 2026 12:26:47 GMT",
+   "etag": "W/\"2d1aa-Rj5LtDtZCXolXyZQeI9U3xHWLBE\"",
+   "modified": "Sun, 27 Dec 2026 12:34:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2524-Ht04eSw9qDnjIfuJKvfUNnrLi0g\"",
+   "etag": "W/\"2493-zW4PMLJLFhbcQdiGSpgfzT/jywY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "marca": {
@@ -3895,7 +3895,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "as": {
@@ -3903,7 +3903,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "espn": {
@@ -3919,7 +3919,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "as_int": {
@@ -3927,15 +3927,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"95fd4f153024fa74b62bc59c1f3001f4\"",
-   "modified": "Sun, 27 Dec 2026 12:00:42 GMT",
+   "etag": "W/\"f56f587da3de296752d4efa2196541b0\"",
+   "modified": "Sun, 27 Dec 2026 12:30:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "bbc": {
@@ -3943,23 +3943,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"921f-yNq0P3I1ml5B1yspwYBSgtteYQ8\"",
-   "modified": "Sun, 27 Dec 2026 12:30:42 GMT",
+   "etag": "W/\"921f-C+vUcYi3ZbKRuhx4wtyk/lA9Oek\"",
+   "modified": "Sun, 27 Dec 2026 12:36:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d193-mGifqZ6CWSvNkW5HqqnSLbWuFQQ\"",
-   "modified": "Sun, 27 Dec 2026 12:29:17 GMT",
+   "etag": "W/\"8db37-a+lNLiXn0szgO9l+JD+/Es0UaLY\"",
+   "modified": "Sun, 27 Dec 2026 12:38:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T12:30:39Z",
+   "last_try_at": "2026-12-27T12:40:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -4402,7 +4402,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 11,
+    "clasificacion": 12,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8379,6 +8379,41 @@
   {
    "title": "Vuelve Aranda, ex del Castilla y ‘rey del regate’ de Portugal",
    "at": "2026-12-27T12:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estudiantes: Marchesin tiene todo acordado para ser el sucesor de Muslera",
+   "at": "2026-12-27T12:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Levante vuelve al trabajo con Oriol Rey y Toljan parcialmente integrados",
+   "at": "2026-12-27T12:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Moro Sidibe visita el Campus de Navidad del CFJ Mollerussa",
+   "at": "2026-12-27T12:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las anécdotas del formador de Santi Espíndola: \"Se iba a cazar liebres y llegaba tarde a los partidos, ja\"",
+   "at": "2026-12-27T12:40:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La estrella de River que se puso la camiseta del Atlético en una pachanga y que relacionan con el club colchonero",
+   "at": "2026-12-27T12:40:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vinicius revoluciona una playa brasileña",
+   "at": "2026-12-27T12:40:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La razón de Iker Muniain para despedirse del Athletic",
+   "at": "2026-12-27T12:40:28Z",
    "status": "descartada"
   }
  ],
