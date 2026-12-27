@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T00:10:41Z",
+ "updated_at": "2026-12-27T00:20:44Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 7,
   "published_high_post": 1,
   "last_published_at": "2026-12-26T22:31:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.080399,
+  "ia_costo_lista_usd": 0.081604,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 103
+  "news_classified": 105
  },
  "tasks": {
   "maintenance": {
@@ -276,132 +276,6 @@
   }
  },
  "jobs": {
-  "HIST:arsenal-invencibles:2026-12-24": {
-   "dedupe_key": "HIST:arsenal-invencibles:2026-12-24",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-25T00:05:07Z",
-   "updated_at": "2026-12-25T00:11:18Z",
-   "title": "Los Invencibles del Arsenal",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-25T06:10:31Z",
-   "topic_key": "arsenal-invencibles",
-   "entity": "club-arsenal",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Invencibles en la Premier",
-      "cuerpo": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.",
-      "dato_destacado": "2003-04"
-     },
-     {
-      "titulo": "Números de campeón",
-      "cuerpo": "Terminó con 26 victorias y 12 empates en 38 fechas disputadas.",
-      "dato_destacado": "26 victorias"
-     },
-     {
-      "titulo": "El origen del apodo",
-      "cuerpo": "Por eso a ese equipo histórico se lo llama Los Invencibles.",
-      "dato_destacado": "Los Invencibles"
-     },
-     {
-      "titulo": "Temporada perfecta",
-      "cuerpo": "Completó todo el torneo de la Premier League sin conocer la derrota.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.",
-    "hashtags": [
-     "Arsenal",
-     "PremierLeague",
-     "FútbolInglés",
-     "LosInvencibles",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "Arsenal ganó la Premier League 2003-04 sin perder ningún partido",
-     "Terminó con 26 victorias y 12 empates en 38 fechas",
-     "Por eso a ese equipo se lo llama Los Invencibles"
-    ]
-   },
-   "data": {
-    "tema": "Los Invencibles del Arsenal",
-    "facts": [
-     "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.",
-     "Terminó con 26 victorias y 12 empates en 38 fechas.",
-     "Por eso a ese equipo se lo llama 'Los Invencibles'."
-    ],
-    "fuente": "Premier League - temporada 2003-04",
-    "foto": null,
-    "equipo": "Arsenal",
-    "equipos": [],
-    "entity": "club-arsenal",
-    "formato": "dato",
-    "fondos": [
-     "Arsenal Highbury stadium",
-     "Arsenal 2004 Premier League",
-     "Highbury North Bank"
-    ],
-    "topic_key": "arsenal-invencibles"
-   },
-   "caption_ig": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #PremierLeague #FútbolInglés #LosInvencibles #Fútbol\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); N509FZ (CC BY-SA 4.0); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "Arsenal ganó la Premier League 2003-04 sin perder ningún partido.\nTerminó con 26 victorias y 12 empates en 38 fechas, logrando ser conocido como Los Invencibles.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Arsenal #PremierLeague #FútbolInglés\n\n📷 Fotos (editadas): Matt Brown (CC BY 2.0); N509FZ (CC BY-SA 4.0); No machine-readable author provided. Qwghlm~commonswiki assu (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "CA0B",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_arsenal-invencibles_2026-12-24/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/1-1798157114.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/2-1798157116.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/3-1798157117.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-arsenal-invencibles-2026-12-24/4-1798157119.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18139618660651712",
-    "18139618678651712",
-    "18139618702651712",
-    "18139618744651712"
-   ],
-   "ig_container": "18139618780651712",
-   "ig_media_id": "18052931840684293",
-   "ig_permalink": "https://www.instagram.com/p/DhWdZHviTcu/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-25T00:10:59Z",
-   "ig_attempts_date_py": "2026-12-24",
-   "fb_post_id": "1435915626279603_122108369763581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-25T00:11:10Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18135705655830010",
-   "story_at": "2026-12-25T00:11:37Z",
-   "approval": "APPROVED",
-   "approval_token": "ca0b40490337",
-   "approval_msg_id": 1828,
-   "approval_sent_at": "2026-12-25T00:05:23Z",
-   "approval_decided_at": "2026-12-25T00:10:31Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:leicester-campeon-2016:2026-12-25": {
    "dedupe_key": "HIST:leicester-campeon-2016:2026-12-25",
    "pillar": "HISTORIA_DATO",
@@ -3815,19 +3689,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22ea1-C8gbiwHu8IJU2a8WhhhB9qm8ET4\"",
-   "modified": "Sun, 27 Dec 2026 00:07:14 GMT",
+   "etag": "W/\"22ea1-koWp2kMih/puonEpYevVS4juM8w\"",
+   "modified": "Sun, 27 Dec 2026 00:20:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"233e-fy/1Nh562Wd5NNCKHHjPmd/pFCc\"",
+   "etag": "W/\"233e-I7FibrXNDTfbAd1l5IwkInmEGCU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "marca": {
@@ -3835,15 +3709,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c073-rtHglTPK9vUiBvmuJCd7PTkYw+E\"",
+   "etag": "W/\"cf97-EWFn6Q6MdCD4+lgc/suc5QobRmI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "espn": {
@@ -3859,15 +3733,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4a7c-lu4CQXL6mW1JJhYU79I73AJCQ+s\"",
+   "etag": "W/\"4ab6-qZzbuSO52VGya6xSZ8z0zF0Uv5k\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3875,7 +3749,7 @@
    "modified": "Sun, 27 Dec 2026 00:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "bbc": {
@@ -3883,31 +3757,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-YePSe0Nnvi3f0zqjI9mEpkHCbCM\"",
-   "modified": "Sun, 27 Dec 2026 00:06:10 GMT",
+   "etag": "W/\"ae2f-SbHUgpw6+x3umIxzHPMmclQLCqk\"",
+   "modified": "Sun, 27 Dec 2026 00:17:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"850e3-I76BJBfKOPNtXXCH2Z2aw3E6RxM\"",
-   "modified": "Sun, 27 Dec 2026 00:01:51 GMT",
+   "etag": "W/\"850e3-QmyHf0sj8HZig2UWbqa/7tcePU8\"",
+   "modified": "Sun, 27 Dec 2026 00:19:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T00:10:38Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 96,
+   "fail_count": 97,
    "status": "degraded",
-   "last_try_at": "2026-12-26T23:10:43Z",
+   "last_try_at": "2026-12-27T00:20:37Z",
    "alerted": false
   }
  },
@@ -4342,7 +4216,7 @@
   "dia": "2026-12-26",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 60,
+    "clasificacion": 61,
     "redaccion": 13
    },
    "gemini-3.8-flash": {
@@ -8186,6 +8060,16 @@
   {
    "title": "Video: con doble blooper del arquero, el insólito gol del Notts County en el ascenso de Inglaterra",
    "at": "2026-12-27T00:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La terrible coincidencia que hace temblar al United",
+   "at": "2026-12-27T00:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Is the injury time out law flawed?",
+   "at": "2026-12-27T00:20:37Z",
    "status": "descartada"
   }
  ],
