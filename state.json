@@ -2782,13 +2782,13 @@
   "PREVIA:10002494165": {
    "dedupe_key": "PREVIA:10002494165",
    "pillar": "PREVIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-27T17:23:09Z",
-   "updated_at": "2026-12-27T17:23:12Z",
+   "updated_at": "2026-12-27T17:30:37Z",
    "title": "Crystal Palace vs Arsenal",
    "priority_score": 70,
    "high": true,
-   "expires_at": "2026-12-27T18:45:00Z",
+   "expires_at": "2026-12-27T23:30:36Z",
    "topic_key": null,
    "entity": null,
    "template": "previa",
@@ -2865,10 +2865,10 @@
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-27",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2880,11 +2880,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "d338c8f9f97d",
    "approval_msg_id": 1937,
    "approval_sent_at": "2026-12-27T17:23:16Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-27T17:30:36Z",
    "visual_source": "partido",
    "reject_reason": "",
    "reject_note": "",
@@ -9960,7 +9960,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378657,
+ "tg_update_offset": 960378658,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10156,7 +10156,7 @@
  },
  "visual_feedback": {
   "partido": {
-   "ok": 11,
+   "ok": 12,
    "foto": 0,
    "otro": 0
   },
