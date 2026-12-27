@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T21:04:39Z",
+ "updated_at": "2026-12-27T21:10:41Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 5,
   "published_high_post": 2,
   "last_published_at": "2026-12-27T18:41:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.062156,
+  "ia_costo_lista_usd": 0.062956,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 84
+  "news_classified": 85
  },
  "tasks": {
   "maintenance": {
@@ -4591,19 +4591,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"201e7-9BzEelQNCQhZWrcUATTd8HQp2ws\"",
-   "modified": "Sun, 27 Dec 2026 21:04:01 GMT",
+   "etag": "W/\"201e7-xLczk0kQo69FmGUsvijAepNtFLw\"",
+   "modified": "Sun, 27 Dec 2026 21:09:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2442-FzpyFqGrN4wEu1O0lJR6r/DXvqE\"",
+   "etag": "W/\"24a5-SeajQWiINNuVwZ2VazvDCfOvCwM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "marca": {
@@ -4611,15 +4611,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"da54-T285Pqf0uGp2eJkt16GnI4TcJaQ\"",
+   "etag": "W/\"da56-gbDNKdWH70dRVtAqo6gs6V+EiW8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "espn": {
@@ -4635,7 +4635,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "as_int": {
@@ -4643,7 +4643,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4651,7 +4651,7 @@
    "modified": "Sun, 27 Dec 2026 21:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4659,23 +4659,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"750f-t3snPFw1YaU3HZuiXz1wT2p2fNY\"",
-   "modified": "Sun, 27 Dec 2026 20:56:26 GMT",
+   "etag": "W/\"7ff1-NLAxyZFWubdRZHwERqXO5iwriXI\"",
+   "modified": "Sun, 27 Dec 2026 21:09:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"82ffb-k9YH37RJslJpXNFwqFsnhSVuj9M\"",
-   "modified": "Sun, 27 Dec 2026 20:59:58 GMT",
+   "etag": "W/\"84e5a-1U5MeiEpfN404xbdEWJfZjJBLXA\"",
+   "modified": "Sun, 27 Dec 2026 21:05:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:04:33Z",
+   "last_try_at": "2026-12-27T21:10:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5118,7 +5118,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48,
+    "clasificacion": 49,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -9304,6 +9304,11 @@
   {
    "title": "Musetti bajó a Medvedev e irá ante Alcaraz por un lugar en la final de los seis palos verdes en Riad",
    "at": "2026-12-27T21:04:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Una leyenda del Manchester United bancó a Pochettino después del triunfo: \"Fue la mejor actuación en meses\"",
+   "at": "2026-12-27T21:10:37Z",
    "status": "descartada"
   }
  ],
