@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T11:50:33Z",
+ "updated_at": "2026-12-27T12:02:57Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.018076,
+  "ia_costo_lista_usd": 0.020342,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,7 +24,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 26
  },
  "tasks": {
@@ -391,7 +391,7 @@
    "home": "Coventry City",
    "away": "Chelsea",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-27",
    "data": {
@@ -2318,6 +2318,120 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PREVIA:10002494169": {
+   "dedupe_key": "PREVIA:10002494169",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-27T12:02:51Z",
+   "updated_at": "2026-12-27T12:02:54Z",
+   "title": "Coventry City vs Chelsea",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-27T13:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Coventry City vs Chelsea",
+      "cuerpo": "English Premier League. Fecha 17. The Coventry Building Society Arena. Domingo 27/12 a las 11:00.",
+      "dato_destacado": "11:00"
+     }
+    ],
+    "caption": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.",
+    "hashtags": [
+     "CoventryCity",
+     "Chelsea",
+     "EnglishPremierLeague",
+     "FútbolInglés",
+     "PremierLeague",
+     "Fecha17"
+    ],
+    "datos_usados": [
+     "Coventry City vs Chelsea",
+     "English Premier League Fecha 17",
+     "The Coventry Building Society Arena",
+     "Domingo 27/12 a las 11:00"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494169,
+    "status": "NS",
+    "kickoff_utc": "2026-12-27T14:00:00Z",
+    "hora_py": "11:00",
+    "fecha_py": "domingo 27/12",
+    "date_py": "2026-12-27",
+    "venue": "The Coventry Building Society Arena",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133625,
+     "name": "Coventry City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
+    },
+    "away": {
+     "id": 133610,
+     "name": "Chelsea",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#CoventryCity #Chelsea #EnglishPremierLeague #FútbolInglés #PremierLeague #Fecha17\n\n📷 Foto (editada): Gloworm 44 at English Wikipedia (Public domain) · Wikimedia Commons",
+   "caption_fb": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#CoventryCity #Chelsea #EnglishPremierLeague\n\n📷 Foto (editada): Gloworm 44 at English Wikipedia (Public domain) · Wikimedia Commons",
+   "ref": "1630",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494169/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/PREVIA-10002494169/1-1798372974.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "1630d60e74dc",
+   "approval_msg_id": 1916,
+   "approval_sent_at": "2026-12-27T12:02:57Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3761,19 +3875,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f783-St6KIbrjO2nvpl6iSbJVFb+2mCE\"",
-   "modified": "Sun, 27 Dec 2026 11:48:59 GMT",
+   "etag": "W/\"2f783-LU/xaqYiYXF5c3o6poqLQAAxX2M\"",
+   "modified": "Sun, 27 Dec 2026 11:56:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2511-0RyNKF04XAWNLw6OG5e8G3cib3k\"",
+   "etag": "W/\"2524-nAAX9Hpvd6ZaD8m+B11W+if+vEM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -3781,15 +3895,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ce8a-vxbh+iFq9YEh/MvVAleuDspkOVQ\"",
+   "etag": "W/\"ce8c-uVOS/OK5AOuAe2NCPALR/ws+CGA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -3805,7 +3919,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "as_int": {
@@ -3813,7 +3927,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3821,7 +3935,7 @@
    "modified": "Sun, 27 Dec 2026 11:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -3829,23 +3943,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-1dHlx4L8tVUp1HF9Di6mDtTl5Wc\"",
-   "modified": "Sun, 27 Dec 2026 11:47:38 GMT",
+   "etag": "W/\"ae2f-NJg9urxa/3ZC8jKmi7TUS24/Tks\"",
+   "modified": "Sun, 27 Dec 2026 11:59:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d10a-qihzLUf1NNMWrg1HrO7Hur7LxfI\"",
-   "modified": "Sun, 27 Dec 2026 11:48:47 GMT",
+   "etag": "W/\"8d1ba-AL1MlH6chS0/NMhlym+VFHaCIdM\"",
+   "modified": "Sun, 27 Dec 2026 12:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T11:50:31Z",
+   "last_try_at": "2026-12-27T12:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4288,7 +4402,11 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 8
+    "clasificacion": 8,
+    "redaccion": 4
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -4521,45 +4639,6 @@
   }
  ],
  "ai_cache": {
-  "e2ea218acecf945839466eebdcf2efdbff4d3516": {
-   "at": "2026-12-19T22:58:27.479148+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Liverpool 2-1 Tottenham Hotspur",
-      "cuerpo": "Victoria en Anfield por la fecha 16 de la Premier League.",
-      "dato_destacado": "2-1"
-     },
-     {
-      "titulo": "Las emociones en Anfield",
-      "cuerpo": "Cody Gakpo y James Maddison marcaron los goles del compromiso.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así queda la tabla",
-      "cuerpo": "Liverpool se ubica en el puesto 4 con 26 puntos acumulados.",
-      "dato_destacado": "Puesto 4"
-     }
-    ],
-    "caption": "Liverpool venció 2-1 a Tottenham Hotspur en Anfield.\nCody Gakpo anotó a los 37 minutos y James Maddison igualó a los 55.\nLiverpool figura en el puesto 4 de la clasificación con 26 puntos.",
-    "hashtags": [
-     "PremierLeague",
-     "Liverpool",
-     "TottenhamHotspur",
-     "Anfield",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Liverpool ganó 2-1 a Tottenham Hotspur",
-     "Estadio Anfield",
-     "Fecha 16 de English Premier League",
-     "Gol de Cody Gakpo al minuto 37",
-     "Gol de James Maddison al minuto 55",
-     "Liverpool puesto 4 con 26 puntos"
-    ]
-   }
-  },
   "af2cd0487a0bc37c5f843acffcf437198d1ef4a5": {
    "at": "2026-12-19T23:00:28.896326+00:00",
    "pieza": {
@@ -6018,6 +6097,34 @@
      "Newcastle United 1 - 2 Manchester City",
      "Goles de Erling Haaland, Jacob Murphy y Jérémy Doku",
      "Manchester City tercero con 31 puntos"
+    ]
+   }
+  },
+  "813f8e7858198f4adcb287bc4b60d8588ed7006f": {
+   "at": "2026-12-27T12:02:51.075858+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Coventry City vs Chelsea",
+      "cuerpo": "English Premier League. Fecha 17. The Coventry Building Society Arena. Domingo 27/12 a las 11:00.",
+      "dato_destacado": "11:00"
+     }
+    ],
+    "caption": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.",
+    "hashtags": [
+     "CoventryCity",
+     "Chelsea",
+     "EnglishPremierLeague",
+     "FútbolInglés",
+     "PremierLeague",
+     "Fecha17"
+    ],
+    "datos_usados": [
+     "Coventry City vs Chelsea",
+     "English Premier League Fecha 17",
+     "The Coventry Building Society Arena",
+     "Domingo 27/12 a las 11:00"
     ]
    }
   }
@@ -8252,6 +8359,11 @@
   {
    "title": "Dos jugaores del Atlético optan al premio al mejor fichaje del año en los Globe Soccer",
    "at": "2026-12-27T11:30:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Kudelka dirigió su primera práctica en Talleres: \"Vengo a que seamos mejores\"",
+   "at": "2026-12-27T12:00:44Z",
    "status": "descartada"
   }
  ],
