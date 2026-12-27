@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T18:20:59Z",
+ "updated_at": "2026-12-27T18:30:40Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 4,
@@ -33,6 +33,10 @@
    {
     "key": "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092",
     "reason": "sin aprobación a tiempo"
+   },
+   {
+    "key": "HIST:mundial-1930-primero:2026-12-27",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -299,12 +303,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-27T18:10:32Z",
+   "last_poll_at": "2026-12-27T18:30:36Z",
    "kickoff_utc": "2026-12-27T16:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Manchester United",
    "away": "Nottingham Forest",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-27T18:30:36Z",
    "previa": "PUBLISHED",
    "post": "PENDING",
    "date_py": "2026-12-27",
@@ -2893,55 +2897,7 @@
    "errors": 1
   }
  },
- "queue": [
-  {
-   "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-27T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-27T18:30:00Z",
-    "title": "El primer Mundial de la historia",
-    "high": false,
-    "topic_key": "mundial-1930-primero",
-    "entity": "seleccion-uruguay",
-    "template": "historia",
-    "data": {
-     "tema": "El primer Mundial de la historia",
-     "facts": [
-      "La primera Copa del Mundo se jugó en Uruguay en 1930.",
-      "Participaron 13 selecciones.",
-      "En la final, Uruguay le ganó 4-2 a Argentina en Montevideo.",
-      "El Estadio Centenario se construyó para ese Mundial."
-     ],
-     "fuente": "Wikipedia: Copa Mundial de Fútbol de 1930",
-     "foto": null,
-     "equipo": null,
-     "equipos": [],
-     "entity": "seleccion-uruguay",
-     "formato": "dato",
-     "fondos": [
-      "1930 FIFA World Cup",
-      "Estadio Centenario 1930",
-      "1930 FIFA World Cup final"
-     ],
-     "topic_key": "mundial-1930-primero",
-     "serie": "verdad_o_mentira",
-     "etiqueta": "¿Verdad o mentira?",
-     "vom": {
-      "afirmacion": "El primer Mundial de la historia se jugó en Brasil.",
-      "es_verdad": false
-     }
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4422,19 +4378,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23752-H7Lbp5PWz5ssX5angRihY+f7M6Q\"",
-   "modified": "Sun, 27 Dec 2026 18:20:10 GMT",
+   "etag": "W/\"23752-iLnlEJPpD2kTX3gNdfVr2MqEk4k\"",
+   "modified": "Sun, 27 Dec 2026 18:28:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"20d0-FuO08kQcPjaCwFASqLa/rNeW5WA\"",
+   "etag": "W/\"20d0-sOHPdWh6oI3bFN4xY30NF2Wes6w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "marca": {
@@ -4442,15 +4398,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d9d2-ak9jlB3RC4cbQh8iHujahPjHckc\"",
+   "etag": "W/\"d9d9-2NCWzPHxY3IUZySKz4/UHcpcSqc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "espn": {
@@ -4466,15 +4422,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"45a9-AhDK9VbTGPCU7QToDLF7n+VVoGs\"",
+   "etag": "W/\"45ab-0dxDFTFJfG+T43VEyRrh9R2mLjs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4482,7 +4438,7 @@
    "modified": "Sun, 27 Dec 2026 18:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4490,23 +4446,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"613f-0mhj0Sw4SurNQrXQ8/COfvadGBQ\"",
-   "modified": "Sun, 27 Dec 2026 18:20:58 GMT",
+   "etag": "W/\"613f-o0YR58RNga43n68lHMmLxxEoezE\"",
+   "modified": "Sun, 27 Dec 2026 18:27:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"88c5f-MTjtALgkWgZg9pf1nIo5z0xeNdM\"",
-   "modified": "Sun, 27 Dec 2026 18:18:07 GMT",
+   "etag": "W/\"88c5f-x7lVy5ODwfImk1qw36b95lRVnEk\"",
+   "modified": "Sun, 27 Dec 2026 18:29:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T18:20:55Z",
+   "last_try_at": "2026-12-27T18:30:36Z",
    "alerted": false
   },
   "apf_news": {
