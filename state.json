@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T21:10:41Z",
+ "updated_at": "2026-12-27T21:20:45Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 5,
   "published_high_post": 2,
   "last_published_at": "2026-12-27T18:41:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.062956,
+  "ia_costo_lista_usd": 0.064208,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 85
+  "news_classified": 87
  },
  "tasks": {
   "maintenance": {
@@ -356,12 +356,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-27T21:00:46Z",
+   "last_poll_at": "2026-12-27T21:20:38Z",
    "kickoff_utc": "2026-12-27T19:00:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Crystal Palace",
    "away": "Arsenal",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-27T21:20:38Z",
    "previa": "PUBLISHED",
    "post": "PENDING",
    "date_py": "2026-12-27",
@@ -4591,19 +4591,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"201e7-xLczk0kQo69FmGUsvijAepNtFLw\"",
-   "modified": "Sun, 27 Dec 2026 21:09:10 GMT",
+   "etag": "W/\"201e7-rRClf80CKWjNdsEp65zAzw3SMas\"",
+   "modified": "Sun, 27 Dec 2026 21:14:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24a5-SeajQWiINNuVwZ2VazvDCfOvCwM\"",
+   "etag": "W/\"2590-qWya4lyv0eMeZHarGRyc6X/aQYw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "marca": {
@@ -4611,15 +4611,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"da56-gbDNKdWH70dRVtAqo6gs6V+EiW8\"",
+   "etag": "W/\"d9dd-u9ifFQCGjsWCXr8kg+RsObs9Biw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "espn": {
@@ -4635,7 +4635,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "as_int": {
@@ -4643,7 +4643,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4651,7 +4651,7 @@
    "modified": "Sun, 27 Dec 2026 21:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4659,23 +4659,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"7ff1-NLAxyZFWubdRZHwERqXO5iwriXI\"",
-   "modified": "Sun, 27 Dec 2026 21:09:10 GMT",
+   "etag": "W/\"7ff1-4r4xBOqiXpOryNox+JuWOA+eMdY\"",
+   "modified": "Sun, 27 Dec 2026 21:20:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"84e5a-1U5MeiEpfN404xbdEWJfZjJBLXA\"",
-   "modified": "Sun, 27 Dec 2026 21:05:41 GMT",
+   "etag": "W/\"85b9a-4jk3dNP9aXTsgk8Ng3/oASPvwBs\"",
+   "modified": "Sun, 27 Dec 2026 21:17:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T21:10:37Z",
+   "last_try_at": "2026-12-27T21:20:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -5118,7 +5118,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 49,
+    "clasificacion": 50,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -9309,6 +9309,41 @@
   {
    "title": "Una leyenda del Manchester United bancó a Pochettino después del triunfo: \"Fue la mejor actuación en meses\"",
    "at": "2026-12-27T21:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Crystal Palace vs Arsenal, jornada 17 de Premier League",
+   "at": "2026-12-27T21:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Conmoción por el fallecimiento de un futbolista nigeriano que se desvaneció en plena práctica",
+   "at": "2026-12-27T21:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El puesto que quedó debilitado y que preocupa en Independiente",
+   "at": "2026-12-27T21:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Vitolo: “Cuando Simeone no esté, se darán cuenta de su importancia en la historia del Atleti”",
+   "at": "2026-12-27T21:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Getafe aprieta en el mercado de invierno",
+   "at": "2026-12-27T21:20:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El prestigioso premio al que fueron nominados Messi, Paredes y el Flaco López",
+   "at": "2026-12-27T21:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tropezón del Arsenal",
+   "at": "2026-12-27T21:20:38Z",
    "status": "descartada"
   }
  ],
