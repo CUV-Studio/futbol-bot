@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T17:17:28Z",
+ "updated_at": "2026-12-27T17:23:16Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 3,
   "published_high_post": 1,
   "last_published_at": "2026-12-27T16:32:48Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.044017,
+  "ia_costo_lista_usd": 0.045121,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -36,7 +36,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
+  "approvals_sent": 3,
   "news_classified": 57
  },
  "tasks": {
@@ -2778,65 +2778,122 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "PREVIA:10002494165": {
+   "dedupe_key": "PREVIA:10002494165",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-27T17:23:09Z",
+   "updated_at": "2026-12-27T17:23:12Z",
+   "title": "Crystal Palace vs Arsenal",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-27T18:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Crystal Palace vs Arsenal",
+      "cuerpo": "Fecha 17 de la English Premier League. Se juega en el Selhurst Park a las 16:00 el domingo 27/12.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Crystal Palace y Arsenal se enfrentan este domingo 27/12 a las 16:00 por la Fecha 17.\nEl partido se disputa en el estadio Selhurst Park.",
+    "hashtags": [
+     "CrystalPalace",
+     "Arsenal",
+     "EnglishPremierLeague",
+     "FútbolInglés",
+     "PremierLeague"
+    ],
+    "datos_usados": [
+     "Crystal Palace vs Arsenal",
+     "Fecha 17 de English Premier League",
+     "Estadio Selhurst Park",
+     "Hora 16:00 el domingo 27/12"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494165,
+    "status": "NS",
+    "kickoff_utc": "2026-12-27T19:00:00Z",
+    "hora_py": "16:00",
+    "fecha_py": "domingo 27/12",
+    "date_py": "2026-12-27",
+    "venue": "Selhurst Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 17",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133632,
+     "name": "Crystal Palace",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
+    },
+    "away": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Crystal Palace y Arsenal se enfrentan este domingo 27/12 a las 16:00 por la Fecha 17.\nEl partido se disputa en el estadio Selhurst Park.\n\n🔖 Guardalo para después.\n\n#CrystalPalace #Arsenal #EnglishPremierLeague #FútbolInglés #PremierLeague\n\n📷 Fotos (editadas): Ronnie Macdonald from Chelmsford; United Kingdom (CC BY 2.0, Wikimedia Commons)",
+   "caption_fb": "Crystal Palace y Arsenal se enfrentan este domingo 27/12 a las 16:00 por la Fecha 17.\nEl partido se disputa en el estadio Selhurst Park.\n\n🔖 Guardalo para después.\n\n#CrystalPalace #Arsenal #EnglishPremierLeague\n\n📷 Fotos (editadas): Ronnie Macdonald from Chelmsford; United Kingdom (CC BY 2.0, Wikimedia Commons)",
+   "ref": "D338",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494165/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/PREVIA-10002494165/1-1798392192.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "d338c8f9f97d",
+   "approval_msg_id": 1937,
+   "approval_sent_at": "2026-12-27T17:23:16Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "PREVIA:10002494165",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-27T18:45:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002494165",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-27T18:45:00Z",
-    "title": "Crystal Palace vs Arsenal",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002494165,
-     "status": "NS",
-     "kickoff_utc": "2026-12-27T19:00:00Z",
-     "hora_py": "16:00",
-     "fecha_py": "domingo 27/12",
-     "date_py": "2026-12-27",
-     "venue": "Selhurst Park",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 17",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133632,
-      "name": "Crystal Palace",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
-     },
-     "away": {
-      "id": 133604,
-      "name": "Arsenal",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002494165
-    }
-   }
-  },
   {
    "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
    "pillar": "HISTORIA_DATO",
@@ -4357,7 +4414,7 @@
    "modified": "Sun, 27 Dec 2026 17:16:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "ole": {
@@ -4365,7 +4422,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "marca": {
@@ -4373,7 +4430,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "as": {
@@ -4381,7 +4438,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "espn": {
@@ -4397,7 +4454,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "as_int": {
@@ -4405,7 +4462,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4413,7 +4470,7 @@
    "modified": "Sun, 27 Dec 2026 17:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4421,15 +4478,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"5755-6QbCNOc14j0vYuxd40UlAVZnD1M\"",
-   "modified": "Sun, 27 Dec 2026 17:14:13 GMT",
+   "etag": "W/\"5755-rz/OvWbH2+Y9yJowlGcF/ZxGxro\"",
+   "modified": "Sun, 27 Dec 2026 17:19:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "lanacion": {
@@ -4437,7 +4494,7 @@
    "modified": "Sun, 27 Dec 2026 17:16:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T17:17:25Z",
+   "last_try_at": "2026-12-27T17:20:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -4881,10 +4938,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 31,
-    "redaccion": 6
+    "redaccion": 7
    },
    "gemini-3.8-flash": {
-    "redaccion": 12
+    "redaccion": 14
    }
   },
   "agotado": {},
@@ -5117,34 +5174,6 @@
   }
  ],
  "ai_cache": {
-  "520e2ed1ec0ee98b9766b687b944117b11aad713": {
-   "at": "2026-12-20T14:31:30.867759+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Arsenal vs Manchester United",
-      "cuerpo": "Fecha 16 de la English Premier League en el Emirates Stadium. Se juega este domingo 20/12 desde las 13:30.",
-      "dato_destacado": "13:30"
-     }
-    ],
-    "caption": "Arsenal recibe a Manchester United este domingo 20/12 a las 13:30 por la English Premier League.\nEl compromiso corresponde a la Fecha 16 de la temporada 2026-2027 y se disputa en el Emirates Stadium.",
-    "hashtags": [
-     "Arsenal",
-     "ManchesterUnited",
-     "PremierLeague",
-     "EnglishPremierLeague",
-     "EmiratesStadium",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Equipos: Arsenal vs Manchester United",
-     "Competición: English Premier League, Fecha 16, temporada 2026-2027",
-     "Estadio: Emirates Stadium",
-     "Fecha y hora de Paraguay: domingo 20/12 a las 13:30"
-    ]
-   }
-  },
   "539de6cc2f841c9fcfeb47f36e5510b9d1aaee53": {
    "at": "2026-12-20T17:22:40.531887+00:00",
    "pieza": {
@@ -6602,6 +6631,33 @@
      "Triplete de João Pedro a los minutos 7, 56 y 62",
      "Asistencias de Malo Gusto, Cole Palmer y Morgan Rogers",
      "Arsenal lidera la tabla con 37 puntos en 16 jugados"
+    ]
+   }
+  },
+  "cd540038033ff529cef2e1dcb04c970e06d1b5dc": {
+   "at": "2026-12-27T17:23:09.779792+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Crystal Palace vs Arsenal",
+      "cuerpo": "Fecha 17 de la English Premier League. Se juega en el Selhurst Park a las 16:00 el domingo 27/12.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Crystal Palace y Arsenal se enfrentan este domingo 27/12 a las 16:00 por la Fecha 17.\nEl partido se disputa en el estadio Selhurst Park.",
+    "hashtags": [
+     "CrystalPalace",
+     "Arsenal",
+     "EnglishPremierLeague",
+     "FútbolInglés",
+     "PremierLeague"
+    ],
+    "datos_usados": [
+     "Crystal Palace vs Arsenal",
+     "Fecha 17 de English Premier League",
+     "Estadio Selhurst Park",
+     "Hora 16:00 el domingo 27/12"
     ]
    }
   }
