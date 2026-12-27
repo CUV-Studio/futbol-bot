@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T23:58:24Z",
+ "updated_at": "2026-12-27T00:00:40Z",
  "daily": {
   "date_py": "2026-12-26",
   "published_count": 7,
@@ -101,7 +101,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-25",
+   "last_done_date_py": "2026-12-26",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2333,6 +2333,46 @@
      "link": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/"
     }
    }
+  },
+  {
+   "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-26",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-27T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-26",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-27T01:30:00Z",
+    "title": "El Gol del Siglo",
+    "high": false,
+    "topic_key": "maradona-gol-del-siglo",
+    "entity": "maradona",
+    "template": "historia",
+    "data": {
+     "tema": "El Gol del Siglo",
+     "facts": [
+      "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+      "Diego Maradona hizo los dos goles de Argentina.",
+      "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA."
+     ],
+     "fuente": "FIFA - Copa Mundial 1986",
+     "foto": "Diego Maradona",
+     "equipo": null,
+     "equipos": [],
+     "entity": "maradona",
+     "formato": "dato",
+     "fondos": [
+      "Diego Maradona 1986",
+      "Estadio Azteca 1986",
+      "1986 FIFA World Cup Argentina England"
+     ],
+     "topic_key": "maradona-gol-del-siglo"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -3775,19 +3815,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22ea1-k+Ic5h50kI/8EVDp3DWgmVF8fKU\"",
-   "modified": "Sat, 26 Dec 2026 23:57:45 GMT",
+   "etag": "W/\"22ea1-3vmx0n2alABcx2rjqH/7I8dRpR0\"",
+   "modified": "Sat, 26 Dec 2026 23:59:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2316-JHaF0xxFM41DQn0Ggm5tD5lfiKQ\"",
+   "etag": "W/\"2316-EWXyO6As4fEaM1weZEvakdXvcJ8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -3795,7 +3835,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "as": {
@@ -3803,7 +3843,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -3819,7 +3859,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "as_int": {
@@ -3827,15 +3867,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"9c6c66a86e116ef78409f98fd3bd120a\"",
-   "modified": "Sat, 26 Dec 2026 23:30:29 GMT",
+   "etag": "W/\"a7e22ed69fea6718842d1aa909332a53\"",
+   "modified": "Sun, 27 Dec 2026 00:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -3843,23 +3883,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ae2f-noMjJKS//NqNUspI07P4WVShsy0\"",
-   "modified": "Sat, 26 Dec 2026 23:53:56 GMT",
+   "etag": "W/\"ae2f-668AqmxAweyJsGMInjnBkqcQmno\"",
+   "modified": "Sun, 27 Dec 2026 00:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8554d-fParEvMpWsqRRlsLYR7yOpExkzg\"",
-   "modified": "Sat, 26 Dec 2026 23:55:53 GMT",
+   "etag": "W/\"8554d-u0KNCysUPdzvVAJpPzs3dzXj4h8\"",
+   "modified": "Sat, 26 Dec 2026 23:59:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-26T23:58:21Z",
+   "last_try_at": "2026-12-27T00:00:38Z",
    "alerted": false
   },
   "apf_news": {
