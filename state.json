@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T18:20:48Z",
+ "updated_at": "2026-12-28T18:31:03Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T16:40:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.048525,
+  "ia_costo_lista_usd": 0.049356,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,11 +25,15 @@
    {
     "key": "NEWS:5092eef0653001f2071a926b77bcb91b61f5d83e",
     "reason": "redacción: NEWS:5092eef0653001f2071a926b77bcb91b61f5d83e: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Cruces, Posible"
+   },
+   {
+    "key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 69
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -3202,45 +3206,6 @@
    }
   },
   {
-   "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-28T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-28T18:30:00Z",
-    "title": "Los números de la fecha",
-    "high": false,
-    "topic_key": "fecha-2026-12-26-2026-12-27",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "tema": "Los números de la fecha",
-     "facts": [
-      "El fin de semana se jugaron 4 partidos en las ligas que seguimos y hubo 12 goles.",
-      "El partido con más goles fue Fulham 0-4 Brighton and Hove Albion (English Premier League)."
-     ],
-     "fuente": "resultados oficiales cargados por el bot",
-     "foto": null,
-     "equipo": "Fulham",
-     "equipos": [],
-     "entity": null,
-     "formato": "dato",
-     "fondos": [],
-     "topic_key": "fecha-2026-12-26-2026-12-27",
-     "serie": "numeros_de_la_fecha",
-     "etiqueta": "Números de la fecha",
-     "desde": "2026-12-26",
-     "hasta": "2026-12-27"
-    },
-    "n_slides": 3,
-    "meta": {}
-   }
-  },
-  {
    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
    "pillar": "NOTICIA",
    "priority_score": 75,
@@ -4821,19 +4786,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-DAI0Srl33H6tR5+WhSReHqRwpRQ\"",
-   "modified": "Mon, 28 Dec 2026 18:17:26 GMT",
+   "etag": "W/\"2cffa-Quyv4UP1WBOn8PUtU7qud4b4568\"",
+   "modified": "Mon, 28 Dec 2026 18:30:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22af-LPgGY8gmswlgrG0jkt8xzZvd4fo\"",
+   "etag": "W/\"22b2-i/zx53RmoCApDCu9HBolmJ/k5ak\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "marca": {
@@ -4841,15 +4806,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bbfe-dC7l5wL67mdEEJLUfAoz4pmGdqw\"",
+   "etag": "W/\"c2a1-+BOJF3jpnn3tTxQ5ZutrjYkwm6U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "espn": {
@@ -4865,23 +4830,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4793-OaZX1anA5WiaSHWEcxzGIAUJirU\"",
+   "etag": "W/\"4791-Jl6HPFhsauvYkynfmtoNnfU1v2M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"37a61c3ff826d4575626ef7dfb303681\"",
-   "modified": "Mon, 28 Dec 2026 18:00:13 GMT",
+   "etag": "W/\"d355c7e5e87230aeea95d01881216b57\"",
+   "modified": "Mon, 28 Dec 2026 18:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4889,23 +4854,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-bFRb49V4iUDt53DYlGmM7t87hkQ\"",
-   "modified": "Mon, 28 Dec 2026 18:20:46 GMT",
+   "etag": "W/\"b047-fcBNdmr0ox4O5ikMrmrePEwPsP0\"",
+   "modified": "Mon, 28 Dec 2026 18:27:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81411-XduAHPU7qMSB+eOXAY1WjebjsNA\"",
-   "modified": "Mon, 28 Dec 2026 18:17:34 GMT",
+   "etag": "W/\"7fbaa-2ybx20muGdwb4J9R7hO85ZQme78\"",
+   "modified": "Mon, 28 Dec 2026 18:30:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:20:44Z",
+   "last_try_at": "2026-12-28T18:30:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5348,7 +5313,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 48,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -7078,51 +7043,6 @@
  },
  "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
-  {
-   "title": "Brighton, la sensación de la Premier League: goleó de visitante y quedó segundo",
-   "at": "2026-12-26T18:20:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mercado de Boca: era titular, perdió su lugar y se va libre a Estudiantes",
-   "at": "2026-12-26T18:20:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Camavinga agita con Olise",
-   "at": "2026-12-26T18:30:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El DT del Aston Villa, contundente sobre el futuro de Garnacho: \"Quiere irse, está claro\"",
-   "at": "2026-12-26T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ramírez insiste: “La prioridad en Maspalomas, para los abonados que sacaron la entrada del derbi”",
-   "at": "2026-12-26T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arbeloa: “No reconozco a este equipo...”",
-   "at": "2026-12-26T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Larrubia quiere resetear",
-   "at": "2026-12-26T18:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Louzán: “Me encantaría que Gran Canaria sea sede del Mundial, pero hay que ser cautos”",
-   "at": "2026-12-26T18:30:33Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Baena vuelve a su pico",
-   "at": "2026-12-26T18:30:33Z",
-   "status": "descartada"
-  },
   {
    "title": "Confirmación de Unai Emery sobre Garnacho",
    "at": "2026-12-26T18:40:40Z",
@@ -9946,6 +9866,21 @@
   {
    "title": "Cerro Porteño: los Romero regresan con sed de gloria",
    "at": "2026-12-28T18:20:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mbappé, trofeo a mejor jugador del año en los Globe Soccer",
+   "at": "2026-12-28T18:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Haaland y Donnarumma, candidatos al banquillo en el maratón del City",
+   "at": "2026-12-28T18:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine recalcó \"el orgullo de jugar en el Barça\" y anunció su inminente reto",
+   "at": "2026-12-28T18:30:40Z",
    "status": "descartada"
   }
  ],
