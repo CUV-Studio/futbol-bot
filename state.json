@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T20:41:14Z",
+ "updated_at": "2026-12-28T20:50:46Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T20:40:39Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066195,
+  "ia_costo_lista_usd": 0.067369,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 82
+  "news_classified": 84
  },
  "tasks": {
   "maintenance": {
@@ -4846,19 +4846,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-aAQ3kHAZXnjBiaeeFr2yGg1OUco\"",
-   "modified": "Mon, 28 Dec 2026 20:40:15 GMT",
+   "etag": "W/\"2cffa-kMINDiTIgBW5ESHccP+FpAlez0I\"",
+   "modified": "Mon, 28 Dec 2026 20:49:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"232c-NHNGdFDwRGkZkmhoJmBxPlSHPpg\"",
+   "etag": "W/\"233b-Vb4wUZ6MQK3o7X0Wi4t4q69MW6s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "marca": {
@@ -4866,15 +4866,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c506-TYiJ7iu8y0FikM+8aif9d2uXgs8\"",
+   "etag": "W/\"c70b-VbTvtV2jRb+HVx4pWVy0Xv0A9sk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "espn": {
@@ -4890,15 +4890,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5688-69TTL/S8cbrhhT90AJMhDGOPpoE\"",
+   "etag": "W/\"5527-TRbC7dq5F85HVPjZotXQdX/NEcg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4906,7 +4906,7 @@
    "modified": "Mon, 28 Dec 2026 20:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4914,23 +4914,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-iuaylWgQb9EC1CMmwKYcc8WoyG0\"",
-   "modified": "Mon, 28 Dec 2026 20:41:14 GMT",
+   "etag": "W/\"b047-rvf+jfx+Jic+vWrbvhaqt19W8ZU\"",
+   "modified": "Mon, 28 Dec 2026 20:46:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f2aa-WH4hhKBWxcyny9BlPIbGbMfeFoc\"",
-   "modified": "Mon, 28 Dec 2026 20:38:12 GMT",
+   "etag": "W/\"7f2aa-FayYobcyZMpa1/oXDR1fD2OnA2M\"",
+   "modified": "Mon, 28 Dec 2026 20:47:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:41:10Z",
+   "last_try_at": "2026-12-28T20:50:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5373,7 +5373,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 57,
+    "clasificacion": 58,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -7089,26 +7089,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
-   "at": "2026-12-26T20:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Iraola: “Encontrarán la manera de justificarlo”",
-   "at": "2026-12-26T20:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
-   "at": "2026-12-26T20:50:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De ser campeón con San Lorenzo y jugar en la Selección a ser el dueño de un bar en Río Cuarto",
-   "at": "2026-12-26T20:50:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Con Biscay al mando, comenzó la pretemporada de Huracán en La Quemita",
    "at": "2026-12-26T21:00:47Z",
@@ -9937,6 +9917,31 @@
   {
    "title": "1(2)-1(1): La crueldad de los penaltis se lleva por delante al Espanyol",
    "at": "2026-12-28T20:30:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Qué club ganó el premio por el que competían River y Boca en los Globe Soccer Awards?",
+   "at": "2026-12-28T20:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oporto - Nacional, en directo: Primeira Liga, hoy en vivo",
+   "at": "2026-12-28T20:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Abqar, la llave del mercado del Getafe",
+   "at": "2026-12-28T20:50:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“La presión del Milan por Endrick es muy fuerte”",
+   "at": "2026-12-28T20:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
+   "at": "2026-12-28T20:50:39Z",
    "status": "descartada"
   }
  ],
