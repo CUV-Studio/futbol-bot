@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T20:01:55Z",
+ "updated_at": "2026-12-28T20:11:09Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T18:50:40Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.063223,
+  "ia_costo_lista_usd": 0.064043,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 78
+  "news_classified": 79
  },
  "tasks": {
   "maintenance": {
@@ -4794,19 +4794,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-py1R21aG6lonOKXomdbG/+yEh9k\"",
-   "modified": "Mon, 28 Dec 2026 19:59:25 GMT",
+   "etag": "W/\"2cffa-i98JiOoGA+VoNsIJqlgcImMpu1c\"",
+   "modified": "Mon, 28 Dec 2026 20:09:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22c5-OrpD/zLkpOvq4IFqiJOOY9bRqyI\"",
+   "etag": "W/\"22c5-2DrEi2hkdiUgpc+2CWJBYh7pEVc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "marca": {
@@ -4814,15 +4814,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c56a-ta4+q9Ct2Bca5YnmR2+EoAzm9U0\"",
+   "etag": "W/\"c55e-BY3QJ7gFhR4OmFwLD4tvKd9l+mg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "espn": {
@@ -4838,7 +4838,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "as_int": {
@@ -4846,15 +4846,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"dbe3ab69794901703b4c4634ccb67b35\"",
-   "modified": "Mon, 28 Dec 2026 19:30:37 GMT",
+   "etag": "W/\"82c30dd179eead8058459cec7a9bdb40\"",
+   "modified": "Mon, 28 Dec 2026 20:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "bbc": {
@@ -4862,23 +4862,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-YzYnKjBBBuaWqr/rdtZAxNTczxM\"",
-   "modified": "Mon, 28 Dec 2026 19:59:07 GMT",
+   "etag": "W/\"b047-/AROYP1qKvISBE3NIlzGygco+Vc\"",
+   "modified": "Mon, 28 Dec 2026 20:10:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7dca1-DOmmRqWzsMBQ5MYQEQra+MO48fI\"",
-   "modified": "Mon, 28 Dec 2026 19:56:22 GMT",
+   "etag": "W/\"7ec80-EvmgC5/VRZFMwiHll3TbHls7yHQ\"",
+   "modified": "Mon, 28 Dec 2026 20:07:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T20:10:54Z",
    "alerted": false
   },
   "apf_news": {
@@ -5321,7 +5321,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 53,
+    "clasificacion": 55,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -9875,6 +9875,26 @@
   {
    "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
    "at": "2026-12-28T20:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deulofeu ve la luz tras su calvario: entrena 1.430 días después",
+   "at": "2026-12-28T20:10:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alexia Putellas también se corona en los Globe Soccer Awards",
+   "at": "2026-12-28T20:10:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las claves de la continuidad de Balde en el Barça",
+   "at": "2026-12-28T20:10:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pochettino, dispuesto a un sacrificio para reforzar su plantilla",
+   "at": "2026-12-28T20:10:54Z",
    "status": "descartada"
   }
  ],
