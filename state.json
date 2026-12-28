@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:23:48Z",
+ "updated_at": "2026-12-28T17:32:25Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T16:40:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.042729,
+  "ia_costo_lista_usd": 0.045051,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -28,8 +28,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
-  "news_classified": 63
+  "approvals_sent": 3,
+  "news_classified": 64
  },
  "tasks": {
   "maintenance": {
@@ -3044,49 +3044,120 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb": {
+   "dedupe_key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-28T17:32:08Z",
+   "updated_at": "2026-12-28T17:32:18Z",
+   "title": "Femenino: El Barça, mejor club femenino del mundo",
+   "priority_score": 77,
+   "high": false,
+   "expires_at": "2026-12-28T22:36:47Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Femenino: El mejor club del mundo",
+      "cuerpo": "El FC Barcelona fue reconocido como el mejor club femenino en los World Soccer Awards.",
+      "dato_destacado": "FC Barcelona"
+     },
+     {
+      "titulo": "Pleno de títulos",
+      "cuerpo": "El equipo conquistó la Liga, la Champions, la Copa de la Reina y la Supercopa de España en la temporada pasada.",
+      "dato_destacado": "Cuatro títulos"
+     },
+     {
+      "titulo": "Doble hito histórico",
+      "cuerpo": "El club logró el pleno de títulos en juego en dos ocasiones, repitiendo la campaña anterior.",
+      "dato_destacado": "Dos ocasiones"
+     }
+    ],
+    "caption": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.",
+    "hashtags": [
+     "Barcelona",
+     "FútbolFemenino",
+     "Champions",
+     "Liga",
+     "España",
+     "WorldSoccerAwards"
+    ],
+    "datos_usados": [
+     "El FC Barcelona fue premiado como mejor club femenino en los World Soccer Awards en Dubai",
+     "Conquistaron cuatro títulos la temporada pasada: Liga, Champions, Copa de la Reina y Supercopa de España",
+     "Joan Laporta y Xavier Puig estuvieron presentes en la gala"
+    ]
+   },
+   "data": {
+    "title": "El Barça, mejor club femenino del mundo",
+    "summary": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".&nbsp;",
+    "source_label": "Último momento",
+    "fuentes": [
+     "mundo_deportivo"
+    ],
+    "categoria": "otro",
+    "entidades": [
+     "Barcelona",
+     "Barcelona"
+    ],
+    "published": "2026-12-28T16:36:47Z",
+    "texto_fuente": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales\nEl FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".\nEl conjunto azulgrana hizo méritos de sobra para obtener este galardón después de que la temporada pasada conquistara los cuatro títulos que disputó: Liga, Champions, Copa de la Reina y Supercopa de España .\nJoan Laporta , presidente del FC Barcelona , fue el encargado de recoger el premio en el escenario. Junto a él, también estuvo Xavier Puig , directivo responsable del Barça Femení . Con los cuatro títulos del curso pasado, el Barça puede presumir de lograr el pleno de títulos en juego en dos ocasiones. La anterior fue en la campaña 2023-24, con Jonathan Giráldez como entrenador azulgrana.",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267529/barca-mejor-club-femenino-mundo.html",
+    "women": true
+   },
+   "caption_ig": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Barcelona #FútbolFemenino #Champions #Liga #España #WorldSoccerAwards\n\n📷 Foto (editada): Agencia de Noticias ANDES (CC BY-SA 2.0) · Wikimedia Commons",
+   "caption_fb": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Barcelona #FútbolFemenino #Champions\n\n📷 Foto (editada): Agencia de Noticias ANDES (CC BY-SA 2.0) · Wikimedia Commons",
+   "ref": "3D0F",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7aa69575a47f9dbfcd927800af6602e3ae007aeb/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7aa69575a47f9dbfcd927800af6602e3ae007aeb/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7aa69575a47f9dbfcd927800af6602e3ae007aeb/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7aa69575a47f9dbfcd927800af6602e3ae007aeb/1-1798479138.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7aa69575a47f9dbfcd927800af6602e3ae007aeb/2-1798479140.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7aa69575a47f9dbfcd927800af6602e3ae007aeb/3-1798479142.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "3d0f2c1cdb15",
+   "approval_msg_id": 1973,
+   "approval_sent_at": "2026-12-28T17:32:25Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-28T22:36:47Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-28T22:36:47Z",
-    "title": "Femenino: El Barça, mejor club femenino del mundo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "El Barça, mejor club femenino del mundo",
-     "summary": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".&nbsp;",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-28T16:36:47Z",
-     "texto_fuente": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales\nEl FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".\nEl conjunto azulgrana hizo méritos de sobra para obtener este galardón después de que la temporada pasada conquistara los cuatro títulos que disputó: Liga, Champions, Copa de la Reina y Supercopa de España .\nJoan Laporta , presidente del FC Barcelona , fue el encargado de recoger el premio en el escenario. Junto a él, también estuvo Xavier Puig , directivo responsable del Barça Femení . Con los cuatro títulos del curso pasado, el Barça puede presumir de lograr el pleno de títulos en juego en dos ocasiones. La anterior fue en la campaña 2023-24, con Jonathan Giráldez como entrenador azulgrana.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267529/barca-mejor-club-femenino-mundo.html",
-     "women": true
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267529/barca-mejor-club-femenino-mundo.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
    "pillar": "NOTICIA",
@@ -4691,19 +4762,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a59f-kV7GrjzdnH9bHcQFugCXtz8MbNI\"",
-   "modified": "Mon, 28 Dec 2026 17:21:55 GMT",
+   "etag": "W/\"2a59f-G5RnNMJKs1nwKT2B6+jE+NPBFvA\"",
+   "modified": "Mon, 28 Dec 2026 17:28:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-AVQoi7/eIdvw8dJ5NjlaAMgUIl0\"",
+   "etag": "W/\"2276-QMPLsdEgZw6m/N2wZnkLM6zLZsQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "marca": {
@@ -4711,7 +4782,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "as": {
@@ -4719,7 +4790,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "espn": {
@@ -4735,7 +4806,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "as_int": {
@@ -4743,15 +4814,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"7a35acd0402905df0d0e96d219ee3ad0\"",
-   "modified": "Mon, 28 Dec 2026 17:00:29 GMT",
+   "etag": "W/\"1612d36aa4d34d7255ffb2c0dd7ec69c\"",
+   "modified": "Mon, 28 Dec 2026 17:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4759,23 +4830,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8d79-lC5HxENCxqA4sIat3QDZhMOhU0c\"",
-   "modified": "Mon, 28 Dec 2026 17:23:19 GMT",
+   "etag": "W/\"8d79-Qhki19g/OcQ6nWlASdleM8JIhM0\"",
+   "modified": "Mon, 28 Dec 2026 17:28:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f988-YRWf3wGS/Vto9hLQBpZkRRWN/+I\"",
-   "modified": "Mon, 28 Dec 2026 17:20:27 GMT",
+   "etag": "W/\"7f988-RIoEZBtOOtWuaaX0q0+Ec5usMY4\"",
+   "modified": "Mon, 28 Dec 2026 17:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:23:31Z",
+   "last_try_at": "2026-12-28T17:30:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -5218,11 +5289,11 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 40,
-    "redaccion": 8
+    "clasificacion": 42,
+    "redaccion": 11
    },
    "gemini-3.8-flash": {
-    "redaccion": 9
+    "redaccion": 12
    }
   },
   "agotado": {},
@@ -5473,45 +5544,6 @@
   }
  ],
  "ai_cache": {
-  "0bc727952a6a15575289767290717d15c9546133": {
-   "at": "2026-12-20T22:21:09.257308+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Real Madrid goleó 3-0 de visitante",
-      "cuerpo": "Victoria contundente frente a Deportivo de La Coruña en el Estadio Abanca-Riazor por la fecha 17.",
-      "dato_destacado": "0-3"
-     },
-     {
-      "titulo": "Doblete de Kylian Mbappé",
-      "cuerpo": "El delantero abrió el marcador de penal y estiró la diferencia tras la asistencia de Arda Güler.",
-      "dato_destacado": "20' y 65'"
-     },
-     {
-      "titulo": "Así queda la clasificación",
-      "cuerpo": "Real Madrid se ubica en el segundo puesto con 40 puntos en 17 partidos jugados en la liga.",
-      "dato_destacado": "2º puesto"
-     }
-    ],
-    "caption": "Real Madrid venció 3-0 a Deportivo de La Coruña con doblete de Kylian Mbappé y valla invicta.\nLos tantos del atacante llegaron a los minutos 20 de penal y a los 65 con pase de Arda Güler.\nCon este resultado, Real Madrid se ubica 2º en la tabla con 40 puntos.",
-    "hashtags": [
-     "RealMadrid",
-     "DeportivoLaCoruña",
-     "KylianMbappé",
-     "LaLiga",
-     "FútbolEspañol"
-    ],
-    "datos_usados": [
-     "Marcador final: Deportivo de La Coruña 0 - Real Madrid 3",
-     "Goles: Kylian Mbappé a los 20' de penal y a los 65'",
-     "Asistencia: Arda Güler en el minuto 65",
-     "Estadio Abanca-Riazor",
-     "Fecha 17 de Spanish La Liga",
-     "Tabla de posiciones: Real Madrid 2º puesto con 40 puntos en 17 jugados"
-    ]
-   }
-  },
   "2e3391cfc60b50aafe6f5263bd78256ecfd09546": {
    "at": "2026-12-20T23:17:56.400707+00:00",
    "pieza": {
@@ -6946,23 +6978,50 @@
      "Sucede a su compañero Raphinha"
     ]
    }
+  },
+  "b339b17e79903386660b43f6b4e521af179277d1": {
+   "at": "2026-12-28T17:32:08.777398+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Femenino: El mejor club del mundo",
+      "cuerpo": "El FC Barcelona fue reconocido como el mejor club femenino en los World Soccer Awards.",
+      "dato_destacado": "FC Barcelona"
+     },
+     {
+      "titulo": "Pleno de títulos",
+      "cuerpo": "El equipo conquistó la Liga, la Champions, la Copa de la Reina y la Supercopa de España en la temporada pasada.",
+      "dato_destacado": "Cuatro títulos"
+     },
+     {
+      "titulo": "Doble hito histórico",
+      "cuerpo": "El club logró el pleno de títulos en juego en dos ocasiones, repitiendo la campaña anterior.",
+      "dato_destacado": "Dos ocasiones"
+     }
+    ],
+    "caption": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.",
+    "hashtags": [
+     "Barcelona",
+     "FútbolFemenino",
+     "Champions",
+     "Liga",
+     "España",
+     "WorldSoccerAwards"
+    ],
+    "datos_usados": [
+     "El FC Barcelona fue premiado como mejor club femenino en los World Soccer Awards en Dubai",
+     "Conquistaron cuatro títulos la temporada pasada: Liga, Champions, Copa de la Reina y Supercopa de España",
+     "Joan Laporta y Xavier Puig estuvieron presentes en la gala"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-28T16:31:04Z",
  "recent_titles": [
   {
-   "title": "Hull City - Liverpool, en directo",
-   "at": "2026-12-26T17:30:38Z",
-   "status": "descartada"
-  },
-  {
    "title": "1-0: El Tottenham se aferra a Maddison",
    "at": "2026-12-26T17:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Messi, candidato a un legendario premio que nunca ha ganado",
-   "at": "2026-12-26T17:30:38Z",
    "status": "descartada"
   },
   {
@@ -9794,6 +9853,36 @@
    "title": "Cristiano diría que cualidad le ‘robaría’ a Mbappé: “Llegaría así a los 2.000 goles”",
    "at": "2026-12-28T17:23:31Z",
    "status": "descartada"
+  },
+  {
+   "title": "Cristiano afirma que su gol 1.000 será \"mejor\" que su primera Champions o Balón de Oro",
+   "at": "2026-12-28T17:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Cristiano me explicó lo que significa el Real Madrid, la presión\"",
+   "at": "2026-12-28T17:30:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Man Utd transfer stance could open door to Amad exit",
+   "at": "2026-12-28T17:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Acuerdo para que la Liga F se vea en 66 países de cuatro continentes",
+   "at": "2026-12-28T17:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La icónica camiseta que lucirá la selección argentina",
+   "at": "2026-12-28T17:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Enrique, reconocido por delante de Luis De la Fuente",
+   "at": "2026-12-28T17:30:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10318,6 +10407,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-27T14:49:36Z"
+    },
+    {
+     "key": "NEWS:669b46b7739f8f80e9b09fe7e31efd31b9463362",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-28T16:20:35Z"
     }
    ],
    "previa": [
@@ -10917,7 +11012,10 @@
   "Turin Juventus Stadium 1.jpg": "2026-12-26",
   "Estádio da Luz Benfica-Manchester United.jpg": "2026-12-27",
   "FC Barcelona La Masia Ravi Ryan Mohanlal Graduation Experience (30).jpg": "2026-12-28",
-  "FC Barcelona La Masia Ravi Ryan Mohanlal Graduation Experience (28).jpg": "2026-12-28"
+  "FC Barcelona La Masia Ravi Ryan Mohanlal Graduation Experience (28).jpg": "2026-12-28",
+  "BARCELONA-ATLETICO MEDELLIN (16170825113).jpg": "2026-12-28",
+  "BARCELONA-ATLETICO MEDELLIN (16603454250).jpg": "2026-12-28",
+  "BARCELONA-ATLETICO MEDELLIN (16604619929).jpg": "2026-12-28"
  },
  "visual_feedback": {
   "partido": {
