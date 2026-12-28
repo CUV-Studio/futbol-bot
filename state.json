@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T06:50:46Z",
+ "updated_at": "2026-12-28T07:00:55Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001927,
+  "ia_costo_lista_usd": 0.003083,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 3
+  "news_classified": 5
  },
  "tasks": {
   "maintenance": {
@@ -4641,19 +4641,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-eHcAhSNENXhwMvmb3Q2J1uC5X1Q\"",
-   "modified": "Mon, 28 Dec 2026 06:46:34 GMT",
+   "etag": "W/\"278b8-mJvlLZolt81f5wZRjoB2TDBNX8w\"",
+   "modified": "Mon, 28 Dec 2026 06:57:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-EVl1wnwTs2R309w6lmMVa16RkZ0\"",
+   "etag": "W/\"2493-hZ+K0IKFWBXVRrwbApzNUuPcxjo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "marca": {
@@ -4661,7 +4661,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "as": {
@@ -4669,7 +4669,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "espn": {
@@ -4685,7 +4685,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "as_int": {
@@ -4693,15 +4693,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"cea49f3d8b1b41f1cd4e9f30cbce1fed\"",
-   "modified": "Mon, 28 Dec 2026 06:30:09 GMT",
+   "etag": "W/\"beb05d89a840a0c0198e578e10d5e2b9\"",
+   "modified": "Mon, 28 Dec 2026 07:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "bbc": {
@@ -4709,23 +4709,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-UOts//BW0VA6PEjUEMBh014r6N4\"",
-   "modified": "Mon, 28 Dec 2026 06:50:46 GMT",
+   "etag": "W/\"8fc6-xcRTJzJOkIb2pE3BreYaQ2xYLm0\"",
+   "modified": "Mon, 28 Dec 2026 06:57:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7b186-Tq8i3j0v7AoedncUG3Qp1qJA1nA\"",
-   "modified": "Mon, 28 Dec 2026 06:46:39 GMT",
+   "etag": "W/\"7b186-jlNXyyaxxfWR3Xbz54ue172Om90\"",
+   "modified": "Mon, 28 Dec 2026 06:58:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T06:50:45Z",
+   "last_try_at": "2026-12-28T07:00:50Z",
    "alerted": false
   },
   "apf_news": {
@@ -5168,7 +5168,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 67,
+    "clasificacion": 68,
     "redaccion": 10
    },
    "gemini-3.8-flash": {
@@ -9569,6 +9569,21 @@
   {
    "title": "Unai Simón aspira a cerrar 2026 con otro premio en su palmarés",
    "at": "2026-12-28T06:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La plantilla del Athletic vuelve mañana al trabajo en Lezama",
+   "at": "2026-12-28T07:00:53Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho tendrá un fichaje en enero",
+   "at": "2026-12-28T07:00:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Lo de Vinicius no lo veo, todo fue una artimaña\"",
+   "at": "2026-12-28T07:00:50Z",
    "status": "descartada"
   }
  ],
