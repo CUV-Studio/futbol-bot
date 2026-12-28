@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:50:41Z",
+ "updated_at": "2026-12-28T12:04:01Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.016745,
+  "ia_costo_lista_usd": 0.017701,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,7 +24,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 29
  },
  "tasks": {
@@ -64,7 +64,7 @@
    "last_attempt_at": null
   },
   "legionarios": {
-   "last_done_date_py": "2026-12-14",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3035,6 +3035,104 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "LEGIONARIOS:2026-W53": {
+   "dedupe_key": "LEGIONARIOS:2026-W53",
+   "pillar": "LEGIONARIOS",
+   "state": "RENDERED",
+   "created_at": "2026-12-28T12:03:52Z",
+   "updated_at": "2026-12-28T12:03:54Z",
+   "title": "Legionarios del finde",
+   "priority_score": 90,
+   "high": false,
+   "expires_at": "2026-12-29T02:01:37Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "legionarios",
+   "piece": {
+    "pilar": "LEGIONARIOS",
+    "slides": [
+     {
+      "titulo": "Julio Enciso sumó minutos",
+      "cuerpo": "Empate 0-0 ante Brentford en la English Premier League.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Julio Enciso fue titular en el empate 0-0 de Ipswich Town frente a Brentford por la English Premier League.\nEl delantero paraguayo completó otra jornada en el exterior.",
+    "hashtags": [
+     "JulioEnciso",
+     "IpswichTown",
+     "Brentford",
+     "PremierLeague",
+     "FútbolInglés",
+     "Legionarios"
+    ],
+    "datos_usados": [
+     "Julio Enciso jugó en Ipswich Town",
+     "Empate 0-0 ante Brentford",
+     "English Premier League"
+    ]
+   },
+   "data": {
+    "players": [
+     {
+      "player": "Julio Enciso",
+      "team": "Ipswich Town",
+      "rival": "Brentford",
+      "score": "0-0",
+      "result": "E",
+      "goals": 0,
+      "red": false,
+      "league": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
+     }
+    ],
+    "bajada": "Así les fue a los paraguayos en el exterior",
+    "fecha_py": "28/12"
+   },
+   "caption_ig": "Julio Enciso fue titular en el empate 0-0 de Ipswich Town frente a Brentford por la English Premier League.\nEl delantero paraguayo completó otra jornada en el exterior.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#JulioEnciso #IpswichTown #Brentford #PremierLeague #FútbolInglés #Legionarios\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Julio Enciso fue titular en el empate 0-0 de Ipswich Town frente a Brentford por la English Premier League.\nEl delantero paraguayo completó otra jornada en el exterior.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#JulioEnciso #IpswichTown #Brentford\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "8F0C",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/LEGIONARIOS_2026-W53/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/LEGIONARIOS_2026-W53/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/LEGIONARIOS-2026-W53/1-1798459435.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/LEGIONARIOS-2026-W53/2-1798459437.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "8f0c889019d1",
+   "approval_msg_id": 1953,
+   "approval_sent_at": "2026-12-28T12:04:01Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4530,19 +4628,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"26f54-/wW6FiTYWNB5oCs9hr2ZAWO9qPI\"",
-   "modified": "Mon, 28 Dec 2026 11:50:26 GMT",
+   "etag": "W/\"26f54-Ciuv4W3MnpuUrmcV1LYzxNG5V9s\"",
+   "modified": "Mon, 28 Dec 2026 11:56:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23f5-3M+EUzhJPahkEFX6hGE0ZQcMp6Q\"",
+   "etag": "W/\"23f5-J+ZntoNsrLgM/cbfe5ssVpJ7EZ8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -4550,15 +4648,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bf58-XxEFnerru9TJXIuRO5WI9tDjsDI\"",
+   "etag": "W/\"c0b2-US/W4SzL14y8MAjWN2XED3D0v88\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -4574,15 +4672,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4517-/TlnKgv0L4jqgkKmRHxCII3A1VI\"",
+   "etag": "W/\"4518-qzQF8KQUYKKfTTy5KiZZKcg9h94\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4590,7 +4688,7 @@
    "modified": "Mon, 28 Dec 2026 11:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4598,23 +4696,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-h7t0AZgKNGrGvtz1NfJaGt3YZBg\"",
-   "modified": "Mon, 28 Dec 2026 11:50:39 GMT",
+   "etag": "W/\"8fc6-RDpb3hmuW547rdAi1828istratE\"",
+   "modified": "Mon, 28 Dec 2026 11:57:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ca39-YZAVDvNBjBYk6J6MsSVPc+hpyIA\"",
-   "modified": "Mon, 28 Dec 2026 11:49:31 GMT",
+   "etag": "W/\"7cde9-lrux3POn9FzVQr+I0yC8/Ke+4hg\"",
+   "modified": "Mon, 28 Dec 2026 11:57:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:50:36Z",
+   "last_try_at": "2026-12-28T12:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5155,11 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 11
+    "clasificacion": 11,
+    "redaccion": 1
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 2
    }
   },
   "agotado": {},
@@ -5306,45 +5408,6 @@
   }
  ],
  "ai_cache": {
-  "7563f08b746bd32e04fac20459d6acab6c615963": {
-   "at": "2026-12-20T19:51:44.648784+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Arsenal 3-2 Manchester United",
-      "cuerpo": "Final en Emirates Stadium por la Fecha 16 de la English Premier League.",
-      "dato_destacado": "3-2"
-     },
-     {
-      "titulo": "Los goles en casa",
-      "cuerpo": "Tzolis abrió la cuenta y Hincapié amplió la ventaja en el primer tiempo.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Líder en la tabla",
-      "cuerpo": "Arsenal se ubica en el puesto 1 con 34 puntos en 15 partidos jugados.",
-      "dato_destacado": "Puesto 1"
-     }
-    ],
-    "caption": "Arsenal 3-2 Manchester United en Emirates Stadium por la Fecha 16.\nChristos Tzolis a los 7' y Piero Hincapié a los 32' anotaron para el local. Arsenal queda en el puesto 1 con 34 puntos.",
-    "hashtags": [
-     "PremierLeague",
-     "Arsenal",
-     "ManchesterUnited",
-     "FútbolInglés",
-     "EmiratesStadium"
-    ],
-    "datos_usados": [
-     "Arsenal 3-2 Manchester United",
-     "Fecha 16 de English Premier League",
-     "Estadio Emirates Stadium",
-     "Gol de Christos Tzolis al minuto 7 con asistencia de Gabriel",
-     "Gol de Piero Hincapié al minuto 32 con asistencia de Ben White",
-     "Arsenal queda en el puesto 1 con 34 puntos y 15 partidos jugados"
-    ]
-   }
-  },
   "f15b0966bb6755eadaf9769be6cc5c777900733b": {
    "at": "2026-12-20T20:40:42.833888+00:00",
    "pieza": {
@@ -6789,6 +6852,33 @@
     "datos_usados": [
      "Crystal Palace 1-1 Arsenal",
      "Arsenal puesto 1 con 37 puntos"
+    ]
+   }
+  },
+  "956098ec806e3152745aedbd351ffd0fe7b71c63": {
+   "at": "2026-12-28T12:03:52.428497+00:00",
+   "pieza": {
+    "pilar": "LEGIONARIOS",
+    "slides": [
+     {
+      "titulo": "Julio Enciso sumó minutos",
+      "cuerpo": "Empate 0-0 ante Brentford en la English Premier League.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Julio Enciso fue titular en el empate 0-0 de Ipswich Town frente a Brentford por la English Premier League.\nEl delantero paraguayo completó otra jornada en el exterior.",
+    "hashtags": [
+     "JulioEnciso",
+     "IpswichTown",
+     "Brentford",
+     "PremierLeague",
+     "FútbolInglés",
+     "Legionarios"
+    ],
+    "datos_usados": [
+     "Julio Enciso jugó en Ipswich Town",
+     "Empate 0-0 ante Brentford",
+     "English Premier League"
     ]
    }
   }
@@ -9559,6 +9649,21 @@
    "title": "Tensa espera por Haaland",
    "at": "2026-12-28T11:50:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Motor azulgrana, en acción",
+   "at": "2026-12-28T12:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Oviedo rescinde el contrato de José Luis Morales",
+   "at": "2026-12-28T12:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis negocia un crédito de 400 millones para su estadio",
+   "at": "2026-12-28T12:00:43Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10145,6 +10250,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-27T17:30:36Z"
+    },
+    {
+     "key": "PREVIA:10002494169",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-28T10:00:39Z"
     }
    ],
    "relato": [
