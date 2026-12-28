@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:32:25Z",
+ "updated_at": "2026-12-28T17:41:04Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
@@ -3142,7 +3142,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3158,10 +3158,49 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [
+  {
+   "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-28T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-28T18:30:00Z",
+    "title": "Los números de la fecha",
+    "high": false,
+    "topic_key": "fecha-2026-12-26-2026-12-27",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "tema": "Los números de la fecha",
+     "facts": [
+      "El fin de semana se jugaron 4 partidos en las ligas que seguimos y hubo 12 goles.",
+      "El partido con más goles fue Fulham 0-4 Brighton and Hove Albion (English Premier League)."
+     ],
+     "fuente": "resultados oficiales cargados por el bot",
+     "foto": null,
+     "equipo": "Fulham",
+     "equipos": [],
+     "entity": null,
+     "formato": "dato",
+     "fondos": [],
+     "topic_key": "fecha-2026-12-26-2026-12-27",
+     "serie": "numeros_de_la_fecha",
+     "etiqueta": "Números de la fecha",
+     "desde": "2026-12-26",
+     "hasta": "2026-12-27"
+    },
+    "n_slides": 3,
+    "meta": {}
+   }
+  },
   {
    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
    "pillar": "NOTICIA",
@@ -3201,45 +3240,6 @@
     "meta": {
      "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/"
     }
-   }
-  },
-  {
-   "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-28T18:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-28T18:30:00Z",
-    "title": "Los números de la fecha",
-    "high": false,
-    "topic_key": "fecha-2026-12-26-2026-12-27",
-    "entity": null,
-    "template": "historia",
-    "data": {
-     "tema": "Los números de la fecha",
-     "facts": [
-      "El fin de semana se jugaron 4 partidos en las ligas que seguimos y hubo 12 goles.",
-      "El partido con más goles fue Fulham 0-4 Brighton and Hove Albion (English Premier League)."
-     ],
-     "fuente": "resultados oficiales cargados por el bot",
-     "foto": null,
-     "equipo": "Fulham",
-     "equipos": [],
-     "entity": null,
-     "formato": "dato",
-     "fondos": [],
-     "topic_key": "fecha-2026-12-26-2026-12-27",
-     "serie": "numeros_de_la_fecha",
-     "etiqueta": "Números de la fecha",
-     "desde": "2026-12-26",
-     "hasta": "2026-12-27"
-    },
-    "n_slides": 3,
-    "meta": {}
    }
   }
  ],
@@ -4766,19 +4766,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a59f-G5RnNMJKs1nwKT2B6+jE+NPBFvA\"",
-   "modified": "Mon, 28 Dec 2026 17:28:15 GMT",
+   "etag": "W/\"2a59f-ves1rgPIq7SzceP4PPVcpEgq3l4\"",
+   "modified": "Mon, 28 Dec 2026 17:40:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2276-QMPLsdEgZw6m/N2wZnkLM6zLZsQ\"",
+   "etag": "W/\"2248-iuJy6PVxpUKCZd8x/5NTHCATn6k\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "marca": {
@@ -4786,15 +4786,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bb5b-3Ej6vtKuvpT54AOd8PvjVVV0plE\"",
+   "etag": "W/\"baf4-PCGWMLhlHZjBSJgfto/Ekxou5eU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "espn": {
@@ -4810,7 +4810,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "as_int": {
@@ -4818,7 +4818,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4826,7 +4826,7 @@
    "modified": "Mon, 28 Dec 2026 17:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "bbc": {
@@ -4834,23 +4834,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8d79-Qhki19g/OcQ6nWlASdleM8JIhM0\"",
-   "modified": "Mon, 28 Dec 2026 17:28:03 GMT",
+   "etag": "W/\"8d79-EvUCIJEOOiIgmK4vayewXhjWceY\"",
+   "modified": "Mon, 28 Dec 2026 17:38:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f988-RIoEZBtOOtWuaaX0q0+Ec5usMY4\"",
-   "modified": "Mon, 28 Dec 2026 17:30:17 GMT",
+   "etag": "W/\"804ed-xrN8riQlgUVsIwizI94/v5vlXxc\"",
+   "modified": "Mon, 28 Dec 2026 17:40:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:30:38Z",
+   "last_try_at": "2026-12-28T17:41:01Z",
    "alerted": false
   },
   "apf_news": {
@@ -7021,28 +7021,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-28T16:31:04Z",
+ "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
-  {
-   "title": "1-0: El Tottenham se aferra a Maddison",
-   "at": "2026-12-26T17:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Resumen y goles del Everton vs Sunderland, jornada 17 de Premier League",
-   "at": "2026-12-26T17:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mercado de pases de River: qué dijo el agente de Álex Arce, el #9 que está en el radar de Ponzio",
-   "at": "2026-12-26T17:40:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Everton need to find way out of run we're in - Moyes",
-   "at": "2026-12-26T17:40:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del Ipswich vs. Brendfort de la jornada 17 de la Premier League",
    "at": "2026-12-26T17:45:05Z",
@@ -9887,6 +9867,16 @@
    "title": "Luis Enrique, reconocido por delante de Luis De la Fuente",
    "at": "2026-12-28T17:30:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Cómo fue la primera práctica de Racing con Guillermo Barros Schelotto al mando",
+   "at": "2026-12-28T17:41:01Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real regresa con público, una máscara y dos ausencias en Zubieta",
+   "at": "2026-12-28T17:41:04Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10580,7 +10570,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-28T16:21:04Z"
+  "2026-12-28T16:21:04Z",
+  "2026-12-28T17:41:01Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
