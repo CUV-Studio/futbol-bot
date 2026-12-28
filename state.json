@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:50:54Z",
+ "updated_at": "2026-12-28T20:01:55Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T18:50:40Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.059561,
+  "ia_costo_lista_usd": 0.063223,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
-  "news_classified": 77
+  "approvals_sent": 6,
+  "news_classified": 78
  },
  "tasks": {
   "maintenance": {
@@ -62,7 +62,7 @@
    "last_attempt_at": "2026-12-28T18:01:02Z"
   },
   "historia_17": {
-   "last_done_date_py": "2026-12-27",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -107,7 +107,7 @@
    "last_attempt_at": null
   },
   "monitor_17": {
-   "last_done_date_py": "2026-12-27",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -920,133 +920,6 @@
    "fotos_preguntadas": [
     "Diego Gómez"
    ],
-   "errors": 0
-  },
-  "HIST:mundial-2026-48:2026-12-26": {
-   "dedupe_key": "HIST:mundial-2026-48:2026-12-26",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-26T17:10:48Z",
-   "updated_at": "2026-12-26T19:50:49Z",
-   "title": "El primer Mundial con 48 selecciones",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-27T01:40:55Z",
-   "topic_key": "mundial-2026-48",
-   "entity": "mundial-2026",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "48 selecciones",
-      "cuerpo": "La Copa del Mundo 2026 fue la primera con cuarenta y ocho selecciones.",
-      "dato_destacado": "48 selecciones"
-     },
-     {
-      "titulo": "Tres países sedes",
-      "cuerpo": "El torneo se jugó en tres países: Estados Unidos, México y Canadá.",
-      "dato_destacado": "3 países"
-     },
-     {
-      "titulo": "El cambio histórico",
-      "cuerpo": "Hasta Qatar 2022 participaban solamente treinta y dos selecciones en total.",
-      "dato_destacado": "32 selecciones"
-     },
-     {
-      "titulo": "Nueva etapa",
-      "cuerpo": "La Copa Mundial 2026 marcó un nuevo formato organizado por la FIFA.",
-      "dato_destacado": "FIFA"
-     }
-    ],
-    "caption": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.",
-    "hashtags": [
-     "Mundial2026",
-     "CopaDelMundo",
-     "FIFA",
-     "EstadosUnidos",
-     "México",
-     "Canadá"
-    ],
-    "datos_usados": [
-     "Copa del Mundo 2026 con 48 selecciones",
-     "Se jugó en Estados Unidos, México y Canadá",
-     "Hasta Qatar 2022 participaban 32 selecciones"
-    ]
-   },
-   "data": {
-    "tema": "El primer Mundial con 48 selecciones",
-    "facts": [
-     "La Copa del Mundo 2026 fue la primera con 48 selecciones.",
-     "Se jugó en tres países: Estados Unidos, México y Canadá.",
-     "Hasta Qatar 2022 participaban 32 selecciones."
-    ],
-    "fuente": "FIFA - Copa Mundial 2026",
-    "foto": null,
-    "equipo": null,
-    "equipos": [],
-    "entity": "mundial-2026",
-    "formato": "dato",
-    "fondos": [
-     "2026 FIFA World Cup",
-     "MetLife Stadium",
-     "Estadio Azteca"
-    ],
-    "topic_key": "mundial-2026-48"
-   },
-   "caption_ig": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial2026 #CopaDelMundo #FIFA #EstadosUnidos #México #Canadá\n\n📷 Fotos (editadas): Thecoolone1223 (CC BY 4.0); babyknight (CC BY 2.0); gargudojr (CC BY-SA 2.0); Kenneth C. Zirkel (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "48 selecciones jugarán por primera vez en el Mundial 2026. El torneo se disputará en Estados Unidos, México y Canadá…\ntras dejar atrás el formato de 32 equipos de Qatar 2022.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial2026 #CopaDelMundo #FIFA\n\n📷 Fotos (editadas): Thecoolone1223 (CC BY 4.0); babyknight (CC BY 2.0); gargudojr (CC BY-SA 2.0); Kenneth C. Zirkel (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "D69A",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-2026-48_2026-12-26/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/1-1798305054.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/2-1798305056.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/3-1798305057.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-mundial-2026-48-2026-12-26/4-1798305058.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140274340651712",
-    "18140274358651712",
-    "18140274376651712",
-    "18140274397651712"
-   ],
-   "ig_container": "18140274415651712",
-   "ig_media_id": "18119370875199944",
-   "ig_permalink": "https://www.instagram.com/p/DhbIIXfj0D2/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-26T19:41:22Z",
-   "ig_attempts_date_py": "2026-12-26",
-   "fb_post_id": "1435915626279603_122108971155581349",
-   "fb_attempts": 2,
-   "fb_first_attempt_at": "2026-12-26T19:41:32Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": "[fb.photo_unpublished] HTTP 400 code=324 subcode=2069019 kind=transient: Missing or invalid image file",
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17962229925301815",
-   "story_at": "2026-12-26T19:51:12Z",
-   "approval": "APPROVED",
-   "approval_token": "d69af252cc49",
-   "approval_msg_id": 1873,
-   "approval_sent_at": "2026-12-26T17:11:02Z",
-   "approval_decided_at": "2026-12-26T19:40:55Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
    "errors": 0
   },
   "NEWS:76a527e981329bcaa33c6316cadd6846501b65f6": {
@@ -3257,6 +3130,127 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "MONITOR:olimpia:fichajes:20261228": {
+   "dedupe_key": "MONITOR:olimpia:fichajes:20261228",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-28T20:01:42Z",
+   "updated_at": "2026-12-28T20:01:46Z",
+   "title": "Olimpia: mercado de pases en los medios",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-29T10:01:01Z",
+   "topic_key": "py-olimpia-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Olimpia: mercado de pases en los medios",
+      "cuerpo": "Lo que tenés que saber",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Otro punto",
+      "cuerpo": "Olimpia no levantaría la inhibición en este mercado de pases (ABC Color)",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Para la charla",
+      "cuerpo": "Bristol vuelve a ser sponsor oficial del Olimpia en el 2027 (Última Hora)",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "⚽ Olimpia: mercado de pases en los medios\n\n• Olimpia no levantaría la inhibición en este mercado de pases (ABC Color)\n• Bristol vuelve a ser sponsor oficial del Olimpia en el 2027 (Última Hora)\n\n¿Qué opinás? Contanos 👇",
+    "hashtags": [
+     "olimpia",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Olimpia: mercado de pases en los medios",
+    "facts": [
+     "Olimpia no levantaría la inhibición en este mercado de pases (ABC Color)",
+     "Bristol vuelve a ser sponsor oficial del Olimpia en el 2027 (Última Hora)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "ABC Color, Última Hora",
+    "link": "",
+    "equipo": "Olimpia",
+    "carpeta_fotos": "",
+    "etiqueta": "Mercado de pases",
+    "topic_key": "py-olimpia-fichajes",
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2NUWE9CRlF2OHpidktCMDdlc0VOT2hrVTU3Qmp6RmNiZWdacGdtVkVTWHpYV29odERVODdJMTg0NjhfZjFvVk5GdzBpUFg1eFZXVWJXNjhHZVVlcnlfMUEyc1JuMjkzdk5JbDByRXJKTlRSSnZmWXNjQ0xpaHhQSkY5Y3NMUGR4X0RqaWprWHI0b0hQYm5KLXdQTklYd0YwR3dFZUdUamJYY182NElSa083MFRHc0VqbVYw?oc=5",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWEZfZ1VGRVM3TTkyMFl1UG1fazhYbnpWX0lWbkk2MVFVMGdJeDY4TnlibGpwaVRaU2tUOUZFYU5rZExFeURjaVNuV3RxTHMxZ2lZcllHNTBKMWxOT1BaVEVlQU1wTGVteURTTTZ4SWdPZ2pFem50ZzM2OE9QVUNEMWtmb0RNdlA0U1hDRjNzd9IBnAFBVV95cUxNNUlRYlBMckVEY1hSSlMtY0lHYWdyUU9Ub2dLUGNZbS00OU5SMmVXTmo5c3VacVZZbzg1NWR4WlhDbUJRbzZUajd4NmFDcVNuWG9UdXRwYkZQOGhGcExVU0dBT2dsOVhBdHI1U3lkanFtVVBZcnlkcmhPcFRfMnAzdjdFSi02Y1JzZ290eXJDN3hVTUZxMzJlX2tZd0U?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "Última Hora"
+    ],
+    "rumor": false
+   },
+   "caption_ig": "⚽ Olimpia: mercado de pases en los medios\n\n• Olimpia no levantaría la inhibición en este mercado de pases (ABC Color)\n• Bristol vuelve a ser sponsor oficial del Olimpia en el 2027 (Última Hora)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, Última Hora\n\n#olimpia #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); LBM1948 (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "⚽ Olimpia: mercado de pases en los medios\n\n• Olimpia no levantaría la inhibición en este mercado de pases (ABC Color)\n• Bristol vuelve a ser sponsor oficial del Olimpia en el 2027 (Última Hora)\n\n¿Qué opinás? Contanos 👇\n\n📰 Fuente: ABC Color, Última Hora\n\n#olimpia #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): Bruno Arriola (CC BY-SA 3.0); LBM1948 (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "A7CC",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_olimpia_fichajes_20261228/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_olimpia_fichajes_20261228/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_olimpia_fichajes_20261228/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/MONITOR-olimpia-fichajes-20261228/1-1798488107.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/MONITOR-olimpia-fichajes-20261228/2-1798488109.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/MONITOR-olimpia-fichajes-20261228/3-1798488111.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "a7cc94c908b5",
+   "approval_msg_id": 1988,
+   "approval_sent_at": "2026-12-28T20:01:55Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3280,7 +3274,8 @@
   "azteca-dos-finales": "2026-12-26",
   "py-cerro-porteno-fichajes": "2026-12-26",
   "mundial-2026-48": "2026-12-26",
-  "serie-a-perdio-brillo": "2026-12-26"
+  "serie-a-perdio-brillo": "2026-12-26",
+  "py-olimpia-fichajes": "2026-12-28"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-13",
@@ -4799,19 +4794,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-U/WSZrX5KvgssBPRPgd9Rs/wUaw\"",
-   "modified": "Mon, 28 Dec 2026 19:47:45 GMT",
+   "etag": "W/\"2cffa-py1R21aG6lonOKXomdbG/+yEh9k\"",
+   "modified": "Mon, 28 Dec 2026 19:59:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22eb-MTnhFJLKJUORaSS4czWXa/zC9A0\"",
+   "etag": "W/\"22c5-OrpD/zLkpOvq4IFqiJOOY9bRqyI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "marca": {
@@ -4819,15 +4814,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c58c-aZrQpodaRzAMvhDe7rv3USknxoY\"",
+   "etag": "W/\"c56a-ta4+q9Ct2Bca5YnmR2+EoAzm9U0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "espn": {
@@ -4843,15 +4838,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"567a-17GsApmMRzo7XG+prZxSJer1+so\"",
+   "etag": "W/\"5686-jpT+9PaHgQyZHbDjnFtLIUERZvo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4859,7 +4854,7 @@
    "modified": "Mon, 28 Dec 2026 19:30:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "bbc": {
@@ -4867,31 +4862,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-sNAMo39ByIHzp8fKfAk6Y4hpd3c\"",
-   "modified": "Mon, 28 Dec 2026 19:46:21 GMT",
+   "etag": "W/\"b047-YzYnKjBBBuaWqr/rdtZAxNTczxM\"",
+   "modified": "Mon, 28 Dec 2026 19:59:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d2f2-DIzxJtWaD4cCxzNM4xzGQt64dOY\"",
-   "modified": "Mon, 28 Dec 2026 19:48:47 GMT",
+   "etag": "W/\"7dca1-DOmmRqWzsMBQ5MYQEQra+MO48fI\"",
+   "modified": "Mon, 28 Dec 2026 19:56:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:50:36Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 135,
+   "fail_count": 136,
    "status": "degraded",
-   "last_try_at": "2026-12-28T18:50:52Z",
+   "last_try_at": "2026-12-28T20:00:49Z",
    "alerted": false
   }
  },
@@ -4923,7 +4918,7 @@
   "collab_pending": "2026-12-27T04:59:49Z",
   "fail:PREVIA:10002494153": "2026-12-21T19:30:30Z",
   "feed_degraded:apf_news": "2026-12-22T19:50:38Z",
-  "banco_agotado_historia": "2026-12-28T14:00:59Z"
+  "banco_agotado_historia": "2026-12-28T20:01:01Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -5326,8 +5321,8 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 52,
-    "redaccion": 16
+    "clasificacion": 53,
+    "redaccion": 20
    },
    "gemini-3.8-flash": {
     "redaccion": 16
@@ -7042,36 +7037,6 @@
  },
  "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
-  {
-   "title": "Manchester United vs. Nottingham Forest, por la Premier League: día, hora, posibles formaciones y dónde ver en vivo",
-   "at": "2026-12-26T19:50:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rotherham apologise after music played as fan treated",
-   "at": "2026-12-26T19:50:56Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Hull y el árbitro frustran a Iraola",
-   "at": "2026-12-26T19:50:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Braida pone al Barça como guía para \"el renacimiento\" del Milan",
-   "at": "2026-12-26T20:00:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-1: El Liverpool pone fin a su idilio con el Boxing Day",
-   "at": "2026-12-26T20:00:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gerard Martín, la sorpresa para los niños en el Campus Àlex Cano",
-   "at": "2026-12-26T20:00:41Z",
-   "status": "descartada"
-  },
   {
    "title": "La jugada de Pochettino para salvar al Manchester United: ¿va por el delantero de la gran polémica del Mundial 2026?",
    "at": "2026-12-26T20:20:32Z",
@@ -9901,6 +9866,16 @@
    "title": "Cubarsí, \"talento emergente\" y agradecido",
    "at": "2026-12-28T19:40:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Lanús ya tiene a su nueve: acordó la llegada de Cristian Tarragona, el máximo goleador de 2026",
+   "at": "2026-12-28T20:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
+   "at": "2026-12-28T20:00:49Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11056,7 +11031,8 @@
   "FC Barcelona La Masia Ravi Ryan Mohanlal Graduation Experience (28).jpg": "2026-12-28",
   "BARCELONA-ATLETICO MEDELLIN (16170825113).jpg": "2026-12-28",
   "BARCELONA-ATLETICO MEDELLIN (16603454250).jpg": "2026-12-28",
-  "BARCELONA-ATLETICO MEDELLIN (16604619929).jpg": "2026-12-28"
+  "BARCELONA-ATLETICO MEDELLIN (16604619929).jpg": "2026-12-28",
+  "Olimpia, ruinas 05.jpg": "2026-12-28"
  },
  "visual_feedback": {
   "partido": {
