@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:30:38Z",
+ "updated_at": "2026-12-28T19:48:28Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T18:50:40Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.051674,
+  "ia_costo_lista_usd": 0.056677,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
-  "news_classified": 74
+  "approvals_sent": 4,
+  "news_classified": 77
  },
  "tasks": {
   "maintenance": {
@@ -3050,50 +3050,112 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a": {
+   "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-28T19:48:18Z",
+   "updated_at": "2026-12-28T19:48:23Z",
+   "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-28T22:48:34Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Cristiano habló sobre Kylian Mbappé",
+      "cuerpo": "Durante la gala de los Globe Soccer Awards en Emiratos Árabes Unidos, Cristiano Ronaldo afirmó que Mbappé será Balón de Oro si sigue así.",
+      "dato_destacado": "Balón de Oro"
+     }
+    ],
+    "caption": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.",
+    "hashtags": [
+     "CristianoRonaldo",
+     "KylianMbappé",
+     "BalónDeOro",
+     "GlobeSoccerAwards",
+     "EmiratosÁrabesUnidos"
+    ],
+    "datos_usados": [
+     "Cristiano Ronaldo dijo: 'Si sigue así, Mbappé será Balón de Oro'",
+     "Cristiano Ronaldo y Kylian Mbappé compartieron escenario y dialogaron",
+     "El encuentro ocurrió en la gala de los Globe Soccer Awards",
+     "La gala se celebró en Emiratos Árabes Unidos"
+    ]
+   },
+   "data": {
+    "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+    "summary": "Cristiano Ronaldo y Kylian Mbappé han compartido escenario y mantenido un diálogo durante la gala de los Globe Soccer Awards, celebrada en Emiratos Árabes Unidos.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "as"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Cristiano Ronaldo",
+     "Kylian Mbappé",
+     "Globe Soccer Awards"
+    ],
+    "published": "2026-12-28T16:48:34Z",
+    "texto_fuente": "",
+    "fuente": "AS",
+    "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/",
+    "women": false
+   },
+   "caption_ig": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: AS\n\n#CristianoRonaldo #KylianMbappé #BalónDeOro #GlobeSoccerAwards #EmiratosÁrabesUnidos\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: AS\n\n#CristianoRonaldo #KylianMbappé #BalónDeOro\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "2610",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7f169c5c371e59df5b393e3bfcebff2c7dde5c4a/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7f169c5c371e59df5b393e3bfcebff2c7dde5c4a/1-1798487304.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "2610e3bb103a",
+   "approval_msg_id": 1979,
+   "approval_sent_at": "2026-12-28T19:48:28Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Cristiano Ronaldo",
+    "Globe Soccer Awards"
+   ],
+   "fotos_preguntadas": [
+    "Cristiano Ronaldo"
+   ],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-28T22:48:34Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-28T22:48:34Z",
-    "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
-     "summary": "Cristiano Ronaldo y Kylian Mbappé han compartido escenario y mantenido un diálogo durante la gala de los Globe Soccer Awards, celebrada en Emiratos Árabes Unidos.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "as"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Cristiano Ronaldo",
-      "Kylian Mbappé",
-      "Globe Soccer Awards"
-     ],
-     "published": "2026-12-28T16:48:34Z",
-     "texto_fuente": "",
-     "fuente": "AS",
-     "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/",
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
    "pillar": "NOTICIA",
@@ -4673,19 +4735,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-Reb+TZuxKiWYmqTKq7bVaS21/a8\"",
-   "modified": "Mon, 28 Dec 2026 19:27:55 GMT",
+   "etag": "W/\"2cffa-QlHbTFEaPOwSkD/wq1Z5NyXwJhA\"",
+   "modified": "Mon, 28 Dec 2026 19:40:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23e3-4viYeQ/AfWAw6ecv9V6XJ3Mf6Jc\"",
+   "etag": "W/\"22eb-vvrfwYAyV+61WzFfBC7eKTc3aVY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -4693,15 +4755,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c224-5UBWp2utBCnD9WMn/fYudQZH66s\"",
+   "etag": "W/\"c58c-aZrQpodaRzAMvhDe7rv3USknxoY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -4717,7 +4779,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4725,15 +4787,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"1a5bbf9f96e3af45246daf9bd28e0aa6\"",
-   "modified": "Mon, 28 Dec 2026 19:00:09 GMT",
+   "etag": "W/\"dbe3ab69794901703b4c4634ccb67b35\"",
+   "modified": "Mon, 28 Dec 2026 19:30:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4741,23 +4803,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-A+65t9AEm0NItipcwZaoMxIh+AE\"",
-   "modified": "Mon, 28 Dec 2026 19:30:37 GMT",
+   "etag": "W/\"b047-wVjHNN3w94lc+QdQx+K7FKmUvKY\"",
+   "modified": "Mon, 28 Dec 2026 19:40:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7dd3b-XqfUEvwGSaAb4XnF1jki2j75m5k\"",
-   "modified": "Mon, 28 Dec 2026 19:28:49 GMT",
+   "etag": "W/\"7cc20-7Kgo2s1Loan925L14AI27oM3D0I\"",
+   "modified": "Mon, 28 Dec 2026 19:36:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:30:35Z",
+   "last_try_at": "2026-12-28T19:40:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5200,11 +5262,11 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
-    "redaccion": 11
+    "clasificacion": 52,
+    "redaccion": 14
    },
    "gemini-3.8-flash": {
-    "redaccion": 12
+    "redaccion": 16
    }
   },
   "agotado": {},
@@ -5455,42 +5517,6 @@
   }
  ],
  "ai_cache": {
-  "2e3391cfc60b50aafe6f5263bd78256ecfd09546": {
-   "at": "2026-12-20T23:17:56.400707+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Empate 1 a 1 en Madeira",
-      "cuerpo": "Nacional de Madeira y Moreirense no se sacaron ventajas en la liga portuguesa.",
-      "dato_destacado": "1-1"
-     },
-     {
-      "titulo": "Gol tempranero",
-      "cuerpo": "Leonardo Vonic abrió el marcador a los 2 minutos para la visita.",
-      "dato_destacado": "2 min"
-     },
-     {
-      "titulo": "Así sigue la tabla",
-      "cuerpo": "Porto lidera el campeonato con 40 puntos disputadas 14 fechas.",
-      "dato_destacado": "Fecha 15"
-     }
-    ],
-    "caption": "Nacional de Madeira 1 - Moreirense 1 en la fecha 15.\nGol de Leonardo Vonic a los 2 minutos para Moreirense.\nPorto lidera con 40 puntos y Benfica marcha segundo con 37.",
-    "hashtags": [
-     "PortuguesePrimeiraLiga",
-     "NacionalDeMadeira",
-     "Moreirense",
-     "Portugal",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "Nacional de Madeira 1-1 Moreirense",
-     "Gol de Leonardo Vonic en el minuto 2",
-     "Porto puntero con 40 puntos"
-    ]
-   }
-  },
   "a7400b01dbeb50f4e54805fb07b9daff09a85769": {
    "at": "2026-12-21T03:10:06.753842+00:00",
    "pieza": {
@@ -6926,50 +6952,37 @@
      "Joan Laporta y Xavier Puig estuvieron presentes en la gala"
     ]
    }
+  },
+  "ac8dedb7f6a39aeb1f8ec77c8ee0b0c91c12fbd4": {
+   "at": "2026-12-28T19:48:18.722949+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Cristiano habló sobre Kylian Mbappé",
+      "cuerpo": "Durante la gala de los Globe Soccer Awards en Emiratos Árabes Unidos, Cristiano Ronaldo afirmó que Mbappé será Balón de Oro si sigue así.",
+      "dato_destacado": "Balón de Oro"
+     }
+    ],
+    "caption": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.",
+    "hashtags": [
+     "CristianoRonaldo",
+     "KylianMbappé",
+     "BalónDeOro",
+     "GlobeSoccerAwards",
+     "EmiratosÁrabesUnidos"
+    ],
+    "datos_usados": [
+     "Cristiano Ronaldo dijo: 'Si sigue así, Mbappé será Balón de Oro'",
+     "Cristiano Ronaldo y Kylian Mbappé compartieron escenario y dialogaron",
+     "El encuentro ocurrió en la gala de los Globe Soccer Awards",
+     "La gala se celebró en Emiratos Árabes Unidos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
-  {
-   "title": "La mudanza de fin de año que disfrutan en River",
-   "at": "2026-12-26T19:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Newcastle - Manchester City, en directo: sigue el partido del Boxing Day de la Premier League de fútbol",
-   "at": "2026-12-26T19:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La medida que tomó el gobierno inglés sobre las casas de apuestas que afectará a varios equipos de la Premier",
-   "at": "2026-12-26T19:30:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Koundé, aclamado en Benín, la tierra de su padre",
-   "at": "2026-12-26T19:30:49Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Le costó 150M€ al Liverpool y hoy protagoniza el fallo del año: es incomprensible el error",
-   "at": "2026-12-26T19:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jornada completa de Lamine en Abu Dhabi: mezquita, Ferrari y dunas",
-   "at": "2026-12-26T19:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Simeone esquiva un problema con Kang-in Lee",
-   "at": "2026-12-26T19:30:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Fórmula 1 confirmó que habrá una segunda parte de su película: ¿cuándo se estrenaría?",
-   "at": "2026-12-26T19:30:45Z",
-   "status": "descartada"
-  },
   {
    "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
    "at": "2026-12-26T19:41:58Z",
@@ -9779,6 +9792,66 @@
    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
    "at": "2026-12-28T19:30:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Lamine se corona en Dubái",
+   "at": "2026-12-28T19:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Málaga regresa al trabajo con la novedad de Akieme",
+   "at": "2026-12-28T19:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Martínez Quarta se entrenó en el club en el que dio sus primeros pasos",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En vilo por Rodrygo y Militao",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Almería regresa al césped con dos ausencias en la enfermería",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El exfutbolista Roberto García Toral se une al cuerpo técnico del Dépor",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "EFL preview: Goodbye or good riddance to 2026?",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arana, gran novedad en la vuelta a los entrenamientos",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De Bruyne ya no vuelve al Nápoles: horas clave para el acuerdo final",
+   "at": "2026-12-28T19:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El arquero que descendió en Brasil y está cerca de ser compañero de Messi en Inter Miami",
+   "at": "2026-12-28T19:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "1-2: El Barça no puede con el PSG y dice adiós",
+   "at": "2026-12-28T19:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cubarsí, \"talento emergente\" y agradecido",
+   "at": "2026-12-28T19:40:36Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10309,6 +10382,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-28T16:20:35Z"
+    },
+    {
+     "key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-28T17:40:35Z"
     }
    ],
    "previa": [
@@ -10643,7 +10722,18 @@
  },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "fotos_pedidas": {},
+ "fotos_pedidas": {
+  "1980": {
+   "job": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
+   "persona": "Cristiano Ronaldo",
+   "at": "2026-12-28T19:48:28Z"
+  },
+  "1979": {
+   "job": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
+   "persona": "Cristiano Ronaldo",
+   "at": "2026-12-28T19:48:28Z"
+  }
+ },
  "fotos_orden": {},
  "fotos_lote": {
   "folder": "cerro-porteno",
@@ -10681,8 +10771,8 @@
   },
   "cristiano-ronaldo": {
    "name": "Cristiano Ronaldo",
-   "count": 1,
-   "last": "2026-12-16"
+   "count": 2,
+   "last": "2026-12-28"
   },
   "al-nassr": {
    "name": "Al Nassr",
@@ -10713,6 +10803,11 @@
    "name": "Leila Pereira",
    "count": 1,
    "last": "2026-12-22"
+  },
+  "globe-soccer-awards": {
+   "name": "Globe Soccer Awards",
+   "count": 1,
+   "last": "2026-12-28"
   }
  },
  "tg_update_offset": 960378662,
