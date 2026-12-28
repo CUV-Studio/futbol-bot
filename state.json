@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:00:45Z",
+ "updated_at": "2026-12-28T19:10:40Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T18:50:40Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.050127,
+  "ia_costo_lista_usd": 0.051674,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 71
+  "news_classified": 74
  },
  "tasks": {
   "maintenance": {
@@ -4673,19 +4673,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-WUXRZLE1U8oUehazeHuRdD/hCAQ\"",
-   "modified": "Mon, 28 Dec 2026 18:55:25 GMT",
+   "etag": "W/\"2cffa-hYak65w+zc5hRFtIAsdvSdx41qA\"",
+   "modified": "Mon, 28 Dec 2026 19:08:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23c3-cadMADQSvJWy70s6oQyf0AqX8jE\"",
+   "etag": "W/\"23c3-yoo0egP7oQOoPZ8y/CR72YZRpXw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -4693,15 +4693,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c222-pnlQMh/ySomD5AX7x7WtOWuR9sM\"",
+   "etag": "W/\"c222-o8UVqo80KXOH5jmL+aD3U2XpTTA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -4717,7 +4717,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -4725,15 +4725,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"d355c7e5e87230aeea95d01881216b57\"",
-   "modified": "Mon, 28 Dec 2026 18:30:10 GMT",
+   "etag": "W/\"1a5bbf9f96e3af45246daf9bd28e0aa6\"",
+   "modified": "Mon, 28 Dec 2026 19:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4741,23 +4741,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-iImPA+uZLLRpECwZboiuOhsygFY\"",
-   "modified": "Mon, 28 Dec 2026 18:58:05 GMT",
+   "etag": "W/\"b047-gVKeSTACVhTBeY2LoUo1McG4V4E\"",
+   "modified": "Mon, 28 Dec 2026 19:10:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e26c-OxLu26vo/F1Q4uGs1OjdsRcSv88\"",
-   "modified": "Mon, 28 Dec 2026 18:57:49 GMT",
+   "etag": "W/\"7d418-ZTJVXYkhxCxlZb47Em5S3pWSeHQ\"",
+   "modified": "Mon, 28 Dec 2026 19:09:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:00:42Z",
+   "last_try_at": "2026-12-28T19:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5200,7 +5200,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 49,
+    "clasificacion": 50,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -6931,33 +6931,8 @@
  "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
   {
-   "title": "Los primeros 8″ son reveladores: vean a Arbeloa poco después de la durísima derrota que le deja en el abismo",
-   "at": "2026-12-26T19:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Coventry vs. Chelsea, por la Premier League: día, hora, posibles formaciones y dónde ver el partido",
-   "at": "2026-12-26T19:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La reacción de la pareja de Cucurella a la vestimenta del jugador: \"¿Qué es esto que estoy viendo?\"",
-   "at": "2026-12-26T19:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hazard y la lista de ex madridistas que, tras salir del Madrid, ponen a Messi en la cima",
-   "at": "2026-12-26T19:10:32Z",
-   "status": "descartada"
-  },
-  {
    "title": "Arbeloa, tras el 0-4: \"Esto es inaceptable, pero soy el responsable\"",
    "at": "2026-12-26T19:10:36Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Arbeloa, tras el 0-4: \"Esto es inaceptable, pero soy el responsable\"",
-   "at": "2026-12-26T19:10:32Z",
    "status": "encolada"
   },
   {
@@ -9773,6 +9748,36 @@
   {
    "title": "Akieme se estrena y Corona agiliza la operación salida",
    "at": "2026-12-28T19:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Monday Night Club",
+   "at": "2026-12-28T19:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arda Güler gana el Premio Maradona",
+   "at": "2026-12-28T19:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El sevillismo dispone de algo más de 200 entradas para la Copa en Tenerife",
+   "at": "2026-12-28T19:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Llorente habla claro de Simeone y defiende a Julián Álvarez: \"Aunque se pudiese equivocar\"",
+   "at": "2026-12-28T19:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Llorente confiesa el peor momento de su carrera: \"Me di una hostia\"",
+   "at": "2026-12-28T19:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El dato del Arsenal que da esperanzas en sus rivales",
+   "at": "2026-12-28T19:10:34Z",
    "status": "descartada"
   }
  ],
