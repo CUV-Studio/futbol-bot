@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:01:24Z",
+ "updated_at": "2026-12-28T17:11:03Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T16:40:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040411,
+  "ia_costo_lista_usd": 0.041952,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 59
+  "news_classified": 62
  },
  "tasks": {
   "maintenance": {
@@ -3301,6 +3301,47 @@
    }
   },
   {
+   "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-28T22:48:34Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-28T22:48:34Z",
+    "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+     "summary": "Cristiano Ronaldo y Kylian Mbappé han compartido escenario y mantenido un diálogo durante la gala de los Globe Soccer Awards, celebrada en Emiratos Árabes Unidos.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "as"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Cristiano Ronaldo",
+      "Kylian Mbappé",
+      "Globe Soccer Awards"
+     ],
+     "published": "2026-12-28T16:48:34Z",
+     "texto_fuente": "",
+     "fuente": "AS",
+     "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/",
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/"
+    }
+   }
+  },
+  {
    "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
    "pillar": "HISTORIA_DATO",
    "priority_score": 40,
@@ -4863,19 +4904,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29d23-G7YfEFiinnYfCxMBI60rvOB20tM\"",
-   "modified": "Mon, 28 Dec 2026 16:56:06 GMT",
+   "etag": "W/\"2a59f-SDvaCtuaiX3C45W0VpF/yy5BpD4\"",
+   "modified": "Mon, 28 Dec 2026 17:10:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2281-/U/sR7PuTKVYiHwZ3ASNDS1QY/4\"",
+   "etag": "W/\"2265-8Yidk0KRGyrXKEf1xXeLBrCyULg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "marca": {
@@ -4883,15 +4924,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd06-WDIDeix1FsTA/EsrYnjMKvHJDn4\"",
+   "etag": "W/\"be38-qpDO6WZXUoa3IqoZXQ8RKs0obu4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "espn": {
@@ -4907,15 +4948,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4793-gP/G4fA6oRA8wAWKKUuFsZFTeQY\"",
+   "etag": "W/\"4793-OaZX1anA5WiaSHWEcxzGIAUJirU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4923,7 +4964,7 @@
    "modified": "Mon, 28 Dec 2026 17:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4931,23 +4972,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8d79-TZwunAFklpCQxaEQaL6oM/j30ng\"",
-   "modified": "Mon, 28 Dec 2026 16:59:06 GMT",
+   "etag": "W/\"8d79-WVR3YdQ9Qib5KDkdf7BJ5lc9PTU\"",
+   "modified": "Mon, 28 Dec 2026 17:05:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"805c2-fL1+Qjc2cOKY0lB5wbPz2Oimi14\"",
-   "modified": "Mon, 28 Dec 2026 16:59:04 GMT",
+   "etag": "W/\"80394-LVLNcjVffsOMnJ+UFzJyWxP565I\"",
+   "modified": "Mon, 28 Dec 2026 17:08:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:00:40Z",
+   "last_try_at": "2026-12-28T17:10:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5390,7 +5431,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
+    "clasificacion": 38,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -7123,51 +7164,6 @@
  "publish_blocked_until": "2026-12-28T16:31:04Z",
  "recent_titles": [
   {
-   "title": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
-   "at": "2026-12-26T17:00:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Surgió en Racing, jugó en la Selección, participó de los Juegos Olímpicos y fue presentado como refuerzo en Deportivo Madryn",
-   "at": "2026-12-26T17:00:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Garnacho wants to leave Villa in January - Emery",
-   "at": "2026-12-26T17:00:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Brighton de Diego Gómez golea y escala al segundo lugar de la Premier",
-   "at": "2026-12-26T17:00:51Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Brighton de Diego Gómez golea y escala al segundo lugar de la Premier",
-   "at": "2026-12-26T17:00:46Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Lobo Cordone vuelve a dirigir a Alem y tendrá su tercer ciclo al mando del club en el que se retiró",
-   "at": "2026-12-26T17:00:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mayor desafío de Franco Colapinto en la Fórmula 1 para el 2027",
-   "at": "2026-12-26T17:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El consejo de Asencio a Endrick",
-   "at": "2026-12-26T17:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "0-4: El Brighton golea a Arbeloa y le pone al borde del abismo",
-   "at": "2026-12-26T17:10:38Z",
-   "status": "descartada"
-  },
-  {
    "title": "Emery destapa el deseo de Garnacho",
    "at": "2026-12-26T17:10:41Z",
    "status": "descartada"
@@ -7190,11 +7186,6 @@
   {
    "title": "El Gobierno cierra el grifo a determinados patrocinios en la Premier",
    "at": "2026-12-26T17:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oblak cerró su año con otro récord particular",
-   "at": "2026-12-26T17:10:38Z",
    "status": "descartada"
   },
   {
@@ -10001,6 +9992,31 @@
    "title": "El Barça, mejor club femenino del mundo",
    "at": "2026-12-28T17:00:40Z",
    "status": "encolada"
+  },
+  {
+   "title": "Fallece el escocés Bobby Kerr, leyenda del Sunderland",
+   "at": "2026-12-28T17:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El cariñoso gesto de Cristiano con Jorge Mendes tras entregarle el premio al mejor agente",
+   "at": "2026-12-28T17:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+   "at": "2026-12-28T17:11:03Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+   "at": "2026-12-28T17:10:39Z",
+   "status": "encolada"
+  },
+  {
+   "title": "LaLiga reparte sus premios: Lamine, Mbappé, Espí...",
+   "at": "2026-12-28T17:10:39Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10858,18 +10874,7 @@
  },
  "pedidos_investigar": {},
  "fotos_pendientes": {},
- "fotos_pedidas": {
-  "1868": {
-   "job": "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092",
-   "persona": "Diego Gómez",
-   "at": "2026-12-26T17:01:14Z"
-  },
-  "1867": {
-   "job": "NEWS:8d7cd321484356ca6db7fd89392e548698f2c092",
-   "persona": "Diego Gómez",
-   "at": "2026-12-26T17:01:14Z"
-  }
- },
+ "fotos_pedidas": {},
  "fotos_orden": {},
  "fotos_lote": {
   "folder": "cerro-porteno",
