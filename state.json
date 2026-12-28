@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T14:01:00Z",
+ "updated_at": "2026-12-28T14:15:38Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T12:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.026007,
+  "ia_costo_lista_usd": 0.029843,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,11 +21,15 @@
    {
     "key": "PREVIA:10002494169",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:5092eef0653001f2071a926b77bcb91b61f5d83e",
+    "reason": "redacción: NEWS:5092eef0653001f2071a926b77bcb91b61f5d83e: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Cruces, Posible"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 43
+  "news_classified": 44
  },
  "tasks": {
   "maintenance": {
@@ -4643,19 +4647,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28124-Ude06tYVqKkiS7E+8wlVT+Qz/sw\"",
-   "modified": "Mon, 28 Dec 2026 13:57:15 GMT",
+   "etag": "W/\"28124-FEJkF+Ttxa6M5wPjnJ0CT/Jp2TU\"",
+   "modified": "Mon, 28 Dec 2026 14:09:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23f6-zMPW+f71AddHzVeORIN3Yv2JZxQ\"",
+   "etag": "W/\"23d4-4SJcxBij6WXEYlyMu8cvaB5pE1o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -4663,15 +4667,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bfef-SO2h3nUEOthzkGywZenJsjQErBU\"",
+   "etag": "W/\"c3c8-xAQenGWigA9yY+m5+BA/QcZSAgc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -4687,7 +4691,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4695,7 +4699,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4703,7 +4707,7 @@
    "modified": "Mon, 28 Dec 2026 14:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4711,23 +4715,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"96b0-XUwqzkSpbzhbJBX12sA8M4bjM2k\"",
-   "modified": "Mon, 28 Dec 2026 14:00:11 GMT",
+   "etag": "W/\"96b0-6/DEvDVj8COPj6rVkDSeIYRt1yE\"",
+   "modified": "Mon, 28 Dec 2026 14:10:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7b4f0-FLZrg+liTSfYf7VfP5JKoMG4jQE\"",
-   "modified": "Mon, 28 Dec 2026 13:56:23 GMT",
+   "etag": "W/\"7d340-mW6QP1dHk4/eBMn8e2mLWj+2CaI\"",
+   "modified": "Mon, 28 Dec 2026 14:10:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:00:46Z",
+   "last_try_at": "2026-12-28T14:10:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -4795,7 +4799,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-27T05:20:23Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-27"
@@ -5170,11 +5174,11 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 20,
-    "redaccion": 1
+    "clasificacion": 22,
+    "redaccion": 6
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 7
    }
   },
   "agotado": {},
@@ -9729,6 +9733,31 @@
    "title": "Duras críticas a un crack cedido por el Manchester City",
    "at": "2026-12-28T14:00:46Z",
    "status": "descartada"
+  },
+  {
+   "title": "Es argentino, juega en Atlético Tucumán y está a un paso de representar a Bolivia",
+   "at": "2026-12-28T14:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ponzio volvió a hablar: \"La gente se vio reflejada en lo que había hecho como jugador y lo que venía a dar\"",
+   "at": "2026-12-28T14:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Imputaron a Julián Palacios tras protagonizar un grave accidente en La Pampa",
+   "at": "2026-12-28T14:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¡Ya están los cuartos: Juve-Atleti, Madrid-Villarreal, PSG-Barça y Espanyol-Betis!",
+   "at": "2026-12-28T14:10:54Z",
+   "status": "encolada"
+  },
+  {
+   "title": "¡Ya están los cuartos: Juve-Atleti, Madrid-Villarreal, PSG-Barça y Espanyol-Betis!",
+   "at": "2026-12-28T14:10:36Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
