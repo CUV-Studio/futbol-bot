@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-28T18:50:40Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.049356,
+  "ia_costo_lista_usd": 0.050127,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 70
+  "news_classified": 71
  },
  "tasks": {
   "maintenance": {
@@ -3036,7 +3036,7 @@
    "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -3053,45 +3053,6 @@
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-28T23:53:15Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-28T23:53:15Z",
-    "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Kylian Mbappé"
-     ],
-     "published": "2026-12-28T17:53:15Z",
-     "texto_fuente": "A diferencia de en la gala del Balón de Oro, Kylian Mbappé se hizo con el premio a mejor jugador de 2026 en la 17ª edición de los premios Globe Soccer, cuya gala se celebró este lunes en Dubái  (Emiratos Árabes Unidos).\nEs la segunda vez que el delantero francés Kylian Mbappé recibe este galardón de Globe Soccer, después de haberse hecho con el trofeo en 2021, cuando todavía era jugador del París Saint-Germain.\nLea más : Cristiano afirma que su gol 1.000 será mejor que su primera Champions o Balón de Oro\nMbappé terminó la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos, además de con el récord de máximo goleador de la historia de los Mundiales.",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/",
-     "women": false
-    },
-    "n_slides": 2,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
    "pillar": "NOTICIA",
@@ -3130,6 +3091,45 @@
     "n_slides": 1,
     "meta": {
      "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-28T23:53:15Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-28T23:53:15Z",
+    "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
+     "summary": "",
+     "source_label": "Último momento",
+     "fuentes": [
+      "abc_deportes"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Kylian Mbappé"
+     ],
+     "published": "2026-12-28T17:53:15Z",
+     "texto_fuente": "A diferencia de en la gala del Balón de Oro, Kylian Mbappé se hizo con el premio a mejor jugador de 2026 en la 17ª edición de los premios Globe Soccer, cuya gala se celebró este lunes en Dubái  (Emiratos Árabes Unidos).\nEs la segunda vez que el delantero francés Kylian Mbappé recibe este galardón de Globe Soccer, después de haberse hecho con el trofeo en 2021, cuando todavía era jugador del París Saint-Germain.\nLea más : Cristiano afirma que su gol 1.000 será mejor que su primera Champions o Balón de Oro\nMbappé terminó la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos, además de con el récord de máximo goleador de la historia de los Mundiales.",
+     "fuente": "ABC Color",
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/",
+     "women": false
+    },
+    "n_slides": 2,
+    "meta": {
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/"
     }
    }
   }
@@ -4673,19 +4673,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-jRl9yez9e8C1LZVuKJSqOPc+FFI\"",
-   "modified": "Mon, 28 Dec 2026 18:36:05 GMT",
+   "etag": "W/\"2cffa-37kJ4BF3y2e/en6VTX2FS1XcbBg\"",
+   "modified": "Mon, 28 Dec 2026 18:44:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22ac-wc2EdAi+AapaCi9ksc/MnUkGIZU\"",
+   "etag": "W/\"22e0-Ml1ddCklBPwD2uWSdpiBeMpOSFc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "marca": {
@@ -4693,15 +4693,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c2a7-ENP20chkvAkDe/cQFPa2SLqO3Xs\"",
+   "etag": "W/\"c2aa-nk5U0vu2rDls6PyjjnGljZxs8AQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "espn": {
@@ -4717,15 +4717,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4791-Jl6HPFhsauvYkynfmtoNnfU1v2M\"",
+   "etag": "W/\"5681-tR75uD53GcWjtSt/tIqVu6XPTBw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4733,7 +4733,7 @@
    "modified": "Mon, 28 Dec 2026 18:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "bbc": {
@@ -4741,31 +4741,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-skqnSaxXX/GlHfT5VE6PiqTAbE4\"",
-   "modified": "Mon, 28 Dec 2026 18:39:46 GMT",
+   "etag": "W/\"b047-dwxrHvJYEoi7ZryivXqaMVb8mRw\"",
+   "modified": "Mon, 28 Dec 2026 18:50:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e284-ATaIps5kgv4UKx5MqSGSGz/aBRw\"",
-   "modified": "Mon, 28 Dec 2026 18:38:12 GMT",
+   "etag": "W/\"7e7b4-26o13Zb6coDXfKMqnLEF6viL1ec\"",
+   "modified": "Mon, 28 Dec 2026 18:50:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:40:34Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 134,
+   "fail_count": 135,
    "status": "degraded",
-   "last_try_at": "2026-12-28T17:50:36Z",
+   "last_try_at": "2026-12-28T18:50:52Z",
    "alerted": false
   }
  },
@@ -5200,7 +5200,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48,
+    "clasificacion": 49,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -6930,26 +6930,6 @@
  },
  "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
-  {
-   "title": "Confirmación de Unai Emery sobre Garnacho",
-   "at": "2026-12-26T18:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Flick frena la salida de Balde en enero",
-   "at": "2026-12-26T18:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético amplía su red comercial en Latinoamérica y el Caribe",
-   "at": "2026-12-26T18:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lula coloca a Neymar como el último 'crack' brasileño y ningunea a Vini",
-   "at": "2026-12-26T18:40:40Z",
-   "status": "descartada"
-  },
   {
    "title": "Informe Fórmula 1: la temporada 2026 de Alpine y cómo quedaron los mano a mano entre Colapinto y Gasly",
    "at": "2026-12-26T18:57:42Z",
@@ -9774,6 +9754,16 @@
    "title": "Independiente se metió en la pelea por Marchesin: qué dijeron en Estudiantes",
    "at": "2026-12-28T18:40:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "Los Globe Soccer Awards 2026 en imágenes",
+   "at": "2026-12-28T18:50:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tras el descenso, Botafogo sumó a un finalista de Libertadores con Estudiantes para volver a Primera",
+   "at": "2026-12-28T18:50:52Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -10441,7 +10431,31 @@
    "n": 3
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Tras el descenso, Botafogo sumó a un finalista de Libertadores con Estudiantes para volver a Primera",
+   "at": "2026-12-28T18:50:52Z",
+   "feeds": [
+    "ole"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Botafogo",
+    "Estudiantes"
+   ],
+   "item": {
+    "feed": "ole",
+    "title": "Tras el descenso, Botafogo sumó a un finalista de Libertadores con Estudiantes para volver a Primera",
+    "link": "https://www.ole.com.ar/futbol-internacional/america/botafogo-estudiantes-gaston-benedetti-refuerzo-brasileirao-descenso_0_KKRmV7sSed.html",
+    "canonical": "https://www.ole.com.ar/futbol-internacional/america/botafogo-estudiantes-gaston-benedetti-refuerzo-brasileirao-descenso_0_KKRmV7sSed.html",
+    "summary": "El Fogao cerró un nuevo refuerzo con el objetivo de tener un paso fugaz por la Serie B.",
+    "published": "2026-12-28T18:35:12Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-28T16:21:04Z",
   "2026-12-28T17:41:01Z"
