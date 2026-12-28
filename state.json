@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T20:50:46Z",
+ "updated_at": "2026-12-28T21:00:44Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T20:40:39Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.067369,
+  "ia_costo_lista_usd": 0.068112,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 84
+  "news_classified": 85
  },
  "tasks": {
   "maintenance": {
@@ -4846,19 +4846,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-kMINDiTIgBW5ESHccP+FpAlez0I\"",
-   "modified": "Mon, 28 Dec 2026 20:49:15 GMT",
+   "etag": "W/\"2cffa-rGyTIhKpyIshXT9qQC3zkjtW2MA\"",
+   "modified": "Mon, 28 Dec 2026 20:59:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"233b-Vb4wUZ6MQK3o7X0Wi4t4q69MW6s\"",
+   "etag": "W/\"234c-cHKX/qL4asPJgvlQceNmhKWdwHQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -4866,15 +4866,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c70b-VbTvtV2jRb+HVx4pWVy0Xv0A9sk\"",
+   "etag": "W/\"c9e5-BeIx00dnEbqxhszrjMeEuFmh018\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -4890,15 +4890,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5527-TRbC7dq5F85HVPjZotXQdX/NEcg\"",
+   "etag": "W/\"5800-8O1n2+xhUJ+usf+1yz+myGiUO9g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4906,7 +4906,7 @@
    "modified": "Mon, 28 Dec 2026 20:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4914,23 +4914,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-rvf+jfx+Jic+vWrbvhaqt19W8ZU\"",
-   "modified": "Mon, 28 Dec 2026 20:46:32 GMT",
+   "etag": "W/\"b047-A20E8cf9uUfqnQ9wPO5RA9p1YA8\"",
+   "modified": "Mon, 28 Dec 2026 21:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f2aa-FayYobcyZMpa1/oXDR1fD2OnA2M\"",
-   "modified": "Mon, 28 Dec 2026 20:47:12 GMT",
+   "etag": "W/\"7f2c5-nljAvkv4ZO5IILK/8BNpeBeStws\"",
+   "modified": "Mon, 28 Dec 2026 21:00:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:50:39Z",
+   "last_try_at": "2026-12-28T21:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5373,7 +5373,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
+    "clasificacion": 59,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -9942,6 +9942,16 @@
   {
    "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
    "at": "2026-12-28T20:50:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El inesperado regalo que recibió La Roca: “Ahora soy de Boca”",
+   "at": "2026-12-28T21:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Messi expande sus inversiones: compró un club de futsal en España",
+   "at": "2026-12-28T21:00:40Z",
    "status": "descartada"
   }
  ],
