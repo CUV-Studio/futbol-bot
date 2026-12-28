@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T23:30:40Z",
+ "updated_at": "2026-12-28T23:40:34Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T21:51:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.076544,
+  "ia_costo_lista_usd": 0.077361,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 98
+  "news_classified": 99
  },
  "tasks": {
   "maintenance": {
@@ -4260,19 +4260,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2e680-qL1s7gYz1jYiUOpHm2ylNQde+ds\"",
-   "modified": "Mon, 28 Dec 2026 23:28:30 GMT",
+   "etag": "W/\"2f8fa-c1h1bJl+eBsNYK9qn1nidyBZz7s\"",
+   "modified": "Mon, 28 Dec 2026 23:39:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"241e-RY9yHMThJdz0kPXJB2B1U6K4WtE\"",
+   "etag": "W/\"22d4-gbUbbERRjitF69WEh1JCwXB7H14\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "marca": {
@@ -4280,7 +4280,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "as": {
@@ -4288,7 +4288,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "espn": {
@@ -4304,7 +4304,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "as_int": {
@@ -4312,7 +4312,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4320,7 +4320,7 @@
    "modified": "Mon, 28 Dec 2026 23:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "bbc": {
@@ -4328,23 +4328,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b2eb-vccSqhUXzGaKX2liib1b6b00P14\"",
-   "modified": "Mon, 28 Dec 2026 23:29:35 GMT",
+   "etag": "W/\"b2eb-Xsz36NoyZyFyYU6MvA7TYQ5eclI\"",
+   "modified": "Mon, 28 Dec 2026 23:35:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bd94-yXbVuruNKUPgWqMWlaeXbp8JR5U\"",
-   "modified": "Mon, 28 Dec 2026 23:29:50 GMT",
+   "etag": "W/\"8c622-VGj6gXyqmczNqAQmOKKuGY6Y5QE\"",
+   "modified": "Mon, 28 Dec 2026 23:38:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:30:36Z",
+   "last_try_at": "2026-12-28T23:40:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -4787,7 +4787,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 70,
+    "clasificacion": 71,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -9356,6 +9356,16 @@
   {
    "title": "Gran impacto de la inocentada de MD sobre Vinicius",
    "at": "2026-12-28T23:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Menudos azulgranas clase 2017 y 2015 ganan copas en Mar del Plata",
+   "at": "2026-12-28T23:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River vs. Inter Miami: nueva etapa de venta de entradas para socios",
+   "at": "2026-12-28T23:40:31Z",
    "status": "descartada"
   }
  ],
