@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T20:30:53Z",
+ "updated_at": "2026-12-28T20:41:14Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 4,
@@ -3116,7 +3116,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3132,7 +3132,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   },
   "MONITOR:olimpia:fichajes:20261228": {
    "dedupe_key": "MONITOR:olimpia:fichajes:20261228",
@@ -4846,19 +4846,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-OeTeQlHCq5w1Ii6APMOAUtb5UQc\"",
-   "modified": "Mon, 28 Dec 2026 20:22:55 GMT",
+   "etag": "W/\"2cffa-aAQ3kHAZXnjBiaeeFr2yGg1OUco\"",
+   "modified": "Mon, 28 Dec 2026 20:40:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2328-wQc936sXgX4XXaqGKtb0R/XDmW0\"",
+   "etag": "W/\"232c-NHNGdFDwRGkZkmhoJmBxPlSHPpg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "marca": {
@@ -4866,15 +4866,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c506-1usimVR40HUPG97O2KvyLh3z5oY\"",
+   "etag": "W/\"c506-TYiJ7iu8y0FikM+8aif9d2uXgs8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "espn": {
@@ -4890,15 +4890,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5684-uZeDQ98dW2s0XUd3xNeg7vOri3E\"",
+   "etag": "W/\"5688-69TTL/S8cbrhhT90AJMhDGOPpoE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4906,7 +4906,7 @@
    "modified": "Mon, 28 Dec 2026 20:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "bbc": {
@@ -4914,23 +4914,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-uzt+pJmiDLUoULAM4C7+buzrvd4\"",
-   "modified": "Mon, 28 Dec 2026 20:29:37 GMT",
+   "etag": "W/\"b047-iuaylWgQb9EC1CMmwKYcc8WoyG0\"",
+   "modified": "Mon, 28 Dec 2026 20:41:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7eb06-Ihjn4pouoeEqzUM2IwU5O31U5Ik\"",
-   "modified": "Mon, 28 Dec 2026 20:29:12 GMT",
+   "etag": "W/\"7f2aa-WH4hhKBWxcyny9BlPIbGbMfeFoc\"",
+   "modified": "Mon, 28 Dec 2026 20:38:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T20:30:50Z",
+   "last_try_at": "2026-12-28T20:41:10Z",
    "alerted": false
   },
   "apf_news": {
@@ -7087,7 +7087,7 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-28T20:30:58Z",
+ "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
   {
    "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
@@ -10637,7 +10637,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-28T20:20:58Z"
+  "2026-12-28T20:20:58Z",
+  "2026-12-28T20:41:10Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
