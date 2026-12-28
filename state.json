@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T14:15:38Z",
+ "updated_at": "2026-12-28T14:20:52Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T12:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.029843,
+  "ia_costo_lista_usd": 0.030592,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 44
+  "news_classified": 45
  },
  "tasks": {
   "maintenance": {
@@ -4647,19 +4647,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28124-FEJkF+Ttxa6M5wPjnJ0CT/Jp2TU\"",
-   "modified": "Mon, 28 Dec 2026 14:09:05 GMT",
+   "etag": "W/\"28f98-2xjQDMApZWk0VIja9GtJzGRzNuc\"",
+   "modified": "Mon, 28 Dec 2026 14:19:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23d4-4SJcxBij6WXEYlyMu8cvaB5pE1o\"",
+   "etag": "W/\"235a-AEz18nzQTOWld5oFxTS5zvstsYk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "marca": {
@@ -4667,15 +4667,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c3c8-xAQenGWigA9yY+m5+BA/QcZSAgc\"",
+   "etag": "W/\"bfe5-usg24K5E9RKGLXpRgaYFtDbzJa4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "espn": {
@@ -4691,15 +4691,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"470e-ZjpQV1jf8Bg7io+Q7rCC7lFMuYc\"",
+   "etag": "W/\"475d-/oaKjeMSWb84S0V0B8i3RAZDzSA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4707,7 +4707,7 @@
    "modified": "Mon, 28 Dec 2026 14:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "bbc": {
@@ -4715,23 +4715,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"96b0-6/DEvDVj8COPj6rVkDSeIYRt1yE\"",
-   "modified": "Mon, 28 Dec 2026 14:10:38 GMT",
+   "etag": "W/\"96b0-ZQW1JCutoI2OJo5eWxkFbagkdyg\"",
+   "modified": "Mon, 28 Dec 2026 14:19:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d340-mW6QP1dHk4/eBMn8e2mLWj+2CaI\"",
-   "modified": "Mon, 28 Dec 2026 14:10:04 GMT",
+   "etag": "W/\"7d340-cm6mTPSo/sXGY6dAOp2K4+Iou/k\"",
+   "modified": "Mon, 28 Dec 2026 14:17:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T14:10:36Z",
+   "last_try_at": "2026-12-28T14:20:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -5174,7 +5174,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 22,
+    "clasificacion": 24,
     "redaccion": 6
    },
    "gemini-3.8-flash": {
@@ -6904,36 +6904,6 @@
  },
  "publish_blocked_until": "2026-12-28T12:30:55Z",
  "recent_titles": [
-  {
-   "title": "Everton - Sunderland, en directo | Premier League",
-   "at": "2026-12-26T14:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tottenham Hotspur - Bournemouth, en directo | Premier League",
-   "at": "2026-12-26T14:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ipswich Town - Brentford, en directo | Premier League",
-   "at": "2026-12-26T14:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fulham - Brighton and Hove Albion, en directo | Premier League",
-   "at": "2026-12-26T14:10:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La surrealista escena de Militao con Vinicius: \"Si me dejan, agarro un filete y vuelvo a casa\"",
-   "at": "2026-12-26T14:10:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Antonio Pérez, tras ser nombrado Mejor jugador del Mundo: \"Quiero la Champions con el Barça\"",
-   "at": "2026-12-26T14:10:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Los inesperados guiños de la serie de Harry Potter al fútbol argentino",
    "at": "2026-12-26T14:30:43Z",
@@ -9758,6 +9728,16 @@
    "title": "¡Ya están los cuartos: Juve-Atleti, Madrid-Villarreal, PSG-Barça y Espanyol-Betis!",
    "at": "2026-12-28T14:10:36Z",
    "status": "encolada"
+  },
+  {
+   "title": "Deulofeu entrena casi cuatro años después",
+   "at": "2026-12-28T14:20:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Colo Barco: \"Voy a volver a Boca\"",
+   "at": "2026-12-28T14:20:32Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
