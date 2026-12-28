@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T23:50:43Z",
+ "updated_at": "2026-12-28T00:00:53Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 6,
   "published_high_post": 3,
   "last_published_at": "2026-12-27T21:31:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.073699,
+  "ia_costo_lista_usd": 0.07442,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 101
+  "news_classified": 102
  },
  "tasks": {
   "maintenance": {
@@ -129,7 +129,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-26",
+   "last_done_date_py": "2026-12-27",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3393,6 +3393,47 @@
      "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html"
     }
    }
+  },
+  {
+   "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-28T01:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-28T01:30:00Z",
+    "title": "El primer Mundial de la historia",
+    "high": false,
+    "topic_key": "mundial-1930-primero",
+    "entity": "seleccion-uruguay",
+    "template": "historia",
+    "data": {
+     "tema": "El primer Mundial de la historia",
+     "facts": [
+      "La primera Copa del Mundo se jugó en Uruguay en 1930.",
+      "Participaron 13 selecciones.",
+      "En la final, Uruguay le ganó 4-2 a Argentina en Montevideo.",
+      "El Estadio Centenario se construyó para ese Mundial."
+     ],
+     "fuente": "Wikipedia: Copa Mundial de Fútbol de 1930",
+     "foto": null,
+     "equipo": null,
+     "equipos": [],
+     "entity": "seleccion-uruguay",
+     "formato": "dato",
+     "fondos": [
+      "1930 FIFA World Cup",
+      "Estadio Centenario 1930",
+      "1930 FIFA World Cup final"
+     ],
+     "topic_key": "mundial-1930-primero"
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
   }
  ],
  "topics": {
@@ -4875,19 +4916,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-8593CYM49KmLeG/fnKQvTYCrk0c\"",
-   "modified": "Sun, 27 Dec 2026 23:48:25 GMT",
+   "etag": "W/\"278b8-QYigxaNz89pQU2hPOQ7D8Y5IlnY\"",
+   "modified": "Sun, 27 Dec 2026 23:57:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2362-Mj4+w969cnF0dM0XB83lGNjZQ/M\"",
+   "etag": "W/\"2499-7L/YwioM29Ehjoek+eq/1X60jMk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "marca": {
@@ -4895,7 +4936,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "as": {
@@ -4903,7 +4944,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "espn": {
@@ -4919,7 +4960,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "as_int": {
@@ -4927,15 +4968,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f1a9a4da70402c081cecd8bf0292a77a\"",
-   "modified": "Sun, 27 Dec 2026 23:30:37 GMT",
+   "etag": "W/\"5bcda47ae182d4131bb0ef3fb6d3cb52\"",
+   "modified": "Mon, 28 Dec 2026 00:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "bbc": {
@@ -4943,23 +4984,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-nZXIn8fkjqJF1OMyM6f6lqmqCKI\"",
-   "modified": "Sun, 27 Dec 2026 23:47:43 GMT",
+   "etag": "W/\"8fc6-9WXJkAJgBkSawAmbS6/7/N3yhO8\"",
+   "modified": "Sun, 27 Dec 2026 23:59:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"80f24-uNR9OZCYHZF4/6/GOxU0aqfvKjk\"",
-   "modified": "Sun, 27 Dec 2026 23:44:23 GMT",
+   "etag": "W/\"81486-U3GF+TmnJHDAAo1aNPvhK1QkBko\"",
+   "modified": "Sun, 27 Dec 2026 23:59:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-27T23:50:39Z",
+   "last_try_at": "2026-12-28T00:00:47Z",
    "alerted": false
   },
   "apf_news": {
@@ -5402,7 +5443,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59,
+    "clasificacion": 60,
     "redaccion": 10
    },
    "gemini-3.8-flash": {
@@ -9763,6 +9804,16 @@
   {
    "title": "Culotta dijo que \"no le quedó grande\" el cargo de presidente, se refirió al mercado de pases y anunció reducciones importantes",
    "at": "2026-12-27T23:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La medida que tomará Lanús para el Torneo Apertura: \"Vamos a habilitar los visitantes en todos los partidos\"",
+   "at": "2026-12-28T00:00:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El sorprendente registro de Almada en River que deja atrás su paso por Europa",
+   "at": "2026-12-28T00:00:47Z",
    "status": "descartada"
   }
  ],
