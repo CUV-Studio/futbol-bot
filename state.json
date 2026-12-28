@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T05:00:46Z",
+ "updated_at": "2026-12-28T05:10:43Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
@@ -9,7 +9,12 @@
   "anthropic_cost_usd": 0.0,
   "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:35830de03197f67f73bf290290fd6c2a1f5e1497",
+    "reason": "caducado en cola"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 0,
   "news_classified": 0
@@ -3153,46 +3158,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:35830de03197f67f73bf290290fd6c2a1f5e1497",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-28T05:10:22Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:35830de03197f67f73bf290290fd6c2a1f5e1497",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-28T05:10:22Z",
-    "title": "Laporta sube la nota y roza el excelente en lo deportivo",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Laporta sube la nota y roza el excelente en lo deportivo",
-     "summary": "Joan Laporta afronta un nuevo año al frente del FC Barcelona con la confianza renovada en las urnas de forma incontestable. En las elecciones del 15 de marzo obtuvo el 68,18% de los votos imponiéndose a Víctor Font (29,78%) para ser el presidente del club hasta junio de 2031. El apoyo y la satisfacción a su gestión se traduce también en el resultado de la encuesta de Mundo Deportivo , cuyos índices de agrado son mayores que en los anteriores sondeos encargados por nuestro diario, donde ya se apreció una línea al alza.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Barcelona",
-      "Barcelona"
-     ],
-     "published": "2026-12-27T23:10:22Z",
-     "texto_fuente": "Joan Laporta afronta un nuevo año al frente del FC Barcelona con la confianza renovada en las urnas de forma incontestable. En las elecciones del 15 de marzo obtuvo el\nJoan Laporta afronta un nuevo año al frente del FC Barcelona con la confianza renovada en las urnas de forma incontestable. En las elecciones del 15 de marzo obtuvo el 68,18% de los votos imponiéndose a Víctor Font (29,78%) para ser el presidente del club hasta junio de 2031. El apoyo y la satisfacción a su gestión se traduce también en el resultado de la encuesta de Mundo Deportivo , cuyos índices de agrado son mayores que en los anteriores sondeos encargados por nuestro diario, donde ya se apreció una línea al alza.\nEl área deportiva es donde está mejor valorada la junta directiva dirigida por Joan Laporta con una nota media de 8,49, superando el 7,92 del sondeo hecho por este diario en junio de 2026 y el 7,09 de diciembre de 2025. En ese alto grado de satisfacción se incluye la apuesta por Hansi Flick y el gran resultado de la gestión de la dirección deportiva, con Deco y Bojan Krkic al frente, con la gestión de los fichajes como Rodri, Anthony Gordon, Karim Adeyemi y Gabriel Jesus y las renovaciones del resto de piezas clave, muchos de ellos canteranos.\nTambién el trabajo en el área económica recibe un aplauso mayor que en los anteriores sondeos. De diciembre de 2025 a diciembre de 2026 se ha pasado de un 5,7 de nota media al 7,62 actual. Ya en junio de 2026 la puntuación media por la parcela financiera fue un 7,07. El club ya operó con la regla 1:1 en el mercado estival de fichajes y en la Asamblea de septiembre pasado, el Barça presentó una liquidación del ejercicio 2025-26 de 1.060 millones de euros. Para el 2026-27 se presupuestaron 1.195 ‘kilos’.\nEn cuanto al área social, con un 6,62 de nota media, la valoración sube mucho respecto al 5,67 de diciembre de 2025 pero baja algo en relación al 6,98 de junio de 2026.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267283/laporta-sube-nota-roza-excelente-deportivo.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267283/laporta-sube-nota-roza-excelente-deportivo.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "NEWS:94a3954615c9e46269c7a54a1ebd06dae35d6d45",
    "pillar": "NOTICIA",
    "priority_score": 77,
@@ -4716,19 +4681,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-dgpxJpXpi3L6PvCdXee/nSUYVO4\"",
-   "modified": "Mon, 28 Dec 2026 04:59:43 GMT",
+   "etag": "W/\"278b8-Y8dLsAuhvduEkDZR/PN5/e9vdg8\"",
+   "modified": "Mon, 28 Dec 2026 05:07:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-tSy5LSjoXyGRUbRTUt1faNbbiG4\"",
+   "etag": "W/\"2493-RkViRGHq8Ap/7St9P7OO+eUryd4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -4736,7 +4701,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "as": {
@@ -4744,7 +4709,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -4760,7 +4725,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -4768,7 +4733,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4776,7 +4741,7 @@
    "modified": "Mon, 28 Dec 2026 00:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4784,23 +4749,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-hIlGu4G8gR2xg9oY84HJMi/hSsg\"",
-   "modified": "Mon, 28 Dec 2026 04:59:06 GMT",
+   "etag": "W/\"8fc6-E7l0r4EwGE+MWMRAuG2rAg6ANr0\"",
+   "modified": "Mon, 28 Dec 2026 05:10:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7b186-8cku5uIdT+bDFM0dsVvEPbc/Kno\"",
-   "modified": "Mon, 28 Dec 2026 04:59:47 GMT",
+   "etag": "W/\"7b186-tzopCieEpKneR0oFLmgjjtBapSQ\"",
+   "modified": "Mon, 28 Dec 2026 05:07:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:00:43Z",
+   "last_try_at": "2026-12-28T05:10:38Z",
    "alerted": false
   },
   "apf_news": {
