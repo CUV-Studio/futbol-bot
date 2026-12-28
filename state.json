@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T18:02:00Z",
+ "updated_at": "2026-12-28T18:10:45Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T16:40:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.046944,
+  "ia_costo_lista_usd": 0.047753,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 67
+  "news_classified": 68
  },
  "tasks": {
   "maintenance": {
@@ -4821,19 +4821,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2bdd4-BXlECfoNT/sjzTp+hTKQP1DXuSg\"",
-   "modified": "Mon, 28 Dec 2026 18:01:15 GMT",
+   "etag": "W/\"2bdd4-JuuXey8l1gdgAoqZ/P88LaVygvw\"",
+   "modified": "Mon, 28 Dec 2026 18:10:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"228d-TaG7P7c5j3WJo/jJNnxszhZ11TI\"",
+   "etag": "W/\"2300-ug1mobwbaztusjROc3qCTadlxOQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "marca": {
@@ -4841,15 +4841,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bbfb-vxm5whdJgPAyV+lAACgUXTLPilo\"",
+   "etag": "W/\"bbfe-mnj5w22iL/Hmz4qtgYYtbllUyS0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "espn": {
@@ -4865,15 +4865,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4793-gP/G4fA6oRA8wAWKKUuFsZFTeQY\"",
+   "etag": "W/\"4793-OaZX1anA5WiaSHWEcxzGIAUJirU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4881,7 +4881,7 @@
    "modified": "Mon, 28 Dec 2026 18:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4889,23 +4889,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9e21-OsUcsRRSugHdvS9HtBzUTcT7BJA\"",
-   "modified": "Mon, 28 Dec 2026 17:57:06 GMT",
+   "etag": "W/\"9e04-6jYCgKQkARL6o+oDSMSOpOIbykE\"",
+   "modified": "Mon, 28 Dec 2026 18:09:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81a1e-Tg+8h9Mx/mQ9JxnmY1GnWHFt3QU\"",
-   "modified": "Mon, 28 Dec 2026 18:00:02 GMT",
+   "etag": "W/\"81a1e-L9kW+cDwPFXRwV4p/JDJFmBDy84\"",
+   "modified": "Mon, 28 Dec 2026 18:09:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T18:01:54Z",
+   "last_try_at": "2026-12-28T18:10:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -5348,7 +5348,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 44,
+    "clasificacion": 45,
     "redaccion": 11
    },
    "gemini-3.8-flash": {
@@ -9932,6 +9932,16 @@
    "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
    "at": "2026-12-28T18:01:54Z",
    "status": "encolada"
+  },
+  {
+   "title": "El ambicioso mensaje de Ascacibar a los hinchas de Boca para el 2027",
+   "at": "2026-12-28T18:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Central Córdoba metió un refuerzo campeón de la Sudamericana",
+   "at": "2026-12-28T18:10:42Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
