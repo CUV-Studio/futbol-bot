@@ -17,6 +17,10 @@
    {
     "key": "NEWS:94a3954615c9e46269c7a54a1ebd06dae35d6d45",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "PREVIA:10002494169",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -387,7 +391,7 @@
    "home": "Coventry City",
    "away": "Chelsea",
    "finished_seen_at": "2026-12-27T16:18:05Z",
-   "previa": "QUEUED",
+   "previa": "FAILED",
    "post": "PUBLISHED",
    "date_py": "2026-12-27",
    "data": {
@@ -2196,9 +2200,9 @@
   "PREVIA:10002494169": {
    "dedupe_key": "PREVIA:10002494169",
    "pillar": "PREVIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-27T12:02:51Z",
-   "updated_at": "2026-12-27T12:02:54Z",
+   "updated_at": "2026-12-28T10:00:40Z",
    "title": "Coventry City vs Chelsea",
    "priority_score": 70,
    "high": true,
@@ -2289,17 +2293,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "1630d60e74dc",
    "approval_msg_id": 1916,
    "approval_sent_at": "2026-12-27T12:02:57Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-28T10:00:39Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -10557,7 +10561,7 @@
    "last": "2026-12-22"
   }
  },
- "tg_update_offset": 960378658,
+ "tg_update_offset": 960378659,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10760,7 +10764,7 @@
   "club": {
    "ok": 13,
    "foto": 0,
-   "otro": 12
+   "otro": 13
   },
   "bosquejo": {
    "ok": 34,
