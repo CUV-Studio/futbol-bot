@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T12:50:40Z",
+ "updated_at": "2026-12-28T13:00:48Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T12:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.021063,
+  "ia_costo_lista_usd": 0.021788,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 35
+  "news_classified": 36
  },
  "tasks": {
   "maintenance": {
@@ -4643,19 +4643,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27b53-1pVAj75iTs8G/aeWI7aWNZ6yqy8\"",
-   "modified": "Mon, 28 Dec 2026 12:49:35 GMT",
+   "etag": "W/\"27b53-a8p4qI4D5WObJY0LtN0gxSZrqRk\"",
+   "modified": "Mon, 28 Dec 2026 12:59:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"232b-dW8dEg8Nn/gkBArAOLgeGUtO5Es\"",
+   "etag": "W/\"23b5-Dct6IdGte/OWpoSnMwJyErURXto\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -4663,15 +4663,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c0a1-vAci8ewVtB0HAjdYI5kfcPEUsL0\"",
+   "etag": "W/\"c1b1-FQ7z6UbxJGv6zzm5KRLmR9m59VE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -4687,15 +4687,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4518-hlXYDoAmDAKHv9i1LWLRKvgQyLs\"",
+   "etag": "W/\"4707-vYuECT8Nn0uQShL3X/RamFg86wI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4703,7 +4703,7 @@
    "modified": "Mon, 28 Dec 2026 12:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4711,23 +4711,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"9bc5-+XSQzDMOyJ/Vk9dHbDcJnFPlgus\"",
-   "modified": "Mon, 28 Dec 2026 12:50:31 GMT",
+   "etag": "W/\"9bc5-upHRg5MvswaCtf311UD33GftZuc\"",
+   "modified": "Mon, 28 Dec 2026 13:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7dc9c-ke8kbD7y9TqPu1z7twnH+lVBnWE\"",
-   "modified": "Mon, 28 Dec 2026 12:48:27 GMT",
+   "etag": "W/\"7dc9c-PUnH4nZ2TA67piqGHZdetBFhkdY\"",
+   "modified": "Mon, 28 Dec 2026 13:00:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:50:36Z",
+   "last_try_at": "2026-12-28T13:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -5170,7 +5170,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14,
+    "clasificacion": 15,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -6900,11 +6900,6 @@
  },
  "publish_blocked_until": "2026-12-28T12:30:55Z",
  "recent_titles": [
-  {
-   "title": "La foto navideña de Salah que ha vuelto a desatar la polémica",
-   "at": "2026-12-26T12:50:39Z",
-   "status": "descartada"
-  },
   {
    "title": "Aviso de Dumfries a Mourinho: \"Juego menos en el Real Madrid de lo que me gustaría\"",
    "at": "2026-12-26T13:00:55Z",
@@ -9673,6 +9668,21 @@
   {
    "title": "Godoy Cruz está cerca de repatriar a un viejo conocido tras una década",
    "at": "2026-12-28T12:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mou y Thiago saben que no es casualidad",
+   "at": "2026-12-28T13:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los rayos X del arbitraje 2026: River el de los penales, Boca el de las cero rojas, el VAR club por club y Barracas un caso aparte",
+   "at": "2026-12-28T13:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Bundesliga sin el Bayern como campeón de invierno: cuándo ocurrió por última vez",
+   "at": "2026-12-28T13:00:42Z",
    "status": "descartada"
   }
  ],
