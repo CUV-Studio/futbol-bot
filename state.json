@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T22:30:43Z",
+ "updated_at": "2026-12-28T22:42:36Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T21:51:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.072933,
+  "ia_costo_lista_usd": 0.073734,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 93
+  "news_classified": 94
  },
  "tasks": {
   "maintenance": {
@@ -1029,211 +1029,6 @@
    "approval_sent_at": "2026-12-26T19:31:10Z",
    "approval_decided_at": null,
    "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002494161": {
-   "dedupe_key": "POST:10002494161",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-26T22:30:25Z",
-   "updated_at": "2026-12-26T22:31:17Z",
-   "title": "Newcastle United 1-2 Manchester City",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-27T04:20:58Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Newcastle 1 - 2 Manchester City",
-      "cuerpo": "Triunfo visitante en St James Park por la fecha 17 de la Premier League.",
-      "dato_destacado": "1-2"
-     },
-     {
-      "titulo": "Goles y emociones",
-      "cuerpo": "Erling Haaland, Jacob Murphy y Jérémy Doku marcaron en la primera mitad del encuentro.",
-      "dato_destacado": "17, 41 y 44"
-     },
-     {
-      "titulo": "Posiciones en la tabla",
-      "cuerpo": "Manchester City quedó en el tercer puesto con 31 puntos tras este compromiso.",
-      "dato_destacado": "3° puesto"
-     }
-    ],
-    "caption": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.",
-    "hashtags": [
-     "ManchesterCity",
-     "NewcastleUnited",
-     "PremierLeague",
-     "ErlingHaaland",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Newcastle United 1 - 2 Manchester City",
-     "Goles de Erling Haaland, Jacob Murphy y Jérémy Doku",
-     "Manchester City tercero con 31 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494161,
-    "status": "FT",
-    "kickoff_utc": "2026-12-26T20:00:00Z",
-    "hora_py": "17:00",
-    "fecha_py": "sábado 26/12",
-    "date_py": "2026-12-26",
-    "venue": "St James Park",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 134777,
-     "name": "Newcastle United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
-    },
-    "away": {
-     "id": 133613,
-     "name": "Manchester City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-    },
-    "goals": {
-     "home": 1,
-     "away": 2
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "17",
-      "type": "goal",
-      "player": "Erling Haaland",
-      "team": "away",
-      "assist": "Joško Gvardiol"
-     },
-     {
-      "minute": "41",
-      "type": "goal",
-      "player": "Jacob Murphy",
-      "team": "home"
-     },
-     {
-      "minute": "44",
-      "type": "goal",
-      "player": "Jérémy Doku",
-      "team": "away",
-      "assist": "Erling Haaland"
-     }
-    ],
-    "yellows": [],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 37,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 33,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 31,
-      "played": 16,
-      "highlight": true
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 29,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Aston Villa",
-      "team_id": 133601,
-      "points": 28,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#ManchesterCity #NewcastleUnited #PremierLeague #ErlingHaaland #FútbolInglés",
-   "caption_fb": "Manchester City 2 - Newcastle United 1 en St James Park.\nErling Haaland (17), Jacob Murphy (41) y Jérémy Doku (44).\nArsenal lidera con 37 puntos, Brighton segundo con 33 y Manchester City tercero con 31.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#ManchesterCity #NewcastleUnited #PremierLeague",
-   "ref": "4E07",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494161/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494161/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494161/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494161/1-1798324228.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494161/2-1798324230.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494161/3-1798324232.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140304559651712",
-    "18140304649651712",
-    "18140304694651712"
-   ],
-   "ig_container": "18140304739651712",
-   "ig_media_id": "18039845510909673",
-   "ig_permalink": "https://www.instagram.com/p/DhbbibBpf36/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-26T22:30:58Z",
-   "ig_attempts_date_py": "2026-12-26",
-   "fb_post_id": "1435915626279603_122109002505581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-26T22:31:09Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18133387216928542",
-   "story_at": "2026-12-27T03:01:00Z",
-   "approval": "AUTO",
-   "approval_token": "4e07e29928f2",
-   "approval_msg_id": 1910,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-26T22:30:33Z",
-   "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -4465,19 +4260,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31bc0-hIEuBnPEubAKHFLFmQKXotSAUHI\"",
-   "modified": "Mon, 28 Dec 2026 22:28:05 GMT",
+   "etag": "W/\"32342-RJG9gIe9VPWln8w3QM+rY8MKmeU\"",
+   "modified": "Mon, 28 Dec 2026 22:41:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24d8-qyiKRmDwttnyYwF3lslbPG85fLA\"",
+   "etag": "W/\"24d8-3IafOutOGaWyHr4teioXpp2Vct4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "marca": {
@@ -4485,15 +4280,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ced4-sqnNGJg087twe5wVmt0C5VDHBEU\"",
+   "etag": "W/\"cc2d-VU48Z99c1hLk2Gn+T7nfsyuoa8M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "espn": {
@@ -4509,7 +4304,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "as_int": {
@@ -4517,15 +4312,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"33eeba04a8cc21f49347cf496a42d3d3\"",
-   "modified": "Mon, 28 Dec 2026 22:01:02 GMT",
+   "etag": "W/\"af67d3fc5fb3e7a2fa8265350b359cbc\"",
+   "modified": "Mon, 28 Dec 2026 22:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "bbc": {
@@ -4533,23 +4328,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-vc2EztoN5G8KhPilAUyRI9m3Tq4\"",
-   "modified": "Mon, 28 Dec 2026 22:28:31 GMT",
+   "etag": "W/\"a5e1-O8Drb8Th6CIEyvZ0Q9wTUV2cZV0\"",
+   "modified": "Mon, 28 Dec 2026 22:40:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86dfb-xfOR69SiKBMSDrFwc8IBmZV7p4Q\"",
-   "modified": "Mon, 28 Dec 2026 22:29:23 GMT",
+   "etag": "W/\"87afe-ocncCI0Jqrw8zfRMrrlu+fSssTY\"",
+   "modified": "Mon, 28 Dec 2026 22:37:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T22:30:39Z",
+   "last_try_at": "2026-12-28T22:42:17Z",
    "alerted": false
   },
   "apf_news": {
@@ -4992,7 +4787,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 65,
+    "clasificacion": 67,
     "redaccion": 20
    },
    "gemini-3.8-flash": {
@@ -6708,16 +6503,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Newcastle vs Manchester City, jornada 17 de Premier League",
-   "at": "2026-12-26T22:40:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pedro Delvalle se suma a  Recoleta para el 2027",
-   "at": "2026-12-26T22:40:33Z",
-   "status": "descartada"
-  },
   {
    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
    "at": "2026-12-26T22:50:34Z",
@@ -9586,6 +9371,16 @@
   {
    "title": "\"UFC Buenos Aires 2027\": el posteo de Ponzinibbio que ilusionó a los fanáticos de Argentina y resultó ser una broma por el Día de los Inocentes",
    "at": "2026-12-28T22:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carlos Corberán, a punto de encontrar equipo en la Premier",
+   "at": "2026-12-28T22:42:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Albirroja Sub 20 retoma los trabajos y entra en la recta final rumbo al Sudamericano",
+   "at": "2026-12-28T22:42:17Z",
    "status": "descartada"
   }
  ],
