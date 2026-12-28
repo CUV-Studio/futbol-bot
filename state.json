@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T12:20:58Z",
+ "updated_at": "2026-12-28T12:31:21Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.018824,
+  "ia_costo_lista_usd": 0.020302,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 31
+  "news_classified": 34
  },
  "tasks": {
   "maintenance": {
@@ -74,7 +74,7 @@
    "last_attempt_at": null
   },
   "weekly_report": {
-   "last_done_date_py": "2026-12-21",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -4626,24 +4626,36 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "LEGIONARIOS:2026-W53",
+    "pilar": "LEGIONARIOS",
+    "titulo": "Legionarios del finde",
+    "r": "ok",
+    "at": "2026-12-28T12:20:31Z",
+    "ents": [],
+    "feeds": [],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"26f54-ddOoLrSTTTdX03lkPrGecBCHm+s\"",
-   "modified": "Mon, 28 Dec 2026 12:18:55 GMT",
+   "etag": "W/\"26f54-CWhpHCvZkbdnMyuOsJ63UuEqyWo\"",
+   "modified": "Mon, 28 Dec 2026 12:28:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2404-O45tTqtF/yBj4gr3oot8yqHraP0\"",
+   "etag": "W/\"2319-iCCdlRYC5Rx0FgKfOaJccv/MtDQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -4651,15 +4663,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c127-7UGt29hOiYD05bk9pizTH56zbPw\"",
+   "etag": "W/\"c129-lc1r5BqjF1Xi2neAWXsR28UU4Tg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -4675,23 +4687,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4518-qzQF8KQUYKKfTTy5KiZZKcg9h94\"",
+   "etag": "W/\"4518-hlXYDoAmDAKHv9i1LWLRKvgQyLs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e8e50a26d6605036caf2ec9d1e0893e5\"",
-   "modified": "Mon, 28 Dec 2026 12:00:16 GMT",
+   "etag": "W/\"e5ba13349c968d54efc0272ffbaf5196\"",
+   "modified": "Mon, 28 Dec 2026 12:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4699,31 +4711,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-ykD2c70KcxlDaQkzNFZQ0o6Ggm0\"",
-   "modified": "Mon, 28 Dec 2026 12:20:18 GMT",
+   "etag": "W/\"8fc6-gFMj3lX7K99xUCkKKXxv6vNEiPE\"",
+   "modified": "Mon, 28 Dec 2026 12:30:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ddd3-yuarAWuIvp4WxbuDB3qOUmVlITs\"",
-   "modified": "Mon, 28 Dec 2026 12:20:44 GMT",
+   "etag": "W/\"7dd08-MpHFGdGxo60BgRZVXyreGNKdErc\"",
+   "modified": "Mon, 28 Dec 2026 12:29:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T12:20:56Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 128,
+   "fail_count": 129,
    "status": "degraded",
-   "last_try_at": "2026-12-28T11:30:37Z",
+   "last_try_at": "2026-12-28T12:30:37Z",
    "alerted": false
   }
  },
@@ -5158,7 +5170,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12,
+    "clasificacion": 13,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -9642,6 +9654,41 @@
    "title": "El palito de Zico contra la administración del Maracaná por el show de Xuxa: \"Fue muy insensible\"",
    "at": "2026-12-28T12:20:58Z",
    "status": "descartada"
+  },
+  {
+   "title": "\"¿Mastantuono?Tenemos una excelente relación con el Real Madrid y hemos hablado con ellos sobre Franco\"",
+   "at": "2026-12-28T12:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La millonaria cifra que Boca quiere por Merentiel ante el interés de México",
+   "at": "2026-12-28T12:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dani Sánchez se incorpora al Nàstic",
+   "at": "2026-12-28T12:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Puede permitirse el Girona otro año en Segunda?",
+   "at": "2026-12-28T12:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El increíble calendario de Palmeiras antes de la serie con Boca por la Recopa Sudamericana",
+   "at": "2026-12-28T12:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Majadahonda se pasa de frenada con su inocentada y confunde a los hinchas",
+   "at": "2026-12-28T12:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho da el OK a la cesión de Thiago al Racing",
+   "at": "2026-12-28T12:30:37Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10799,7 +10846,7 @@
  "weekly_followers": {
   "ig": 4,
   "fb": 0,
-  "at": "2026-12-21T17:34:19Z"
+  "at": "2026-12-28T12:30:45Z"
  },
  "calendario_partidos": {
   "2026-12-29": [],
