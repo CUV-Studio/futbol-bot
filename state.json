@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:11:03Z",
+ "updated_at": "2026-12-28T17:23:48Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T16:40:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041952,
+  "ia_costo_lista_usd": 0.042729,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 62
+  "news_classified": 63
  },
  "tasks": {
   "maintenance": {
@@ -1039,219 +1039,6 @@
    "approval_sent_at": "2026-12-26T17:11:02Z",
    "approval_decided_at": "2026-12-26T19:40:55Z",
    "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002494162": {
-   "dedupe_key": "POST:10002494162",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-26T17:16:50Z",
-   "updated_at": "2026-12-26T17:17:39Z",
-   "title": "Fulham 0-4 Brighton and Hove Albion",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-26T23:10:36Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Fulham 0-4 Brighton",
-      "cuerpo": "Goleada visitante en el Craven Cottage por la fecha 17 de la Premier League.",
-      "dato_destacado": "0-4"
-     },
-     {
-      "titulo": "Goles y acciones",
-      "cuerpo": "Jack Hinshelwood abrió el marcador a los 6 minutos para la visita.",
-      "dato_destacado": "6'"
-     },
-     {
-      "titulo": "Así quedó la tabla",
-      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 2 con 33 puntos.",
-      "dato_destacado": "Puesto 2"
-     }
-    ],
-    "caption": "Brighton and Hove Albion goleó 0-4 al Fulham con valla invicta como visitante. Gol de Jack Hinshelwood a los 6 minutos.\nEn la tabla, Brighton and Hove Albion quedó en el puesto 2 con 33 puntos. Diego Gómez fue amonestado a los 33 minutos. ⚽📈",
-    "hashtags": [
-     "PremierLeague",
-     "Brighton",
-     "Fulham",
-     "DiegoGómez",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Fulham 0 Brighton and Hove Albion 4",
-     "Gol de Jack Hinshelwood al minuto 6",
-     "Brighton en el puesto 2 con 33 puntos",
-     "Diego Gómez amonestado al minuto 33"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494162,
-    "status": "FT",
-    "kickoff_utc": "2026-12-26T15:00:00Z",
-    "hora_py": "12:00",
-    "fecha_py": "sábado 26/12",
-    "date_py": "2026-12-26",
-    "venue": "Craven Cottage",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133600,
-     "name": "Fulham",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
-    },
-    "away": {
-     "id": 133619,
-     "name": "Brighton and Hove Albion",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-    },
-    "goals": {
-     "home": 0,
-     "away": 4
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "6",
-      "type": "goal",
-      "player": "Jack Hinshelwood",
-      "team": "away"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "33",
-      "player": "Diego Gómez",
-      "team": "away"
-     },
-     {
-      "minute": "35",
-      "player": "Rodrigo Muniz",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 37,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 33,
-      "played": 17,
-      "highlight": true
-     },
-     {
-      "rank": 3,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 29,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Aston Villa",
-      "team_id": 133601,
-      "points": 28,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [
-     {
-      "name": "Diego Gómez",
-      "team": "Brighton and Hove Albion",
-      "goals": 0,
-      "assists": 0,
-      "yellow": 1,
-      "red": 0,
-      "resumen": "amonestado"
-     }
-    ],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Brighton and Hove Albion goleó 0-4 al Fulham con valla invicta como visitante. Gol de Jack Hinshelwood a los 6 minutos.\nEn la tabla, Brighton and Hove Albion quedó en el puesto 2 con 33 puntos. Diego Gómez fue amonestado a los 33 minutos. ⚽📈\n\n🔖 Guardalo para la charla de la semana.\n\n#PremierLeague #Brighton #Fulham #DiegoGómez #FútbolInglés\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
-   "caption_fb": "Brighton and Hove Albion goleó 0-4 al Fulham con valla invicta como visitante. Gol de Jack Hinshelwood a los 6 minutos.\nEn la tabla, Brighton and Hove Albion quedó en el puesto 2 con 33 puntos. Diego Gómez fue amonestado a los 33 minutos. ⚽📈\n\n🔖 Guardalo para la charla de la semana.\n\n#PremierLeague #Brighton #Fulham\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
-   "ref": "CA9F",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494162/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494162/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494162/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494162/1-1798305416.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494162/2-1798305417.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494162/3-1798305419.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140242015651712",
-    "18140242054651712",
-    "18140242072651712"
-   ],
-   "ig_container": "18140242099651712",
-   "ig_media_id": "18109935776377394",
-   "ig_permalink": "https://www.instagram.com/p/Dha3pzAD5UA/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-26T17:17:23Z",
-   "ig_attempts_date_py": "2026-12-26",
-   "fb_post_id": "1435915626279603_122108937291581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-26T17:17:32Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17939207562424063",
-   "story_at": "2026-12-26T17:17:54Z",
-   "approval": "AUTO",
-   "approval_token": "ca9ff6d861b0",
-   "approval_msg_id": 1874,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-26T17:17:00Z",
-   "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -4904,19 +4691,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a59f-SDvaCtuaiX3C45W0VpF/yy5BpD4\"",
-   "modified": "Mon, 28 Dec 2026 17:10:06 GMT",
+   "etag": "W/\"2a59f-kV7GrjzdnH9bHcQFugCXtz8MbNI\"",
+   "modified": "Mon, 28 Dec 2026 17:21:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2265-8Yidk0KRGyrXKEf1xXeLBrCyULg\"",
+   "etag": "W/\"2249-AVQoi7/eIdvw8dJ5NjlaAMgUIl0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "marca": {
@@ -4924,15 +4711,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"be38-qpDO6WZXUoa3IqoZXQ8RKs0obu4\"",
+   "etag": "W/\"bb5b-3Ej6vtKuvpT54AOd8PvjVVV0plE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "espn": {
@@ -4948,15 +4735,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4793-OaZX1anA5WiaSHWEcxzGIAUJirU\"",
+   "etag": "W/\"4793-gP/G4fA6oRA8wAWKKUuFsZFTeQY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4964,7 +4751,7 @@
    "modified": "Mon, 28 Dec 2026 17:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "bbc": {
@@ -4972,23 +4759,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8d79-WVR3YdQ9Qib5KDkdf7BJ5lc9PTU\"",
-   "modified": "Mon, 28 Dec 2026 17:05:14 GMT",
+   "etag": "W/\"8d79-lC5HxENCxqA4sIat3QDZhMOhU0c\"",
+   "modified": "Mon, 28 Dec 2026 17:23:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"80394-LVLNcjVffsOMnJ+UFzJyWxP565I\"",
-   "modified": "Mon, 28 Dec 2026 17:08:56 GMT",
+   "etag": "W/\"7f988-YRWf3wGS/Vto9hLQBpZkRRWN/+I\"",
+   "modified": "Mon, 28 Dec 2026 17:20:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T17:10:39Z",
+   "last_try_at": "2026-12-28T17:23:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -5431,7 +5218,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 38,
+    "clasificacion": 40,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -7163,36 +6950,6 @@
  },
  "publish_blocked_until": "2026-12-28T16:31:04Z",
  "recent_titles": [
-  {
-   "title": "Emery destapa el deseo de Garnacho",
-   "at": "2026-12-26T17:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Maddison, objetivo Europa",
-   "at": "2026-12-26T17:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arbeloa, al borde del abismo",
-   "at": "2026-12-26T17:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "0-2: El Sunderland agrava la crisis del Everton",
-   "at": "2026-12-26T17:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Gobierno cierra el grifo a determinados patrocinios en la Premier",
-   "at": "2026-12-26T17:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hull City vs. Liverpool EN VIVO por la Premier League: Alexis Mac Allister titular en los Reds",
-   "at": "2026-12-26T17:20:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Hull City - Liverpool, en directo",
    "at": "2026-12-26T17:30:38Z",
@@ -10016,6 +9773,26 @@
   {
    "title": "LaLiga reparte sus premios: Lamine, Mbappé, Espí...",
    "at": "2026-12-28T17:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los 12 momentos más insólitos del mundo del deporte en 2026",
+   "at": "2026-12-28T17:23:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El día que Borja Fernández hizo saltar por los aires Balaídos",
+   "at": "2026-12-28T17:23:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jan, el pichichi de la Futures, lleva el 21 de Jarque y a su hermano en las espinilleras",
+   "at": "2026-12-28T17:23:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cristiano diría que cualidad le ‘robaría’ a Mbappé: “Llegaría así a los 2.000 goles”",
+   "at": "2026-12-28T17:23:31Z",
    "status": "descartada"
   }
  ],
