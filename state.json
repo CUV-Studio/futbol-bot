@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T00:10:32Z",
+ "updated_at": "2026-12-28T00:20:45Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 6,
   "published_high_post": 3,
   "last_published_at": "2026-12-27T21:31:29Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.07442,
+  "ia_costo_lista_usd": 0.07518,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -45,7 +45,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 102
+  "news_classified": 103
  },
  "tasks": {
   "maintenance": {
@@ -451,132 +451,6 @@
   }
  },
  "jobs": {
-  "HIST:leicester-campeon-2016:2026-12-25": {
-   "dedupe_key": "HIST:leicester-campeon-2016:2026-12-25",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-25T17:02:57Z",
-   "updated_at": "2026-12-26T00:20:01Z",
-   "title": "El milagro del Leicester",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-26T06:19:02Z",
-   "topic_key": "leicester-campeon-2016",
-   "entity": "club-leicester",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "De pelear abajo a la gloria",
-      "cuerpo": "La temporada anterior a la hazaña, el club había peleado por no descender en la Premier League.",
-      "dato_destacado": "Premier League"
-     },
-     {
-      "titulo": "El milagro del Leicester City",
-      "cuerpo": "El equipo se consagró campeón de la temporada 2015-16 del fútbol inglés.",
-      "dato_destacado": "2015-16"
-     },
-     {
-      "titulo": "Primera vez en la historia",
-      "cuerpo": "Significó el primer título de liga de primera división para la institución.",
-      "dato_destacado": "Primer título"
-     },
-     {
-      "titulo": "Una campaña inolvidable",
-      "cuerpo": "Quedó grabado para siempre en la Premier League tras coronarse en la temporada 2015-16.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.",
-    "hashtags": [
-     "LeicesterCity",
-     "PremierLeague",
-     "FútbolInglés",
-     "Inglaterra",
-     "Leicester"
-    ],
-    "datos_usados": [
-     "Leicester City ganó la Premier League 2015-16",
-     "Fue el primer título de liga de primera división en la historia del club",
-     "La temporada anterior había peleado por no descender"
-    ]
-   },
-   "data": {
-    "tema": "El milagro del Leicester",
-    "facts": [
-     "Leicester City ganó la Premier League 2015-16.",
-     "Fue el primer título de liga de primera división en la historia del club.",
-     "La temporada anterior había peleado por no descender."
-    ],
-    "fuente": "Premier League - temporada 2015-16",
-    "foto": null,
-    "equipo": "Leicester City",
-    "equipos": [],
-    "entity": "club-leicester",
-    "formato": "dato",
-    "fondos": [
-     "Leicester City 2016 champions",
-     "King Power Stadium",
-     "Leicester City fans"
-    ],
-    "topic_key": "leicester-campeon-2016"
-   },
-   "caption_ig": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#LeicesterCity #PremierLeague #FútbolInglés #Inglaterra #Leicester",
-   "caption_fb": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#LeicesterCity #PremierLeague #FútbolInglés",
-   "ref": "693D",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_leicester-campeon-2016_2026-12-25/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/1-1798218184.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/2-1798218185.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/3-1798218187.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-25/HIST-leicester-campeon-2016-2026-12-25/4-1798218188.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18139995568651712",
-    "18139995589651712",
-    "18139995607651712",
-    "18139995631651712"
-   ],
-   "ig_container": "18139995685651712",
-   "ig_media_id": "18182071237458350",
-   "ig_permalink": "https://www.instagram.com/p/DhZDKuuj8Ln/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-26T00:19:32Z",
-   "ig_attempts_date_py": "2026-12-25",
-   "fb_post_id": "1435915626279603_122108702895581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-26T00:19:41Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18115140407341206",
-   "story_at": "2026-12-26T00:20:24Z",
-   "approval": "APPROVED",
-   "approval_token": "693d2b9172db",
-   "approval_msg_id": null,
-   "approval_sent_at": "2026-12-25T17:03:10Z",
-   "approval_decided_at": "2026-12-26T00:19:02Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "HIST:azteca-dos-finales:2026-12-25": {
    "dedupe_key": "HIST:azteca-dos-finales:2026-12-25",
    "pillar": "HISTORIA_DATO",
@@ -4916,19 +4790,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-FoJtE667zQoOo9skjl1ranP6moE\"",
-   "modified": "Mon, 28 Dec 2026 00:08:34 GMT",
+   "etag": "W/\"278b8-3a03XdTg78LEW+8iA9zHYIDSW5Q\"",
+   "modified": "Mon, 28 Dec 2026 00:20:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2499-gSGedsGyWL3I2ix5D6gwgK2+uko\"",
+   "etag": "W/\"2471-x8bqskvz5hhDQXN+3PtcLkfqx40\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "marca": {
@@ -4936,15 +4810,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d840-zkCARoo1u7POiiZ/QAkwH7AtvRA\"",
+   "etag": "W/\"bea3-eoNx+3O1ixkWer3tVwq2AKj3kHA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "espn": {
@@ -4960,7 +4834,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "as_int": {
@@ -4968,7 +4842,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4976,7 +4850,7 @@
    "modified": "Mon, 28 Dec 2026 00:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4984,23 +4858,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-poD4vN65xAKO0cuYUdemN4Pkyzk\"",
-   "modified": "Mon, 28 Dec 2026 00:06:01 GMT",
+   "etag": "W/\"8fc6-wAOntb9IYg4IDYQqyY2Z2LPBgGg\"",
+   "modified": "Mon, 28 Dec 2026 00:17:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81486-SSObYjMeY3lkBEF0FChk9YO3GYY\"",
-   "modified": "Mon, 28 Dec 2026 00:07:12 GMT",
+   "etag": "W/\"81486-Hc+O5kS8BJoAYLKwJiN+KsaTR8U\"",
+   "modified": "Mon, 28 Dec 2026 00:18:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T00:10:30Z",
+   "last_try_at": "2026-12-28T00:20:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5443,7 +5317,7 @@
   "dia": "2026-12-27",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 60,
+    "clasificacion": 61,
     "redaccion": 10
    },
    "gemini-3.8-flash": {
@@ -7171,11 +7045,6 @@
  },
  "publish_blocked_until": "2026-12-27T17:40:55Z",
  "recent_titles": [
-  {
-   "title": "Eden Hazard se comparó con Cristiano Ronaldo: del \"no tenía nada que envidiarle\" al debate con Messi",
-   "at": "2026-12-26T00:10:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Guillermo Barros Schelotto definirá si tendrá en cuenta a alguno de los jugadores que volverán a Racing de préstamos",
    "at": "2026-12-26T00:50:36Z",
@@ -9809,6 +9678,11 @@
   {
    "title": "El sorprendente registro de Almada en River que deja atrás su paso por Europa",
    "at": "2026-12-28T00:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
+   "at": "2026-12-28T00:20:39Z",
    "status": "descartada"
   }
  ],
