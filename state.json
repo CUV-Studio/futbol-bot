@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T05:21:18Z",
+ "updated_at": "2026-12-28T05:30:45Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
@@ -12,6 +12,10 @@
   "discarded": [
    {
     "key": "NEWS:35830de03197f67f73bf290290fd6c2a1f5e1497",
+    "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:94a3954615c9e46269c7a54a1ebd06dae35d6d45",
     "reason": "caducado en cola"
    }
   ],
@@ -3156,51 +3160,7 @@
    "errors": 0
   }
  },
- "queue": [
-  {
-   "dedupe_key": "NEWS:94a3954615c9e46269c7a54a1ebd06dae35d6d45",
-   "pillar": "NOTICIA",
-   "priority_score": 77,
-   "expires_at": "2026-12-28T05:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:94a3954615c9e46269c7a54a1ebd06dae35d6d45",
-    "pillar": "NOTICIA",
-    "priority_score": 77,
-    "expires_at": "2026-12-28T05:30:00Z",
-    "title": "¡Vinicius se ofrece al Barça!",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "¡Vinicius se ofrece al Barça!",
-     "summary": "Vinicius Junior (26 años) ya no aguanta más en el Real Madrid y ha decidido irse, harto de los pitos del Bernabéu y del ostracismo en que le ha sumido Mourinho . Hasta tal punto está ‘quemado’ el brasileño que se ha ofrecido al FC Barcelona a través de un intermediario con mucha llegada al club azulgrana. Una auténtica bomba, pero es que ‘ Vini ’ ha llegado a la conclusión de que lo mejor para que lo valoren de una vez en Madrid es mostrar su calidad en el eterno rival. Una cláusula especial de su contrato le permite cobrar su libertad por una cantidad indeterminada pero no desorbitada.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "otro",
-     "entidades": [
-      "Real Madrid",
-      "Barcelona",
-      "Vinicius",
-      "Real Madrid",
-      "Barcelona"
-     ],
-     "published": "2026-12-27T23:30:00Z",
-     "texto_fuente": "Vinicius Junior (26 años) ya no aguanta más en el Real Madrid y ha decidido irse, harto de los pitos del Bernabéu y del ostracismo en que le ha sumido Mourinho. Hasta\nVinicius Junior (26 años) ya no aguanta más en el Real Madrid y ha decidido irse, harto de los pitos del Bernabéu y del ostracismo en que le ha sumido Mourinho . Hasta tal punto está ‘quemado’ el brasileño que se ha ofrecido al FC Barcelona a través de un intermediario con mucha llegada al club azulgrana. Una auténtica bomba, pero es que ‘ Vini ’ ha llegado a la conclusión de que lo mejor para que lo valoren de una vez en Madrid es mostrar su calidad en el eterno rival. Una cláusula especial de su contrato le permite cobrar su libertad por una cantidad indeterminada pero no desorbitada.\nTodo se precipitó tras una reunión con Ronaldinho en la que el antiguo crack azulgrana le habló de las bondades del Barça y de la vida en Barcelona , y en la que le aseguró que sería bien recibido en el Spotify Camp Nou si decidía cambiar de bando. También Raphinha le ha hablado maravillas del club culé, algo que ha tenido un gran impacto en Vinicius. Además, ‘ Rapha ’ le ha prometido que le dejará tirar los penaltis, algo que ahora tiene vetado en el Madrid al ser Mbappé el niño mimado de Florentino Pérez.\nAparte de los motivos citados, hay otros factores que han empujado a Vinicius a ofrecerse al Barça. Por un lado, la no existencia de mar en Madrid. Al brasileño le ha entrado últimamente la añoranza del mar, sobre todo desde que las aficiones rivales le cantan ‘ Balón de Playa, Vinicius Balón de Playa ”.\nNacido en Sao Gonçalo, localidad cercana a Río de Janeiro , al madridista le ha entrado la ‘saudade’ de su infancia en las playas de Ipanema y Copacabana . Consumado navegante, en Madrid sólo ha podido surcar las aguas en las barcas del parque del Retiro. Y claro, no es lo mismo eso que la playa de Castelldefels , de las que le habló maravillas Ronaldinho .\nOtro factor importante en su deseo de irse de Madrid es el ruido del Santiago Bernabéu. ‘ Vini ’ vive cerca del estadio blanco y el estruendo de los conciertos le ha provocado un insomnio crónico. Sólo pensar que puedan volver le aterra.\nDe hecho, llegó a firmar (con seudónimo) en una recogida de firmas auspiciada por la asociación de vecinos de Chamartín para detener los recitales en el coliseo madridista. Florentino se enteró por un infiltrado que tiene en esa asociación y cogió un disgusto de aúpa. Su venganza fue fichar a Diomandé .\nOtro factor impor",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html"
-    }
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4681,19 +4641,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-/qKgQXRwnSxkUGTQ4G1/3t7q3Fg\"",
-   "modified": "Mon, 28 Dec 2026 05:13:34 GMT",
+   "etag": "W/\"278b8-JiAAIHQmE7JiQ1n6vBvn7z4DLOw\"",
+   "modified": "Mon, 28 Dec 2026 05:26:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-4uUh4GNllCfMwk63SY5EzsAHdbA\"",
+   "etag": "W/\"2493-b6fJ1tactZIwbtYEJsHA5643d8E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "marca": {
@@ -4701,15 +4661,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bea3-hm+9V/J87GulQZkxzeKzwfQ2VAM\"",
+   "etag": "W/\"bea6-vPw2pN1chI6FeOvF8Fe6opQNMBc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "espn": {
@@ -4725,7 +4685,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "as_int": {
@@ -4733,7 +4693,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4741,7 +4701,7 @@
    "modified": "Mon, 28 Dec 2026 00:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4749,23 +4709,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-z4ske3lDNjM5hcnnH0ZDwTEDXDA\"",
-   "modified": "Mon, 28 Dec 2026 05:17:20 GMT",
+   "etag": "W/\"8fc6-IdbWjBoBAt8uRgD2IuqAVNq9gGc\"",
+   "modified": "Mon, 28 Dec 2026 05:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7b186-amAI/s96i/2FO8CA5Toj+fQsMbY\"",
-   "modified": "Mon, 28 Dec 2026 05:19:05 GMT",
+   "etag": "W/\"7b186-8+pWVP+4sQmE8wRRIV6xMyXaBEw\"",
+   "modified": "Mon, 28 Dec 2026 05:29:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T05:20:35Z",
+   "last_try_at": "2026-12-28T05:30:42Z",
    "alerted": false
   },
   "apf_news": {
