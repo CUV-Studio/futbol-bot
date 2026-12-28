@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:00:50Z",
+ "updated_at": "2026-12-28T11:10:39Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013423,
+  "ia_costo_lista_usd": 0.014183,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 24
+  "news_classified": 25
  },
  "tasks": {
   "maintenance": {
@@ -431,133 +431,6 @@
   }
  },
  "jobs": {
-  "HIST:azteca-dos-finales:2026-12-25": {
-   "dedupe_key": "HIST:azteca-dos-finales:2026-12-25",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-26T00:02:08Z",
-   "updated_at": "2026-12-26T11:01:22Z",
-   "title": "El estadio de dos finales del mundo",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-26T17:00:35Z",
-   "topic_key": "azteca-dos-finales",
-   "entity": "estadio-azteca",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "¿Qué estadio albergó dos finales mundiales?",
-      "cuerpo": "Un escenario icónico que definió dos ediciones de la Copa del Mundo.",
-      "dato_destacado": "2 finales"
-     },
-     {
-      "titulo": "Sede de 1970 y 1986",
-      "cuerpo": "El Estadio Azteca, ubicado en Ciudad de México, albergó los partidos decisivos en ambas citas mundiales.",
-      "dato_destacado": "Estadio Azteca"
-     },
-     {
-      "titulo": "La consagración de Brasil",
-      "cuerpo": "En la final del Mundial 1970, Brasil derrotó 4-1 a Italia sobre este césped.",
-      "dato_destacado": "4-1"
-     },
-     {
-      "titulo": "El festejo de Argentina",
-      "cuerpo": "En la definición de 1986, Argentina se impuso 3-2 sobre Alemania Federal.",
-      "dato_destacado": "3-2"
-     }
-    ],
-    "caption": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.",
-    "hashtags": [
-     "EstadioAzteca",
-     "Mundial1970",
-     "Mundial1986",
-     "CopaMundial",
-     "Brasil",
-     "Argentina"
-    ],
-    "datos_usados": [
-     "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986",
-     "En 1970 Brasil le ganó la final a Italia 4-1",
-     "En 1986 Argentina le ganó la final a Alemania Federal 3-2"
-    ]
-   },
-   "data": {
-    "tema": "El estadio de dos finales del mundo",
-    "facts": [
-     "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986.",
-     "En 1970 Brasil le ganó la final a Italia 4-1.",
-     "En 1986 Argentina le ganó la final a Alemania Federal 3-2."
-    ],
-    "fuente": "FIFA - historial de la Copa Mundial",
-    "foto": null,
-    "equipo": null,
-    "equipos": [],
-    "entity": "estadio-azteca",
-    "formato": "dato",
-    "fondos": [
-     "Estadio Azteca",
-     "1986 FIFA World Cup final",
-     "1970 FIFA World Cup final"
-    ],
-    "topic_key": "azteca-dos-finales"
-   },
-   "caption_ig": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.\n\n🔖 Guardalo para después.\n\n#EstadioAzteca #Mundial1970 #Mundial1986 #CopaMundial #Brasil #Argentina\n\n📷 Fotos (editadas): Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri, User:Dufo Map from Image:BlankMap-World-1970.png (CC BY 3.0); autor desconocido (Public domain); Smurrayinchester (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.\n\n🔖 Guardalo para después.\n\n#EstadioAzteca #Mundial1970 #Mundial1986\n\n📷 Fotos (editadas): Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri, User:Dufo Map from Image:BlankMap-World-1970.png (CC BY 3.0); autor desconocido (Public domain); Smurrayinchester (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "8EAD",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_azteca-dos-finales_2026-12-25/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/1-1798243336.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/2-1798243338.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/3-1798243340.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-azteca-dos-finales-2026-12-25/4-1798243341.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140146477651712",
-    "18140146510651712",
-    "18140146543651712",
-    "18140146564651712"
-   ],
-   "ig_container": "18140146591651712",
-   "ig_media_id": "18113077889568924",
-   "ig_permalink": "https://www.instagram.com/p/DhaMlZSnQ_8/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-26T11:01:03Z",
-   "ig_attempts_date_py": "2026-12-26",
-   "fb_post_id": "1435915626279603_122108837445581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-26T11:01:13Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18426656818154942",
-   "story_at": "2026-12-26T11:01:49Z",
-   "approval": "APPROVED",
-   "approval_token": "8ead12453e6c",
-   "approval_msg_id": 1840,
-   "approval_sent_at": "2026-12-26T00:02:26Z",
-   "approval_decided_at": "2026-12-26T11:00:35Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "MONITOR:cerro-porteno:fichajes:20261226": {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261226",
    "pillar": "HISTORIA_DATO",
@@ -4657,19 +4530,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-refwxdAqz1AHKLM5b+Bmxo1YXXA\"",
-   "modified": "Mon, 28 Dec 2026 11:00:38 GMT",
+   "etag": "W/\"278b8-7w6fWY9xDeDHfkVO0n7ECAyhHno\"",
+   "modified": "Mon, 28 Dec 2026 11:08:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"245c-pOM8yhFAGZ+OMNNUiv8Fnu8Y+90\"",
+   "etag": "W/\"245c-xeBnryrNqCGZACV19ZDWS4fuksc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -4677,15 +4550,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bfef-ftH55WfnPZjSHWNT++BStim1IYI\"",
+   "etag": "W/\"c11a-qrGT6qQ/U/fLWBxdl6+nmNS2Np8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -4701,7 +4574,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4709,15 +4582,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3778649985f3f93bafd2810539e66e4b\"",
-   "modified": "Mon, 28 Dec 2026 10:30:31 GMT",
+   "etag": "W/\"d13b9c2765a8431cd7620a21549e4dc4\"",
+   "modified": "Mon, 28 Dec 2026 11:00:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4725,23 +4598,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-xbxeyBPWkU6sqRFYNq4QZRST1D4\"",
-   "modified": "Mon, 28 Dec 2026 10:59:07 GMT",
+   "etag": "W/\"8fc6-AzCjCqBi8+bvzTb2MGcoFQVJZUk\"",
+   "modified": "Mon, 28 Dec 2026 11:08:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7b94c-t+ZlQy7mdDL3xty0DAEMz/2yLC4\"",
-   "modified": "Mon, 28 Dec 2026 10:59:05 GMT",
+   "etag": "W/\"7c598-ccaOuJ0PI9GoU8z8dfNx2Qj1FJU\"",
+   "modified": "Mon, 28 Dec 2026 11:08:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:00:40Z",
+   "last_try_at": "2026-12-28T11:10:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5184,7 +5057,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 7
+    "clasificacion": 8
    }
   },
   "agotado": {},
@@ -6922,31 +6795,6 @@
  },
  "publish_blocked_until": "2026-12-27T17:40:55Z",
  "recent_titles": [
-  {
-   "title": "La Real Sociedad encara un mercado de invierno de mínimos con una sola ficha libre",
-   "at": "2026-12-26T11:01:27Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ferran Torres, fenómeno mundial",
-   "at": "2026-12-26T11:01:24Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pedri sigue cogiendo peso a nivel comercial",
-   "at": "2026-12-26T11:01:24Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético recupera valor, pero sigue lejos de la élite",
-   "at": "2026-12-26T11:01:24Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Problemas en el Levante",
-   "at": "2026-12-26T11:01:24Z",
-   "status": "descartada"
-  },
   {
    "title": "La conmovedora carta de una niña de 11 años a Messi por las inundaciones en Corrientes",
    "at": "2026-12-26T11:10:42Z",
@@ -9665,6 +9513,31 @@
   {
    "title": "La primera foto del Chacho Coudet en funciones como técnico del Elche",
    "at": "2026-12-28T10:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid se interesa por un jugador del Betis",
+   "at": "2026-12-28T11:10:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mercado de fichajes de fútbol, en directo hoy | Traspasos, cesiones y rumores",
+   "at": "2026-12-28T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mariona Caldentey entra en el paseo de las leyendas del fútbol balear",
+   "at": "2026-12-28T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jesé reclama el apoyo de la afición amarilla para el derbi",
+   "at": "2026-12-28T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ‘castigo’ de Lamine Yamal a Vitinha: “Muy educado, gracias”",
+   "at": "2026-12-28T11:10:36Z",
    "status": "descartada"
   }
  ],
