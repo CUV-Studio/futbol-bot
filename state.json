@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T16:21:20Z",
+ "updated_at": "2026-12-28T16:30:42Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T12:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03882,
+  "ia_costo_lista_usd": 0.039609,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 56
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -4759,24 +4759,43 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:669b46b7739f8f80e9b09fe7e31efd31b9463362",
+    "pilar": "NOTICIA",
+    "titulo": "Lamine, Mejor Jugador de la Liga 2025-26, sucede a Raphinha",
+    "r": "ok",
+    "at": "2026-12-28T16:20:35Z",
+    "ents": [
+     "lamine yamal",
+     "fc barcelona",
+     "raphinha",
+     "laliga"
+    ],
+    "feeds": [
+     "mundo_deportivo"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28558-jMRs1NcL5skkS6ap/USBOt4mET0\"",
-   "modified": "Mon, 28 Dec 2026 16:19:45 GMT",
+   "etag": "W/\"28661-d6pLxEudFh3/l1LE8wpoUItJdk0\"",
+   "modified": "Mon, 28 Dec 2026 16:25:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"227e-j4nyd0cI7dNttv0dAT9VmLJt9u0\"",
+   "etag": "W/\"22a7-/OlEcMFBnK69upWnen0amlwu31g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -4784,15 +4803,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bf07-hpN1w64S7b5JpNRVfuWVmuWBeX8\"",
+   "etag": "W/\"bd52-8J45AtZaf8TCmcZPNA+2YMoUPJQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -4808,15 +4827,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"478d-B1hiL0lqmYc/t1w2B9AoIgXY9x8\"",
+   "etag": "W/\"4793-OaZX1anA5WiaSHWEcxzGIAUJirU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4824,7 +4843,7 @@
    "modified": "Mon, 28 Dec 2026 16:00:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4832,23 +4851,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8c70-kCIyhg0PiMlAqnvZabe9LPyAjU0\"",
-   "modified": "Mon, 28 Dec 2026 16:19:35 GMT",
+   "etag": "W/\"8d79-nNNNM4esIo8b8nDottETfYmJ+oU\"",
+   "modified": "Mon, 28 Dec 2026 16:30:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7edd2-VtuU0VR24llUS/18Lk3/uhN1eIE\"",
-   "modified": "Mon, 28 Dec 2026 16:20:33 GMT",
+   "etag": "W/\"7ef7d-2EfFMs64o/ugeLd70/cYzrn9W/U\"",
+   "modified": "Mon, 28 Dec 2026 16:26:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:21:04Z",
+   "last_try_at": "2026-12-28T16:30:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5291,7 +5310,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31,
+    "clasificacion": 32,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -9859,6 +9878,21 @@
   {
    "title": "Los tres nombres que Ponzio reconoció del mercado de River: \"Suenan y están en órbita...\"",
    "at": "2026-12-28T16:21:04Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Recoleta FC: Pedro Delvalle, oficialmente canario",
+   "at": "2026-12-28T16:30:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tomasson will not 'throw away' Clement's Norwich work",
+   "at": "2026-12-28T16:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Polémica en Lanús: un futbolista del plantel salió campeón de un torneo amateur en Colombia y casi se lesiona",
+   "at": "2026-12-28T16:30:37Z",
    "status": "descartada"
   }
  ],
