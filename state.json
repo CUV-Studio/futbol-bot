@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:48:28Z",
+ "updated_at": "2026-12-28T19:50:54Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T18:50:40Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.056677,
+  "ia_costo_lista_usd": 0.059561,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,7 +32,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
+  "approvals_sent": 5,
   "news_classified": 77
  },
  "tasks": {
@@ -3153,49 +3153,113 @@
     "Cristiano Ronaldo"
    ],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248": {
    "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
    "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-28T19:50:44Z",
+   "updated_at": "2026-12-28T19:50:48Z",
+   "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
    "priority_score": 75,
-   "expires_at": "2026-12-28T23:53:15Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-28T23:53:15Z",
+   "expires_at": "2026-12-28T23:53:15Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Mbappé arrasa en los Globe Soccer",
+      "cuerpo": "Kylian Mbappé ganó el premio al mejor jugador de 2026 en la 17ª edición celebrada en Dubái.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Una temporada inolvidable",
+      "cuerpo": "Mbappé sumó 58 goles y 13 asistencias en 60 partidos, logrando su segundo galardón tras el de 2021.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Kylian Mbappé se quedó con el premio a mejor jugador de 2026 en los premios Globe Soccer en Dubái.\nEl delantero francés cerró la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos. Es la segunda vez que recibe este galardón.",
+    "hashtags": [
+     "KylianMbappé",
+     "GlobeSoccer",
+     "FútbolInternacional",
+     "Francia",
+     "ParísSaintGermain",
+     "BalónDeOro"
+    ],
+    "datos_usados": [
+     "Kylian Mbappé ganó el premio a mejor jugador de 2026 en los Globe Soccer",
+     "La gala se celebró en Dubái",
+     "Es su segundo galardón tras el de 2021",
+     "Terminó la temporada con 58 goles y 13 asistencias en 60 partidos"
+    ]
+   },
+   "data": {
     "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
-     "summary": "",
-     "source_label": "Último momento",
-     "fuentes": [
-      "abc_deportes"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Kylian Mbappé"
-     ],
-     "published": "2026-12-28T17:53:15Z",
-     "texto_fuente": "A diferencia de en la gala del Balón de Oro, Kylian Mbappé se hizo con el premio a mejor jugador de 2026 en la 17ª edición de los premios Globe Soccer, cuya gala se celebró este lunes en Dubái  (Emiratos Árabes Unidos).\nEs la segunda vez que el delantero francés Kylian Mbappé recibe este galardón de Globe Soccer, después de haberse hecho con el trofeo en 2021, cuando todavía era jugador del París Saint-Germain.\nLea más : Cristiano afirma que su gol 1.000 será mejor que su primera Champions o Balón de Oro\nMbappé terminó la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos, además de con el récord de máximo goleador de la historia de los Mundiales.",
-     "fuente": "ABC Color",
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/",
-     "women": false
-    },
-    "n_slides": 2,
-    "meta": {
-     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/"
-    }
-   }
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Kylian Mbappé"
+    ],
+    "published": "2026-12-28T17:53:15Z",
+    "texto_fuente": "A diferencia de en la gala del Balón de Oro, Kylian Mbappé se hizo con el premio a mejor jugador de 2026 en la 17ª edición de los premios Globe Soccer, cuya gala se celebró este lunes en Dubái  (Emiratos Árabes Unidos).\nEs la segunda vez que el delantero francés Kylian Mbappé recibe este galardón de Globe Soccer, después de haberse hecho con el trofeo en 2021, cuando todavía era jugador del París Saint-Germain.\nLea más : Cristiano afirma que su gol 1.000 será mejor que su primera Champions o Balón de Oro\nMbappé terminó la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos, además de con el récord de máximo goleador de la historia de los Mundiales.",
+    "fuente": "ABC Color",
+    "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/28/mbappe-conquista-el-trofeo-mejor-futbolista-del-ano-en-los-globe-soccer/",
+    "women": false
+   },
+   "caption_ig": "Kylian Mbappé se quedó con el premio a mejor jugador de 2026 en los premios Globe Soccer en Dubái.\nEl delantero francés cerró la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos. Es la segunda vez que recibe este galardón.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color\n\n#KylianMbappé #GlobeSoccer #FútbolInternacional #Francia #ParísSaintGermain #BalónDeOro\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Kylian Mbappé se quedó con el premio a mejor jugador de 2026 en los premios Globe Soccer en Dubái.\nEl delantero francés cerró la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos. Es la segunda vez que recibe este galardón.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color\n\n#KylianMbappé #GlobeSoccer #FútbolInternacional\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "01A1",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248/1-1798487449.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248/2-1798487450.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "01a1fd59b214",
+   "approval_msg_id": 1983,
+   "approval_sent_at": "2026-12-28T19:50:54Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4735,19 +4799,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-QlHbTFEaPOwSkD/wq1Z5NyXwJhA\"",
-   "modified": "Mon, 28 Dec 2026 19:40:15 GMT",
+   "etag": "W/\"2cffa-U/WSZrX5KvgssBPRPgd9Rs/wUaw\"",
+   "modified": "Mon, 28 Dec 2026 19:47:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22eb-vvrfwYAyV+61WzFfBC7eKTc3aVY\"",
+   "etag": "W/\"22eb-MTnhFJLKJUORaSS4czWXa/zC9A0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "marca": {
@@ -4755,7 +4819,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "as": {
@@ -4763,7 +4827,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "espn": {
@@ -4779,7 +4843,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4787,7 +4851,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4795,7 +4859,7 @@
    "modified": "Mon, 28 Dec 2026 19:30:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4803,23 +4867,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"b047-wVjHNN3w94lc+QdQx+K7FKmUvKY\"",
-   "modified": "Mon, 28 Dec 2026 19:40:35 GMT",
+   "etag": "W/\"b047-sNAMo39ByIHzp8fKfAk6Y4hpd3c\"",
+   "modified": "Mon, 28 Dec 2026 19:46:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7cc20-7Kgo2s1Loan925L14AI27oM3D0I\"",
-   "modified": "Mon, 28 Dec 2026 19:36:43 GMT",
+   "etag": "W/\"7d2f2-DIzxJtWaD4cCxzNM4xzGQt64dOY\"",
+   "modified": "Mon, 28 Dec 2026 19:48:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T19:40:36Z",
+   "last_try_at": "2026-12-28T19:50:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5263,7 +5327,7 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 52,
-    "redaccion": 14
+    "redaccion": 16
    },
    "gemini-3.8-flash": {
     "redaccion": 16
@@ -5517,44 +5581,6 @@
   }
  ],
  "ai_cache": {
-  "a7400b01dbeb50f4e54805fb07b9daff09a85769": {
-   "at": "2026-12-21T03:10:06.753842+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Femenino: Bobadilla, campeona",
-      "cuerpo": "Alicia Bobadilla se consagró campeona del Trofeo de Campeonas 2026 con Racing Club.",
-      "dato_destacado": "Alicia Bobadilla"
-     },
-     {
-      "titulo": "Penales y figura",
-      "cuerpo": "Racing Club venció a Boca Juniors por 7-6 en penales tras empatar 0-0 en los 90 minutos.",
-      "dato_destacado": "7-6"
-     },
-     {
-      "titulo": "Copa Libertadores 2027",
-      "cuerpo": "La arquera paraguaja atajó dos penales y convirtió uno para lograr la clasificación.",
-      "dato_destacado": "Copa Libertadores Femenina 2027"
-     }
-    ],
-    "caption": "Alicia Bobadilla se consagró campeona con Racing Club en el Trofeo de Campeonas 2026.\nLa arquera paraguaya venció a Boca Juniors por 7-6 en los penales tras el 0-0. Atajó dos disparos y convirtió su propio penal para lograr la clasificación a la Copa Libertadores Femenina 2027.",
-    "hashtags": [
-     "AliciaBobadilla",
-     "RacingClub",
-     "BocaJuniors",
-     "FútbolFemenino",
-     "CopaLibertadores",
-     "Paraguay"
-    ],
-    "datos_usados": [
-     "Alicia Bobadilla campeona Trofeo de Campeonas 2026 con Racing Club",
-     "Victoria ante Boca Juniors por 7-6 en penales tras 0-0",
-     "Atajó dos penales y convirtió uno",
-     "Clasificación a la Copa Libertadores Femenina 2027"
-    ]
-   }
-  },
   "a718ffd25c98165e29d24fe4fd9060ab8b259bfd": {
    "at": "2026-12-21T18:03:29.121507+00:00",
    "pieza": {
@@ -6979,20 +7005,43 @@
      "La gala se celebró en Emiratos Árabes Unidos"
     ]
    }
+  },
+  "70ab300fa62bea01c1842ebd0941c5f9c5ee3e9d": {
+   "at": "2026-12-28T19:50:44.745160+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Mbappé arrasa en los Globe Soccer",
+      "cuerpo": "Kylian Mbappé ganó el premio al mejor jugador de 2026 en la 17ª edición celebrada en Dubái.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Una temporada inolvidable",
+      "cuerpo": "Mbappé sumó 58 goles y 13 asistencias en 60 partidos, logrando su segundo galardón tras el de 2021.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Kylian Mbappé se quedó con el premio a mejor jugador de 2026 en los premios Globe Soccer en Dubái.\nEl delantero francés cerró la temporada 2025/2026 con 58 goles y 13 asistencias en 60 partidos. Es la segunda vez que recibe este galardón.",
+    "hashtags": [
+     "KylianMbappé",
+     "GlobeSoccer",
+     "FútbolInternacional",
+     "Francia",
+     "ParísSaintGermain",
+     "BalónDeOro"
+    ],
+    "datos_usados": [
+     "Kylian Mbappé ganó el premio a mejor jugador de 2026 en los Globe Soccer",
+     "La gala se celebró en Dubái",
+     "Es su segundo galardón tras el de 2021",
+     "Terminó la temporada con 58 goles y 13 asistencias en 60 partidos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-28T18:41:01Z",
  "recent_titles": [
-  {
-   "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "at": "2026-12-26T19:41:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-   "at": "2026-12-26T19:41:54Z",
-   "status": "descartada"
-  },
   {
    "title": "Manchester United vs. Nottingham Forest, por la Premier League: día, hora, posibles formaciones y dónde ver en vivo",
    "at": "2026-12-26T19:50:52Z",
