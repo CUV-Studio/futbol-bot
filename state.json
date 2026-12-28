@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T21:00:44Z",
+ "updated_at": "2026-12-28T21:03:27Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 4,
@@ -1029,209 +1029,6 @@
    "approval_sent_at": "2026-12-26T19:31:10Z",
    "approval_decided_at": null,
    "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "POST:10002494163": {
-   "dedupe_key": "POST:10002494163",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-26T21:00:55Z",
-   "updated_at": "2026-12-26T21:01:40Z",
-   "title": "Everton 0-2 Sunderland",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-26T23:10:36Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Everton 0-2 Sunderland",
-      "cuerpo": "Triunfo visitante en la fecha 17 de la English Premier League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Gol y ventaja",
-      "cuerpo": "Nilson Angulo abrió el marcador a los 41 minutos con asistencia de Luke O'Nien.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así sigue la tabla",
-      "cuerpo": "Arsenal lidera con 37 puntos seguido por Brighton con 33.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Sunderland 2-0 Everton como visitante.\nGol de Nilson Angulo a los 41 minutos.\nArsenal lidera con 37 puntos y Brighton suma 33 en el segundo puesto.",
-    "hashtags": [
-     "Sunderland",
-     "Everton",
-     "EnglishPremierLeague",
-     "FútbolInglés",
-     "NilsonAngulo"
-    ],
-    "datos_usados": [
-     "Resultado Everton 0-2 Sunderland",
-     "Gol de Nilson Angulo en el minuto 41",
-     "Posiciones de Arsenal y Brighton en la tabla"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494163,
-    "status": "FT",
-    "kickoff_utc": "2026-12-26T15:00:00Z",
-    "hora_py": "12:00",
-    "fecha_py": "sábado 26/12",
-    "date_py": "2026-12-26",
-    "venue": "Hill Dickinson Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133615,
-     "name": "Everton",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-    },
-    "away": {
-     "id": 133603,
-     "name": "Sunderland",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
-    },
-    "goals": {
-     "home": 0,
-     "away": 2
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "41",
-      "type": "goal",
-      "player": "Nilson Angulo",
-      "team": "away",
-      "assist": "Luke O'Nien"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "31",
-      "player": "Jack Grealish",
-      "team": "home"
-     },
-     {
-      "minute": "37",
-      "player": "Nilson Angulo",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 37,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 33,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 31,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 29,
-      "played": 16,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Aston Villa",
-      "team_id": 133601,
-      "points": 28,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Sunderland 2-0 Everton como visitante.\nGol de Nilson Angulo a los 41 minutos.\nArsenal lidera con 37 puntos y Brighton suma 33 en el segundo puesto.\n\n🔖 Guardalo para la charla de la semana.\n\n#Sunderland #Everton #EnglishPremierLeague #FútbolInglés #NilsonAngulo\n\n📷 Foto (editada): autor desconocido (CC BY-SA 3.0) · Wikimedia Commons",
-   "caption_fb": "Sunderland 2-0 Everton como visitante.\nGol de Nilson Angulo a los 41 minutos.\nArsenal lidera con 37 puntos y Brighton suma 33 en el segundo puesto.\n\n🔖 Guardalo para la charla de la semana.\n\n#Sunderland #Everton #EnglishPremierLeague\n\n📷 Foto (editada): autor desconocido (CC BY-SA 3.0) · Wikimedia Commons",
-   "ref": "28A8",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494163/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494163/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494163/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494163/1-1798318859.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494163/2-1798318861.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/POST-10002494163/3-1798318862.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140290750651712",
-    "18140290789651712",
-    "18140290819651712"
-   ],
-   "ig_container": "18140290873651712",
-   "ig_media_id": "17945081526402451",
-   "ig_permalink": "https://www.instagram.com/p/DhbRSvPjVGl/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-26T21:01:25Z",
-   "ig_attempts_date_py": "2026-12-26",
-   "fb_post_id": "1435915626279603_122108984949581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-26T21:01:33Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18003713792825238",
-   "story_at": "2026-12-26T21:01:55Z",
-   "approval": "AUTO",
-   "approval_token": "28a840eb1326",
-   "approval_msg_id": 1895,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-26T21:01:04Z",
-   "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
    "sin_foto": [],
@@ -4846,19 +4643,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cffa-rGyTIhKpyIshXT9qQC3zkjtW2MA\"",
-   "modified": "Mon, 28 Dec 2026 20:59:13 GMT",
+   "etag": "W/\"2cffa-g1RoDoWdI0+xGrJfDxbAXRjv/IM\"",
+   "modified": "Mon, 28 Dec 2026 21:02:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"234c-cHKX/qL4asPJgvlQceNmhKWdwHQ\"",
+   "etag": "W/\"234c-HPkgzo02WpeuidIBu0IsUWrOx/s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "marca": {
@@ -4866,7 +4663,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "as": {
@@ -4874,7 +4671,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "espn": {
@@ -4890,7 +4687,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "as_int": {
@@ -4898,15 +4695,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5f1adf02ebb07eb8b55e5ec1a4278da5\"",
-   "modified": "Mon, 28 Dec 2026 20:30:08 GMT",
+   "etag": "W/\"0182f076130fd4980c7daa9054ff6c80\"",
+   "modified": "Mon, 28 Dec 2026 21:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "bbc": {
@@ -4914,7 +4711,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "abc_futbol": {
@@ -4922,23 +4719,23 @@
    "modified": "Mon, 28 Dec 2026 21:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f2c5-nljAvkv4ZO5IILK/8BNpeBeStws\"",
-   "modified": "Mon, 28 Dec 2026 21:00:34 GMT",
+   "etag": "W/\"7f810-dmPjKq1ktyoQOMh9wmSbHJvTVys\"",
+   "modified": "Mon, 28 Dec 2026 21:02:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T21:00:40Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 136,
+   "fail_count": 137,
    "status": "degraded",
-   "last_try_at": "2026-12-28T20:00:49Z",
+   "last_try_at": "2026-12-28T21:03:23Z",
    "alerted": false
   }
  },
@@ -7089,21 +6886,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Con Biscay al mando, comenzó la pretemporada de Huracán en La Quemita",
-   "at": "2026-12-26T21:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Lecce ya tiene entrenador tras el 'no' de Bonucci",
-   "at": "2026-12-26T21:00:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Donnarumma, enemigo número 1 en Manchester: ¡Otra liada más!",
-   "at": "2026-12-26T21:00:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Bolmaro rompió el silencio tras su impactante caída en la Euroliga: “Fue un momento aterrador”",
    "at": "2026-12-26T21:10:37Z",
@@ -9952,6 +9734,16 @@
   {
    "title": "Messi expande sus inversiones: compró un club de futsal en España",
    "at": "2026-12-28T21:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
+   "at": "2026-12-28T21:03:23Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Everton, dispuesto a pagar la cláusula de Roberto Fernández",
+   "at": "2026-12-28T21:03:27Z",
    "status": "descartada"
   }
  ],
