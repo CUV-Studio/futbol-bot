@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T09:00:46Z",
+ "updated_at": "2026-12-28T09:10:46Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.007431,
+  "ia_costo_lista_usd": 0.008839,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 13
+  "news_classified": 16
  },
  "tasks": {
   "maintenance": {
@@ -4641,19 +4641,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-vAaj+tDISHLaGhqm8m86zAIVztI\"",
-   "modified": "Mon, 28 Dec 2026 09:00:13 GMT",
+   "etag": "W/\"278b8-au6qfTxwYc2zjJW7srmAaX9sanM\"",
+   "modified": "Mon, 28 Dec 2026 09:05:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-MgGGUxYg6qKgrgsZwcboiuoi3aA\"",
+   "etag": "W/\"2493-Uvaf3gGPbgdhEYEK9Mqm2DnNuCc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "marca": {
@@ -4661,7 +4661,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "as": {
@@ -4669,7 +4669,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "espn": {
@@ -4685,7 +4685,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "as_int": {
@@ -4693,15 +4693,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"c6f4424f3e5a88797cfb702fb64506d8\"",
-   "modified": "Mon, 28 Dec 2026 08:30:09 GMT",
+   "etag": "W/\"19048438d1133374dfb6f104450ee209\"",
+   "modified": "Mon, 28 Dec 2026 09:00:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4709,23 +4709,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-0eWfiF9IjLXyxVtdCB8+q++nt3E\"",
-   "modified": "Mon, 28 Dec 2026 08:57:02 GMT",
+   "etag": "W/\"8fc6-wk28bwooRewT3TMKWtuXbJpavXU\"",
+   "modified": "Mon, 28 Dec 2026 09:09:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7c0e2-54qcXIi4xBhRp5bAQeb9DpdUsKc\"",
-   "modified": "Mon, 28 Dec 2026 08:57:35 GMT",
+   "etag": "W/\"7d14a-Gwk09SkuYic0mkyGZQC2PX7wPTs\"",
+   "modified": "Mon, 28 Dec 2026 09:09:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T09:00:43Z",
+   "last_try_at": "2026-12-28T09:10:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -5168,7 +5168,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 2
+    "clasificacion": 3
    }
   },
   "agotado": {},
@@ -9619,6 +9619,26 @@
   {
    "title": "'Player farming' and loyalty bonuses - inside football's loan market",
    "at": "2026-12-28T09:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El fantasma de João Félix sobrevuela el fichaje de Varela",
+   "at": "2026-12-28T09:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hancko se pone el listón alto para 2027: \"Estoy muy feliz de estar en el Atlético\"",
+   "at": "2026-12-28T09:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Intentamos fichar a Bellingham\"",
+   "at": "2026-12-28T09:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic mejora en la Liga F y sigue igual en la Copa",
+   "at": "2026-12-28T09:10:39Z",
    "status": "descartada"
   }
  ],
