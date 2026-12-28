@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:40:46Z",
+ "updated_at": "2026-12-28T11:50:41Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.015691,
+  "ia_costo_lista_usd": 0.016745,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -25,7 +25,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 27
+  "news_classified": 29
  },
  "tasks": {
   "maintenance": {
@@ -4530,19 +4530,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"26e9a-9t+8TvWwNo8b/fO/OsJ2Vgm01fo\"",
-   "modified": "Mon, 28 Dec 2026 11:37:46 GMT",
+   "etag": "W/\"26f54-/wW6FiTYWNB5oCs9hr2ZAWO9qPI\"",
+   "modified": "Mon, 28 Dec 2026 11:50:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23f5-IM2LKAPlU8fbTKE81ckFDJ1fl10\"",
+   "etag": "W/\"23f5-3M+EUzhJPahkEFX6hGE0ZQcMp6Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "marca": {
@@ -4550,15 +4550,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c188-1gUSbH5cEhgqlJJgjTPfpp4aso8\"",
+   "etag": "W/\"bf58-XxEFnerru9TJXIuRO5WI9tDjsDI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "espn": {
@@ -4574,7 +4574,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4582,7 +4582,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4590,7 +4590,7 @@
    "modified": "Mon, 28 Dec 2026 11:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4598,23 +4598,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-NrCwN8aSFgv/yYDA7uCUZu10NhU\"",
-   "modified": "Mon, 28 Dec 2026 11:38:45 GMT",
+   "etag": "W/\"8fc6-h7t0AZgKNGrGvtz1NfJaGt3YZBg\"",
+   "modified": "Mon, 28 Dec 2026 11:50:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ca74-3Nwgq2V8SeR3yXibQmiKM+fsdQA\"",
-   "modified": "Mon, 28 Dec 2026 11:39:24 GMT",
+   "etag": "W/\"7ca39-YZAVDvNBjBYk6J6MsSVPc+hpyIA\"",
+   "modified": "Mon, 28 Dec 2026 11:49:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T11:40:37Z",
+   "last_try_at": "2026-12-28T11:50:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5057,7 +5057,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10
+    "clasificacion": 11
    }
   },
   "agotado": {},
@@ -9519,6 +9519,46 @@
    "title": "Gómez, gran candidato para Rey de América",
    "at": "2026-12-28T11:40:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "Hay acuerdo: Pitarch, al Racing",
+   "at": "2026-12-28T11:50:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Oviedo cede a Víctor Mingo al Racing de Ferrol",
+   "at": "2026-12-28T11:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Compás de espera con el ‘caso City’",
+   "at": "2026-12-28T11:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La paradoja de Isaac Romero",
+   "at": "2026-12-28T11:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El MVP del Getafe es su hinchada",
+   "at": "2026-12-28T11:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real no tiene prisa pero no pierde de vista el mercado",
+   "at": "2026-12-28T11:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olimpia ejecuta opción de compra de Coyote",
+   "at": "2026-12-28T11:50:36Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "Tensa espera por Haaland",
+   "at": "2026-12-28T11:50:36Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10166,7 +10206,31 @@
    "n": 3
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Olimpia ejecuta opción de compra de Coyote",
+   "at": "2026-12-28T11:50:36Z",
+   "feeds": [
+    "lanacion"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Olimpia",
+    "Coyote"
+   ],
+   "item": {
+    "feed": "lanacion",
+    "title": "Olimpia ejecuta opción de compra de Coyote",
+    "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/28/olimpia-ejecuta-opcion-de-compra-de-coyote/",
+    "canonical": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/28/olimpia-ejecuta-opcion-de-compra-de-coyote",
+    "summary": "Adquiere el 50 % del pase del lateral izquierdo en una suma cercana al millón de dólares.",
+    "published": "2026-12-28T11:42:52Z",
+    "trusted": false,
+    "weight": 1.1
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-27T17:30:55Z"
  ],
