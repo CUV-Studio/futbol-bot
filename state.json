@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T16:50:38Z",
+ "updated_at": "2026-12-28T17:01:24Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 2,
@@ -29,7 +29,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 58
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -48,7 +48,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-27",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -98,7 +98,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-27",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3259,7 +3259,87 @@
    "errors": 1
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
+   "pillar": "NOTICIA",
+   "priority_score": 77,
+   "expires_at": "2026-12-28T22:36:47Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
+    "pillar": "NOTICIA",
+    "priority_score": 77,
+    "expires_at": "2026-12-28T22:36:47Z",
+    "title": "Femenino: El Barça, mejor club femenino del mundo",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "El Barça, mejor club femenino del mundo",
+     "summary": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".&nbsp;",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "otro",
+     "entidades": [
+      "Barcelona",
+      "Barcelona"
+     ],
+     "published": "2026-12-28T16:36:47Z",
+     "texto_fuente": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales\nEl FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".\nEl conjunto azulgrana hizo méritos de sobra para obtener este galardón después de que la temporada pasada conquistara los cuatro títulos que disputó: Liga, Champions, Copa de la Reina y Supercopa de España .\nJoan Laporta , presidente del FC Barcelona , fue el encargado de recoger el premio en el escenario. Junto a él, también estuvo Xavier Puig , directivo responsable del Barça Femení . Con los cuatro títulos del curso pasado, el Barça puede presumir de lograr el pleno de títulos en juego en dos ocasiones. La anterior fue en la campaña 2023-24, con Jonathan Giráldez como entrenador azulgrana.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267529/barca-mejor-club-femenino-mundo.html",
+     "women": true
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267529/barca-mejor-club-femenino-mundo.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-28T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:fecha-2026-12-26-2026-12-27:2026-12-28",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-28T18:30:00Z",
+    "title": "Los números de la fecha",
+    "high": false,
+    "topic_key": "fecha-2026-12-26-2026-12-27",
+    "entity": null,
+    "template": "historia",
+    "data": {
+     "tema": "Los números de la fecha",
+     "facts": [
+      "El fin de semana se jugaron 4 partidos en las ligas que seguimos y hubo 12 goles.",
+      "El partido con más goles fue Fulham 0-4 Brighton and Hove Albion (English Premier League)."
+     ],
+     "fuente": "resultados oficiales cargados por el bot",
+     "foto": null,
+     "equipo": "Fulham",
+     "equipos": [],
+     "entity": null,
+     "formato": "dato",
+     "fondos": [],
+     "topic_key": "fecha-2026-12-26-2026-12-27",
+     "serie": "numeros_de_la_fecha",
+     "etiqueta": "Números de la fecha",
+     "desde": "2026-12-26",
+     "hasta": "2026-12-27"
+    },
+    "n_slides": 3,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4783,19 +4863,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29d23-InQfB9GZqZYKYFRaRbrvNLDPlHI\"",
-   "modified": "Mon, 28 Dec 2026 16:50:16 GMT",
+   "etag": "W/\"29d23-G7YfEFiinnYfCxMBI60rvOB20tM\"",
+   "modified": "Mon, 28 Dec 2026 16:56:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22c9-96f5iCjUjNlAI8GkVdHbmPzKIRA\"",
+   "etag": "W/\"2281-/U/sR7PuTKVYiHwZ3ASNDS1QY/4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -4803,15 +4883,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bd56-BlgYWI91uNVlbTpWeKFXDea1UzQ\"",
+   "etag": "W/\"bd06-WDIDeix1FsTA/EsrYnjMKvHJDn4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -4827,23 +4907,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4793-OaZX1anA5WiaSHWEcxzGIAUJirU\"",
+   "etag": "W/\"4793-gP/G4fA6oRA8wAWKKUuFsZFTeQY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"9c601112d429eb293ed4b510ee420fc0\"",
-   "modified": "Mon, 28 Dec 2026 16:30:10 GMT",
+   "etag": "W/\"7a35acd0402905df0d0e96d219ee3ad0\"",
+   "modified": "Mon, 28 Dec 2026 17:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4851,23 +4931,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8d79-r1u7JBaK6wnFkpkoqFBnEd+YY4c\"",
-   "modified": "Mon, 28 Dec 2026 16:43:50 GMT",
+   "etag": "W/\"8d79-TZwunAFklpCQxaEQaL6oM/j30ng\"",
+   "modified": "Mon, 28 Dec 2026 16:59:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"805c2-HgMGqec+ouK63gU0MkRsStUdH18\"",
-   "modified": "Mon, 28 Dec 2026 16:49:12 GMT",
+   "etag": "W/\"805c2-fL1+Qjc2cOKY0lB5wbPz2Oimi14\"",
+   "modified": "Mon, 28 Dec 2026 16:59:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T16:50:35Z",
+   "last_try_at": "2026-12-28T17:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5310,7 +5390,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 36,
     "redaccion": 8
    },
    "gemini-3.8-flash": {
@@ -5318,7 +5398,9 @@
    }
   },
   "agotado": {},
-  "eventos": {}
+  "eventos": {
+   "heuristica": 1
+  }
  },
  "ai_usage_history": [
   {
@@ -7040,21 +7122,6 @@
  },
  "publish_blocked_until": "2026-12-28T16:31:04Z",
  "recent_titles": [
-  {
-   "title": "La cara de Arbeloa tras el 0-3 que le deja en una situación límite en el Fulham",
-   "at": "2026-12-26T16:50:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Braulio estrecha el cerco del extremo",
-   "at": "2026-12-26T16:50:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Borja Iglesias, operación derbi",
-   "at": "2026-12-26T16:50:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
    "at": "2026-12-26T17:00:46Z",
@@ -9899,6 +9966,41 @@
    "title": "La gran noticia que recibió el Cholo Simeone con Julián Álvarez",
    "at": "2026-12-28T16:50:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Globe Soccer Awards 2026, EN VIVO: seguí la premiación, con futbolistas argentinos, Boca y River nominados",
+   "at": "2026-12-28T17:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "No habrá gradas supletorias en el Nou Sardenya para el Europa-Real Madrid",
+   "at": "2026-12-28T17:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Laporta recoge el oro del Barça: \"Flick es un entrenador con sentido común\"",
+   "at": "2026-12-28T17:00:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se recalienta el mercado de pases de Boca: refuerzos al caer, el caso Merentiel y los que no siguen",
+   "at": "2026-12-28T17:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El jugador que está en conflicto y podría irse de Independiente",
+   "at": "2026-12-28T17:00:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barça, mejor club femenino del mundo",
+   "at": "2026-12-28T17:01:16Z",
+   "status": "encolada"
+  },
+  {
+   "title": "El Barça, mejor club femenino del mundo",
+   "at": "2026-12-28T17:00:40Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
