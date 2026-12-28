@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T01:20:59Z",
+ "updated_at": "2026-12-28T01:30:34Z",
  "daily": {
   "date_py": "2026-12-27",
   "published_count": 6,
@@ -41,6 +41,10 @@
    {
     "key": "NEWS:76a527e981329bcaa33c6316cadd6846501b65f6",
     "reason": "sin aprobación a tiempo"
+   },
+   {
+    "key": "HIST:mundial-1930-primero:2026-12-27",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
@@ -3267,47 +3271,6 @@
      "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267295/vinicius-ofrece-barca.html"
     }
    }
-  },
-  {
-   "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-28T01:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:mundial-1930-primero:2026-12-27",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-28T01:30:00Z",
-    "title": "El primer Mundial de la historia",
-    "high": false,
-    "topic_key": "mundial-1930-primero",
-    "entity": "seleccion-uruguay",
-    "template": "historia",
-    "data": {
-     "tema": "El primer Mundial de la historia",
-     "facts": [
-      "La primera Copa del Mundo se jugó en Uruguay en 1930.",
-      "Participaron 13 selecciones.",
-      "En la final, Uruguay le ganó 4-2 a Argentina en Montevideo.",
-      "El Estadio Centenario se construyó para ese Mundial."
-     ],
-     "fuente": "Wikipedia: Copa Mundial de Fútbol de 1930",
-     "foto": null,
-     "equipo": null,
-     "equipos": [],
-     "entity": "seleccion-uruguay",
-     "formato": "dato",
-     "fondos": [
-      "1930 FIFA World Cup",
-      "Estadio Centenario 1930",
-      "1930 FIFA World Cup final"
-     ],
-     "topic_key": "mundial-1930-primero"
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
   }
  ],
  "topics": {
@@ -4790,19 +4753,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"278b8-S0e25nKFPXIvKQ8NKskF6R1j40A\"",
-   "modified": "Mon, 28 Dec 2026 01:18:24 GMT",
+   "etag": "W/\"278b8-iOM+I9/OY52CrjczTnaQFFKVhvg\"",
+   "modified": "Mon, 28 Dec 2026 01:26:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2482-wr4FjsfUoQj/K6IR/iSMM4IAqew\"",
+   "etag": "W/\"2482-83pdLGuZwILmBoO+swz8sofJoCE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "marca": {
@@ -4810,15 +4773,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"bea3-eoNx+3O1ixkWer3tVwq2AKj3kHA\"",
+   "etag": "W/\"bea3-hm+9V/J87GulQZkxzeKzwfQ2VAM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "espn": {
@@ -4834,15 +4797,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"462a-dqj5SBSxzAjVNeAD7sjcpO3EwJ8\"",
+   "etag": "W/\"462b-0Im0qCoxmNT2SP8tcX5NJizD8Nw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4850,7 +4813,7 @@
    "modified": "Mon, 28 Dec 2026 00:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "bbc": {
@@ -4858,23 +4821,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"8fc6-7Y2eQTY0+9n4v1Bb/p2hRz/IDnM\"",
-   "modified": "Mon, 28 Dec 2026 01:19:19 GMT",
+   "etag": "W/\"8fc6-T+HaJbsKsf7mZVch+swF+SyY/dg\"",
+   "modified": "Mon, 28 Dec 2026 01:28:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"81217-LX98MBrZqIzWLoKm8SGvIJ/vReA\"",
-   "modified": "Mon, 28 Dec 2026 01:18:36 GMT",
+   "etag": "W/\"81217-S7CaI19U4weQb83/QUWgzmpBO6U\"",
+   "modified": "Mon, 28 Dec 2026 01:24:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T01:20:54Z",
+   "last_try_at": "2026-12-28T01:30:31Z",
    "alerted": false
   },
   "apf_news": {
