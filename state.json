@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T16:00:47Z",
+ "updated_at": "2026-12-29T16:10:40Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.034261,
+  "ia_costo_lista_usd": 0.035773,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 51
+  "news_classified": 54
  },
  "tasks": {
   "maintenance": {
@@ -4134,19 +4134,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"30615-xnyte7aP/bCAgsUTkd1Yubd/UWc\"",
-   "modified": "Tue, 29 Dec 2026 15:58:36 GMT",
+   "etag": "W/\"30615-NA1aVy/4V/wFfdxCgomXWU+Qjz4\"",
+   "modified": "Tue, 29 Dec 2026 16:09:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2319-ta59d0+uJE5MZMHmho4PAaLW80s\"",
+   "etag": "W/\"2453-7H7O9XCwF107+azYqqiSZresMY0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -4154,15 +4154,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c8c4-TVZ6ZkhfhG+yPQlRzRyVyvF8AAg\"",
+   "etag": "W/\"c8fc-rUldCUhdIgf98cFp57mfLmpzaU4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -4178,7 +4178,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "as_int": {
@@ -4186,15 +4186,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"056d80d92974cf9723aaac955b057c29\"",
-   "modified": "Tue, 29 Dec 2026 15:30:27 GMT",
+   "etag": "W/\"2ce2ed2d97aa202bcfaa6da157c95388\"",
+   "modified": "Tue, 29 Dec 2026 16:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4202,23 +4202,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10e23-yZHjJYwRveGgM85vfs7z9rMcBkc\"",
-   "modified": "Tue, 29 Dec 2026 16:00:15 GMT",
+   "etag": "W/\"1174b-3/GZmiuaF5gCDgyIFkGG8N+e6Q8\"",
+   "modified": "Tue, 29 Dec 2026 16:10:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"75d72-pLdIGiPXGVF1Ueq8w1bq9E3CB4Y\"",
-   "modified": "Tue, 29 Dec 2026 15:55:07 GMT",
+   "etag": "W/\"74bcf-5TDZJSlvfd7OlRVSaKNrMfcHdIY\"",
+   "modified": "Tue, 29 Dec 2026 16:06:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:00:43Z",
+   "last_try_at": "2026-12-29T16:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4661,7 +4661,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
+    "clasificacion": 37,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -6406,21 +6406,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "La locura tiene nombre: Hugo Galdeano, el hijo de Apoño y la estrella del Barça",
-   "at": "2026-12-27T16:00:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dani Diaz, la mejor noticia del Sanse en lo que va de temporada",
-   "at": "2026-12-27T16:00:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-3: Joao Pedro es lo que necesita Xabi Alonso",
-   "at": "2026-12-27T16:00:46Z",
-   "status": "descartada"
-  },
   {
    "title": "Manchester United vs. Nottingham Forest, en vivo por la Premier League: Pochettino busca salir del fondo",
    "at": "2026-12-27T16:11:03Z",
@@ -9579,6 +9564,41 @@
   {
    "title": "Javi Villar, a un paso del Fortuna",
    "at": "2026-12-29T16:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nacional contrata al experimentado Bruno Valdez",
+   "at": "2026-12-29T16:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Miramón y Rayados, contra el reloj: la oferta al Lille y qué pasa si no hay acuerdo antes del 31 de diciembre",
+   "at": "2026-12-29T16:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La fuerte denuncia de Seedorf por el racismo en el fútbol: \"Mientras los blancos no se hagan suya esta batalla, no llegaremos lejos\"",
+   "at": "2026-12-29T16:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Amenazas contra Ángel Di María: condenaron a diez años de prisión al instigador",
+   "at": "2026-12-29T16:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho no da su brazo a torcer con Endrick",
+   "at": "2026-12-29T16:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El regreso de Valera amenaza con abrir otra operación que salpica a otro 'ex' del Atlético",
+   "at": "2026-12-29T16:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "FOTOS : Así ha sido el entrenamiento en abierto del Barça",
+   "at": "2026-12-29T16:10:35Z",
    "status": "descartada"
   }
  ],
