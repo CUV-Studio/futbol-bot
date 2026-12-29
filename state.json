@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T14:10:53Z",
+ "updated_at": "2026-12-29T14:20:55Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.029175,
+  "ia_costo_lista_usd": 0.029928,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 44
+  "news_classified": 45
  },
  "tasks": {
   "maintenance": {
@@ -423,137 +423,6 @@
   }
  },
  "jobs": {
-  "HIST:boxing-day-1963:2026-12-26": {
-   "dedupe_key": "HIST:boxing-day-1963:2026-12-26",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-26T14:10:44Z",
-   "updated_at": "2026-12-27T14:11:19Z",
-   "title": "El Boxing Day de los 66 goles",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-26T15:30:00Z",
-   "topic_key": "boxing-day-1963",
-   "entity": "boxing-day-1963",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "El Boxing Day de los 66 goles",
-      "cuerpo": "Tal día como hoy, un 26 de diciembre",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Cómo empezó",
-      "cuerpo": "El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El momento clave",
-      "cuerpo": "Entre todos hubo 66 goles.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La clave del partido",
-      "cuerpo": "Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Lo que pasó después",
-      "cuerpo": "Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "📅 Tal día como hoy: El Boxing Day de los 66 goles\n\n• El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.\n• Entre todos hubo 66 goles.\n• Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.\n• Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: ESPN y National Football Museum: Boxing Day 1963",
-    "hashtags": [
-     "taldiacomohoy",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "tema": "El Boxing Day de los 66 goles",
-    "facts": [
-     "El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.",
-     "Entre todos hubo 66 goles.",
-     "Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.",
-     "Blackburn, que era líder, le ganó 8-2 a West Ham en Londres."
-    ],
-    "fuente": "ESPN y National Football Museum: Boxing Day 1963",
-    "foto": null,
-    "equipo": null,
-    "equipos": [],
-    "entity": "boxing-day-1963",
-    "formato": "historia",
-    "fondos": [
-     "Craven Cottage",
-     "Boxing Day football",
-     "English football 1960s"
-    ],
-    "topic_key": "boxing-day-1963",
-    "serie": "tal_dia_como_hoy",
-    "etiqueta": "Tal día como hoy",
-    "fecha_larga": "26 de diciembre"
-   },
-   "caption_ig": "📅 Tal día como hoy: El Boxing Day de los 66 goles\n\n• El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.\n• Entre todos hubo 66 goles.\n• Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.\n• Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: ESPN y National Football Museum: Boxing Day 1963\n\n🔖 Guardalo para después.\n\n#taldiacomohoy #fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
-   "caption_fb": "📅 Tal día como hoy: El Boxing Day de los 66 goles\n\n• El 26 de diciembre de 1963 se jugaron 10 partidos en la primera división inglesa.\n• Entre todos hubo 66 goles.\n• Fulham le ganó 10-1 a Ipswich, la mayor victoria de liga de su historia.\n• Blackburn, que era líder, le ganó 8-2 a West Ham en Londres.\n\n¿Lo viviste? Contanos dónde estabas 👇\nFuente: ESPN y National Football Museum: Boxing Day 1963\n\n🔖 Guardalo para después.\n\n#taldiacomohoy #fútbol #futbolparaguayo",
-   "ref": "25ED",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_boxing-day-1963_2026-12-26/slide_5.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/1-1798294251.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/2-1798294253.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/3-1798294255.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/4-1798294257.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-26/HIST-boxing-day-1963-2026-12-26/5-1798294258.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "sin aprobación a tiempo",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "EXPIRED",
-   "approval_token": "25edd3a57c7e",
-   "approval_msg_id": 1859,
-   "approval_sent_at": "2026-12-26T14:11:03Z",
-   "approval_decided_at": null,
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:b189daf7b9a4d291351e208d2d872c5342a6497a": {
    "dedupe_key": "NEWS:b189daf7b9a4d291351e208d2d872c5342a6497a",
    "pillar": "NOTICIA",
@@ -4265,19 +4134,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2d9cb-It4QuZqtO1TwAy287MORCHOMttk\"",
-   "modified": "Tue, 29 Dec 2026 14:09:25 GMT",
+   "etag": "W/\"2d9cb-Rxy43RHZ+WUOM8HUWR2Pr3Y3X/s\"",
+   "modified": "Tue, 29 Dec 2026 14:17:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2459-QqK9U50BkYvQCFRKV0BfWH7WS20\"",
+   "etag": "W/\"2505-JmWQvIBRgpbJQ9oVb9X5QnyzKbM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "marca": {
@@ -4285,15 +4154,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c8ef-gnL87iYallWLozPtw0Sfcaw4a5o\"",
+   "etag": "W/\"d0a3-yQLg88D2JankOOYhxAlLVjmbkR8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "espn": {
@@ -4309,15 +4178,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5af6-CosT8s8ES0Rh7KRGnmgMI7eEa6o\"",
+   "etag": "W/\"5af7-opykyaM59yqudVOhWkgtQ84YUns\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4325,7 +4194,7 @@
    "modified": "Tue, 29 Dec 2026 14:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4333,23 +4202,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ec50-XFWiffL+8SoBvS3s/mFoVdy2tCQ\"",
-   "modified": "Tue, 29 Dec 2026 14:10:40 GMT",
+   "etag": "W/\"ec50-Ji8X5BO6PCrquFTdsjR8b4SPaV0\"",
+   "modified": "Tue, 29 Dec 2026 14:20:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7bea5-BCIL9JWZ5wKNfl2VGlHmJSi7CJs\"",
-   "modified": "Tue, 29 Dec 2026 14:07:51 GMT",
+   "etag": "W/\"7bea5-M3d1vbLYbhK2QhzIUPb4u6J8dSw\"",
+   "modified": "Tue, 29 Dec 2026 14:13:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T14:10:38Z",
+   "last_try_at": "2026-12-29T14:20:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -4792,7 +4661,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 27,
+    "clasificacion": 29,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -6537,26 +6406,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Colocan a un ex del Girona en la órbita del Espanyol",
-   "at": "2026-12-27T14:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Para verlo una y mil veces: Barka Seif Mpanda, perla del Barça, pone en pie al Gran Canaria",
-   "at": "2026-12-27T14:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El reto de los jugadores del Real Madrid: \"¿Estáis locos o qué?\"",
-   "at": "2026-12-27T14:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Recepción institucional con honores a Lamine Yamal en Abu Dhabi",
-   "at": "2026-12-27T14:10:40Z",
-   "status": "descartada"
-  },
   {
    "title": "El Málaga vuelve al trabajo este lunes con una novedad importante",
    "at": "2026-12-27T14:40:59Z",
@@ -9680,6 +9529,21 @@
   {
    "title": "Balogun World Cup ban row backfired on USA - Pochettino",
    "at": "2026-12-29T14:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Con Gasly en el Top 10, pero sin Colapinto: los jefes de equipo de la Fórmula 1 eligieron a los mejores pilotos del 2026",
+   "at": "2026-12-29T14:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El insólito premio que podría recibir un equipo del ascenso si avanza a cuartos de final en la Copa del Rey",
+   "at": "2026-12-29T14:20:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fue promesa en el Barcelona de Messi y volvió a entrenar tras casi cuatro años lesionado",
+   "at": "2026-12-29T14:20:36Z",
    "status": "descartada"
   }
  ],
