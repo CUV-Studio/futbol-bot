@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T17:30:59Z",
+ "updated_at": "2026-12-29T17:40:38Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-29T17:21:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.040602,
+  "ia_costo_lista_usd": 0.041305,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 62
+  "news_classified": 63
  },
  "tasks": {
   "maintenance": {
@@ -2218,7 +2218,51 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-29T23:31:30Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-29T23:31:30Z",
+    "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
+     "summary": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "ole"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Alexis Mac Allister",
+      "Lionel Messi",
+      "Selección Argentina",
+      "Lionel Scaloni",
+      "Liverpool"
+     ],
+     "published": "2026-12-29T17:31:30Z",
+     "texto_fuente": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.\nAlexis Mac Allister, junto a Leandro Paredes y Enzo Fernández, tres que deben asumir el liderazgo de Messi (EFE / archivo).\nFueron cinco años de amor pleno . Desde la conquista de la Copa América 2021 a la final contra España, pasando por la Finalissima, el Mundial de Qatar y otra Copa América. Los títulos de la Selección Argentina , con Lionel Messi como bandera, enamoraron a la gente y generaron una unión única.\nPero el 10 colgó la camiseta y los amistosos que siguieron se notó su ausencia: la Scaloneta salió a jugar con estadios semi vacíos , tanto en La Bombonera como en Córdoba. Y así como hay que rearmar el equipo tras la salida del capitán, hay que convencer a los hinchas de que la mística puede continuar. Y así lo manifestó Alexis Mac Allister .\nEste miércoles 29 de diciembre, el mediocampista ofensivo habló desde Inglaterra sobre la salida de La Pulga y lo que se viene en la Albiceleste de cara al 2030. “Para nosotros es muy importante que siga Scaloni. Queremos seguir siendo exitosos y competitivos y, sin Messi, tenemos que fortalecernos mucho como grupo para lograr cosas buenas” , manifestó en una entrevista con DSports Radio, en la que también habló de Liverpool, Boca y River .\nY en esa línea, en el que el juego llamará a las victorias y, esas dos cosas en conjunto, convencerá al público de seguir cerca de la Celeste y Blanca, el volante enfatizó: \"Hay que trabajar para volver a generar esa conexión con la gente, ojalá que podamos lograrla nuevamente y que podamos seguir siendo exitosos”.\nEl surgido en Argentinos Juniors y que pasó por Boca antes de mudarse a Inglaterra (primero Brighton y luego llegó a los Reds) ya tiene dos Mundiales en la espalda y sabe le toca ser guía de los que vienen.\n“Sí, hoy, con 28 años, siento que tengo otro rol desde que llegué a la Selección. Yo no voy a cambiar mi manera de ser ni forzar nada, trato de ser el mismo de aquel que fue citado por primera vez\".\nTambién habló del recambio: \"Hay jóvenes con mucho talento y con orgullo de jugar en la selección, ellos nos hacen la vida bastante fácil”.\nY se detuvo puntualmente en dos jugadores: “ (Nico) Paz es un jugador con mucha calidad, labura mucho y es un buen chico. Me pone contento porque va a ser alguien que nos va a ayudar mucho. Y (Gianluca) Prestianni es un jugador que tiene uno contra uno y que es un enan",
+     "fuente": "Olé",
+     "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3854,19 +3898,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33b8f-e0q5G5tFrRtkG1gTHVzVpDbpR7w\"",
-   "modified": "Tue, 29 Dec 2026 17:30:07 GMT",
+   "etag": "W/\"33b8f-ODuAh2YIHNti7PvG5EDen8G58vI\"",
+   "modified": "Tue, 29 Dec 2026 17:38:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"240c-hiZ1WR2b6yN4SRAFXujBfZaE960\"",
+   "etag": "W/\"24ad-Gcjh1cFFIdUzg5b1CjJxsBz4baI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -3874,7 +3918,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "as": {
@@ -3882,7 +3926,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -3898,15 +3942,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5944-EsRfL4c/l1XiSgkW0iCBYAtZhA4\"",
+   "etag": "W/\"5941-4HNDTK1f9PaSJHD0IsgkDtBlWAo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3914,7 +3958,7 @@
    "modified": "Tue, 29 Dec 2026 17:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3922,23 +3966,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"123d3-tdXwhT1rH+Px2d0pJkKN15++orQ\"",
-   "modified": "Tue, 29 Dec 2026 17:30:00 GMT",
+   "etag": "W/\"123d3-aIn1FVNt11GC4jXf/JKeL4sF/hY\"",
+   "modified": "Tue, 29 Dec 2026 17:36:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76b26-1uT8qSo0xjPyffSbLgT9sGPSnH0\"",
-   "modified": "Tue, 29 Dec 2026 17:29:44 GMT",
+   "etag": "W/\"76b26-71O4YwxqpRyL3wlXvaE+3bZPnKY\"",
+   "modified": "Tue, 29 Dec 2026 17:37:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:30:45Z",
+   "last_try_at": "2026-12-29T17:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4381,7 +4425,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 42,
+    "clasificacion": 43,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -6126,11 +6170,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Contratiempo para Cristiano Ronaldo",
-   "at": "2026-12-27T17:30:55Z",
-   "status": "descartada"
-  },
   {
    "title": "El blooper del arquero de Al Nassr en la Champions League de Asia",
    "at": "2026-12-27T17:50:33Z",
@@ -9365,6 +9404,26 @@
    "title": "Paolo Maldini incluye en su once histórico a cuatro cracks del Barça",
    "at": "2026-12-29T17:30:45Z",
    "status": "descartada"
+  },
+  {
+   "title": "Mac Allister no se olvida del fútbol argentino: \"A Liverpool lo comparo con Boca\" y qué equipo inglés sería como River",
+   "at": "2026-12-29T17:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La postura de Independiente Rivadavia ante el interés de River por Alex Arce: \"Quizá es lo que le falte...\"",
+   "at": "2026-12-29T17:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
+   "at": "2026-12-29T17:40:38Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
+   "at": "2026-12-29T17:40:34Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
