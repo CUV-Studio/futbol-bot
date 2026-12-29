@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-29T21:52:54Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066796,
+  "ia_costo_lista_usd": 0.072226,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 92
+  "news_classified": 95
  },
  "tasks": {
   "maintenance": {
@@ -279,12 +279,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-29T22:20:29Z",
+   "last_poll_at": "2026-12-29T22:40:39Z",
    "kickoff_utc": "2026-12-29T20:15:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Everton",
    "away": "Manchester City",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-29T22:40:39Z",
    "previa": "PUBLISHED",
    "post": "PENDING",
    "date_py": "2026-12-29",
@@ -2036,153 +2036,241 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "POST:10002494177": {
    "dedupe_key": "POST:10002494177",
    "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-29T22:40:51Z",
+   "updated_at": "2026-12-29T22:41:18Z",
+   "title": "Hull City 0-5 Leeds United",
    "priority_score": 60,
-   "expires_at": "2026-12-30T03:40:41Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002494177",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-30T03:40:41Z",
-    "title": "Hull City 0-5 Leeds United",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494177,
-     "status": "FT",
-     "kickoff_utc": "2026-12-29T19:30:00Z",
-     "hora_py": "16:30",
-     "fecha_py": "martes 29/12",
-     "date_py": "2026-12-29",
-     "venue": "The MKM Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 18",
-      "season": "2026-2027",
-      "country": "England"
+   "expires_at": "2026-12-30T03:40:41Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Leeds United 5-0 Hull City",
+      "cuerpo": "Goleada contundente como visitante por la Fecha 18 de la English Premier League en The MKM Stadium.",
+      "dato_destacado": "0-5"
      },
-     "home": {
-      "id": 133617,
-      "name": "Hull City",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
+     {
+      "titulo": "Los goles del triunfo",
+      "cuerpo": "Calvert-Lewin abrió la cuenta de penal y la visita liquidó con tantos de Justin y Elvedi en el primer tiempo.",
+      "dato_destacado": null
      },
-     "away": {
-      "id": 133635,
-      "name": "Leeds United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+     {
+      "titulo": "Leeds dominó las llegadas",
+      "cuerpo": "El equipo visitante registró 4 tiros al arco frente a 1 intento de Hull City durante el encuentro.",
+      "dato_destacado": "4-1"
      },
-     "goals": {
-      "home": 0,
-      "away": 5
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "5",
-       "type": "penalty",
-       "player": "Dominic Calvert-Lewin",
-       "team": "away"
-      },
-      {
-       "minute": "37",
-       "type": "goal",
-       "player": "James Justin",
-       "team": "away"
-      },
-      {
-       "minute": "40",
-       "type": "goal",
-       "player": "Nico Elvedi",
-       "team": "away",
-       "assist": "Sean Longstaff"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "25",
-       "player": "Sorba Thomas",
-       "team": "home"
-      }
-     ],
-     "stats": [
-      {
-       "label": "Tiros al arco",
-       "home": "1",
-       "away": "4",
-       "home_num": 1.0,
-       "away_num": 4.0
-      }
-     ],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 38,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 34,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 33,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 30,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Aston Villa",
-       "team_id": 133601,
-       "points": 28,
-       "played": 17,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "stats",
-      "tabla"
-     ]
+     {
+      "titulo": "Así marcha la tabla",
+      "cuerpo": "Arsenal lidera la competencia con 38 puntos, seguido por Manchester City con 34 unidades.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.",
+    "hashtags": [
+     "PremierLeague",
+     "LeedsUnited",
+     "HullCity",
+     "FútbolInglés",
+     "CalvertLewin"
+    ],
+    "datos_usados": [
+     "Hull City 0 - 5 Leeds United",
+     "Fecha 18 English Premier League",
+     "The MKM Stadium",
+     "Gol de penal de Dominic Calvert-Lewin al minuto 5",
+     "Gol de James Justin al minuto 37",
+     "Gol de Nico Elvedi con asistencia de Sean Longstaff al minuto 40",
+     "Tiros al arco: 1 para Hull City y 4 para Leeds United",
+     "Arsenal puntero con 38 puntos y Manchester City segundo con 34 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494177,
+    "status": "FT",
+    "kickoff_utc": "2026-12-29T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "martes 29/12",
+    "date_py": "2026-12-29",
+    "venue": "The MKM Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
     },
-    "n_slides": 4,
-    "meta": {
-     "fixture_id": 10002494177
-    }
-   }
+    "home": {
+     "id": 133617,
+     "name": "Hull City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
+    },
+    "away": {
+     "id": 133635,
+     "name": "Leeds United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+    },
+    "goals": {
+     "home": 0,
+     "away": 5
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "5",
+      "type": "penalty",
+      "player": "Dominic Calvert-Lewin",
+      "team": "away"
+     },
+     {
+      "minute": "37",
+      "type": "goal",
+      "player": "James Justin",
+      "team": "away"
+     },
+     {
+      "minute": "40",
+      "type": "goal",
+      "player": "Nico Elvedi",
+      "team": "away",
+      "assist": "Sean Longstaff"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "25",
+      "player": "Sorba Thomas",
+      "team": "home"
+     }
+    ],
+    "stats": [
+     {
+      "label": "Tiros al arco",
+      "home": "1",
+      "away": "4",
+      "home_num": 1.0,
+      "away_num": 4.0
+     }
+    ],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 38,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 34,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 33,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 30,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Aston Villa",
+      "team_id": 133601,
+      "points": 28,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "stats",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #LeedsUnited #HullCity #FútbolInglés #CalvertLewin\n\n📷 Foto (editada): dom fellowes from UK (CC BY 2.0) · Wikimedia Commons",
+   "caption_fb": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #LeedsUnited #HullCity\n\n📷 Foto (editada): dom fellowes from UK (CC BY 2.0) · Wikimedia Commons",
+   "ref": "72A5",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/1-1798584057.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/2-1798584059.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/3-1798584060.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/4-1798584062.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18141232234651712",
+    "18141232252651712",
+    "18141232270651712",
+    "18141232291651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-29",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "72a578362993",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-29T22:41:04Z",
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3850,19 +3938,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"30558-L824I5WLUpac3udLklKuRslXREE\"",
-   "modified": "Tue, 29 Dec 2026 22:26:40 GMT",
+   "etag": "W/\"2f194-4roFiQDaBPbWd9MH3IZf339XVV8\"",
+   "modified": "Tue, 29 Dec 2026 22:38:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2635-aAojD7o/iVX3/tfB33v1W++pV1E\"",
+   "etag": "W/\"249b-GFwTuR/bzJwSIUylG+GbhsAj+wk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "marca": {
@@ -3870,15 +3958,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ca0e-5Gl/JwKHM05hLa8aWoGG4tRyrNY\"",
+   "etag": "W/\"cb12-QxM1qdIp60icMLZqsYLjQrrUkVM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "espn": {
@@ -3894,7 +3982,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "as_int": {
@@ -3902,7 +3990,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3910,7 +3998,7 @@
    "modified": "Tue, 29 Dec 2026 22:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "bbc": {
@@ -3918,23 +4006,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11325-cYJH9yM67DKeOkoygCVb/mx1vRs\"",
-   "modified": "Tue, 29 Dec 2026 22:29:11 GMT",
+   "etag": "W/\"11325-Qsb/1Y8gBHeocDi8x77nYAe7UOs\"",
+   "modified": "Tue, 29 Dec 2026 22:40:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b2aa-Ux96R4Eus3zHkhEe3A4EPvMHbIM\"",
-   "modified": "Tue, 29 Dec 2026 22:28:19 GMT",
+   "etag": "W/\"8b1cd-PFBRbupNvOcmBbJIUXLi/6S5oi0\"",
+   "modified": "Tue, 29 Dec 2026 22:38:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:30:44Z",
+   "last_try_at": "2026-12-29T22:40:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4377,11 +4465,11 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 63,
+    "clasificacion": 64,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
-    "redaccion": 8
+    "redaccion": 9
    }
   },
   "agotado": {},
@@ -4646,49 +4734,6 @@
   }
  ],
  "ai_cache": {
-  "b188e5641ad7382006297c35c868dfeac147d7e8": {
-   "at": "2026-12-22T00:11:14.356828+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "16 goles en la jornada",
-      "cuerpo": "Ayer se jugaron 6 partidos en las ligas que seguimos y se gritaron 16 tantos en total.",
-      "dato_destacado": "16 goles"
-     },
-     {
-      "titulo": "El partidazo en Inglaterra",
-      "cuerpo": "El encuentro con más goles fue el Arsenal 3-2 Manchester United por la English Premier League.",
-      "dato_destacado": "Arsenal 3-2 Manchester United"
-     },
-     {
-      "titulo": "La mayor goleada del día",
-      "cuerpo": "La victoria más amplia se dio con el Brighton and Hove Albion 4-0 Ipswich Town en la misma liga.",
-      "dato_destacado": "4-0"
-     },
-     {
-      "titulo": "Los partidos sin ganador",
-      "cuerpo": "Durante toda la fecha se registraron un total de 2 empates entre los equipos.",
-      "dato_destacado": "2 empates"
-     }
-    ],
-    "caption": "16 goles en 6 partidos dejó la jornada de ayer en las ligas que seguimos.\nEl duelo con más gritos fue el Arsenal 3-2 Manchester United y la mayor diferencia la marcó el Brighton and Hove Albion al vencer 4-0 al Ipswich Town.",
-    "hashtags": [
-     "Arsenal",
-     "ManchesterUnited",
-     "Brighton",
-     "IpswichTown",
-     "EnglishPremierLeague",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Ayer se jugaron 6 partidos con 16 goles",
-     "Arsenal 3-2 Manchester United fue el de más goles",
-     "Brighton and Hove Albion 4-0 Ipswich Town fue la victoria más amplia",
-     "Hubo 2 empates"
-    ]
-   }
-  },
   "a8d892d87f400bf6362fadbe462e9a486fcff5ae": {
    "at": "2026-12-22T11:04:04.488648+00:00",
    "pieza": {
@@ -6099,15 +6144,56 @@
      "Brighton en el puesto 3 con 33 puntos"
     ]
    }
+  },
+  "d7c8412661a31124d2aa7e3041671b39590c0e63": {
+   "at": "2026-12-29T22:40:51.613221+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Leeds United 5-0 Hull City",
+      "cuerpo": "Goleada contundente como visitante por la Fecha 18 de la English Premier League en The MKM Stadium.",
+      "dato_destacado": "0-5"
+     },
+     {
+      "titulo": "Los goles del triunfo",
+      "cuerpo": "Calvert-Lewin abrió la cuenta de penal y la visita liquidó con tantos de Justin y Elvedi en el primer tiempo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Leeds dominó las llegadas",
+      "cuerpo": "El equipo visitante registró 4 tiros al arco frente a 1 intento de Hull City durante el encuentro.",
+      "dato_destacado": "4-1"
+     },
+     {
+      "titulo": "Así marcha la tabla",
+      "cuerpo": "Arsenal lidera la competencia con 38 puntos, seguido por Manchester City con 34 unidades.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.",
+    "hashtags": [
+     "PremierLeague",
+     "LeedsUnited",
+     "HullCity",
+     "FútbolInglés",
+     "CalvertLewin"
+    ],
+    "datos_usados": [
+     "Hull City 0 - 5 Leeds United",
+     "Fecha 18 English Premier League",
+     "The MKM Stadium",
+     "Gol de penal de Dominic Calvert-Lewin al minuto 5",
+     "Gol de James Justin al minuto 37",
+     "Gol de Nico Elvedi con asistencia de Sean Longstaff al minuto 40",
+     "Tiros al arco: 1 para Hull City y 4 para Leeds United",
+     "Arsenal puntero con 38 puntos y Manchester City segundo con 34 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "Del Ascenso a Europa sin escalas: el nuevo caso que integra una lista selecta",
-   "at": "2026-12-27T22:36:09Z",
-   "status": "descartada"
-  },
   {
    "title": "Dakar: El rally-raid más difícil del mundo retorna a África tras dos décadas",
    "at": "2026-12-27T22:40:59Z",
@@ -9397,6 +9483,41 @@
    "title": "Estas son las estrellas del futuro: Havryluak, Jan, Bagayoko, Álvaro Martínez...",
    "at": "2026-12-29T22:30:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "Video: el golazo de Taty Castellanos en el triunfo de West Ham ante Southampton",
+   "at": "2026-12-29T22:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El inesperado respaldo de Ander Herrera para uno de los refuerzos que quiere Boca",
+   "at": "2026-12-29T22:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El puesto a reforzar que es prioridad en Independiente",
+   "at": "2026-12-29T22:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "at": "2026-12-29T22:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Trent fue la llave de Thiago",
+   "at": "2026-12-29T22:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca o River: ¿quién tuvo mejor año?",
+   "at": "2026-12-29T22:40:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marmoush scores but Tottenham held at home by Brighton",
+   "at": "2026-12-29T22:40:39Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10097,7 +10218,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-29",
-   "n": 1
+   "n": 2
   }
  },
  "news_pending": [
