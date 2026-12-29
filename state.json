@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T07:20:36Z",
+ "updated_at": "2026-12-29T07:30:43Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.005131,
+  "ia_costo_lista_usd": 0.005801,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 10
+  "news_classified": 11
  },
  "tasks": {
   "maintenance": {
@@ -4235,19 +4235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2635c-Q3AmyWLdHThNVL0+JCGTTYApBkc\"",
-   "modified": "Tue, 29 Dec 2026 07:19:20 GMT",
+   "etag": "W/\"2635c-IwhvNdf9T7xhWkmdk9Zh4QHoCSk\"",
+   "modified": "Tue, 29 Dec 2026 07:28:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-WG8bUN0HhGagAQhSL4WLqBKrTQE\"",
+   "etag": "W/\"2249-joZKhS6gbJVNDcj3QWR/RufR+gQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "marca": {
@@ -4255,15 +4255,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"ccef-1+NtqSPgqz41oxBJJlWOemVIj4I\"",
+   "etag": "W/\"ccef-oCdyWNgDxET/oTO6H9PutUcgY7s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "espn": {
@@ -4279,7 +4279,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "as_int": {
@@ -4287,15 +4287,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8acefadbdf072a1695893db1f9b65071\"",
-   "modified": "Tue, 29 Dec 2026 07:00:42 GMT",
+   "etag": "W/\"057ac5405e68df5efdcc49a44e18fa21\"",
+   "modified": "Tue, 29 Dec 2026 07:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4303,23 +4303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-PEWR21Zr/mzHkamZdKimjaBMKp4\"",
-   "modified": "Tue, 29 Dec 2026 07:16:19 GMT",
+   "etag": "W/\"c60f-fspD81+KzASJ6XZ37ShUfwAg13U\"",
+   "modified": "Tue, 29 Dec 2026 07:28:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"827c2-soDg5P2jBuJ0YItjdpihv4MOFIk\"",
-   "modified": "Tue, 29 Dec 2026 07:16:41 GMT",
+   "etag": "W/\"827c2-B7fHBUdLq7sMT4/uiR84n4MfNjI\"",
+   "modified": "Tue, 29 Dec 2026 07:28:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T07:20:29Z",
+   "last_try_at": "2026-12-29T07:30:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 80,
+    "clasificacion": 81,
     "redaccion": 21
    },
    "gemini-3.8-flash": {
@@ -6493,11 +6493,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
-   "at": "2026-12-27T07:24:23Z",
-   "status": "descartada"
-  },
   {
    "title": "Los cedidos del Athletic no salen en la escena y toca buscar una solución",
    "at": "2026-12-27T08:10:46Z",
@@ -9361,6 +9356,21 @@
   {
    "title": "The Welshman trying to improve world's second-worst team",
    "at": "2026-12-29T07:20:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"La marca Athletic fue pionera hace 25 años\"",
+   "at": "2026-12-29T07:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic de Terzic entrena los días de Nochevieja y Año Nuevo",
+   "at": "2026-12-29T07:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Ese es el problema que tiene ahora Vinicius\"",
+   "at": "2026-12-29T07:30:37Z",
    "status": "descartada"
   }
  ],
