@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-29T22:41:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.072226,
+  "ia_costo_lista_usd": 0.076203,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 95
+  "news_classified": 97
  },
  "tasks": {
   "maintenance": {
@@ -81,7 +81,7 @@
    "last_attempt_at": null
   },
   "relato_1_20": {
-   "last_done_date_py": "2026-12-22",
+   "last_done_date_py": "2026-12-29",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -96,7 +96,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-28",
+   "last_done_date_py": "2026-12-29",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2268,120 +2268,249 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "POST:10002494173": {
+   "dedupe_key": "POST:10002494173",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-29T23:03:01Z",
+   "updated_at": "2026-12-29T23:03:16Z",
+   "title": "Everton 0-0 Manchester City",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-30T04:40:39Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Everton 0 - 0 Manchester City",
+      "cuerpo": "Empate sin goles en el Hill Dickinson Stadium por la Fecha 18.",
+      "dato_destacado": "0-0"
+     },
+     {
+      "titulo": "Así quedó la tabla",
+      "cuerpo": "Manchester City quedó en el puesto 2 con 34 puntos tras 17 partidos.",
+      "dato_destacado": "Puesto 2"
+     }
+    ],
+    "caption": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.",
+    "hashtags": [
+     "ManchesterCity",
+     "Everton",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra"
+    ],
+    "datos_usados": [
+     "Everton 0 - 0 Manchester City",
+     "Estadio Hill Dickinson Stadium",
+     "Manchester City puesto 2 con 34 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494173,
+    "status": "FT",
+    "kickoff_utc": "2026-12-29T20:15:00Z",
+    "hora_py": "17:15",
+    "fecha_py": "martes 29/12",
+    "date_py": "2026-12-29",
+    "venue": "Hill Dickinson Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133615,
+     "name": "Everton",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+    },
+    "away": {
+     "id": 133613,
+     "name": "Manchester City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "goals": {
+     "home": 0,
+     "away": 0
+    },
+    "penalties": null,
+    "women": false,
+    "events": [],
+    "yellows": [
+     {
+      "minute": "23",
+      "player": "Jérémy Doku",
+      "team": "away"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 38,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 34,
+      "played": 17,
+      "highlight": true
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 33,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 30,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Aston Villa",
+      "team_id": 133601,
+      "points": 28,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #Everton #PremierLeague #FútbolInglés #Inglaterra",
+   "caption_fb": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #Everton #PremierLeague",
+   "ref": "AE03",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494173/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494173/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494173/1-1798585384.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494173/2-1798585385.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18141237655651712",
+    "18141237676651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-29",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "ae036294fa6c",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-29T23:03:07Z",
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
   {
-   "dedupe_key": "POST:10002494173",
-   "pillar": "POST_PARTIDO",
-   "priority_score": 100,
-   "expires_at": "2026-12-30T04:40:39Z",
-   "high": true,
+   "dedupe_key": "RELATO:ronaldinho-casi-united-2003:2026-12-29",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 45,
+   "expires_at": "2026-12-30T02:00:00Z",
+   "high": false,
    "candidate": {
-    "dedupe_key": "POST:10002494173",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 100,
-    "expires_at": "2026-12-30T04:40:39Z",
-    "title": "Everton 0-0 Manchester City",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
+    "dedupe_key": "RELATO:ronaldinho-casi-united-2003:2026-12-29",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 45,
+    "expires_at": "2026-12-30T02:00:00Z",
+    "title": "Ronaldinho pudo ser del Manchester United",
+    "high": false,
+    "topic_key": "ronaldinho-casi-united-2003",
+    "entity": "jugador-ronaldinho",
+    "template": "historia",
     "data": {
-     "fixture_id": 10002494173,
-     "status": "FT",
-     "kickoff_utc": "2026-12-29T20:15:00Z",
-     "hora_py": "17:15",
-     "fecha_py": "martes 29/12",
-     "date_py": "2026-12-29",
-     "venue": "Hill Dickinson Stadium",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 18",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133615,
-      "name": "Everton",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-     },
-     "away": {
-      "id": 133613,
-      "name": "Manchester City",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-     },
-     "goals": {
-      "home": 0,
-      "away": 0
-     },
-     "penalties": null,
-     "women": false,
-     "events": [],
-     "yellows": [
-      {
-       "minute": "23",
-       "player": "Jérémy Doku",
-       "team": "away"
-      }
+     "formato": "relato",
+     "serie": "casi",
+     "serie_label": "Casi fichó",
+     "tema": "Ronaldinho pudo ser del Manchester United",
+     "gancho": "En 2003 dos gigantes lo querían. Ganó Barcelona",
+     "pregunta": "¿Cómo habría sido Ronaldinho en la Premier League?",
+     "facts": [
+      "Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.",
+      "En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.",
+      "Fue elegido Jugador FIFA del Año en 2004 y 2005, y ganó el Balón de Oro 2005.",
+      "El 19 de noviembre de 2005 le hizo 2 goles al Real Madrid en el 3-0 y el público local lo aplaudió.",
+      "El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League."
      ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 38,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 34,
-       "played": 17,
-       "highlight": true
-      },
-      {
-       "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 33,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 30,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Aston Villa",
-       "team_id": 133601,
-       "points": 28,
-       "played": 17,
-       "highlight": false
-      }
+     "titulos": [
+      "La vidriera de París",
+      "La pulseada",
+      "El mejor del mundo",
+      "Aplaudido en el Bernabéu",
+      "La Champions"
      ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "tabla"
-     ]
+     "fuente": "Wikipedia",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Ronaldinho",
+      "https://en.wikipedia.org/wiki/Ronaldinho",
+      "https://en.wikipedia.org/wiki/Ronaldinho",
+      "https://en.wikipedia.org/wiki/Ronaldinho",
+      "https://en.wikipedia.org/wiki/Ronaldinho"
+     ],
+     "fecha_datos": "",
+     "foto": "Ronaldinho",
+     "equipo": null,
+     "equipos": [],
+     "entity": "jugador-ronaldinho",
+     "fondos": [
+      "Camp Nou",
+      "Ronaldinho Barcelona",
+      "Parc des Princes"
+     ],
+     "topic_key": "ronaldinho-casi-united-2003"
     },
-    "n_slides": 2,
-    "meta": {
-     "fixture_id": 10002494173
-    }
+    "n_slides": 7,
+    "meta": {}
    }
   }
  ],
@@ -4052,19 +4181,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cca4-FE3NDwz5nFqlLhS4/HTh1VhoHD8\"",
-   "modified": "Tue, 29 Dec 2026 22:49:54 GMT",
+   "etag": "W/\"2cca4-4TNhqppVtg3QMQDMFtxsrvXhfNo\"",
+   "modified": "Tue, 29 Dec 2026 22:55:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"249b-bsT/11yaavCnGYBtAp6GjMIZ8rs\"",
+   "etag": "W/\"24ce-Bvj2w4YIcpyHjtl61E6eTC5bRuM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "marca": {
@@ -4072,15 +4201,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cb1b-Lc03YYLaU3fnz2jLJeAqAciWms0\"",
+   "etag": "W/\"c935-uuDvq+FGH/YwQp946LVYTePryKY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "espn": {
@@ -4096,23 +4225,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"49f6-bE5noDgHxAqdMbp0LGT/egnpygs\"",
+   "etag": "W/\"48e5-ALX5FScW1AvQVy5gUbKL7urShUU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"dd8385a98ae2d15be33f4e7eeecc15b9\"",
-   "modified": "Tue, 29 Dec 2026 22:30:12 GMT",
+   "etag": "W/\"b09362095f369fb49e7667fe8f05afa4\"",
+   "modified": "Tue, 29 Dec 2026 23:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "bbc": {
@@ -4120,23 +4249,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11325-NqCS35bc5l1N2TMYh36ji7qw5D4\"",
-   "modified": "Tue, 29 Dec 2026 22:50:33 GMT",
+   "etag": "W/\"10350-s4H/2eguSsNXEwfM3FVl4T8BsIU\"",
+   "modified": "Tue, 29 Dec 2026 22:59:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bb90-/R29121oCy/N2IdY+/UUeehZRdg\"",
-   "modified": "Tue, 29 Dec 2026 22:47:24 GMT",
+   "etag": "W/\"8b15e-tD26HWFQdpcBFoVUZDLLbBNYx4o\"",
+   "modified": "Tue, 29 Dec 2026 22:59:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:50:59Z",
+   "last_try_at": "2026-12-29T23:01:09Z",
    "alerted": false
   },
   "apf_news": {
@@ -4579,11 +4708,11 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 64,
-    "redaccion": 3
+    "clasificacion": 65,
+    "redaccion": 5
    },
    "gemini-3.8-flash": {
-    "redaccion": 9
+    "redaccion": 15
    }
   },
   "agotado": {},
@@ -4848,37 +4977,6 @@
   }
  ],
  "ai_cache": {
-  "a8d892d87f400bf6362fadbe462e9a486fcff5ae": {
-   "at": "2026-12-22T11:04:04.488648+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Recoleta 2027",
-      "cuerpo": "El plantel se mueve pensando en el futuro con la llegada de nuevas caras.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Mercado activo",
-      "cuerpo": "Recoleta presenta a nuevos jugadores para el 2027 según D10.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Recoleta presenta a nuevos jugadores para el 2027. El club se mueve en el mercado de pases de cara a la próxima…\ntemporada.",
-    "hashtags": [
-     "Recoleta",
-     "MercadoDePases",
-     "FútbolParaguayo",
-     "Fútbol",
-     "Refuerzos",
-     "Deportes"
-    ],
-    "datos_usados": [
-     "Recoleta presenta a nuevos jugadores para el 2027",
-     "Información de D10"
-    ]
-   }
-  },
   "3679894c73b3631ac8ba7398f77bc73647ff3be3": {
    "at": "2026-12-22T14:02:12.391480+00:00",
    "pieza": {
@@ -6304,15 +6402,41 @@
      "Arsenal puntero con 38 puntos y Manchester City segundo con 34 puntos"
     ]
    }
+  },
+  "51afd212f00a8a5a51747f4505d27a50b25c5456": {
+   "at": "2026-12-29T23:03:01.044537+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Everton 0 - 0 Manchester City",
+      "cuerpo": "Empate sin goles en el Hill Dickinson Stadium por la Fecha 18.",
+      "dato_destacado": "0-0"
+     },
+     {
+      "titulo": "Así quedó la tabla",
+      "cuerpo": "Manchester City quedó en el puesto 2 con 34 puntos tras 17 partidos.",
+      "dato_destacado": "Puesto 2"
+     }
+    ],
+    "caption": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.",
+    "hashtags": [
+     "ManchesterCity",
+     "Everton",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra"
+    ],
+    "datos_usados": [
+     "Everton 0 - 0 Manchester City",
+     "Estadio Hill Dickinson Stadium",
+     "Manchester City puesto 2 con 34 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "Mauro Icardi reveló el sexo del hijo que espera junto a la China Suárez",
-   "at": "2026-12-27T23:00:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Should Arsenal's goal have been ruled out for handball?",
    "at": "2026-12-27T23:05:41Z",
@@ -9617,6 +9741,36 @@
    "title": "Marmoush scores but Tottenham held at home by Brighton",
    "at": "2026-12-29T22:40:39Z",
    "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Everton vs Manchester City, jornada 18 de Premier League",
+   "at": "2026-12-29T23:01:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Diez años de prisión por amenazas a la familia de Di María",
+   "at": "2026-12-29T23:01:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Más de mil aficionados dan la bienvenida a Coudet",
+   "at": "2026-12-29T23:01:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Prestianni reina en Lisboa",
+   "at": "2026-12-29T23:01:13Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Everton left to rue missed chances in goalless draw against Man City",
+   "at": "2026-12-29T23:01:09Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así queda la clasificación de la Premier tras empatar el Manchester City",
+   "at": "2026-12-29T23:01:09Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10317,7 +10471,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-29",
-   "n": 2
+   "n": 3
   }
  },
  "news_pending": [
