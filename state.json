@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:20:35Z",
+ "updated_at": "2026-12-29T11:30:47Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.017591,
+  "ia_costo_lista_usd": 0.018382,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 25
+  "news_classified": 26
  },
  "tasks": {
   "maintenance": {
@@ -4386,19 +4386,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"272b1-tHwDDLFocgeQCxyjlwMZooYTIvE\"",
-   "modified": "Tue, 29 Dec 2026 11:17:05 GMT",
+   "etag": "W/\"272b1-2jW/p+BZKyfXX3Jt7OPLelq15iE\"",
+   "modified": "Tue, 29 Dec 2026 11:22:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2228-MEv2hUW4K57oZC6xKK19ObFYxpc\"",
+   "etag": "W/\"2228-lYPONSYYlfVR2a6+zOqyq05Ym+A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "marca": {
@@ -4406,15 +4406,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c3f3-ydZE1n1+6A9QGpfWjOvb+y9gHMk\"",
+   "etag": "W/\"c577-0ODJy2LpWaQpGJppjj6iPR/eqrg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "espn": {
@@ -4430,15 +4430,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5ae5-raK00GHl2CiXrrEU0upc8a1EIeQ\"",
+   "etag": "W/\"5ae5-B05MFFr5PfxPTXLz9GWX4QWXS3A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4446,7 +4446,7 @@
    "modified": "Tue, 29 Dec 2026 11:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4454,23 +4454,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-zGmGJG24/U3yZv5SjN2leiwo4E4\"",
-   "modified": "Tue, 29 Dec 2026 11:20:16 GMT",
+   "etag": "W/\"c60f-6UkybYujcMd1rert+w1RLX0eqfc\"",
+   "modified": "Tue, 29 Dec 2026 11:26:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e0bc-NUQ4z9O0y4XukoEj8UoGijSXiKo\"",
-   "modified": "Tue, 29 Dec 2026 11:16:00 GMT",
+   "etag": "W/\"80260-oK82vSVyL+p9zbWHyxNjwCr+J0M\"",
+   "modified": "Tue, 29 Dec 2026 11:27:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:20:32Z",
+   "last_try_at": "2026-12-29T11:30:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -4913,7 +4913,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 11,
+    "clasificacion": 12,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -9646,6 +9646,16 @@
   {
    "title": "Montero, caso abierto",
    "at": "2026-12-29T11:20:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El milagro sin precedentes que necesita el Ceuta: solo un 22,85% de opciones de salvación",
+   "at": "2026-12-29T11:30:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Juventud Torremolinos acuerda con Las Palmas la cesión de Arvelo",
+   "at": "2026-12-29T11:30:40Z",
    "status": "descartada"
   }
  ],
