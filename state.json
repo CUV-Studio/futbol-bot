@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T16:50:50Z",
+ "updated_at": "2026-12-29T17:01:05Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 56
  },
  "tasks": {
@@ -36,7 +36,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-28",
+   "last_done_date_py": "2026-12-29",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -86,7 +86,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-28",
+   "last_done_date_py": "2026-12-29",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2082,9 +2082,174 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "MONITOR:guarani:fichajes:20261229": {
+   "dedupe_key": "MONITOR:guarani:fichajes:20261229",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-29T17:00:58Z",
+   "updated_at": "2026-12-29T17:01:01Z",
+   "title": "Guaraní va presentando a sus refuerzos",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-30T07:00:58Z",
+   "topic_key": "py-guarani-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Guaraní va presentando a sus refuerzos",
+      "cuerpo": "Guaraní va presentando a sus refuerzos (D10)",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "🚨 GUARANÍ VA PRESENTANDO A SUS REFUERZOS\n⚠️ RUMOR, SIN CONFIRMAR\n\nGuaraní va presentando a sus refuerzos (D10)\nMatías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10",
+    "hashtags": [
+     "guarani",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Guaraní va presentando a sus refuerzos",
+    "facts": [
+     "Guaraní va presentando a sus refuerzos (D10)",
+     "Matías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "alerta",
+    "fuente": "ABC Color y D10",
+    "link": "",
+    "equipo": "Guaraní",
+    "carpeta_fotos": "",
+    "etiqueta": "Alerta de mercado",
+    "topic_key": "py-guarani-fichajes",
+    "alerta": {
+     "estado": "rumor",
+     "cifra": "",
+     "fuentes": [
+      "ABC Color",
+      "D10"
+     ],
+     "protagonista": "Matías Almeida",
+     "clave": ""
+    },
+    "rumor": true,
+    "protagonistas": [],
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kb0YyMUlJRnBfZzNoWDdHNXB2SmVWMHpuQTk5UFc1Szd5TnlzendLUC1RZFNXX2Z3SGJxLTVOTkUyYnRHNDlZRkVsMTVqMUNYZlRwb0g3UnE5cEdybWlvZWVpLW94NFhhNzlhNWFMTkhCTEnSAYABQVVfeXFMTzMyOU9uaUdQUWlQN29mclNBU1hoZjgzWTNWUWN1RVI0SnI5TlpnVW9PSlZLVldQSDZYWTRxUWdpNFhWYVNmYVk1ckU5LVNUeHpDcVFDa0JzR2s2aENKX18yWEZFNDduLVNYNFRjMU5fWjdpRlU3eHRkbVBkTlVUdFo?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnRUc3ZZaHNFaTk2SkRLWlBVVEl2SGMyWV9fbm8yaklnRXhDeGhLTTVnd0otcktVd2l1TnNhMEROTXFfU2FlVFNmSktfeDBEU00wLWNadm8zZS0zZXdSblNBOENNSGlwanItR1VhWW0xLVZPMWV4bmdWYWhRVGlXU2NOVXNrZmNFYUxDbE43SlhZcTlDc1d1RF9wempXdjM0X3VQZFd6VHRiQTAtSU14QWo3bk1kY0syTTB0Wg?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "D10"
+    ]
+   },
+   "caption_ig": "🚨 GUARANÍ VA PRESENTANDO A SUS REFUERZOS\n⚠️ RUMOR, SIN CONFIRMAR\n\nGuaraní va presentando a sus refuerzos (D10)\nMatías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#guaraní #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): No machine-readable author provided. ChristianoMark25 assume (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "🚨 GUARANÍ VA PRESENTANDO A SUS REFUERZOS\n⚠️ RUMOR, SIN CONFIRMAR\n\nGuaraní va presentando a sus refuerzos (D10)\nMatías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#guaraní #fútbol #futbolparaguayo\n\n📷 Foto (editada): No machine-readable author provided. ChristianoMark25 assume (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "8ADF",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_guarani_fichajes_20261229/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/MONITOR-guarani-fichajes-20261229/1-1798563661.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "8adf1d6cd99c",
+   "approval_msg_id": 2015,
+   "approval_sent_at": "2026-12-29T17:01:05Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-29",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-29T18:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-29",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-29T18:30:00Z",
+    "title": "El Gol del Siglo",
+    "high": false,
+    "topic_key": "maradona-gol-del-siglo",
+    "entity": "maradona",
+    "template": "historia",
+    "data": {
+     "tema": "El Gol del Siglo",
+     "facts": [
+      "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+      "Diego Maradona hizo los dos goles de Argentina.",
+      "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA."
+     ],
+     "fuente": "FIFA - Copa Mundial 1986",
+     "foto": "Diego Maradona",
+     "equipo": null,
+     "equipos": [],
+     "entity": "maradona",
+     "formato": "dato",
+     "fondos": [
+      "Diego Maradona 1986",
+      "Estadio Azteca 1986",
+      "1986 FIFA World Cup Argentina England"
+     ],
+     "topic_key": "maradona-gol-del-siglo",
+     "serie": "verdad_o_mentira",
+     "etiqueta": "¿Verdad o mentira?",
+     "vom": {
+      "afirmacion": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+      "es_verdad": true
+     }
+    },
+    "n_slides": 4,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2106,7 +2271,8 @@
   "mundial-2026-48": "2026-12-26",
   "serie-a-perdio-brillo": "2026-12-26",
   "py-olimpia-fichajes": "2026-12-28",
-  "mundial-1930-primero": "2026-12-28"
+  "mundial-1930-primero": "2026-12-28",
+  "py-guarani-fichajes": "2026-12-29"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-28",
@@ -3688,19 +3854,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31b49-fC0uu8Me8UPZQTDErJq2Ro6/ay4\"",
-   "modified": "Tue, 29 Dec 2026 16:47:36 GMT",
+   "etag": "W/\"31b49-27QYZpHzpaI+VsUXuNf0Yh+ndmA\"",
+   "modified": "Tue, 29 Dec 2026 16:53:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-1en072EE9qdJQ4jw0uBF+W00YBI\"",
+   "etag": "W/\"2493-A3so1hELXdt5jAEhwPV/a/U+i7Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -3708,15 +3874,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c774-ZeILG53lOZJ2/0xMELNUIaOgpe8\"",
+   "etag": "W/\"c775-5whI7k2jcCN9mQrzvDonULVGydg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -3732,23 +3898,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5943-oz9OzoTTwlbHERZ3TjtCayJCTQU\"",
+   "etag": "W/\"5944-EsRfL4c/l1XiSgkW0iCBYAtZhA4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"20f615ea1a6e3da25efdb9782b529c42\"",
-   "modified": "Tue, 29 Dec 2026 16:30:15 GMT",
+   "etag": "W/\"004699c46e50dcf80975c42f0ed9aedb\"",
+   "modified": "Tue, 29 Dec 2026 17:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3756,23 +3922,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12357-dwZxEJSA6a5xLfRKZz+oq7yoSZo\"",
-   "modified": "Tue, 29 Dec 2026 16:46:28 GMT",
+   "etag": "W/\"12357-WdJiOOjbNlwC2DX7dAWlqqrvOaA\"",
+   "modified": "Tue, 29 Dec 2026 16:59:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76b26-hiossuNIShtcmfkDc/4kz/1X0iM\"",
-   "modified": "Tue, 29 Dec 2026 16:49:09 GMT",
+   "etag": "W/\"76b26-wTqEu3fkdqRIf93ELF22KKhA+EY\"",
+   "modified": "Tue, 29 Dec 2026 16:58:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T16:50:46Z",
+   "last_try_at": "2026-12-29T17:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -5960,11 +6126,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "La confesión de Lewandowski cuando vio a Lamine por primera vez: un secreto que vale oro",
-   "at": "2026-12-27T17:00:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Newell's: con un refuerzo, el primer día de entrenamiento de Berizzo",
    "at": "2026-12-27T17:10:46Z",
@@ -9158,6 +9319,16 @@
   {
    "title": "Aluko likely to lead Ipswich in next two games",
    "at": "2026-12-29T16:50:50Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El nuevo papel de Trent en el Real Madrid",
+   "at": "2026-12-29T17:00:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El PSG encuentra el jugador que necesita para su ataque en el Manchester United y no es Rashford",
+   "at": "2026-12-29T17:00:45Z",
    "status": "descartada"
   }
  ],
