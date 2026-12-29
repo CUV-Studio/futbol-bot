@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T22:42:01Z",
+ "updated_at": "2026-12-29T22:51:04Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 6,
@@ -279,14 +279,14 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-29T22:40:39Z",
+   "last_poll_at": "2026-12-29T22:50:52Z",
    "kickoff_utc": "2026-12-29T20:15:00Z",
    "status": "FT",
    "home": "Everton",
    "away": "Manchester City",
    "finished_seen_at": "2026-12-29T22:40:39Z",
    "previa": "PUBLISHED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-29",
    "data": {
     "fixture_id": 10002494173,
@@ -2270,7 +2270,121 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "POST:10002494173",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 100,
+   "expires_at": "2026-12-30T04:40:39Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "POST:10002494173",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 100,
+    "expires_at": "2026-12-30T04:40:39Z",
+    "title": "Everton 0-0 Manchester City",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002494173,
+     "status": "FT",
+     "kickoff_utc": "2026-12-29T20:15:00Z",
+     "hora_py": "17:15",
+     "fecha_py": "martes 29/12",
+     "date_py": "2026-12-29",
+     "venue": "Hill Dickinson Stadium",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 18",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133615,
+      "name": "Everton",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+     },
+     "away": {
+      "id": 133613,
+      "name": "Manchester City",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+     },
+     "goals": {
+      "home": 0,
+      "away": 0
+     },
+     "penalties": null,
+     "women": false,
+     "events": [],
+     "yellows": [
+      {
+       "minute": "23",
+       "player": "Jérémy Doku",
+       "team": "away"
+      }
+     ],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Arsenal",
+       "team_id": 133604,
+       "points": 38,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Manchester City",
+       "team_id": 133613,
+       "points": 34,
+       "played": 17,
+       "highlight": true
+      },
+      {
+       "rank": 3,
+       "team": "Brighton and Hove Albion",
+       "team_id": 133619,
+       "points": 33,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Liverpool",
+       "team_id": 133602,
+       "points": 30,
+       "played": 17,
+       "highlight": false
+      },
+      {
+       "rank": 5,
+       "team": "Aston Villa",
+       "team_id": 133601,
+       "points": 28,
+       "played": 17,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "tabla"
+     ]
+    },
+    "n_slides": 2,
+    "meta": {
+     "fixture_id": 10002494173
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3938,19 +4052,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f194-4roFiQDaBPbWd9MH3IZf339XVV8\"",
-   "modified": "Tue, 29 Dec 2026 22:38:53 GMT",
+   "etag": "W/\"2cca4-FE3NDwz5nFqlLhS4/HTh1VhoHD8\"",
+   "modified": "Tue, 29 Dec 2026 22:49:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"249b-GFwTuR/bzJwSIUylG+GbhsAj+wk\"",
+   "etag": "W/\"249b-bsT/11yaavCnGYBtAp6GjMIZ8rs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "marca": {
@@ -3958,15 +4072,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cb12-QxM1qdIp60icMLZqsYLjQrrUkVM\"",
+   "etag": "W/\"cb1b-Lc03YYLaU3fnz2jLJeAqAciWms0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "espn": {
@@ -3982,15 +4096,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"49f7-yMWjWN+oMH8LD1oHs3adi5YELkk\"",
+   "etag": "W/\"49f6-bE5noDgHxAqdMbp0LGT/egnpygs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3998,7 +4112,7 @@
    "modified": "Tue, 29 Dec 2026 22:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "bbc": {
@@ -4006,23 +4120,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11325-Qsb/1Y8gBHeocDi8x77nYAe7UOs\"",
-   "modified": "Tue, 29 Dec 2026 22:40:43 GMT",
+   "etag": "W/\"11325-NqCS35bc5l1N2TMYh36ji7qw5D4\"",
+   "modified": "Tue, 29 Dec 2026 22:50:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b1cd-PFBRbupNvOcmBbJIUXLi/6S5oi0\"",
-   "modified": "Tue, 29 Dec 2026 22:38:23 GMT",
+   "etag": "W/\"8bb90-/R29121oCy/N2IdY+/UUeehZRdg\"",
+   "modified": "Tue, 29 Dec 2026 22:47:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T22:40:39Z",
+   "last_try_at": "2026-12-29T22:50:59Z",
    "alerted": false
   },
   "apf_news": {
@@ -6194,21 +6308,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "Dakar: El rally-raid más difícil del mundo retorna a África tras dos décadas",
-   "at": "2026-12-27T22:40:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Colapinto tiene su mural, pero eso no fue todo: el detrás de escena de la última Peña FC43 del 2026",
-   "at": "2026-12-27T22:40:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Campeonato Nacional y Sudamericano de Rally 2027, con calendarios definidos",
-   "at": "2026-12-27T22:50:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Mauro Icardi reveló el sexo del hijo que espera junto a la China Suárez",
    "at": "2026-12-27T23:00:41Z",
