@@ -2672,13 +2672,13 @@
   "HIST:mundial-1930-primero:2026-12-28": {
    "dedupe_key": "HIST:mundial-1930-primero:2026-12-28",
    "pillar": "HISTORIA_DATO",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-29T00:00:49Z",
-   "updated_at": "2026-12-29T00:00:56Z",
+   "updated_at": "2026-12-29T00:20:55Z",
    "title": "El primer Mundial de la historia",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2026-12-29T01:30:00Z",
+   "expires_at": "2026-12-29T06:20:39Z",
    "topic_key": "mundial-1930-primero",
    "entity": "seleccion-uruguay",
    "template": "historia",
@@ -2761,14 +2761,19 @@
     "lacuadrapy"
    ],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18140932084651712",
+    "18140932108651712",
+    "18140932147651712",
+    "18140932165651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-28",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2780,11 +2785,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "31d0774d0955",
    "approval_msg_id": 2006,
    "approval_sent_at": "2026-12-29T00:01:05Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-29T00:20:39Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -10512,7 +10517,7 @@
    "last": "2026-12-28"
   }
  },
- "tg_update_offset": 960378665,
+ "tg_update_offset": 960378666,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -10728,7 +10733,7 @@
    "otro": 13
   },
   "bosquejo": {
-   "ok": 35,
+   "ok": 36,
    "foto": 1,
    "otro": 12
   },
