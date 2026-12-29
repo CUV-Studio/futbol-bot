@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T19:02:20Z",
+ "updated_at": "2026-12-29T19:11:27Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-29T17:21:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.051667,
+  "ia_costo_lista_usd": 0.052432,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 73
+  "news_classified": 74
  },
  "tasks": {
   "maintenance": {
@@ -1995,7 +1995,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2015,7 +2015,7 @@
    "fotos_preguntadas": [
     "Lionel Messi"
    ],
-   "errors": 0
+   "errors": 1
   },
   "PREVIA:10002494173": {
    "dedupe_key": "PREVIA:10002494173",
@@ -3769,19 +3769,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"329ff-/YWVLxQrXcU3y+4VloFDSZeW5PQ\"",
-   "modified": "Tue, 29 Dec 2026 18:54:06 GMT",
+   "etag": "W/\"335c3-c2r2rVw1ZSSSOu9Kssi2XQBsIPs\"",
+   "modified": "Tue, 29 Dec 2026 19:09:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2332-ntkoS3rAVY90p5VY/tqIYz1U0ys\"",
+   "etag": "W/\"21f0-CkXAR/BEJC6DoBeOoTf9QUtXwTE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "marca": {
@@ -3789,15 +3789,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c74e-Bivbg16A99C44VJIxhurBFtkTxU\"",
+   "etag": "W/\"c760-qvqAgmb7TJxxA6eekoSizDDmygo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "espn": {
@@ -3813,7 +3813,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "as_int": {
@@ -3821,7 +3821,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3829,7 +3829,7 @@
    "modified": "Tue, 29 Dec 2026 19:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "bbc": {
@@ -3837,23 +3837,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11243-XXyW6GPMbbSqWHMTXdTqicOpYSY\"",
-   "modified": "Tue, 29 Dec 2026 19:01:33 GMT",
+   "etag": "W/\"11e07-/M/hF1miS+HgJ6Tjr77pwf0D4gQ\"",
+   "modified": "Tue, 29 Dec 2026 19:10:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79c1a-Q+YKtzvyolXsMiUc5L1/ZFA5dFg\"",
-   "modified": "Tue, 29 Dec 2026 19:00:51 GMT",
+   "etag": "W/\"7c104-PIbhJ/7SH7AJtTLvf5ebZxDdKgQ\"",
+   "modified": "Tue, 29 Dec 2026 19:08:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T19:02:17Z",
+   "last_try_at": "2026-12-29T19:11:12Z",
    "alerted": false
   },
   "apf_news": {
@@ -3873,7 +3873,7 @@
   "breaker:NOTICIA": "2026-12-27T03:20:23Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-28T20:20:58Z",
+  "meta_rate_limit": "2026-12-29T19:11:12Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -4296,7 +4296,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 51,
+    "clasificacion": 53,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -6018,7 +6018,7 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-28T21:41:10Z",
+ "publish_blocked_until": "2026-12-29T19:21:12Z",
  "recent_titles": [
   {
    "title": "Andreeva aplastó a Sabalenka, se quedó con una fortuna en una exhibición y avisó: \"Quiero mucho más\"",
@@ -9244,6 +9244,26 @@
    "title": "Iraola visita mañana a Emery con un Liverpool mermado por la gripe",
    "at": "2026-12-29T19:00:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "Francisco Arce y el posible retorno de Derlis González a la Toldería",
+   "at": "2026-12-29T19:11:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La primera foto de Diego Martínez en su nuevo equipo tras la salida de Huracán",
+   "at": "2026-12-29T19:11:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La inesperada comparación de Verstappen con una estrella del ciclismo y su nueva crítica a la Fórmula 1",
+   "at": "2026-12-29T19:11:15Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los amistosos de pretemporada que jugará Independiente",
+   "at": "2026-12-29T19:11:12Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9941,34 +9961,9 @@
    "n": 3
   }
  },
- "news_pending": [
-  {
-   "title": "Guaraní presenta a sus nuevas figuras, a la espera de Derlis González",
-   "at": "2026-12-29T13:10:33Z",
-   "feeds": [
-    "abc_deportes"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Guaraní",
-    "Derlis González"
-   ],
-   "item": {
-    "feed": "abc_deportes",
-    "title": "Guaraní presenta a sus nuevas figuras, a la espera de Derlis González",
-    "link": "https://www.abc.com.py/deportes/futbol/guarani/2026/12/29/guarani-presenta-a-sus-nuevas-figuras-a-la-espera-de-derlis-gonzalez/",
-    "canonical": "https://www.abc.com.py/deportes/futbol/guarani/2026/12/29/guarani-presenta-a-sus-nuevas-figuras-a-la-espera-de-derlis-gonzalez",
-    "summary": "",
-    "published": "2026-12-29T13:05:33Z",
-    "trusted": false,
-    "weight": 1.2
-   }
-  }
- ],
+ "news_pending": [],
  "rate_limit_hits": [
-  "2026-12-28T20:20:58Z",
-  "2026-12-28T20:41:10Z"
+  "2026-12-29T19:11:12Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
