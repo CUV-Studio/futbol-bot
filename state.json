@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T17:22:20Z",
+ "updated_at": "2026-12-29T17:30:59Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-29T17:21:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.038738,
+  "ia_costo_lista_usd": 0.040602,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 58
+  "news_classified": 62
  },
  "tasks": {
   "maintenance": {
@@ -3820,24 +3820,53 @@
     "topic": "mundial-1930-primero",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "MONITOR:guarani:fichajes:20261229",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Guaraní va presentando a sus refuerzos",
+    "r": "ok",
+    "at": "2026-12-29T17:20:36Z",
+    "ents": [],
+    "feeds": [
+     "ABC Color",
+     "D10"
+    ],
+    "topic": "py-guarani-fichajes",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:maradona-gol-del-siglo:2026-12-29",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "El Gol del Siglo",
+    "r": "ok",
+    "at": "2026-12-29T17:20:36Z",
+    "ents": [
+     "maradona"
+    ],
+    "feeds": [],
+    "topic": "maradona-gol-del-siglo",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33402-8aD3+VJg+i/tBAE35ffymehnS/Q\"",
-   "modified": "Tue, 29 Dec 2026 17:19:00 GMT",
+   "etag": "W/\"33b8f-e0q5G5tFrRtkG1gTHVzVpDbpR7w\"",
+   "modified": "Tue, 29 Dec 2026 17:30:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"240c-7YB1K+5txBnVVFFdaFyfMIiu2oQ\"",
+   "etag": "W/\"240c-hiZ1WR2b6yN4SRAFXujBfZaE960\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "marca": {
@@ -3845,7 +3874,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "as": {
@@ -3853,7 +3882,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "espn": {
@@ -3869,23 +3898,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5941-4HNDTK1f9PaSJHD0IsgkDtBlWAo\"",
+   "etag": "W/\"5944-EsRfL4c/l1XiSgkW0iCBYAtZhA4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"004699c46e50dcf80975c42f0ed9aedb\"",
-   "modified": "Tue, 29 Dec 2026 17:00:09 GMT",
+   "etag": "W/\"5fdc5d59d295ecef33e818d220385d1d\"",
+   "modified": "Tue, 29 Dec 2026 17:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "bbc": {
@@ -3893,23 +3922,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12357-lqU5CgRkwCBHq9XpPRoXTqTGZM4\"",
-   "modified": "Tue, 29 Dec 2026 17:20:51 GMT",
+   "etag": "W/\"123d3-tdXwhT1rH+Px2d0pJkKN15++orQ\"",
+   "modified": "Tue, 29 Dec 2026 17:30:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76b26-Al/My/bKi+Us69LjyBYIlNvVy6I\"",
-   "modified": "Tue, 29 Dec 2026 17:19:56 GMT",
+   "etag": "W/\"76b26-1uT8qSo0xjPyffSbLgT9sGPSnH0\"",
+   "modified": "Tue, 29 Dec 2026 17:29:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:21:47Z",
+   "last_try_at": "2026-12-29T17:30:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -4352,7 +4381,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 41,
+    "clasificacion": 42,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -9300,6 +9329,41 @@
   {
    "title": "Un gran 2026 para el Fútbol Amateur: el éxito del Sudamericano y del Mundial",
    "at": "2026-12-29T17:21:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic cuenta con 1.004 nuevos socios para el nuevo año",
+   "at": "2026-12-29T17:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La inspiradora historia del Barça femenino: \"Los cuentos más grandes los escriben las mujeres valientes\"",
+   "at": "2026-12-29T17:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+   "at": "2026-12-29T17:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fofana da el paso que le pidió Xabi Alonso: \"Fue un error guardar silencio\"",
+   "at": "2026-12-29T17:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Duro mensaje a las leyendas del United: \"No machaquéis más a los jugadores, no ayudáis\"",
+   "at": "2026-12-29T17:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los culés están felices por la continuidad de Balde y piden la Champions y a Haaland",
+   "at": "2026-12-29T17:30:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paolo Maldini incluye en su once histórico a cuatro cracks del Barça",
+   "at": "2026-12-29T17:30:45Z",
    "status": "descartada"
   }
  ],
