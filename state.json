@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T23:51:05Z",
+ "updated_at": "2026-12-29T00:01:05Z",
  "daily": {
   "date_py": "2026-12-28",
   "published_count": 6,
   "published_high_post": 0,
   "last_published_at": "2026-12-28T21:51:22Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.078208,
+  "ia_costo_lista_usd": 0.080403,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
-  "news_classified": 100
+  "approvals_sent": 7,
+  "news_classified": 101
  },
  "tasks": {
   "maintenance": {
@@ -117,7 +117,7 @@
    "last_attempt_at": null
   },
   "dato_21": {
-   "last_done_date_py": "2026-12-27",
+   "last_done_date_py": "2026-12-28",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2668,6 +2668,129 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "HIST:mundial-1930-primero:2026-12-28": {
+   "dedupe_key": "HIST:mundial-1930-primero:2026-12-28",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-29T00:00:49Z",
+   "updated_at": "2026-12-29T00:00:56Z",
+   "title": "El primer Mundial de la historia",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-29T01:30:00Z",
+   "topic_key": "mundial-1930-primero",
+   "entity": "seleccion-uruguay",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El inicio de todo",
+      "cuerpo": "La primera Copa del Mundo se jugó en Uruguay en 1930.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Trece países en cancha",
+      "cuerpo": "Participaron 13 selecciones en aquel torneo histórico.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La gran final",
+      "cuerpo": "Uruguay le ganó 4-2 a Argentina en Montevideo y se quedó con el título.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Una sede gigante",
+      "cuerpo": "El Estadio Centenario se construyó especialmente para ese Mundial.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.",
+    "hashtags": [
+     "Mundial1930",
+     "Uruguay",
+     "Argentina",
+     "EstadioCentenario",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "La primera Copa del Mundo se jugó en Uruguay en 1930",
+     "Participaron 13 selecciones",
+     "Uruguay le ganó 4-2 a Argentina en Montevideo en la final",
+     "El Estadio Centenario se construyó para ese Mundial"
+    ]
+   },
+   "data": {
+    "tema": "El primer Mundial de la historia",
+    "facts": [
+     "La primera Copa del Mundo se jugó en Uruguay en 1930.",
+     "Participaron 13 selecciones.",
+     "En la final, Uruguay le ganó 4-2 a Argentina en Montevideo.",
+     "El Estadio Centenario se construyó para ese Mundial."
+    ],
+    "fuente": "Wikipedia: Copa Mundial de Fútbol de 1930",
+    "foto": null,
+    "equipo": null,
+    "equipos": [],
+    "entity": "seleccion-uruguay",
+    "formato": "dato",
+    "fondos": [
+     "1930 FIFA World Cup",
+     "Estadio Centenario 1930",
+     "1930 FIFA World Cup final"
+    ],
+    "topic_key": "mundial-1930-primero"
+   },
+   "caption_ig": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial1930 #Uruguay #Argentina #EstadioCentenario #Fútbol\n\n📷 Fotos (editadas): autor desconocido (Public domain, Wikimedia Commons); Ypsilon from Finland (CC0, Wikimedia Commons); Leandro Neumann Ciuffo from Rio de Janeiro; Brazil (CC BY 2.0, Wikimedia Commons)",
+   "caption_fb": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial1930 #Uruguay #Argentina\n\n📷 Fotos (editadas): autor desconocido (Public domain, Wikimedia Commons); Ypsilon from Finland (CC0, Wikimedia Commons); Leandro Neumann Ciuffo from Rio de Janeiro; Brazil (CC BY 2.0, Wikimedia Commons)",
+   "ref": "31D0",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/1-1798502457.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/2-1798502458.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/3-1798502460.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/4-1798502461.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "31d0774d0955",
+   "approval_msg_id": 2006,
+   "approval_sent_at": "2026-12-29T00:01:05Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4260,19 +4383,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"3012f-Ne/AMDsDlNk54HPB8y7+2/txD60\"",
-   "modified": "Mon, 28 Dec 2026 23:48:01 GMT",
+   "etag": "W/\"31f34-k6fHmjNwFU6T76FnwMkB+fNl6j8\"",
+   "modified": "Mon, 28 Dec 2026 23:57:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"236b-r1nelfcK2kS64aS6IbNy+gfvJ24\"",
+   "etag": "W/\"2375-pbEe4lpTSJAWPhthdJFkPDBWqYc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -4280,7 +4403,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "as": {
@@ -4288,7 +4411,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -4304,15 +4427,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5c06-TK5U+hVyUNCV08OeKrziNKQjfQc\"",
+   "etag": "W/\"5be7-RWLRLluErMDgXLQ7iv1ZijB+mSw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4320,7 +4443,7 @@
    "modified": "Mon, 28 Dec 2026 23:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4328,23 +4451,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-mC164TUbHlBs/L9csMA6o4APnds\"",
-   "modified": "Mon, 28 Dec 2026 23:50:53 GMT",
+   "etag": "W/\"c60f-X8pkyptpxK9VHMAR//rm1WQsWYw\"",
+   "modified": "Tue, 29 Dec 2026 00:00:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"897d7-t5ktZAcYZzhiw7ZD9uyfWEmctN8\"",
-   "modified": "Mon, 28 Dec 2026 23:50:37 GMT",
+   "etag": "W/\"897d7-FqAhpegoPhEzHepPP4oRvdrnB1M\"",
+   "modified": "Mon, 28 Dec 2026 23:57:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-28T23:51:00Z",
+   "last_try_at": "2026-12-29T00:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -4787,8 +4910,8 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 72,
-    "redaccion": 20
+    "clasificacion": 73,
+    "redaccion": 21
    },
    "gemini-3.8-flash": {
     "redaccion": 16
@@ -5042,33 +5165,6 @@
   }
  ],
  "ai_cache": {
-  "a718ffd25c98165e29d24fe4fd9060ab8b259bfd": {
-   "at": "2026-12-21T18:03:29.121507+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Chelsea vs Aston Villa",
-      "cuerpo": "Fecha 16 de la English Premier League. Se miden en Stamford Bridge este lunes 21/12 a las 17:00 de Paraguay.",
-      "dato_destacado": "17:00"
-     }
-    ],
-    "caption": "Chelsea recibe a Aston Villa por la Fecha 16 de la English Premier League.\nEl cruce se disputa en Stamford Bridge este lunes 21/12 a las 17:00 hora de Paraguay.",
-    "hashtags": [
-     "Chelsea",
-     "AstonVilla",
-     "PremierLeague",
-     "EnglishPremierLeague",
-     "StamfordBridge"
-    ],
-    "datos_usados": [
-     "Equipos: Chelsea vs Aston Villa",
-     "Competición: English Premier League, Fecha 16",
-     "Estadio: Stamford Bridge",
-     "Fecha y hora: lunes 21/12 a las 17:00 hora paraguaya"
-    ]
-   }
-  },
   "cc66ad0f0f2a7705717b9f6ea8f6e1b9494f5efc": {
    "at": "2026-12-21T20:01:58.273582+00:00",
    "pieza": {
@@ -6497,6 +6593,48 @@
      "La gala se celebró en Dubái",
      "Es su segundo galardón tras el de 2021",
      "Terminó la temporada con 58 goles y 13 asistencias en 60 partidos"
+    ]
+   }
+  },
+  "04764d4545564b4431e3b8b3736695b251c2c053": {
+   "at": "2026-12-29T00:00:49.165216+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El inicio de todo",
+      "cuerpo": "La primera Copa del Mundo se jugó en Uruguay en 1930.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Trece países en cancha",
+      "cuerpo": "Participaron 13 selecciones en aquel torneo histórico.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La gran final",
+      "cuerpo": "Uruguay le ganó 4-2 a Argentina en Montevideo y se quedó con el título.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Una sede gigante",
+      "cuerpo": "El Estadio Centenario se construyó especialmente para ese Mundial.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.",
+    "hashtags": [
+     "Mundial1930",
+     "Uruguay",
+     "Argentina",
+     "EstadioCentenario",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "La primera Copa del Mundo se jugó en Uruguay en 1930",
+     "Participaron 13 selecciones",
+     "Uruguay le ganó 4-2 a Argentina en Montevideo en la final",
+     "El Estadio Centenario se construyó para ese Mundial"
     ]
    }
   }
@@ -9367,6 +9505,16 @@
    "title": "El difícil presente de Agustín Almendra: de campeón de la Sudamericana a otra vez ser descartado por Gustavo Costas",
    "at": "2026-12-28T23:51:00Z",
    "status": "descartada"
+  },
+  {
+   "title": "2027, un año con 56 Mundiales: el calendario deportivo que tendrá al mundo en competencia",
+   "at": "2026-12-29T00:00:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paredes, por encima de Messi y Neymar en un informe internacional",
+   "at": "2026-12-29T00:00:40Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9695,6 +9843,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-23T23:31:00Z"
+    },
+    {
+     "key": "MONITOR:olimpia:fichajes:20261228",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-28T20:20:37Z"
     }
    ],
    "agenda": [
@@ -9724,18 +9878,6 @@
     }
    ],
    "noticia": [
-    {
-     "key": "NEWS:3c23325d77c72243188ccd6bf686a658a6c68279",
-     "r": "no",
-     "motivo": "",
-     "at": "2026-12-14T12:00:40Z"
-    },
-    {
-     "key": "NEWS:e8cf1f74094b220ebfffdb901d0a2ce2ca46defd",
-     "r": "ok",
-     "motivo": "",
-     "at": "2026-12-14T15:20:31Z"
-    },
     {
      "key": "NEWS:554af4ff72fb0f0490aed24d3a8bd807272b21ec",
      "r": "no",
@@ -9903,6 +10045,18 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-28T17:40:35Z"
+    },
+    {
+     "key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-28T20:20:36Z"
+    },
+    {
+     "key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-28T20:20:36Z"
     }
    ],
    "previa": [
@@ -10546,7 +10700,11 @@
   "BARCELONA-ATLETICO MEDELLIN (16170825113).jpg": "2026-12-28",
   "BARCELONA-ATLETICO MEDELLIN (16603454250).jpg": "2026-12-28",
   "BARCELONA-ATLETICO MEDELLIN (16604619929).jpg": "2026-12-28",
-  "Olimpia, ruinas 05.jpg": "2026-12-28"
+  "Olimpia, ruinas 05.jpg": "2026-12-28",
+  "Estadio Centenario 1930.jpg": "2026-12-28",
+  "Estadio Centenario inscription.JPG": "2026-12-28",
+  "Estadio Centenario 2009.jpg": "2026-12-28",
+  "Vista aérea del Estadio Centenario durante la final del primer Campeonato Mundial de Fútbol change.jpg": "2026-12-28"
  },
  "visual_feedback": {
   "partido": {
