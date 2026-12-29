@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T08:30:44Z",
+ "updated_at": "2026-12-29T08:40:33Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.00733,
+  "ia_costo_lista_usd": 0.008118,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 13
+  "news_classified": 14
  },
  "tasks": {
   "maintenance": {
@@ -4235,19 +4235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2635c-+SYQj6EHN3+WIT//1O/Tu5Z2/SA\"",
-   "modified": "Tue, 29 Dec 2026 08:29:20 GMT",
+   "etag": "W/\"2635c-V1m8me50yJIMuRK8/Ejb0EDmfZo\"",
+   "modified": "Tue, 29 Dec 2026 08:39:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-yYJX1K5oAL+oLgF+kwafOREBlic\"",
+   "etag": "W/\"2249-rW1NKEY5XZ95+pf2HNUyoO1CDpU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "marca": {
@@ -4255,15 +4255,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cc9c-spH9EVkcoWK39GhJS7W4ctpmfzI\"",
+   "etag": "W/\"cc9a-C2kAteuH4CP+e8LsuiqJQmuHpO8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "espn": {
@@ -4279,7 +4279,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "as_int": {
@@ -4287,15 +4287,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"164b488cc03f766a691583c705e203d6\"",
-   "modified": "Tue, 29 Dec 2026 08:00:10 GMT",
+   "etag": "W/\"7d6094d227d7a776edb1b49498c9771e\"",
+   "modified": "Tue, 29 Dec 2026 08:31:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "bbc": {
@@ -4303,23 +4303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-o/wQsQDN209/gHJm0qrYLEXGg1E\"",
-   "modified": "Tue, 29 Dec 2026 08:29:50 GMT",
+   "etag": "W/\"c60f-CiU+60CBi1NwJXGtknj8qGeFLq0\"",
+   "modified": "Tue, 29 Dec 2026 08:35:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"827bc-rixEvKMMLA1wMjLpmr63tzbsWH4\"",
-   "modified": "Tue, 29 Dec 2026 08:26:14 GMT",
+   "etag": "W/\"828cc-P6Qwbnxf+Syd5xR1lkVQbaGXCJ8\"",
+   "modified": "Tue, 29 Dec 2026 08:38:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T08:30:41Z",
+   "last_try_at": "2026-12-29T08:40:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 2
+    "clasificacion": 3
    }
   },
   "agotado": {},
@@ -6503,41 +6503,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "JJ Gabriel, en enero y de puntillas",
-   "at": "2026-12-27T08:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El fenómeno Fortuño",
-   "at": "2026-12-27T08:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Djaló y Nico Serrano vuelven a ponerse en el escaparate con el mercado",
-   "at": "2026-12-27T08:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gabriel Jesus apura sus vacaciones jugando al futvóley",
-   "at": "2026-12-27T08:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diomande, evacuado: tensión, golpes e intento de robo",
-   "at": "2026-12-27T08:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Sevilla aparece en la puja por Ilyass Hidaoui",
-   "at": "2026-12-27T08:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hay caso Zubimendi",
-   "at": "2026-12-27T08:30:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Five WSL players we should all know about for 2027",
    "at": "2026-12-27T08:50:39Z",
@@ -9391,6 +9356,36 @@
   {
    "title": "El ejemplar mensaje de Cristiano a los líderes mundiales por las guerras que todo el mundo debe escuchar",
    "at": "2026-12-29T08:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flash MD",
+   "at": "2026-12-29T08:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Millones para levantar inhibiciones",
+   "at": "2026-12-29T08:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Griezmann: \"Con 18 años, Pedri ya era un ejemplo para los veteranos del Barça\"",
+   "at": "2026-12-29T08:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Soteras convoca una asamblea extraordinaria",
+   "at": "2026-12-29T08:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ‘as’ de Sarabia para noquear al Barça",
+   "at": "2026-12-29T08:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Eto'o me prestó un Bentley Mansory de 700.000€ y a los 15 minutos había desaparecido\"",
+   "at": "2026-12-29T08:40:30Z",
    "status": "descartada"
   }
  ],
