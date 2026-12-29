@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T06:50:46Z",
+ "updated_at": "2026-12-29T07:01:02Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.00319,
+  "ia_costo_lista_usd": 0.003904,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 7
+  "news_classified": 8
  },
  "tasks": {
   "maintenance": {
@@ -4235,19 +4235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2635c-0qtA6VSSszjyRjRmV08VqmADIyQ\"",
-   "modified": "Tue, 29 Dec 2026 06:50:20 GMT",
+   "etag": "W/\"2635c-+txq5n/Fr/IoACrZ1y4TeO7Tdsg\"",
+   "modified": "Tue, 29 Dec 2026 07:00:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-P4FcoPJadCYiPbnpTw7UHiv3xxg\"",
+   "etag": "W/\"2249-ptsZ9yS+/LkpcJfki2xF3Jww4ZE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -4255,7 +4255,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "as": {
@@ -4263,7 +4263,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -4279,7 +4279,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "as_int": {
@@ -4287,7 +4287,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4295,7 +4295,7 @@
    "modified": "Tue, 29 Dec 2026 06:30:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -4303,23 +4303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-mYQC7Ga3+Kf+0IXfwe1ra3heKvU\"",
-   "modified": "Tue, 29 Dec 2026 06:49:13 GMT",
+   "etag": "W/\"c60f-nxR4qPapYlz6M239pohMXrU+HHc\"",
+   "modified": "Tue, 29 Dec 2026 07:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"827c2-HLfoP5jaVcA3YI9V8N6XCpaMqcE\"",
-   "modified": "Tue, 29 Dec 2026 06:49:51 GMT",
+   "etag": "W/\"827c2-e5saXL3PfMtyx6PvOuQhxM+ZK64\"",
+   "modified": "Tue, 29 Dec 2026 06:59:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T06:50:45Z",
+   "last_try_at": "2026-12-29T07:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 77,
+    "clasificacion": 79,
     "redaccion": 21
    },
    "gemini-3.8-flash": {
@@ -9326,6 +9326,11 @@
   {
    "title": "Terzic pone en valor en Alemania el sentido de comunidad del Athletic",
    "at": "2026-12-29T06:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+   "at": "2026-12-29T07:00:43Z",
    "status": "descartada"
   }
  ],
