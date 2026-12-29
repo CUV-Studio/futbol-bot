@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T05:50:38Z",
+ "updated_at": "2026-12-29T06:00:46Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.000785,
+  "ia_costo_lista_usd": 0.00319,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 1
+  "news_classified": 7
  },
  "tasks": {
   "maintenance": {
@@ -4235,19 +4235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2635c-zCPJZAo1cCzN4woSuX856LKFL3Q\"",
-   "modified": "Tue, 29 Dec 2026 05:47:50 GMT",
+   "etag": "W/\"2635c-NAJMhfe0pXHd3bWR/KxGoHCzOqo\"",
+   "modified": "Tue, 29 Dec 2026 05:59:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-ArzeudvnkHzP2Drjrs+hDt9ymFQ\"",
+   "etag": "W/\"2249-AvLCF0X7r4u2hE0yb8TTVLm9lJY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "marca": {
@@ -4255,7 +4255,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "as": {
@@ -4263,7 +4263,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "espn": {
@@ -4279,23 +4279,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5be7-RWLRLluErMDgXLQ7iv1ZijB+mSw\"",
+   "etag": "W/\"5d4e-OOeqbcEMUDFcvCEGrhX6vP/uu1g\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b2ee1f1c57b3cf637c0166b367c5a559\"",
-   "modified": "Tue, 29 Dec 2026 05:30:28 GMT",
+   "etag": "W/\"388bab2f7ba44412d8b72addbdcc8706\"",
+   "modified": "Tue, 29 Dec 2026 06:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "bbc": {
@@ -4303,23 +4303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-3sK+AGA46bjnhHodigf8OfsHjyc\"",
-   "modified": "Tue, 29 Dec 2026 05:48:13 GMT",
+   "etag": "W/\"c60f-jeMexz3uBpdBo3ieboMu5Ego6p0\"",
+   "modified": "Tue, 29 Dec 2026 06:00:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"827c2-MiTD66N4oHJZO4/wcRfWxOI4Tws\"",
-   "modified": "Tue, 29 Dec 2026 05:50:00 GMT",
+   "etag": "W/\"827c2-wypKiWh7ZhPLFJE2Rokx102k69Y\"",
+   "modified": "Tue, 29 Dec 2026 05:55:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T05:50:36Z",
+   "last_try_at": "2026-12-29T06:00:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-28",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 76,
+    "clasificacion": 77,
     "redaccion": 21
    },
    "gemini-3.8-flash": {
@@ -9307,6 +9307,56 @@
    "title": "La Masia nunca falla",
    "at": "2026-12-29T05:30:59Z",
    "status": "descartada"
+  },
+  {
+   "title": "El derbi, primer reto de un enero ‘de plantilla’",
+   "at": "2026-12-29T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La portería del Girona, a debate: ¿Krapyvtsov o Sergi Puig?",
+   "at": "2026-12-29T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lewandowski se va del Barça con honores",
+   "at": "2026-12-29T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De vuelta a Lezama",
+   "at": "2026-12-29T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pelea en Italia por Mastantuono",
+   "at": "2026-12-29T06:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un final interminable",
+   "at": "2026-12-29T06:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Flick busca un nuevo Olimpo",
+   "at": "2026-12-29T06:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La cuarta Champions femenina, a lo grande",
+   "at": "2026-12-29T06:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Álvaro Odriozola encara la recta final de su recuperación y está muy cerca de ir convocado",
+   "at": "2026-12-29T06:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Eder García vuelve al Athletic por Navidad",
+   "at": "2026-12-29T06:00:41Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -9992,7 +10042,32 @@
    "n": 3
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Eder García vuelve al Athletic por Navidad",
+   "at": "2026-12-29T06:00:41Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Eder García",
+    "Athletic Club",
+    "Córdoba CF"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Eder García vuelve al Athletic por Navidad",
+    "link": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261229/1004267733/eder-garcia-vuelve-athletic-navidad.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261229/1004267733/eder-garcia-vuelve-athletic-navidad.html",
+    "summary": "“El centrocampista Eder García se reincorpora de inmediato al Athletic Club para reforzar la primera plantilla. Su gran progresión en el Córdoba CF, donde ha disputado 18 encuentros, todos como titular, anotando cinco goles y ofreciendo tres asistencias, ha llevado al Athletic a habilitar su regreso, sin coste para el Club por la cláusula de recuperación en caso de una lesión de gravedad, como ha sido la de Beñat Prados”.",
+    "published": "2026-12-29T06:00:00Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-28T20:20:58Z",
   "2026-12-28T20:41:10Z"
