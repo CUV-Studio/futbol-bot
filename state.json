@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T09:00:42Z",
+ "updated_at": "2026-12-29T09:11:00Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008118,
+  "ia_costo_lista_usd": 0.009278,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 14
+  "news_classified": 16
  },
  "tasks": {
   "maintenance": {
@@ -4235,19 +4235,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2635c-Ofzt56MykC4sDzh1TcJzpmzvDZk\"",
-   "modified": "Tue, 29 Dec 2026 08:58:49 GMT",
+   "etag": "W/\"2635c-G6dqxNNJhBfvj2C3NU/Mdw5qG7c\"",
+   "modified": "Tue, 29 Dec 2026 09:10:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-4JT1/Sp/ncz1Le2TFBDLcYBmSiw\"",
+   "etag": "W/\"2249-U43xY3K6aero5sZg4bdZg8O+w/c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "marca": {
@@ -4255,15 +4255,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cc9e-/BE/2lrRfDcChD5K1FEmy7TMSjQ\"",
+   "etag": "W/\"cc14-k/KzTVq1mF7nrA+5US8o4WAecJ4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "espn": {
@@ -4279,7 +4279,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "as_int": {
@@ -4287,15 +4287,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"7d6094d227d7a776edb1b49498c9771e\"",
-   "modified": "Tue, 29 Dec 2026 08:31:40 GMT",
+   "etag": "W/\"85f3caeb3ce90a9b66296204bfcea6f4\"",
+   "modified": "Tue, 29 Dec 2026 09:00:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "bbc": {
@@ -4303,23 +4303,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-+jZa3ColC8wAbwc4UDkscxMCbmk\"",
-   "modified": "Tue, 29 Dec 2026 08:56:26 GMT",
+   "etag": "W/\"c60f-jd4BVV9VuV7rXpz3DD6l0i85CLE\"",
+   "modified": "Tue, 29 Dec 2026 09:09:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"82759-0lt1MMCZ3wPnGfUrc5arGpwa2bc\"",
-   "modified": "Tue, 29 Dec 2026 08:59:45 GMT",
+   "etag": "W/\"82759-BOOw0/fQ4oJvcma00XpiWzFjwZY\"",
+   "modified": "Tue, 29 Dec 2026 09:07:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T09:00:40Z",
+   "last_try_at": "2026-12-29T09:10:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 3
+    "clasificacion": 5
    }
   },
   "agotado": {},
@@ -6503,11 +6503,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "El mapa del mercado de River: quiénes pueden llegar y de qué depende",
-   "at": "2026-12-27T09:10:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Alexia Putellas y Alessia Russo, entre las 50 deportistas con mayor valor comercial del mundo",
    "at": "2026-12-27T09:30:36Z",
@@ -9381,6 +9376,21 @@
   {
    "title": "\"Eto'o me prestó un Bentley Mansory de 700.000€ y a los 15 minutos había desaparecido\"",
    "at": "2026-12-29T08:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Roberto Baggio, Trezeguet y Fernando Llorente presentan la Icons Football League",
+   "at": "2026-12-29T09:10:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El dato que más preocupa al Cholo: la única vez que repitió once acabó en desastre",
+   "at": "2026-12-29T09:10:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El árbitro catalán Víctor García Verdura no repetirá en el Espanyol-Barça",
+   "at": "2026-12-29T09:10:41Z",
    "status": "descartada"
   }
  ],
