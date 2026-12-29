@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:05:01Z",
+ "updated_at": "2026-12-29T11:10:39Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.016134,
+  "ia_costo_lista_usd": 0.017591,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 22
+  "news_classified": 25
  },
  "tasks": {
   "maintenance": {
@@ -4386,19 +4386,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"272b1-aarbpiyXQZrdmvmvdTan6ZB+1VU\"",
-   "modified": "Tue, 29 Dec 2026 10:57:14 GMT",
+   "etag": "W/\"272b1-Bsa49mtsNluWAWFgokevqqiYmHo\"",
+   "modified": "Tue, 29 Dec 2026 11:09:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2190-+ig3s8XoTvL5OaLjC5Ihs9mS4Sk\"",
+   "etag": "W/\"2228-ZxsbL5jbqohx96n9/l43iWTkxM0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -4406,15 +4406,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cc16-uFFkqSeF0UbY5wgmmpiNgdrxzDw\"",
+   "etag": "W/\"c83c-I4oNOxBReFyzoAQFzUAN82myw6o\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -4430,7 +4430,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -4438,15 +4438,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f0838d1026510a7e764fcabe0987033b\"",
-   "modified": "Tue, 29 Dec 2026 10:30:09 GMT",
+   "etag": "W/\"5778df04e81ab1fd8a6f9ee9310a5db3\"",
+   "modified": "Tue, 29 Dec 2026 11:00:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4454,23 +4454,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-He/IXS23WlqvgU4Oy9Pzu5lN5kU\"",
-   "modified": "Tue, 29 Dec 2026 10:59:19 GMT",
+   "etag": "W/\"c60f-13rFhLzVQIVfdK6Y4SGu17BK/I4\"",
+   "modified": "Tue, 29 Dec 2026 11:08:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7fea4-y0DRk/DH8gbcaJ0DnYC91Jj7y9I\"",
-   "modified": "Tue, 29 Dec 2026 11:00:31 GMT",
+   "etag": "W/\"8025c-R4Mq4rU/MKmcJHiNa9BAy74XJRc\"",
+   "modified": "Tue, 29 Dec 2026 11:10:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:00:46Z",
+   "last_try_at": "2026-12-29T11:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4913,7 +4913,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10,
+    "clasificacion": 11,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -6658,41 +6658,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Juan Carlos Arana, primer fichaje invernal del Real Oviedo",
-   "at": "2026-12-27T11:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Bragarnik logró mejores resultados con los entrenadores españoles que con los argentinos",
-   "at": "2026-12-27T11:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Espanyol empieza a lo grande: gana con gol de su capitán, con el 21 a la espalda",
-   "at": "2026-12-27T11:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Spandrel Analytics, la ciencia de los datos al servicio del rendimiento en el deporte femenino",
-   "at": "2026-12-27T11:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Sabadell lidera la carrera de los recién ascendidos",
-   "at": "2026-12-27T11:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Scouts por todo el mundo, big data y un dueño jugador de póker: el método Brighton sensación en la Premier League",
-   "at": "2026-12-27T11:10:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El regalo imposible que pide Maldini para el Atlético: \"Me encantaría\"",
-   "at": "2026-12-27T11:10:30Z",
-   "status": "descartada"
-  },
   {
    "title": "El Villarreal regresa este lunes a los entrenamientos con una sesión de puertas abiertas",
    "at": "2026-12-27T11:30:58Z",
@@ -9611,6 +9576,66 @@
   {
    "title": "Maldini: “La lealtad es algo muy raro en el fútbol de ahora”",
    "at": "2026-12-29T11:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Regreso con público y ¿máscara?",
+   "at": "2026-12-29T11:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Cuál es la capital mundial del deporte?",
+   "at": "2026-12-29T11:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Thiago Pitarch, cedido al Racing",
+   "at": "2026-12-29T11:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Semifinales de LaLiga FC Futures, en streaming",
+   "at": "2026-12-29T11:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sandro: “Nos importa muy poco que venga más gente del Tenerife que nunca”",
+   "at": "2026-12-29T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sarr: “La Real es lo que necesitaba en esta etapa de mi carrera”",
+   "at": "2026-12-29T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis se sienta antes con Goldman Sachs que con Pellegrini",
+   "at": "2026-12-29T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "De Griezmann a Raspadori: así les va a los ex del Atlético",
+   "at": "2026-12-29T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Sevilla de García Plaza engancha a su afición",
+   "at": "2026-12-29T11:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
+   "at": "2026-12-29T11:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Esta leyenda de la Premier ve a Haaland en el Barça antes que en el Madrid por este motivo",
+   "at": "2026-12-29T11:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La vida sin Agoumé",
+   "at": "2026-12-29T11:10:34Z",
    "status": "descartada"
   }
  ],
