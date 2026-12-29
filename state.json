@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T18:14:33Z",
+ "updated_at": "2026-12-29T18:23:16Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-29T17:21:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045844,
+  "ia_costo_lista_usd": 0.04881,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
-  "news_classified": 68
+  "approvals_sent": 4,
+  "news_classified": 69
  },
  "tasks": {
   "maintenance": {
@@ -285,7 +285,7 @@
    "home": "Everton",
    "away": "Manchester City",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-29",
    "data": {
@@ -2221,6 +2221,121 @@
     "Lionel Messi"
    ],
    "errors": 0
+  },
+  "PREVIA:10002494173": {
+   "dedupe_key": "PREVIA:10002494173",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-29T18:23:08Z",
+   "updated_at": "2026-12-29T18:23:12Z",
+   "title": "Everton vs Manchester City",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-29T20:00:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Everton vs Manchester City",
+      "cuerpo": "English Premier League, Fecha 18. Se enfrentan en el Hill Dickinson Stadium a las 17:15 de Paraguay.",
+      "dato_destacado": "17:15"
+     }
+    ],
+    "caption": "Everton recibe a Manchester City por la Fecha 18 de la English Premier League.\nEl compromiso se disputa este martes 29/12 en el Hill Dickinson Stadium desde las 17:15 de Paraguay.",
+    "hashtags": [
+     "PremierLeague",
+     "Everton",
+     "ManchesterCity",
+     "FútbolInglés",
+     "HillDickinsonStadium"
+    ],
+    "datos_usados": [
+     "Everton vs Manchester City",
+     "English Premier League",
+     "Fecha 18",
+     "Hill Dickinson Stadium",
+     "Hora 17:15",
+     "Fecha martes 29/12"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494173,
+    "status": "NS",
+    "kickoff_utc": "2026-12-29T20:15:00Z",
+    "hora_py": "17:15",
+    "fecha_py": "martes 29/12",
+    "date_py": "2026-12-29",
+    "venue": "Hill Dickinson Stadium",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133615,
+     "name": "Everton",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+    },
+    "away": {
+     "id": 133613,
+     "name": "Manchester City",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Everton recibe a Manchester City por la Fecha 18 de la English Premier League.\nEl compromiso se disputa este martes 29/12 en el Hill Dickinson Stadium desde las 17:15 de Paraguay.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#PremierLeague #Everton #ManchesterCity #FútbolInglés #HillDickinsonStadium",
+   "caption_fb": "Everton recibe a Manchester City por la Fecha 18 de la English Premier League.\nEl compromiso se disputa este martes 29/12 en el Hill Dickinson Stadium desde las 17:15 de Paraguay.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#PremierLeague #Everton #ManchesterCity",
+   "ref": "3DD6",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494173/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/PREVIA-10002494173/1-1798568592.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "3dd6dca39091",
+   "approval_msg_id": 2035,
+   "approval_sent_at": "2026-12-29T18:23:16Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -3859,19 +3974,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33b8f-dLDSMKUpHsKq5qmb4go51kQnjxY\"",
-   "modified": "Tue, 29 Dec 2026 18:08:36 GMT",
+   "etag": "W/\"34628-6D3R2EZNOBWf1XOgJoDc8fOR4vU\"",
+   "modified": "Tue, 29 Dec 2026 18:19:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2412-m6ULtdGJda94aMf8x7j0MJGmOf4\"",
+   "etag": "W/\"2412-8C84AwLSRHbEUmgctjQu34oxzVM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "marca": {
@@ -3879,7 +3994,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "as": {
@@ -3887,7 +4002,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "espn": {
@@ -3903,7 +4018,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3911,7 +4026,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3919,7 +4034,7 @@
    "modified": "Tue, 29 Dec 2026 18:00:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3927,23 +4042,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"123d3-5TOh7QAyLWPisPaXlG80Nmfq0dw\"",
-   "modified": "Tue, 29 Dec 2026 18:06:36 GMT",
+   "etag": "W/\"12e6c-dC9SNh2X3HsvIeIEvf1NNXNIGfk\"",
+   "modified": "Tue, 29 Dec 2026 18:15:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"764e0-DDpuyzJdVigomxKk4FzdoUtFzYE\"",
-   "modified": "Tue, 29 Dec 2026 18:09:12 GMT",
+   "etag": "W/\"764d6-lJI7u6+perZ9Pbv20w5SST2moLU\"",
+   "modified": "Tue, 29 Dec 2026 18:18:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:10:37Z",
+   "last_try_at": "2026-12-29T18:20:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4386,11 +4501,11 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 47,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
-    "redaccion": 6
+    "redaccion": 7
    }
   },
   "agotado": {},
@@ -4655,45 +4770,6 @@
   }
  ],
  "ai_cache": {
-  "5a5c220e8e1635e6b7f51c9f6f0fafef2f1f9782": {
-   "at": "2026-12-21T22:33:19.492570+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Aston Villa 2-0 Chelsea",
-      "cuerpo": "Victoria visitante con arco en cero en Stamford Bridge por la fecha 16.",
-      "dato_destacado": "0-2"
-     },
-     {
-      "titulo": "Doblete de Alysson en Londres",
-      "cuerpo": "Dos asistencias de Johan Manzambi encaminaron el triunfo visitante en el primer tiempo.",
-      "dato_destacado": "Alysson (9', 37')"
-     },
-     {
-      "titulo": "La cima de la Premier League",
-      "cuerpo": "Arsenal lidera la tabla con 37 puntos, escoltado por Manchester City con 31 tras 16 fechas.",
-      "dato_destacado": "Arsenal líder"
-     }
-    ],
-    "caption": "Aston Villa 2-0 Chelsea con doblete de Alysson y valla invicta de visitante.\nAlysson marcó a los 9' y a los 37', ambos tantos con asistencia de Johan Manzambi.\nEn la tabla de la Premier League, Arsenal lidera con 37 puntos y Manchester City suma 31 tras 16 partidos.",
-    "hashtags": [
-     "PremierLeague",
-     "AstonVilla",
-     "Chelsea",
-     "FútbolInglés",
-     "StamfordBridge"
-    ],
-    "datos_usados": [
-     "Marcador final: Chelsea 0-2 Aston Villa",
-     "Estadio: Stamford Bridge",
-     "Fecha 16 de la English Premier League",
-     "Goles de Alysson en los minutos 9 y 37 con asistencias de Johan Manzambi",
-     "Tarjetas amarillas a John McGinn (21'), Levi Colwill (36') y Zion Suzuki (36')",
-     "Tabla: Arsenal 1° con 37 puntos y Manchester City 2° con 31 puntos en 16 partidos"
-    ]
-   }
-  },
   "ef6b1bf95fbb5cce591f0c5dfdd90d344fd084a7": {
    "at": "2026-12-21T23:20:53.870328+00:00",
    "pieza": {
@@ -6114,6 +6190,35 @@
      "Alexis Mac Allister habló desde Liverpool sobre su rol en la Albiceleste y la salida de Messi",
      "Mencionó la importancia de la continuidad de Scaloni",
      "Habló de los jóvenes con talento que se suman al equipo"
+    ]
+   }
+  },
+  "ce155f6664a250b52102f992a36a86e5c6090a1c": {
+   "at": "2026-12-29T18:23:08.736880+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Everton vs Manchester City",
+      "cuerpo": "English Premier League, Fecha 18. Se enfrentan en el Hill Dickinson Stadium a las 17:15 de Paraguay.",
+      "dato_destacado": "17:15"
+     }
+    ],
+    "caption": "Everton recibe a Manchester City por la Fecha 18 de la English Premier League.\nEl compromiso se disputa este martes 29/12 en el Hill Dickinson Stadium desde las 17:15 de Paraguay.",
+    "hashtags": [
+     "PremierLeague",
+     "Everton",
+     "ManchesterCity",
+     "FútbolInglés",
+     "HillDickinsonStadium"
+    ],
+    "datos_usados": [
+     "Everton vs Manchester City",
+     "English Premier League",
+     "Fecha 18",
+     "Hill Dickinson Stadium",
+     "Hora 17:15",
+     "Fecha martes 29/12"
     ]
    }
   }
@@ -9348,6 +9453,11 @@
   {
    "title": "Oficial: día y estadio para el amistoso entre River y Peñarol",
    "at": "2026-12-29T18:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sportivo Luqueño, con otro fichaje foráneo",
+   "at": "2026-12-29T18:20:34Z",
    "status": "descartada"
   }
  ],
