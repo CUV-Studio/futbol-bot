@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T17:01:05Z",
+ "updated_at": "2026-12-29T17:10:58Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.037293,
+  "ia_costo_lista_usd": 0.038055,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 56
+  "approvals_sent": 2,
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -2200,56 +2200,135 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:maradona-gol-del-siglo:2026-12-29": {
    "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-29",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-29T17:10:43Z",
+   "updated_at": "2026-12-29T17:10:47Z",
+   "title": "El Gol del Siglo",
    "priority_score": 40,
-   "expires_at": "2026-12-29T18:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-29",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-29T18:30:00Z",
-    "title": "El Gol del Siglo",
-    "high": false,
-    "topic_key": "maradona-gol-del-siglo",
-    "entity": "maradona",
-    "template": "historia",
-    "data": {
-     "tema": "El Gol del Siglo",
-     "facts": [
-      "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
-      "Diego Maradona hizo los dos goles de Argentina.",
-      "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA."
-     ],
-     "fuente": "FIFA - Copa Mundial 1986",
-     "foto": "Diego Maradona",
-     "equipo": null,
-     "equipos": [],
-     "entity": "maradona",
-     "formato": "dato",
-     "fondos": [
-      "Diego Maradona 1986",
-      "Estadio Azteca 1986",
-      "1986 FIFA World Cup Argentina England"
-     ],
-     "topic_key": "maradona-gol-del-siglo",
-     "serie": "verdad_o_mentira",
-     "etiqueta": "¿Verdad o mentira?",
-     "vom": {
-      "afirmacion": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
-      "es_verdad": true
+   "expires_at": "2026-12-29T18:30:00Z",
+   "topic_key": "maradona-gol-del-siglo",
+   "entity": "maradona",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+      "cuerpo": "Comentá V o M y deslizá para ver la respuesta 👉",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "¡VERDAD!",
+      "cuerpo": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Mirá esto",
+      "cuerpo": "Diego Maradona hizo los dos goles de Argentina.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La cifra",
+      "cuerpo": "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA.",
+      "dato_destacado": null
      }
-    },
-    "n_slides": 4,
-    "meta": {}
-   }
+    ],
+    "caption": "🤔 ¿Verdad o mentira?\n\n«El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: FIFA - Copa Mundial 1986",
+    "hashtags": [
+     "verdadomentira",
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "tema": "El Gol del Siglo",
+    "facts": [
+     "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+     "Diego Maradona hizo los dos goles de Argentina.",
+     "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA."
+    ],
+    "fuente": "FIFA - Copa Mundial 1986",
+    "foto": "Diego Maradona",
+    "equipo": null,
+    "equipos": [],
+    "entity": "maradona",
+    "formato": "dato",
+    "fondos": [
+     "Diego Maradona 1986",
+     "Estadio Azteca 1986",
+     "1986 FIFA World Cup Argentina England"
+    ],
+    "topic_key": "maradona-gol-del-siglo",
+    "serie": "verdad_o_mentira",
+    "etiqueta": "¿Verdad o mentira?",
+    "vom": {
+     "afirmacion": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
+     "es_verdad": true
+    }
+   },
+   "caption_ig": "🤔 ¿Verdad o mentira?\n\n«El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: FIFA - Copa Mundial 1986\n\n🔖 Guardalo para después.\n\n#verdadomentira #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): autor desconocido, Dani Yako (Public domain) · Wikimedia Commons",
+   "caption_fb": "🤔 ¿Verdad o mentira?\n\n«El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: FIFA - Copa Mundial 1986\n\n🔖 Guardalo para después.\n\n#verdadomentira #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): autor desconocido, Dani Yako (Public domain) · Wikimedia Commons",
+   "ref": "CD9C",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_4.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/1-1798564248.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/2-1798564250.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/3-1798564252.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/4-1798564253.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "cd9cdbf2e462",
+   "approval_msg_id": 2020,
+   "approval_sent_at": "2026-12-29T17:10:58Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3854,19 +3933,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31b49-27QYZpHzpaI+VsUXuNf0Yh+ndmA\"",
-   "modified": "Tue, 29 Dec 2026 16:53:16 GMT",
+   "etag": "W/\"32479-FwqRXrrVdjUxEI1C8fiRtQSn/CE\"",
+   "modified": "Tue, 29 Dec 2026 17:09:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-A3so1hELXdt5jAEhwPV/a/U+i7Y\"",
+   "etag": "W/\"242a-00SgQq7UopyrFZcI8GuuzvKshh0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -3874,15 +3953,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c775-5whI7k2jcCN9mQrzvDonULVGydg\"",
+   "etag": "W/\"c778-75xeqCgY0eZPATXgZeJm24rAinA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -3898,7 +3977,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3906,7 +3985,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3914,7 +3993,7 @@
    "modified": "Tue, 29 Dec 2026 17:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3922,23 +4001,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12357-WdJiOOjbNlwC2DX7dAWlqqrvOaA\"",
-   "modified": "Tue, 29 Dec 2026 16:59:31 GMT",
+   "etag": "W/\"12357-4pDnyhgCnw0KuBS0ZliOAyhn0ZA\"",
+   "modified": "Tue, 29 Dec 2026 17:10:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"76b26-wTqEu3fkdqRIf93ELF22KKhA+EY\"",
-   "modified": "Tue, 29 Dec 2026 16:58:55 GMT",
+   "etag": "W/\"76b26-vNrZP5nToUirReRDUrLt0dLde0w\"",
+   "modified": "Tue, 29 Dec 2026 17:08:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T17:00:45Z",
+   "last_try_at": "2026-12-29T17:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4381,7 +4460,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 39,
+    "clasificacion": 40,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -9330,6 +9409,16 @@
    "title": "El PSG encuentra el jugador que necesita para su ataque en el Manchester United y no es Rashford",
    "at": "2026-12-29T17:00:45Z",
    "status": "descartada"
+  },
+  {
+   "title": "Jugador de fútbol australiano fallece en accidente de barco",
+   "at": "2026-12-29T17:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mensaje que compartió la AFA de cara al 2027",
+   "at": "2026-12-29T17:10:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10502,7 +10591,10 @@
   "Estadio Centenario 1930.jpg": "2026-12-28",
   "Estadio Centenario inscription.JPG": "2026-12-28",
   "Estadio Centenario 2009.jpg": "2026-12-28",
-  "Vista aérea del Estadio Centenario durante la final del primer Campeonato Mundial de Fútbol change.jpg": "2026-12-28"
+  "Vista aérea del Estadio Centenario durante la final del primer Campeonato Mundial de Fútbol change.jpg": "2026-12-28",
+  "Maradona scoring england 1986.jpg": "2026-12-29",
+  "Argentina v england 1986 13.jpg": "2026-12-29",
+  "Maradona vs fenwick 1986.jpg": "2026-12-29"
  },
  "visual_feedback": {
   "partido": {
