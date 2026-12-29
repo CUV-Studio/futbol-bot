@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-29T20:40:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.056349,
+  "ia_costo_lista_usd": 0.057572,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 80
+  "news_classified": 82
  },
  "tasks": {
   "maintenance": {
@@ -1885,7 +1885,7 @@
    "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -3688,19 +3688,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"31c80-XQAmAyzzXKu9j5E5n+rA6TDtzeM\"",
-   "modified": "Tue, 29 Dec 2026 20:30:10 GMT",
+   "etag": "W/\"31c80-LIN8b9/GjSihnz9a06fovszojKc\"",
+   "modified": "Tue, 29 Dec 2026 20:40:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22dd-nd83K3dNzcGPplygov1P1JZAwAI\"",
+   "etag": "W/\"2355-0reTBrrjm0vfZnKqMRiOY9Rz5tE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "marca": {
@@ -3708,15 +3708,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c7f8-bbwLZeELTN5OqPNvZLLumxRCH3I\"",
+   "etag": "W/\"c8e5-29FF1r/iQ5AEBdEgE8e/7Kg2SAQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "espn": {
@@ -3732,7 +3732,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "as_int": {
@@ -3740,15 +3740,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8c33a2e063c7aa837653d8d170466f3e\"",
-   "modified": "Tue, 29 Dec 2026 20:00:24 GMT",
+   "etag": "W/\"6f9384e9e55ccd9e0643357096649ee6\"",
+   "modified": "Tue, 29 Dec 2026 20:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3756,23 +3756,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11e07-0ow/OnE5JfrvaYBOcAZCaCNF/Rw\"",
-   "modified": "Tue, 29 Dec 2026 20:30:07 GMT",
+   "etag": "W/\"11e07-0mj3loMZ4/1R0QFEuIX4/w/Domo\"",
+   "modified": "Tue, 29 Dec 2026 20:39:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7d106-7+jMAptnfypjXWobFQCcPtLsBOI\"",
-   "modified": "Tue, 29 Dec 2026 20:21:54 GMT",
+   "etag": "W/\"7fd46-js6IkV2hlUN4U9BNhJGm6DxPYmc\"",
+   "modified": "Tue, 29 Dec 2026 20:39:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T20:30:31Z",
+   "last_try_at": "2026-12-29T20:40:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4215,7 +4215,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 57,
+    "clasificacion": 58,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -5939,36 +5939,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "Pochettino se rinde a Rashford: \"Es un jugador especial, clave para nosotros\"",
-   "at": "2026-12-27T20:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Josué Caicedo vuelve convencido de que el Barça ejecutará su compra",
-   "at": "2026-12-27T20:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las navidades de Gordon: baños en lagos helados, motos de nieve, lectura y boxeo",
-   "at": "2026-12-27T20:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "6-0: El Barça, 'Destiny' a cuartos tras otro gran partido",
-   "at": "2026-12-27T20:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El PSG contacta a la Juve por su crack pero necesita 100 millones",
-   "at": "2026-12-27T20:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Inter Miami de Messi piensa en 2027: SuperDraft, mercado activo y Concachampions en la mira",
-   "at": "2026-12-27T20:33:10Z",
-   "status": "descartada"
-  },
   {
    "title": "Aníbal Colapinto con Olé: la anécdota previa al debut de Franco, el 43 que siempre está y la emoción al hablar de sus hijos",
    "at": "2026-12-27T20:50:44Z",
@@ -9243,6 +9213,31 @@
    "title": "Alerta en San Lorenzo por Nacho Piatti: el acuerdo puede caerse",
    "at": "2026-12-29T20:20:52Z",
    "status": "descartada"
+  },
+  {
+   "title": "0-2: El Betis pasa por encima del Real Madrid y se proclama campeón de la Futures",
+   "at": "2026-12-29T20:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Última reunión del año en el predio de la AFA: qué temas se trataron y quiénes estuvieron presentes",
+   "at": "2026-12-29T20:40:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis logra la triple corona",
+   "at": "2026-12-29T20:40:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cristiano Ronaldo, Éric Cantona y otros deportistas mostraron su descontento por los ataques de Estados Unidos a Cuba",
+   "at": "2026-12-29T20:40:43Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria",
+   "at": "2026-12-29T20:40:43Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -9940,7 +9935,33 @@
    "n": 3
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria",
+   "at": "2026-12-29T20:40:43Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Valencia",
+    "Villarreal",
+    "Ilias Akhomach",
+    "Braulio Vázquez"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria",
+    "link": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261229/1004268065/oficial-ilias-akhomach-llega-valencia-cedido-compra-obligatoria.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261229/1004268065/oficial-ilias-akhomach-llega-valencia-cedido-compra-obligatoria.html",
+    "summary": "El primer fichaje de Braulio Vázquez ya es una realidad. El Valencia ha alcanzado un acuerdo con el Villarreal para la incorporación del extremo hispano-marroquí Ilias Akhomach , que llega cedido con compra obligatoria hasta 2031 al final de la temporada y se convierte en el primer fichaje valencianista en el mercado de invierno.",
+    "published": "2026-12-29T20:14:40Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-29T19:11:12Z",
   "2026-12-29T19:31:17Z"
