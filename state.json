@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:40:35Z",
+ "updated_at": "2026-12-29T11:51:01Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.01949,
+  "ia_costo_lista_usd": 0.020625,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 28
+  "news_classified": 30
  },
  "tasks": {
   "maintenance": {
@@ -4386,19 +4386,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27dcd-gawtHbDwmp7jWTd1F8XlgOEiA40\"",
-   "modified": "Tue, 29 Dec 2026 11:38:05 GMT",
+   "etag": "W/\"27dcd-uk6wp1G3pTGIf2dBPDHIapJehY0\"",
+   "modified": "Tue, 29 Dec 2026 11:49:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2228-sU6UzeFdZAGA2e1lJmJ946Iau4g\"",
+   "etag": "W/\"2228-uzjX7Lue1/hNomgRjM1Cgj2O5GE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "marca": {
@@ -4406,15 +4406,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c458-lG8SKOkf73OIuvNdgbF6lo4Z5Lg\"",
+   "etag": "W/\"c2d8-tUR9My+sWtwxAPh17yC6CdUSVvA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "espn": {
@@ -4430,15 +4430,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"5ae5-B05MFFr5PfxPTXLz9GWX4QWXS3A\"",
+   "etag": "W/\"5b72-os8bqj8Yx5c/23uju6lWvTkRsUY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4446,7 +4446,7 @@
    "modified": "Tue, 29 Dec 2026 11:30:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4454,23 +4454,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"d12b-cqIX4xVKOvkuM4TNX4aDSNulTlo\"",
-   "modified": "Tue, 29 Dec 2026 11:39:06 GMT",
+   "etag": "W/\"d12b-H8NnNH5KuWHVew+/b+HCSAwD2b4\"",
+   "modified": "Tue, 29 Dec 2026 11:50:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8015b-zF1hmlbfyn1SSprcnMQOd9q1Sn8\"",
-   "modified": "Tue, 29 Dec 2026 11:33:13 GMT",
+   "etag": "W/\"810f2-k6IfjLcNcLS8df5oYRrtCpasPTk\"",
+   "modified": "Tue, 29 Dec 2026 11:45:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T11:40:32Z",
+   "last_try_at": "2026-12-29T11:50:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -4913,7 +4913,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 14,
+    "clasificacion": 16,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -9691,6 +9691,16 @@
   {
    "title": "Joan Garcia estrena la máscara y Lamine se entrena sin problemas",
    "at": "2026-12-29T11:33:17Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pavlin se viste de Zidane para dar la final al Madrid",
+   "at": "2026-12-29T11:50:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+   "at": "2026-12-29T11:50:44Z",
    "status": "descartada"
   }
  ],
