@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T23:40:40Z",
+ "updated_at": "2026-12-29T23:51:00Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 7,
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 4,
+  "approvals_sent": 5,
   "news_classified": 98
  },
  "tasks": {
@@ -2449,71 +2449,171 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "RELATO:ronaldinho-casi-united-2003:2026-12-29": {
    "dedupe_key": "RELATO:ronaldinho-casi-united-2003:2026-12-29",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-29T23:50:38Z",
+   "updated_at": "2026-12-29T23:50:46Z",
+   "title": "Ronaldinho pudo ser del Manchester United",
    "priority_score": 45,
-   "expires_at": "2026-12-30T02:00:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "RELATO:ronaldinho-casi-united-2003:2026-12-29",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 45,
-    "expires_at": "2026-12-30T02:00:00Z",
-    "title": "Ronaldinho pudo ser del Manchester United",
-    "high": false,
-    "topic_key": "ronaldinho-casi-united-2003",
+   "expires_at": "2026-12-30T02:00:00Z",
+   "topic_key": "ronaldinho-casi-united-2003",
+   "entity": "jugador-ronaldinho",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Ronaldinho pudo ser del Manchester United",
+      "cuerpo": "En 2003 dos gigantes lo querían. Ganó Barcelona",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La vidriera de París",
+      "cuerpo": "Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La pulseada",
+      "cuerpo": "En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El mejor del mundo",
+      "cuerpo": "Fue elegido Jugador FIFA del Año en 2004 y 2005, y ganó el Balón de Oro 2005.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Aplaudido en el Bernabéu",
+      "cuerpo": "El 19 de noviembre de 2005 le hizo 2 goles al Real Madrid en el 3-0 y el público local lo aplaudió.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La Champions",
+      "cuerpo": "El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "¿Cómo habría sido Ronaldinho en la Premier League?",
+      "cuerpo": "Te leemos en comentarios",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📖 Ronaldinho pudo ser del Manchester United\nEn 2003 dos gigantes lo querían. Ganó Barcelona\n\n• Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.\n• En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.\n• El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League.\n\n💬 ¿Cómo habría sido Ronaldinho en la Premier League?",
+    "hashtags": [
+     "fichajes",
+     "historiasdelfutbol",
+     "futbol",
+     "futbolmundial",
+     "deportes",
+     "paraguay"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "formato": "relato",
+    "serie": "casi",
+    "serie_label": "Casi fichó",
+    "tema": "Ronaldinho pudo ser del Manchester United",
+    "gancho": "En 2003 dos gigantes lo querían. Ganó Barcelona",
+    "pregunta": "¿Cómo habría sido Ronaldinho en la Premier League?",
+    "facts": [
+     "Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.",
+     "En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.",
+     "Fue elegido Jugador FIFA del Año en 2004 y 2005, y ganó el Balón de Oro 2005.",
+     "El 19 de noviembre de 2005 le hizo 2 goles al Real Madrid en el 3-0 y el público local lo aplaudió.",
+     "El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League."
+    ],
+    "titulos": [
+     "La vidriera de París",
+     "La pulseada",
+     "El mejor del mundo",
+     "Aplaudido en el Bernabéu",
+     "La Champions"
+    ],
+    "fuente": "Wikipedia",
+    "urls": [
+     "https://en.wikipedia.org/wiki/Ronaldinho",
+     "https://en.wikipedia.org/wiki/Ronaldinho",
+     "https://en.wikipedia.org/wiki/Ronaldinho",
+     "https://en.wikipedia.org/wiki/Ronaldinho",
+     "https://en.wikipedia.org/wiki/Ronaldinho"
+    ],
+    "fecha_datos": "",
+    "foto": "Ronaldinho",
+    "equipo": null,
+    "equipos": [],
     "entity": "jugador-ronaldinho",
-    "template": "historia",
-    "data": {
-     "formato": "relato",
-     "serie": "casi",
-     "serie_label": "Casi fichó",
-     "tema": "Ronaldinho pudo ser del Manchester United",
-     "gancho": "En 2003 dos gigantes lo querían. Ganó Barcelona",
-     "pregunta": "¿Cómo habría sido Ronaldinho en la Premier League?",
-     "facts": [
-      "Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.",
-      "En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.",
-      "Fue elegido Jugador FIFA del Año en 2004 y 2005, y ganó el Balón de Oro 2005.",
-      "El 19 de noviembre de 2005 le hizo 2 goles al Real Madrid en el 3-0 y el público local lo aplaudió.",
-      "El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League."
-     ],
-     "titulos": [
-      "La vidriera de París",
-      "La pulseada",
-      "El mejor del mundo",
-      "Aplaudido en el Bernabéu",
-      "La Champions"
-     ],
-     "fuente": "Wikipedia",
-     "urls": [
-      "https://en.wikipedia.org/wiki/Ronaldinho",
-      "https://en.wikipedia.org/wiki/Ronaldinho",
-      "https://en.wikipedia.org/wiki/Ronaldinho",
-      "https://en.wikipedia.org/wiki/Ronaldinho",
-      "https://en.wikipedia.org/wiki/Ronaldinho"
-     ],
-     "fecha_datos": "",
-     "foto": "Ronaldinho",
-     "equipo": null,
-     "equipos": [],
-     "entity": "jugador-ronaldinho",
-     "fondos": [
-      "Camp Nou",
-      "Ronaldinho Barcelona",
-      "Parc des Princes"
-     ],
-     "topic_key": "ronaldinho-casi-united-2003"
-    },
-    "n_slides": 7,
-    "meta": {}
-   }
+    "fondos": [
+     "Camp Nou",
+     "Ronaldinho Barcelona",
+     "Parc des Princes"
+    ],
+    "topic_key": "ronaldinho-casi-united-2003"
+   },
+   "caption_ig": "📖 Ronaldinho pudo ser del Manchester United\nEn 2003 dos gigantes lo querían. Ganó Barcelona\n\n• Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.\n• En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.\n• El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League.\n\n💬 ¿Cómo habría sido Ronaldinho en la Premier League?\n\n📰 Fuente: Wikipedia\n\n#fichajes #historiasdelfutbol #fútbol #futbolmundial #deportes #paraguay\n\n📷 Fotos (editadas): César Muñoz/Andes (CC BY-SA 2.0); Валерий Дед (CC BY 3.0); Alain Sauvan (CC BY 4.0) · Wikimedia Commons",
+   "caption_fb": "📖 Ronaldinho pudo ser del Manchester United\nEn 2003 dos gigantes lo querían. Ganó Barcelona\n\n• Entre 2001 y 2003 jugó en el PSG, que lo había comprado por 5 millones de euros.\n• En 2003 Barcelona superó la oferta del Manchester United y lo fichó por 30 millones de euros.\n• El 17 de mayo de 2006 Barcelona le ganó 2-1 al Arsenal la final de la Champions League.\n\n💬 ¿Cómo habría sido Ronaldinho en la Premier League?\n\n📰 Fuente: Wikipedia\n\n#fichajes #historiasdelfutbol #fútbol\n\n📷 Fotos (editadas): César Muñoz/Andes (CC BY-SA 2.0); Валерий Дед (CC BY 3.0); Alain Sauvan (CC BY 4.0) · Wikimedia Commons",
+   "ref": "F817",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_5.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_6.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/RELATO_ronaldinho-casi-united-2003_2026-12-29/slide_7.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/1-1798588246.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/2-1798588248.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/3-1798588250.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/4-1798588251.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/5-1798588253.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/6-1798588255.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/RELATO-ronaldinho-casi-united-2003-2026-12-29/7-1798588256.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "f817c54bf955",
+   "approval_msg_id": 2058,
+   "approval_sent_at": "2026-12-29T23:51:00Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4181,19 +4281,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-J/JXZGqKyU4vsGAJBfBpJyCBVJM\"",
-   "modified": "Tue, 29 Dec 2026 23:37:19 GMT",
+   "etag": "W/\"29c38-+4Yei1zfh/7j3UZ3YXbDLtUAk0g\"",
+   "modified": "Tue, 29 Dec 2026 23:47:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24a6-vPAfgLkvNRWnnTGnP3LKgLglwsw\"",
+   "etag": "W/\"24a6-e1FQPELg/0CH2dIunoTyht8PsmQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "marca": {
@@ -4201,15 +4301,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c6f6-QSLW6y6v4xd77MRi5coTVD/InBE\"",
+   "etag": "W/\"d93a-5YmgHmmd3vRbdr1si6BS0gY6tuE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "espn": {
@@ -4225,7 +4325,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "as_int": {
@@ -4233,7 +4333,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4241,7 +4341,7 @@
    "modified": "Tue, 29 Dec 2026 23:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4249,23 +4349,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-HpslppfTFfIOFImm2KEej+m6gqs\"",
-   "modified": "Tue, 29 Dec 2026 23:36:17 GMT",
+   "etag": "W/\"10350-KLtOXpcY2/9xLQT+RrdUdd008NU\"",
+   "modified": "Tue, 29 Dec 2026 23:50:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e08e-/5xN6Xp1HXK8EqXEpofjDk8cdcU\"",
-   "modified": "Tue, 29 Dec 2026 23:38:36 GMT",
+   "etag": "W/\"8d6f9-KYh8V7vJ9/VupVRIc9N9riIFxV4\"",
+   "modified": "Tue, 29 Dec 2026 23:50:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T23:40:37Z",
+   "last_try_at": "2026-12-29T23:50:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -6437,26 +6537,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "\"Súper amorosos\": vende chipá en Cariló y cumplió un sueño con dos campeones de River",
-   "at": "2026-12-27T23:40:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con varios argentinos, los cinco partidos imperdibles antes de Año Nuevo",
-   "at": "2026-12-27T23:40:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La solidaria respuesta de Messi a la carta de una nena afectada por las inundaciones en Corrientes",
-   "at": "2026-12-27T23:40:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Culotta dijo que \"no le quedó grande\" el cargo de presidente, se refirió al mercado de pases y anunció reducciones importantes",
-   "at": "2026-12-27T23:40:42Z",
-   "status": "descartada"
-  },
   {
    "title": "La medida que tomará Lanús para el Torneo Apertura: \"Vamos a habilitar los visitantes en todos los partidos\"",
    "at": "2026-12-28T00:00:50Z",
@@ -10931,7 +11011,14 @@
   "Vista aérea del Estadio Centenario durante la final del primer Campeonato Mundial de Fútbol change.jpg": "2026-12-28",
   "Maradona scoring england 1986.jpg": "2026-12-29",
   "Argentina v england 1986 13.jpg": "2026-12-29",
-  "Maradona vs fenwick 1986.jpg": "2026-12-29"
+  "Maradona vs fenwick 1986.jpg": "2026-12-29",
+  "Ronaldinho - Barcelona Sporting Club (24575733562).jpg": "2026-12-29",
+  "Ronaldinho - Barcelona Sporting Club (24666932636).jpg": "2026-12-29",
+  "Paris Parc des Princes 1.jpg": "2026-12-29",
+  "Depé Parc des Princes 1991.jpg": "2026-12-29",
+  "Ronaldinho - Barcelona Sporting Club (24600262091).jpg": "2026-12-29",
+  "Ronaldinho - Barcelona Sporting Club (24599815331).jpg": "2026-12-29",
+  "Ronaldinho - Barcelona Sporting Club (24600744951).jpg": "2026-12-29"
  },
  "visual_feedback": {
   "partido": {
