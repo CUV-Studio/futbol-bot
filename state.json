@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T10:11:03Z",
+ "updated_at": "2026-12-29T10:20:40Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.010771,
+  "ia_costo_lista_usd": 0.011482,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 19
+  "news_classified": 20
  },
  "tasks": {
   "maintenance": {
@@ -2630,7 +2630,49 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:3845e2228d9c5a84e8c3ebfc2b0c02393cf70ecf",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-29T16:11:39Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:3845e2228d9c5a84e8c3ebfc2b0c02393cf70ecf",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-29T16:11:39Z",
+    "title": "Konate on Liverpool exit and wanting to become best in the world",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Konate on Liverpool exit and wanting to become best in the world",
+     "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "bbc"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Ibrahima Konate",
+      "Liverpool",
+      "Real Madrid"
+     ],
+     "published": "2026-12-29T10:11:39Z",
+     "texto_fuente": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.\nIbrahima Konate says the circumstances that led to his summer Liverpool departure were \"not what the fans think\" - as he set his sights on becoming the best centre-back in the world at new club Real Madrid.\nThe Frenchman, 27, left the Reds to join Real on a free transfer in June after his contract expired, signing a four-year deal with the Spanish giants.\nThat came despite Konate telling reporters in April that he was \"close to an agreement\" with Liverpool over an extension to his contract and that there was a \"big chance\" he would remain at Anfield.\nAnd now playing regularly under Jose Mourinho in Madrid, Konate has ambitions of becoming the world's best in his position.\nAsked by BBC Sport whether it was his dream to play for Real Madrid, Konate said: \"I don't know if I can speak about what really happened with Liverpool . What can I say is that it's not what the fans think but my dream came true as well.\n\"At the end of the day, I'm more than happy. The time will come to to talk about it later. It's step by step and everything will have his moment.\n\"But the most important thing is I'm very happy at Madrid. And I hope we're going to win something special at the end of the season.\"\nThe centre-back joined Liverpool in 2021 from RB Leipzig for £35m and made 183 appearances for the Reds across all competitions, winning the Premier League, FA Cup and the League Cup twice.\nLiverpool and Konate were in lengthy talks from November 2023 to renew his contract but ultimately failed to come an agreement.\nOn whether he had a message for Liverpool supporters, Konate said: \"With Liverpool fans I have a special story. And they know how much I love them.\n\"I still follow the games because I have very good friends there as well. And it's an amazing club. It's a family with amazing fans. I can say it again, I love them and I don't listen to people on social media.\n\"Especially even here in Dubai, I meet so many Liverpool fans and all of them, the only thing they say is 'oh, why did you leave Liverpool ?'.\n\"That shows me that they love me and I love them. There is social media and real life and real life is the most important and I'm very happy with that.\"\nLiverpool team-mate Diogo Jota died in the summer of 2025, before Konate's father passed away in France in January - but the defender offered to return early from a period of compas",
+     "fuente": "BBC Sport",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4235,19 +4277,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2635c-jr7PwHPCnUCtDebNDMPZtPIfUoc\"",
-   "modified": "Tue, 29 Dec 2026 10:09:10 GMT",
+   "etag": "W/\"2635c-6kPMKkTOattdInTuhstqgBwxYK8\"",
+   "modified": "Tue, 29 Dec 2026 10:19:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2249-VWhY0lXZYYH80ycd2bhXI+pwUgk\"",
+   "etag": "W/\"2190-at+D2fTWnIDwqhLijf/Et2hwOcA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "marca": {
@@ -4255,7 +4297,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "as": {
@@ -4263,7 +4305,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "espn": {
@@ -4279,15 +4321,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"59be-mgLEVtxayVShiHxxP/v6QU000DQ\"",
+   "etag": "W/\"59bf-Zc4MIHz67LjuuuaAnDwuIfchCgc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4295,7 +4337,7 @@
    "modified": "Tue, 29 Dec 2026 10:00:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "bbc": {
@@ -4303,23 +4345,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"c60f-51Zb3w28xDuXqAItXeqlslEBiBk\"",
-   "modified": "Tue, 29 Dec 2026 10:10:24 GMT",
+   "etag": "W/\"c60f-7qPrUEP9sOuKTaAhR2yK5q5vMPo\"",
+   "modified": "Tue, 29 Dec 2026 10:16:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"819f0-IIVhlCMX0xLZfLzjH5GmGdyJx2Y\"",
-   "modified": "Tue, 29 Dec 2026 10:09:11 GMT",
+   "etag": "W/\"819f0-Kuq7/291EySyCmDIzjSeBEuSpuE\"",
+   "modified": "Tue, 29 Dec 2026 10:17:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T10:11:01Z",
+   "last_try_at": "2026-12-29T10:20:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4804,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 6
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -9417,6 +9459,16 @@
    "title": "Ada Hegerberg, la leyenda del Lyon, en la órbita de los grandes clubs",
    "at": "2026-12-29T10:11:03Z",
    "status": "descartada"
+  },
+  {
+   "title": "Konate on Liverpool exit and wanting to become best in the world",
+   "at": "2026-12-29T10:20:40Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Konate on Liverpool exit and wanting to become best in the world",
+   "at": "2026-12-29T10:20:30Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
