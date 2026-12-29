@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T18:01:34Z",
+ "updated_at": "2026-12-29T18:14:33Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-29T17:21:37Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.043596,
+  "ia_costo_lista_usd": 0.045844,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,8 +16,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
-  "news_classified": 67
+  "approvals_sent": 3,
+  "news_classified": 68
  },
  "tasks": {
   "maintenance": {
@@ -2103,53 +2103,127 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051": {
    "dedupe_key": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
    "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-29T18:14:14Z",
+   "updated_at": "2026-12-29T18:14:24Z",
+   "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
    "priority_score": 75,
-   "expires_at": "2026-12-29T23:31:30Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-29T23:31:30Z",
+   "expires_at": "2026-12-29T23:31:30Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Mac Allister y el post Messi",
+      "cuerpo": "Hay que trabajar para volver a generar esa conexión con la gente, expresó el mediocampista desde Liverpool.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La continuidad de Scaloni",
+      "cuerpo": "Para nosotros es muy importante que siga Scaloni y fortalecernos mucho como grupo sin Messi.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El nuevo rol y los jóvenes",
+      "cuerpo": "Con 28 años siento que tengo otro rol y los jóvenes con talento nos hacen la vida bastante fácil.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Alexis Mac Allister habló sobre el post Messi en la Selección Argentina y la necesidad de reconquistar al público.\nEl volante se refirió además a la continuidad de Scaloni y al rol de los jóvenes que se suman al equipo. ⚽🇦🇷",
+    "hashtags": [
+     "AlexisMacAllister",
+     "SelecciónArgentina",
+     "LionelScaloni",
+     "LionelMessi",
+     "Liverpool",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Alexis Mac Allister habló desde Liverpool sobre su rol en la Albiceleste y la salida de Messi",
+     "Mencionó la importancia de la continuidad de Scaloni",
+     "Habló de los jóvenes con talento que se suman al equipo"
+    ]
+   },
+   "data": {
     "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Alexis Mac Allister y el post Messi en la Selección Argentina: \"Hay que trabajar para volver a generar esa conexión con la gente”",
-     "summary": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "ole"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Alexis Mac Allister",
-      "Lionel Messi",
-      "Selección Argentina",
-      "Lionel Scaloni",
-      "Liverpool"
-     ],
-     "published": "2026-12-29T17:31:30Z",
-     "texto_fuente": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.\nAlexis Mac Allister, junto a Leandro Paredes y Enzo Fernández, tres que deben asumir el liderazgo de Messi (EFE / archivo).\nFueron cinco años de amor pleno . Desde la conquista de la Copa América 2021 a la final contra España, pasando por la Finalissima, el Mundial de Qatar y otra Copa América. Los títulos de la Selección Argentina , con Lionel Messi como bandera, enamoraron a la gente y generaron una unión única.\nPero el 10 colgó la camiseta y los amistosos que siguieron se notó su ausencia: la Scaloneta salió a jugar con estadios semi vacíos , tanto en La Bombonera como en Córdoba. Y así como hay que rearmar el equipo tras la salida del capitán, hay que convencer a los hinchas de que la mística puede continuar. Y así lo manifestó Alexis Mac Allister .\nEste miércoles 29 de diciembre, el mediocampista ofensivo habló desde Inglaterra sobre la salida de La Pulga y lo que se viene en la Albiceleste de cara al 2030. “Para nosotros es muy importante que siga Scaloni. Queremos seguir siendo exitosos y competitivos y, sin Messi, tenemos que fortalecernos mucho como grupo para lograr cosas buenas” , manifestó en una entrevista con DSports Radio, en la que también habló de Liverpool, Boca y River .\nY en esa línea, en el que el juego llamará a las victorias y, esas dos cosas en conjunto, convencerá al público de seguir cerca de la Celeste y Blanca, el volante enfatizó: \"Hay que trabajar para volver a generar esa conexión con la gente, ojalá que podamos lograrla nuevamente y que podamos seguir siendo exitosos”.\nEl surgido en Argentinos Juniors y que pasó por Boca antes de mudarse a Inglaterra (primero Brighton y luego llegó a los Reds) ya tiene dos Mundiales en la espalda y sabe le toca ser guía de los que vienen.\n“Sí, hoy, con 28 años, siento que tengo otro rol desde que llegué a la Selección. Yo no voy a cambiar mi manera de ser ni forzar nada, trato de ser el mismo de aquel que fue citado por primera vez\".\nTambién habló del recambio: \"Hay jóvenes con mucho talento y con orgullo de jugar en la selección, ellos nos hacen la vida bastante fácil”.\nY se detuvo puntualmente en dos jugadores: “ (Nico) Paz es un jugador con mucha calidad, labura mucho y es un buen chico. Me pone contento porque va a ser alguien que nos va a ayudar mucho. Y (Gianluca) Prestianni es un jugador que tiene uno contra uno y que es un enan",
-     "fuente": "Olé",
-     "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html"
-    }
-   }
+    "summary": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "ole"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Alexis Mac Allister",
+     "Lionel Messi",
+     "Selección Argentina",
+     "Lionel Scaloni",
+     "Liverpool"
+    ],
+    "published": "2026-12-29T17:31:30Z",
+    "texto_fuente": "El mediocampista habló desde Liverpool de su rol en la Albiceleste, la continuidad de Scaloni, los pibes que asoman y la necesidad de reconquistar al público.\nAlexis Mac Allister, junto a Leandro Paredes y Enzo Fernández, tres que deben asumir el liderazgo de Messi (EFE / archivo).\nFueron cinco años de amor pleno . Desde la conquista de la Copa América 2021 a la final contra España, pasando por la Finalissima, el Mundial de Qatar y otra Copa América. Los títulos de la Selección Argentina , con Lionel Messi como bandera, enamoraron a la gente y generaron una unión única.\nPero el 10 colgó la camiseta y los amistosos que siguieron se notó su ausencia: la Scaloneta salió a jugar con estadios semi vacíos , tanto en La Bombonera como en Córdoba. Y así como hay que rearmar el equipo tras la salida del capitán, hay que convencer a los hinchas de que la mística puede continuar. Y así lo manifestó Alexis Mac Allister .\nEste miércoles 29 de diciembre, el mediocampista ofensivo habló desde Inglaterra sobre la salida de La Pulga y lo que se viene en la Albiceleste de cara al 2030. “Para nosotros es muy importante que siga Scaloni. Queremos seguir siendo exitosos y competitivos y, sin Messi, tenemos que fortalecernos mucho como grupo para lograr cosas buenas” , manifestó en una entrevista con DSports Radio, en la que también habló de Liverpool, Boca y River .\nY en esa línea, en el que el juego llamará a las victorias y, esas dos cosas en conjunto, convencerá al público de seguir cerca de la Celeste y Blanca, el volante enfatizó: \"Hay que trabajar para volver a generar esa conexión con la gente, ojalá que podamos lograrla nuevamente y que podamos seguir siendo exitosos”.\nEl surgido en Argentinos Juniors y que pasó por Boca antes de mudarse a Inglaterra (primero Brighton y luego llegó a los Reds) ya tiene dos Mundiales en la espalda y sabe le toca ser guía de los que vienen.\n“Sí, hoy, con 28 años, siento que tengo otro rol desde que llegué a la Selección. Yo no voy a cambiar mi manera de ser ni forzar nada, trato de ser el mismo de aquel que fue citado por primera vez\".\nTambién habló del recambio: \"Hay jóvenes con mucho talento y con orgullo de jugar en la selección, ellos nos hacen la vida bastante fácil”.\nY se detuvo puntualmente en dos jugadores: “ (Nico) Paz es un jugador con mucha calidad, labura mucho y es un buen chico. Me pone contento porque va a ser alguien que nos va a ayudar mucho. Y (Gianluca) Prestianni es un jugador que tiene uno contra uno y que es un enan",
+    "fuente": "Olé",
+    "link": "https://www.ole.com.ar/seleccion/alexis-mac-allister-post-messi-seleccion-argentina-trabajar-volver-generar-conexion-gente-hinchas_0_U8lufzWQIs.html",
+    "women": false
+   },
+   "caption_ig": "Alexis Mac Allister habló sobre el post Messi en la Selección Argentina y la necesidad de reconquistar al público.\nEl volante se refirió además a la continuidad de Scaloni y al rol de los jóvenes que se suman al equipo. ⚽🇦🇷\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Olé\n\n#AlexisMacAllister #SelecciónArgentina #LionelScaloni #LionelMessi #Liverpool #Fútbol\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Alexis Mac Allister habló sobre el post Messi en la Selección Argentina y la necesidad de reconquistar al público.\nEl volante se refirió además a la continuidad de Scaloni y al rol de los jóvenes que se suman al equipo. ⚽🇦🇷\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Olé\n\n#AlexisMacAllister #SelecciónArgentina #LionelScaloni\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "6154",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_ad5e0641b06f0cc340f06a970610afebc751f051/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_ad5e0641b06f0cc340f06a970610afebc751f051/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_ad5e0641b06f0cc340f06a970610afebc751f051/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/NEWS-ad5e0641b06f0cc340f06a970610afebc751f051/1-1798568064.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/NEWS-ad5e0641b06f0cc340f06a970610afebc751f051/2-1798568066.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/NEWS-ad5e0641b06f0cc340f06a970610afebc751f051/3-1798568069.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "615463cb57be",
+   "approval_msg_id": 2032,
+   "approval_sent_at": "2026-12-29T18:14:33Z",
+   "approval_decided_at": null,
+   "visual_source": "persona",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Lionel Messi"
+   ],
+   "fotos_preguntadas": [
+    "Lionel Messi"
+   ],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3785,19 +3859,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"33b8f-AuSpE9trAnsSPKO4sMEDgt4VZzk\"",
-   "modified": "Tue, 29 Dec 2026 18:00:36 GMT",
+   "etag": "W/\"33b8f-dLDSMKUpHsKq5qmb4go51kQnjxY\"",
+   "modified": "Tue, 29 Dec 2026 18:08:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24ad-WEbOPy+c3NfV+lq/l3vD+tFSu94\"",
+   "etag": "W/\"2412-m6ULtdGJda94aMf8x7j0MJGmOf4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "marca": {
@@ -3805,15 +3879,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c74d-gjTNxe4tuW75Er7zyGk3wIuplj8\"",
+   "etag": "W/\"c74b-DXdXBa4igknBFOdFYTGD0RZdudQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "espn": {
@@ -3829,7 +3903,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "as_int": {
@@ -3837,7 +3911,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3845,7 +3919,7 @@
    "modified": "Tue, 29 Dec 2026 18:00:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "bbc": {
@@ -3853,23 +3927,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"123d3-fAi/BgFaveJ+q52gNc/7OdfCykI\"",
-   "modified": "Tue, 29 Dec 2026 18:00:14 GMT",
+   "etag": "W/\"123d3-5TOh7QAyLWPisPaXlG80Nmfq0dw\"",
+   "modified": "Tue, 29 Dec 2026 18:06:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"765cb-Ow6SwGuWNGIT7bxj2LwAyBFcwEQ\"",
-   "modified": "Tue, 29 Dec 2026 17:58:35 GMT",
+   "etag": "W/\"764e0-DDpuyzJdVigomxKk4FzdoUtFzYE\"",
+   "modified": "Tue, 29 Dec 2026 18:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T18:01:26Z",
+   "last_try_at": "2026-12-29T18:10:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -4312,11 +4386,11 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
-    "redaccion": 2
+    "clasificacion": 46,
+    "redaccion": 3
    },
    "gemini-3.8-flash": {
-    "redaccion": 5
+    "redaccion": 6
    }
   },
   "agotado": {},
@@ -4581,54 +4655,6 @@
   }
  ],
  "ai_cache": {
-  "cc66ad0f0f2a7705717b9f6ea8f6e1b9494f5efc": {
-   "at": "2026-12-21T20:01:58.273582+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Olimpia y la gloria continental de 1979",
-      "cuerpo": "Una campaña inolvidable que marcó al fútbol paraguayo para siempre.",
-      "dato_destacado": "1979"
-     },
-     {
-      "titulo": "El primer título continental paraguayo",
-      "cuerpo": "Olimpia se consagró campeón de la Copa Libertadores y fue el primer club paraguayo en lograrlo.",
-      "dato_destacado": "Primer club"
-     },
-     {
-      "titulo": "La serie final ante Boca Juniors",
-      "cuerpo": "El Franjeado sacó ventaja con un 2-0 en Asunción frente al equipo argentino.",
-      "dato_destacado": "2-0"
-     },
-     {
-      "titulo": "La consagración en Buenos Aires",
-      "cuerpo": "Con un empate 0-0 en suelo argentino, Olimpia selló la obtención de la Copa Libertadores.",
-      "dato_destacado": "0-0"
-     },
-     {
-      "titulo": "La conquista del mundo ante el Malmö",
-      "cuerpo": "En ese mismo ciclo, el club ganó la Copa Intercontinental superando al Malmö de Suecia.",
-      "dato_destacado": "Intercontinental"
-     }
-    ],
-    "caption": "Olimpia hizo historia en 1979 al convertirse en el primer club paraguayo en ganar la Copa Libertadores.\n\nEn la serie decisiva superó a Boca Juniors con un 2-0 en Asunción y un 0-0 en Buenos Aires.\n\nEse mismo ciclo inolvidable se completó ganando la Copa Intercontinental ante el Malmö de Suecia.",
-    "hashtags": [
-     "Olimpia",
-     "CopaLibertadores",
-     "FútbolParaguayo",
-     "BocaJuniors",
-     "CopaIntercontinental",
-     "Malmö"
-    ],
-    "datos_usados": [
-     "Olimpia ganó la Copa Libertadores de 1979",
-     "Primer club paraguayo en ganar la Copa Libertadores",
-     "Venció a Boca Juniors en la final: 2-0 en Asunción y 0-0 en Buenos Aires",
-     "Olimpia ganó la Copa Intercontinental ante el Malmö de Suecia en ese mismo ciclo"
-    ]
-   }
-  },
   "5a5c220e8e1635e6b7f51c9f6f0fafef2f1f9782": {
    "at": "2026-12-21T22:33:19.492570+00:00",
    "pieza": {
@@ -6053,60 +6079,47 @@
      "El Estadio Centenario se construyó para ese Mundial"
     ]
    }
+  },
+  "4a90dff498914ea320784bbc1326722616fdcbda": {
+   "at": "2026-12-29T18:14:14.379788+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Mac Allister y el post Messi",
+      "cuerpo": "Hay que trabajar para volver a generar esa conexión con la gente, expresó el mediocampista desde Liverpool.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "La continuidad de Scaloni",
+      "cuerpo": "Para nosotros es muy importante que siga Scaloni y fortalecernos mucho como grupo sin Messi.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El nuevo rol y los jóvenes",
+      "cuerpo": "Con 28 años siento que tengo otro rol y los jóvenes con talento nos hacen la vida bastante fácil.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Alexis Mac Allister habló sobre el post Messi en la Selección Argentina y la necesidad de reconquistar al público.\nEl volante se refirió además a la continuidad de Scaloni y al rol de los jóvenes que se suman al equipo. ⚽🇦🇷",
+    "hashtags": [
+     "AlexisMacAllister",
+     "SelecciónArgentina",
+     "LionelScaloni",
+     "LionelMessi",
+     "Liverpool",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Alexis Mac Allister habló desde Liverpool sobre su rol en la Albiceleste y la salida de Messi",
+     "Mencionó la importancia de la continuidad de Scaloni",
+     "Habló de los jóvenes con talento que se suman al equipo"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "La mala noticia que da Xabi Alonso sobre Joao Pedro",
-   "at": "2026-12-27T18:01:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Video: la emotiva cena de fin de año de Lucas Silva en su pueblo con el Ogro Fabbiani",
-   "at": "2026-12-27T18:01:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dani Martínez, vigilado desde Italia, apunta a Osasuna",
-   "at": "2026-12-27T18:01:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Coudet ya está en Elche para inicia su nueva aventura",
-   "at": "2026-12-27T18:01:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético Madrileño afronta un mes clave, cinco partidos para cambiar el rumbo",
-   "at": "2026-12-27T18:01:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Valencia acelera por Ilias Akhomach y está cerca de cerrar su fichaje",
-   "at": "2026-12-27T18:01:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rashford marca con el United dos años después",
-   "at": "2026-12-27T18:01:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Endrick aprieta para dejar el Real Madrid en enero",
-   "at": "2026-12-27T18:01:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hubo que esperar más de dos años pero mereció la pena: Rashford enloquece Old Trafford",
-   "at": "2026-12-27T18:01:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "'Lethal' Joao Pedro returns in style - did Rogers expect it with FPL reveal?",
-   "at": "2026-12-27T18:10:32Z",
-   "status": "descartada"
-  },
   {
    "title": "Gustavo Velázquez no será tenido en cuenta y queda fuera de la pretemporada",
    "at": "2026-12-27T18:20:59Z",
@@ -9331,6 +9344,11 @@
    "title": "Rodri, como si llevara toda la vida en el Barça",
    "at": "2026-12-29T18:01:26Z",
    "status": "descartada"
+  },
+  {
+   "title": "Oficial: día y estadio para el amistoso entre River y Peñarol",
+   "at": "2026-12-29T18:10:37Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9671,6 +9689,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-28T20:20:37Z"
+    },
+    {
+     "key": "MONITOR:guarani:fichajes:20261229",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-29T17:20:36Z"
     }
    ],
    "agenda": [
@@ -9999,6 +10023,12 @@
      "r": "no",
      "motivo": "tema",
      "at": "2026-12-22T17:10:32Z"
+    },
+    {
+     "key": "HIST:maradona-gol-del-siglo:2026-12-29",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-29T17:20:36Z"
     }
    ],
    "legionarios": [
@@ -10223,6 +10253,16 @@
    "job": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
    "persona": "Cristiano Ronaldo",
    "at": "2026-12-28T19:48:28Z"
+  },
+  "2033": {
+   "job": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
+   "persona": "Lionel Messi",
+   "at": "2026-12-29T18:14:33Z"
+  },
+  "2032": {
+   "job": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
+   "persona": "Lionel Messi",
+   "at": "2026-12-29T18:14:33Z"
   }
  },
  "fotos_orden": {},
@@ -10237,8 +10277,8 @@
  "fotos_faltantes": {
   "lionel-messi": {
    "name": "Lionel Messi",
-   "count": 1,
-   "last": "2026-12-15"
+   "count": 2,
+   "last": "2026-12-29"
   },
   "inter-de-miami": {
    "name": "Inter de Miami",
