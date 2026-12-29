@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T12:35:21Z",
+ "updated_at": "2026-12-29T12:40:44Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022029,
+  "ia_costo_lista_usd": 0.023452,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 32
+  "news_classified": 35
  },
  "tasks": {
   "maintenance": {
@@ -4386,19 +4386,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2aa3d-O6zpDgAlco7ggNXfdrR1HelPkJI\"",
-   "modified": "Tue, 29 Dec 2026 12:29:45 GMT",
+   "etag": "W/\"2acd1-dqf5w1PI3XaYib92/wfJGcBhin8\"",
+   "modified": "Tue, 29 Dec 2026 12:37:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ca-AxAs7VV7fHiOLl1yYkFEhAP2zuo\"",
+   "etag": "W/\"23ed-zCs2KwbkeUdlC9KEEnC8JeJEezA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -4406,15 +4406,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"c23d-bWRzuJb/zsFTzaymvucDd/tUeus\"",
+   "etag": "W/\"c3b3-suqqQy3XeeKyCiJ+MCRZPh4KAPE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -4430,7 +4430,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4438,15 +4438,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8ecae84892218326ee97bd8294367e46\"",
-   "modified": "Tue, 29 Dec 2026 12:00:09 GMT",
+   "etag": "W/\"06b1a9cadcc471563d3770bc8f749785\"",
+   "modified": "Tue, 29 Dec 2026 12:30:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4454,31 +4454,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"df3e-U5ipniK6AKrYi22YA0mBX0cke4k\"",
-   "modified": "Tue, 29 Dec 2026 12:30:46 GMT",
+   "etag": "W/\"df3e-bS9IGTVlIkczLT8jkWetLnoyV+Y\"",
+   "modified": "Tue, 29 Dec 2026 12:36:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7e322-TsYdL33p6g/ndTgORMRqXzsG5h0\"",
-   "modified": "Tue, 29 Dec 2026 12:27:17 GMT",
+   "etag": "W/\"7e322-apNW/mz5HHoOiVRfCse5Xft74qw\"",
+   "modified": "Tue, 29 Dec 2026 12:37:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-29T12:30:43Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 150,
+   "fail_count": 151,
    "status": "degraded",
-   "last_try_at": "2026-12-29T11:33:17Z",
+   "last_try_at": "2026-12-29T12:40:36Z",
    "alerted": false
   }
  },
@@ -4913,7 +4913,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 18,
+    "clasificacion": 19,
     "redaccion": 2
    },
    "gemini-3.8-flash": {
@@ -6658,41 +6658,6 @@
  },
  "publish_blocked_until": "2026-12-28T21:41:10Z",
  "recent_titles": [
-  {
-   "title": "Estudiantes: Marchesin tiene todo acordado para ser el sucesor de Muslera",
-   "at": "2026-12-27T12:40:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Levante vuelve al trabajo con Oriol Rey y Toljan parcialmente integrados",
-   "at": "2026-12-27T12:40:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Moro Sidibe visita el Campus de Navidad del CFJ Mollerussa",
-   "at": "2026-12-27T12:40:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las anécdotas del formador de Santi Espíndola: \"Se iba a cazar liebres y llegaba tarde a los partidos, ja\"",
-   "at": "2026-12-27T12:40:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La estrella de River que se puso la camiseta del Atlético en una pachanga y que relacionan con el club colchonero",
-   "at": "2026-12-27T12:40:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vinicius revoluciona una playa brasileña",
-   "at": "2026-12-27T12:40:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La razón de Iker Muniain para despedirse del Athletic",
-   "at": "2026-12-27T12:40:28Z",
-   "status": "descartada"
-  },
   {
    "title": "Sin minutos en Premier, pero firme en los penales: así llega Rulli a la chance de ser titular en el City",
    "at": "2026-12-27T12:47:31Z",
@@ -9731,6 +9696,56 @@
   {
    "title": "El Brasileirao cambiará de nombre en medio de una reestructuración de la CBF",
    "at": "2026-12-29T12:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River, hoy EN VIVO: lo último del mercado de pases y más noticias del martes 29 de diciembre",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis ajusticia al PSG y se medirá al Real Madrid en la final",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Thiago Pitarch protagoniza el entreno del Racing",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Exigente mes de enero para el Levante, con el derbi y el Real Madrid para empezar",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Para verlo en bucle: Pavlin Zlatkov, del Real Madrid, hace la tijereta del año",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un baño de masas para volver a la acción",
+   "at": "2026-12-29T12:40:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Es un sueño cumplido jugar mi primer derbi contra el Valencia\"",
+   "at": "2026-12-29T12:40:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La tienda de los milagros",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las ausencias y las novedades del Barça en la sesión a puerta abierta",
+   "at": "2026-12-29T12:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tres rivales directos y dos de Champions League esperan al Elche",
+   "at": "2026-12-29T12:40:36Z",
    "status": "descartada"
   }
  ],
