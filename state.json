@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:20:42Z",
+ "updated_at": "2026-12-30T08:31:03Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008822,
+  "ia_costo_lista_usd": 0.009531,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 16
+  "news_classified": 17
  },
  "tasks": {
   "maintenance": {
@@ -4234,19 +4234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-Uie/FBag+t64LHXUpFEgpsbYcCU\"",
-   "modified": "Wed, 30 Dec 2026 08:17:49 GMT",
+   "etag": "W/\"29c38-CkxtxNOY7lJskghZEgBYHpmIkWQ\"",
+   "modified": "Wed, 30 Dec 2026 08:26:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-MazJO1nk9YwxHB5gyEbzZSDhpsg\"",
+   "etag": "W/\"216f-j38vVsrrXFr+2pz4lVizUlj7LzU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "marca": {
@@ -4254,15 +4254,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d8b2-sq5Dt7I+j1AFJliOb3bZO90JuZI\"",
+   "etag": "W/\"d8b3-DbncGZeRbvvUG3YfRp3j1GsttkY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "espn": {
@@ -4278,15 +4278,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"429e-6fBJ11XFSCm4ViEMKxX5id3mywE\"",
+   "etag": "W/\"429f-/W0Asz6deWN5YJMAhOlQaQVpCYE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4294,7 +4294,7 @@
    "modified": "Wed, 30 Dec 2026 08:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "bbc": {
@@ -4302,23 +4302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-d++AXjAULGZOIcHZjtosolEUjkg\"",
-   "modified": "Wed, 30 Dec 2026 08:16:26 GMT",
+   "etag": "W/\"10350-nZ2BHE7gujGkr1RIfUehWevu54U\"",
+   "modified": "Wed, 30 Dec 2026 08:29:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8642c-adjW0hg1PYKkDnv+GaG0RKck8fQ\"",
-   "modified": "Wed, 30 Dec 2026 08:20:05 GMT",
+   "etag": "W/\"8642a-ofkqsV0Dpx4nWWPqFlJ3+r5CaU4\"",
+   "modified": "Wed, 30 Dec 2026 08:27:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:20:38Z",
+   "last_try_at": "2026-12-30T08:30:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 1
+    "clasificacion": 2
    }
   },
   "agotado": {},
@@ -6501,26 +6501,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "El privilegio y la responsabilidad de formar parte de la familia Athletic",
-   "at": "2026-12-28T08:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El anverso y el reverso del Atlético, de cara a 2027, en diez claves",
-   "at": "2026-12-28T08:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un Barça revalorizado en 161 millones en 2026",
-   "at": "2026-12-28T08:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mercado de la UEFA no cierra hasta el 4 de febrero: los requisitos",
-   "at": "2026-12-28T08:30:40Z",
-   "status": "descartada"
-  },
   {
    "title": "Va camino de encumbrarse como hicieran Iniesta o Granero: la perla madrileña que oposita a MVP tiene una zurda de escándalo",
    "at": "2026-12-28T08:40:44Z",
@@ -9834,6 +9814,11 @@
   {
    "title": "La petición de Mijatovic al madridista por Vinicius: ha estado dentro del vestuario y deja una reflexión interesante",
    "at": "2026-12-30T08:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Santos' Diogenes missing after fatal boat accident",
+   "at": "2026-12-30T08:30:45Z",
    "status": "descartada"
   }
  ],
