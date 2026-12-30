@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T13:50:54Z",
+ "updated_at": "2026-12-30T14:07:20Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.032701,
+  "ia_costo_lista_usd": 0.035693,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -24,7 +24,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 2,
+  "approvals_sent": 3,
   "news_classified": 34
  },
  "tasks": {
@@ -39,7 +39,7 @@
    "last_attempt_at": "2026-12-30T10:30:46Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -114,7 +114,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2645,9 +2645,176 @@
     "Lionel Messi"
    ],
    "errors": 0
+  },
+  "MONITOR:cerro-porteno:fichajes:20261230": {
+   "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261230",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T14:07:08Z",
+   "updated_at": "2026-12-30T14:07:11Z",
+   "title": "Cerro Porteño: mercado de pases en los medios",
+   "priority_score": 62,
+   "high": false,
+   "expires_at": "2026-12-31T04:01:06Z",
+   "topic_key": "py-cerro-porteno-fichajes",
+   "entity": null,
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cerro Porteño en el mercado",
+      "cuerpo": "El Ciclón se mueve en el mercado de pases según los medios locales.",
+      "dato_destacado": "Cerro Porteño"
+     },
+     {
+      "titulo": "Defensor argentino",
+      "cuerpo": "El defensor argentino que llega al Ciclón por recomendación de Costas.",
+      "dato_destacado": "Costas"
+     },
+     {
+      "titulo": "Nueva búsqueda",
+      "cuerpo": "Cerro Porteño vuelve a la carga por una vieja obsesión.",
+      "dato_destacado": "VS Sports"
+     }
+    ],
+    "caption": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.",
+    "hashtags": [
+     "CerroPorteño",
+     "MercadoDePases",
+     "FútbolParaguayo",
+     "ABCColor",
+     "VSSports",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "El defensor argentino que llega al Ciclón por recomendación de Costas",
+     "Cerro Porteño vuelve a la carga por una vieja obsesión"
+    ]
+   },
+   "data": {
+    "pedido": true,
+    "origen": "monitor",
+    "tema": "Cerro Porteño: mercado de pases en los medios",
+    "facts": [
+     "El defensor argentino que llega al Ciclón por recomendación de Costas - Cerro Porteño (ABC Color)",
+     "Cerro Porteño vuelve a la carga por una vieja obsesión (VS Sports)"
+    ],
+    "formato": "pedido",
+    "formato_pedido": "carrusel",
+    "fuente": "ABC Color, VS Sports",
+    "link": "",
+    "equipo": "Cerro Porteño",
+    "carpeta_fotos": "cerro-porteno",
+    "etiqueta": "Mercado de pases",
+    "topic_key": "py-cerro-porteno-fichajes",
+    "monitor": true,
+    "monitor_tema": "fichajes",
+    "links": [
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOTVNcUhtMFFnV2NOQkpqNmdLbXpJVHEzVU40WG5pamlpdFdtODBtRDlHRFZYMV8tcFgyakFQWEhtem1qNzRMNGhUVnBOUXJyLUJKVnJxUWhsR0ZKaTFsZmJkcDFodkZTdDlzdEhzejAzMnVuZEFjTnc4WXA0YWZDTWMzOG92UmpncHFPUUsxOUVzeE5TVGRPX1UyZjJRbENNU2lDLURibUtUdUZ6aU1SekxtTFE3eFBxbUJGM21oa2VzRG00NTlhS2NXVmkwQ2s?oc=5",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmpBYzZFeHJMd2FQNm96VVFlZ1pHNTVWSlhfLU5HNC02bjVrenVJejJSRGtuWW1hYzItWjdzQXNmRklwTERYWlhGY1c1bGZlUzVHQ0Z4LVFVVm8xNzVLZXNEamRrUFVocjFZZFZEbjhRNFc3ME0zcHhiSUZibHNlYVFnS2l2Tzl5Q3YwZFBybURCSDNQTzZ4M1M4QUR3cHhTZFE?oc=5"
+    ],
+    "fuentes": [
+     "ABC Color",
+     "VS Sports"
+    ],
+    "rumor": false
+   },
+   "caption_ig": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color, VS Sports\n\n#CerroPorteño #MercadoDePases #FútbolParaguayo #ABCColor #VSSports #Fútbol\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "caption_fb": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color, VS Sports\n\n#CerroPorteño #MercadoDePases #FútbolParaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
+   "ref": "2549",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261230/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261230/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261230/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/MONITOR-cerro-porteno-fichajes-20261230/1-1798639631.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/MONITOR-cerro-porteno-fichajes-20261230/2-1798639634.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/MONITOR-cerro-porteno-fichajes-20261230/3-1798639635.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "2549b3fcb8fa",
+   "approval_msg_id": 2098,
+   "approval_sent_at": "2026-12-30T14:07:20Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "HIST:mineirazo-2014:2026-12-30",
+   "pillar": "HISTORIA_DATO",
+   "priority_score": 40,
+   "expires_at": "2026-12-30T15:30:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "HIST:mineirazo-2014:2026-12-30",
+    "pillar": "HISTORIA_DATO",
+    "priority_score": 40,
+    "expires_at": "2026-12-30T15:30:00Z",
+    "title": "El Mineirazo: Alemania 7, Brasil 1",
+    "high": false,
+    "topic_key": "mineirazo-2014",
+    "entity": "seleccion-brasil",
+    "template": "historia",
+    "data": {
+     "tema": "El Mineirazo: Alemania 7, Brasil 1",
+     "facts": [
+      "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+      "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
+      "Miroslav Klose hizo el 2-0: su gol 16 en Copas del Mundo.",
+      "Con ese gol, Klose superó a Ronaldo (15) como máximo goleador de la historia de los Mundiales."
+     ],
+     "fuente": "FIFA: semifinal del Mundial 2014 (8-jul-2014)",
+     "foto": null,
+     "equipo": "Brasil",
+     "equipos": [
+      "Alemania",
+      "Brasil"
+     ],
+     "entity": "seleccion-brasil",
+     "formato": "historia",
+     "fondos": [
+      "Mineirão",
+      "2014 FIFA World Cup semi-final Brazil Germany",
+      "Germany national football team 2014"
+     ],
+     "topic_key": "mineirazo-2014"
+    },
+    "n_slides": 5,
+    "meta": {}
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2672,7 +2839,8 @@
   "mundial-1930-primero": "2026-12-28",
   "py-guarani-fichajes": "2026-12-29",
   "maradona-gol-del-siglo": "2026-12-29",
-  "ronaldinho-casi-united-2003": "2026-12-29"
+  "ronaldinho-casi-united-2003": "2026-12-29",
+  "py-cerro-porteno-fichajes": "2026-12-30"
  },
  "entities": {
   "seleccion-uruguay": "2026-12-28",
@@ -4860,11 +5028,11 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 15,
-    "redaccion": 4,
+    "redaccion": 7,
     "audio": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 10,
+    "redaccion": 13,
     "audio": 3
    }
   },
@@ -5144,42 +5312,6 @@
   }
  ],
  "ai_cache": {
-  "75de673ee0eca282b870677187968760cc61d4d5": {
-   "at": "2026-12-22T22:00:53.353339+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Braga 3-2 Académico de Viseu",
-      "cuerpo": "Triunfo ajustado en el Estádio Municipal de Braga.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Los goles del partido",
-      "cuerpo": "Gabriel Silva anotó a los 44 minutos para el local. Nils Mortimer igualó a los 69 para la visita.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La tabla de posiciones",
-      "cuerpo": "Se disputó una nueva jornada de la Primeira Liga.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Braga 3-2 Académico de Viseu en la Primeira Liga.\nGabriel Silva (44) y Nils Mortimer (69) marcaron los goles.\nPorto lidera con 43 puntos y Benfica es segundo con 40.",
-    "hashtags": [
-     "PortuguesePrimeiraLiga",
-     "Braga",
-     "AcadémicodeViseu",
-     "FútbolPortugués",
-     "Portugal"
-    ],
-    "datos_usados": [
-     "Braga 3 - Académico de Viseu 2",
-     "Goles de Gabriel Silva a los 44 y Nils Mortimer a los 69",
-     "Posiciones: Porto 43 puntos, Benfica 40 puntos"
-    ]
-   }
-  },
   "d93321a2ab3c0f33769c1697d1f911557be9d11c": {
    "at": "2026-12-22T22:51:02.719738+00:00",
    "pieza": {
@@ -6597,6 +6729,42 @@
      "39 años cumplidos en plena Copa del Mundo",
      "Despedida en un amistoso contra Benín en el Monumental en octubre",
      "Total de 208 partidos, 126 goles y 4 títulos con Argentina"
+    ]
+   }
+  },
+  "793b026c9d9e0a42a9240a95762ab2b16c62febd": {
+   "at": "2026-12-30T14:07:08.035314+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Cerro Porteño en el mercado",
+      "cuerpo": "El Ciclón se mueve en el mercado de pases según los medios locales.",
+      "dato_destacado": "Cerro Porteño"
+     },
+     {
+      "titulo": "Defensor argentino",
+      "cuerpo": "El defensor argentino que llega al Ciclón por recomendación de Costas.",
+      "dato_destacado": "Costas"
+     },
+     {
+      "titulo": "Nueva búsqueda",
+      "cuerpo": "Cerro Porteño vuelve a la carga por una vieja obsesión.",
+      "dato_destacado": "VS Sports"
+     }
+    ],
+    "caption": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.",
+    "hashtags": [
+     "CerroPorteño",
+     "MercadoDePases",
+     "FútbolParaguayo",
+     "ABCColor",
+     "VSSports",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "El defensor argentino que llega al Ciclón por recomendación de Costas",
+     "Cerro Porteño vuelve a la carga por una vieja obsesión"
     ]
    }
   }
@@ -10328,18 +10496,6 @@
    ],
    "noticia": [
     {
-     "key": "NEWS:d6a40b0005c78d643b1a0854c1e23af2b662496b",
-     "r": "ok",
-     "motivo": "",
-     "at": "2026-12-16T13:39:04Z"
-    },
-    {
-     "key": "NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0",
-     "r": "ok",
-     "motivo": "",
-     "at": "2026-12-16T21:20:48Z"
-    },
-    {
      "key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
      "r": "no",
      "motivo": "",
@@ -10506,6 +10662,18 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-29T19:10:41Z"
+    },
+    {
+     "key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-30T14:00:52Z"
+    },
+    {
+     "key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-30T14:00:53Z"
     }
    ],
    "previa": [
@@ -11077,8 +11245,8 @@
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 28.JPG": "2026-12-14",
   "River Plate 2 - Cerro Porteño 0 190822-7884-jikatu (48607075861).jpg": "2026-12-14",
   "Estadio Defensores del Chaco 18-11-2022 (5).jpg": "2026-12-14",
-  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-26",
-  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-26",
+  "propia:cerro-porteno/20261215-112037-AQADYRBr.jpg": "2026-12-30",
+  "propia:cerro-porteno/20261215-112036-AQADYBBr.jpg": "2026-12-30",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 27.JPG": "2026-12-15",
   "Defensores del Chaco 6-10-2016 2.jpg": "2026-12-16",
   "Paraguay - Honduras - Amistoso junio2015 1.jpg": "2026-12-16",
@@ -11098,7 +11266,7 @@
   "GER München, Weinstraße 0001.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 02.jpg": "2026-12-17",
   "Deutscher Weihnachtsmarkt 2024, Goethe-Institut Bangkok Thailand - Audi und FC Bayern München 01.jpg": "2026-12-17",
-  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-26",
+  "propia:cerro-porteno/20261215-112035-AQADXxBr.jpg": "2026-12-30",
   "Copa Libertadores Deportivo Cali vs Cerro Porteño 26.JPG": "2026-12-17",
   "Manchester United Old Trafford.jpg": "2026-12-17",
   "Partridge Street, Old Trafford, Manchester, UK 02.jpg": "2026-12-17",
