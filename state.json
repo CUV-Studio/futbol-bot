@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:02:01Z",
+ "updated_at": "2026-12-30T00:10:44Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 8,
@@ -4286,24 +4286,38 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "RELATO:ronaldinho-casi-united-2003:2026-12-29",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Ronaldinho pudo ser del Manchester United",
+    "r": "ok",
+    "at": "2026-12-30T00:00:59Z",
+    "ents": [
+     "jugador-ronaldinho"
+    ],
+    "feeds": [],
+    "topic": "ronaldinho-casi-united-2003",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-3++PFMu+iH91//38KhpSdyQZ6aQ\"",
-   "modified": "Tue, 29 Dec 2026 23:57:19 GMT",
+   "etag": "W/\"29c38-p/MS92pJPZxgQ19Wzsrctbe53M4\"",
+   "modified": "Wed, 30 Dec 2026 00:04:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2238-ZQuQE30hPbk7+co38ozgXjCPOHE\"",
+   "etag": "W/\"2218-FyZKJVzcEfxQDtyWVGPPt0Phons\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "marca": {
@@ -4311,7 +4325,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "as": {
@@ -4319,7 +4333,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "espn": {
@@ -4335,7 +4349,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "as_int": {
@@ -4343,7 +4357,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4351,7 +4365,7 @@
    "modified": "Wed, 30 Dec 2026 00:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4359,23 +4373,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-A85FiDs3GQ5jVW14PqxVFFuv9hg\"",
-   "modified": "Wed, 30 Dec 2026 00:01:39 GMT",
+   "etag": "W/\"10350-8EsPDWk0mPbSGd1hQD7U0G/QmZs\"",
+   "modified": "Wed, 30 Dec 2026 00:09:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8d6f9-3dewc10QQNlhgWY8SDx0wKlmqTg\"",
-   "modified": "Tue, 29 Dec 2026 23:58:07 GMT",
+   "etag": "W/\"8e1da-dX9qXuCM9INzUrNeJ8OkiLtte4E\"",
+   "modified": "Wed, 30 Dec 2026 00:03:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:01:56Z",
+   "last_try_at": "2026-12-30T00:10:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -9831,6 +9845,11 @@
   {
    "title": "El elogio de Maresca a Rulli por su debut con valla invicta en la Premier League: \"Confiamos en  él...\"",
    "at": "2026-12-30T00:01:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Is O'Neill losing his magic touch? Scottish Premiership key questions",
+   "at": "2026-12-30T00:10:44Z",
    "status": "descartada"
   }
  ],
