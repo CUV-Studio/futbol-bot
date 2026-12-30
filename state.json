@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:20:43Z",
+ "updated_at": "2026-12-30T00:30:41Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 8,
   "published_high_post": 1,
   "last_published_at": "2026-12-30T00:01:43Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.078892,
+  "ia_costo_lista_usd": 0.079994,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 102
+  "news_classified": 104
  },
  "tasks": {
   "maintenance": {
@@ -4305,19 +4305,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-2JQObz0JXBDJiMO1MB9FgIGdfIc\"",
-   "modified": "Wed, 30 Dec 2026 00:19:08 GMT",
+   "etag": "W/\"29c38-Vp/v0cmC/zezDjvNYqiijxbp/KU\"",
+   "modified": "Wed, 30 Dec 2026 00:29:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2218-ZKn4YJB/hfoQ6MRaLgd4GDn/h+k\"",
+   "etag": "W/\"21c0-4T0uEOlakDGo6xO8n3HpQgwqI9A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "marca": {
@@ -4325,7 +4325,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "as": {
@@ -4333,7 +4333,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "espn": {
@@ -4349,7 +4349,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4357,7 +4357,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4365,7 +4365,7 @@
    "modified": "Wed, 30 Dec 2026 00:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4373,31 +4373,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-Ra4mwgTVGdRr5EgJGYZVHZtrseM\"",
-   "modified": "Wed, 30 Dec 2026 00:18:56 GMT",
+   "etag": "W/\"10350-/LpjEvb8StGE+P62+H5eHFGUcmU\"",
+   "modified": "Wed, 30 Dec 2026 00:30:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e286-mDYomTcNaAfzXMzxodGOZncq+Qc\"",
-   "modified": "Wed, 30 Dec 2026 00:17:34 GMT",
+   "etag": "W/\"8e16b-NxfvHuSQWMVwW5cDru/mkPewk4E\"",
+   "modified": "Wed, 30 Dec 2026 00:27:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:20:39Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 161,
+   "fail_count": 162,
    "status": "degraded",
-   "last_try_at": "2026-12-29T23:20:42Z",
+   "last_try_at": "2026-12-30T00:30:36Z",
    "alerted": false
   }
  },
@@ -4833,7 +4833,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 67,
+    "clasificacion": 68,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -9845,6 +9845,16 @@
   {
    "title": "Is O'Neill losing his magic touch? Scottish Premiership key questions",
    "at": "2026-12-30T00:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El arquero de Santos desapareció tras un accidente en lancha: la intensa búsqueda y el comunicado del club",
+   "at": "2026-12-30T00:30:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El descanso del General: Otamendi disfruta de sus vacaciones en la playa",
+   "at": "2026-12-30T00:30:36Z",
    "status": "descartada"
   }
  ],
