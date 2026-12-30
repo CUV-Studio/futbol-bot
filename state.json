@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:50:38Z",
+ "updated_at": "2026-12-30T10:01:06Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.012061,
+  "ia_costo_lista_usd": 0.012859,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 21
+  "news_classified": 22
  },
  "tasks": {
   "maintenance": {
@@ -271,120 +271,6 @@
   }
  },
  "jobs": {
-  "PREVIA:10002494169": {
-   "dedupe_key": "PREVIA:10002494169",
-   "pillar": "PREVIA",
-   "state": "FAILED",
-   "created_at": "2026-12-27T12:02:51Z",
-   "updated_at": "2026-12-28T10:00:40Z",
-   "title": "Coventry City vs Chelsea",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-27T13:45:00Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Coventry City vs Chelsea",
-      "cuerpo": "English Premier League. Fecha 17. The Coventry Building Society Arena. Domingo 27/12 a las 11:00.",
-      "dato_destacado": "11:00"
-     }
-    ],
-    "caption": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.",
-    "hashtags": [
-     "CoventryCity",
-     "Chelsea",
-     "EnglishPremierLeague",
-     "FútbolInglés",
-     "PremierLeague",
-     "Fecha17"
-    ],
-    "datos_usados": [
-     "Coventry City vs Chelsea",
-     "English Premier League Fecha 17",
-     "The Coventry Building Society Arena",
-     "Domingo 27/12 a las 11:00"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494169,
-    "status": "NS",
-    "kickoff_utc": "2026-12-27T14:00:00Z",
-    "hora_py": "11:00",
-    "fecha_py": "domingo 27/12",
-    "date_py": "2026-12-27",
-    "venue": "The Coventry Building Society Arena",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 17",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133625,
-     "name": "Coventry City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
-    },
-    "away": {
-     "id": 133610,
-     "name": "Chelsea",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#CoventryCity #Chelsea #EnglishPremierLeague #FútbolInglés #PremierLeague #Fecha17\n\n📷 Foto (editada): Gloworm 44 at English Wikipedia (Public domain) · Wikimedia Commons",
-   "caption_fb": "Coventry City recibe a Chelsea este domingo 27/12 a las 11:00 por la fecha 17 de la English Premier League en The…\nCoventry Building Society Arena.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#CoventryCity #Chelsea #EnglishPremierLeague\n\n📷 Foto (editada): Gloworm 44 at English Wikipedia (Public domain) · Wikimedia Commons",
-   "ref": "1630",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494169/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-27/PREVIA-10002494169/1-1798372974.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "1630d60e74dc",
-   "approval_msg_id": 1916,
-   "approval_sent_at": "2026-12-27T12:02:57Z",
-   "approval_decided_at": "2026-12-28T10:00:39Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "LEGIONARIOS:2026-W53": {
    "dedupe_key": "LEGIONARIOS:2026-W53",
    "pillar": "LEGIONARIOS",
@@ -4234,19 +4120,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-GovIo1EjsRKLj9qVa3soLnrwlOM\"",
-   "modified": "Wed, 30 Dec 2026 09:49:48 GMT",
+   "etag": "W/\"29c38-qQDGnyt0HCUiQMK1GFwYRqb13RA\"",
+   "modified": "Wed, 30 Dec 2026 09:59:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21b0-A7fk/nj4i0bl/FJLRCi4nqjaJpw\"",
+   "etag": "W/\"21b0-aFL2O/PXSgZUvno4rPVXeUHbw14\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "marca": {
@@ -4254,7 +4140,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "as": {
@@ -4262,7 +4148,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "espn": {
@@ -4278,23 +4164,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4182-DqMJhy7mong9bahHJkcUVlrnlWI\"",
+   "etag": "W/\"4186-DE2ZgyprE3fyDen3WFZCb+hXkao\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"dc93207218b72e5b043626ae851f5cb3\"",
-   "modified": "Wed, 30 Dec 2026 09:30:09 GMT",
+   "etag": "W/\"4545b2ce5f89e64250512c70ec9ec888\"",
+   "modified": "Wed, 30 Dec 2026 10:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "bbc": {
@@ -4302,23 +4188,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-QT1EfrirkTGLEqtUehJn+CuFE5M\"",
-   "modified": "Wed, 30 Dec 2026 09:48:31 GMT",
+   "etag": "W/\"10350-RZOUlchnvTKyYoV4XdvMqM5TY6E\"",
+   "modified": "Wed, 30 Dec 2026 09:53:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b781-jyA7zhkhTyg4RxsGPik7tN69jIc\"",
-   "modified": "Wed, 30 Dec 2026 09:48:43 GMT",
+   "etag": "W/\"8ba45-XsI/cHBm/Js5LpoXqUewyqEUnow\"",
+   "modified": "Wed, 30 Dec 2026 09:56:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T09:50:35Z",
+   "last_try_at": "2026-12-30T10:00:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4648,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -9844,6 +9730,21 @@
   {
    "title": "Es una de las obras de arte más impactantes de Lamine Yamal en un entrenamiento: disfruten porque es muy top",
    "at": "2026-12-30T09:50:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las cuentas del Real Zaragoza hacia el ascenso",
+   "at": "2026-12-30T10:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cambio de normas de Alessandro del Piero para el fútbol: \"No me he vuelto loco\"",
+   "at": "2026-12-30T10:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El campeón de todo que antepuso el Barça al Madrid",
+   "at": "2026-12-30T10:00:45Z",
    "status": "descartada"
   }
  ],
