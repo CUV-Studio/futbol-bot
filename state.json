@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T11:30:35Z",
+ "updated_at": "2026-12-30T11:40:37Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.024144,
+  "ia_costo_lista_usd": 0.02531,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 24
+  "news_classified": 26
  },
  "tasks": {
   "maintenance": {
@@ -4419,19 +4419,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a72d-AdKljxUrlZ9Z+02CBRbMi9Xjlr8\"",
-   "modified": "Wed, 30 Dec 2026 11:27:41 GMT",
+   "etag": "W/\"2ba8a-9PPF0SsFNKfrUSthAX+goYiNONM\"",
+   "modified": "Wed, 30 Dec 2026 11:39:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"220f-Ttm6XVcboim6s5wVNHzlZCVusSY\"",
+   "etag": "W/\"220f-WxxCblJ/zeWRqcPlJXNxn0T66yY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "marca": {
@@ -4439,15 +4439,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d44a-R3ot0IPExTahaDdrr5ocbhgjMlc\"",
+   "etag": "W/\"d450-2WnNBLfO79s8CZ8eBcr/K5wj3MI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "espn": {
@@ -4463,7 +4463,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "as_int": {
@@ -4471,15 +4471,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"9ae7873a039fce682a1ac18bad0dfae6\"",
-   "modified": "Wed, 30 Dec 2026 11:00:45 GMT",
+   "etag": "W/\"3d42b98b7b727555eb9b36af3b3c680b\"",
+   "modified": "Wed, 30 Dec 2026 11:30:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "bbc": {
@@ -4487,23 +4487,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10e45-CkVet90nOElBrJKhhJ+mAkb64JI\"",
-   "modified": "Wed, 30 Dec 2026 11:29:59 GMT",
+   "etag": "W/\"10e45-/M6T4Sox3JBEjrFj67v9/9olhNU\"",
+   "modified": "Wed, 30 Dec 2026 11:36:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8797b-WMpmkEfbZAQMam//kCrvUie8SKk\"",
-   "modified": "Wed, 30 Dec 2026 11:30:20 GMT",
+   "etag": "W/\"8795d-2xRyFEC/qwVfHqajnrqDEYpkwug\"",
+   "modified": "Wed, 30 Dec 2026 11:36:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:30:32Z",
+   "last_try_at": "2026-12-30T11:40:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -4947,7 +4947,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10,
+    "clasificacion": 11,
     "redaccion": 1,
     "audio": 2
    },
@@ -6691,16 +6691,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "La Real Sociedad, séptima en tiempo efectivo: así le favorece el nuevo ritmo de LaLiga",
-   "at": "2026-12-28T11:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El halago de Dibu Martínez a un futbolista brasileño",
-   "at": "2026-12-28T11:30:37Z",
-   "status": "descartada"
-  },
   {
    "title": "La palabra oficial de la Fiorentina sobre el futuro de Mastantuono y su vínculo con Real Madrid",
    "at": "2026-12-28T11:40:37Z",
@@ -10009,6 +9999,41 @@
   {
    "title": "Mackay leaves Hibs amid recruitment restructure",
    "at": "2026-12-30T11:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone recibe una noticia esperanzadora en el entrenamiento del Atlético",
+   "at": "2026-12-30T11:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Controles y sanciones adaptadas: los cambios en materia de dopaje en el tenis",
+   "at": "2026-12-30T11:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hasta diez jugadores del Elche podrán negociar su futuro con otros clubs a partir de enero",
+   "at": "2026-12-30T11:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Antequera cuelga el cartel de 'no hay billetes' para recibir a la Real en los octavos de Copa",
+   "at": "2026-12-30T11:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aznou se une a la lista de descartes del Málaga",
+   "at": "2026-12-30T11:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El salto de gigante del Bayern en el fútbol femenino: 80 millones de inversión",
+   "at": "2026-12-30T11:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Mi gol será recordado como el de Maradona en 1986\"",
+   "at": "2026-12-30T11:40:30Z",
    "status": "descartada"
   }
  ],
