@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:50:34Z",
+ "updated_at": "2026-12-30T11:03:15Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013553,
+  "ia_costo_lista_usd": 0.015223,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 0,
+  "approvals_sent": 1,
   "news_classified": 23
  },
  "tasks": {
@@ -56,7 +56,7 @@
    "last_attempt_at": null
   },
   "monitor_08": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2500,49 +2500,125 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc": {
+   "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T11:02:37Z",
+   "updated_at": "2026-12-30T11:02:46Z",
+   "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-30T12:00:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Cristiano Ronaldo deja Portugal",
+      "cuerpo": "El delantero puso fin en 2026 a su etapa con la selección en medio de una gran polémica.",
+      "dato_destacado": "2026"
+     },
+     {
+      "titulo": "Polémica y adiós por video",
+      "cuerpo": "Tras un mundial gris y un enfrentamiento con el seleccionador Jorge Jesus, CR7 dejó la concentración y anunció su salida mediante un video.",
+      "dato_destacado": "Jorge Jesus"
+     },
+     {
+      "titulo": "Récords y su presente en Al Nassr",
+      "cuerpo": "Con 234 partidos y 146 goles, se despide a los 41 años para seguir su carrera en el Al Nassr.",
+      "dato_destacado": "41 años"
+     }
+    ],
+    "caption": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.",
+    "hashtags": [
+     "CristianoRonaldo",
+     "SelecciónDePortugal",
+     "FútbolInternacional",
+     "AlNassr",
+     "Mundial"
+    ],
+    "datos_usados": [
+     "Cristiano Ronaldo puso fin en 2026 a su etapa con Portugal",
+     "Adiós con polémica y abandono de la concentración",
+     "Enfrentamiento con el seleccionador Jorge Jesus",
+     "234 partidos disputados y 146 goles",
+     "A sus 41 años sigue en el Al Nassr"
+    ]
+   },
+   "data": {
+    "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
+    "summary": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "mundo_deportivo"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Cristiano Ronaldo",
+     "Selección de Portugal"
+    ],
+    "published": "2026-12-30T06:00:00Z",
+    "texto_fuente": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo, puso fin en este 2026 a su etapa con su\nTras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.\nTras un gris papel en el Mundial , también su sexto, en el que marcó tres goles y en el que no pasó de los octavos de final, donde los lusos fueron apeados por España, el adiós del de Madeira a Portugal llegó meses después, en noviembre, tras su enfrentamiento con el seleccionador, Jorge Jesus , por el poco protagonismo que le dio en la Nations League.\nCon 234 partidos disputados y 146 goles con Portugal, récord ambos de un futbolista con su selección, y tres títulos , aunque sin el ansiado Mundial, Cristiano Ronaldo no pudo decir adiós a Portugal sobre el césped y lo hizo con un vídeo.\nA sus 41 años , CR7 sigue dando guerra y alargando su leyenda en el Al Nassr de Arabia Saudí, donde persigue y cada vez está más cerca de su gol número 1.000.",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266530/gris-mundial-cristiano-pone-etapa-portugal-polemica.html",
+    "women": false
+   },
+   "caption_ig": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#CristianoRonaldo #SelecciónDePortugal #FútbolInternacional #AlNassr #Mundial",
+   "caption_fb": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#CristianoRonaldo #SelecciónDePortugal #FútbolInternacional",
+   "ref": "7287",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/1-1798628566.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/2-1798628568.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/3-1798628570.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "7287af714a1b",
+   "approval_msg_id": 2068,
+   "approval_sent_at": "2026-12-30T11:03:14Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Cristiano Ronaldo"
+   ],
+   "fotos_preguntadas": [
+    "Cristiano Ronaldo"
+   ],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-30T12:00:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-30T12:00:00Z",
-    "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
-     "summary": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Cristiano Ronaldo",
-      "Selección de Portugal"
-     ],
-     "published": "2026-12-30T06:00:00Z",
-     "texto_fuente": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo, puso fin en este 2026 a su etapa con su\nTras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.\nTras un gris papel en el Mundial , también su sexto, en el que marcó tres goles y en el que no pasó de los octavos de final, donde los lusos fueron apeados por España, el adiós del de Madeira a Portugal llegó meses después, en noviembre, tras su enfrentamiento con el seleccionador, Jorge Jesus , por el poco protagonismo que le dio en la Nations League.\nCon 234 partidos disputados y 146 goles con Portugal, récord ambos de un futbolista con su selección, y tres títulos , aunque sin el ansiado Mundial, Cristiano Ronaldo no pudo decir adiós a Portugal sobre el césped y lo hizo con un vídeo.\nA sus 41 años , CR7 sigue dando guerra y alargando su leyenda en el Al Nassr de Arabia Saudí, donde persigue y cada vez está más cerca de su gol número 1.000.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266530/gris-mundial-cristiano-pone-etapa-portugal-polemica.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266530/gris-mundial-cristiano-pone-etapa-portugal-polemica.html"
-    }
-   }
-  },
   {
    "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
    "pillar": "NOTICIA",
@@ -4267,19 +4343,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-1gtxNpAHYpKA0wB4/OMostg5SIo\"",
-   "modified": "Wed, 30 Dec 2026 10:50:00 GMT",
+   "etag": "W/\"29c38-IjaYAZGm9d8na4qVQ8Ar9BOJRxI\"",
+   "modified": "Wed, 30 Dec 2026 11:00:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"220f-dKAHPGrU7zKDADdFR/xs/X7bLQs\"",
+   "etag": "W/\"220f-C/K+Fnkm5krVcSKescAdkTN03dw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "marca": {
@@ -4287,15 +4363,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3c6-0t5zozlIFUE3eppntK9Uvtckr80\"",
+   "etag": "W/\"d3c9-0IaJxSnbwZtjpWFXBIonYe7v0Qk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "espn": {
@@ -4311,15 +4387,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41d6-pcfL389KBhVRN/taDfN3cqw0b88\"",
+   "etag": "W/\"40f0-pZaa6hHioZ6hS3yS2q62U3aXuRA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4327,7 +4403,7 @@
    "modified": "Wed, 30 Dec 2026 10:30:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "bbc": {
@@ -4335,23 +4411,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-dH0zGLgblLjXNrgV71biUfThn0k\"",
-   "modified": "Wed, 30 Dec 2026 10:47:29 GMT",
+   "etag": "W/\"10350-WIHCcbky6gCpVXRQQKCpcdHYfds\"",
+   "modified": "Wed, 30 Dec 2026 10:59:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8869c-8d8XChgwsgChlYsbZWOwa9XFN58\"",
-   "modified": "Wed, 30 Dec 2026 10:48:59 GMT",
+   "etag": "W/\"87f5e-1mZt4Q2oxDSRNei2WXkT2pXfGpA\"",
+   "modified": "Wed, 30 Dec 2026 10:56:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:50:32Z",
+   "last_try_at": "2026-12-30T11:01:00Z",
    "alerted": false
   },
   "apf_news": {
@@ -4795,7 +4871,11 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 9
+    "clasificacion": 9,
+    "redaccion": 1
+   },
+   "gemini-3.8-flash": {
+    "redaccion": 3
    }
   },
   "agotado": {},
@@ -5074,47 +5154,6 @@
   }
  ],
  "ai_cache": {
-  "3679894c73b3631ac8ba7398f77bc73647ff3be3": {
-   "at": "2026-12-22T14:02:12.391480+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "El primer título continental",
-      "cuerpo": "Paraguay ganó el Campeonato Sudamericano de 1953 disputado en Lima.",
-      "dato_destacado": "1953"
-     },
-     {
-      "titulo": "La gran final",
-      "cuerpo": "En el partido final de desempate le ganó 3-2 a Brasil.",
-      "dato_destacado": "3-2"
-     },
-     {
-      "titulo": "Gloria en Lima",
-      "cuerpo": "Fue el primer título continental de la selección paraguaya.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Historia sudamericana",
-      "cuerpo": "El torneo se disputó en Lima y quedó en la historia del fútbol de Paraguay.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Paraguay campeón del Campeonato Sudamericano de 1953 en Lima.\nEn la final de desempate derrotó 3-2 a Brasil para conseguir su primer título continental.",
-    "hashtags": [
-     "Paraguay",
-     "SelecciónParaguaya",
-     "CopaAmérica",
-     "Brasil",
-     "FútbolSudamericano"
-    ],
-    "datos_usados": [
-     "Paraguay ganó el Campeonato Sudamericano de 1953 en Lima",
-     "En el partido final de desempate le ganó 3-2 a Brasil",
-     "Fue el primer título continental de la selección paraguaya"
-    ]
-   }
-  },
   "534e05db5d9ee1aabc3239f2c0501747db888c16": {
    "at": "2026-12-22T20:41:00.130382+00:00",
    "pieza": {
@@ -6530,20 +6569,48 @@
      "Manchester City puesto 2 con 34 puntos"
     ]
    }
+  },
+  "750358b0e0c4222d38cb097b62551f70c880d60b": {
+   "at": "2026-12-30T11:02:37.873811+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Cristiano Ronaldo deja Portugal",
+      "cuerpo": "El delantero puso fin en 2026 a su etapa con la selección en medio de una gran polémica.",
+      "dato_destacado": "2026"
+     },
+     {
+      "titulo": "Polémica y adiós por video",
+      "cuerpo": "Tras un mundial gris y un enfrentamiento con el seleccionador Jorge Jesus, CR7 dejó la concentración y anunció su salida mediante un video.",
+      "dato_destacado": "Jorge Jesus"
+     },
+     {
+      "titulo": "Récords y su presente en Al Nassr",
+      "cuerpo": "Con 234 partidos y 146 goles, se despide a los 41 años para seguir su carrera en el Al Nassr.",
+      "dato_destacado": "41 años"
+     }
+    ],
+    "caption": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.",
+    "hashtags": [
+     "CristianoRonaldo",
+     "SelecciónDePortugal",
+     "FútbolInternacional",
+     "AlNassr",
+     "Mundial"
+    ],
+    "datos_usados": [
+     "Cristiano Ronaldo puso fin en 2026 a su etapa con Portugal",
+     "Adiós con polémica y abandono de la concentración",
+     "Enfrentamiento con el seleccionador Jorge Jesus",
+     "234 partidos disputados y 146 goles",
+     "A sus 41 años sigue en el Al Nassr"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "La tajante advertencia que hizo la mujer de Farías para frenar los rumores sobre una posible salida de San Lorenzo",
-   "at": "2026-12-28T10:50:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La primera foto del Chacho Coudet en funciones como técnico del Elche",
-   "at": "2026-12-28T10:50:40Z",
-   "status": "descartada"
-  },
   {
    "title": "El Real Madrid se interesa por un jugador del Betis",
    "at": "2026-12-28T11:10:36Z",
@@ -9858,6 +9925,11 @@
    "title": "“Si el Liverpool decide no renovarme...”",
    "at": "2026-12-30T10:31:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "Robbie Keane: “Bellingham ya es una superestrella”",
+   "at": "2026-12-30T11:01:04Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10760,6 +10832,16 @@
    "job": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
    "persona": "Lionel Messi",
    "at": "2026-12-29T18:14:33Z"
+  },
+  "2069": {
+   "job": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+   "persona": "Cristiano Ronaldo",
+   "at": "2026-12-30T11:03:15Z"
+  },
+  "2068": {
+   "job": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+   "persona": "Cristiano Ronaldo",
+   "at": "2026-12-30T11:03:15Z"
   }
  },
  "fotos_orden": {},
@@ -10799,8 +10881,8 @@
   },
   "cristiano-ronaldo": {
    "name": "Cristiano Ronaldo",
-   "count": 2,
-   "last": "2026-12-28"
+   "count": 3,
+   "last": "2026-12-30"
   },
   "al-nassr": {
    "name": "Al Nassr",
