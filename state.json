@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T21:41:54Z",
+ "updated_at": "2026-12-30T21:50:55Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 5,
   "published_high_post": 1,
   "last_published_at": "2026-12-30T21:41:43Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.080652,
+  "ia_costo_lista_usd": 0.08139,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 89
+  "news_classified": 90
  },
  "tasks": {
   "maintenance": {
@@ -299,12 +299,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-30T21:30:40Z",
+   "last_poll_at": "2026-12-30T21:50:31Z",
    "kickoff_utc": "2026-12-30T19:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Manchester United",
    "away": "Sunderland",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-30T21:50:31Z",
    "previa": "PUBLISHED",
    "post": "PENDING",
    "date_py": "2026-12-30",
@@ -348,12 +348,12 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-30T21:30:40Z",
+   "last_poll_at": "2026-12-30T21:50:31Z",
    "kickoff_utc": "2026-12-30T19:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Newcastle United",
    "away": "Nottingham Forest",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-30T21:50:31Z",
    "previa": "PENDING",
    "post": "PENDING",
    "date_py": "2026-12-30",
@@ -5038,19 +5038,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2e6fa-++zZ1KgiB4maAZxbCHL2b0K5Cs8\"",
-   "modified": "Wed, 30 Dec 2026 21:40:19 GMT",
+   "etag": "W/\"2e6fa-5kHCze4//Vv8k2pA8K9OIEyjpqc\"",
+   "modified": "Wed, 30 Dec 2026 21:48:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2373-er89jogXW298eIwBP+sAHk27fd0\"",
+   "etag": "W/\"2428-iWWqBsAm7AO4MjCu0TXXL782oPA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "marca": {
@@ -5058,15 +5058,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d6bc-KrcyA3OTl7zb2NdTnRKSkYdpVes\"",
+   "etag": "W/\"d6bd-jF7lZ4sUkTiKTaMh0bBYC5pXgsU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "espn": {
@@ -5082,15 +5082,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3df6-Vc7MrZC8hfhauSRjBjsg0Wee7cs\"",
+   "etag": "W/\"4246-/VwKAvFBOAzpwXYoCldbEv/DVQk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5098,7 +5098,7 @@
    "modified": "Wed, 30 Dec 2026 21:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5106,23 +5106,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1148f-EpNdOVvZ0NPGmT+Q0rv17Gherr8\"",
-   "modified": "Wed, 30 Dec 2026 21:40:19 GMT",
+   "etag": "W/\"1148f-PWdF3DU8SGIS6TY4K83oXW4QfTk\"",
+   "modified": "Wed, 30 Dec 2026 21:50:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f44f-AKAkiHsBusfE3IWo2BRh2iqUHTA\"",
-   "modified": "Wed, 30 Dec 2026 21:40:18 GMT",
+   "etag": "W/\"900b4-6FoYcFxImmQ5AnEHQYFLZyJoJfs\"",
+   "modified": "Wed, 30 Dec 2026 21:50:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:40:45Z",
+   "last_try_at": "2026-12-30T21:50:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5566,7 +5566,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 49,
+    "clasificacion": 51,
     "redaccion": 22,
     "audio": 2
    },
@@ -10459,6 +10459,21 @@
   {
    "title": "Musetti le ganó una final electrizante a Djokovic y embolsó seis palos verdes en el Six Kings Slam",
    "at": "2026-12-30T21:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otro Rashford, otro United",
+   "at": "2026-12-30T21:50:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El ex Boca que fue presentado en dos clubes españoles a la vez",
+   "at": "2026-12-30T21:50:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "¿Qué partidos hay para ver en Fin de Año y Año Nuevo?",
+   "at": "2026-12-30T21:50:33Z",
    "status": "descartada"
   }
  ],
