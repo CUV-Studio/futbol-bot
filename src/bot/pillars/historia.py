@@ -159,6 +159,8 @@ def historia_candidate(ctx: Context, slot_task: str, slot_hhmm: str, formato: st
               "entity": topic.get("entity"),
               "formato": formato, "fondos": list(topic.get("fondos") or []),
               "fotos_commons": list(topic.get("fotos_commons") or []),
+              "paginas_web": list(topic.get("paginas_web") or []) if ctx.settings.get(
+                  "fotos", "web_con_credito", True) else [],
               "topic_key": str(topic["topic_key"]), **extra},
         n_slides=n_slides if formato == "historia" else max(2, min(4, len(facts) + 1)),
     )

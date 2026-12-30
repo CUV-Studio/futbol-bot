@@ -19,6 +19,7 @@ import re
 import time
 import unicodedata
 from dataclasses import asdict, dataclass
+from html import unescape
 from pathlib import Path
 from typing import Any
 
@@ -112,9 +113,12 @@ class Photo:
     license: str
     tags: str = ""     # título + categorías de Commons, normalizados (para la prueba de pertinencia)
     source: str = "Wikimedia Commons"   # dónde está alojada (Flickr, Wikimedia Commons...), se muestra en el crédito
+    link: str = ""     # página de origen (fotos de la web con crédito): va en el caption
 
     @property
     def credit(self) -> str:
+        if not self.license:   # foto de la web sin licencia verificada: se acredita al medio/sitio
+            return f"Foto: {self.author} ({self.source})"
         return f"Foto: {self.author} / {self.license} · {self.source}"
 
 
@@ -469,6 +473,55 @@ class PhotoFinder:
         self.index[key] = [asdict(p) for p in out]
         self._save()
         return out
+
+    # ---- fotos de la web con crédito (og:image de páginas elegidas) -----------------------------
+    def web_photo(self, page_url: str) -> Photo | None:
+        """Foto principal (og:image) de una página web elegida (nota de un medio, ficha de la fuente de la historia).
+        Decisión del usuario (30-dic-2026): se usan con crédito visible al medio/sitio y enlace en el caption, aunque no
+        tengan licencia libre. Solo si la página y la imagen son de fútbol. Sin claves; con caché."""
+        from urllib.parse import urljoin, urlparse
+
+        key = "web:" + page_url
+        if key in self.index:
+            hit = self.index[key]
+            return Photo(**hit) if hit else None
+        if self.offline or not page_url.startswith("https://"):
+            return None
+        try:
+            r = self.client.get(page_url)
+            r.raise_for_status()
+            html = r.text[:400_000]
+        except httpx.HTTPError as exc:
+            log.info("página %s: falló (%s)", page_url, type(exc).__name__)
+            return None
+
+        def meta(*names: str) -> str:
+            for n in names:
+                for m in re.finditer(r"<meta\b[^>]*>", html, re.I):
+                    tag = m.group(0)
+                    if re.search(rf"""(?:property|name)\s*=\s*["']{re.escape(n)}["']""", tag, re.I):
+                        c = re.search(r"""content\s*=\s*["']([^"']*)["']""", tag, re.I)
+                        if c:
+                            return unescape(c.group(1)).strip()
+            return ""
+
+        img = meta("og:image:secure_url", "og:image", "twitter:image")
+        if not img:
+            return None
+        host = (urlparse(page_url).hostname or "").removeprefix("www.")
+        title, desc = meta("og:title", "twitter:title"), meta("og:description", "description")
+        img = urljoin(page_url, img)
+        hay = f" {fold(title + ' ' + desc + ' ' + img.rsplit('/', 1)[-1])} "
+        photo: Photo | None = None
+        if not NON_SOCCER.search(hay) and FOOTBALL_TERMS.search(hay):
+            site = meta("og:site_name") or host
+            photo = Photo(subject=title or host, file="web:" + img, url=img, author=site, license="", tags=hay,
+                          source=host, link=page_url)
+        else:
+            log.info("página %s descartada: no es claramente de fútbol", page_url)
+        self.index[key] = asdict(photo) if photo else None
+        self._save()
+        return photo
 
     # ---- Openverse (CC de Flickr y otras fuentes, con autor y licencia) ------------------------
     def openverse(self, query: str, limit: int = 12, min_width: int = 900) -> list[Photo]:
@@ -861,6 +914,19 @@ class Visuals:
             if uri:
                 picked.append({"uri": uri, "credit": fija.credit + " · editada", "subject": fname, "file": fija.file})
                 files.add(fija.file)
+        # 1c) fotos de la web con crédito: og:image de páginas elegidas (config `paginas_web` de la historia)
+        for page in data.get("paginas_web", []) or []:
+            if len(picked) >= n:
+                break
+            web = self.photos.web_photo(str(page))
+            if web is None or web.file in files or recent(web.file):
+                continue
+            style = self.styles[(len(picked) + len(used)) % len(self.styles)]
+            uri = self.photos.duotone_uri(web, style=style)
+            if uri:
+                picked.append({"uri": uri, "credit": web.credit + " · editada", "subject": web.subject,
+                               "file": web.file, "link": web.link})
+                files.add(web.file)
         curated = {str(q) for q in data.get("fondos", []) or []} | set(cat_q)
         for q in queries:
             taken = 0

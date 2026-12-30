@@ -3,6 +3,8 @@
 # entity: entidad principal (club, selección o jugador) para el bloqueo de 14 días.
 # fotos_commons (opcional): archivos de Wikimedia Commons elegidos a mano, ["File:Nombre.jpg"]. Mandan sobre las
 # búsquedas; se verifica licencia libre y que no sean de otro deporte. Sin foto confiable, la pieza usa fondo neutro.
+# paginas_web (opcional): páginas (nota de un medio, ficha de la fuente) cuya foto principal (og:image) se usa con crédito al
+# sitio y enlace en el caption. Se descartan si la página o la imagen no son de fútbol. Apagar todo: fotos.web_con_credito: false.
 historias:
   - topic_key: maracanazo-1950
     fondos: ["1950 FIFA World Cup final Maracanã", "Maracanã stadium 1950", "Uruguay national football team 1950"]   # búsquedas en Commons (época/tema)
@@ -96,6 +98,7 @@ historias:
       - "En toda la temporada perdió solo tres partidos de liga."
   - topic_key: mineirazo-2014
     fondos: ["Mineirão", "2014 FIFA World Cup semi-final Brazil Germany", "Germany national football team 2014"]
+    paginas_web: ["https://es.wikipedia.org/wiki/Mineirazo", "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)"]
     title: "El Mineirazo: Alemania 7, Brasil 1"
     entity: seleccion-brasil
     equipo: "Brasil"

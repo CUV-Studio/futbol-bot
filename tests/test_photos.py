@@ -574,3 +574,30 @@ def test_fotos_commons_fijas_de_la_historia_mandan_y_sin_foto_confiable_no_hay_f
     assert [g["subject"] for g in got] == ["Fija.jpg"]
     assert "Fotógrafa" in got[0]["credit"] and "Wikimedia Commons" in got[0]["credit"]
     assert v.backgrounds("HISTORIA_DATO", {"fondos": ["x y"]}, 3, {}, "2026-12-30") == []   # neutro, no foto errónea
+
+
+def test_foto_web_con_credito_y_enlace_solo_si_es_de_futbol(tmp_path: Path) -> None:
+    page = ('<html><head><meta property="og:title" content="Brasil vs Alemania, semifinal del Mundial 2014">'
+            '<meta property="og:site_name" content="Wikipedia"><meta property="og:image" content="/img/partido.jpg">'
+            '</head></html>')
+    nfl = '<meta property="og:title" content="NFL quarterback"><meta property="og:image" content="https://x.com/a.jpg">'
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        if req.url.path == "/wiki/ok":
+            return httpx.Response(200, text=page)
+        if req.url.path == "/wiki/nfl":
+            return httpx.Response(200, text=nfl)
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    ph = pf.web_photo("https://es.example.org/wiki/ok")
+    assert ph is not None and ph.url == "https://es.example.org/img/partido.jpg"
+    assert ph.credit == "Foto: Wikipedia (es.example.org)" and ph.link.endswith("/wiki/ok")
+    assert pf.web_photo("https://es.example.org/wiki/nfl") is None
+    assert pf.web_photo("http://insegura.example.org/x") is None
+    got = Visuals(pf, None).backgrounds("HISTORIA_DATO", {"paginas_web": ["https://es.example.org/wiki/ok"]}, 2, {},
+                                         "2026-12-30")
+    assert got[0]["link"].endswith("/wiki/ok") and got[0]["credit"].startswith("Foto: Wikipedia")
+    from bot.publish.jobs import credit_chunks, photo_links
+    assert credit_chunks({"backgrounds": got}) == ["Wikipedia (es.example.org)"]
+    assert photo_links({"backgrounds": got}) == ["https://es.example.org/wiki/ok"]

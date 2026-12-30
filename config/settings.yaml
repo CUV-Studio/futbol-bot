@@ -329,3 +329,8 @@ approval:
 pedidos:
   expire_hours: 24     # si en este tiempo no se pudo armar, se descarta
   priority: 95
+
+# Fotos de la web con crédito (decisión del usuario, 30-dic-2026): og:image de las páginas listadas en cada historia
+# (paginas_web). Se acredita al sitio en la imagen y el caption. false = solo fotos libres.
+fotos:
+  web_con_credito: true
