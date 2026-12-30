@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T20:41:16Z",
+ "updated_at": "2026-12-30T20:50:55Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T20:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.072613,
+  "ia_costo_lista_usd": 0.073417,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 81
+  "news_classified": 82
  },
  "tasks": {
   "maintenance": {
@@ -439,109 +439,6 @@
   }
  },
  "jobs": {
-  "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a": {
-   "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
-   "pillar": "NOTICIA",
-   "state": "DONE",
-   "created_at": "2026-12-28T19:48:18Z",
-   "updated_at": "2026-12-28T20:40:45Z",
-   "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
-   "priority_score": 75,
-   "high": false,
-   "expires_at": "2026-12-29T02:20:36Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Cristiano habló sobre Kylian Mbappé",
-      "cuerpo": "Durante la gala de los Globe Soccer Awards en Emiratos Árabes Unidos, Cristiano Ronaldo afirmó que Mbappé será Balón de Oro si sigue así.",
-      "dato_destacado": "Balón de Oro"
-     }
-    ],
-    "caption": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.",
-    "hashtags": [
-     "CristianoRonaldo",
-     "KylianMbappé",
-     "BalónDeOro",
-     "GlobeSoccerAwards",
-     "EmiratosÁrabesUnidos"
-    ],
-    "datos_usados": [
-     "Cristiano Ronaldo dijo: 'Si sigue así, Mbappé será Balón de Oro'",
-     "Cristiano Ronaldo y Kylian Mbappé compartieron escenario y dialogaron",
-     "El encuentro ocurrió en la gala de los Globe Soccer Awards",
-     "La gala se celebró en Emiratos Árabes Unidos"
-    ]
-   },
-   "data": {
-    "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
-    "summary": "Cristiano Ronaldo y Kylian Mbappé han compartido escenario y mantenido un diálogo durante la gala de los Globe Soccer Awards, celebrada en Emiratos Árabes Unidos.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "as"
-    ],
-    "categoria": "declaracion",
-    "entidades": [
-     "Cristiano Ronaldo",
-     "Kylian Mbappé",
-     "Globe Soccer Awards"
-    ],
-    "published": "2026-12-28T16:48:34Z",
-    "texto_fuente": "",
-    "fuente": "AS",
-    "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/",
-    "women": false
-   },
-   "caption_ig": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: AS\n\n#CristianoRonaldo #KylianMbappé #BalónDeOro #GlobeSoccerAwards #EmiratosÁrabesUnidos\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "Cristiano Ronaldo aseguró que Kylian Mbappé será Balón de Oro si mantiene su nivel.\n\nLos dos futbolistas compartieron escenario y mantuvieron un diálogo durante la gala de los Globe Soccer Awards.\n\nEl evento se llevó a cabo en Emiratos Árabes Unidos.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: AS\n\n#CristianoRonaldo #KylianMbappé #BalónDeOro\n\n📷 Foto (editada): Bryan Berlin (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "2610",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7f169c5c371e59df5b393e3bfcebff2c7dde5c4a/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7f169c5c371e59df5b393e3bfcebff2c7dde5c4a/1-1798487304.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18140890882651712",
-   "ig_media_id": "18003627996111852",
-   "ig_permalink": "https://www.instagram.com/p/DhgWPKOo7Iz/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-28T20:20:52Z",
-   "ig_attempts_date_py": "2026-12-28",
-   "fb_post_id": "1435915626279603_122109646941581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-28T20:40:41Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18120579308035599",
-   "story_at": "2026-12-28T21:51:56Z",
-   "approval": "APPROVED",
-   "approval_token": "2610e3bb103a",
-   "approval_msg_id": 1979,
-   "approval_sent_at": "2026-12-28T19:48:28Z",
-   "approval_decided_at": "2026-12-28T20:20:36Z",
-   "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [
-    "Cristiano Ronaldo",
-    "Globe Soccer Awards"
-   ],
-   "fotos_preguntadas": [
-    "Cristiano Ronaldo"
-   ],
-   "errors": 1
-  },
   "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248": {
    "dedupe_key": "NEWS:bfd1a6ed72a5b457f4eae6a29fda0b94cb4d0248",
    "pillar": "NOTICIA",
@@ -4978,19 +4875,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f21b-QYkTw0G9IlbaYZ6l1bQKsMmVedw\"",
-   "modified": "Wed, 30 Dec 2026 20:37:21 GMT",
+   "etag": "W/\"2f21b-sv86PwUFqMGLpguS2bJzp6lUUxY\"",
+   "modified": "Wed, 30 Dec 2026 20:50:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22c2-TYY0EEpOreosq006yIArJe5nYhc\"",
+   "etag": "W/\"232f-Z4XHzjaoHKlqOlB7ntOHhcfRqBM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "marca": {
@@ -4998,15 +4895,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d5ff-ylzfeZ1ESUXiOTNVJBU6X43lddM\"",
+   "etag": "W/\"d6bc-j+Ou2tmVs2/kx3vyvz2BsmRcNXA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "espn": {
@@ -5022,15 +4919,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3e01-WOwolZtiLek2je40zmPSll1Galk\"",
+   "etag": "W/\"3dfa-AmOJonjZMeFxiB75NOUowTvV1aw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5038,7 +4935,7 @@
    "modified": "Wed, 30 Dec 2026 20:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "bbc": {
@@ -5046,23 +4943,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1148f-gNWi58o6iEy4j5r+gX7Qw7gLQvY\"",
-   "modified": "Wed, 30 Dec 2026 20:40:23 GMT",
+   "etag": "W/\"1148f-fqhNXztLTpwDRA1Vqsj8jYOrweU\"",
+   "modified": "Wed, 30 Dec 2026 20:49:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e235-vAeaZhi+K+62wrwm2divoP9pjc0\"",
-   "modified": "Wed, 30 Dec 2026 20:34:51 GMT",
+   "etag": "W/\"8e235-3GHshfp1V19f7eA9V+7Uqui5QO8\"",
+   "modified": "Wed, 30 Dec 2026 20:48:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T20:40:41Z",
+   "last_try_at": "2026-12-30T20:50:50Z",
    "alerted": false
   },
   "apf_news": {
@@ -5506,7 +5403,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 45,
+    "clasificacion": 46,
     "redaccion": 19,
     "audio": 2
    },
@@ -7235,31 +7132,6 @@
  },
  "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
-  {
-   "title": "¿Qué club ganó el premio por el que competían River y Boca en los Globe Soccer Awards?",
-   "at": "2026-12-28T20:50:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oporto - Nacional, en directo: Primeira Liga, hoy en vivo",
-   "at": "2026-12-28T20:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Abqar, la llave del mercado del Getafe",
-   "at": "2026-12-28T20:50:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "“La presión del Milan por Endrick es muy fuerte”",
-   "at": "2026-12-28T20:50:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
-   "at": "2026-12-28T20:50:39Z",
-   "status": "descartada"
-  },
   {
    "title": "El inesperado regalo que recibió La Roca: “Ahora soy de Boca”",
    "at": "2026-12-28T21:00:42Z",
@@ -10423,6 +10295,16 @@
   {
    "title": "Raya fabrica este gol del Arsenal con un impresionante saque de puerta",
    "at": "2026-12-30T20:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Buffon, sincero y buen ejemplo: de comprar el título a estar loco por terminar el secundario",
+   "at": "2026-12-30T20:50:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Es la acción ofensiva del año de un portero: vean lo de Raya y alucinen",
+   "at": "2026-12-30T20:50:50Z",
    "status": "descartada"
   }
  ],
