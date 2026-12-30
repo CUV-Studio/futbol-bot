@@ -853,14 +853,14 @@ class Visuals:
             if len(picked) >= n:
                 break
             fname = str(ref).removeprefix("File:").removeprefix("Archivo:").strip()
-            ph = self.photos.commons_file(str(data.get("tema") or fname), fname) if fname else None
-            if ph is None or ph.file in files or recent(ph.file) or NON_SOCCER.search(f" {fold(ph.file)} "):
+            fija = self.photos.commons_file(str(data.get("tema") or fname), fname) if fname else None
+            if fija is None or fija.file in files or recent(fija.file) or NON_SOCCER.search(f" {fold(fija.file)} "):
                 continue
             style = self.styles[(len(picked) + len(used)) % len(self.styles)]
-            uri = self.photos.duotone_uri(ph, style=style)
+            uri = self.photos.duotone_uri(fija, style=style)
             if uri:
-                picked.append({"uri": uri, "credit": ph.credit + " · editada", "subject": fname, "file": ph.file})
-                files.add(ph.file)
+                picked.append({"uri": uri, "credit": fija.credit + " · editada", "subject": fname, "file": fija.file})
+                files.add(fija.file)
         curated = {str(q) for q in data.get("fondos", []) or []} | set(cat_q)
         for q in queries:
             taken = 0
