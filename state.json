@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T18:40:37Z",
+ "updated_at": "2026-12-30T18:51:01Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T18:00:45Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061107,
+  "ia_costo_lista_usd": 0.064108,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 6,
-  "news_classified": 69
+  "approvals_sent": 7,
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -3012,65 +3012,123 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "PREVIA:10002494172": {
+   "dedupe_key": "PREVIA:10002494172",
+   "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T18:50:55Z",
+   "updated_at": "2026-12-30T18:50:57Z",
+   "title": "Fulham vs Arsenal",
+   "priority_score": 70,
+   "high": true,
+   "expires_at": "2026-12-30T19:15:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Fulham vs Arsenal",
+      "cuerpo": "Fecha 18 de la English Premier League. Miércoles 30/12 a las 16:30 en el estadio Craven Cottage.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.",
+    "hashtags": [
+     "Fulham",
+     "Arsenal",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra",
+     "Fecha18"
+    ],
+    "datos_usados": [
+     "Fulham vs Arsenal",
+     "Fecha 18 de English Premier League",
+     "Miércoles 30/12 a las 16:30",
+     "Estadio Craven Cottage"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494172,
+    "status": "NS",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "Craven Cottage",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133600,
+     "name": "Fulham",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
+    },
+    "away": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Fulham #Arsenal #PremierLeague #FútbolInglés #Inglaterra #Fecha18\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
+   "caption_fb": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Fulham #Arsenal #PremierLeague\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
+   "ref": "3920",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494172/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/PREVIA-10002494172/1-1798656657.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "39205a4b3a60",
+   "approval_msg_id": 2129,
+   "approval_sent_at": "2026-12-30T18:51:01Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [
-  {
-   "dedupe_key": "PREVIA:10002494172",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-30T19:15:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002494172",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-30T19:15:00Z",
-    "title": "Fulham vs Arsenal",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002494172,
-     "status": "NS",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "hora_py": "16:30",
-     "fecha_py": "miércoles 30/12",
-     "date_py": "2026-12-30",
-     "venue": "Craven Cottage",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 18",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133600,
-      "name": "Fulham",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
-     },
-     "away": {
-      "id": 133604,
-      "name": "Arsenal",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002494172
-    }
-   }
-  },
   {
    "dedupe_key": "PREVIA:10002494170",
    "pillar": "PREVIA",
@@ -4908,19 +4966,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2caa5-ZOEnYm9jM4mp1RbR5pMU7UB7GBk\"",
-   "modified": "Wed, 30 Dec 2026 18:38:23 GMT",
+   "etag": "W/\"2caa5-1krpd5FbpRrv0rrvgcQmgmCsdsE\"",
+   "modified": "Wed, 30 Dec 2026 18:48:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"246a-Y6fjktbFz+G76nuq0I79eBxhbvo\"",
+   "etag": "W/\"23e7-ldqofeQV3Aj7pyJKOcYgaxjD5j0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "marca": {
@@ -4928,15 +4986,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d61a-gkOltD6EQKE+Pr/DO4vmVk0AeHE\"",
+   "etag": "W/\"d548-p0h9X3eLNeqaIPW98banAIK+b7M\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "espn": {
@@ -4952,15 +5010,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4096-6ytwU6nwRVeofnew9YPvgL4EyrA\"",
+   "etag": "W/\"4098-IXY3ZkauNLsH9BQeQq0Mr93QaEo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4968,7 +5026,7 @@
    "modified": "Wed, 30 Dec 2026 18:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4976,23 +5034,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ed19-3eWWMgk/QfD7pv/i2cg2dlYb/uY\"",
-   "modified": "Wed, 30 Dec 2026 18:40:21 GMT",
+   "etag": "W/\"ed19-mo/P3GkHLlQMRtGKtHnPHL9yf7k\"",
+   "modified": "Wed, 30 Dec 2026 18:49:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87b30-W4EaTxlk5Na6KBk+QW6tDMGLtUE\"",
-   "modified": "Wed, 30 Dec 2026 18:39:20 GMT",
+   "etag": "W/\"86f33-Xbk0n7SUgmX0N/3oxsatbgE74w0\"",
+   "modified": "Wed, 30 Dec 2026 18:46:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:40:34Z",
+   "last_try_at": "2026-12-30T18:50:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5436,8 +5494,8 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35,
-    "redaccion": 16,
+    "clasificacion": 36,
+    "redaccion": 18,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -5726,44 +5784,6 @@
   }
  ],
  "ai_cache": {
-  "8deef003f9d8e3d53353e78a33eff8d61df60ce2": {
-   "at": "2026-12-23T13:02:36.609731+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Asaltaron la casa de Cole Palmer",
-      "cuerpo": "Ocurrió mientras el Chelsea jugaba ante el Aston Villa y su pareja estaba dentro.",
-      "dato_destacado": "Cole Palmer"
-     },
-     {
-      "titulo": "El robo en la vivienda",
-      "cuerpo": "Ingresaron por una puerta trasera en una zona de Cobham y robaron objetos de alto valor.",
-      "dato_destacado": "Cobham"
-     },
-     {
-      "titulo": "Investigación en curso",
-      "cuerpo": "La Policía de Surrey confirmó el hecho ocurrido el lunes a las 20.30.",
-      "dato_destacado": "Policía de Surrey"
-     }
-    ],
-    "caption": "Delincuentes asaltaron la casa de Cole Palmer mientras el Chelsea jugaba ante el Aston Villa.\nSu pareja estaba dentro de la vivienda viendo el partido por televisión cuando ocurrió el robo de objetos de alto valor. La policía local investiga el hecho.",
-    "hashtags": [
-     "ColePalmer",
-     "Chelsea",
-     "AstonVilla",
-     "PremierLeague",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Asaltaron la casa de Cole Palmer",
-     "El Chelsea enfrentaba al Aston Villa",
-     "Su pareja Olivia Holder estaba dentro de la casa",
-     "Ocurrió el lunes a las 20.30 en Cobham",
-     "La Policía de Surrey investiga el robo de objetos de valor"
-    ]
-   }
-  },
   "9581479130248c85979ea37e82550e05d320608f": {
    "at": "2026-12-23T14:02:43.830646+00:00",
    "pieza": {
@@ -7192,15 +7212,38 @@
      "Barra de Santiago y Vasco da Gama completan los puestos principales"
     ]
    }
+  },
+  "36f6def65c74f3152a430e8e0446ca4fb896c2ec": {
+   "at": "2026-12-30T18:50:55.186828+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Fulham vs Arsenal",
+      "cuerpo": "Fecha 18 de la English Premier League. Miércoles 30/12 a las 16:30 en el estadio Craven Cottage.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.",
+    "hashtags": [
+     "Fulham",
+     "Arsenal",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra",
+     "Fecha18"
+    ],
+    "datos_usados": [
+     "Fulham vs Arsenal",
+     "Fecha 18 de English Premier League",
+     "Miércoles 30/12 a las 16:30",
+     "Estadio Craven Cottage"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-30T17:51:03Z",
  "recent_titles": [
-  {
-   "title": "Independiente se metió en la pelea por Marchesin: qué dijeron en Estudiantes",
-   "at": "2026-12-28T18:40:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Los Globe Soccer Awards 2026 en imágenes",
    "at": "2026-12-28T18:50:52Z",
@@ -10405,6 +10448,21 @@
    "title": "El desgarrador mensaje de Lucas Trejo a seis meses de perder a su familia: \"Una parte de mi se fue ese día\"",
    "at": "2026-12-30T18:40:37Z",
    "status": "descartada"
+  },
+  {
+   "title": "El crudo relato del agente de Diógenes sobre su muerte: \"Fue un acto de desesperación y amor\"",
+   "at": "2026-12-30T18:50:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Devine 'just couldn't give anymore' at Glens",
+   "at": "2026-12-30T18:50:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La influencia de Marcos Llorente llega a Londres",
+   "at": "2026-12-30T18:50:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10793,12 +10851,6 @@
    ],
    "noticia": [
     {
-     "key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
-     "r": "ok",
-     "motivo": "",
-     "at": "2026-12-16T23:00:35Z"
-    },
-    {
      "key": "NEWS:515a57e63fa8c1691bc1e5547ae2a81953ee66f3",
      "r": "ok",
      "motivo": "",
@@ -10971,6 +11023,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-30T15:10:39Z"
+    },
+    {
+     "key": "NEWS:44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-30T16:50:34Z"
     }
    ],
    "previa": [
