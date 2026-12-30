@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T22:30:44Z",
+ "updated_at": "2026-12-30T22:40:43Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 6,
   "published_high_post": 2,
   "last_published_at": "2026-12-30T22:01:51Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.087243,
+  "ia_costo_lista_usd": 0.08844,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 93
+  "news_classified": 95
  },
  "tasks": {
   "maintenance": {
@@ -3238,6 +3238,89 @@
  },
  "queue": [
   {
+   "dedupe_key": "NEWS:92e41f9cc943617ad6e7dfd5cdf7db901524694d",
+   "pillar": "NOTICIA",
+   "priority_score": 80,
+   "expires_at": "2026-12-31T04:18:55Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:92e41f9cc943617ad6e7dfd5cdf7db901524694d",
+    "pillar": "NOTICIA",
+    "priority_score": 80,
+    "expires_at": "2026-12-31T04:18:55Z",
+    "title": "2-5: Espectacular remontada del Liverpool de Iraola contra un Aston Villa con diez",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "2-5: Espectacular remontada del Liverpool de Iraola contra un Aston Villa con diez",
+     "summary": "El Liverpool de Andoni Iraola lo pasó realmente mal este miércoles en Birmingham en la primera parte ante un Aston Villa liderado por un estelar Johan Manzambi . Pero el equipo de Unai Emery , que ganaba por 2-0, se quedó con diez en el minuto 40 y los 'reds' protagonizaron en la segunda parte una espectacular remontada para cerrar 2026 con un triunfo por 2-5 y cuartos en la tabla, a dos puntos del Manchester City, segundo. Así acabó una racha de 13 encuentros sin perder del Aston Villa &nbsp;(ahora octavo) en el campeonato inglés. Primer triunfo de Iraola contra Emery.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Liverpool",
+      "Aston Villa",
+      "Andoni Iraola",
+      "Unai Emery"
+     ],
+     "published": "2026-12-30T22:18:55Z",
+     "texto_fuente": "El Liverpool de Andoni Iraola lo pasó realmente mal este miércoles en Birmingham en la primera parte ante un Aston Villa liderado por un estelar Johan Manzambi. Pero el\nEl Liverpool de Andoni Iraola lo pasó realmente mal este miércoles en Birmingham en la primera parte ante un Aston Villa liderado por un estelar Johan Manzambi . Pero el equipo de Unai Emery , que ganaba por 2-0, se quedó con diez en el minuto 40 y los 'reds' protagonizaron en la segunda parte una espectacular remontada para cerrar 2026 con un triunfo por 2-5 y cuartos en la tabla, a dos puntos del Manchester City, segundo. Así acabó una racha de 13 encuentros sin perder del Aston Villa (ahora octavo) en el campeonato inglés. Primer triunfo de Iraola contra Emery.\nFue Pau Torres quien marcó el primer gol del partido. El ex defensa del Villarreal cerró 2026 logrando su primer tanto con el Aston Villa desde noviembre de 2023. El tercero de Pau con el equipo de Birmingham. Los dos anteriores tuvieron lugar en la Premier 2023-24, la primera disputada por el zaguero (en un 1-1 contra el Wolves y en el triunfo por 1-2 contra el Tottenham ).\nFue en el minuto 21 y a la salida de un córner. Peinó el balón Taylor Harwood-Bellis, Pau Torres recogió el esférico y marcó de chut con la derecha para poner por delante al Aston Villa contra el equipo de Anfield.\nLo pasó realmente mal el Liverpool en la primera parte ante los de Unai Emery . En el 26' John McGinn de penalti logró el 2-0 para los 'villanos' al transformar una pena máxima de Mac Allister sobre Manzambi . El Aston Villa pudo haber marcado varios goles más, pero Alisson Becker acudió al rescate de los 'reds'.\nPero en el 40' sucedió algo que cambió el rumbo del encuentro: fue expulsado Tyrone Mings por su entrada a Mac Allister . Y además Trey Nyoni , de 19 años, marcó el 2-1 en el último suspiro de la primera parte, en el 45+8'. El primer tanto del joven medio del Liverpool en Premier fue un golazo, tras una muy buena jugada del propio Nyoni , que ya había marcado en Champions y que este miércoles recibió el balón de Florian Wirtz .\nPese a que Manzambi siguió creando problemas a los de Iraola, el Liverpool, con superioridad numérica, se hizo dueño del encuentro y logró la remontada. El 2-2 fue obra de Mac Allister, aprovechando un balón enviado por Dominik Szoboslai en el 62'.\nY Federico Chiesa, que entró para sustituir al lesionado Bradley Barcola consiguió el 2-3. Era el primer balón que tocaba el jugador italiano y se lo envió también Szobosz",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268504/liverpool-cerro-ano.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268504/liverpool-cerro-ano.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-31T04:08:53Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-31T04:08:53Z",
+    "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
+     "summary": "Mucho trabajo por delante tiene Carlos Corberán si finalmente acaba tomando las riendas del Ipswich Town . Un solo tiro entre los tres palos ante el Chelsea fue casi tan preocupante que encajar tres goles sin estar sobre el césped Joao Pedro , quien salió tocado del último duelo tras un hat-trick y arrancó de suplente en otro triunfo 'blue' (0-4).&nbsp;",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Chelsea",
+      "Ipswich Town",
+      "Carlos Corberán"
+     ],
+     "published": "2026-12-30T22:08:53Z",
+     "texto_fuente": "Mucho trabajo por delante tiene Carlos Corberán si finalmente acaba tomando las riendas del Ipswich Town. Un solo tiro entre los tres palos ante el Chelsea fue casi tan\nMucho trabajo por delante tiene Carlos Corberán si finalmente acaba tomando las riendas del Ipswich Town . Un solo tiro entre los tres palos ante el Chelsea fue casi tan preocupante que encajar tres goles sin estar sobre el césped Joao Pedro , quien salió tocado del último duelo tras un hat-trick y arrancó de suplente en otro triunfo 'blue' (0-4).\nMoisés Caicedo fue esta vez el hombre-gol de Xabi Alonso . no porque jugada de punta, donde ubicó al canterano Ezenwata . No estuvo mal, pero destacó más de espaldas a portería que de cara en un partido en el que el Chelsea fue tan protagonista estando lejos de su mejor versión que incluso pareció demasiado.\n0 - Ipswich Town: Walton; Ouattara, Diop, O'Shea, Davis; Matusiwa, Lukic (Florentino, min. 74); Maeda (Fatawu, min. 57), Enciso (Núñez, min. 71), Clarke (Philogene, min. 71); y Akpom (Emersonn, min. 57).\n4 - Chelsea: Dibu Martínez; Gusto (Acheampong, min. 71), Lacroix, Colwill, Pep Chavarría; Lavia, Caicedo (Henderson, min. 84); Palmer (Quenda, min. 80), Rogers, Neto (Gittens, min. 84); y Ezenwata (Joao Pedro, min. 80).\nGoles: 0-1, min. 37: Moisés Caicedo. 0-2, min. 51: Moisés Caicedo. 0-3, min. 78: Rogers. 0-4, min. 83: Joao Pedro.\nÁrbitro: Darren England. Amonestó con tarjeta amarilla al local Núñez (min. 90) y a los visitantes Pep Chavarría (min. 30) y Moisés Caicedo (min. 54).\nIncidencias: partido correspondiente a la decimoctava jornada de la 'Premier League' inglesa, disputado en Portmand Road ante unos 30.000 espectadores\nEl partido acabó con cuatro goles, pero pudieron ser muchos más. Si Palmer no hubiera estado tan acertado en los primeros minutos, con dos disparos en posiciones en las que no suele perdonar, y Walton, en contraposición, no hubiera brillado bajo palos, el marcador habría podido ser escandaloso.\nNo tuvo opción alguna el colista de la Premier League, que resistió los envites hasta pasada la media hora. En un saque de esquina llegó el primer tanto de Caicedo (37'), con cierta fortuna tras un desvío de Diop. Bálsamo para llegar tranquilo al descanso.\nLa segunda mitad arrancó con un Chelsea deseoso de dejar resuelto el duelo antes de que el Ipswich pudiera revelarse, aunque no mostraba que eso pudiera darse. Neto falló un mano a mano pero casi de inmediato Caicedo se disfrazó de Ballack y con un voleó superó a Walton , que ",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268511/xabi-alonso-le-muestra-corberan-trabajo-ipswich-town.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268511/xabi-alonso-le-muestra-corberan-trabajo-ipswich-town.html"
+    }
+   }
+  },
+  {
    "dedupe_key": "POST:10002494171",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -5175,19 +5258,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2dd4a-liMyJfrkgc9e7Y2OlXgJ74u3OY4\"",
-   "modified": "Wed, 30 Dec 2026 22:22:31 GMT",
+   "etag": "W/\"2cf57-FhK3PCQBqWNmEjivsyJPkCwxWoQ\"",
+   "modified": "Wed, 30 Dec 2026 22:39:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2496-Qf3BhjgyHUEiTFDiahWgLshKueM\"",
+   "etag": "W/\"2496-/Q0vbx5YByHDO/nIKEUftrvYuK4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "marca": {
@@ -5195,15 +5278,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d50b-/9BhFXbXmGTPCdPyQyITZQa5n2Q\"",
+   "etag": "W/\"d57b-XCMWvf+K8cGU8XW+bqJzIyLy7dM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "espn": {
@@ -5219,7 +5302,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "as_int": {
@@ -5227,15 +5310,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"75c618d37174a433a34d28e4eeac1654\"",
-   "modified": "Wed, 30 Dec 2026 22:00:13 GMT",
+   "etag": "W/\"f64b1b6e6b0a6147ec03c4b661849274\"",
+   "modified": "Wed, 30 Dec 2026 22:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "bbc": {
@@ -5243,31 +5326,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11de4-vIIICwgaNg+4zZqA4j2+intlhZw\"",
-   "modified": "Wed, 30 Dec 2026 22:26:38 GMT",
+   "etag": "W/\"11de4-3ZA7DMGjsfWj+uU7gbvVZ/nVSoI\"",
+   "modified": "Wed, 30 Dec 2026 22:38:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8fc21-Vk11O680Dantj3IwC9niMxAp2uk\"",
-   "modified": "Wed, 30 Dec 2026 22:27:46 GMT",
+   "etag": "W/\"90722-QcGfQCVVtau0U6N0xBAPm+xz+/o\"",
+   "modified": "Wed, 30 Dec 2026 22:39:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:30:40Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 180,
+   "fail_count": 181,
    "status": "degraded",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T22:40:32Z",
    "alerted": false
   }
  },
@@ -5703,7 +5786,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 55,
+    "clasificacion": 56,
     "redaccion": 24,
     "audio": 2
    },
@@ -7436,11 +7519,6 @@
  },
  "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
-  {
-   "title": "Gran producción navideña del stud Don Honorio, en la jornada burrera pasada",
-   "at": "2026-12-28T22:30:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Carlos Corberán, a punto de encontrar equipo en la Premier",
    "at": "2026-12-28T22:42:20Z",
@@ -10645,6 +10723,31 @@
    "title": "Camilo Durán vuela y despide el año con doblete en Celtic",
    "at": "2026-12-30T22:30:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Crystal Palace vuelve a las andadas",
+   "at": "2026-12-30T22:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2-5: Espectacular remontada del Liverpool de Iraola contra un Aston Villa con diez",
+   "at": "2026-12-30T22:40:43Z",
+   "status": "encolada"
+  },
+  {
+   "title": "2-5: Espectacular remontada del Liverpool de Iraola contra un Aston Villa con diez",
+   "at": "2026-12-30T22:40:32Z",
+   "status": "encolada"
+  },
+  {
+   "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
+   "at": "2026-12-30T22:40:43Z",
+   "status": "encolada"
+  },
+  {
+   "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
+   "at": "2026-12-30T22:40:32Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
