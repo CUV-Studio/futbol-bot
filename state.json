@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T15:31:10Z",
+ "updated_at": "2026-12-30T15:40:37Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T15:30:39Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045618,
+  "ia_costo_lista_usd": 0.047553,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 49
+  "news_classified": 53
  },
  "tasks": {
   "maintenance": {
@@ -4789,19 +4789,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a78d-VWJfZLnfGfUTiDpw+cUxQEWrrSw\"",
-   "modified": "Wed, 30 Dec 2026 15:30:03 GMT",
+   "etag": "W/\"2a78d-hPQiTzwDJ4jFj3t9EXQOJrEG+eI\"",
+   "modified": "Wed, 30 Dec 2026 15:37:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"243f-bI3Y7IqgCl9QlM4ZI00MJuVGDZY\"",
+   "etag": "W/\"242f-naPoUriVGigjHS+bRzMRHYoa7u4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "marca": {
@@ -4809,7 +4809,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "as": {
@@ -4817,7 +4817,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "espn": {
@@ -4833,7 +4833,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4841,15 +4841,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e6a1088828a934de56da57050ac3f2e8\"",
-   "modified": "Wed, 30 Dec 2026 15:00:08 GMT",
+   "etag": "W/\"accb467b134e55374a5777963c65bd06\"",
+   "modified": "Wed, 30 Dec 2026 15:31:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4857,23 +4857,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f86c-UfxDAwmPbrvNiVIlpplaTesHGWU\"",
-   "modified": "Wed, 30 Dec 2026 15:26:18 GMT",
+   "etag": "W/\"f86c-3UvyxNQlynqmXaQnjBoS2GXW1mI\"",
+   "modified": "Wed, 30 Dec 2026 15:39:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7ea06-j5mjWncj4Bbbj0yoQ5asiJmUEx0\"",
-   "modified": "Wed, 30 Dec 2026 15:30:03 GMT",
+   "etag": "W/\"7ea06-JUD751ROkrTazSgZ4h78GpTHsAc\"",
+   "modified": "Wed, 30 Dec 2026 15:35:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T15:30:50Z",
+   "last_try_at": "2026-12-30T15:40:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5317,7 +5317,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 21,
+    "clasificacion": 22,
     "redaccion": 14,
     "audio": 2
    },
@@ -10281,6 +10281,56 @@
   {
    "title": "El futbolista que no seguirá en River e interesa en Independiente: \"Es un muy buen jugador\"",
    "at": "2026-12-30T15:30:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid lamenta el fallecimiento de Diógenes Vinicius",
+   "at": "2026-12-30T15:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Eder García está de regreso en el Athletic: \"Es algo único\"",
+   "at": "2026-12-30T15:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Laporta: \"Lamine Yamal está llamado a ser Balón de Oro, espero que sea pronto\"",
+   "at": "2026-12-30T15:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca no descansa: los titulares que ya se entrenan por su cuenta antes de la pretemporada",
+   "at": "2026-12-30T15:40:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Partido árabe de Israel denuncia ante la FIFA cánticos racistas en estadios israelíes",
+   "at": "2026-12-30T15:40:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hamache: \"Había otras opciones, pero tuve claro que el Villarreal era mi mejor opción\"",
+   "at": "2026-12-30T15:40:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El lateral izquierdo del derbi, una incógnita sin Gerard Martín",
+   "at": "2026-12-30T15:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Alerta para Lamine y Fermín ante el Espanyol",
+   "at": "2026-12-30T15:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Si Olise no renueva con el Bayern en verano, el Real Madrid va a estar ahí\"",
+   "at": "2026-12-30T15:40:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Aguirre, sobre Akhomach y Europa: \"¿Le preguntaron en la calle? No lo tengo en cuenta\"",
+   "at": "2026-12-30T15:40:33Z",
    "status": "descartada"
   }
  ],
