@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T17:40:46Z",
+ "updated_at": "2026-12-30T17:50:45Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 1,
@@ -3016,62 +3016,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "PREVIA:10002494170",
-   "pillar": "PREVIA",
-   "priority_score": 70,
-   "expires_at": "2026-12-30T19:15:00Z",
-   "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002494170",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-30T19:15:00Z",
-    "title": "Manchester United vs Sunderland",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002494170,
-     "status": "NS",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "hora_py": "16:30",
-     "fecha_py": "miércoles 30/12",
-     "date_py": "2026-12-30",
-     "venue": "Old Trafford",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 18",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133612,
-      "name": "Manchester United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-     },
-     "away": {
-      "id": 133603,
-      "name": "Sunderland",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002494170
-    }
-   }
-  },
-  {
    "dedupe_key": "PREVIA:10002494172",
    "pillar": "PREVIA",
    "priority_score": 70,
@@ -3124,6 +3068,62 @@
     "n_slides": 1,
     "meta": {
      "fixture_id": 10002494172
+    }
+   }
+  },
+  {
+   "dedupe_key": "PREVIA:10002494170",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-30T19:15:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:10002494170",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-30T19:15:00Z",
+    "title": "Manchester United vs Sunderland",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 10002494170,
+     "status": "NS",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "hora_py": "16:30",
+     "fecha_py": "miércoles 30/12",
+     "date_py": "2026-12-30",
+     "venue": "Old Trafford",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 18",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133612,
+      "name": "Manchester United",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+     },
+     "away": {
+      "id": 133603,
+      "name": "Sunderland",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": null,
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 10002494170
     }
    }
   }
@@ -4908,19 +4908,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2c869-lOXG2IPyLNhuFHroWhVqyMAL9Uw\"",
-   "modified": "Wed, 30 Dec 2026 17:37:04 GMT",
+   "etag": "W/\"2c869-l1fer5/1SXnqqyvuTG7aKigex48\"",
+   "modified": "Wed, 30 Dec 2026 17:50:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23a1-QBbT5AKZL1jdjNx9Hi/0934D5pA\"",
+   "etag": "W/\"2425-GKsYXTxAttWLN36aR1Agh0tqcR4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "marca": {
@@ -4928,15 +4928,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d6bb-tQab7bi/RQBpFmM8hsiJOkDuh/A\"",
+   "etag": "W/\"d6b9-7r4c/0DxZJBgpN6qQHp9fJoFhG4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "espn": {
@@ -4952,15 +4952,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fde-7bNYUqkMuB4PXyG+leQHrVmyAJg\"",
+   "etag": "W/\"3fde-CHRD7J5UcPYw3Ehk/zfQEP38H5I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4968,7 +4968,7 @@
    "modified": "Wed, 30 Dec 2026 17:30:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "bbc": {
@@ -4976,23 +4976,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10fe7-4nV3O8C6TDxoyKW289AT3A4yplk\"",
-   "modified": "Wed, 30 Dec 2026 17:40:20 GMT",
+   "etag": "W/\"10fe7-0RJhGcohf4qBB5cJg9RTsCT6pMA\"",
+   "modified": "Wed, 30 Dec 2026 17:49:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"871d3-iqCh5lkJhr0Z2BUVwlysNcUiFJo\"",
-   "modified": "Wed, 30 Dec 2026 17:32:47 GMT",
+   "etag": "W/\"8795d-I37WiCJiVhNdFsU7Lci+kCaYwMQ\"",
+   "modified": "Wed, 30 Dec 2026 17:46:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:40:42Z",
+   "last_try_at": "2026-12-30T17:50:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -7196,31 +7196,6 @@
  },
  "publish_blocked_until": "2026-12-30T17:51:03Z",
  "recent_titles": [
-  {
-   "title": "Cómo fue la primera práctica de Racing con Guillermo Barros Schelotto al mando",
-   "at": "2026-12-28T17:41:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Real regresa con público, una máscara y dos ausencias en Zubieta",
-   "at": "2026-12-28T17:41:04Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De tenerlo de póster en su habitación a ser el ídolo de su hijo: el elogio de Cristiano Ronaldo a Mbappé",
-   "at": "2026-12-28T17:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Olimpia no levantaría la inhibición en este mercado de pases",
-   "at": "2026-12-28T17:50:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Al madridista se le va a poner la piel de gallina: el momentazo de Cristiano entregando el premio a Mbappé",
-   "at": "2026-12-28T17:50:36Z",
-   "status": "descartada"
-  },
   {
    "title": "El Europa anuncia que no habrá entradas para los aficionados del Real Madrid y le lanza una pulla al club blanco",
    "at": "2026-12-28T18:01:54Z",
@@ -10389,6 +10364,11 @@
   {
    "title": "Mensaje de condolencia del FC Barcelona por la tragedia que afecta al Santos",
    "at": "2026-12-30T17:40:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Le cerraron las puertas: el presidente del Gaziantep FK desmintió un interés por Mauro Icardi",
+   "at": "2026-12-30T17:50:45Z",
    "status": "descartada"
   }
  ],
