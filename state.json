@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T23:21:16Z",
+ "updated_at": "2026-12-30T23:31:24Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 7,
   "published_high_post": 2,
   "last_published_at": "2026-12-30T23:11:21Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.099503,
+  "ia_costo_lista_usd": 0.100584,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -41,7 +41,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 9,
-  "news_classified": 98
+  "news_classified": 100
  },
  "tasks": {
   "maintenance": {
@@ -5374,24 +5374,43 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:92e41f9cc943617ad6e7dfd5cdf7db901524694d",
+    "pilar": "NOTICIA",
+    "titulo": "2-5: Espectacular remontada del Liverpool de Iraola contra un Aston Villa con di",
+    "r": "ok",
+    "at": "2026-12-30T23:20:41Z",
+    "ents": [
+     "liverpool",
+     "aston villa",
+     "andoni iraola",
+     "unai emery"
+    ],
+    "feeds": [
+     "mundo_deportivo"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b364-a+oUDaL3gj0xWR+7wt0U8sTID2I\"",
-   "modified": "Wed, 30 Dec 2026 23:18:01 GMT",
+   "etag": "W/\"2bf6c-A9YVvhYF7MwmeUysjbR8OOsnH04\"",
+   "modified": "Wed, 30 Dec 2026 23:29:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"249d-TKBvi4XifsspODp7hMVH+aFTHCc\"",
+   "etag": "W/\"24d9-JpRQZSoeDw5KZIwpjbt5KXXi9Lk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "marca": {
@@ -5399,15 +5418,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d057-aiKHH51DOKJT7Nyv1SnWiUTsQB0\"",
+   "etag": "W/\"d065-McebsQHfbAo6X+J08M+W+dRjuRY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "espn": {
@@ -5423,23 +5442,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41af-byCZmANWCFMKyUhMC1cKLa4QQT8\"",
+   "etag": "W/\"41e2-WF29WGL29x4CqnThLuYBm3hA+Ds\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"faaa466de1a02c5f3546b0175e47835c\"",
-   "modified": "Wed, 30 Dec 2026 23:00:09 GMT",
+   "etag": "W/\"4435844a699a71d6056a8d5ea9c25a63\"",
+   "modified": "Wed, 30 Dec 2026 23:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "bbc": {
@@ -5447,23 +5466,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11fc5-+TWG+YS1aQ7W5SVZy+3njnpH+Cw\"",
-   "modified": "Wed, 30 Dec 2026 23:21:14 GMT",
+   "etag": "W/\"11fc5-UmPZSikG0PBYyk0ynoRbhEIzIvs\"",
+   "modified": "Wed, 30 Dec 2026 23:26:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"99d2a-Q1iksjZYCWzShmyLeIWKnVphIKc\"",
-   "modified": "Wed, 30 Dec 2026 23:18:21 GMT",
+   "etag": "W/\"99d2a-n1fe38A48qn87wQa9JLRnq6/hBM\"",
+   "modified": "Wed, 30 Dec 2026 23:24:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:21:11Z",
+   "last_try_at": "2026-12-30T23:31:02Z",
    "alerted": false
   },
   "apf_news": {
@@ -5907,7 +5926,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 60,
+    "clasificacion": 62,
     "redaccion": 29,
     "audio": 2
    },
@@ -7638,16 +7657,6 @@
  },
  "publish_blocked_until": "2026-12-30T23:31:11Z",
  "recent_titles": [
-  {
-   "title": "Luto en México: falleció la esposa de Julián Quiñones, goleador de la selección en el Mundial",
-   "at": "2026-12-28T23:30:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gran impacto de la inocentada de MD sobre Vinicius",
-   "at": "2026-12-28T23:30:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Menudos azulgranas clase 2017 y 2015 ganan copas en Mar del Plata",
    "at": "2026-12-28T23:40:33Z",
@@ -10906,6 +10915,41 @@
   {
    "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
    "at": "2026-12-30T23:21:16Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Resumen y goles del Coventry vs Brentford, jornada 18 de Premier League",
+   "at": "2026-12-30T23:31:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así queda la clasificación de la Premier al acabar 2026",
+   "at": "2026-12-30T23:31:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deportivo Colón despide el año con el tetracampeonato de vóleibol",
+   "at": "2026-12-30T23:31:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Final de la novela: Cristian Tarragona no continuará en Unión",
+   "at": "2026-12-30T23:31:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Soñora y el año top de Boca Predio: la receta para no quemar etapas y “Román y el Vasco armaron un equipazo”",
+   "at": "2026-12-30T23:31:06Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cavenaghi renunció a su cargo como presidente y director deportivo de Racing de Uruguay",
+   "at": "2026-12-30T23:31:02Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carlos Matheu, flamante DT de Banfield: \"Vengo a hacer historia y ser campeón\"",
+   "at": "2026-12-30T23:31:02Z",
    "status": "descartada"
   }
  ],
