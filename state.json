@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T14:07:20Z",
+ "updated_at": "2026-12-30T14:13:25Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.035693,
+  "ia_costo_lista_usd": 0.037416,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -28,7 +28,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
+  "approvals_sent": 4,
   "news_classified": 34
  },
  "tasks": {
@@ -2771,54 +2771,142 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "HIST:mineirazo-2014:2026-12-30": {
    "dedupe_key": "HIST:mineirazo-2014:2026-12-30",
    "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T14:12:58Z",
+   "updated_at": "2026-12-30T14:13:14Z",
+   "title": "El Mineirazo: Alemania 7, Brasil 1",
    "priority_score": 40,
-   "expires_at": "2026-12-30T15:30:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:mineirazo-2014:2026-12-30",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-30T15:30:00Z",
-    "title": "El Mineirazo: Alemania 7, Brasil 1",
-    "high": false,
-    "topic_key": "mineirazo-2014",
+   "expires_at": "2026-12-30T15:30:00Z",
+   "topic_key": "mineirazo-2014",
+   "entity": "seleccion-brasil",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Siete a uno en Belo Horizonte",
+      "cuerpo": "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Estadio Mineirão",
+      "cuerpo": "El partido se jugó en el estadio Mineirão, con Brasil de local en la semifinal.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El gol dieciséis de Klose",
+      "cuerpo": "Miroslav Klose hizo el 2-0 y marcó su gol número 16 en Copas del Mundo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Nuevo récord mundial",
+      "cuerpo": "Con ese tanto, Klose superó a Ronaldo, que tenía 15 goles, y quedó como máximo goleador histórico.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Una goleada histórica",
+      "cuerpo": "Alemania se metió en la final del Mundial tras este resultado ante Brasil.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.",
+    "hashtags": [
+     "Alemania",
+     "Brasil",
+     "Mundial2014",
+     "MiroslavKlose",
+     "Ronaldo"
+    ],
+    "datos_usados": [
+     "Alemania le ganó 7-1 a Brasil el 8 de julio de 2014 en la semifinal",
+     "El partido fue en el estadio Mineirão de Belo Horizonte",
+     "Miroslav Klose hizo el 2-0 y llegó a 16 goles",
+     "Superó a Ronaldo que tenía 15 como máximo goleador de los Mundiales"
+    ]
+   },
+   "data": {
+    "tema": "El Mineirazo: Alemania 7, Brasil 1",
+    "facts": [
+     "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+     "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
+     "Miroslav Klose hizo el 2-0: su gol 16 en Copas del Mundo.",
+     "Con ese gol, Klose superó a Ronaldo (15) como máximo goleador de la historia de los Mundiales."
+    ],
+    "fuente": "FIFA: semifinal del Mundial 2014 (8-jul-2014)",
+    "foto": null,
+    "equipo": "Brasil",
+    "equipos": [
+     "Alemania",
+     "Brasil"
+    ],
     "entity": "seleccion-brasil",
-    "template": "historia",
-    "data": {
-     "tema": "El Mineirazo: Alemania 7, Brasil 1",
-     "facts": [
-      "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
-      "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
-      "Miroslav Klose hizo el 2-0: su gol 16 en Copas del Mundo.",
-      "Con ese gol, Klose superó a Ronaldo (15) como máximo goleador de la historia de los Mundiales."
-     ],
-     "fuente": "FIFA: semifinal del Mundial 2014 (8-jul-2014)",
-     "foto": null,
-     "equipo": "Brasil",
-     "equipos": [
-      "Alemania",
-      "Brasil"
-     ],
-     "entity": "seleccion-brasil",
-     "formato": "historia",
-     "fondos": [
-      "Mineirão",
-      "2014 FIFA World Cup semi-final Brazil Germany",
-      "Germany national football team 2014"
-     ],
-     "topic_key": "mineirazo-2014"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
+    "formato": "historia",
+    "fondos": [
+     "Mineirão",
+     "2014 FIFA World Cup semi-final Brazil Germany",
+     "Germany national football team 2014"
+    ],
+    "topic_key": "mineirazo-2014"
+   },
+   "caption_ig": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Alemania #Brasil #Mundial2014 #MiroslavKlose #Ronaldo\n\n📷 Fotos (editadas): AleXXw (CC BY-SA 3.0 at); Simon_sees (CC BY 2.0); Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri (CC BY 3.0) · Wikimedia Commons",
+   "caption_fb": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Alemania #Brasil #Mundial2014\n\n📷 Fotos (editadas): AleXXw (CC BY-SA 3.0 at); Simon_sees (CC BY 2.0); Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri (CC BY 3.0) · Wikimedia Commons",
+   "ref": "5154",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/1-1798639994.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/2-1798639996.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/3-1798639998.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/4-1798639999.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/5-1798640001.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "51542ae8a8e4",
+   "approval_msg_id": 2106,
+   "approval_sent_at": "2026-12-30T14:13:25Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5066,16 +5154,20 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 15,
-    "redaccion": 7,
+    "redaccion": 9,
     "audio": 2
    },
    "gemini-3.8-flash": {
-    "redaccion": 13,
+    "redaccion": 14,
     "audio": 3
    }
   },
-  "agotado": {},
-  "eventos": {}
+  "agotado": {
+   "gemini-3.8-flash": "cupo diario"
+  },
+  "eventos": {
+   "429_dia": 1
+  }
  },
  "ai_usage_history": [
   {
@@ -5350,36 +5442,6 @@
   }
  ],
  "ai_cache": {
-  "d93321a2ab3c0f33769c1697d1f911557be9d11c": {
-   "at": "2026-12-22T22:51:02.719738+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Lazio campeón de la Supercopa",
-      "cuerpo": "Lazio le ganó al Inter en San Siro con un doblete de Isaksen y conquistó el primer trofeo de la temporada.",
-      "dato_destacado": "Supercopa de Italia"
-     }
-    ],
-    "caption": "Lazio se quedó con la Supercopa de Italia tras vencer al Inter en San Siro.\nEl equipo de Gennaro Gattuso se impuso con un doblete de Gustav Isaksen en el primer trofeo de la temporada.",
-    "hashtags": [
-     "Lazio",
-     "Inter",
-     "GennaroGattuso",
-     "GustavIsaksen",
-     "SupercopaDeItalia",
-     "FútbolItaliano",
-     "Italia"
-    ],
-    "datos_usados": [
-     "Lazio le ganó al Inter en San Siro",
-     "Doblete de Isaksen",
-     "Gennaro Gattuso dirige a Lazio",
-     "Conquistaron la Supercopa de Italia",
-     "Primer trofeo de la temporada"
-    ]
-   }
-  },
   "da5d489e436da5aeb142a2a3e7371bb372ec8a33": {
    "at": "2026-12-22T22:52:12.737229+00:00",
    "pieza": {
@@ -6803,6 +6865,53 @@
     "datos_usados": [
      "El defensor argentino que llega al Ciclón por recomendación de Costas",
      "Cerro Porteño vuelve a la carga por una vieja obsesión"
+    ]
+   }
+  },
+  "c217d74b1da49658bee22bf3c2d281cfb6e95c4e": {
+   "at": "2026-12-30T14:12:58.317803+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Siete a uno en Belo Horizonte",
+      "cuerpo": "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Estadio Mineirão",
+      "cuerpo": "El partido se jugó en el estadio Mineirão, con Brasil de local en la semifinal.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El gol dieciséis de Klose",
+      "cuerpo": "Miroslav Klose hizo el 2-0 y marcó su gol número 16 en Copas del Mundo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Nuevo récord mundial",
+      "cuerpo": "Con ese tanto, Klose superó a Ronaldo, que tenía 15 goles, y quedó como máximo goleador histórico.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Una goleada histórica",
+      "cuerpo": "Alemania se metió en la final del Mundial tras este resultado ante Brasil.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.",
+    "hashtags": [
+     "Alemania",
+     "Brasil",
+     "Mundial2014",
+     "MiroslavKlose",
+     "Ronaldo"
+    ],
+    "datos_usados": [
+     "Alemania le ganó 7-1 a Brasil el 8 de julio de 2014 en la semifinal",
+     "El partido fue en el estadio Mineirão de Belo Horizonte",
+     "Miroslav Klose hizo el 2-0 y llegó a 16 goles",
+     "Superó a Ronaldo que tenía 15 como máximo goleador de los Mundiales"
     ]
    }
   }
@@ -10504,6 +10613,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-29T17:20:36Z"
+    },
+    {
+     "key": "MONITOR:cerro-porteno:fichajes:20261230",
+     "r": "no",
+     "motivo": "",
+     "at": "2026-12-30T14:10:41Z"
     }
    ],
    "agenda": [
@@ -11441,7 +11556,12 @@
   "Ronaldinho - Barcelona Sporting Club (24600262091).jpg": "2026-12-29",
   "Ronaldinho - Barcelona Sporting Club (24599815331).jpg": "2026-12-29",
   "Ronaldinho - Barcelona Sporting Club (24600744951).jpg": "2026-12-29",
-  "Hinchada argentina durante el partido Argentina-México.jpg": "2026-12-30"
+  "Hinchada argentina durante el partido Argentina-México.jpg": "2026-12-30",
+  "American Football EM 2014 - AUT-DEU - 075.JPG": "2026-12-30",
+  "German National Football Team Bus (15364016230).jpg": "2026-12-30",
+  "German National Football Team Bus (15546974361).jpg": "2026-12-30",
+  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (8).jpg": "2026-12-30",
+  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07.jpg": "2026-12-30"
  },
  "visual_feedback": {
   "partido": {
