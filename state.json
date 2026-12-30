@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:20:35Z",
+ "updated_at": "2026-12-30T06:30:48Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.00544,
+  "ia_costo_lista_usd": 0.006181,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 11
+  "news_classified": 12
  },
  "tasks": {
   "maintenance": {
@@ -4234,19 +4234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-ZSiW+Zy4uBhZ5IKBtojoaSqzrzU\"",
-   "modified": "Wed, 30 Dec 2026 06:20:09 GMT",
+   "etag": "W/\"29c38-y60tVM0Pg3mKOlhFy7MubICmnzA\"",
+   "modified": "Wed, 30 Dec 2026 06:24:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-iY9BWuxUBCgUZ6efk2A/GVGB5aM\"",
+   "etag": "W/\"216f-roEefoTkkfdRcfKGIomzIVUffgw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "marca": {
@@ -4254,7 +4254,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "as": {
@@ -4262,7 +4262,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "espn": {
@@ -4278,7 +4278,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "as_int": {
@@ -4286,15 +4286,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"6b501f271aab4430b7757b357f0932bf\"",
-   "modified": "Wed, 30 Dec 2026 06:00:22 GMT",
+   "etag": "W/\"32652141a6386ac6f95a0089fe683a51\"",
+   "modified": "Wed, 30 Dec 2026 06:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "bbc": {
@@ -4302,23 +4302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-Z7jCtWPRfmdTT3QvoZRPA0zsioI\"",
-   "modified": "Wed, 30 Dec 2026 06:18:30 GMT",
+   "etag": "W/\"10350-XDtlV5zT3ddMtAl/uNTyXAY8hdU\"",
+   "modified": "Wed, 30 Dec 2026 06:30:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8642c-PExqPoPCrNqSI599+qStUTCD6jc\"",
-   "modified": "Wed, 30 Dec 2026 06:19:39 GMT",
+   "etag": "W/\"8642c-hi3u4VgOlWjpBGzR22mhj/MIJHQ\"",
+   "modified": "Wed, 30 Dec 2026 06:25:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:20:32Z",
+   "last_try_at": "2026-12-30T06:30:39Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 76,
+    "clasificacion": 77,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -9850,6 +9850,11 @@
    "title": "Adiós de Messi a la albiceleste con todos los honores",
    "at": "2026-12-30T06:10:30Z",
    "status": "encolada"
+  },
+  {
+   "title": "Los ocho nuevos leones del Athletic en 2026",
+   "at": "2026-12-30T06:30:39Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
