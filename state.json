@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T14:50:42Z",
+ "updated_at": "2026-12-30T15:01:40Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.042215,
+  "ia_costo_lista_usd": 0.044863,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 41
+  "news_classified": 48
  },
  "tasks": {
   "maintenance": {
@@ -4768,19 +4768,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b0e1-T2Rb/By3x4vU+Nk96ojLBRTea50\"",
-   "modified": "Wed, 30 Dec 2026 14:49:23 GMT",
+   "etag": "W/\"2b0e1-XPDyF/KYLGnE62zWH/Jcl74zxrs\"",
+   "modified": "Wed, 30 Dec 2026 14:56:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24cd-1s+RgkjrbBbCa0Ogpy+OmNo8FuA\"",
+   "etag": "W/\"255c-l8qtNNB2VNb8dcMxzLji1nSamgk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "marca": {
@@ -4788,7 +4788,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "as": {
@@ -4796,7 +4796,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "espn": {
@@ -4812,23 +4812,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fa2-CXFQ9ghAH8tVvbejXm6e6Z8iUdU\"",
+   "etag": "W/\"3f96-bfM4uGId3SwpdQHN2M+KWwEZjMg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3e5a28b38c2aa29914a7b1fd0d0415d1\"",
-   "modified": "Wed, 30 Dec 2026 14:30:21 GMT",
+   "etag": "W/\"e6a1088828a934de56da57050ac3f2e8\"",
+   "modified": "Wed, 30 Dec 2026 15:00:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "bbc": {
@@ -4836,23 +4836,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"101c0-xghRaZB6fv8sfhTNKHJjDD8hpgE\"",
-   "modified": "Wed, 30 Dec 2026 14:50:32 GMT",
+   "etag": "W/\"101c0-rQl+0pnEPOnbbS/Io7RBm80Do5o\"",
+   "modified": "Wed, 30 Dec 2026 14:56:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"80888-CzMI9SJGbNhdYEA2tTawInDjeI8\"",
-   "modified": "Wed, 30 Dec 2026 14:46:21 GMT",
+   "etag": "W/\"809ca-ttG+JSWDx+KEFvYOWrzkjPCF+d4\"",
+   "modified": "Wed, 30 Dec 2026 14:57:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:50:38Z",
+   "last_try_at": "2026-12-30T15:00:51Z",
    "alerted": false
   },
   "apf_news": {
@@ -5296,7 +5296,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 17,
+    "clasificacion": 20,
     "redaccion": 14,
     "audio": 2
    },
@@ -7062,16 +7062,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "El vídeo con el que el mundo se rinde a España y su fútbol: os va a poner la piel de gallina",
-   "at": "2026-12-28T14:50:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Podio en el top 100 y una deuda pendiente: así cerró el año el tenis argentino",
-   "at": "2026-12-28T14:50:43Z",
-   "status": "descartada"
-  },
   {
    "title": "Globe Soccer Awards 2026, en directo",
    "at": "2026-12-28T15:00:58Z",
@@ -10255,6 +10245,66 @@
   {
    "title": "\"Condiciones inflexibles\": la firme postura del equipo de La Liga que busca a un campeón de River",
    "at": "2026-12-30T14:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carreira pide que el derbi gallego \"sea una fiesta\" sin incidentes",
+   "at": "2026-12-30T15:00:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Brugué, convencido que el Levante saldrá del pozo",
+   "at": "2026-12-30T15:00:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Villares, sobre el derbi: \"Es un partido que todo el mundo tiene marcado en el calendario\"",
+   "at": "2026-12-30T15:00:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Soy el nuevo de la clase y tengo mucha ilusión por disputar un derbi valenciano”",
+   "at": "2026-12-30T15:00:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los aficionados de la Real Sociedad se pelean por las 227 entradas para Vitoria",
+   "at": "2026-12-30T15:00:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Sato jugará cedido en el Eldense hasta final de temporada",
+   "at": "2026-12-30T15:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El consejo de Rio Ferdinand al Arsenal: \"Yo asumiría el riesgo con Vinicius\"",
+   "at": "2026-12-30T15:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así fue la conversación entre Thiago y Mourinho",
+   "at": "2026-12-30T15:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Thiago: \"Mi salida del Real Madrid era lo mejor para las dos partes\"",
+   "at": "2026-12-30T15:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El curioso reto de los jugadores del Real Madrid",
+   "at": "2026-12-30T15:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El PSG amenaza a la gran perla de la cantera del Atlético",
+   "at": "2026-12-30T15:00:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La segunda vida de Josué Ayala, el arquero que debutó de emergencia en una final, fue campeón con Boca y supo reinventarse: \"Me arrepiento de...\"",
+   "at": "2026-12-30T15:00:51Z",
    "status": "descartada"
   }
  ],
