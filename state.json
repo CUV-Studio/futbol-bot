@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T21:20:38Z",
+ "updated_at": "2026-12-30T21:30:51Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T20:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.074624,
+  "ia_costo_lista_usd": 0.075823,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -29,11 +29,15 @@
    {
     "key": "HIST:mineirazo-2014:2026-12-30",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "HIST:paraguay-copa-america-2011:2026-12-30",
+    "reason": "caducado en cola"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 84
+  "news_classified": 86
  },
  "tasks": {
   "maintenance": {
@@ -295,7 +299,7 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": true,
-   "last_poll_at": "2026-12-30T21:10:43Z",
+   "last_poll_at": "2026-12-30T21:30:40Z",
    "kickoff_utc": "2026-12-30T19:30:00Z",
    "status": "2H",
    "home": "Manchester United",
@@ -344,7 +348,7 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2026-12-30T21:10:43Z",
+   "last_poll_at": "2026-12-30T21:30:40Z",
    "kickoff_utc": "2026-12-30T19:30:00Z",
    "status": "2H",
    "home": "Newcastle United",
@@ -393,12 +397,12 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-30T21:10:43Z",
+   "last_poll_at": "2026-12-30T21:30:40Z",
    "kickoff_utc": "2026-12-30T19:30:00Z",
-   "status": "2H",
+   "status": "FT",
    "home": "Fulham",
    "away": "Arsenal",
-   "finished_seen_at": null,
+   "finished_seen_at": "2026-12-30T21:30:40Z",
    "previa": "PUBLISHED",
    "post": "PENDING",
    "date_py": "2026-12-30",
@@ -3023,54 +3027,7 @@
    "errors": 1
   }
  },
- "queue": [
-  {
-   "dedupe_key": "HIST:paraguay-copa-america-2011:2026-12-30",
-   "pillar": "HISTORIA_DATO",
-   "priority_score": 40,
-   "expires_at": "2026-12-30T21:30:00Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "HIST:paraguay-copa-america-2011:2026-12-30",
-    "pillar": "HISTORIA_DATO",
-    "priority_score": 40,
-    "expires_at": "2026-12-30T21:30:00Z",
-    "title": "Paraguay, finalista sin ganar un partido",
-    "high": false,
-    "topic_key": "paraguay-copa-america-2011",
-    "entity": "seleccion-paraguay-2011",
-    "template": "historia",
-    "data": {
-     "tema": "Paraguay, finalista sin ganar un partido",
-     "facts": [
-      "En la Copa América 2011, Paraguay empató sus tres partidos de grupo: 0-0 con Ecuador, 2-2 con Brasil y 3-3 con Venezuela.",
-      "En cuartos empató 0-0 con Brasil y lo eliminó por penales (2-0).",
-      "En semifinales empató 0-0 con Venezuela y ganó 5-3 en la tanda de penales.",
-      "El 24 de julio de 2011, en el Monumental de Buenos Aires, perdió la final 3-0 ante Uruguay."
-     ],
-     "fuente": "Fox Sports y Ámbito: Copa América 2011 (final 24-jul-2011)",
-     "foto": null,
-     "equipo": "Paraguay",
-     "equipos": [
-      "Paraguay",
-      "Uruguay"
-     ],
-     "entity": "seleccion-paraguay-2011",
-     "formato": "historia",
-     "fondos": [
-      "Estadio Monumental Buenos Aires",
-      "Paraguay national football team 2011",
-      "2011 Copa América"
-     ],
-     "fotos_commons": [],
-     "paginas_web": [],
-     "topic_key": "paraguay-copa-america-2011"
-    },
-    "n_slides": 5,
-    "meta": {}
-   }
-  }
- ],
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4875,19 +4832,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f21b-xjbfM/W7jOq741MNzRMQubkVvYc\"",
-   "modified": "Wed, 30 Dec 2026 21:19:31 GMT",
+   "etag": "W/\"2e6fa-h0s+OB5M7odkhx1D9Lcy8Uhy5dE\"",
+   "modified": "Wed, 30 Dec 2026 21:27:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"233a-3kJ4tAteWpcguZaNNxwbL5fJW1I\"",
+   "etag": "W/\"235f-zeOo7uohtACqbcG0FqWYKRqskGg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "marca": {
@@ -4895,7 +4852,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "as": {
@@ -4903,7 +4860,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "espn": {
@@ -4919,15 +4876,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3df7-ZNknbD5oPStIfY7momeCTRk2FpA\"",
+   "etag": "W/\"3df6-Vc7MrZC8hfhauSRjBjsg0Wee7cs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4935,7 +4892,7 @@
    "modified": "Wed, 30 Dec 2026 21:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4943,31 +4900,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1148f-bZJXFU0/cAKvyylE3DlGFbJHrio\"",
-   "modified": "Wed, 30 Dec 2026 21:16:23 GMT",
+   "etag": "W/\"1148f-nAMt8BUmL4bExhxKaK3nn87ZT0U\"",
+   "modified": "Wed, 30 Dec 2026 21:29:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f229-1LeqKIe9UzoXLencY3fd3tAUuNU\"",
-   "modified": "Wed, 30 Dec 2026 21:19:13 GMT",
+   "etag": "W/\"8f44f-ecZ2ORbQailCqNQybKnQVQ6+odk\"",
+   "modified": "Wed, 30 Dec 2026 21:27:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:20:36Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 179,
+   "fail_count": 180,
    "status": "degraded",
-   "last_try_at": "2026-12-30T20:20:41Z",
+   "last_try_at": "2026-12-30T21:30:44Z",
    "alerted": false
   }
  },
@@ -5403,7 +5360,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 48,
     "redaccion": 19,
     "audio": 2
    },
@@ -7132,26 +7089,6 @@
  },
  "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
-  {
-   "title": "Toti Pasman: \"River rompió el paradigma de Boca y hoy es el que más gente lleva\" y \"el Monumental más caliente que la Bombonera\"",
-   "at": "2026-12-28T21:20:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Vallejo ingresa directamente al cuadro principal del ATP 250 de Brisbane",
-   "at": "2026-12-28T21:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tucumán se paraliza: se confirmaron dos clásicos entre Atlético y San Martín",
-   "at": "2026-12-28T21:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La histórica actuación de una ajedrecista argentina en el Mundial de rápidas de Estambul",
-   "at": "2026-12-28T21:30:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Mauro Icardi podría volver a jugar en Turquía: lo quiere un equipo que pelea por evitar el descenso",
    "at": "2026-12-28T21:40:44Z",
@@ -10296,6 +10233,21 @@
    "title": "River sueña con Mateo Retegui: el deseo del goleador de volver al país y la traba millonaria",
    "at": "2026-12-30T21:20:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Video: Mac Allister pasó de cometer un penal a provocar la roja para el Aston Villa",
+   "at": "2026-12-30T21:30:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Con Dibu Martínez, el Chelsea le gana al último de la Premier: el insólito gol de Caicedo",
+   "at": "2026-12-30T21:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Oficial: Hermoso firma la renovación con la Roma",
+   "at": "2026-12-30T21:30:44Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -11038,6 +10990,29 @@
     "canonical": "https://www.ole.com.ar/estudiantes/campeon-queda-castro-renovo-estudiantes-2028_0_9kDEp2FTxx.html",
     "summary": "El Pincha anunció la extensión del contrato del mediocampista que seguirá por dos temporadas más por pedido expreso del Cacique Medina.",
     "published": "2026-12-30T19:10:28Z",
+    "trusted": false,
+    "weight": 1.0
+   }
+  },
+  {
+   "title": "Oficial: Hermoso firma la renovación con la Roma",
+   "at": "2026-12-30T21:30:44Z",
+   "feeds": [
+    "as_int"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Mario Hermoso",
+    "Roma"
+   ],
+   "item": {
+    "feed": "as_int",
+    "title": "Oficial: Hermoso firma la renovación con la Roma",
+    "link": "https://as.com/futbol/internacional/oficial-hermoso-firma-la-renovacion-con-la-roma-f202612-n/",
+    "canonical": "https://as.com/futbol/internacional/oficial-hermoso-firma-la-renovacion-con-la-roma-f202612-n",
+    "summary": "El conjunto giallorosso hizo oficial la prolongación del contrato del defensa español hasta 2028 con opción a una temporada más.",
+    "published": "2026-12-30T19:38:26Z",
     "trusted": false,
     "weight": 1.0
    }
