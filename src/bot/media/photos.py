@@ -19,6 +19,7 @@ import re
 import time
 import unicodedata
 from dataclasses import asdict, dataclass
+from html import unescape
 from pathlib import Path
 from typing import Any
 
@@ -48,6 +49,14 @@ HUMAN = "Q5"
 CLUB_TYPES = {"Q476028", "Q847017", "Q6979593", "Q15944511", "Q103229495"}
 LICENSE_OK = re.compile(r"^(cc0|public domain|pd\b|dominio público|cc[ -]by(-sa)?([ -]\d(\.\d)?)?)", re.I)
 TAG_RE = re.compile(r"<[^>]+>")
+# Otros deportes (y cosas que no son fútbol) que los buscadores mezclan con "football": nunca van de foto. Caso real:
+# el "Mineirazo" salió con jugadores de fútbol americano con casco (Austria) y con un bus.
+NON_SOCCER = re.compile(r"\b(american football|gridiron|nfl|ncaa|super ?bowl|touchdown|quarterback|linebacker|"
+                        r"wide receiver|cheerleaders?|helmets?|football bowl|canadian football|flag football|"
+                        r"rugby|rugbi|aussie rules|australian football|afl|gaelic|hurling|cricket|baseball|"
+                        r"basketball|baloncesto|basquet|volleyball|voleibol|handball|balonmano|hockey|tennis|"
+                        r"tenis|golf|boxing|boxeo|swimming|natacion|cycling|ciclismo|athletics|atletismo|"
+                        r"wrestling|lucha libre|motorsport|formula 1|bus|autobus|omnibus|train|tren)\b", re.I)
 
 
 OWN_DIR = Path(__file__).resolve().parents[3] / "assets" / "fotos"
@@ -104,9 +113,12 @@ class Photo:
     license: str
     tags: str = ""     # título + categorías de Commons, normalizados (para la prueba de pertinencia)
     source: str = "Wikimedia Commons"   # dónde está alojada (Flickr, Wikimedia Commons...), se muestra en el crédito
+    link: str = ""     # página de origen (fotos de la web con crédito): va en el caption
 
     @property
     def credit(self) -> str:
+        if not self.license:   # foto de la web sin licencia verificada: se acredita al medio/sitio
+            return f"Foto: {self.author} ({self.source})"
         return f"Foto: {self.author} / {self.license} · {self.source}"
 
 
@@ -418,7 +430,7 @@ class PhotoFinder:
         """Fotos libres de Commons para usar de fondo (partidos, estadios, hinchadas, época). Con caché."""
         key = "bg:" + fold(query)
         if key in self.index:
-            return [Photo(**p) for p in self.index[key] or []]
+            return [p for p in (Photo(**p) for p in self.index[key] or []) if is_soccer(p, query)]
         if self.offline:
             return []
         gen: dict[str, Any] = {"generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6,
@@ -449,6 +461,9 @@ class PhotoFinder:
                     cats = " ".join(str(c.get("title", "")).removeprefix("Category:")
                                     for c in page.get("categories", []) or [])
                     photo.tags = fold(f"{title} {cats}")
+                    if not is_soccer(photo, query):
+                        log.info("fondo '%s' descartado (no es de fútbol): %s", query, title)
+                        continue
                     out.append(photo)
             if len(out) >= limit:
                 break
@@ -459,13 +474,62 @@ class PhotoFinder:
         self._save()
         return out
 
+    # ---- fotos de la web con crédito (og:image de páginas elegidas) -----------------------------
+    def web_photo(self, page_url: str) -> Photo | None:
+        """Foto principal (og:image) de una página web elegida (nota de un medio, ficha de la fuente de la historia).
+        Decisión del usuario (30-dic-2026): se usan con crédito visible al medio/sitio y enlace en el caption, aunque no
+        tengan licencia libre. Solo si la página y la imagen son de fútbol. Sin claves; con caché."""
+        from urllib.parse import urljoin, urlparse
+
+        key = "web:" + page_url
+        if key in self.index:
+            hit = self.index[key]
+            return Photo(**hit) if hit else None
+        if self.offline or not page_url.startswith("https://"):
+            return None
+        try:
+            r = self.client.get(page_url)
+            r.raise_for_status()
+            html = r.text[:400_000]
+        except httpx.HTTPError as exc:
+            log.info("página %s: falló (%s)", page_url, type(exc).__name__)
+            return None
+
+        def meta(*names: str) -> str:
+            for n in names:
+                for m in re.finditer(r"<meta\b[^>]*>", html, re.I):
+                    tag = m.group(0)
+                    if re.search(rf"""(?:property|name)\s*=\s*["']{re.escape(n)}["']""", tag, re.I):
+                        c = re.search(r"""content\s*=\s*["']([^"']*)["']""", tag, re.I)
+                        if c:
+                            return unescape(c.group(1)).strip()
+            return ""
+
+        img = meta("og:image:secure_url", "og:image", "twitter:image")
+        if not img:
+            return None
+        host = (urlparse(page_url).hostname or "").removeprefix("www.")
+        title, desc = meta("og:title", "twitter:title"), meta("og:description", "description")
+        img = urljoin(page_url, img)
+        hay = f" {fold(title + ' ' + desc + ' ' + img.rsplit('/', 1)[-1])} "
+        photo: Photo | None = None
+        if not NON_SOCCER.search(hay) and FOOTBALL_TERMS.search(hay):
+            site = meta("og:site_name") or host
+            photo = Photo(subject=title or host, file="web:" + img, url=img, author=site, license="", tags=hay,
+                          source=host, link=page_url)
+        else:
+            log.info("página %s descartada: no es claramente de fútbol", page_url)
+        self.index[key] = asdict(photo) if photo else None
+        self._save()
+        return photo
+
     # ---- Openverse (CC de Flickr y otras fuentes, con autor y licencia) ------------------------
     def openverse(self, query: str, limit: int = 12, min_width: int = 900) -> list[Photo]:
         """Fotos con licencia CC (BY, BY-SA, CC0, dominio público; nunca NC ni ND) de Openverse. Con caché.
         Devuelve solo fotos con autor, enlace de origen y tamaño usable. La licencia se verifica en cada resultado."""
         key = "ov:" + fold(query)
         if key in self.index:
-            return [Photo(**p) for p in self.index[key] or []]
+            return [p for p in (Photo(**p) for p in self.index[key] or []) if is_soccer(p, query)]
         if self.offline:
             return []
         try:
@@ -493,8 +557,11 @@ class PhotoFinder:
             name = OPENVERSE_LICENSES[lic] + (f" {r.get('license_version')}" if lic in ("by", "by-sa") else "")
             tags = " ".join(str(t.get("name", "")) for t in (r.get("tags") or []) if isinstance(t, dict))
             src = {"flickr": "Flickr"}.get(str(r.get("source") or ""), str(r.get("source") or "Openverse").title())
-            out.append(Photo(subject=query, file=f"ov:{r.get('id')}", url=url, author=author, license=name,
-                             tags=fold(f"{title} {tags}"), source=src))
+            ph = Photo(subject=query, file=f"ov:{r.get('id')}", url=url, author=author, license=name,
+                       tags=fold(f"{title} {tags}"), source=src)
+            if not is_soccer(ph, query):
+                continue
+            out.append(ph)
             if len(out) >= limit:
                 break
         self.index[key] = [asdict(p) for p in out]
@@ -726,6 +793,17 @@ TEMA_POR_PILAR = {"PREVIA": "pizarra", "POST_PARTIDO": "gol", "AGENDA": "pizarra
                   "LEGIONARIOS": "legionarios", "HISTORIA_DATO": "estadio"}
 
 
+def is_soccer(photo: Photo, query: str = "") -> bool:
+    """True si la foto es de fútbol: no nombra otro deporte (NON_SOCCER) y su título/categorías hablan de fútbol o
+    nombran algo específico de la búsqueda (club, estadio, torneo). Ante la duda, no se usa: mejor el fondo neutro."""
+    hay = f" {photo.tags or fold(photo.file)} "
+    if NON_SOCCER.search(hay):
+        return False
+    if query.startswith("cat:"):
+        return True   # categoría de Commons del club o la selección: ya es de fútbol
+    return bool(FOOTBALL_TERMS.search(hay)) or is_relevant(photo, [query])
+
+
 def is_relevant(photo: Photo, terms: list[str]) -> bool:
     """True si el título o las categorías de la foto nombran alguno de los términos (club, jugador, selección).
     Evita, por ejemplo, ilustrar una noticia de Olimpia con la hinchada de otro club."""
@@ -822,6 +900,33 @@ class Visuals:
             if uri:
                 picked.append({"uri": uri, "credit": f"Foto: {ph.author}", "subject": mine.path.stem, "file": ph.file})
                 files.add(ph.file)
+        # 1b) fotos fijas elegidas a mano en config/historias.yaml (fotos_commons: ["File:Archivo.jpg"]): mandan sobre
+        # cualquier búsqueda. Se verifica licencia y que no sean de otro deporte.
+        for ref in data.get("fotos_commons", []) or []:
+            if len(picked) >= n:
+                break
+            fname = str(ref).removeprefix("File:").removeprefix("Archivo:").strip()
+            fija = self.photos.commons_file(str(data.get("tema") or fname), fname) if fname else None
+            if fija is None or fija.file in files or recent(fija.file) or NON_SOCCER.search(f" {fold(fija.file)} "):
+                continue
+            style = self.styles[(len(picked) + len(used)) % len(self.styles)]
+            uri = self.photos.duotone_uri(fija, style=style)
+            if uri:
+                picked.append({"uri": uri, "credit": fija.credit + " · editada", "subject": fname, "file": fija.file})
+                files.add(fija.file)
+        # 1c) fotos de la web con crédito: og:image de páginas elegidas (config `paginas_web` de la historia)
+        for page in data.get("paginas_web", []) or []:
+            if len(picked) >= n:
+                break
+            web = self.photos.web_photo(str(page))
+            if web is None or web.file in files or recent(web.file):
+                continue
+            style = self.styles[(len(picked) + len(used)) % len(self.styles)]
+            uri = self.photos.duotone_uri(web, style=style)
+            if uri:
+                picked.append({"uri": uri, "credit": web.credit + " · editada", "subject": web.subject,
+                               "file": web.file, "link": web.link})
+                files.add(web.file)
         curated = {str(q) for q in data.get("fondos", []) or []} | set(cat_q)
         for q in queries:
             taken = 0
@@ -1147,6 +1252,9 @@ class Visuals:
                 chosen = self.covers.get(fold(self.aliases.get(fold(name), name)))
                 if chosen:
                     image = self.photos.commons_file(name, chosen) or image
+                if image and NON_SOCCER.search(f" {fold(image.file)} {image.tags} "):
+                    log.info("foto del club %s descartada (no es de fútbol): %s", name, image.file)
+                    image = None
                 uri = self.photos.duotone_uri(image, style=self.cover_style) if image else None
                 if image and uri:
                     extra["photo"] = {"uri": uri, "credit": image.credit + " · editada", "subject": name}

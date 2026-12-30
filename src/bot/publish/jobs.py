@@ -112,6 +112,16 @@ def credit_chunks(data: dict[str, Any]) -> list[str]:
     return chunks
 
 
+def photo_links(data: dict[str, Any]) -> list[str]:
+    """Enlaces de origen de las fotos tomadas de la web (sin repetir)."""
+    out: list[str] = []
+    for ph in [data.get("photo") or {}, *(data.get("backgrounds") or [])]:
+        link = str(ph.get("link") or "")
+        if link and link not in out:
+            out.append(link)
+    return out
+
+
 def photo_credits(data: dict[str, Any]) -> str:
     """'Fotos (editadas): A (CC BY 2.0), B (CC0) · Wikimedia Commons': una sola línea, sin autores repetidos."""
     return credit_line(credit_items([_license_inside(c) for c in credit_chunks(data)]))
@@ -388,10 +398,17 @@ class JobRunner:
             return
         job.local_files = [str(p) for p in files]
         items = credit_items([_license_inside(c) for c in credit_chunks(data)])
+        links = photo_links(data)
         if items:   # UNA línea de créditos: reemplaza la de un render anterior (antes se sumaba una por render)
             job.caption_ig = with_credits(job.caption_ig, items)
             if job.caption_fb:
                 job.caption_fb = with_credits(job.caption_fb, items, limit=60000)
+            if links:   # fotos de la web: enlace a la fuente (el crédito del sitio ya va en la línea 📷)
+                for attr, limit in (("caption_ig", 2200), ("caption_fb", 60000)):
+                    cur = getattr(job, attr)
+                    extra = "\n🔗 Fuente de la foto: " + " · ".join(links)
+                    if cur and "🔗 Fuente de la foto" not in cur and len(cur) + len(extra) <= limit:
+                        setattr(job, attr, cur + extra)
         self._set(job, JobState.RENDERED)
 
     def _dry_run_finish(self, job: Job) -> None:
