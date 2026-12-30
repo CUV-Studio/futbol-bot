@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T11:03:15Z",
+ "updated_at": "2026-12-30T11:15:53Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.015223,
+  "ia_costo_lista_usd": 0.023378,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 23
+  "approvals_sent": 2,
+  "news_classified": 24
  },
  "tasks": {
   "maintenance": {
@@ -2616,50 +2616,126 @@
     "Cristiano Ronaldo"
    ],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47": {
    "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
    "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T11:15:40Z",
+   "updated_at": "2026-12-30T11:15:46Z",
+   "title": "Adiós de Messi a la albiceleste con todos los honores",
    "priority_score": 75,
-   "expires_at": "2026-12-30T12:00:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-30T12:00:00Z",
+   "expires_at": "2026-12-30T12:00:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Adiós de Messi a la albiceleste",
+      "cuerpo": "Leo Messi jugó en 2026 su sexto y último Mundial con Argentina.",
+      "dato_destacado": "6 Mundiales"
+     },
+     {
+      "titulo": "Su camino hasta la final",
+      "cuerpo": "Lideró al equipo hasta la final con 8 goles y 4 asistencias. Solo la selección española impidió su coronación.",
+      "dato_destacado": "8 goles y 4 asistencias"
+     },
+     {
+      "titulo": "Los números de su despedida",
+      "cuerpo": "Se despidió en un amistoso contra Benín en el Monumental en octubre, dejando 208 partidos, 126 goles y 4 títulos.",
+      "dato_destacado": "208 partidos y 126 goles"
+     }
+    ],
+    "caption": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.",
+    "hashtags": [
+     "LeoMessi",
+     "Messi",
+     "Argentina",
+     "SelecciónArgentina",
+     "Mundial2026"
+    ],
+    "datos_usados": [
+     "Sexto y último Mundial disputado en 2026",
+     "Llegó a la final con 8 goles y 4 asistencias",
+     "Solo la selección española le impidió coronarse campeón",
+     "39 años cumplidos en plena Copa del Mundo",
+     "Despedida en un amistoso contra Benín en el Monumental en octubre",
+     "Total de 208 partidos, 126 goles y 4 títulos con Argentina"
+    ]
+   },
+   "data": {
     "title": "Adiós de Messi a la albiceleste con todos los honores",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "Adiós de Messi a la albiceleste con todos los honores",
-     "summary": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "declaracion",
-     "entidades": [
-      "Lionel Messi",
-      "Selección de Argentina"
-     ],
-     "published": "2026-12-30T06:00:00Z",
-     "texto_fuente": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial. Solo la selección española le impidió volver a coronarse\nLeo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.\nLos 39 años cumplidos en plena Copa del Mundo no fueron impedimento para que el ‘10’ demostrara que sigue siendo uno de los mejores futbolistas del planeta, batiendo además varios récords.\nEntre estos, el de jugador más veterano en jugar una final, el de más edad en marcar un ‘hat-trick’, el que más partidos (21) acumula en las Copas del Mundo o el que más asistencias ha repartido (12) en toda la historia del torneo.\nEn un año en el que dijo adiós a su padre, Jorge, fallecido en agosto, Messi puso fin a su etapa con Argentina, con una emotiva despedida en un amistoso contra Benín en el Monumental , el pasado octubre, y con un bagaje de 208 partidos , 126 goles y 4 títulos . El 2026 quedará como un año que marca un antes y un después para todos los argentinos y los amantes del fútbol.",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266529/adios-messi-albiceleste-todos-honores.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266529/adios-messi-albiceleste-todos-honores.html"
-    }
-   }
+    "summary": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "mundo_deportivo"
+    ],
+    "categoria": "declaracion",
+    "entidades": [
+     "Lionel Messi",
+     "Selección de Argentina"
+    ],
+    "published": "2026-12-30T06:00:00Z",
+    "texto_fuente": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial. Solo la selección española le impidió volver a coronarse\nLeo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.\nLos 39 años cumplidos en plena Copa del Mundo no fueron impedimento para que el ‘10’ demostrara que sigue siendo uno de los mejores futbolistas del planeta, batiendo además varios récords.\nEntre estos, el de jugador más veterano en jugar una final, el de más edad en marcar un ‘hat-trick’, el que más partidos (21) acumula en las Copas del Mundo o el que más asistencias ha repartido (12) en toda la historia del torneo.\nEn un año en el que dijo adiós a su padre, Jorge, fallecido en agosto, Messi puso fin a su etapa con Argentina, con una emotiva despedida en un amistoso contra Benín en el Monumental , el pasado octubre, y con un bagaje de 208 partidos , 126 goles y 4 títulos . El 2026 quedará como un año que marca un antes y un después para todos los argentinos y los amantes del fútbol.",
+    "fuente": "Mundo Deportivo",
+    "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266529/adios-messi-albiceleste-todos-honores.html",
+    "women": false
+   },
+   "caption_ig": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Mundo Deportivo\n\n#LeoMessi #Messi #Argentina #SelecciónArgentina #Mundial2026\n\n📷 Foto (editada): Mauro Alfieri - GCBA (CC BY 2.5 ar) · Wikimedia Commons",
+   "caption_fb": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Mundo Deportivo\n\n#LeoMessi #Messi #Argentina\n\n📷 Foto (editada): Mauro Alfieri - GCBA (CC BY 2.5 ar) · Wikimedia Commons",
+   "ref": "A379",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_78173eda2c830e4d926e13514b0481b91bf75c47/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_78173eda2c830e4d926e13514b0481b91bf75c47/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_78173eda2c830e4d926e13514b0481b91bf75c47/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-78173eda2c830e4d926e13514b0481b91bf75c47/1-1798629346.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-78173eda2c830e4d926e13514b0481b91bf75c47/2-1798629348.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-78173eda2c830e4d926e13514b0481b91bf75c47/3-1798629349.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "a379e9696f96",
+   "approval_msg_id": 2079,
+   "approval_sent_at": "2026-12-30T11:15:53Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Lionel Messi"
+   ],
+   "fotos_preguntadas": [
+    "Lionel Messi"
+   ],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4343,19 +4419,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-IjaYAZGm9d8na4qVQ8Ar9BOJRxI\"",
-   "modified": "Wed, 30 Dec 2026 11:00:56 GMT",
+   "etag": "W/\"29c38-kZuknVggXggvGrzHFzIGf+RGhRw\"",
+   "modified": "Wed, 30 Dec 2026 11:09:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"220f-C/K+Fnkm5krVcSKescAdkTN03dw\"",
+   "etag": "W/\"220f-QMHVkH3a0/se7ceN6LhN+AZomDw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "marca": {
@@ -4363,15 +4439,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3c9-0IaJxSnbwZtjpWFXBIonYe7v0Qk\"",
+   "etag": "W/\"d44a-xc3Mmoj1VV/MRzLetyMRmvLTZzE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "espn": {
@@ -4387,23 +4463,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"40f0-pZaa6hHioZ6hS3yS2q62U3aXuRA\"",
+   "etag": "W/\"4170-WMJl5Uli6Sy0MJzOWnJYMs6tP8A\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"12de567c44e0ac49f029c35bf401e4f7\"",
-   "modified": "Wed, 30 Dec 2026 10:30:31 GMT",
+   "etag": "W/\"9ae7873a039fce682a1ac18bad0dfae6\"",
+   "modified": "Wed, 30 Dec 2026 11:00:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "bbc": {
@@ -4411,31 +4487,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-WIHCcbky6gCpVXRQQKCpcdHYfds\"",
-   "modified": "Wed, 30 Dec 2026 10:59:36 GMT",
+   "etag": "W/\"10350-XLJzRd6knb8DiU9yWPmI0epT6Ck\"",
+   "modified": "Wed, 30 Dec 2026 11:11:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87f5e-1mZt4Q2oxDSRNei2WXkT2pXfGpA\"",
-   "modified": "Wed, 30 Dec 2026 10:56:28 GMT",
+   "etag": "W/\"88324-iMNAffcZ1uj9muxJCHM1GkoMVG4\"",
+   "modified": "Wed, 30 Dec 2026 11:09:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T11:01:00Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 171,
+   "fail_count": 172,
    "status": "degraded",
-   "last_try_at": "2026-12-30T10:10:32Z",
+   "last_try_at": "2026-12-30T11:14:19Z",
    "alerted": false
   }
  },
@@ -4871,11 +4947,13 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 9,
-    "redaccion": 1
+    "clasificacion": 10,
+    "redaccion": 1,
+    "audio": 1
    },
    "gemini-3.8-flash": {
-    "redaccion": 3
+    "redaccion": 5,
+    "audio": 1
    }
   },
   "agotado": {},
@@ -5154,43 +5232,6 @@
   }
  ],
  "ai_cache": {
-  "534e05db5d9ee1aabc3239f2c0501747db888c16": {
-   "at": "2026-12-22T20:41:00.130382+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Apoyo de Leila Pereira a Gustavo Gómez y Ramón Sosa",
-      "cuerpo": "El capitán de Palmeiras reveló el respaldo de la presidenta ante la crisis financiera en Paraguay.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Reunión sorpresa en la concentración",
-      "cuerpo": "La dirigente los convocó antes de un partido frente a Vasco da Gama para llevarles tranquilidad.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Garantía de respaldo económico",
-      "cuerpo": "La presidenta les aseguró que el club asumiría las pérdidas sufridas por la situación del ueno bank.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Leila Pereira respaldó a Gustavo Gómez y Ramón Sosa en Palmeiras tras la crisis financiera en Paraguay.\nLa presidenta del club brasileño se reunió con los jugadores y les aseguró que asumirían las pérdidas. El capitán de la Albirroja contó los detalles de la charla previa al encuentro frente a Vasco da Gama.",
-    "hashtags": [
-     "Palmeiras",
-     "GustavoGómez",
-     "RamónSosa",
-     "LeilaPereira",
-     "Albirroja",
-     "FútbolInternacional"
-    ],
-    "datos_usados": [
-     "Leila Pereira apoyó a Gustavo Gómez y Ramón Sosa por la crisis de ueno bank",
-     "La reunión fue antes de un partido ante Vasco da Gama",
-     "La presidenta les garantizó que no iban a perder dinero"
-    ]
-   }
-  },
   "75de673ee0eca282b870677187968760cc61d4d5": {
    "at": "2026-12-22T22:00:53.353339+00:00",
    "pieza": {
@@ -6607,35 +6648,49 @@
      "A sus 41 años sigue en el Al Nassr"
     ]
    }
+  },
+  "18d75e225179a37d1927f46eaf46a7b4305ac93d": {
+   "at": "2026-12-30T11:15:40.631713+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Adiós de Messi a la albiceleste",
+      "cuerpo": "Leo Messi jugó en 2026 su sexto y último Mundial con Argentina.",
+      "dato_destacado": "6 Mundiales"
+     },
+     {
+      "titulo": "Su camino hasta la final",
+      "cuerpo": "Lideró al equipo hasta la final con 8 goles y 4 asistencias. Solo la selección española impidió su coronación.",
+      "dato_destacado": "8 goles y 4 asistencias"
+     },
+     {
+      "titulo": "Los números de su despedida",
+      "cuerpo": "Se despidió en un amistoso contra Benín en el Monumental en octubre, dejando 208 partidos, 126 goles y 4 títulos.",
+      "dato_destacado": "208 partidos y 126 goles"
+     }
+    ],
+    "caption": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.",
+    "hashtags": [
+     "LeoMessi",
+     "Messi",
+     "Argentina",
+     "SelecciónArgentina",
+     "Mundial2026"
+    ],
+    "datos_usados": [
+     "Sexto y último Mundial disputado en 2026",
+     "Llegó a la final con 8 goles y 4 asistencias",
+     "Solo la selección española le impidió coronarse campeón",
+     "39 años cumplidos en plena Copa del Mundo",
+     "Despedida en un amistoso contra Benín en el Monumental en octubre",
+     "Total de 208 partidos, 126 goles y 4 títulos con Argentina"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "El Real Madrid se interesa por un jugador del Betis",
-   "at": "2026-12-28T11:10:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mercado de fichajes de fútbol, en directo hoy | Traspasos, cesiones y rumores",
-   "at": "2026-12-28T11:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mariona Caldentey entra en el paseo de las leyendas del fútbol balear",
-   "at": "2026-12-28T11:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jesé reclama el apoyo de la afición amarilla para el derbi",
-   "at": "2026-12-28T11:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El ‘castigo’ de Lamine Yamal a Vitinha: “Muy educado, gracias”",
-   "at": "2026-12-28T11:10:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
    "at": "2026-12-28T11:20:45Z",
@@ -9930,6 +9985,21 @@
    "title": "Robbie Keane: “Bellingham ya es una superestrella”",
    "at": "2026-12-30T11:01:04Z",
    "status": "descartada"
+  },
+  {
+   "title": "El Betis recupera a Fornals, Valentín Gómez y Lo Celso",
+   "at": "2026-12-30T11:14:22Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fermín, a seguir igual en 2027 en un estadio que le encanta",
+   "at": "2026-12-30T11:14:22Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barça sigue avanzando en la transformación tecnológica del Spotify Camp Nou",
+   "at": "2026-12-30T11:14:19Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10811,7 +10881,30 @@
   }
  },
  "pedidos_investigar": {},
- "fotos_pendientes": {},
+ "fotos_pendientes": {
+  "2070": {
+   "files": [
+    {
+     "file_id": "AgACAgEAAxkBAAIIFms05m4RwrcfFz1XhFvczmrUuRv3AAKeDWsbuSGpRUtZngOtXWaFAQADAgADeQADPQQ",
+     "file_unique_id": "AQADng1rG7khqUV-",
+     "file_size": 142525,
+     "width": 960,
+     "height": 1280
+    }
+   ],
+   "file": {
+    "file_id": "AgACAgEAAxkBAAIIFms05m4RwrcfFz1XhFvczmrUuRv3AAKeDWsbuSGpRUtZngOtXWaFAQADAgADeQADPQQ",
+    "file_unique_id": "AQADng1rG7khqUV-",
+    "file_size": 142525,
+    "width": 960,
+    "height": 1280
+   },
+   "group": "",
+   "at": "2026-12-30T11:14:19Z",
+   "credit": "",
+   "pedida": "2069"
+  }
+ },
  "fotos_pedidas": {
   "1980": {
    "job": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
@@ -10842,6 +10935,16 @@
    "job": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
    "persona": "Cristiano Ronaldo",
    "at": "2026-12-30T11:03:15Z"
+  },
+  "2080": {
+   "job": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
+   "persona": "Lionel Messi",
+   "at": "2026-12-30T11:15:53Z"
+  },
+  "2079": {
+   "job": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
+   "persona": "Lionel Messi",
+   "at": "2026-12-30T11:15:53Z"
   }
  },
  "fotos_orden": {},
@@ -10856,8 +10959,8 @@
  "fotos_faltantes": {
   "lionel-messi": {
    "name": "Lionel Messi",
-   "count": 2,
-   "last": "2026-12-29"
+   "count": 3,
+   "last": "2026-12-30"
   },
   "inter-de-miami": {
    "name": "Inter de Miami",
@@ -10920,7 +11023,7 @@
    "last": "2026-12-28"
   }
  },
- "tg_update_offset": 960378671,
+ "tg_update_offset": 960378674,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -11132,7 +11235,8 @@
   "Depé Parc des Princes 1991.jpg": "2026-12-29",
   "Ronaldinho - Barcelona Sporting Club (24600262091).jpg": "2026-12-29",
   "Ronaldinho - Barcelona Sporting Club (24599815331).jpg": "2026-12-29",
-  "Ronaldinho - Barcelona Sporting Club (24600744951).jpg": "2026-12-29"
+  "Ronaldinho - Barcelona Sporting Club (24600744951).jpg": "2026-12-29",
+  "Hinchada argentina durante el partido Argentina-México.jpg": "2026-12-30"
  },
  "visual_feedback": {
   "partido": {
