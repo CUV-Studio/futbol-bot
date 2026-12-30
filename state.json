@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T17:20:41Z",
+ "updated_at": "2026-12-30T17:30:45Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 1,
@@ -301,7 +301,7 @@
    "home": "Manchester United",
    "away": "Sunderland",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-30",
    "data": {
@@ -399,7 +399,7 @@
    "home": "Fulham",
    "away": "Arsenal",
    "finished_seen_at": null,
-   "previa": "PENDING",
+   "previa": "QUEUED",
    "post": "PENDING",
    "date_py": "2026-12-30",
    "data": {
@@ -3014,7 +3014,120 @@
    "errors": 1
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "PREVIA:10002494172",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-30T19:15:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:10002494172",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-30T19:15:00Z",
+    "title": "Fulham vs Arsenal",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 10002494172,
+     "status": "NS",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "hora_py": "16:30",
+     "fecha_py": "miércoles 30/12",
+     "date_py": "2026-12-30",
+     "venue": "Craven Cottage",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 18",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133600,
+      "name": "Fulham",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
+     },
+     "away": {
+      "id": 133604,
+      "name": "Arsenal",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": null,
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 10002494172
+    }
+   }
+  },
+  {
+   "dedupe_key": "PREVIA:10002494170",
+   "pillar": "PREVIA",
+   "priority_score": 70,
+   "expires_at": "2026-12-30T19:15:00Z",
+   "high": true,
+   "candidate": {
+    "dedupe_key": "PREVIA:10002494170",
+    "pillar": "PREVIA",
+    "priority_score": 70,
+    "expires_at": "2026-12-30T19:15:00Z",
+    "title": "Manchester United vs Sunderland",
+    "high": true,
+    "topic_key": null,
+    "entity": null,
+    "template": "previa",
+    "data": {
+     "fixture_id": 10002494170,
+     "status": "NS",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "hora_py": "16:30",
+     "fecha_py": "miércoles 30/12",
+     "date_py": "2026-12-30",
+     "venue": "Old Trafford",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 18",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133612,
+      "name": "Manchester United",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+     },
+     "away": {
+      "id": 133603,
+      "name": "Sunderland",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+     },
+     "goals": {
+      "home": null,
+      "away": null
+     },
+     "penalties": null,
+     "women": false
+    },
+    "n_slides": 1,
+    "meta": {
+     "fixture_id": 10002494170
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4795,19 +4908,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b6e4-3RY6Em6J4ccqQPidKwwbvPquMAw\"",
-   "modified": "Wed, 30 Dec 2026 17:18:33 GMT",
+   "etag": "W/\"2b6e4-EvWyA00IZ+tentPCVeODdZwgPEk\"",
+   "modified": "Wed, 30 Dec 2026 17:29:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23a1-5CnRvEJ4sDZV83s3QzHA9vSjGsc\"",
+   "etag": "W/\"23a1-0aF7r3K2s4nBC52NjvaTOAoKEfs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "marca": {
@@ -4815,15 +4928,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d6bf-uvKUI6tRb9CPbznObfsz5+Q/PAQ\"",
+   "etag": "W/\"d6b8-ANexqlQP6UPi9tTg8SIw4S2CGM8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "espn": {
@@ -4839,15 +4952,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fdb-zNuHPgcFmw6yhuSEqO60Mdrd/Ng\"",
+   "etag": "W/\"3fde-7bNYUqkMuB4PXyG+leQHrVmyAJg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4855,7 +4968,7 @@
    "modified": "Wed, 30 Dec 2026 17:00:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4863,23 +4976,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10fe7-+/p4vXPALCttVX5LL2FgpU2xk7o\"",
-   "modified": "Wed, 30 Dec 2026 17:16:32 GMT",
+   "etag": "W/\"10fe7-9ApLHN0ktLRyPOu/FX1054tgA2c\"",
+   "modified": "Wed, 30 Dec 2026 17:28:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87450-YEmOyVtFtBNaYhl5pfNScKN6Vxc\"",
-   "modified": "Wed, 30 Dec 2026 17:18:52 GMT",
+   "etag": "W/\"87102-PzjrFhSa58KCOIClDGpFWwiUChU\"",
+   "modified": "Wed, 30 Dec 2026 17:26:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T17:20:36Z",
+   "last_try_at": "2026-12-30T17:30:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -7083,56 +7196,6 @@
  },
  "publish_blocked_until": "2026-12-30T17:51:03Z",
  "recent_titles": [
-  {
-   "title": "Los 12 momentos más insólitos del mundo del deporte en 2026",
-   "at": "2026-12-28T17:23:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El día que Borja Fernández hizo saltar por los aires Balaídos",
-   "at": "2026-12-28T17:23:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jan, el pichichi de la Futures, lleva el 21 de Jarque y a su hermano en las espinilleras",
-   "at": "2026-12-28T17:23:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cristiano diría que cualidad le ‘robaría’ a Mbappé: “Llegaría así a los 2.000 goles”",
-   "at": "2026-12-28T17:23:31Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cristiano afirma que su gol 1.000 será \"mejor\" que su primera Champions o Balón de Oro",
-   "at": "2026-12-28T17:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Cristiano me explicó lo que significa el Real Madrid, la presión\"",
-   "at": "2026-12-28T17:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Man Utd transfer stance could open door to Amad exit",
-   "at": "2026-12-28T17:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Acuerdo para que la Liga F se vea en 66 países de cuatro continentes",
-   "at": "2026-12-28T17:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La icónica camiseta que lucirá la selección argentina",
-   "at": "2026-12-28T17:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Luis Enrique, reconocido por delante de Luis De la Fuente",
-   "at": "2026-12-28T17:30:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Cómo fue la primera práctica de Racing con Guillermo Barros Schelotto al mando",
    "at": "2026-12-28T17:41:01Z",
@@ -10301,6 +10364,11 @@
   {
    "title": "El Atlético lleva su ilusión navideña a tres hospitales de Madrid",
    "at": "2026-12-30T17:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La masterclass del Racing sobre por qué no puede fichar a Endrick",
+   "at": "2026-12-30T17:30:45Z",
    "status": "descartada"
   }
  ],
