@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T19:31:23Z",
+ "updated_at": "2026-12-30T19:40:41Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T19:30:52Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.068606,
+  "ia_costo_lista_usd": 0.069392,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 76
+  "news_classified": 77
  },
  "tasks": {
   "maintenance": {
@@ -4931,19 +4931,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2caa5-Wj2Wk10yyYGLeY3noru8xfQfirM\"",
-   "modified": "Wed, 30 Dec 2026 19:27:57 GMT",
+   "etag": "W/\"2f21b-mqd6p5/JO4dhgDrXBXTamwuVibQ\"",
+   "modified": "Wed, 30 Dec 2026 19:39:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2353-8niA8HL+hwGufTr98Gp4iPPa+P4\"",
+   "etag": "W/\"2353-cR7/pMuv7MOUkcD89/Gc3YqyX1U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "marca": {
@@ -4951,15 +4951,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d5fe-U3jRz7UovQhqUCLxqFhEukJ2IK8\"",
+   "etag": "W/\"d5fd-uIuvcR6/Dsw+GAw27AklBXHYFjA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "espn": {
@@ -4975,7 +4975,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "as_int": {
@@ -4983,7 +4983,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4991,7 +4991,7 @@
    "modified": "Wed, 30 Dec 2026 19:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4999,23 +4999,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ed19-VelxX2orQNLgx9tQZj9cACAFrbY\"",
-   "modified": "Wed, 30 Dec 2026 19:30:25 GMT",
+   "etag": "W/\"1148f-7pgBbS23iARCkzCRjdyToLAWgnQ\"",
+   "modified": "Wed, 30 Dec 2026 19:39:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e086-OoUWuioOKH//2mbbt7clpj3BDQo\"",
-   "modified": "Wed, 30 Dec 2026 19:29:12 GMT",
+   "etag": "W/\"8e772-g5vvWV+5Atm+el6P5E3G6ZjngrM\"",
+   "modified": "Wed, 30 Dec 2026 19:38:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:31:20Z",
+   "last_try_at": "2026-12-30T19:40:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5459,7 +5459,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 40,
+    "clasificacion": 41,
     "redaccion": 19,
     "audio": 2
    },
@@ -7189,16 +7189,6 @@
  "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
   {
-   "title": "Lamine se corona en Dubái",
-   "at": "2026-12-28T19:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Málaga regresa al trabajo con la novedad de Akieme",
-   "at": "2026-12-28T19:40:36Z",
-   "status": "descartada"
-  },
-  {
    "title": "Martínez Quarta se entrenó en el club en el que dio sus primeros pasos",
    "at": "2026-12-28T19:40:39Z",
    "status": "descartada"
@@ -7231,21 +7221,6 @@
   {
    "title": "De Bruyne ya no vuelve al Nápoles: horas clave para el acuerdo final",
    "at": "2026-12-28T19:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El arquero que descendió en Brasil y está cerca de ser compañero de Messi en Inter Miami",
-   "at": "2026-12-28T19:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "1-2: El Barça no puede con el PSG y dice adiós",
-   "at": "2026-12-28T19:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cubarsí, \"talento emergente\" y agradecido",
-   "at": "2026-12-28T19:40:36Z",
    "status": "descartada"
   },
   {
@@ -10401,6 +10376,16 @@
   {
    "title": "Diógenes, de defensa a héroe en Morumbí",
    "at": "2026-12-30T19:31:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Matías Pellegrini se despidió de Vélez: ¿se va al Atlas junto a Franco Ibarra?",
+   "at": "2026-12-30T19:40:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nuevo compañero para Messi: ¿quién es el ex San Lorenzo que compró el Inter Miami?",
+   "at": "2026-12-30T19:40:37Z",
    "status": "descartada"
   }
  ],
