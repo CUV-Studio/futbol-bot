@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:00:48Z",
+ "updated_at": "2026-12-30T08:10:38Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.00809,
+  "ia_costo_lista_usd": 0.008822,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 15
+  "news_classified": 16
  },
  "tasks": {
   "maintenance": {
@@ -4234,19 +4234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-4AqQ2X/kI5qZouw1CcMTeJ4AjYw\"",
-   "modified": "Wed, 30 Dec 2026 07:58:59 GMT",
+   "etag": "W/\"29c38-64X5e3LqEn22kgEReimFpO2hHd4\"",
+   "modified": "Wed, 30 Dec 2026 08:08:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-VnloGiWhKmgd1UfKXnzYAsXF3ME\"",
+   "etag": "W/\"216f-37/yDDZbaCt4nGhPSjgy3B3GX+I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "marca": {
@@ -4254,15 +4254,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d7ee-deoJ1XyGaXcVcHIzY0keQ7rZHj4\"",
+   "etag": "W/\"d8b2-sq5Dt7I+j1AFJliOb3bZO90JuZI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "espn": {
@@ -4278,7 +4278,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "as_int": {
@@ -4286,15 +4286,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8a4a67985e8ac96e072ecf171a0bfc6a\"",
-   "modified": "Wed, 30 Dec 2026 07:30:19 GMT",
+   "etag": "W/\"af264ca789fe22e1050449c1b26d1d13\"",
+   "modified": "Wed, 30 Dec 2026 08:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "bbc": {
@@ -4302,23 +4302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-v55M5lSpyjBOKpEuHPpQIwHgZIo\"",
-   "modified": "Wed, 30 Dec 2026 07:59:11 GMT",
+   "etag": "W/\"10350-ux/PafrDJ0lhNKhs1yRiT3bJgWM\"",
+   "modified": "Wed, 30 Dec 2026 08:10:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8642c-dvlUgVQZyRIhpdj6Vxcj2lS7wSw\"",
-   "modified": "Wed, 30 Dec 2026 07:58:24 GMT",
+   "etag": "W/\"8642c-7DMEN1F/aTJFCbATxakWlc8hM5k\"",
+   "modified": "Wed, 30 Dec 2026 08:10:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T08:00:44Z",
+   "last_try_at": "2026-12-30T08:10:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -4760,7 +4760,11 @@
  },
  "ai_quota": {
   "dia": "2026-12-30",
-  "usado": {},
+  "usado": {
+   "gemini-3.5-flash-lite": {
+    "clasificacion": 1
+   }
+  },
   "agotado": {},
   "eventos": {}
  },
@@ -9840,6 +9844,16 @@
   {
    "title": "The 'next Van Dijk' thriving after Barca & Chelsea setbacks",
    "at": "2026-12-30T07:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“El papel de María, la madre de los Williams, es clave”",
+   "at": "2026-12-30T08:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La petición de Mijatovic al madridista por Vinicius: ha estado dentro del vestuario y deja una reflexión interesante",
+   "at": "2026-12-30T08:10:32Z",
    "status": "descartada"
   }
  ],
