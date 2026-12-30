@@ -1,6 +1,8 @@
 # Banco curado de historias. El redactor SOLO puede usar los datos de "facts".
 # Revisá cada entrada antes de activarla: solo se publican las que tienen verified: true.
 # entity: entidad principal (club, selección o jugador) para el bloqueo de 14 días.
+# fotos_commons (opcional): archivos de Wikimedia Commons elegidos a mano, ["File:Nombre.jpg"]. Mandan sobre las
+# búsquedas; se verifica licencia libre y que no sean de otro deporte. Sin foto confiable, la pieza usa fondo neutro.
 historias:
   - topic_key: maracanazo-1950
     fondos: ["1950 FIFA World Cup final Maracanã", "Maracanã stadium 1950", "Uruguay national football team 1950"]   # búsquedas en Commons (época/tema)

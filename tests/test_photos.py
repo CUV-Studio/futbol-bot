@@ -528,3 +528,49 @@ def test_plantilla_historia_muestra_los_dos_escudos() -> None:
     for name in ("slide.html", "relato.html"):
         src = (templates / "historia" / name).read_text()
         assert "crest_logos" in src and "crest-badges" in src and "crest-hero duo" in src
+
+
+def test_fondos_descartan_futbol_americano_y_otros_deportes(tmp_path: Path) -> None:
+    from bot.media.photos import Photo, is_soccer
+
+    assert not is_soccer(Photo("q", "a.jpg", "u", "A", "CC BY", tags="graz giants american football austria helmets"),
+                         "Germany national football team 2014")
+    assert not is_soccer(Photo("q", "b.jpg", "u", "A", "CC BY", tags="autobus de la seleccion football"), "Mineirao")
+    assert not is_soccer(Photo("q", "c.jpg", "u", "A", "CC BY", tags="paisaje sin relacion"), "Mineirao 2014")
+    assert is_soccer(Photo("q", "d.jpg", "u", "A", "CC BY", tags="brasil alemania world cup 2014 semi final"), "x")
+    assert is_soccer(Photo("q", "e.jpg", "u", "A", "CC BY", tags="olimpia"), "cat:Club Olimpia")
+
+    def handle(req: httpx.Request) -> httpx.Response:
+        if req.url.host == "commons.wikimedia.org":
+            pages = {}
+            for i, title in enumerate(["Austria Giants american football helmets.jpg", "Mineirao 2014 world cup.jpg"]):
+                pages[str(i)] = {"index": i, "title": f"File:{title}", "imageinfo": [{
+                    "thumburl": f"https://upload.wikimedia.org/{i}.jpg", "mime": "image/jpeg", "width": 1600,
+                    "height": 1000, "extmetadata": {"LicenseShortName": {"value": "CC BY 2.0"},
+                                                    "Artist": {"value": "Autor"}}}]}
+            return httpx.Response(200, json={"query": {"pages": pages}})
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    out = pf.search_backgrounds("Mineirão 2014 football")
+    assert [p.file for p in out] == ["Mineirao 2014 world cup.jpg"]
+    assert out[0].credit.startswith("Foto: Autor / CC BY 2.0")
+
+
+def test_fotos_commons_fijas_de_la_historia_mandan_y_sin_foto_confiable_no_hay_fondo(tmp_path: Path) -> None:
+    def handle(req: httpx.Request) -> httpx.Response:
+        p = req.url.params
+        if req.url.host == "commons.wikimedia.org" and p.get("titles"):
+            return httpx.Response(200, json={"query": {"pages": {"1": {"imageinfo": [{
+                "thumburl": "https://upload.wikimedia.org/fija.jpg", "mime": "image/jpeg",
+                "extmetadata": {"LicenseShortName": {"value": "CC BY-SA 4.0"}, "Artist": {"value": "Fotógrafa"}}}]}}}})
+        if req.url.host in ("commons.wikimedia.org", "api.openverse.org", "www.wikidata.org"):
+            return httpx.Response(200, json={})
+        return httpx.Response(200, content=_jpeg())
+
+    pf = PhotoFinder(tmp_path / "p.json", tmp_path / "img", client=httpx.Client(transport=httpx.MockTransport(handle)))
+    v = Visuals(pf, None)
+    got = v.backgrounds("HISTORIA_DATO", {"fotos_commons": ["File:Fija.jpg"], "fondos": ["x y"]}, 3, {}, "2026-12-30")
+    assert [g["subject"] for g in got] == ["Fija.jpg"]
+    assert "Fotógrafa" in got[0]["credit"] and "Wikimedia Commons" in got[0]["credit"]
+    assert v.backgrounds("HISTORIA_DATO", {"fondos": ["x y"]}, 3, {}, "2026-12-30") == []   # neutro, no foto errónea
