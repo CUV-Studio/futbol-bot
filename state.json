@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:50:45Z",
+ "updated_at": "2026-12-30T08:00:48Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
@@ -4234,19 +4234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-KV+2/XvzSF6iJzOsRqxohxUetiA\"",
-   "modified": "Wed, 30 Dec 2026 07:49:19 GMT",
+   "etag": "W/\"29c38-4AqQ2X/kI5qZouw1CcMTeJ4AjYw\"",
+   "modified": "Wed, 30 Dec 2026 07:58:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-G16V0xofLAMacdDOUw3gPdQc0R4\"",
+   "etag": "W/\"216f-VnloGiWhKmgd1UfKXnzYAsXF3ME\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "marca": {
@@ -4254,7 +4254,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "as": {
@@ -4262,7 +4262,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "espn": {
@@ -4278,15 +4278,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"429d-+3YZG0zGJYV4zfDEm7p5bN3Q4xY\"",
+   "etag": "W/\"429b-dwelEV3Kzzg8ZBmsKZBCjVayeFo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4294,7 +4294,7 @@
    "modified": "Wed, 30 Dec 2026 07:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4302,31 +4302,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-w1AF7yjUiK821h0zhPGAL30KPqQ\"",
-   "modified": "Wed, 30 Dec 2026 07:46:14 GMT",
+   "etag": "W/\"10350-v55M5lSpyjBOKpEuHPpQIwHgZIo\"",
+   "modified": "Wed, 30 Dec 2026 07:59:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8642c-XDxobNleCIIqRqR09ZUAcx2ZZiQ\"",
-   "modified": "Wed, 30 Dec 2026 07:46:19 GMT",
+   "etag": "W/\"8642c-dvlUgVQZyRIhpdj6Vxcj2lS7wSw\"",
+   "modified": "Wed, 30 Dec 2026 07:58:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:50:34Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 168,
+   "fail_count": 169,
    "status": "degraded",
-   "last_try_at": "2026-12-30T07:00:41Z",
+   "last_try_at": "2026-12-30T08:00:44Z",
    "alerted": false
   }
  },
@@ -4759,16 +4759,8 @@
   }
  },
  "ai_quota": {
-  "dia": "2026-12-29",
-  "usado": {
-   "gemini-3.5-flash-lite": {
-    "clasificacion": 79,
-    "redaccion": 5
-   },
-   "gemini-3.8-flash": {
-    "redaccion": 15
-   }
-  },
+  "dia": "2026-12-30",
+  "usado": {},
   "agotado": {},
   "eventos": {}
  },
@@ -5028,6 +5020,20 @@
    "eventos": {
     "heuristica": 1
    }
+  },
+  {
+   "dia": "2026-12-29",
+   "usado": {
+    "gemini-3.5-flash-lite": {
+     "clasificacion": 79,
+     "redaccion": 5
+    },
+    "gemini-3.8-flash": {
+     "redaccion": 15
+    }
+   },
+   "agotado": {},
+   "eventos": {}
   }
  ],
  "ai_cache": {
@@ -6491,11 +6497,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "De Gea no basta",
-   "at": "2026-12-28T07:50:48Z",
-   "status": "descartada"
-  },
   {
    "title": "Así será el mercado de invierno en las grandes ligas: todas las fechas",
    "at": "2026-12-28T08:10:45Z",
