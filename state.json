@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T03:01:09Z",
+ "updated_at": "2026-12-30T03:10:40Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.001685,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -4153,19 +4153,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-jr8ifLGS1vsuWcF6d4J18rNCo8A\"",
-   "modified": "Wed, 30 Dec 2026 02:59:59 GMT",
+   "etag": "W/\"29c38-+bfuB0IdioInml2fkfKBuQh/n+0\"",
+   "modified": "Wed, 30 Dec 2026 03:05:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-SXEiwAxOeTX9N1xPIgKgT7hPEYo\"",
+   "etag": "W/\"216f-wL03VE3tISt2Jg4bei3oiqGKMCg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -4173,15 +4173,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d93f-fuIKhPc9R2yJXfDxuyEG8+dw9y0\"",
+   "etag": "W/\"d941-SLLsixJpVsxwfW/6+nBtejylxkw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -4197,7 +4197,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "as_int": {
@@ -4205,7 +4205,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4213,7 +4213,7 @@
    "modified": "Wed, 30 Dec 2026 02:00:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4221,23 +4221,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-j6Fm5dM3S6di+HtSN1tqWPeK9N0\"",
-   "modified": "Wed, 30 Dec 2026 03:00:21 GMT",
+   "etag": "W/\"10350-H9W3U2+ZY+wMB+PjXsBxQnpRzvI\"",
+   "modified": "Wed, 30 Dec 2026 03:06:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b1fc-YAOKDttcy+pl69QJQZPiPZ1/nC4\"",
-   "modified": "Wed, 30 Dec 2026 02:54:34 GMT",
+   "etag": "W/\"8642c-Yh86dI0NyYoSs3EFhHuCsPJHR98\"",
+   "modified": "Wed, 30 Dec 2026 03:08:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T03:00:37Z",
+   "last_try_at": "2026-12-30T03:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4681,7 +4681,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 71,
+    "clasificacion": 72,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -9713,6 +9713,36 @@
   {
    "title": "La historia de Diógenes Vinícius, el arquero de Santos que sigue desaparecido por un accidente en lancha",
    "at": "2026-12-30T02:20:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Polonia y Suecia, rivales de Brasil",
+   "at": "2026-12-30T03:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Elon Musk podría ser el salvador del United",
+   "at": "2026-12-30T03:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Libertad espera una respuesta del Santos",
+   "at": "2026-12-30T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La grandeza del club le convenció",
+   "at": "2026-12-30T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lo de Galarza “es inviable”",
+   "at": "2026-12-30T03:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Brighton, con Gómez,empata con Tottenham",
+   "at": "2026-12-30T03:10:35Z",
    "status": "descartada"
   }
  ],
