@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T16:30:51Z",
+ "updated_at": "2026-12-30T16:41:07Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T15:30:39Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.050723,
+  "ia_costo_lista_usd": 0.054401,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 5,
-  "news_classified": 58
+  "approvals_sent": 6,
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -3022,6 +3022,110 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "NEWS:44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9": {
+   "dedupe_key": "NEWS:44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T16:40:58Z",
+   "updated_at": "2026-12-30T16:41:01Z",
+   "title": "Sportivo Luqueño es nuevo #1 del mundo en fútbol playa",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2026-12-30T22:27:27Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Sportivo Luqueño #1 del mundo",
+      "cuerpo": "El club paraguayo cerró el 2026 como líder del ránking mundial de fútbol playa según Beach Soccer Worldwide.",
+      "dato_destacado": "Sportivo Luqueño"
+     },
+     {
+      "titulo": "La cima del fútbol playa",
+      "cuerpo": "El auriazul desplazó al Falfala KQ BSC tras consagrarse campeón de la Copa Libertadores de la disciplina.",
+      "dato_destacado": "Copa Libertadores"
+     }
+    ],
+    "caption": "Sportivo Luqueño lidera la clasificación mundial de fútbol playa tras su consagración continental.\nEl campeón de la Copa Libertadores desplazó al equipo israelí en la cima. El podio lo completa Barra de Santiago y el Vasco da Gama quedó cuarto.",
+    "hashtags": [
+     "SportivoLuqueño",
+     "FútbolPlaya",
+     "CopaLibertadores",
+     "Paraguay",
+     "BSWW",
+     "Deportes"
+    ],
+    "datos_usados": [
+     "Sportivo Luqueño es nuevo número uno del mundo en fútbol playa",
+     "Campeón de la Copa Libertadores",
+     "Desplaza a Falfala KQ BSC",
+     "Barra de Santiago y Vasco da Gama completan los puestos principales"
+    ]
+   },
+   "data": {
+    "title": "Sportivo Luqueño es nuevo #1 del mundo en fútbol playa",
+    "summary": "",
+    "source_label": "Último momento",
+    "fuentes": [
+     "abc_deportes"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "Sportivo Luqueño"
+    ],
+    "published": "2026-12-30T16:27:27Z",
+    "texto_fuente": "El Sportivo Luqueño, flamante campeón de la Copa Libertadores de fútbol playa, cerró el 2026 como líder de la clasificación mundial en esta modalidad deportiva.\nBeach Soccer Worldwide (BSWW), la entidad reconocida por la FIFA para el desarrollo y organización de torneos internacionales de esta disciplina, ubica al paraguayo Sportivo Luqueño al frente del ránking, luego de su consagración en la Copa Libertadores de fútbol playa.\nLea más : Luqueño: Sebastián Olmedo tendrá su segundo ciclo en el club\nEl club auriazul desplaza de la cima al Falfala KQ BSC de Israel , completando en el podio de los mejores del mundo Barra de Santiago de El Salvador .\nEl Vasco da Gama brasileño, que perdió por goleada en la final continental contra Luqueño, ocupa el cuarto puesto, mientras que en el quinto se encuentra Marseille BT de Francia.",
+    "fuente": "ABC Color",
+    "link": "https://www.abc.com.py/deportes/polideportivo/2026/12/30/sportivo-luqueno-es-nuevo-1-del-mundo-en-futbol-playa/",
+    "women": false
+   },
+   "caption_ig": "Sportivo Luqueño lidera la clasificación mundial de fútbol playa tras su consagración continental.\nEl campeón de la Copa Libertadores desplazó al equipo israelí en la cima. El podio lo completa Barra de Santiago y el Vasco da Gama quedó cuarto.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color\n\n#SportivoLuqueño #FútbolPlaya #CopaLibertadores #Paraguay #BSWW #Deportes\n\n📷 Foto (editada): Gabrielbernalv (CC BY-SA 4.0) · Wikimedia Commons",
+   "caption_fb": "Sportivo Luqueño lidera la clasificación mundial de fútbol playa tras su consagración continental.\nEl campeón de la Copa Libertadores desplazó al equipo israelí en la cima. El podio lo completa Barra de Santiago y el Vasco da Gama quedó cuarto.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color\n\n#SportivoLuqueño #FútbolPlaya #CopaLibertadores\n\n📷 Foto (editada): Gabrielbernalv (CC BY-SA 4.0) · Wikimedia Commons",
+   "ref": "40C1",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9/slide_2.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9/1-1798648861.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9/2-1798648863.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "40c17353e4fd",
+   "approval_msg_id": 2120,
+   "approval_sent_at": "2026-12-30T16:41:07Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4789,19 +4893,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b397-ViMuvjiH3yj22YzP8LznWYlpCBc\"",
-   "modified": "Wed, 30 Dec 2026 16:29:35 GMT",
+   "etag": "W/\"2bccb-3WyDcYdMkNJMDgZcsMLiM6DGefc\"",
+   "modified": "Wed, 30 Dec 2026 16:36:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"234e-yb2EQpZvi2edH1CrN7aSPAoVd2M\"",
+   "etag": "W/\"2368-epIsG6vyIhHz5V71suVSXuJKJH0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -4809,7 +4913,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "as": {
@@ -4817,7 +4921,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -4833,7 +4937,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4841,7 +4945,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4849,7 +4953,7 @@
    "modified": "Wed, 30 Dec 2026 16:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4857,23 +4961,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10476-67z5VStV1cFvA57llqkoVXDvHXI\"",
-   "modified": "Wed, 30 Dec 2026 16:30:49 GMT",
+   "etag": "W/\"10476-8S9N6ekoV8LrTArvJkm9qKwT8WY\"",
+   "modified": "Wed, 30 Dec 2026 16:40:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86194-azb9R6od4B5yzGuqbJXesMm2J5Q\"",
-   "modified": "Wed, 30 Dec 2026 16:28:14 GMT",
+   "etag": "W/\"86194-/49mcy65gIU+l2nzfOf9iiuZkb4\"",
+   "modified": "Wed, 30 Dec 2026 16:36:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:30:46Z",
+   "last_try_at": "2026-12-30T16:40:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5317,8 +5421,8 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 25,
-    "redaccion": 14,
+    "clasificacion": 26,
+    "redaccion": 16,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -5607,45 +5711,6 @@
   }
  ],
  "ai_cache": {
-  "da5d489e436da5aeb142a2a3e7371bb372ec8a33": {
-   "at": "2026-12-22T22:52:12.737229+00:00",
-   "pieza": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Lazio campeón de la Supercoppa",
-      "cuerpo": "El equipo de Gennaro Gattuso venció al Inter 1-2 en San Siro con un doblete de Gustav Isaksen.",
-      "dato_destacado": "1-2"
-     },
-     {
-      "titulo": "El doblete de Isaksen",
-      "cuerpo": "El delantero marcó a los 29 y 56 minutos para darle la sexta Supercoppa de Italia al conjunto romano.",
-      "dato_destacado": "Gustav Isaksen"
-     },
-     {
-      "titulo": "Confirmación en la cima",
-      "cuerpo": "El triunfo en la final ratifica el gran momento del líder invicto de la Serie A.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Gustav Isaksen anotó un doblete para darle la sexta Supercoppa de Italia al Lazio tras vencer 1-2 al Inter en San Siro.\nEl equipo dirigido por Gennaro Gattuso se quedó con el título entre los dos mejores de la Serie A.",
-    "hashtags": [
-     "Lazio",
-     "Inter",
-     "SupercoppaDeItalia",
-     "GennaroGattuso",
-     "GustavIsaksen",
-     "SerieA",
-     "FútbolItaliano"
-    ],
-    "datos_usados": [
-     "Lazio venció 1-2 al Inter en San Siro",
-     "Gobernado por Gennaro Gattuso",
-     "Doblete de Gustav Isaksen",
-     "Conquistan su sexta Supercoppa de Italia"
-    ]
-   }
-  },
   "8deef003f9d8e3d53353e78a33eff8d61df60ce2": {
    "at": "2026-12-23T13:02:36.609731+00:00",
    "pieza": {
@@ -7077,6 +7142,39 @@
      "El partido fue en el estadio Mineirão de Belo Horizonte",
      "Miroslav Klose hizo el 2-0 y llegó a 16 goles",
      "Superó a Ronaldo que tenía 15 como máximo goleador de los Mundiales"
+    ]
+   }
+  },
+  "3c8216e4bf205b06c421048080b781e10abdf346": {
+   "at": "2026-12-30T16:40:58.929392+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "Sportivo Luqueño #1 del mundo",
+      "cuerpo": "El club paraguayo cerró el 2026 como líder del ránking mundial de fútbol playa según Beach Soccer Worldwide.",
+      "dato_destacado": "Sportivo Luqueño"
+     },
+     {
+      "titulo": "La cima del fútbol playa",
+      "cuerpo": "El auriazul desplazó al Falfala KQ BSC tras consagrarse campeón de la Copa Libertadores de la disciplina.",
+      "dato_destacado": "Copa Libertadores"
+     }
+    ],
+    "caption": "Sportivo Luqueño lidera la clasificación mundial de fútbol playa tras su consagración continental.\nEl campeón de la Copa Libertadores desplazó al equipo israelí en la cima. El podio lo completa Barra de Santiago y el Vasco da Gama quedó cuarto.",
+    "hashtags": [
+     "SportivoLuqueño",
+     "FútbolPlaya",
+     "CopaLibertadores",
+     "Paraguay",
+     "BSWW",
+     "Deportes"
+    ],
+    "datos_usados": [
+     "Sportivo Luqueño es nuevo número uno del mundo en fútbol playa",
+     "Campeón de la Copa Libertadores",
+     "Desplaza a Falfala KQ BSC",
+     "Barra de Santiago y Vasco da Gama completan los puestos principales"
     ]
    }
   }
@@ -10332,6 +10430,16 @@
    "title": "El fútbol brasileño consternado por la muerte de portero del Santos",
    "at": "2026-12-30T16:30:46Z",
    "status": "descartada"
+  },
+  {
+   "title": "Sportivo Luqueño es nuevo #1 del mundo en fútbol playa",
+   "at": "2026-12-30T16:40:40Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Sportivo Luqueño es nuevo #1 del mundo en fútbol playa",
+   "at": "2026-12-30T16:40:36Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -10720,12 +10828,6 @@
    ],
    "noticia": [
     {
-     "key": "NEWS:02d1b1e99ecf3a6d98ee53d89fe3b2a121e935cb",
-     "r": "no",
-     "motivo": "",
-     "at": "2026-12-16T22:49:04Z"
-    },
-    {
      "key": "NEWS:02cffaa8db947b50075ca19e41e44afeacc14586",
      "r": "ok",
      "motivo": "",
@@ -10898,6 +11000,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-30T14:00:53Z"
+    },
+    {
+     "key": "NEWS:819d0ada0a618ca9af3ca366d61e736cc1df8a23",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-30T15:10:39Z"
     }
    ],
    "previa": [
