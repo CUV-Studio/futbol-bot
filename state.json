@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:20:41Z",
+ "updated_at": "2026-12-30T10:32:05Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.012859,
+  "ia_costo_lista_usd": 0.013553,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 22
+  "news_classified": 23
  },
  "tasks": {
   "maintenance": {
@@ -21,9 +21,9 @@
    "last_attempt_at": null
   },
   "daily_fixtures": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
-   "last_attempt_at": "2026-12-29T10:30:40Z"
+   "last_attempt_at": "2026-12-30T10:30:46Z"
   },
   "historia_11": {
    "last_done_date_py": "2026-12-29",
@@ -260,6 +260,153 @@
      "id": 133635,
      "name": "Leeds United",
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002494170": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "high",
+   "paraguayo": true,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-30T19:30:00Z",
+   "status": "NS",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-30",
+   "data": {
+    "fixture_id": 10002494170,
+    "status": "NS",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "Old Trafford",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133612,
+     "name": "Manchester United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+    },
+    "away": {
+     "id": 133603,
+     "name": "Sunderland",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002494171": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-30T19:30:00Z",
+   "status": "NS",
+   "home": "Newcastle United",
+   "away": "Nottingham Forest",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-30",
+   "data": {
+    "fixture_id": 10002494171,
+    "status": "NS",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "St James Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 134777,
+     "name": "Newcastle United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+    },
+    "away": {
+     "id": 133720,
+     "name": "Nottingham Forest",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002494172": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "high",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2026-12-30T19:30:00Z",
+   "status": "NS",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2026-12-30",
+   "data": {
+    "fixture_id": 10002494172,
+    "status": "NS",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "Craven Cottage",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133600,
+     "name": "Fulham",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
+    },
+    "away": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
     },
     "goals": {
      "home": null,
@@ -4120,19 +4267,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-spO0w/GWBuAUFmbjbWYXedG4EUQ\"",
-   "modified": "Wed, 30 Dec 2026 10:12:48 GMT",
+   "etag": "W/\"29c38-f3sF2j26QcjAg2d/iXYJiJui3Gc\"",
+   "modified": "Wed, 30 Dec 2026 10:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-R6RAdDTFlozmfbUptabaowYp2jA\"",
+   "etag": "W/\"220f-mla96p5NexhU3Be8CBS4/BfcY7E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "marca": {
@@ -4140,15 +4287,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3bb-WDv6NeayHsr2qs7gWIm1rwqDnhA\"",
+   "etag": "W/\"d3c4-O8jo+yMqv6pUcNaMGcb+SnIHekM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "espn": {
@@ -4164,23 +4311,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4183-Or5ECEXh1isuKuc6FrJLHImJK/k\"",
+   "etag": "W/\"41d6-pcfL389KBhVRN/taDfN3cqw0b88\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4545b2ce5f89e64250512c70ec9ec888\"",
-   "modified": "Wed, 30 Dec 2026 10:00:08 GMT",
+   "etag": "W/\"12de567c44e0ac49f029c35bf401e4f7\"",
+   "modified": "Wed, 30 Dec 2026 10:30:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "bbc": {
@@ -4188,23 +4335,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-Iaku6QE+0oOpXVRyaL5PfvoRQXI\"",
-   "modified": "Wed, 30 Dec 2026 10:20:10 GMT",
+   "etag": "W/\"10350-5wJY1zi6mYhPr4a/1SKiERFGGNo\"",
+   "modified": "Wed, 30 Dec 2026 10:29:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a79b-j94zDh43/rTJxRhm06w3rVzrwKw\"",
-   "modified": "Wed, 30 Dec 2026 10:17:22 GMT",
+   "etag": "W/\"887fe-89glwHz20r8aNluWj2UUyh2K8ls\"",
+   "modified": "Wed, 30 Dec 2026 10:29:07 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T10:20:38Z",
+   "last_try_at": "2026-12-30T10:31:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -4648,7 +4795,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 7
+    "clasificacion": 9
    }
   },
   "agotado": {},
@@ -9700,6 +9847,26 @@
   {
    "title": "Sanguinetti y el operativo retorno en Aldosivi: \"Hoy el equipo no tiene jugadores\"",
    "at": "2026-12-30T10:10:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las diez promesas a seguir en el Mundial de Brasil: hay una del Barça y una del Real Madrid",
+   "at": "2026-12-30T10:31:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fagioli vuelve a cruzarse en el camino del Atlético",
+   "at": "2026-12-30T10:31:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Terzic sube a entrenar a Manex Lozano y Beñat García",
+   "at": "2026-12-30T10:31:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Si el Liverpool decide no renovarme...”",
+   "at": "2026-12-30T10:31:42Z",
    "status": "descartada"
   }
  ],
