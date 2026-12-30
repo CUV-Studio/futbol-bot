@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:41:05Z",
+ "updated_at": "2026-12-30T07:50:45Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.007355,
+  "ia_costo_lista_usd": 0.00809,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 14
+  "news_classified": 15
  },
  "tasks": {
   "maintenance": {
@@ -4234,19 +4234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-JgBU9tlomEa6IlS0AIY7kTzdSc4\"",
-   "modified": "Wed, 30 Dec 2026 07:38:59 GMT",
+   "etag": "W/\"29c38-KV+2/XvzSF6iJzOsRqxohxUetiA\"",
+   "modified": "Wed, 30 Dec 2026 07:49:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-56k4QM1ZLvQSeogGeqZvCp0LZAg\"",
+   "etag": "W/\"216f-G16V0xofLAMacdDOUw3gPdQc0R4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "marca": {
@@ -4254,7 +4254,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "as": {
@@ -4262,7 +4262,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "espn": {
@@ -4278,15 +4278,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4298-ssYYawzrUIDK1bIJscOxNtPMwSo\"",
+   "etag": "W/\"429d-+3YZG0zGJYV4zfDEm7p5bN3Q4xY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4294,7 +4294,7 @@
    "modified": "Wed, 30 Dec 2026 07:30:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4302,23 +4302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-9Xcahm+QS5CGaxphcPhK1uVsJaU\"",
-   "modified": "Wed, 30 Dec 2026 07:40:51 GMT",
+   "etag": "W/\"10350-w1AF7yjUiK821h0zhPGAL30KPqQ\"",
+   "modified": "Wed, 30 Dec 2026 07:46:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8642c-EMR+qMIaZ8wI8s8xItO+t7QVXRg\"",
-   "modified": "Wed, 30 Dec 2026 07:32:29 GMT",
+   "etag": "W/\"8642c-XDxobNleCIIqRqR09ZUAcx2ZZiQ\"",
+   "modified": "Wed, 30 Dec 2026 07:46:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T07:40:51Z",
+   "last_try_at": "2026-12-30T07:50:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4762,7 +4762,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 78,
+    "clasificacion": 79,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -9834,6 +9834,11 @@
   {
    "title": "Tragedia en Brasil: Mensaje desesperado de Neymar",
    "at": "2026-12-30T07:40:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "The 'next Van Dijk' thriving after Barca & Chelsea setbacks",
+   "at": "2026-12-30T07:50:34Z",
    "status": "descartada"
   }
  ],
