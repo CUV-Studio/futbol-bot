@@ -7,7 +7,7 @@
   "published_high_post": 2,
   "last_published_at": "2026-12-30T22:01:51Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.097221,
+  "ia_costo_lista_usd": 0.099503,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -41,7 +41,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 9,
-  "news_classified": 97
+  "news_classified": 98
  },
  "tasks": {
   "maintenance": {
@@ -3357,143 +3357,220 @@
     "Aston Villa"
    ],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "POST:10002494171": {
    "dedupe_key": "POST:10002494171",
    "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-30T23:10:44Z",
+   "updated_at": "2026-12-30T23:11:03Z",
+   "title": "Newcastle United 2-2 Nottingham Forest",
    "priority_score": 60,
-   "expires_at": "2026-12-31T03:50:31Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002494171",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2026-12-31T03:50:31Z",
-    "title": "Newcastle United 2-2 Nottingham Forest",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494171,
-     "status": "FT",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "hora_py": "16:30",
-     "fecha_py": "miércoles 30/12",
-     "date_py": "2026-12-30",
-     "venue": "St James Park",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 18",
-      "season": "2026-2027",
-      "country": "England"
+   "expires_at": "2026-12-31T03:50:31Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Newcastle 2-2 Nottingham Forest",
+      "cuerpo": "Empate en St James Park por la fecha 18 de la Premier League.",
+      "dato_destacado": null
      },
-     "home": {
-      "id": 134777,
-      "name": "Newcastle United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+     {
+      "titulo": "Doblete de Barnes",
+      "cuerpo": "Harvey Barnes anotó a los 10 y 20 minutos para el local.",
+      "dato_destacado": null
      },
-     "away": {
-      "id": 133720,
-      "name": "Nottingham Forest",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
-     },
-     "goals": {
-      "home": 2,
-      "away": 2
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "10",
-       "type": "goal",
-       "player": "Harvey Barnes",
-       "team": "home"
-      },
-      {
-       "minute": "20",
-       "type": "goal",
-       "player": "Harvey Barnes",
-       "team": "home",
-       "assist": "Malick Thiaw"
-      }
-     ],
-     "yellows": [
-      {
-       "minute": "23",
-       "player": "Liam Delap",
-       "team": "away"
-      },
-      {
-       "minute": "39",
-       "player": "Malick Thiaw",
-       "team": "home"
-      }
-     ],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 38,
-       "played": 17,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 35,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 34,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Leeds United",
-       "team_id": 133635,
-       "points": 30,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 5,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 30,
-       "played": 17,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
+     {
+      "titulo": "Así sigue arriba",
+      "cuerpo": "Arsenal lidera con 38 puntos, seguido por Manchester City con 35.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.",
+    "hashtags": [
+     "PremierLeague",
+     "NewcastleUnited",
+     "NottinghamForest",
+     "FútbolInglés",
+     "Arsenal",
+     "ManchesterCity"
+    ],
+    "datos_usados": [
+     "Newcastle United 2 Nottingham Forest 2",
+     "Harvey Barnes goles en minutos 10 y 20",
+     "Arsenal puesto 1 con 38 puntos",
+     "Manchester City puesto 2 con 35 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494171,
+    "status": "FT",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "St James Park",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
     },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494171
-    }
-   }
+    "home": {
+     "id": 134777,
+     "name": "Newcastle United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+    },
+    "away": {
+     "id": 133720,
+     "name": "Nottingham Forest",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
+    },
+    "goals": {
+     "home": 2,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "10",
+      "type": "goal",
+      "player": "Harvey Barnes",
+      "team": "home"
+     },
+     {
+      "minute": "20",
+      "type": "goal",
+      "player": "Harvey Barnes",
+      "team": "home",
+      "assist": "Malick Thiaw"
+     }
+    ],
+    "yellows": [
+     {
+      "minute": "23",
+      "player": "Liam Delap",
+      "team": "away"
+     },
+     {
+      "minute": "39",
+      "player": "Malick Thiaw",
+      "team": "home"
+     }
+    ],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 38,
+      "played": 17,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 35,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 34,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Leeds United",
+      "team_id": 133635,
+      "points": 30,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 30,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #NewcastleUnited #NottinghamForest #FútbolInglés #Arsenal #ManchesterCity",
+   "caption_fb": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #NewcastleUnited #NottinghamForest",
+   "ref": "3C42",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494171/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494171/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494171/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494171/1-1798672247.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494171/2-1798672249.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494171/3-1798672250.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18141562771651712",
+    "18141562795651712",
+    "18141562828651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-30",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "3c423193d681",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-30T23:10:52Z",
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5298,19 +5375,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cc5a-A9lN54fHas/IGr5T4Lp/wC/sg9Y\"",
-   "modified": "Wed, 30 Dec 2026 22:58:51 GMT",
+   "etag": "W/\"2b364-fWW2gQzVsEEkC5k7vAOEfRQDXY4\"",
+   "modified": "Wed, 30 Dec 2026 23:08:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-VCvMmkxcSzU0AV7KiZA2cfR51V0\"",
+   "etag": "W/\"24e7-j3S1iWpK7qQ+LozPw6OE4VXtIIo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "marca": {
@@ -5318,15 +5395,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3cf-w9Za41gW0/+uRudzHKq+9AIq608\"",
+   "etag": "W/\"d390-2qNh6A2o1tHQemuOmHrXdX9Z8Bs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "espn": {
@@ -5342,7 +5419,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "as_int": {
@@ -5350,15 +5427,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f64b1b6e6b0a6147ec03c4b661849274\"",
-   "modified": "Wed, 30 Dec 2026 22:30:36 GMT",
+   "etag": "W/\"faaa466de1a02c5f3546b0175e47835c\"",
+   "modified": "Wed, 30 Dec 2026 23:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "bbc": {
@@ -5366,23 +5443,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12ccf-nMo8LL+DI6wiKFXGLuVmbXizLwY\"",
-   "modified": "Wed, 30 Dec 2026 22:56:28 GMT",
+   "etag": "W/\"11fc5-t0+rN0x2/Eg/1SJHCVEIruN9NLQ\"",
+   "modified": "Wed, 30 Dec 2026 23:09:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90fab-juHYHuAkGgvl9+Vh9muic+Kd6c4\"",
-   "modified": "Wed, 30 Dec 2026 22:56:24 GMT",
+   "etag": "W/\"91e31-WAN986jeBnQk7mhD6XtsW/YQ3z0\"",
+   "modified": "Wed, 30 Dec 2026 23:04:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T23:00:36Z",
+   "last_try_at": "2026-12-30T23:10:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -5826,8 +5903,8 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59,
-    "redaccion": 28,
+    "clasificacion": 60,
+    "redaccion": 29,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -6116,47 +6193,6 @@
   }
  ],
  "ai_cache": {
-  "c1b8bd6745551ae3bf946a9b31dcf8a514ef01b6": {
-   "at": "2026-12-24T00:20:46.843996+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres finales de Copa del Mundo",
-      "cuerpo": "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil en 1994, 1998 y 2002.",
-      "dato_destacado": "1994, 1998 y 2002"
-     },
-     {
-      "titulo": "Las copas que levantó",
-      "cuerpo": "El lateral brasileño ganó las finales de los años 1994 y 2002.",
-      "dato_destacado": "1994 y 2002"
-     },
-     {
-      "titulo": "Capitán en Yokohama",
-      "cuerpo": "En la definición del año 2002, Cafu levantó la copa como capitán de la selección.",
-      "dato_destacado": "Capitán"
-     },
-     {
-      "titulo": "Historial mundialista",
-      "cuerpo": "Un registro único en la historia de la Copa del Mundo para el defensor.",
-      "dato_destacado": "Finales seguidas"
-     }
-    ],
-    "caption": "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil en 1994, 1998 y 2002.\nGanó las ediciones de 1994 y 2002, levantando el trofeo como capitán en la última.",
-    "hashtags": [
-     "Cafu",
-     "Brasil",
-     "CopaDelMundo",
-     "FútbolInternacional",
-     "Mundial"
-    ],
-    "datos_usados": [
-     "Cafu jugó tres finales de Copa del Mundo seguidas con Brasil: 1994, 1998 y 2002",
-     "Ganó las de 1994 y 2002",
-     "En la final de 2002 levantó la copa como capitán"
-    ]
-   }
-  },
   "c2e28c9d5c13d3dd592ce1a3385e0c1c78b3c653": {
    "at": "2026-12-24T17:02:51.194774+00:00",
    "pieza": {
@@ -7556,15 +7592,48 @@
      "Liverpool cuarto en la tabla"
     ]
    }
+  },
+  "8783e240ffaa86668cb15373897a11ac780e8410": {
+   "at": "2026-12-30T23:10:44.409187+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Newcastle 2-2 Nottingham Forest",
+      "cuerpo": "Empate en St James Park por la fecha 18 de la Premier League.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Doblete de Barnes",
+      "cuerpo": "Harvey Barnes anotó a los 10 y 20 minutos para el local.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así sigue arriba",
+      "cuerpo": "Arsenal lidera con 38 puntos, seguido por Manchester City con 35.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.",
+    "hashtags": [
+     "PremierLeague",
+     "NewcastleUnited",
+     "NottinghamForest",
+     "FútbolInglés",
+     "Arsenal",
+     "ManchesterCity"
+    ],
+    "datos_usados": [
+     "Newcastle United 2 Nottingham Forest 2",
+     "Harvey Barnes goles en minutos 10 y 20",
+     "Arsenal puesto 1 con 38 puntos",
+     "Manchester City puesto 2 con 35 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
-  {
-   "title": "Un tridente español de récord",
-   "at": "2026-12-28T23:00:47Z",
-   "status": "descartada"
-  },
   {
    "title": "El delantero de River que no para en vacaciones",
    "at": "2026-12-28T23:10:41Z",
@@ -10814,6 +10883,16 @@
    "title": "Operación Remontada",
    "at": "2026-12-30T23:00:36Z",
    "status": "descartada"
+  },
+  {
+   "title": "VAR is being ruined by the 'human' element - Lampard",
+   "at": "2026-12-30T23:10:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+   "at": "2026-12-30T23:10:34Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11544,7 +11623,7 @@
   "pausado": "",
   "hoy": {
    "dia": "2026-12-30",
-   "n": 2
+   "n": 3
   }
  },
  "news_pending": [
