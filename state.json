@@ -13,6 +13,10 @@
    {
     "key": "NEWS:f1eebe0434af6c1a4cc50dc3ee0c211dfeee3037",
     "reason": "redacción: NEWS:f1eebe0434af6c1a4cc50dc3ee0c211dfeee3037: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Jugó"
+   },
+   {
+    "key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2408,9 +2412,9 @@
   "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc": {
    "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-30T11:02:37Z",
-   "updated_at": "2026-12-30T11:02:46Z",
+   "updated_at": "2026-12-30T14:00:54Z",
    "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
    "priority_score": 75,
    "high": false,
@@ -2499,17 +2503,17 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "7287af714a1b",
    "approval_msg_id": 2068,
    "approval_sent_at": "2026-12-30T11:03:14Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-30T14:00:52Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -2622,11 +2626,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "REJECTED",
    "approval_token": "a379e9696f96",
    "approval_msg_id": 2079,
    "approval_sent_at": "2026-12-30T11:15:53Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-30T14:00:53Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -11014,7 +11018,7 @@
    "last": "2026-12-28"
   }
  },
- "tg_update_offset": 960378677,
+ "tg_update_offset": 960378679,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -11243,7 +11247,7 @@
   "bosquejo": {
    "ok": 38,
    "foto": 1,
-   "otro": 12
+   "otro": 14
   },
   "persona": {
    "ok": 11,
