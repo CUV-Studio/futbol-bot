@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-30T20:40:32Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.075823,
+  "ia_costo_lista_usd": 0.080652,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 86
+  "news_classified": 89
  },
  "tasks": {
   "maintenance": {
@@ -397,14 +397,14 @@
    "league_name": "English Premier League",
    "priority": "high",
    "paraguayo": false,
-   "last_poll_at": "2026-12-30T21:30:40Z",
+   "last_poll_at": "2026-12-30T21:40:36Z",
    "kickoff_utc": "2026-12-30T19:30:00Z",
    "status": "FT",
    "home": "Fulham",
    "away": "Arsenal",
    "finished_seen_at": "2026-12-30T21:30:40Z",
    "previa": "PUBLISHED",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2026-12-30",
    "data": {
     "fixture_id": 10002494172,
@@ -3025,6 +3025,212 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "POST:10002494172": {
+   "dedupe_key": "POST:10002494172",
+   "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2026-12-30T21:41:09Z",
+   "updated_at": "2026-12-30T21:41:28Z",
+   "title": "Fulham 1-2 Arsenal",
+   "priority_score": 100,
+   "high": true,
+   "expires_at": "2026-12-31T03:30:40Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Fulham 1 - 2 Arsenal",
+      "cuerpo": "Triunfo fuera de casa para sumar tres puntos claves en la Premier League.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "Los goles del partido",
+      "cuerpo": "Calvin Bassey abrió para el local, mientras que Piero Hincapié y Christos Tzolis dieron vuelta el marcador.",
+      "dato_destacado": "Goles"
+     },
+     {
+      "titulo": "Líderes en solitario",
+      "cuerpo": "Arsenal quedó en el puesto 1 con 38 puntos tras disputar este encuentro.",
+      "dato_destacado": "Puesto 1"
+     }
+    ],
+    "caption": "Arsenal 1 - 2 Fulham con remontada en condición de visitante.\nGoles de Calvin Bassey a los 12 minutos, Piero Hincapié a los 20 minutos y Christos Tzolis a los 41 minutos. Arsenal quedó en el puesto 1 con 38 puntos y Fulham se mantiene en la fecha 18.",
+    "hashtags": [
+     "Arsenal",
+     "Fulham",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Fulham 1 Arsenal 2",
+     "Goles de Calvin Bassey, Piero Hincapié y Christos Tzolis",
+     "Arsenal puesto 1 con 38 puntos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494172,
+    "status": "FT",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "Craven Cottage",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133600,
+     "name": "Fulham",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
+    },
+    "away": {
+     "id": 133604,
+     "name": "Arsenal",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "goals": {
+     "home": 1,
+     "away": 2
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "12",
+      "type": "goal",
+      "player": "Calvin Bassey",
+      "team": "home"
+     },
+     {
+      "minute": "20",
+      "type": "goal",
+      "player": "Piero Hincapié",
+      "team": "away",
+      "assist": "Noni Madueke"
+     },
+     {
+      "minute": "41",
+      "type": "goal",
+      "player": "Christos Tzolis",
+      "team": "away",
+      "assist": "Kai Havertz"
+     }
+    ],
+    "yellows": [],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 38,
+      "played": 17,
+      "highlight": true
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 35,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 34,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Leeds United",
+      "team_id": 133635,
+      "points": 30,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 5,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 30,
+      "played": 17,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Arsenal 1 - 2 Fulham con remontada en condición de visitante.\nGoles de Calvin Bassey a los 12 minutos, Piero Hincapié a los 20 minutos y Christos Tzolis a los 41 minutos. Arsenal quedó en el puesto 1 con 38 puntos y Fulham se mantiene en la fecha 18.\n\n🔖 Guardalo para la charla de la semana.\n\n#Arsenal #Fulham #PremierLeague #FútbolInglés #Inglaterra #Fútbol\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
+   "caption_fb": "Arsenal 1 - 2 Fulham con remontada en condición de visitante.\nGoles de Calvin Bassey a los 12 minutos, Piero Hincapié a los 20 minutos y Christos Tzolis a los 41 minutos. Arsenal quedó en el puesto 1 con 38 puntos y Fulham se mantiene en la fecha 18.\n\n🔖 Guardalo para la charla de la semana.\n\n#Arsenal #Fulham #PremierLeague\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
+   "ref": "7338",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494172/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494172/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494172/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494172/1-1798666874.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494172/2-1798666876.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494172/3-1798666877.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18141549022651712",
+    "18141549040651712",
+    "18141549058651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2026-12-30",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "733816a91bc7",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2026-12-30T21:41:19Z",
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4832,19 +5038,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2e6fa-h0s+OB5M7odkhx1D9Lcy8Uhy5dE\"",
-   "modified": "Wed, 30 Dec 2026 21:27:01 GMT",
+   "etag": "W/\"2e6fa-++zZ1KgiB4maAZxbCHL2b0K5Cs8\"",
+   "modified": "Wed, 30 Dec 2026 21:40:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"235f-zeOo7uohtACqbcG0FqWYKRqskGg\"",
+   "etag": "W/\"2373-er89jogXW298eIwBP+sAHk27fd0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "marca": {
@@ -4852,7 +5058,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "as": {
@@ -4860,7 +5066,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "espn": {
@@ -4876,7 +5082,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "as_int": {
@@ -4884,15 +5090,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"407a6e12ae04282285362227a5c3aef5\"",
-   "modified": "Wed, 30 Dec 2026 21:00:14 GMT",
+   "etag": "W/\"407413de162098e645e0efd1029a98ab\"",
+   "modified": "Wed, 30 Dec 2026 21:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "bbc": {
@@ -4900,23 +5106,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1148f-nAMt8BUmL4bExhxKaK3nn87ZT0U\"",
-   "modified": "Wed, 30 Dec 2026 21:29:01 GMT",
+   "etag": "W/\"1148f-EpNdOVvZ0NPGmT+Q0rv17Gherr8\"",
+   "modified": "Wed, 30 Dec 2026 21:40:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f44f-ecZ2ORbQailCqNQybKnQVQ6+odk\"",
-   "modified": "Wed, 30 Dec 2026 21:27:12 GMT",
+   "etag": "W/\"8f44f-AKAkiHsBusfE3IWo2BRh2iqUHTA\"",
+   "modified": "Wed, 30 Dec 2026 21:40:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T21:30:44Z",
+   "last_try_at": "2026-12-30T21:40:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -5080,7 +5286,7 @@
    ]
   },
   "39": {
-   "date_py": "2026-12-29",
+   "date_py": "2026-12-30",
    "raw": [
     {
      "league": {
@@ -5104,9 +5310,9 @@
           "id": 133613,
           "name": "Manchester City"
          },
-         "points": 34,
+         "points": 35,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
@@ -5115,29 +5321,29 @@
           "id": 133619,
           "name": "Brighton and Hove Albion"
          },
-         "points": 33,
+         "points": 34,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
          "rank": 4,
          "team": {
-          "id": 133602,
-          "name": "Liverpool"
+          "id": 133635,
+          "name": "Leeds United"
          },
          "points": 30,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
          "rank": 5,
          "team": {
-          "id": 133601,
-          "name": "Aston Villa"
+          "id": 133602,
+          "name": "Liverpool"
          },
-         "points": 28,
+         "points": 30,
          "all": {
           "played": 17
          }
@@ -5360,8 +5566,8 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48,
-    "redaccion": 19,
+    "clasificacion": 49,
+    "redaccion": 22,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -5650,47 +5856,6 @@
   }
  ],
  "ai_cache": {
-  "861269371a05f43b1908cf633d932b9433406347": {
-   "at": "2026-12-23T17:01:35.114042+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres títulos mundiales",
-      "cuerpo": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.",
-      "dato_destacado": "1958, 1962 y 1970"
-     },
-     {
-      "titulo": "Un récord único",
-      "cuerpo": "Es el único futbolista que ganó tres Mundiales como jugador.",
-      "dato_destacado": "Tres Mundiales"
-     },
-     {
-      "titulo": "Campeón a los 17 años",
-      "cuerpo": "En 1958 fue campeón con la selección brasileña a los 17 años.",
-      "dato_destacado": "17 años"
-     },
-     {
-      "titulo": "El legado",
-      "cuerpo": "Su historia en la Copa del Mundo quedó marcada para siempre.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970.\nEs el único futbolista que ganó tres Mundiales como jugador y en 1958 fue campeón con 17 años.",
-    "hashtags": [
-     "Pelé",
-     "Brasil",
-     "CopaDelMundo",
-     "Fútbol",
-     "Historia"
-    ],
-    "datos_usados": [
-     "Pelé ganó la Copa del Mundo con Brasil en 1958, 1962 y 1970",
-     "Es el único futbolista que ganó tres Mundiales como jugador",
-     "En 1958 fue campeón con 17 años"
-    ]
-   }
-  },
   "6d7d55b240ffe16792a1b66988a21d88fd2ecb74": {
    "at": "2026-12-23T17:59:15.414480+00:00",
    "pieza": {
@@ -7085,25 +7250,47 @@
      "Miércoles 30/12 a las 16:30"
     ]
    }
+  },
+  "8c337a6e875a79247c243a6b849e81b0e0321b32": {
+   "at": "2026-12-30T21:41:09.810982+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Fulham 1 - 2 Arsenal",
+      "cuerpo": "Triunfo fuera de casa para sumar tres puntos claves en la Premier League.",
+      "dato_destacado": "1-2"
+     },
+     {
+      "titulo": "Los goles del partido",
+      "cuerpo": "Calvin Bassey abrió para el local, mientras que Piero Hincapié y Christos Tzolis dieron vuelta el marcador.",
+      "dato_destacado": "Goles"
+     },
+     {
+      "titulo": "Líderes en solitario",
+      "cuerpo": "Arsenal quedó en el puesto 1 con 38 puntos tras disputar este encuentro.",
+      "dato_destacado": "Puesto 1"
+     }
+    ],
+    "caption": "Arsenal 1 - 2 Fulham con remontada en condición de visitante.\nGoles de Calvin Bassey a los 12 minutos, Piero Hincapié a los 20 minutos y Christos Tzolis a los 41 minutos. Arsenal quedó en el puesto 1 con 38 puntos y Fulham se mantiene en la fecha 18.",
+    "hashtags": [
+     "Arsenal",
+     "Fulham",
+     "PremierLeague",
+     "FútbolInglés",
+     "Inglaterra",
+     "Fútbol"
+    ],
+    "datos_usados": [
+     "Fulham 1 Arsenal 2",
+     "Goles de Calvin Bassey, Piero Hincapié y Christos Tzolis",
+     "Arsenal puesto 1 con 38 puntos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
-  {
-   "title": "Mauro Icardi podría volver a jugar en Turquía: lo quiere un equipo que pelea por evitar el descenso",
-   "at": "2026-12-28T21:40:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Llega el mejor vóley femenino del país juega en Bahía Blanca",
-   "at": "2026-12-28T21:40:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Albil, sobre la reconstrucción de Independiente: \"Nos va a llevar dos o tres mercados\"",
-   "at": "2026-12-28T21:40:44Z",
-   "status": "descartada"
-  },
   {
    "title": "Orsi-Gómez, la dupla que hizo historia en Platense, inició su segundo ciclo",
    "at": "2026-12-28T22:00:44Z",
@@ -10248,6 +10435,31 @@
    "title": "Oficial: Hermoso firma la renovación con la Roma",
    "at": "2026-12-30T21:30:44Z",
    "status": "pendiente"
+  },
+  {
+   "title": "2-0: Rashford pone la directa en el Manchester United",
+   "at": "2026-12-30T21:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Brentford score three in win over 10-man Coventry",
+   "at": "2026-12-30T21:40:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arteta, más líder y Arbeloa, más hundido",
+   "at": "2026-12-30T21:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tres años después, este es el gol de Pau Torres ante el Liverpool",
+   "at": "2026-12-30T21:40:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Musetti le ganó una final electrizante a Djokovic y embolsó seis palos verdes en el Six Kings Slam",
+   "at": "2026-12-30T21:40:45Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10888,6 +11100,18 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-29T19:10:41Z"
+    },
+    {
+     "key": "PREVIA:10002494172",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-30T19:10:31Z"
+    },
+    {
+     "key": "PREVIA:10002494170",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-30T19:10:32Z"
     }
    ],
    "relato": [
@@ -10965,8 +11189,8 @@
   },
   "pausado": "",
   "hoy": {
-   "dia": "2026-12-29",
-   "n": 3
+   "dia": "2026-12-30",
+   "n": 1
   }
  },
  "news_pending": [
