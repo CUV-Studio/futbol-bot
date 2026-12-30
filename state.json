@@ -17,6 +17,10 @@
    {
     "key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
     "reason": "rechazado por el usuario"
+   },
+   {
+    "key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
+    "reason": "rechazado por el usuario"
    }
   ],
   "breaker_opens": 0,
@@ -2528,9 +2532,9 @@
   "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47": {
    "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "FAILED",
    "created_at": "2026-12-30T11:15:40Z",
-   "updated_at": "2026-12-30T11:15:46Z",
+   "updated_at": "2026-12-30T14:00:56Z",
    "title": "Adiós de Messi a la albiceleste con todos los honores",
    "priority_score": 75,
    "high": false,
@@ -2620,7 +2624,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "rechazado por el usuario",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
