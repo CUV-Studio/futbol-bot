@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:40:44Z",
+ "updated_at": "2026-12-30T00:50:37Z",
  "daily": {
   "date_py": "2026-12-29",
   "published_count": 8,
   "published_high_post": 1,
   "last_published_at": "2026-12-30T00:01:43Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.079994,
+  "ia_costo_lista_usd": 0.081171,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -17,7 +17,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 104
+  "news_classified": 106
  },
  "tasks": {
   "maintenance": {
@@ -4305,19 +4305,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-n6q1P4rkMDh+G6OnCIVABUIILz8\"",
-   "modified": "Wed, 30 Dec 2026 00:38:09 GMT",
+   "etag": "W/\"29c38-JsOiC4kBHQawkGWaViixPYyNsp4\"",
+   "modified": "Wed, 30 Dec 2026 00:50:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21c0-P6+uPyz265UMZl8/rDh7k4r7gZI\"",
+   "etag": "W/\"21c0-69NLknHj+XrCMMn5r/PYRjYrlq8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "marca": {
@@ -4325,15 +4325,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d93a-5YmgHmmd3vRbdr1si6BS0gY6tuE\"",
+   "etag": "W/\"d941-SLLsixJpVsxwfW/6+nBtejylxkw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "espn": {
@@ -4349,15 +4349,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"48ca-+IZU8rW3HJZdtDPIyLkxABSh5ck\"",
+   "etag": "W/\"456c-0XBRUcpRFlSQrWD1ZF+CIRyccFI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4365,7 +4365,7 @@
    "modified": "Wed, 30 Dec 2026 00:30:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "bbc": {
@@ -4373,23 +4373,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-GjT/fXmlwPsTObaRzVnjz/OzCLc\"",
-   "modified": "Wed, 30 Dec 2026 00:40:17 GMT",
+   "etag": "W/\"10350-k72uKKHcFrxNGqFFO0CEd2gTpR0\"",
+   "modified": "Wed, 30 Dec 2026 00:49:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b9b0-uXBBYR3YKeQIMEb2D2c1KI2Rt8s\"",
-   "modified": "Wed, 30 Dec 2026 00:38:07 GMT",
+   "etag": "W/\"8b9b0-EUYgqcMJDVGNdoWUy1vG+BSjHbc\"",
+   "modified": "Wed, 30 Dec 2026 00:49:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T00:40:42Z",
+   "last_try_at": "2026-12-30T00:50:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -4833,7 +4833,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 68,
+    "clasificacion": 69,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -9850,6 +9850,16 @@
   {
    "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
    "at": "2026-12-30T00:40:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Puja millonaria por Nusa",
+   "at": "2026-12-30T00:50:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Drama en Brasil: el portero de Santos desaparece en el mar",
+   "at": "2026-12-30T00:50:32Z",
    "status": "descartada"
   }
  ],
