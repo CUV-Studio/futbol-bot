@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T19:20:36Z",
+ "updated_at": "2026-12-30T19:31:23Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T19:30:52Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.067784,
+  "ia_costo_lista_usd": 0.068606,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 75
+  "news_classified": 76
  },
  "tasks": {
   "maintenance": {
@@ -3107,7 +3107,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3123,7 +3123,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -4931,19 +4931,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2caa5-/r+2oy4q2atlfsFswsPNevYFzgA\"",
-   "modified": "Wed, 30 Dec 2026 19:19:35 GMT",
+   "etag": "W/\"2caa5-Wj2Wk10yyYGLeY3noru8xfQfirM\"",
+   "modified": "Wed, 30 Dec 2026 19:27:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2353-4Z41+Ir4gSJtzno4dWlVI4VX2cA\"",
+   "etag": "W/\"2353-8niA8HL+hwGufTr98Gp4iPPa+P4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "marca": {
@@ -4951,15 +4951,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d5fe-VXjvR1a0duO7dU51ALV8toxBe7M\"",
+   "etag": "W/\"d5fe-U3jRz7UovQhqUCLxqFhEukJ2IK8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "espn": {
@@ -4975,23 +4975,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4097-DLy+/A+QAtJdy/V7OQ3qFrXI20k\"",
+   "etag": "W/\"4097-hfxhUgB18p/uxDjPRKYgEXersqE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a12b1891fbb8349fed1609692ce072ec\"",
-   "modified": "Wed, 30 Dec 2026 19:00:09 GMT",
+   "etag": "W/\"e28a868bff88108e040edc97ca3c6326\"",
+   "modified": "Wed, 30 Dec 2026 19:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "bbc": {
@@ -4999,23 +4999,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ed19-thb/umObBx0/SDTAfJHhgoje2po\"",
-   "modified": "Wed, 30 Dec 2026 19:19:45 GMT",
+   "etag": "W/\"ed19-VelxX2orQNLgx9tQZj9cACAFrbY\"",
+   "modified": "Wed, 30 Dec 2026 19:30:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c340-EEKLAJHJ2ifoZLTUxZwLaZYFCFQ\"",
-   "modified": "Wed, 30 Dec 2026 19:19:29 GMT",
+   "etag": "W/\"8e086-OoUWuioOKH//2mbbt7clpj3BDQo\"",
+   "modified": "Wed, 30 Dec 2026 19:29:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T19:20:31Z",
+   "last_try_at": "2026-12-30T19:31:20Z",
    "alerted": false
   },
   "apf_news": {
@@ -5459,7 +5459,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 39,
+    "clasificacion": 40,
     "redaccion": 19,
     "audio": 2
    },
@@ -7186,23 +7186,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-30T19:20:54Z",
+ "publish_blocked_until": "2026-12-30T20:31:20Z",
  "recent_titles": [
-  {
-   "title": "Cristiano Ronaldo anticipó el fin de una era en el fútbol: \"Messi y yo nos retiraremos muy pronto\"",
-   "at": "2026-12-28T19:30:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La revelación desde Estudiantes sobre el pase de Tiago Palacios: \"Lo de Boca hoy no está\"",
-   "at": "2026-12-28T19:30:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-   "at": "2026-12-28T19:30:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Lamine se corona en Dubái",
    "at": "2026-12-28T19:40:36Z",
@@ -10392,6 +10377,31 @@
    "title": "Otro campeón que se queda: Alexis Castro renovó con Estudiantes hasta 2028",
    "at": "2026-12-30T19:20:31Z",
    "status": "pendiente"
+  },
+  {
+   "title": "Aston Villa - Liverpool, en directo | Premier League",
+   "at": "2026-12-30T19:31:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ipswich Town - Chelsea, en directo | Premier League",
+   "at": "2026-12-30T19:31:20Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Catgas Energia - Barça, en directo | Liga Prime Futsal: Torneo Apertura de fútbol sala",
+   "at": "2026-12-30T19:31:23Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mario Hermoso acaba el año firmando un nuevo contrato",
+   "at": "2026-12-30T19:31:23Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Diógenes, de defensa a héroe en Morumbí",
+   "at": "2026-12-30T19:31:20Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11140,7 +11150,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-30T19:10:54Z"
+  "2026-12-30T19:10:54Z",
+  "2026-12-30T19:31:20Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
