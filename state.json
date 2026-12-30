@@ -2912,13 +2912,13 @@
   "NEWS:819d0ada0a618ca9af3ca366d61e736cc1df8a23": {
    "dedupe_key": "NEWS:819d0ada0a618ca9af3ca366d61e736cc1df8a23",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-30T14:41:36Z",
-   "updated_at": "2026-12-30T14:41:42Z",
+   "updated_at": "2026-12-30T15:10:51Z",
    "title": "Pogba, de \"lo que más quiero es volver al campo de juego\" a denunciar que sufrió racismo en Italia",
    "priority_score": 75,
    "high": false,
-   "expires_at": "2026-12-30T20:19:58Z",
+   "expires_at": "2026-12-30T21:10:39Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -2988,14 +2988,18 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18141447688651712",
+    "18141447706651712",
+    "18141447733651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-30",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3007,11 +3011,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "651abf82530b",
    "approval_msg_id": 2112,
    "approval_sent_at": "2026-12-30T14:41:51Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-30T15:10:39Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -11388,7 +11392,7 @@
    "last": "2026-12-28"
   }
  },
- "tg_update_offset": 960378681,
+ "tg_update_offset": 960378682,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -11626,7 +11630,7 @@
    "otro": 16
   },
   "persona": {
-   "ok": 11,
+   "ok": 12,
    "foto": 1,
    "otro": 2
   },
