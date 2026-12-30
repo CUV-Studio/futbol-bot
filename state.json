@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T18:51:01Z",
+ "updated_at": "2026-12-30T19:01:09Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T18:00:45Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.064108,
+  "ia_costo_lista_usd": 0.06658,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -32,8 +32,8 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 7,
-  "news_classified": 70
+  "approvals_sent": 8,
+  "news_classified": 73
  },
  "tasks": {
   "maintenance": {
@@ -439,121 +439,6 @@
   }
  },
  "jobs": {
-  "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb": {
-   "dedupe_key": "NEWS:7aa69575a47f9dbfcd927800af6602e3ae007aeb",
-   "pillar": "NOTICIA",
-   "state": "DONE",
-   "created_at": "2026-12-28T17:32:08Z",
-   "updated_at": "2026-12-28T18:50:49Z",
-   "title": "Femenino: El Barça, mejor club femenino del mundo",
-   "priority_score": 77,
-   "high": false,
-   "expires_at": "2026-12-28T23:40:35Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Femenino: El mejor club del mundo",
-      "cuerpo": "El FC Barcelona fue reconocido como el mejor club femenino en los World Soccer Awards.",
-      "dato_destacado": "FC Barcelona"
-     },
-     {
-      "titulo": "Pleno de títulos",
-      "cuerpo": "El equipo conquistó la Liga, la Champions, la Copa de la Reina y la Supercopa de España en la temporada pasada.",
-      "dato_destacado": "Cuatro títulos"
-     },
-     {
-      "titulo": "Doble hito histórico",
-      "cuerpo": "El club logró el pleno de títulos en juego en dos ocasiones, repitiendo la campaña anterior.",
-      "dato_destacado": "Dos ocasiones"
-     }
-    ],
-    "caption": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.",
-    "hashtags": [
-     "Barcelona",
-     "FútbolFemenino",
-     "Champions",
-     "Liga",
-     "España",
-     "WorldSoccerAwards"
-    ],
-    "datos_usados": [
-     "El FC Barcelona fue premiado como mejor club femenino en los World Soccer Awards en Dubai",
-     "Conquistaron cuatro títulos la temporada pasada: Liga, Champions, Copa de la Reina y Supercopa de España",
-     "Joan Laporta y Xavier Puig estuvieron presentes en la gala"
-    ]
-   },
-   "data": {
-    "title": "El Barça, mejor club femenino del mundo",
-    "summary": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".&nbsp;",
-    "source_label": "Último momento",
-    "fuentes": [
-     "mundo_deportivo"
-    ],
-    "categoria": "otro",
-    "entidades": [
-     "Barcelona",
-     "Barcelona"
-    ],
-    "published": "2026-12-28T16:36:47Z",
-    "texto_fuente": "El FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales\nEl FC Barcelona fue uno de los grandes protagonistas en la gala de los World Soccer Awards celebrada este lunes en Dubai. Además de los diferentes premios individuales que recibieron algunos de sus jugadores y su entrenador, el Barça también fue reconocido con el premio al \"mejor club femenino\".\nEl conjunto azulgrana hizo méritos de sobra para obtener este galardón después de que la temporada pasada conquistara los cuatro títulos que disputó: Liga, Champions, Copa de la Reina y Supercopa de España .\nJoan Laporta , presidente del FC Barcelona , fue el encargado de recoger el premio en el escenario. Junto a él, también estuvo Xavier Puig , directivo responsable del Barça Femení . Con los cuatro títulos del curso pasado, el Barça puede presumir de lograr el pleno de títulos en juego en dos ocasiones. La anterior fue en la campaña 2023-24, con Jonathan Giráldez como entrenador azulgrana.",
-    "fuente": "Mundo Deportivo",
-    "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267529/barca-mejor-club-femenino-mundo.html",
-    "women": true
-   },
-   "caption_ig": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Barcelona #FútbolFemenino #Champions #Liga #España #WorldSoccerAwards\n\n📷 Foto (editada): Agencia de Noticias ANDES (CC BY-SA 2.0) · Wikimedia Commons",
-   "caption_fb": "El FC Barcelona fue premiado como el mejor club femenino del mundo en los World Soccer Awards en Dubai.\nLas jugadoras y el cuerpo técnico brillaron tras conquistar cuatro títulos en la temporada pasada. Joan Laporta recibió el galardón en el escenario.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#Barcelona #FútbolFemenino #Champions\n\n📷 Foto (editada): Agencia de Noticias ANDES (CC BY-SA 2.0) · Wikimedia Commons",
-   "ref": "3D0F",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7aa69575a47f9dbfcd927800af6602e3ae007aeb/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7aa69575a47f9dbfcd927800af6602e3ae007aeb/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_7aa69575a47f9dbfcd927800af6602e3ae007aeb/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7aa69575a47f9dbfcd927800af6602e3ae007aeb/1-1798479138.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7aa69575a47f9dbfcd927800af6602e3ae007aeb/2-1798479140.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-28/NEWS-7aa69575a47f9dbfcd927800af6602e3ae007aeb/3-1798479142.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140858788651712",
-    "18140858821651712",
-    "18140858845651712"
-   ],
-   "ig_container": "18140858887651712",
-   "ig_media_id": "17874840819634922",
-   "ig_permalink": "https://www.instagram.com/p/DhgD8C6jU7I/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-28T17:40:56Z",
-   "ig_attempts_date_py": "2026-12-28",
-   "fb_post_id": "1435915626279603_122109625899581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-28T18:50:43Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18366843958219311",
-   "story_at": "2026-12-28T18:51:17Z",
-   "approval": "APPROVED",
-   "approval_token": "3d0f2c1cdb15",
-   "approval_msg_id": 1973,
-   "approval_sent_at": "2026-12-28T17:32:25Z",
-   "approval_decided_at": "2026-12-28T17:40:35Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 1
-  },
   "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a": {
    "dedupe_key": "NEWS:7f169c5c371e59df5b393e3bfcebff2c7dde5c4a",
    "pillar": "NOTICIA",
@@ -3126,66 +3011,122 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "PREVIA:10002494170": {
    "dedupe_key": "PREVIA:10002494170",
    "pillar": "PREVIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-30T19:01:03Z",
+   "updated_at": "2026-12-30T19:01:05Z",
+   "title": "Manchester United vs Sunderland",
    "priority_score": 70,
-   "expires_at": "2026-12-30T19:15:00Z",
    "high": true,
-   "candidate": {
-    "dedupe_key": "PREVIA:10002494170",
-    "pillar": "PREVIA",
-    "priority_score": 70,
-    "expires_at": "2026-12-30T19:15:00Z",
-    "title": "Manchester United vs Sunderland",
-    "high": true,
-    "topic_key": null,
-    "entity": null,
-    "template": "previa",
-    "data": {
-     "fixture_id": 10002494170,
-     "status": "NS",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "hora_py": "16:30",
-     "fecha_py": "miércoles 30/12",
-     "date_py": "2026-12-30",
-     "venue": "Old Trafford",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 18",
-      "season": "2026-2027",
-      "country": "England"
-     },
-     "home": {
-      "id": 133612,
-      "name": "Manchester United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-     },
-     "away": {
-      "id": 133603,
-      "name": "Sunderland",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
-     },
-     "goals": {
-      "home": null,
-      "away": null
-     },
-     "penalties": null,
-     "women": false
+   "expires_at": "2026-12-30T19:15:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "previa",
+   "piece": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Manchester United vs Sunderland",
+      "cuerpo": "English Premier League, Fecha 18. Estadio Old Trafford. Miércoles 30/12 a las 16:30 horas.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.",
+    "hashtags": [
+     "ManchesterUnited",
+     "Sunderland",
+     "PremierLeague",
+     "FútbolInglés",
+     "OldTrafford"
+    ],
+    "datos_usados": [
+     "Manchester United vs Sunderland",
+     "English Premier League Fecha 18",
+     "Estadio Old Trafford",
+     "Miércoles 30/12 a las 16:30"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494170,
+    "status": "NS",
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "hora_py": "16:30",
+    "fecha_py": "miércoles 30/12",
+    "date_py": "2026-12-30",
+    "venue": "Old Trafford",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 18",
+     "season": "2026-2027",
+     "country": "England"
     },
-    "n_slides": 1,
-    "meta": {
-     "fixture_id": 10002494170
-    }
-   }
+    "home": {
+     "id": 133612,
+     "name": "Manchester United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+    },
+    "away": {
+     "id": 133603,
+     "name": "Sunderland",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   },
+   "caption_ig": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#ManchesterUnited #Sunderland #PremierLeague #FútbolInglés #OldTrafford\n\n📷 Foto (editada): Richard Cooke (CC BY-SA 2.0) · Wikimedia Commons",
+   "caption_fb": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#ManchesterUnited #Sunderland #PremierLeague\n\n📷 Foto (editada): Richard Cooke (CC BY-SA 2.0) · Wikimedia Commons",
+   "ref": "5677",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494170/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/PREVIA-10002494170/1-1798657265.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "5677d63dafc1",
+   "approval_msg_id": 2132,
+   "approval_sent_at": "2026-12-30T19:01:09Z",
+   "approval_decided_at": null,
+   "visual_source": "partido",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4966,19 +4907,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2caa5-1krpd5FbpRrv0rrvgcQmgmCsdsE\"",
-   "modified": "Wed, 30 Dec 2026 18:48:43 GMT",
+   "etag": "W/\"2caa5-ogR6az54/T7ygn4x3i53EEGrRW8\"",
+   "modified": "Wed, 30 Dec 2026 18:59:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23e7-ldqofeQV3Aj7pyJKOcYgaxjD5j0\"",
+   "etag": "W/\"241f-WUt4fA5gFPW2hfmWO83At/mCS4E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "marca": {
@@ -4986,7 +4927,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "as": {
@@ -4994,7 +4935,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "espn": {
@@ -5010,7 +4951,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "as_int": {
@@ -5018,15 +4959,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ba2019582b96ca4209e2c4f1e9691fd2\"",
-   "modified": "Wed, 30 Dec 2026 18:30:09 GMT",
+   "etag": "W/\"a12b1891fbb8349fed1609692ce072ec\"",
+   "modified": "Wed, 30 Dec 2026 19:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "bbc": {
@@ -5034,23 +4975,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ed19-mo/P3GkHLlQMRtGKtHnPHL9yf7k\"",
-   "modified": "Wed, 30 Dec 2026 18:49:45 GMT",
+   "etag": "W/\"ed19-FJumPH8DNGefmUEfR4XWUBVqskU\"",
+   "modified": "Wed, 30 Dec 2026 18:56:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86f33-Xbk0n7SUgmX0N/3oxsatbgE74w0\"",
-   "modified": "Wed, 30 Dec 2026 18:46:47 GMT",
+   "etag": "W/\"86f33-RM0GceJ7dtvYTq8YX/C3Gr822V0\"",
+   "modified": "Wed, 30 Dec 2026 18:58:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:50:34Z",
+   "last_try_at": "2026-12-30T19:00:41Z",
    "alerted": false
   },
   "apf_news": {
@@ -5494,8 +5435,8 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
-    "redaccion": 18,
+    "clasificacion": 38,
+    "redaccion": 19,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -5784,54 +5725,6 @@
   }
  ],
  "ai_cache": {
-  "9581479130248c85979ea37e82550e05d320608f": {
-   "at": "2026-12-23T14:02:43.830646+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Tres veces en la cima",
-      "cuerpo": "José Luis Chilavert fue elegido mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998.",
-      "dato_destacado": "1995"
-     },
-     {
-      "titulo": "Especialista único",
-      "cuerpo": "Era especialista en tiros libres y penales, algo muy raro para un arquero.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Noche histórica",
-      "cuerpo": "Con Vélez Sarsfield le hizo tres goles de penal a Ferro Carril Oeste en 1999.",
-      "dato_destacado": "3 goles"
-     },
-     {
-      "titulo": "Mundiales con la Albirroja",
-      "cuerpo": "Defendió el arco de Paraguay en los Mundiales de 1998 y 2002.",
-      "dato_destacado": "1998"
-     },
-     {
-      "titulo": "Legado imborrable",
-      "cuerpo": "Su carrera dejó una marca gigante en el fútbol mundial como arquero goleador.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Tres veces elegido el mejor arquero del mundo por la IFFHS. José Luis Chilavert dejó una huella imborrable en el fútbol…\nmundial. Con Vélez Sarsfield marcó tres goles de penal en un partido y defendió a Paraguay en los Mundiales de 1998 y 2002.",
-    "hashtags": [
-     "JoséLuisChilavert",
-     "VélezSarsfield",
-     "Paraguay",
-     "Mundial",
-     "IFFHS",
-     "FútbolMundial"
-    ],
-    "datos_usados": [
-     "Mejor arquero del mundo por la IFFHS en 1995, 1997 y 1998",
-     "Especialista en tiros libres y penales",
-     "Tres goles de penal a Ferro Carril Oeste en 1999 con Vélez Sarsfield",
-     "Mundiales de 1998 y 2002 con Paraguay"
-    ]
-   }
-  },
   "861269371a05f43b1908cf633d932b9433406347": {
    "at": "2026-12-23T17:01:35.114042+00:00",
    "pieza": {
@@ -7240,20 +7133,37 @@
      "Estadio Craven Cottage"
     ]
    }
+  },
+  "838c35997a964f3fae7bba9261fb8771fcd91c6b": {
+   "at": "2026-12-30T19:01:03.264700+00:00",
+   "pieza": {
+    "pilar": "PREVIA",
+    "slides": [
+     {
+      "titulo": "Manchester United vs Sunderland",
+      "cuerpo": "English Premier League, Fecha 18. Estadio Old Trafford. Miércoles 30/12 a las 16:30 horas.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.",
+    "hashtags": [
+     "ManchesterUnited",
+     "Sunderland",
+     "PremierLeague",
+     "FútbolInglés",
+     "OldTrafford"
+    ],
+    "datos_usados": [
+     "Manchester United vs Sunderland",
+     "English Premier League Fecha 18",
+     "Estadio Old Trafford",
+     "Miércoles 30/12 a las 16:30"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-30T17:51:03Z",
  "recent_titles": [
-  {
-   "title": "Los Globe Soccer Awards 2026 en imágenes",
-   "at": "2026-12-28T18:50:52Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tras el descenso, Botafogo sumó a un finalista de Libertadores con Estudiantes para volver a Primera",
-   "at": "2026-12-28T18:50:52Z",
-   "status": "pendiente"
-  },
   {
    "title": "De fan de Cristiano Ronaldo a descender en Brasil: Álvaro Montoro, el revulsivo que gusta en River",
    "at": "2026-12-28T19:00:42Z",
@@ -10462,6 +10372,36 @@
   {
    "title": "La influencia de Marcos Llorente llega a Londres",
    "at": "2026-12-30T18:50:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fulham - Arsenal, en directo | Sigue el partido de la Premier League, en vivo",
+   "at": "2026-12-30T19:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El regalo especial para Gianluca Prestianni tras brillar en Benfica: un cuadro que une a Vélez y a la Selección",
+   "at": "2026-12-30T19:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sin Lisandro en el 11, el United de Pochettino recibe al Sunderland",
+   "at": "2026-12-30T19:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Real Madrid entrenará ante sus socios en el Di Stéfano",
+   "at": "2026-12-30T19:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Escándalo en la familia Schumacher: la ex de Ralf tomó una drástica decisión con su hijo y su fortuna",
+   "at": "2026-12-30T19:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Coudet: \"La situación no es la más cómoda, pero no es insalvable\"",
+   "at": "2026-12-30T19:00:41Z",
    "status": "descartada"
   }
  ],
