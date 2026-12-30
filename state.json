@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T22:02:03Z",
+ "updated_at": "2026-12-30T22:10:54Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 6,
   "published_high_post": 2,
   "last_published_at": "2026-12-30T22:01:51Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.085732,
+  "ia_costo_lista_usd": 0.086499,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -37,7 +37,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 8,
-  "news_classified": 91
+  "news_classified": 92
  },
  "tasks": {
   "maintenance": {
@@ -5175,19 +5175,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2daf9-FU5dny9MbG+IUboNNBsQ/xGfZt4\"",
-   "modified": "Wed, 30 Dec 2026 21:58:21 GMT",
+   "etag": "W/\"2daf9-rdMTAiLxtpYmbzfLp7unnASvjvQ\"",
+   "modified": "Wed, 30 Dec 2026 22:08:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23eb-+RWNL+j5Y4iZ+La54S4Fp2T2fNE\"",
+   "etag": "W/\"23e5-kQ/YPgusDqSqXgMTcZsu+qzPKC8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "marca": {
@@ -5195,15 +5195,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d6bd-DjXLNxNCEbl1PGsHdC7j7MQlaHs\"",
+   "etag": "W/\"d3a9-ggqIbm95gePTa64ZYSA47dn+cAk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "espn": {
@@ -5219,7 +5219,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "as_int": {
@@ -5227,7 +5227,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5235,7 +5235,7 @@
    "modified": "Wed, 30 Dec 2026 22:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "bbc": {
@@ -5243,23 +5243,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1148f-E2I0n/E+yHUE98wtvMwiFeGK3N8\"",
-   "modified": "Wed, 30 Dec 2026 21:59:31 GMT",
+   "etag": "W/\"11de4-vwLUhHC7BL2sO2Hozk5CdGOia+8\"",
+   "modified": "Wed, 30 Dec 2026 22:10:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"900b4-12vDnvkNMy1vJ6wiXe5EWYwGbdw\"",
-   "modified": "Wed, 30 Dec 2026 21:57:38 GMT",
+   "etag": "W/\"8f817-cZ+0Og87ha8iwzuXEFWG22xM8ig\"",
+   "modified": "Wed, 30 Dec 2026 22:10:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:00:56Z",
+   "last_try_at": "2026-12-30T22:10:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -5703,7 +5703,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 52,
+    "clasificacion": 54,
     "redaccion": 24,
     "audio": 2
    },
@@ -7444,16 +7444,6 @@
   {
    "title": "Pablo Durán, pesadilla para el Deportivo",
    "at": "2026-12-28T22:10:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Instituto puso primera: arrancó la pretemporada y aseguró continuidades en el plantel",
-   "at": "2026-12-28T22:10:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Everton da un paso al frente por Roberto",
-   "at": "2026-12-28T22:10:36Z",
    "status": "descartada"
   },
   {
@@ -10620,6 +10610,51 @@
    "title": "Con un golazo de contra iniciado por su arquero, Arsenal ganó y es más líder que nunca en la Premier League",
    "at": "2026-12-30T22:00:56Z",
    "status": "descartada"
+  },
+  {
+   "title": "Las peores patadas del 2026 en la Primera del fútbol argentino",
+   "at": "2026-12-30T22:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Buitrago: “Los jugadores que hemos fichado no son tontos ni cojos”",
+   "at": "2026-12-30T22:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Roberto, 100% del Espanyol",
+   "at": "2026-12-30T22:10:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Récord de lesiones en LaLiga",
+   "at": "2026-12-30T22:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Deportistas extranjeros que murieron de forma trágica",
+   "at": "2026-12-30T22:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho vuelve sin treguas",
+   "at": "2026-12-30T22:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paco Díez: “¿La concesión de Vallecas? Estamos dispuestos a asumir el reto, que no es fácil”",
+   "at": "2026-12-30T22:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arribas lo cambia todo",
+   "at": "2026-12-30T22:10:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Cachorro Sánchez continuará en Olimpia durante la temporada 2027",
+   "at": "2026-12-30T22:10:38Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -11399,6 +11434,29 @@
     "published": "2026-12-30T19:38:26Z",
     "trusted": false,
     "weight": 1.0
+   }
+  },
+  {
+   "title": "Cachorro Sánchez continuará en Olimpia durante la temporada 2027",
+   "at": "2026-12-30T22:10:38Z",
+   "feeds": [
+    "abc_futbol"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Olimpia",
+    "Cachorro Sánchez"
+   ],
+   "item": {
+    "feed": "abc_futbol",
+    "title": "Cachorro Sánchez continuará en Olimpia durante la temporada 2027",
+    "link": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/30/cachorro-sanchez-continuara-en-olimpia-durante-la-temporada-2027/",
+    "canonical": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/30/cachorro-sanchez-continuara-en-olimpia-durante-la-temporada-2027",
+    "summary": "",
+    "published": "2026-12-30T22:06:44Z",
+    "trusted": false,
+    "weight": 1.2
    }
   }
  ],
