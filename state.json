@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:00:44Z",
+ "updated_at": "2026-12-30T06:10:53Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003259,
+  "ia_costo_lista_usd": 0.00544,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 6
+  "news_classified": 11
  },
  "tasks": {
   "maintenance": {
@@ -2469,7 +2469,88 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-30T12:00:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-30T12:00:00Z",
+    "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
+     "summary": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Cristiano Ronaldo",
+      "Selección de Portugal"
+     ],
+     "published": "2026-12-30T06:00:00Z",
+     "texto_fuente": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo, puso fin en este 2026 a su etapa con su\nTras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.\nTras un gris papel en el Mundial , también su sexto, en el que marcó tres goles y en el que no pasó de los octavos de final, donde los lusos fueron apeados por España, el adiós del de Madeira a Portugal llegó meses después, en noviembre, tras su enfrentamiento con el seleccionador, Jorge Jesus , por el poco protagonismo que le dio en la Nations League.\nCon 234 partidos disputados y 146 goles con Portugal, récord ambos de un futbolista con su selección, y tres títulos , aunque sin el ansiado Mundial, Cristiano Ronaldo no pudo decir adiós a Portugal sobre el césped y lo hizo con un vídeo.\nA sus 41 años , CR7 sigue dando guerra y alargando su leyenda en el Al Nassr de Arabia Saudí, donde persigue y cada vez está más cerca de su gol número 1.000.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266530/gris-mundial-cristiano-pone-etapa-portugal-polemica.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266530/gris-mundial-cristiano-pone-etapa-portugal-polemica.html"
+    }
+   }
+  },
+  {
+   "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-30T12:00:00Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-30T12:00:00Z",
+    "title": "Adiós de Messi a la albiceleste con todos los honores",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Adiós de Messi a la albiceleste con todos los honores",
+     "summary": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.",
+     "source_label": "Último momento",
+     "fuentes": [
+      "mundo_deportivo"
+     ],
+     "categoria": "declaracion",
+     "entidades": [
+      "Lionel Messi",
+      "Selección de Argentina"
+     ],
+     "published": "2026-12-30T06:00:00Z",
+     "texto_fuente": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial. Solo la selección española le impidió volver a coronarse\nLeo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.\nLos 39 años cumplidos en plena Copa del Mundo no fueron impedimento para que el ‘10’ demostrara que sigue siendo uno de los mejores futbolistas del planeta, batiendo además varios récords.\nEntre estos, el de jugador más veterano en jugar una final, el de más edad en marcar un ‘hat-trick’, el que más partidos (21) acumula en las Copas del Mundo o el que más asistencias ha repartido (12) en toda la historia del torneo.\nEn un año en el que dijo adiós a su padre, Jorge, fallecido en agosto, Messi puso fin a su etapa con Argentina, con una emotiva despedida en un amistoso contra Benín en el Monumental , el pasado octubre, y con un bagaje de 208 partidos , 126 goles y 4 títulos . El 2026 quedará como un año que marca un antes y un después para todos los argentinos y los amantes del fútbol.",
+     "fuente": "Mundo Deportivo",
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266529/adios-messi-albiceleste-todos-honores.html",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266529/adios-messi-albiceleste-todos-honores.html"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4153,19 +4234,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29c38-bPQTEKSBxPeYuJemspxpbiVUdWI\"",
-   "modified": "Wed, 30 Dec 2026 05:59:48 GMT",
+   "etag": "W/\"29c38-mBq2azAheyLIptvCuettatv0ZJI\"",
+   "modified": "Wed, 30 Dec 2026 06:06:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"216f-Vh5BNrXSRluKghR3FWXrh8OeCjI\"",
+   "etag": "W/\"216f-nPr31OgsAFojacnfoqe3bHjdUG0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "marca": {
@@ -4173,7 +4254,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "as": {
@@ -4181,7 +4262,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "espn": {
@@ -4197,7 +4278,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "as_int": {
@@ -4205,15 +4286,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"2f43b7a2f3f4a25d9a8fd4b596e45e83\"",
-   "modified": "Wed, 30 Dec 2026 05:30:26 GMT",
+   "etag": "W/\"6b501f271aab4430b7757b357f0932bf\"",
+   "modified": "Wed, 30 Dec 2026 06:00:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "bbc": {
@@ -4221,23 +4302,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10350-UtmyNW9j5iUOA5xdB/usURpjoSU\"",
-   "modified": "Wed, 30 Dec 2026 05:56:12 GMT",
+   "etag": "W/\"10350-KZZPZGjxnCNuri6FHCeAyjTjX28\"",
+   "modified": "Wed, 30 Dec 2026 06:09:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8642c-0/aGTg/QNMAHRVkeAlsc4iGnurw\"",
-   "modified": "Wed, 30 Dec 2026 05:58:48 GMT",
+   "etag": "W/\"8642c-3AAZ0NZjtRJzBtDLJV5dnPZHCg4\"",
+   "modified": "Wed, 30 Dec 2026 06:08:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T06:00:43Z",
+   "last_try_at": "2026-12-30T06:10:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -4681,7 +4762,7 @@
   "dia": "2026-12-29",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 74,
+    "clasificacion": 76,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -6410,46 +6491,6 @@
  },
  "publish_blocked_until": "2026-12-29T20:31:17Z",
  "recent_titles": [
-  {
-   "title": "Kike García, el 'fichaje' de enero que se pide el espanyolismo",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tres dudas en la columna del Athletic para el primer once del año",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Koundé y Balde, los más transferibles para la afición",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las notas de Julio Salinas: \"Raphinha, crack de la solidaridad\"",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fichado un ex del Espanyol",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Real Sociedad vuelve hoy al trabajo con un entrenamiento a puertas abiertas en Zubieta",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Barça, a reinar también en Dubai",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La voz de la experiencia",
-   "at": "2026-12-28T06:00:45Z",
-   "status": "descartada"
-  },
   {
    "title": "Football Daily",
    "at": "2026-12-28T06:10:39Z",
@@ -9749,6 +9790,71 @@
    "title": "Una confirmación y una duda de cara al derbi",
    "at": "2026-12-30T05:40:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "A puerta abierta como principio",
+   "at": "2026-12-30T06:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Fulham 'chic'",
+   "at": "2026-12-30T06:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El líder examina al nuevo Espanyol",
+   "at": "2026-12-30T06:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Derbi en Santa Coloma para cerrar el 2026",
+   "at": "2026-12-30T06:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El derbi que se le resiste al Girona",
+   "at": "2026-12-30T06:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Javi Rodríguez, a la primera",
+   "at": "2026-12-30T06:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Masia casi triplica a la Fábrica en minutos jugados en el Madrid de Mou",
+   "at": "2026-12-30T06:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rodri, elegido personaje deportivo del año 2026 para los lectores de MD",
+   "at": "2026-12-30T06:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Segunda Liga consecutiva del Barça ante Mbappé",
+   "at": "2026-12-30T06:10:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
+   "at": "2026-12-30T06:10:53Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
+   "at": "2026-12-30T06:10:30Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Adiós de Messi a la albiceleste con todos los honores",
+   "at": "2026-12-30T06:10:53Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Adiós de Messi a la albiceleste con todos los honores",
+   "at": "2026-12-30T06:10:30Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
