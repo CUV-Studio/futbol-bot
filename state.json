@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T16:51:08Z",
+ "updated_at": "2026-12-30T17:01:35Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T15:30:39Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.055206,
+  "ia_costo_lista_usd": 0.056045,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 60
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -52,7 +52,7 @@
    "last_attempt_at": null
   },
   "dato_14": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -102,7 +102,7 @@
    "last_attempt_at": null
   },
   "monitor_14": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -4774,24 +4774,40 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:44b19eb5f48e4d9a6f69f278348e30de9ee2bcf9",
+    "pilar": "NOTICIA",
+    "titulo": "Sportivo Luqueño es nuevo #1 del mundo en fútbol playa",
+    "r": "ok",
+    "at": "2026-12-30T16:50:34Z",
+    "ents": [
+     "sportivo luqueno"
+    ],
+    "feeds": [
+     "abc_deportes"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cab1-3I+2SU2/GXPuN18Qpu4HMgDQJ9o\"",
-   "modified": "Wed, 30 Dec 2026 16:50:13 GMT",
+   "etag": "W/\"2b3ef-7+xdYnfzIw/a7sm1ctYvvHfQ+So\"",
+   "modified": "Wed, 30 Dec 2026 16:59:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"238f-luxbqHXDdgNYgCFjC9Vk9M4w9uk\"",
+   "etag": "W/\"23a1-StsoBSSzKOz8QX9Sy8KLRyg3tJg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "marca": {
@@ -4799,15 +4815,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d668-jXQm3ZOqzbHmWbg/n4aJSnXX1oA\"",
+   "etag": "W/\"d6ce-LsMR0eQgkJcPo0CKbgPPhhT1alQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "espn": {
@@ -4823,7 +4839,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "as_int": {
@@ -4831,7 +4847,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4839,7 +4855,7 @@
    "modified": "Wed, 30 Dec 2026 16:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "bbc": {
@@ -4847,23 +4863,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10476-n22IyuY4moh4aL1e7WpHqhl9Nbo\"",
-   "modified": "Wed, 30 Dec 2026 16:46:06 GMT",
+   "etag": "W/\"10476-wm8EGD2LRC1DtLAompVZ3Q7fCsY\"",
+   "modified": "Wed, 30 Dec 2026 16:56:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"86194-KTNIAWfMobPV1GG+VQqq/iZCtxA\"",
-   "modified": "Wed, 30 Dec 2026 16:48:02 GMT",
+   "etag": "W/\"86194-zXuZ6Ms/SRkrwQdkDpqDnGjprvE\"",
+   "modified": "Wed, 30 Dec 2026 16:59:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T16:51:03Z",
+   "last_try_at": "2026-12-30T17:00:48Z",
    "alerted": false
   },
   "apf_news": {
@@ -4904,7 +4920,7 @@
   "fail:PREVIA:10002494153": "2026-12-21T19:30:30Z",
   "feed_degraded:apf_news": "2026-12-22T19:50:38Z",
   "banco_agotado_historia": "2026-12-29T14:01:17Z",
-  "banco_agotado_dato": "2026-12-30T00:02:01Z"
+  "banco_agotado_dato": "2026-12-30T17:01:34Z"
  },
  "circuit_breakers": {
   "HISTORIA_DATO": {
@@ -5307,7 +5323,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 27,
+    "clasificacion": 30,
     "redaccion": 16,
     "audio": 2
    },
@@ -7068,38 +7084,8 @@
  "publish_blocked_until": "2026-12-30T17:51:03Z",
  "recent_titles": [
   {
-   "title": "Globe Soccer Awards 2026, EN VIVO: seguí la premiación, con futbolistas argentinos, Boca y River nominados",
-   "at": "2026-12-28T17:00:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "No habrá gradas supletorias en el Nou Sardenya para el Europa-Real Madrid",
-   "at": "2026-12-28T17:00:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Laporta recoge el oro del Barça: \"Flick es un entrenador con sentido común\"",
-   "at": "2026-12-28T17:00:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se recalienta el mercado de pases de Boca: refuerzos al caer, el caso Merentiel y los que no siguen",
-   "at": "2026-12-28T17:00:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El jugador que está en conflicto y podría irse de Independiente",
-   "at": "2026-12-28T17:00:43Z",
-   "status": "descartada"
-  },
-  {
    "title": "El Barça, mejor club femenino del mundo",
    "at": "2026-12-28T17:01:16Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Barça, mejor club femenino del mundo",
-   "at": "2026-12-28T17:00:40Z",
    "status": "encolada"
   },
   {
@@ -10315,6 +10301,16 @@
   {
    "title": "Refuerzo exótico para Gimnasia: ¿quién es el delantero africano que llega al Lobo?",
    "at": "2026-12-30T16:51:03Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carreira: “Son partidos picantes, pido a la gente que tenga cabeza”",
+   "at": "2026-12-30T17:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
+   "at": "2026-12-30T17:00:48Z",
    "status": "descartada"
   }
  ],
