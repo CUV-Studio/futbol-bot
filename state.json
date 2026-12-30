@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T22:51:07Z",
+ "updated_at": "2026-12-30T23:01:11Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 6,
   "published_high_post": 2,
   "last_published_at": "2026-12-30T22:01:51Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.092894,
+  "ia_costo_lista_usd": 0.097221,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,11 +33,15 @@
    {
     "key": "HIST:paraguay-copa-america-2011:2026-12-30",
     "reason": "caducado en cola"
+   },
+   {
+    "key": "NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c",
+    "reason": "redacción: NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c: nombres que no están en la fuente: Panorama"
    }
   ],
   "breaker_opens": 0,
   "approvals_sent": 9,
-  "news_classified": 96
+  "news_classified": 97
  },
  "tasks": {
   "maintenance": {
@@ -116,7 +120,7 @@
    "last_attempt_at": null
   },
   "monitor_20": {
-   "last_done_date_py": "2026-12-29",
+   "last_done_date_py": "2026-12-30",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3357,47 +3361,6 @@
  },
  "queue": [
   {
-   "dedupe_key": "NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c",
-   "pillar": "NOTICIA",
-   "priority_score": 75,
-   "expires_at": "2026-12-31T04:08:53Z",
-   "high": false,
-   "candidate": {
-    "dedupe_key": "NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c",
-    "pillar": "NOTICIA",
-    "priority_score": 75,
-    "expires_at": "2026-12-31T04:08:53Z",
-    "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "noticia",
-    "data": {
-     "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
-     "summary": "Mucho trabajo por delante tiene Carlos Corberán si finalmente acaba tomando las riendas del Ipswich Town . Un solo tiro entre los tres palos ante el Chelsea fue casi tan preocupante que encajar tres goles sin estar sobre el césped Joao Pedro , quien salió tocado del último duelo tras un hat-trick y arrancó de suplente en otro triunfo 'blue' (0-4).&nbsp;",
-     "source_label": "Último momento",
-     "fuentes": [
-      "mundo_deportivo"
-     ],
-     "categoria": "resultado",
-     "entidades": [
-      "Chelsea",
-      "Ipswich Town",
-      "Carlos Corberán"
-     ],
-     "published": "2026-12-30T22:08:53Z",
-     "texto_fuente": "Mucho trabajo por delante tiene Carlos Corberán si finalmente acaba tomando las riendas del Ipswich Town. Un solo tiro entre los tres palos ante el Chelsea fue casi tan\nMucho trabajo por delante tiene Carlos Corberán si finalmente acaba tomando las riendas del Ipswich Town . Un solo tiro entre los tres palos ante el Chelsea fue casi tan preocupante que encajar tres goles sin estar sobre el césped Joao Pedro , quien salió tocado del último duelo tras un hat-trick y arrancó de suplente en otro triunfo 'blue' (0-4).\nMoisés Caicedo fue esta vez el hombre-gol de Xabi Alonso . no porque jugada de punta, donde ubicó al canterano Ezenwata . No estuvo mal, pero destacó más de espaldas a portería que de cara en un partido en el que el Chelsea fue tan protagonista estando lejos de su mejor versión que incluso pareció demasiado.\n0 - Ipswich Town: Walton; Ouattara, Diop, O'Shea, Davis; Matusiwa, Lukic (Florentino, min. 74); Maeda (Fatawu, min. 57), Enciso (Núñez, min. 71), Clarke (Philogene, min. 71); y Akpom (Emersonn, min. 57).\n4 - Chelsea: Dibu Martínez; Gusto (Acheampong, min. 71), Lacroix, Colwill, Pep Chavarría; Lavia, Caicedo (Henderson, min. 84); Palmer (Quenda, min. 80), Rogers, Neto (Gittens, min. 84); y Ezenwata (Joao Pedro, min. 80).\nGoles: 0-1, min. 37: Moisés Caicedo. 0-2, min. 51: Moisés Caicedo. 0-3, min. 78: Rogers. 0-4, min. 83: Joao Pedro.\nÁrbitro: Darren England. Amonestó con tarjeta amarilla al local Núñez (min. 90) y a los visitantes Pep Chavarría (min. 30) y Moisés Caicedo (min. 54).\nIncidencias: partido correspondiente a la decimoctava jornada de la 'Premier League' inglesa, disputado en Portmand Road ante unos 30.000 espectadores\nEl partido acabó con cuatro goles, pero pudieron ser muchos más. Si Palmer no hubiera estado tan acertado en los primeros minutos, con dos disparos en posiciones en las que no suele perdonar, y Walton, en contraposición, no hubiera brillado bajo palos, el marcador habría podido ser escandaloso.\nNo tuvo opción alguna el colista de la Premier League, que resistió los envites hasta pasada la media hora. En un saque de esquina llegó el primer tanto de Caicedo (37'), con cierta fortuna tras un desvío de Diop. Bálsamo para llegar tranquilo al descanso.\nLa segunda mitad arrancó con un Chelsea deseoso de dejar resuelto el duelo antes de que el Ipswich pudiera revelarse, aunque no mostraba que eso pudiera darse. Neto falló un mano a mano pero casi de inmediato Caicedo se disfrazó de Ballack y con un voleó superó a Walton , que ",
-     "fuente": "Mundo Deportivo",
-     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268511/xabi-alonso-le-muestra-corberan-trabajo-ipswich-town.html",
-     "women": false
-    },
-    "n_slides": 3,
-    "meta": {
-     "link": "https://www.mundodeportivo.com/futbol/premier-league/20261230/1004268511/xabi-alonso-le-muestra-corberan-trabajo-ipswich-town.html"
-    }
-   }
-  },
-  {
    "dedupe_key": "POST:10002494171",
    "pillar": "POST_PARTIDO",
    "priority_score": 60,
@@ -5335,19 +5298,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cc5a-rqoL64cQlLDlXHk6YBKODCnk/fg\"",
-   "modified": "Wed, 30 Dec 2026 22:48:51 GMT",
+   "etag": "W/\"2cc5a-A9lN54fHas/IGr5T4Lp/wC/sg9Y\"",
+   "modified": "Wed, 30 Dec 2026 22:58:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"252f-+AUa2GMJ/tErH7xx+PGdtEWhhO8\"",
+   "etag": "W/\"24e7-VCvMmkxcSzU0AV7KiZA2cfR51V0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "marca": {
@@ -5355,15 +5318,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d50b-e/o1+NOoc2hk0z4bDKa3VCAgH+U\"",
+   "etag": "W/\"d3cf-w9Za41gW0/+uRudzHKq+9AIq608\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "espn": {
@@ -5379,7 +5342,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5387,7 +5350,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5395,7 +5358,7 @@
    "modified": "Wed, 30 Dec 2026 22:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5403,23 +5366,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"12ccf-JuGkGjjVwknPfEKr6r7Y7XS2o3A\"",
-   "modified": "Wed, 30 Dec 2026 22:50:39 GMT",
+   "etag": "W/\"12ccf-nMo8LL+DI6wiKFXGLuVmbXizLwY\"",
+   "modified": "Wed, 30 Dec 2026 22:56:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"90714-da0MvBmfz7HR9MBP539WeaxKmkM\"",
-   "modified": "Wed, 30 Dec 2026 22:48:55 GMT",
+   "etag": "W/\"90fab-juHYHuAkGgvl9+Vh9muic+Kd6c4\"",
+   "modified": "Wed, 30 Dec 2026 22:56:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T22:50:37Z",
+   "last_try_at": "2026-12-30T23:00:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5488,7 +5451,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "open_until": "2026-12-30T14:34:30Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-30"
@@ -5863,8 +5826,8 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 57,
-    "redaccion": 26,
+    "clasificacion": 59,
+    "redaccion": 28,
     "audio": 2
    },
    "gemini-3.8-flash": {
@@ -10830,6 +10793,26 @@
   {
    "title": "Back-to-back wins for Man Utd as they beat Sunderland",
    "at": "2026-12-30T22:50:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Narrador del Rayo Majadahonda y speaker del Atlético: “El ambiente en el Cerro es muy divertido y con la gente volcada”",
+   "at": "2026-12-30T23:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La asignatura pendiente de la portería a cero en la Liga",
+   "at": "2026-12-30T23:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La llegada de Alexia dispara al London City",
+   "at": "2026-12-30T23:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Operación Remontada",
+   "at": "2026-12-30T23:00:36Z",
    "status": "descartada"
   }
  ],
