@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T18:02:08Z",
+ "updated_at": "2026-12-30T18:10:41Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-30T18:00:45Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.059291,
+  "ia_costo_lista_usd": 0.060416,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 66
+  "news_classified": 68
  },
  "tasks": {
   "maintenance": {
@@ -4908,19 +4908,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2dde0-x1i4ViEa8xWTYrQY9UV8GXldfR0\"",
-   "modified": "Wed, 30 Dec 2026 18:00:20 GMT",
+   "etag": "W/\"2d051-BGXhhPktH3KCWWmVnHu3XCzzmWQ\"",
+   "modified": "Wed, 30 Dec 2026 18:08:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2425-eU/1pwAJpNUwXXl5tiZTJN3CiMw\"",
+   "etag": "W/\"2537-vg1QlZlC800V1ekgF+RlvW3ogYQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "marca": {
@@ -4928,7 +4928,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "as": {
@@ -4936,7 +4936,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "espn": {
@@ -4952,7 +4952,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "as_int": {
@@ -4960,7 +4960,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4968,7 +4968,7 @@
    "modified": "Wed, 30 Dec 2026 18:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "bbc": {
@@ -4976,23 +4976,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10fe7-ke2vWBN8qp0u9Am8+Pqf6mgftUE\"",
-   "modified": "Wed, 30 Dec 2026 17:59:06 GMT",
+   "etag": "W/\"ed19-IopPJeFYfaOaB43pDkxgllll16o\"",
+   "modified": "Wed, 30 Dec 2026 18:10:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"87214-xSx8ng7e/gEmLPt+m/Kir7sIKFw\"",
-   "modified": "Wed, 30 Dec 2026 17:58:16 GMT",
+   "etag": "W/\"85fb1-kgwtLQKfG616dmqHvG2EH2qU3Ao\"",
+   "modified": "Wed, 30 Dec 2026 18:10:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T18:01:49Z",
+   "last_try_at": "2026-12-30T18:10:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -5436,7 +5436,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 34,
     "redaccion": 16,
     "audio": 2
    },
@@ -7196,36 +7196,6 @@
  },
  "publish_blocked_until": "2026-12-30T17:51:03Z",
  "recent_titles": [
-  {
-   "title": "El Europa anuncia que no habrá entradas para los aficionados del Real Madrid y le lanza una pulla al club blanco",
-   "at": "2026-12-28T18:01:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lamine Yamal, MVP de la temporada 25-26",
-   "at": "2026-12-28T18:01:54Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mensaje de Tomás Palacios a los hinchas de Estudiantes tras la operación de rodilla",
-   "at": "2026-12-28T18:01:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con un regreso y la incorporación de tres juveniles, Estudiantes empezó con su pretemporada en City Bell",
-   "at": "2026-12-28T18:01:57Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
-   "at": "2026-12-28T18:02:00Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Mbappé conquista el trofeo mejor futbolista del año en los Globe Soccer",
-   "at": "2026-12-28T18:01:54Z",
-   "status": "encolada"
-  },
   {
    "title": "El ambicioso mensaje de Ascacibar a los hinchas de Boca para el 2027",
    "at": "2026-12-28T18:10:44Z",
@@ -10405,6 +10375,21 @@
    "title": "Cuenta atrás para agotar las entradas del Rayo-Atlético: sólo quedan 250 a la venta",
    "at": "2026-12-30T18:01:49Z",
    "status": "descartada"
+  },
+  {
+   "title": "Alcaraz vence a Zverev en 49 minutos y acaba tercero en el Six Kings Slam",
+   "at": "2026-12-30T18:10:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El equipo de Arabia Saudita que le haría una millonaria oferta al Cholo Simeone para que deje al Atlético de Madrid",
+   "at": "2026-12-30T18:10:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa",
+   "at": "2026-12-30T18:10:36Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11126,32 +11111,7 @@
    "n": 3
   }
  },
- "news_pending": [
-  {
-   "title": "El Atlético ficha a una promesa uruguaya, pero no es para Simeone",
-   "at": "2026-12-30T12:10:34Z",
-   "feeds": [
-    "mundo_deportivo"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Atlético de Madrid",
-    "Yury Oyarzo",
-    "Racing de Montevideo"
-   ],
-   "item": {
-    "feed": "mundo_deportivo",
-    "title": "El Atlético ficha a una promesa uruguaya, pero no es para Simeone",
-    "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261230/1004268302/atletico-ficha-promesa-uruguaya-no-simeone.html",
-    "canonical": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261230/1004268302/atletico-ficha-promesa-uruguaya-no-simeone.html",
-    "summary": "El Atlético de Madrid incorporó a Yury Oyarzo , un lateral derecho uruguayo de 19 años que llega desde Racing de Montevideo . Su destino, sin embargo, no estará en el Metropolitano ni en el Atlético Madrileño.&nbsp;",
-    "published": "2026-12-30T11:40:34Z",
-    "trusted": false,
-    "weight": 0.9
-   }
-  }
- ],
+ "news_pending": [],
  "rate_limit_hits": [
   "2026-12-30T15:11:10Z",
   "2026-12-30T16:51:03Z"
