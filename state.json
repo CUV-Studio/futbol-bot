@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T14:44:38Z",
+ "updated_at": "2026-12-30T14:50:42Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.041034,
+  "ia_costo_lista_usd": 0.042215,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -33,7 +33,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 5,
-  "news_classified": 39
+  "news_classified": 41
  },
  "tasks": {
   "maintenance": {
@@ -4768,19 +4768,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b0e1-9pXm5L/5veDPUGIrueyfrk8ui04\"",
-   "modified": "Wed, 30 Dec 2026 14:42:53 GMT",
+   "etag": "W/\"2b0e1-T2Rb/By3x4vU+Nk96ojLBRTea50\"",
+   "modified": "Wed, 30 Dec 2026 14:49:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24cd-qM9R3oC6qd3A4KqOed2vDmiXbfc\"",
+   "etag": "W/\"24cd-1s+RgkjrbBbCa0Ogpy+OmNo8FuA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "marca": {
@@ -4788,7 +4788,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "as": {
@@ -4796,7 +4796,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "espn": {
@@ -4812,7 +4812,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "as_int": {
@@ -4820,7 +4820,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4828,7 +4828,7 @@
    "modified": "Wed, 30 Dec 2026 14:30:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4836,23 +4836,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"101c0-tgLEz52fiw+Dpx5zB7s3qntQb44\"",
-   "modified": "Wed, 30 Dec 2026 14:44:26 GMT",
+   "etag": "W/\"101c0-xghRaZB6fv8sfhTNKHJjDD8hpgE\"",
+   "modified": "Wed, 30 Dec 2026 14:50:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"7f3c4-4zagWStuy57OyiNtUb6zusDazJM\"",
-   "modified": "Wed, 30 Dec 2026 14:38:16 GMT",
+   "etag": "W/\"80888-CzMI9SJGbNhdYEA2tTawInDjeI8\"",
+   "modified": "Wed, 30 Dec 2026 14:46:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-30T14:44:34Z",
+   "last_try_at": "2026-12-30T14:50:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -5296,7 +5296,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 16,
+    "clasificacion": 17,
     "redaccion": 14,
     "audio": 2
    },
@@ -10245,6 +10245,16 @@
   {
    "title": "El fútbol de luto: los mensajes de despedida a Diógenes Vinícius, el arquero del Santos",
    "at": "2026-12-30T14:40:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nacho Fernández renueva con Gimnasia: hasta cuándo seguirá y qué refuerzos se vienen",
+   "at": "2026-12-30T14:50:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Condiciones inflexibles\": la firme postura del equipo de La Liga que busca a un campeón de River",
+   "at": "2026-12-30T14:50:38Z",
    "status": "descartada"
   }
  ],
