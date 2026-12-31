@@ -3419,13 +3419,13 @@
   "NEWS:1f0fc5891578dc4a92a13772e597f890637ec714": {
    "dedupe_key": "NEWS:1f0fc5891578dc4a92a13772e597f890637ec714",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-31T07:10:46Z",
-   "updated_at": "2026-12-31T07:10:50Z",
+   "updated_at": "2026-12-31T09:50:47Z",
    "title": "El Arsenal pone fin a 22 años de sequía en la Premier",
    "priority_score": 85,
    "high": false,
-   "expires_at": "2026-12-31T12:00:00Z",
+   "expires_at": "2026-12-31T15:50:34Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -3497,14 +3497,18 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18141682837651712",
+    "18141682858651712",
+    "18141682879651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-31",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3516,11 +3520,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "04578ecb6dac",
    "approval_msg_id": 2164,
    "approval_sent_at": "2026-12-31T07:10:58Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-31T09:50:34Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -11989,7 +11993,7 @@
    "last": "2026-12-30"
   }
  },
- "tg_update_offset": 960378689,
+ "tg_update_offset": 960378690,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12231,7 +12235,7 @@
    "otro": 16
   },
   "persona": {
-   "ok": 13,
+   "ok": 14,
    "foto": 1,
    "otro": 2
   },
