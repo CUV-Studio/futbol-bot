@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T16:33:39Z",
+ "updated_at": "2026-12-31T16:41:49Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T14:11:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.045902,
+  "ia_costo_lista_usd": 0.046907,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -16,7 +16,7 @@
    }
   ],
   "breaker_opens": 0,
-  "approvals_sent": 3,
+  "approvals_sent": 4,
   "news_classified": 57
  },
  "tasks": {
@@ -3797,6 +3797,104 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:9bd988973144fdcd92a9e22eca4748c692eef695": {
+   "dedupe_key": "NEWS:9bd988973144fdcd92a9e22eca4748c692eef695",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2026-12-31T16:41:34Z",
+   "updated_at": "2026-12-31T16:41:44Z",
+   "title": "Oficial, André es del Nápoles",
+   "priority_score": 90,
+   "high": false,
+   "expires_at": "2026-12-31T22:08:57Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "André es nuevo jugador del Nápoles",
+      "cuerpo": "El brasileño llega procedente del Corinthians y firma por cinco temporadas y medio.",
+      "dato_destacado": "Cinco temporadas y medio"
+     }
+    ],
+    "caption": "André es nuevo jugador del Nápoles tras su llegada procedente del Corinthians.\nEl mediocampista se incorpora al club por las siguientes cinco temporadas y medio.",
+    "hashtags": [
+     "Nápoles",
+     "Corinthians",
+     "André",
+     "FútbolInternacional",
+     "Fichajes"
+    ],
+    "datos_usados": [
+     "El Nápoles hizo oficial la llegada de André",
+     "El jugador procede del Corinthians",
+     "Se incorpora por cinco temporadas y medio"
+    ]
+   },
+   "data": {
+    "title": "Oficial, André es del Nápoles",
+    "summary": "El Nápoles hizo oficial la llegada del brasileno André, procedente del Corinthians. El jugador se incorpora al club por las siguientes cinco temporadas y medio.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "as_int",
+     "mundo_deportivo"
+    ],
+    "categoria": "fichaje_oficial",
+    "entidades": [
+     "Nápoles",
+     "Corinthians",
+     "André"
+    ],
+    "published": "2026-12-31T16:08:57Z",
+    "texto_fuente": "",
+    "fuente": "AS",
+    "link": "https://as.com/futbol/internacional/oficial-andre-es-del-napoles-f202612-n/",
+    "women": false
+   },
+   "caption_ig": "André es nuevo jugador del Nápoles tras su llegada procedente del Corinthians.\nEl mediocampista se incorpora al club por las siguientes cinco temporadas y medio.\n\n🔖 Guardalo para después.\n\n📰 Fuente: AS\n\n#Nápoles #Corinthians #André #FútbolInternacional #Fichajes\n\n📷 Foto (editada): Jorge Morales Piderit (CC0) · Wikimedia Commons",
+   "caption_fb": "André es nuevo jugador del Nápoles tras su llegada procedente del Corinthians.\nEl mediocampista se incorpora al club por las siguientes cinco temporadas y medio.\n\n🔖 Guardalo para después.\n\n📰 Fuente: AS\n\n#Nápoles #Corinthians #André\n\n📷 Foto (editada): Jorge Morales Piderit (CC0) · Wikimedia Commons",
+   "ref": "E0F8",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_9bd988973144fdcd92a9e22eca4748c692eef695/slide_1.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-31/NEWS-9bd988973144fdcd92a9e22eca4748c692eef695/1-1798735304.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e0f85d07b640",
+   "approval_msg_id": 2189,
+   "approval_sent_at": "2026-12-31T16:41:49Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -5672,19 +5770,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"260cb-hnhRWOxY2/08lar1x87wiALXw2w\"",
-   "modified": "Thu, 31 Dec 2026 16:28:21 GMT",
+   "etag": "W/\"260cb-qukWT7l0EnQrUCN0OqqbKEBrdBA\"",
+   "modified": "Thu, 31 Dec 2026 16:39:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"242e-9O/crFG768eE2UjXJXinh3/DdsI\"",
+   "etag": "W/\"2377-0I5zZIfQ4PDLnVG9tsa6bHWek28\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "marca": {
@@ -5692,7 +5790,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "as": {
@@ -5700,7 +5798,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "espn": {
@@ -5716,7 +5814,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "as_int": {
@@ -5724,15 +5822,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ddf41e62f9e167bba4c9b18203bf3caa\"",
-   "modified": "Thu, 31 Dec 2026 16:00:12 GMT",
+   "etag": "W/\"23e583d58366919af0d74924bd04e2c5\"",
+   "modified": "Thu, 31 Dec 2026 16:30:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "bbc": {
@@ -5740,23 +5838,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10e8a-J2r7WSVEwi5VrO5tCHoIqP6ikVU\"",
-   "modified": "Thu, 31 Dec 2026 16:30:40 GMT",
+   "etag": "W/\"10e8a-AAsdjWYtD2AroEtL/Q9ZX5Q0jag\"",
+   "modified": "Thu, 31 Dec 2026 16:35:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e620-H5Aq5st585BiGmA17QkJ5iG2zTY\"",
-   "modified": "Thu, 31 Dec 2026 16:29:52 GMT",
+   "etag": "W/\"8f20b-Qc545tLKuEq7onRhkrCM+qZ7Rmk\"",
+   "modified": "Thu, 31 Dec 2026 16:35:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:30:38Z",
+   "last_try_at": "2026-12-31T16:40:36Z",
    "alerted": false
   },
   "apf_news": {
@@ -6201,10 +6299,10 @@
   "usado": {
    "gemini-3.5-flash-lite": {
     "clasificacion": 34,
-    "redaccion": 4
+    "redaccion": 5
    },
    "gemini-3.8-flash": {
-    "redaccion": 9
+    "redaccion": 12
    }
   },
   "agotado": {},
@@ -6506,48 +6604,6 @@
   }
  ],
  "ai_cache": {
-  "ad7bfaf8ea01a7bcde3175f2f7e81eff69066b26": {
-   "at": "2026-12-26T00:02:08.870426+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "¿Qué estadio albergó dos finales mundiales?",
-      "cuerpo": "Un escenario icónico que definió dos ediciones de la Copa del Mundo.",
-      "dato_destacado": "2 finales"
-     },
-     {
-      "titulo": "Sede de 1970 y 1986",
-      "cuerpo": "El Estadio Azteca, ubicado en Ciudad de México, albergó los partidos decisivos en ambas citas mundiales.",
-      "dato_destacado": "Estadio Azteca"
-     },
-     {
-      "titulo": "La consagración de Brasil",
-      "cuerpo": "En la final del Mundial 1970, Brasil derrotó 4-1 a Italia sobre este césped.",
-      "dato_destacado": "4-1"
-     },
-     {
-      "titulo": "El festejo de Argentina",
-      "cuerpo": "En la definición de 1986, Argentina se impuso 3-2 sobre Alemania Federal.",
-      "dato_destacado": "3-2"
-     }
-    ],
-    "caption": "El Estadio Azteca en Ciudad de México fue escenario de dos finales mundiales.\n\nEn 1970, Brasil superó 4-1 a Italia en el partido decisivo.\n\nEn 1986, Argentina se consagró campeón tras vencer 3-2 a Alemania Federal.",
-    "hashtags": [
-     "EstadioAzteca",
-     "Mundial1970",
-     "Mundial1986",
-     "CopaMundial",
-     "Brasil",
-     "Argentina"
-    ],
-    "datos_usados": [
-     "El Estadio Azteca, en Ciudad de México, fue sede de las finales de los Mundiales 1970 y 1986",
-     "En 1970 Brasil le ganó la final a Italia 4-1",
-     "En 1986 Argentina le ganó la final a Alemania Federal 3-2"
-    ]
-   }
-  },
   "d917726d35e313ea145daf5415748ac59e3bfecb": {
    "at": "2026-12-26T16:04:07.354582+00:00",
    "pieza": {
@@ -7942,25 +7998,36 @@
      "Klose superó a Ronaldo con 15 como máximo goleador de la historia de los Mundiales"
     ]
    }
+  },
+  "b2cb329a2f573f64e63b537c3ad0ae2629ee2424": {
+   "at": "2026-12-31T16:41:34.970083+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "André es nuevo jugador del Nápoles",
+      "cuerpo": "El brasileño llega procedente del Corinthians y firma por cinco temporadas y medio.",
+      "dato_destacado": "Cinco temporadas y medio"
+     }
+    ],
+    "caption": "André es nuevo jugador del Nápoles tras su llegada procedente del Corinthians.\nEl mediocampista se incorpora al club por las siguientes cinco temporadas y medio.",
+    "hashtags": [
+     "Nápoles",
+     "Corinthians",
+     "André",
+     "FútbolInternacional",
+     "Fichajes"
+    ],
+    "datos_usados": [
+     "El Nápoles hizo oficial la llegada de André",
+     "El jugador procede del Corinthians",
+     "Se incorpora por cinco temporadas y medio"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "Castro, de celebrar el título del Betis en Orlando por la tele a jugar esta final",
-   "at": "2026-12-29T16:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La firme intención de Blondel antes de volver de su préstamo: \"Sólo piensa en Boca...\"",
-   "at": "2026-12-29T16:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arsenal must use 'special talent' Dowman - Arteta",
-   "at": "2026-12-29T16:30:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Las mejores fotos de los jugadores del Barça en sus vacaciones de Navidad",
    "at": "2026-12-29T16:40:38Z",
@@ -11155,6 +11222,16 @@
    "title": "Oficial, André es del Nápoles",
    "at": "2026-12-31T16:30:38Z",
    "status": "pendiente"
+  },
+  {
+   "title": "Oficial, André es del Nápoles",
+   "at": "2026-12-31T16:40:40Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Racing se mete en la pelea con Boca y Vélez por Maher Carrizo: ya fue dirigido por Barros Schelotto",
+   "at": "2026-12-31T16:40:40Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11219,6 +11296,12 @@
      "r": "no",
      "motivo": "",
      "at": "2026-12-30T14:20:35Z"
+    },
+    {
+     "key": "HIST:mineirazo-2014:2026-12-31",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-31T14:10:28Z"
     }
    ],
    "dato_curioso": [
@@ -11958,30 +12041,6 @@
     "trusted": false,
     "weight": 0.9
    }
-  },
-  {
-   "title": "Oficial, André es del Nápoles",
-   "at": "2026-12-31T16:30:38Z",
-   "feeds": [
-    "as_int"
-   ],
-   "score": 90,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Nápoles",
-    "Corinthians",
-    "André"
-   ],
-   "item": {
-    "feed": "as_int",
-    "title": "Oficial, André es del Nápoles",
-    "link": "https://as.com/futbol/internacional/oficial-andre-es-del-napoles-f202612-n/",
-    "canonical": "https://as.com/futbol/internacional/oficial-andre-es-del-napoles-f202612-n",
-    "summary": "El Nápoles hizo oficial la llegada del brasileno André, procedente del Corinthians. El jugador se incorpora al club por las siguientes cinco temporadas y medio.",
-    "published": "2026-12-31T16:08:57Z",
-    "trusted": false,
-    "weight": 1.0
-   }
   }
  ],
  "rate_limit_hits": [
@@ -12507,7 +12566,8 @@
   "web:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Stadion_Belo_Horizonte_Halbfinale_WM_2014_%2822117986076%29.jpg/1280px-Stadion_Belo_Horizonte_Halbfinale_WM_2014_%2822117986076%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail": "2026-12-31",
   "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (7).jpg": "2026-12-31",
   "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (1).jpg": "2026-12-31",
-  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (11).jpg": "2026-12-31"
+  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (11).jpg": "2026-12-31",
+  "Arena Corinthians 1.jpg": "2026-12-31"
  },
  "visual_feedback": {
   "partido": {
