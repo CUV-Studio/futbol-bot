@@ -1,18 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T16:20:38Z",
+ "updated_at": "2026-12-31T16:33:39Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T14:11:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.03872,
+  "ia_costo_lista_usd": 0.045902,
   "apifootball_remaining": 99,
-  "discarded": [],
+  "discarded": [
+   {
+    "key": "NEWS:14656dd39992639c46cffd72b12ec0350fe7c9e9",
+    "reason": "redacción: NEWS:14656dd39992639c46cffd72b12ec0350fe7c9e9: nombres que no están en la fuente: Libre"
+   }
+  ],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 55
+  "news_classified": 57
  },
  "tasks": {
   "maintenance": {
@@ -5667,19 +5672,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"25786-5pKWN9Fk1rWxwLeEaTHCiORu2FQ\"",
-   "modified": "Thu, 31 Dec 2026 16:19:27 GMT",
+   "etag": "W/\"260cb-hnhRWOxY2/08lar1x87wiALXw2w\"",
+   "modified": "Thu, 31 Dec 2026 16:28:21 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23d3-U6if9Kjpgl3YoT/SWUo7M2SXZJg\"",
+   "etag": "W/\"242e-9O/crFG768eE2UjXJXinh3/DdsI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "marca": {
@@ -5687,7 +5692,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "as": {
@@ -5695,7 +5700,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "espn": {
@@ -5711,15 +5716,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"4084-ShUgv6mhQJ/kQ74wNwnkTYJ6K64\"",
+   "etag": "W/\"3f89-gMAVCEWp2Rrzgna/oEZsDYimsi0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5727,7 +5732,7 @@
    "modified": "Thu, 31 Dec 2026 16:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "bbc": {
@@ -5735,23 +5740,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10e8a-PUcsdBC3nGCJxC8Go3l1LzmST10\"",
-   "modified": "Thu, 31 Dec 2026 16:20:20 GMT",
+   "etag": "W/\"10e8a-J2r7WSVEwi5VrO5tCHoIqP6ikVU\"",
+   "modified": "Thu, 31 Dec 2026 16:30:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9377b-OArr/37I3X/qP5ZPTG60Rq8PBLM\"",
-   "modified": "Thu, 31 Dec 2026 16:20:03 GMT",
+   "etag": "W/\"8e620-H5Aq5st585BiGmA17QkJ5iG2zTY\"",
+   "modified": "Thu, 31 Dec 2026 16:29:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T16:20:35Z",
+   "last_try_at": "2026-12-31T16:30:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -5820,7 +5825,7 @@
    "opens_date_py": null
   },
   "NOTICIA": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "open_until": "2026-12-30T14:34:30Z",
    "opens_today": 1,
    "opens_date_py": "2026-12-30"
@@ -6195,11 +6200,11 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 33,
+    "clasificacion": 34,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 5
+    "redaccion": 9
    }
   },
   "agotado": {},
@@ -7941,16 +7946,6 @@
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "Marc Santos, ante su primer gran derbi: “Es muy importante para el club”",
-   "at": "2026-12-29T16:20:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El tremendo contraste entre la primera y la última foto de River en el año",
-   "at": "2026-12-29T16:20:37Z",
-   "status": "descartada"
-  },
   {
    "title": "Castro, de celebrar el título del Betis en Orlando por la tele a jugar esta final",
    "at": "2026-12-29T16:30:44Z",
@@ -11140,6 +11135,26 @@
    "title": "Cuánto tiene que pagar River por Lucas Beltrán y el look que sorprendió a los hinchas",
    "at": "2026-12-31T16:20:38Z",
    "status": "descartada"
+  },
+  {
+   "title": "Dramané Diarrá, el refuerzo africano de Gimnasia, contó cómo se dio su llegada: \"Es una gran oportunidad\"",
+   "at": "2026-12-31T16:30:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Real Madrid agree to sign Gabriel on three-year deal",
+   "at": "2026-12-31T16:30:45Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Real Madrid agree to sign Gabriel on three-year deal",
+   "at": "2026-12-31T16:30:38Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Oficial, André es del Nápoles",
+   "at": "2026-12-31T16:30:38Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -11942,6 +11957,30 @@
     "published": "2026-12-31T14:51:33Z",
     "trusted": false,
     "weight": 0.9
+   }
+  },
+  {
+   "title": "Oficial, André es del Nápoles",
+   "at": "2026-12-31T16:30:38Z",
+   "feeds": [
+    "as_int"
+   ],
+   "score": 90,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Nápoles",
+    "Corinthians",
+    "André"
+   ],
+   "item": {
+    "feed": "as_int",
+    "title": "Oficial, André es del Nápoles",
+    "link": "https://as.com/futbol/internacional/oficial-andre-es-del-napoles-f202612-n/",
+    "canonical": "https://as.com/futbol/internacional/oficial-andre-es-del-napoles-f202612-n",
+    "summary": "El Nápoles hizo oficial la llegada del brasileno André, procedente del Corinthians. El jugador se incorpora al club por las siguientes cinco temporadas y medio.",
+    "published": "2026-12-31T16:08:57Z",
+    "trusted": false,
+    "weight": 1.0
    }
   }
  ],
