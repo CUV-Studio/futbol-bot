@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T10:11:05Z",
+ "updated_at": "2026-12-31T10:20:39Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T10:10:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013959,
+  "ia_costo_lista_usd": 0.014666,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 22
+  "news_classified": 23
  },
  "tasks": {
   "maintenance": {
@@ -3533,7 +3533,48 @@
    "errors": 1
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "NEWS:0929ea6b29e3dbdeb29ac807710bafb5af9bb2f5",
+   "pillar": "NOTICIA",
+   "priority_score": 75,
+   "expires_at": "2026-12-31T16:16:01Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "NEWS:0929ea6b29e3dbdeb29ac807710bafb5af9bb2f5",
+    "pillar": "NOTICIA",
+    "priority_score": 75,
+    "expires_at": "2026-12-31T16:16:01Z",
+    "title": "Paredes es “Rey de América” y Gustavo Gómez queda segundo",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "noticia",
+    "data": {
+     "title": "Paredes es “Rey de América” y Gustavo Gómez queda segundo",
+     "summary": "",
+     "source_label": "Último momento",
+     "fuentes": [
+      "abc_deportes"
+     ],
+     "categoria": "resultado",
+     "entidades": [
+      "Leandro Paredes",
+      "Gustavo Gómez"
+     ],
+     "published": "2026-12-31T10:16:01Z",
+     "texto_fuente": "El argentino Leandro Paredes fue electo “Rey de América” en la tradicional encuesta del diario El País en el que el paraguayo Gustavo Gómez quedó en el segundo lugar.\n“Leandro Paredes fue elegido Rey de América: el premio que consiguió después de un año inolvidable con Boca Juniors” , anunció el medio argentino TN , mencionando que el mediocampista del Xeneize, de madre paraguaya , se quedó con la tradicional encuesta del diario El País de Uruguay, que contó con la participación de 250 periodistas de 16 países. A continuación compartimos la nota:\nLea más : Con fichaje paraguayo, Colo Colo se arma para la Copa Libertadores\nLeandro Paredes cerró 2026 de la mejor manera. Después de cumplir su promesa de regresar a Boca y convertirse en una de las grandes figuras del equipo, el mediocampista argentino recibió un reconocimiento internacional: fue elegido Rey de América en la 41ª edición de la encuesta “América le responde a El País”.\nEl volante del Xeneize fue el más votado entre los 250 periodistas de 16 países que participaron de la tradicional elección. En total, recibió 70 sufragios, que representaron el 28% de los votos , y se quedó con una distinción que vuelve a poner a un futbolista argentino en lo más alto del continente.\nEl segundo lugar fue para el paraguayo Gustavo Gómez , capitán de Palmeiras, quien obtuvo 49 votos (19,6%). El podio lo completó su compañero de equipo, el argentino José Manuel López, con 46 sufragios (18,4%), después de su destacada actuación en la Copa Libertadores. Lionel Messi, por su parte, terminó en la cuarta posición con 41 votos (16,4%).\nEl reconocimiento llegó después de una temporada con grandes conquistas para Paredes. El mediocampista fue uno de los referentes del equipo y capitán de un Boca que tuvo un primer semestre irregular, pero que logró cambiar su imagen en la segunda parte del año.\nCon Rodolfo Arruabarrena como entrenador, el Xeneize consiguió tres títulos en apenas 25 días: la Tabla Anual del fútbol argentino, la Copa Sudamericana frente a Atlético Mineiro y la Copa Argentina ante Platense.\nEn el plano individual, Paredes también tuvo números destacados. Disputó 46 partidos durante la temporada, convirtió cinco goles y aportó ocho asistencias, una cifra que lo ubicó como el tercer futbolista de Boca con más pases decisivos.\nAdemás, el mediocampista formó parte de la Selección argentina que llegó a la final del Mundial 2026, en la que cayó ante España.\nLa consagración también tiene un significado especial para B",
+     "fuente": "ABC Color",
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/31/paredes-es-rey-de-america-y-gustavo-gomez-queda-segundo/",
+     "women": false
+    },
+    "n_slides": 3,
+    "meta": {
+     "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/31/paredes-es-rey-de-america-y-gustavo-gomez-queda-segundo/"
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -5374,19 +5415,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27897-CvZ2+PyQ/iy9bScq8tztvA44AXM\"",
-   "modified": "Thu, 31 Dec 2026 10:08:17 GMT",
+   "etag": "W/\"28ba5-UYcsV74bwAcfT11eVXsUAiuyljc\"",
+   "modified": "Thu, 31 Dec 2026 10:18:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ad-mXWmf+x9wluLJLwyKlzXwdnoZv0\"",
+   "etag": "W/\"2225-M3A3EsWVFYYZC/Vf04TOpXPCY44\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "marca": {
@@ -5394,15 +5435,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d5a5-HaJPHydg2ayHJKkjjrqHzZzKvL4\"",
+   "etag": "W/\"d5a4-PlXpsADUwo0MG1QeLT2xyb5T3EM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "espn": {
@@ -5418,7 +5459,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "as_int": {
@@ -5426,7 +5467,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5434,7 +5475,7 @@
    "modified": "Thu, 31 Dec 2026 10:00:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "bbc": {
@@ -5442,23 +5483,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-4n3y3T4c64WaUpsX9+Xq+Wg6o38\"",
-   "modified": "Thu, 31 Dec 2026 10:05:59 GMT",
+   "etag": "W/\"1046f-Y9eyQf5FxM2jE7GcTiuf1He5HdA\"",
+   "modified": "Thu, 31 Dec 2026 10:19:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8c92f-p4toknE9pOycIO/a69/q/ndoU6o\"",
-   "modified": "Thu, 31 Dec 2026 10:10:38 GMT",
+   "etag": "W/\"8be41-hNUFRhV/JXx6sfc7KyyHDP8GxSM\"",
+   "modified": "Thu, 31 Dec 2026 10:18:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T10:10:46Z",
+   "last_try_at": "2026-12-31T10:20:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -5902,7 +5943,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 6
    }
   },
   "agotado": {},
@@ -7639,28 +7680,8 @@
  "publish_blocked_until": "2026-12-31T10:01:04Z",
  "recent_titles": [
   {
-   "title": "Trezeguet y Fernando Llorente ponen al Barça de Flick por las nubes",
-   "at": "2026-12-29T10:11:01Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La vuelta de Miguel Sierra, otro activo para el cuarto mejor ataque de LaLiga",
-   "at": "2026-12-29T10:11:03Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ada Hegerberg, la leyenda del Lyon, en la órbita de los grandes clubs",
-   "at": "2026-12-29T10:11:03Z",
-   "status": "descartada"
-  },
-  {
    "title": "Konate on Liverpool exit and wanting to become best in the world",
    "at": "2026-12-29T10:20:40Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Konate on Liverpool exit and wanting to become best in the world",
-   "at": "2026-12-29T10:20:30Z",
    "status": "encolada"
   },
   {
@@ -10992,6 +11013,26 @@
    "title": "\"He notado mucha exageración hacia mí; no soy una superestrella como Lamine Yamal\"",
    "at": "2026-12-31T10:10:46Z",
    "status": "descartada"
+  },
+  {
+   "title": "Encuesta Olé: así votó la redacción",
+   "at": "2026-12-31T10:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los elegidos de Olé: Boca arrasó en la votación de la redacción, asomó River, el gol del año y más",
+   "at": "2026-12-31T10:20:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Paredes es “Rey de América” y Gustavo Gómez queda segundo",
+   "at": "2026-12-31T10:20:38Z",
+   "status": "encolada"
+  },
+  {
+   "title": "Paredes es “Rey de América” y Gustavo Gómez queda segundo",
+   "at": "2026-12-31T10:20:35Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
