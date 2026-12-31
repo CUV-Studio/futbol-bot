@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T20:01:17Z",
+ "updated_at": "2026-12-31T20:11:28Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T20:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.061701,
+  "ia_costo_lista_usd": 0.062509,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 69
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -3416,7 +3416,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "SKIPPED",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -5700,19 +5700,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22837-ZluBtHzbxd/aP7COv6uekqHPk/8\"",
-   "modified": "Thu, 31 Dec 2026 19:59:59 GMT",
+   "etag": "W/\"231c6-JmT/r9B9lg7+Iwbo5xNVqnWLPmg\"",
+   "modified": "Thu, 31 Dec 2026 20:07:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2331-Ni4fwyYiI7tt+5Ro590hJ7fQ8Rk\"",
+   "etag": "W/\"2331-/CX5vINwhASF3T3LOlmsnsA7rLs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "marca": {
@@ -5720,7 +5720,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "as": {
@@ -5728,7 +5728,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "espn": {
@@ -5744,7 +5744,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "as_int": {
@@ -5752,7 +5752,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5760,7 +5760,7 @@
    "modified": "Thu, 31 Dec 2026 20:00:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "bbc": {
@@ -5768,31 +5768,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"e18b-802yLSSn48PhXH9gxHbWa/jQuBg\"",
-   "modified": "Thu, 31 Dec 2026 19:59:20 GMT",
+   "etag": "W/\"eb1a-4nz7BF1yH7j56ou9qJOMP20agl0\"",
+   "modified": "Thu, 31 Dec 2026 20:11:03 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89548-EaaCEN8qACE2WtWU0VhFOUv5y6c\"",
-   "modified": "Thu, 31 Dec 2026 19:54:36 GMT",
+   "etag": "W/\"89548-Vn+Fo1lKokouZkbb2XWi3T+wEw8\"",
+   "modified": "Thu, 31 Dec 2026 20:08:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:00:39Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 200,
+   "fail_count": 201,
    "status": "degraded",
-   "last_try_at": "2026-12-31T19:10:57Z",
+   "last_try_at": "2026-12-31T20:11:23Z",
    "alerted": false
   }
  },
@@ -6228,7 +6228,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 42,
+    "clasificacion": 43,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -7966,36 +7966,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "De Zerbi le había criticado en la previa y en el 4′ marca gol: ojo a la celebración de Marmoush y la cara de su ténico",
-   "at": "2026-12-29T20:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La incógnita que condiciona el once de Simeone ante el Rayo Vallecano",
-   "at": "2026-12-29T20:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Everton - Manchester City, en directo",
-   "at": "2026-12-29T20:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se confirma la decisión de Maresca sobre el criticado Donnarumma",
-   "at": "2026-12-29T20:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aston Villa vs. Liverpool, por la Premier League: horario, posibles formaciones y dónde ver en vivo",
-   "at": "2026-12-29T20:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Man City's Donnarumma dropped for Everton game",
-   "at": "2026-12-29T20:10:32Z",
-   "status": "descartada"
-  },
   {
    "title": "Cómo se jugará la nueva copa internacional que tendrá a Boca en su primera edición",
    "at": "2026-12-29T20:20:52Z",
@@ -11145,6 +11115,21 @@
    "title": "El club de Brasil que quiere llevarse a Nahuel Losada, arquero de Lanús",
    "at": "2026-12-31T20:00:41Z",
    "status": "descartada"
+  },
+  {
+   "title": "Everton to open talks with Espanyol striker Fernandez",
+   "at": "2026-12-31T20:11:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Black football pioneer Stacey dies aged 82",
+   "at": "2026-12-31T20:11:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Claudio Núñez vuelve al fútbol paraguayo y se suma a Sportivo Luqueño",
+   "at": "2026-12-31T20:11:23Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -11977,6 +11962,29 @@
     "published": "2026-12-31T18:41:56Z",
     "trusted": false,
     "weight": 1.0
+   }
+  },
+  {
+   "title": "Claudio Núñez vuelve al fútbol paraguayo y se suma a Sportivo Luqueño",
+   "at": "2026-12-31T20:11:23Z",
+   "feeds": [
+    "abc_deportes"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Claudio Núñez",
+    "Sportivo Luqueño"
+   ],
+   "item": {
+    "feed": "abc_deportes",
+    "title": "Claudio Núñez vuelve al fútbol paraguayo y se suma a Sportivo Luqueño",
+    "link": "https://www.abc.com.py/deportes/futbol/sportivo-luqueno/2026/12/31/claudio-nunez-vuelve-al-futbol-paraguayo-y-se-suma-a-sportivo-luqueno/",
+    "canonical": "https://www.abc.com.py/deportes/futbol/sportivo-luqueno/2026/12/31/claudio-nunez-vuelve-al-futbol-paraguayo-y-se-suma-a-sportivo-luqueno",
+    "summary": "",
+    "published": "2026-12-31T20:03:37Z",
+    "trusted": false,
+    "weight": 1.2
    }
   }
  ],
