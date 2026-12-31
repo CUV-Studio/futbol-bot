@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T21:30:39Z",
+ "updated_at": "2026-12-31T21:40:33Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T20:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.065042,
+  "ia_costo_lista_usd": 0.065837,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 73
+  "news_classified": 74
  },
  "tasks": {
   "maintenance": {
@@ -5599,19 +5599,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"231c6-PKFwlqOnYhneeeFS7q91QwMkc1s\"",
-   "modified": "Thu, 31 Dec 2026 21:28:35 GMT",
+   "etag": "W/\"231c6-iJlacVCrgFzWKcxu72O8N0fffhY\"",
+   "modified": "Thu, 31 Dec 2026 21:40:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2541-kgA57aau5zOm7CHgKGSDZiIZEpo\"",
+   "etag": "W/\"256e-XZtJeLP2eLB3V2krVazEE1kBGQQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "marca": {
@@ -5619,7 +5619,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "as": {
@@ -5627,7 +5627,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "espn": {
@@ -5643,7 +5643,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "as_int": {
@@ -5651,7 +5651,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5659,7 +5659,7 @@
    "modified": "Thu, 31 Dec 2026 20:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "bbc": {
@@ -5667,23 +5667,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-ivsbDfEjg4EDy5rmvt++52yb9Co\"",
-   "modified": "Thu, 31 Dec 2026 21:27:27 GMT",
+   "etag": "W/\"eb1a-6lzQ0xX6NMKr/Q1G8NdcPoujOzw\"",
+   "modified": "Thu, 31 Dec 2026 21:39:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89890-iQWXUvTL+MBP9AnPToZbtDzwKa4\"",
-   "modified": "Thu, 31 Dec 2026 21:27:31 GMT",
+   "etag": "W/\"89aa8-TXfdVXejKORtwN+Yiit7u/UGhBA\"",
+   "modified": "Thu, 31 Dec 2026 21:40:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:30:35Z",
+   "last_try_at": "2026-12-31T21:40:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -6127,7 +6127,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 46,
+    "clasificacion": 47,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -7865,16 +7865,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "¿Cambio en la portería del City? Donnarumma suplente tras sus pifias y un ex de LaLiga hace esta locura",
-   "at": "2026-12-29T21:30:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Caos en Somalia: disparos entre hinchas, un muerto en el campo de juego y partido suspendido",
-   "at": "2026-12-29T21:30:37Z",
-   "status": "descartada"
-  },
   {
    "title": "El Atlético gana una batalla económica a Real Madrid y Barça, pero aún no la traduce en títulos",
    "at": "2026-12-29T21:40:43Z",
@@ -10948,6 +10938,16 @@
   {
    "title": "De Talleres a Europa: la joya argentina de 17 años que vale 15 millones de euros",
    "at": "2026-12-31T21:30:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Otro adiós: Marchesin se despidió de Boca con un emotivo posteo",
+   "at": "2026-12-31T21:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los saludos de los jugadores de River para despedir el 2026",
+   "at": "2026-12-31T21:40:29Z",
    "status": "descartada"
   }
  ],
