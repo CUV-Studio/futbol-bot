@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T12:30:49Z",
+ "updated_at": "2026-12-31T12:40:44Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T12:20:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.022859,
+  "ia_costo_lista_usd": 0.023627,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 34
+  "news_classified": 35
  },
  "tasks": {
   "maintenance": {
@@ -5507,19 +5507,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a12e-kJQphXF7N4pC0A9e/9JcHz8hGfw\"",
-   "modified": "Thu, 31 Dec 2026 12:28:27 GMT",
+   "etag": "W/\"2803d-1XTDVCrJGKwfCLldMl36dkxEyaE\"",
+   "modified": "Thu, 31 Dec 2026 12:40:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"232e-SP17+VK66VK5kmryoOZT3fRO+JQ\"",
+   "etag": "W/\"232e-U/mYQQshW+byEHoheplqda+0854\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "marca": {
@@ -5527,15 +5527,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"da29-cpowP8vNRakDrd7OMiiReRXgWhs\"",
+   "etag": "W/\"da35-gTcr0ExWTFWJ+crvfv1pbj+h9S4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "espn": {
@@ -5551,7 +5551,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "as_int": {
@@ -5559,15 +5559,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a0db4bdbb7b0010033b0d52a6eb533f9\"",
-   "modified": "Thu, 31 Dec 2026 12:00:09 GMT",
+   "etag": "W/\"8d34429d88314b085b09a378013c2e70\"",
+   "modified": "Thu, 31 Dec 2026 12:30:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "bbc": {
@@ -5575,23 +5575,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"104b0-7kFveaqvkODJErYxUAHKOnsGdOY\"",
-   "modified": "Thu, 31 Dec 2026 12:29:07 GMT",
+   "etag": "W/\"104b0-QTTjFrr078mh77v7D4XjyJ6FeGM\"",
+   "modified": "Thu, 31 Dec 2026 12:40:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b61e-Kbn2VQdYkLyLhc+7CHX/5ToTwZU\"",
-   "modified": "Thu, 31 Dec 2026 12:29:13 GMT",
+   "etag": "W/\"8b61e-nzB8I2umJYypONbM5h00c8HUKFw\"",
+   "modified": "Thu, 31 Dec 2026 12:35:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:30:44Z",
+   "last_try_at": "2026-12-31T12:40:38Z",
    "alerted": false
   },
   "apf_news": {
@@ -6035,7 +6035,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 13,
+    "clasificacion": 14,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -7774,46 +7774,6 @@
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
   {
-   "title": "Alcaraz, Sinner y las lesiones; Zverev, número uno",
-   "at": "2026-12-29T12:30:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Jugó en Central, Huracán y Barracas y es el segundo refuerzo de Madryn para el histórico debut en Primera",
-   "at": "2026-12-29T12:30:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Brasileirao cambiará de nombre en medio de una reestructuración de la CBF",
-   "at": "2026-12-29T12:30:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "River, hoy EN VIVO: lo último del mercado de pases y más noticias del martes 29 de diciembre",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis ajusticia al PSG y se medirá al Real Madrid en la final",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Thiago Pitarch protagoniza el entreno del Racing",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Exigente mes de enero para el Levante, con el derbi y el Real Madrid para empezar",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Para verlo en bucle: Pavlin Zlatkov, del Real Madrid, hace la tijereta del año",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
    "title": "Un baño de masas para volver a la acción",
    "at": "2026-12-29T12:40:40Z",
    "status": "descartada"
@@ -7821,21 +7781,6 @@
   {
    "title": "\"Es un sueño cumplido jugar mi primer derbi contra el Valencia\"",
    "at": "2026-12-29T12:40:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La tienda de los milagros",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las ausencias y las novedades del Barça en la sesión a puerta abierta",
-   "at": "2026-12-29T12:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tres rivales directos y dos de Champions League esperan al Elche",
-   "at": "2026-12-29T12:40:36Z",
    "status": "descartada"
   },
   {
@@ -11066,6 +11011,41 @@
   {
    "title": "Montevideo, Messi y Córdoba en 16 días: River y un enero 2027 súper intenso",
    "at": "2026-12-31T12:30:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sonia Bermúdez pide a 2027 \"la segunda estrella\" para España",
+   "at": "2026-12-31T12:40:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Atlético despide el año con buen ambiente y con el Cholo como un jugador más",
+   "at": "2026-12-31T12:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Gorosabel, opción que gusta en el Sevilla para el lateral derecho",
+   "at": "2026-12-31T12:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Betis cierra el año con tres novedades y pendiente de Lo Celso",
+   "at": "2026-12-31T12:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real cierra 2026 en Zubieta con el último entrenamiento, también sin Ochieng",
+   "at": "2026-12-31T12:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "García Pimienta no tiene constancia de una salida de Sergio Arribas",
+   "at": "2026-12-31T12:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Simeone cierra 2026 con las buenas noticias de Sorloth y Lookman",
+   "at": "2026-12-31T12:40:38Z",
    "status": "descartada"
   }
  ],
