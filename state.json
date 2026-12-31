@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T15:40:47Z",
+ "updated_at": "2026-12-31T15:50:45Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T14:11:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.037185,
+  "ia_costo_lista_usd": 0.037933,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 53
+  "news_classified": 54
  },
  "tasks": {
   "maintenance": {
@@ -5667,19 +5667,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"257b2-3OdZccEKRtKgO/QvvlMLv0rAsVY\"",
-   "modified": "Thu, 31 Dec 2026 15:39:28 GMT",
+   "etag": "W/\"257b2-hK/Ot7625bSHVRZ4btRDZlVx6Xk\"",
+   "modified": "Thu, 31 Dec 2026 15:46:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2350-iJXUprd2kOI4MTj1C58m78Rogco\"",
+   "etag": "W/\"2367-W9laSTla71ztBj0Tv+w9uLeS+qQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "marca": {
@@ -5687,15 +5687,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d920-/Tr6+PMeLwuY7P8PK7ZEECWuYtU\"",
+   "etag": "W/\"d921-K9cMrBtZGJfnz1g1UnotpoKn4jg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "espn": {
@@ -5711,7 +5711,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "as_int": {
@@ -5719,7 +5719,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5727,7 +5727,7 @@
    "modified": "Thu, 31 Dec 2026 15:30:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "bbc": {
@@ -5735,23 +5735,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10571-NUPLd1RKReuEYWPv14GDT8wP76c\"",
-   "modified": "Thu, 31 Dec 2026 15:40:39 GMT",
+   "etag": "W/\"11082-qEMoHtmktSVIgOs2sbliWoNyPNU\"",
+   "modified": "Thu, 31 Dec 2026 15:50:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"943ce-USsbSGt4b4IVmSOa+9wgkrmVG/0\"",
-   "modified": "Thu, 31 Dec 2026 15:38:25 GMT",
+   "etag": "W/\"92735-Mxwv0dmc878v+FNVhqIZyXMvdmE\"",
+   "modified": "Thu, 31 Dec 2026 15:50:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T15:40:37Z",
+   "last_try_at": "2026-12-31T15:50:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -6195,7 +6195,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 31,
+    "clasificacion": 32,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -7954,11 +7954,6 @@
   {
    "title": "Los jugadores de Racing que vuelven de préstamos y sobre quiénes Barros Schelotto pondrá especial atención",
    "at": "2026-12-29T15:50:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético de Madrid recupera a Julián Álvarez: ¿vuelve de arranque ante el Rayo Vallecano?",
-   "at": "2026-12-29T15:50:38Z",
    "status": "descartada"
   },
   {
@@ -11159,6 +11154,11 @@
   {
    "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
    "at": "2026-12-31T15:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Inhibido, pero planeando a futuro: el posible fichaje de Olimpia",
+   "at": "2026-12-31T15:50:40Z",
    "status": "descartada"
   }
  ],
