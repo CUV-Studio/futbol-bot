@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T22:40:59Z",
+ "updated_at": "2026-12-31T22:50:33Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 5,
@@ -427,238 +427,6 @@
   }
  },
  "jobs": {
-  "POST:10002494177": {
-   "dedupe_key": "POST:10002494177",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-29T22:40:51Z",
-   "updated_at": "2026-12-29T22:41:45Z",
-   "title": "Hull City 0-5 Leeds United",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-30T03:40:41Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Leeds United 5-0 Hull City",
-      "cuerpo": "Goleada contundente como visitante por la Fecha 18 de la English Premier League en The MKM Stadium.",
-      "dato_destacado": "0-5"
-     },
-     {
-      "titulo": "Los goles del triunfo",
-      "cuerpo": "Calvert-Lewin abrió la cuenta de penal y la visita liquidó con tantos de Justin y Elvedi en el primer tiempo.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Leeds dominó las llegadas",
-      "cuerpo": "El equipo visitante registró 4 tiros al arco frente a 1 intento de Hull City durante el encuentro.",
-      "dato_destacado": "4-1"
-     },
-     {
-      "titulo": "Así marcha la tabla",
-      "cuerpo": "Arsenal lidera la competencia con 38 puntos, seguido por Manchester City con 34 unidades.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.",
-    "hashtags": [
-     "PremierLeague",
-     "LeedsUnited",
-     "HullCity",
-     "FútbolInglés",
-     "CalvertLewin"
-    ],
-    "datos_usados": [
-     "Hull City 0 - 5 Leeds United",
-     "Fecha 18 English Premier League",
-     "The MKM Stadium",
-     "Gol de penal de Dominic Calvert-Lewin al minuto 5",
-     "Gol de James Justin al minuto 37",
-     "Gol de Nico Elvedi con asistencia de Sean Longstaff al minuto 40",
-     "Tiros al arco: 1 para Hull City y 4 para Leeds United",
-     "Arsenal puntero con 38 puntos y Manchester City segundo con 34 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494177,
-    "status": "FT",
-    "kickoff_utc": "2026-12-29T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "martes 29/12",
-    "date_py": "2026-12-29",
-    "venue": "The MKM Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133617,
-     "name": "Hull City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
-    },
-    "away": {
-     "id": 133635,
-     "name": "Leeds United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
-    },
-    "goals": {
-     "home": 0,
-     "away": 5
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "5",
-      "type": "penalty",
-      "player": "Dominic Calvert-Lewin",
-      "team": "away"
-     },
-     {
-      "minute": "37",
-      "type": "goal",
-      "player": "James Justin",
-      "team": "away"
-     },
-     {
-      "minute": "40",
-      "type": "goal",
-      "player": "Nico Elvedi",
-      "team": "away",
-      "assist": "Sean Longstaff"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "25",
-      "player": "Sorba Thomas",
-      "team": "home"
-     }
-    ],
-    "stats": [
-     {
-      "label": "Tiros al arco",
-      "home": "1",
-      "away": "4",
-      "home_num": 1.0,
-      "away_num": 4.0
-     }
-    ],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 38,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 34,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 33,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 30,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Aston Villa",
-      "team_id": 133601,
-      "points": 28,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "stats",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #LeedsUnited #HullCity #FútbolInglés #CalvertLewin\n\n📷 Foto (editada): dom fellowes from UK (CC BY 2.0) · Wikimedia Commons",
-   "caption_fb": "Leeds United venció 5-0 a Hull City como visitante con valla invicta y goleada contundente.\nDominic Calvert-Lewin 5' (penal), James Justin 37' y Nico Elvedi 40' marcaron los goles del encuentro.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #LeedsUnited #HullCity\n\n📷 Foto (editada): dom fellowes from UK (CC BY 2.0) · Wikimedia Commons",
-   "ref": "72A5",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494177/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/1-1798584057.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/2-1798584059.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/3-1798584060.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494177/4-1798584062.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18141232234651712",
-    "18141232252651712",
-    "18141232270651712",
-    "18141232291651712"
-   ],
-   "ig_container": "18141232315651712",
-   "ig_media_id": "18108982190290081",
-   "ig_permalink": "https://www.instagram.com/p/DhjLIJ2jSkN/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-29T22:41:29Z",
-   "ig_attempts_date_py": "2026-12-29",
-   "fb_post_id": "1435915626279603_122109964497581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-29T22:41:37Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18174410650473220",
-   "story_at": "2026-12-29T22:42:01Z",
-   "approval": "AUTO",
-   "approval_token": "72a578362993",
-   "approval_msg_id": 2047,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-29T22:41:04Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "POST:10002494173": {
    "dedupe_key": "POST:10002494173",
    "pillar": "POST_PARTIDO",
@@ -5381,19 +5149,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22eb7-urIqfXQKbjK2Q3EEbdrWwAC3CJY\"",
-   "modified": "Thu, 31 Dec 2026 22:33:15 GMT",
+   "etag": "W/\"22eb7-7JCa1S1/02PS9p+sXn8Na9LFYFM\"",
+   "modified": "Thu, 31 Dec 2026 22:49:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-9+6yFNaMmEie7NBr8YHNoMAz+MM\"",
+   "etag": "W/\"24e7-4xcXDF16x8yFOmDJby5/DWl4x30\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "marca": {
@@ -5401,7 +5169,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "as": {
@@ -5409,7 +5177,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "espn": {
@@ -5425,7 +5193,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "as_int": {
@@ -5433,7 +5201,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5441,7 +5209,7 @@
    "modified": "Thu, 31 Dec 2026 20:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "bbc": {
@@ -5449,23 +5217,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-7GsFQHImKoQ0wu/p6ueivF4ivZE\"",
-   "modified": "Thu, 31 Dec 2026 22:37:24 GMT",
+   "etag": "W/\"eb1a-W8dNWUfUIQtJnSrv1dKyAqPNxks\"",
+   "modified": "Thu, 31 Dec 2026 22:48:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b50b-gK0njMG8dc4hQAeeWq6/Q36cA6M\"",
-   "modified": "Thu, 31 Dec 2026 22:40:41 GMT",
+   "etag": "W/\"8b50b-U4wxHZDJoA7mTLQIiQXEqlPrQpQ\"",
+   "modified": "Thu, 31 Dec 2026 22:47:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T22:40:56Z",
+   "last_try_at": "2026-12-31T22:50:31Z",
    "alerted": false
   },
   "apf_news": {
