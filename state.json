@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T17:00:58Z",
+ "updated_at": "2026-12-31T17:10:41Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T14:11:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.047599,
+  "ia_costo_lista_usd": 0.048414,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 58
+  "news_classified": 59
  },
  "tasks": {
   "maintenance": {
@@ -5793,19 +5793,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"24b8f-omVO96Ah9UEejZ5XKOMNhOS39S8\"",
-   "modified": "Thu, 31 Dec 2026 16:58:39 GMT",
+   "etag": "W/\"24b8f-hj3M7xtFm+8WygRXgunvU6nib6w\"",
+   "modified": "Thu, 31 Dec 2026 17:08:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"269f-HTbHQ25Siai7gkiTtbxjyZkAc0U\"",
+   "etag": "W/\"269f-etEYPGx4PSuvWKm9gJ+wcc09aBg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "marca": {
@@ -5813,15 +5813,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d86e-K3TusfFwHeVWNGGhjABTc+0HgO8\"",
+   "etag": "W/\"d873-KSF7zKU4PE5RXFyOLnprLpOsXdA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "espn": {
@@ -5837,7 +5837,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "as_int": {
@@ -5845,15 +5845,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"23e583d58366919af0d74924bd04e2c5\"",
-   "modified": "Thu, 31 Dec 2026 16:30:09 GMT",
+   "etag": "W/\"6a5b44edc09142e98c78c204b1aa5df4\"",
+   "modified": "Thu, 31 Dec 2026 17:00:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "bbc": {
@@ -5861,23 +5861,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1027e-7hR+aTtnpwPFXOKuxrr+zJgzPrg\"",
-   "modified": "Thu, 31 Dec 2026 16:59:53 GMT",
+   "etag": "W/\"1027e-BvW3psM2ywaAfu0WzmX2tB4DJmU\"",
+   "modified": "Thu, 31 Dec 2026 17:09:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e67a-jRyQ58K9q+yLro0nRESskEwlU5o\"",
-   "modified": "Thu, 31 Dec 2026 16:59:11 GMT",
+   "etag": "W/\"8e6cf-wQa5rKoion1asfzvERNMfrR8Da8\"",
+   "modified": "Thu, 31 Dec 2026 17:06:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:00:45Z",
+   "last_try_at": "2026-12-31T17:10:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -6321,7 +6321,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 35,
+    "clasificacion": 36,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -8051,16 +8051,6 @@
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "Jugador de fútbol australiano fallece en accidente de barco",
-   "at": "2026-12-29T17:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El mensaje que compartió la AFA de cara al 2027",
-   "at": "2026-12-29T17:10:34Z",
-   "status": "descartada"
-  },
   {
    "title": "LeBron James: los 42 años del “Rey”",
    "at": "2026-12-29T17:21:50Z",
@@ -11269,6 +11259,26 @@
   {
    "title": "La línea del tiempo de River en el 2026: de la renuncia de Gallardo a ganar dos títulos en siete días con Ponzio",
    "at": "2026-12-31T17:00:49Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Acuerdo entre el Valencia y la Roma para la cesión de Dovbyk",
+   "at": "2026-12-31T17:10:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Everton aiming to have new owners by summer 2027",
+   "at": "2026-12-31T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Djené cumple 35 años con su futuro en el Getafe por resolver",
+   "at": "2026-12-31T17:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Tres futbolistas del Barça, en el Top10 de los mejores del mundo",
+   "at": "2026-12-31T17:10:37Z",
    "status": "descartada"
   }
  ],
