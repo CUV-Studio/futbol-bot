@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T13:20:41Z",
+ "updated_at": "2026-12-31T13:30:36Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T12:20:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.026237,
+  "ia_costo_lista_usd": 0.027012,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 39
+  "news_classified": 40
  },
  "tasks": {
   "maintenance": {
@@ -5507,19 +5507,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28d83-8psayi3odKilMS9eewbI3Z45X4o\"",
-   "modified": "Thu, 31 Dec 2026 13:14:38 GMT",
+   "etag": "W/\"2792c-IhGXDOiMsR/39LjlrIU77W74O8k\"",
+   "modified": "Thu, 31 Dec 2026 13:28:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23ee-ypKdn722kx/MvOwikUkJ1vd4MrY\"",
+   "etag": "W/\"240e-/1KJXaIARD74hIqrxv/+g1fikdI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "marca": {
@@ -5527,15 +5527,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d916-OLN5q1vxSNLel6AFj4IOjyHActE\"",
+   "etag": "W/\"d939-g9+xzLEajwjmMtd9T91x4VE8MaM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "espn": {
@@ -5551,15 +5551,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3fb9-q631R3ml91PF3DoAgovOYVATmOY\"",
+   "etag": "W/\"406c-zwCbotbWxihdZknBlcfGcoYW1Tc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5567,7 +5567,7 @@
    "modified": "Thu, 31 Dec 2026 13:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5575,23 +5575,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"111f6-lNlCLualOH7QswSXT4aWTw0Z8iM\"",
-   "modified": "Thu, 31 Dec 2026 13:20:39 GMT",
+   "etag": "W/\"111f6-gpQBvrQZX8hLG7/F7uZ834uHiD0\"",
+   "modified": "Thu, 31 Dec 2026 13:29:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f294-m5S0lnmXFC6cy5dC5GZ6KvlqXsk\"",
-   "modified": "Thu, 31 Dec 2026 13:17:24 GMT",
+   "etag": "W/\"8f294-DLBBcEeSDZgNqBaXhseVe1Y87x0\"",
+   "modified": "Thu, 31 Dec 2026 13:28:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:20:36Z",
+   "last_try_at": "2026-12-31T13:30:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -6035,7 +6035,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 17,
+    "clasificacion": 18,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -7773,11 +7773,6 @@
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "Papu Gómez: \"Nico Paz es el futuro de la Selección\" y \"poco probable ver a otro como Messi\"",
-   "at": "2026-12-29T13:20:42Z",
-   "status": "descartada"
-  },
   {
    "title": "Márquez se retira con su 10º título, en año glorioso del motociclismo español",
    "at": "2026-12-29T13:30:44Z",
@@ -11032,6 +11027,26 @@
    "title": "Insólito: Real Madrid abrió la práctica al público y una de sus figuras terminó lesionada",
    "at": "2026-12-31T13:20:36Z",
    "status": "pendiente"
+  },
+  {
+   "title": "Abel Ferreira es el “Rey de América”",
+   "at": "2026-12-31T13:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Surrealista lo sucedido en Japón: un técnico saca un dibujo de una palmera en pleno partido y vean lo que sucede",
+   "at": "2026-12-31T13:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El interés de River por Montoro y la bomba de Vélez contra Botafogo: \"Ese club nos estafó\"",
+   "at": "2026-12-31T13:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arbeloa tensa la cuerda",
+   "at": "2026-12-31T13:30:33Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
