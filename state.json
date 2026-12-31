@@ -3535,13 +3535,13 @@
   "NEWS:0929ea6b29e3dbdeb29ac807710bafb5af9bb2f5": {
    "dedupe_key": "NEWS:0929ea6b29e3dbdeb29ac807710bafb5af9bb2f5",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-31T11:04:35Z",
-   "updated_at": "2026-12-31T11:04:40Z",
+   "updated_at": "2026-12-31T11:10:58Z",
    "title": "Paredes es “Rey de América” y Gustavo Gómez queda segundo",
    "priority_score": 75,
    "high": false,
-   "expires_at": "2026-12-31T16:16:01Z",
+   "expires_at": "2026-12-31T17:10:47Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -3614,14 +3614,18 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18141701641651712",
+    "18141701659651712",
+    "18141701680651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-31",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3633,11 +3637,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "93e81f9bbb80",
    "approval_msg_id": 2173,
    "approval_sent_at": "2026-12-31T11:04:47Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-31T11:10:47Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -12208,7 +12212,7 @@
    "last": "2026-12-30"
   }
  },
- "tg_update_offset": 960378690,
+ "tg_update_offset": 960378691,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12450,7 +12454,7 @@
    "otro": 16
   },
   "persona": {
-   "ok": 14,
+   "ok": 15,
    "foto": 1,
    "otro": 2
   },
