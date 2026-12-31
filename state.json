@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T23:00:57Z",
+ "updated_at": "2026-12-31T23:10:47Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 5,
@@ -427,187 +427,6 @@
   }
  },
  "jobs": {
-  "POST:10002494173": {
-   "dedupe_key": "POST:10002494173",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-29T23:03:01Z",
-   "updated_at": "2026-12-29T23:03:42Z",
-   "title": "Everton 0-0 Manchester City",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-30T04:40:39Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Everton 0 - 0 Manchester City",
-      "cuerpo": "Empate sin goles en el Hill Dickinson Stadium por la Fecha 18.",
-      "dato_destacado": "0-0"
-     },
-     {
-      "titulo": "Así quedó la tabla",
-      "cuerpo": "Manchester City quedó en el puesto 2 con 34 puntos tras 17 partidos.",
-      "dato_destacado": "Puesto 2"
-     }
-    ],
-    "caption": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.",
-    "hashtags": [
-     "ManchesterCity",
-     "Everton",
-     "PremierLeague",
-     "FútbolInglés",
-     "Inglaterra"
-    ],
-    "datos_usados": [
-     "Everton 0 - 0 Manchester City",
-     "Estadio Hill Dickinson Stadium",
-     "Manchester City puesto 2 con 34 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494173,
-    "status": "FT",
-    "kickoff_utc": "2026-12-29T20:15:00Z",
-    "hora_py": "17:15",
-    "fecha_py": "martes 29/12",
-    "date_py": "2026-12-29",
-    "venue": "Hill Dickinson Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133615,
-     "name": "Everton",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-    },
-    "away": {
-     "id": 133613,
-     "name": "Manchester City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-    },
-    "goals": {
-     "home": 0,
-     "away": 0
-    },
-    "penalties": null,
-    "women": false,
-    "events": [],
-    "yellows": [
-     {
-      "minute": "23",
-      "player": "Jérémy Doku",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 38,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 34,
-      "played": 17,
-      "highlight": true
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 33,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 30,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Aston Villa",
-      "team_id": 133601,
-      "points": 28,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #Everton #PremierLeague #FútbolInglés #Inglaterra",
-   "caption_fb": "Everton 0 - 0 Manchester City en la Premier League. El encuentro terminó sin emociones en el Hill Dickinson Stadium.\nManchester City quedó en el puesto 2 con 34 puntos tras 17 partidos jugados.\n\n🔖 Guardalo para la charla de la semana.\n\n#ManchesterCity #Everton #PremierLeague",
-   "ref": "AE03",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494173/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494173/slide_2.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494173/1-1798585384.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494173/2-1798585385.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18141237655651712",
-    "18141237676651712"
-   ],
-   "ig_container": "18141237703651712",
-   "ig_media_id": "17917109325669897",
-   "ig_permalink": "https://www.instagram.com/p/DhjNpDFD4GO/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-29T23:03:27Z",
-   "ig_attempts_date_py": "2026-12-29",
-   "fb_post_id": "1435915626279603_122109967269581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-29T23:03:36Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18087199337441754",
-   "story_at": "2026-12-30T03:00:55Z",
-   "approval": "AUTO",
-   "approval_token": "ae036294fa6c",
-   "approval_msg_id": 2049,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-29T23:03:07Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "RELATO:ronaldinho-casi-united-2003:2026-12-29": {
    "dedupe_key": "RELATO:ronaldinho-casi-united-2003:2026-12-29",
    "pillar": "HISTORIA_DATO",
@@ -5149,19 +4968,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"22eb7-hcgyT6U7J/noowgm6z4FW5xNfn4\"",
-   "modified": "Thu, 31 Dec 2026 22:58:15 GMT",
+   "etag": "W/\"22eb7-pixhZdPiqyv7n4o7KD950P4CPGM\"",
+   "modified": "Thu, 31 Dec 2026 23:09:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-BoT9m21Ou5yQ2mNWWeO0uy5R6KM\"",
+   "etag": "W/\"24e7-gZxM8Xqa5/ixvtIwhp+CrY580hE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "marca": {
@@ -5169,7 +4988,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "as": {
@@ -5177,7 +4996,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "espn": {
@@ -5193,15 +5012,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"3f89-9g0kXO7w+dOfOjIH4iz0vuPx+fg\"",
+   "etag": "W/\"3f8a-bBSANu6pxN+5T5/PwqXcklhV1yg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5209,7 +5028,7 @@
    "modified": "Thu, 31 Dec 2026 20:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "bbc": {
@@ -5217,23 +5036,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-U9c4S/3aaX6+bPN5TEbk1k/CE7A\"",
-   "modified": "Thu, 31 Dec 2026 22:58:40 GMT",
+   "etag": "W/\"eb1a-VdUhCvFCE4qgeuvlM1WcLZR3pWA\"",
+   "modified": "Thu, 31 Dec 2026 23:10:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b50b-I6i2Ud9eCCDh7LNzd8OiawR51oY\"",
-   "modified": "Thu, 31 Dec 2026 22:57:36 GMT",
+   "etag": "W/\"8b02b-h4h7VoF6gNegvcx8mxgZ/b91B74\"",
+   "modified": "Thu, 31 Dec 2026 23:08:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T23:00:47Z",
+   "last_try_at": "2026-12-31T23:10:45Z",
    "alerted": false
   },
   "apf_news": {
@@ -7415,36 +7234,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Everton vs Manchester City, jornada 18 de Premier League",
-   "at": "2026-12-29T23:01:09Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diez años de prisión por amenazas a la familia de Di María",
-   "at": "2026-12-29T23:01:09Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Más de mil aficionados dan la bienvenida a Coudet",
-   "at": "2026-12-29T23:01:09Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Prestianni reina en Lisboa",
-   "at": "2026-12-29T23:01:13Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Everton left to rue missed chances in goalless draw against Man City",
-   "at": "2026-12-29T23:01:09Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Así queda la clasificación de la Premier tras empatar el Manchester City",
-   "at": "2026-12-29T23:01:09Z",
-   "status": "descartada"
-  },
   {
    "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
    "at": "2026-12-29T23:20:45Z",
