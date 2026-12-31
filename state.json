@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T11:11:14Z",
+ "updated_at": "2026-12-31T11:20:46Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T10:10:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.017421,
+  "ia_costo_lista_usd": 0.018157,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 25
+  "news_classified": 26
  },
  "tasks": {
   "maintenance": {
@@ -5485,24 +5485,41 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:0929ea6b29e3dbdeb29ac807710bafb5af9bb2f5",
+    "pilar": "NOTICIA",
+    "titulo": "Paredes es “Rey de América” y Gustavo Gómez queda segundo",
+    "r": "ok",
+    "at": "2026-12-31T11:10:47Z",
+    "ents": [
+     "leandro paredes",
+     "gustavo gomez"
+    ],
+    "feeds": [
+     "abc_deportes"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a0ed-C0bVuU3BLtvJ8vD5zQhq6/ONCAI\"",
-   "modified": "Thu, 31 Dec 2026 11:09:17 GMT",
+   "etag": "W/\"2a0ed-cCTkDMhS2Kswv3Q2Lr+DKCjZBqs\"",
+   "modified": "Thu, 31 Dec 2026 11:19:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2225-7Y2JWQ8sf0qmfXDbLySPfH9NHmg\"",
+   "etag": "W/\"2225-l3WFkQOsRZ2WDUs8hLM4lV+KFJc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "marca": {
@@ -5510,15 +5527,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d5d3-oapWAhmoB2dO0lGVaRTGuQEJBW0\"",
+   "etag": "W/\"d630-/hxjmjufeGnTenr/IjIkI4E3qTQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "espn": {
@@ -5534,7 +5551,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "as_int": {
@@ -5542,7 +5559,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5550,7 +5567,7 @@
    "modified": "Thu, 31 Dec 2026 11:00:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "bbc": {
@@ -5558,23 +5575,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-PlmwOlZGwX7G00+AIIm0/QpR78c\"",
-   "modified": "Thu, 31 Dec 2026 11:08:45 GMT",
+   "etag": "W/\"1046f-tpsnLimMUl/3WmrS9cenHRpHyTw\"",
+   "modified": "Thu, 31 Dec 2026 11:19:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8be30-MP47dRSZUFPfijmbfS2c0WqK2DA\"",
-   "modified": "Thu, 31 Dec 2026 11:10:46 GMT",
+   "etag": "W/\"8c5e7-qHH04mQW9R+Xolf7pFncK1r3Vus\"",
+   "modified": "Thu, 31 Dec 2026 11:19:53 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T11:11:12Z",
+   "last_try_at": "2026-12-31T11:20:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -6018,7 +6035,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 7,
+    "clasificacion": 8,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -7756,16 +7773,6 @@
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "Thiago Pitarch ya luce del Racing",
-   "at": "2026-12-29T11:20:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Montero, caso abierto",
-   "at": "2026-12-29T11:20:35Z",
-   "status": "descartada"
-  },
   {
    "title": "El milagro sin precedentes que necesita el Ceuta: solo un 22,85% de opciones de salvación",
    "at": "2026-12-29T11:30:46Z",
@@ -11045,6 +11052,11 @@
    "title": "Los Celtics encadenan 13 victorias y los Warriors sobreviven sin Curry",
    "at": "2026-12-31T11:11:14Z",
    "status": "descartada"
+  },
+  {
+   "title": "¡Qué fantasía! El golazo de Mbappé en plena guerra de goles con Brahim que dejó a muchos en shock en Valdebebas",
+   "at": "2026-12-31T11:20:43Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11975,28 +11987,6 @@
  },
  "pedidos_investigar": {},
  "fotos_pendientes": {
-  "2070": {
-   "files": [
-    {
-     "file_id": "AgACAgEAAxkBAAIIFms05m4RwrcfFz1XhFvczmrUuRv3AAKeDWsbuSGpRUtZngOtXWaFAQADAgADeQADPQQ",
-     "file_unique_id": "AQADng1rG7khqUV-",
-     "file_size": 142525,
-     "width": 960,
-     "height": 1280
-    }
-   ],
-   "file": {
-    "file_id": "AgACAgEAAxkBAAIIFms05m4RwrcfFz1XhFvczmrUuRv3AAKeDWsbuSGpRUtZngOtXWaFAQADAgADeQADPQQ",
-    "file_unique_id": "AQADng1rG7khqUV-",
-    "file_size": 142525,
-    "width": 960,
-    "height": 1280
-   },
-   "group": "",
-   "at": "2026-12-30T11:14:19Z",
-   "credit": "",
-   "pedida": "2069"
-  },
   "2081": {
    "files": [
     {
