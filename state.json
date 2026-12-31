@@ -3654,13 +3654,13 @@
   "NEWS:c297078237e9c94997f946499467a3a6dfde3f23": {
    "dedupe_key": "NEWS:c297078237e9c94997f946499467a3a6dfde3f23",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2026-12-31T17:41:49Z",
-   "updated_at": "2026-12-31T17:41:53Z",
+   "updated_at": "2026-12-31T17:50:37Z",
    "title": "Fichaje de fin de año en el Madrid",
    "priority_score": 85,
    "high": false,
-   "expires_at": "2026-12-31T23:10:08Z",
+   "expires_at": "2026-12-31T23:50:26Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -3733,14 +3733,18 @@
    ],
    "collaborators": [],
    "collab_dropped": false,
-   "ig_children": [],
+   "ig_children": [
+    "18141822979651712",
+    "18141823003651712",
+    "18141823033651712"
+   ],
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2026-12-31",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -3752,11 +3756,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "e9b8ec847fd8",
    "approval_msg_id": 2198,
    "approval_sent_at": "2026-12-31T17:42:01Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2026-12-31T17:50:26Z",
    "visual_source": "persona",
    "reject_reason": "",
    "reject_note": "",
@@ -12229,7 +12233,7 @@
    "last": "2026-12-30"
   }
  },
- "tg_update_offset": 960378694,
+ "tg_update_offset": 960378695,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -12479,7 +12483,7 @@
    "otro": 16
   },
   "persona": {
-   "ok": 15,
+   "ok": 16,
    "foto": 1,
    "otro": 2
   },
