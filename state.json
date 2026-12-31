@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T07:30:38Z",
+ "updated_at": "2026-12-31T07:40:57Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008771,
+  "ia_costo_lista_usd": 0.009537,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 14
+  "news_classified": 15
  },
  "tasks": {
   "maintenance": {
@@ -5353,19 +5353,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27897-cKrCUJgNYOjz5EU8nZ7nkXYYdiQ\"",
-   "modified": "Thu, 31 Dec 2026 07:30:27 GMT",
+   "etag": "W/\"27897-TGLBfRmpnEnIDCikggCK5xnteG0\"",
+   "modified": "Thu, 31 Dec 2026 07:36:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ad-3+q0xNw3X1mbw1utVBqtEqc1CVA\"",
+   "etag": "W/\"21ad-s8EPikUSeLxfZqsorDMT4/Miq94\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "marca": {
@@ -5373,15 +5373,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d2e0-eFOSE6q4obbrkKd5/Eo8avUQK7U\"",
+   "etag": "W/\"d21f-1vmlnmIHMS8xro/g2Ij4afJTSVg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "espn": {
@@ -5397,7 +5397,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "as_int": {
@@ -5405,15 +5405,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"6752b00c325dcd991483ba7464e89847\"",
-   "modified": "Thu, 31 Dec 2026 07:00:37 GMT",
+   "etag": "W/\"70a30fda1f32c2ce48f4cbf88682704b\"",
+   "modified": "Thu, 31 Dec 2026 07:30:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "bbc": {
@@ -5421,23 +5421,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-QAgqP2I//tKTwlyP2KL6D0vKO1c\"",
-   "modified": "Thu, 31 Dec 2026 07:30:38 GMT",
+   "etag": "W/\"1046f-Eina57Em/UWG0y2Q6LUaRw+UN0o\"",
+   "modified": "Thu, 31 Dec 2026 07:32:49 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ba03-IEV5R/zmWRdIjhXBkaZahVjKFHg\"",
-   "modified": "Thu, 31 Dec 2026 07:24:59 GMT",
+   "etag": "W/\"8ba03-qeMaD/iOjUQMBv4Aubv2C/q5Wlg\"",
+   "modified": "Thu, 31 Dec 2026 07:38:42 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T07:30:36Z",
+   "last_try_at": "2026-12-31T07:40:52Z",
    "alerted": false
   },
   "apf_news": {
@@ -5881,7 +5881,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 76,
+    "clasificacion": 77,
     "redaccion": 30,
     "audio": 2
    },
@@ -7607,26 +7607,6 @@
  },
  "publish_blocked_until": "2026-12-30T23:31:11Z",
  "recent_titles": [
-  {
-   "title": "\"La marca Athletic fue pionera hace 25 años\"",
-   "at": "2026-12-29T07:30:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Athletic de Terzic entrena los días de Nochevieja y Año Nuevo",
-   "at": "2026-12-29T07:30:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Ese es el problema que tiene ahora Vinicius\"",
-   "at": "2026-12-29T07:30:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "The amateur goalkeepers with millions of online fans",
-   "at": "2026-12-29T07:40:45Z",
-   "status": "descartada"
-  },
   {
    "title": "Un excapitán del Real Madrid se rinde a Lamine Yamal",
    "at": "2026-12-29T08:00:47Z",
@@ -10916,6 +10896,16 @@
    "title": "El Arsenal pone fin a 22 años de sequía en la Premier",
    "at": "2026-12-31T07:10:32Z",
    "status": "encolada"
+  },
+  {
+   "title": "Muniain hace un repaso de los entrenadores que tuvo en el Athletic",
+   "at": "2026-12-31T07:40:55Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Estremecedor relato de la mujer de Diógenes: \"No saltamos, nos arrojaron al mar\"",
+   "at": "2026-12-31T07:40:52Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
