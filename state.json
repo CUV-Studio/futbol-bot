@@ -2,46 +2,17 @@
  "schema_version": 1,
  "updated_at": "2026-12-31T02:50:44Z",
  "daily": {
-  "date_py": "2026-12-30",
-  "published_count": 8,
-  "published_high_post": 2,
-  "last_published_at": "2026-12-30T23:40:34Z",
+  "date_py": "2026-12-31",
+  "published_count": 0,
+  "published_high_post": 0,
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.107518,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [
-   {
-    "key": "NEWS:f1eebe0434af6c1a4cc50dc3ee0c211dfeee3037",
-    "reason": "redacción: NEWS:f1eebe0434af6c1a4cc50dc3ee0c211dfeee3037: se esperaban 5-10 hashtags y llegaron 4; nombres que no están en la fuente: Jugó"
-   },
-   {
-    "key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "MONITOR:cerro-porteno:fichajes:20261230",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:mineirazo-2014:2026-12-30",
-    "reason": "rechazado por el usuario"
-   },
-   {
-    "key": "HIST:paraguay-copa-america-2011:2026-12-30",
-    "reason": "caducado en cola"
-   },
-   {
-    "key": "NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c",
-    "reason": "redacción: NEWS:ba8f82a37a2a3d96cbd4a41bd107040adac5299c: nombres que no están en la fuente: Panorama"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 9,
-  "news_classified": 110
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -2861,7 +2832,7 @@
    "last_error": null,
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "AUTO",
@@ -5270,19 +5241,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27897-sjAQKzihDTNIKitI5R240DK0bX4\"",
-   "modified": "Thu, 31 Dec 2026 02:49:51 GMT",
+   "etag": "W/\"27897-5BOYmmWRXi387rQkyvYrpUcswPA\"",
+   "modified": "Thu, 31 Dec 2026 02:59:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ad-g69QO43OaXNd0PLL+b7dI78CY0g\"",
+   "etag": "W/\"21ad-oRy903QvMGbJKDnYc3wIITyJDoU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "marca": {
@@ -5290,7 +5261,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "as": {
@@ -5298,7 +5269,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "espn": {
@@ -5314,7 +5285,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "as_int": {
@@ -5322,15 +5293,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"532168e8278576eeb4fa83ca485d6d28\"",
-   "modified": "Thu, 31 Dec 2026 02:30:11 GMT",
+   "etag": "W/\"5ca45597e0d15b64bf621dc8b55501f0\"",
+   "modified": "Thu, 31 Dec 2026 03:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "bbc": {
@@ -5338,23 +5309,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-aU+2U9mXPNAJrtCB133LctuKyFw\"",
-   "modified": "Thu, 31 Dec 2026 02:48:22 GMT",
+   "etag": "W/\"1046f-JRTSmCV9pXUU0hpR7L7Ih1004aY\"",
+   "modified": "Thu, 31 Dec 2026 03:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"953ea-aFbAG5+2cLAnwjjefnk5MvnEtbA\"",
-   "modified": "Thu, 31 Dec 2026 02:48:52 GMT",
+   "etag": "W/\"953ea-OZjdqJKn75dldB30BV+xGWooO6w\"",
+   "modified": "Thu, 31 Dec 2026 02:59:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T02:50:39Z",
+   "last_try_at": "2026-12-31T03:00:38Z",
    "alerted": false
   },
   "apf_news": {
