@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T20:40:43Z",
+ "updated_at": "2026-12-31T20:50:47Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T20:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.063337,
+  "ia_costo_lista_usd": 0.064182,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 71
+  "news_classified": 72
  },
  "tasks": {
   "maintenance": {
@@ -5599,19 +5599,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"231c6-+Msq/GD1XRlSSFMUl6yBquSjwn4\"",
-   "modified": "Thu, 31 Dec 2026 20:37:41 GMT",
+   "etag": "W/\"231c6-gNeHkpQ55ag01lCvO7xAysFgZDc\"",
+   "modified": "Thu, 31 Dec 2026 20:49:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2304-/vDROdsaWwiNWqfm9r9GGK53oJE\"",
+   "etag": "W/\"2304-dqwv85wYbjiXWO78yx5K+wRRtjw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "marca": {
@@ -5619,7 +5619,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "as": {
@@ -5627,7 +5627,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "espn": {
@@ -5643,7 +5643,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "as_int": {
@@ -5651,7 +5651,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5659,7 +5659,7 @@
    "modified": "Thu, 31 Dec 2026 20:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "bbc": {
@@ -5667,23 +5667,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-Q+LySXBM0HIatG5FBy+hFYD7YN8\"",
-   "modified": "Thu, 31 Dec 2026 20:38:53 GMT",
+   "etag": "W/\"eb1a-jNmHBHjxPeZQIiBI7RNvUYcjMks\"",
+   "modified": "Thu, 31 Dec 2026 20:48:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89656-uwx5+P/Bw/BYZWbIOeDOzUrKInU\"",
-   "modified": "Thu, 31 Dec 2026 20:40:04 GMT",
+   "etag": "W/\"89958-2iDPB/SmfjV5qhNY7j2aXEJsl5s\"",
+   "modified": "Thu, 31 Dec 2026 20:49:19 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T20:40:41Z",
+   "last_try_at": "2026-12-31T20:50:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -6127,7 +6127,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 44,
+    "clasificacion": 45,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -7865,31 +7865,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "0-2: El Betis pasa por encima del Real Madrid y se proclama campeón de la Futures",
-   "at": "2026-12-29T20:40:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Última reunión del año en el predio de la AFA: qué temas se trataron y quiénes estuvieron presentes",
-   "at": "2026-12-29T20:40:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Betis logra la triple corona",
-   "at": "2026-12-29T20:40:46Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Cristiano Ronaldo, Éric Cantona y otros deportistas mostraron su descontento por los ataques de Estados Unidos a Cuba",
-   "at": "2026-12-29T20:40:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oficial: Ilias Akhomach llega al Valencia cedido con compra obligatoria",
-   "at": "2026-12-29T20:40:43Z",
-   "status": "pendiente"
-  },
   {
    "title": "Estos son todos los premiados de LaLiga FC Futures",
    "at": "2026-12-29T21:00:45Z",
@@ -11018,6 +10993,11 @@
   {
    "title": "El 2026 de Messi: la histórica despedida de la Selección, su Mundial récord y una temporada MVP en Inter Miami",
    "at": "2026-12-31T20:40:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+   "at": "2026-12-31T20:50:43Z",
    "status": "descartada"
   }
  ],
