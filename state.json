@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T13:50:39Z",
+ "updated_at": "2026-12-31T14:02:13Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T12:20:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.027722,
+  "ia_costo_lista_usd": 0.030345,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 2,
-  "news_classified": 41
+  "approvals_sent": 3,
+  "news_classified": 42
  },
  "tasks": {
   "maintenance": {
@@ -26,7 +26,7 @@
    "last_attempt_at": "2026-12-31T10:30:34Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-30",
+   "last_done_date_py": "2026-12-31",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -101,7 +101,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-30",
+   "last_done_date_py": "2026-12-31",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -3648,6 +3648,144 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 1
+  },
+  "HIST:mineirazo-2014:2026-12-31": {
+   "dedupe_key": "HIST:mineirazo-2014:2026-12-31",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2026-12-31T14:01:54Z",
+   "updated_at": "2026-12-31T14:02:02Z",
+   "title": "El Mineirazo: Alemania 7, Brasil 1",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2026-12-31T15:30:00Z",
+   "topic_key": "mineirazo-2014",
+   "entity": "seleccion-brasil",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Alemania 7, Brasil 1",
+      "cuerpo": "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Estadio Mineirão",
+      "cuerpo": "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El gol 16 de Klose",
+      "cuerpo": "Miroslav Klose hizo el 2-0 y marcó su gol número 16 en Copas del Mundo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Máximo goleador",
+      "cuerpo": "Con ese tanto, Klose superó a Ronaldo, que tenía 15, como máximo goleador histórico.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Semis inolvidables",
+      "cuerpo": "Alemania avanzó a la final del Mundial tras este histórico partido ante el local.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El encuentro se disputó el 8 de julio de 2014 en el estadio…\nMineirão de Belo Horizonte. Miroslav Klose anotó el 2-0 y llegó a los 16 goles en Copas del Mundo. Con esta cifra, Klose superó los 15 tantos de Ronaldo y se convirtió en el máximo goleador histórico de los mundiales.",
+    "hashtags": [
+     "Alemania",
+     "Brasil",
+     "Mundial2014",
+     "MiroslavKlose",
+     "FútbolInternacional"
+    ],
+    "datos_usados": [
+     "Alemania 7 Brasil 1 el 8 de julio de 2014",
+     "Semifinal del Mundial en el estadio Mineirão de Belo Horizonte",
+     "Miroslav Klose hizo el 2-0 y su gol 16 en Copas del Mundo",
+     "Klose superó a Ronaldo con 15 como máximo goleador de la historia de los Mundiales"
+    ]
+   },
+   "data": {
+    "tema": "El Mineirazo: Alemania 7, Brasil 1",
+    "facts": [
+     "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+     "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
+     "Miroslav Klose hizo el 2-0: su gol 16 en Copas del Mundo.",
+     "Con ese gol, Klose superó a Ronaldo (15) como máximo goleador de la historia de los Mundiales."
+    ],
+    "fuente": "FIFA: semifinal del Mundial 2014 (8-jul-2014)",
+    "foto": null,
+    "equipo": "Brasil",
+    "equipos": [
+     "Alemania",
+     "Brasil"
+    ],
+    "entity": "seleccion-brasil",
+    "formato": "historia",
+    "fondos": [
+     "Mineirão",
+     "2014 FIFA World Cup semi-final Brazil Germany",
+     "Germany national football team 2014"
+    ],
+    "fotos_commons": [],
+    "paginas_web": [
+     "https://es.wikipedia.org/wiki/Mineirazo",
+     "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)"
+    ],
+    "topic_key": "mineirazo-2014"
+   },
+   "caption_ig": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El encuentro se disputó el 8 de julio de 2014 en el estadio…\nMineirão de Belo Horizonte. Miroslav Klose anotó el 2-0 y llegó a los 16 goles en Copas del Mundo. Con esta cifra, Klose superó los 15 tantos de Ronaldo y se convirtió en el máximo goleador histórico de los mundiales.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Alemania #Brasil #Mundial2014 #MiroslavKlose #FútbolInternacional\n\n📷 Fotos (editadas): es.wikipedia.org (es.wikipedia.org); en.wikipedia.org (en.wikipedia.org); Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri (CC BY 3.0, Wikimedia Commons)\n🔗 Fuente de la foto: https://es.wikipedia.org/wiki/Mineirazo · https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+   "caption_fb": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El encuentro se disputó el 8 de julio de 2014 en el estadio…\nMineirão de Belo Horizonte. Miroslav Klose anotó el 2-0 y llegó a los 16 goles en Copas del Mundo. Con esta cifra, Klose superó los 15 tantos de Ronaldo y se convirtió en el máximo goleador histórico de los mundiales.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Alemania #Brasil #Mundial2014\n\n📷 Fotos (editadas): es.wikipedia.org (es.wikipedia.org); en.wikipedia.org (en.wikipedia.org); Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri (CC BY 3.0, Wikimedia Commons)\n🔗 Fuente de la foto: https://es.wikipedia.org/wiki/Mineirazo · https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+   "ref": "EF9D",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-31/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-31/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-31/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-31/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-31/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-31/HIST-mineirazo-2014-2026-12-31/1-1798725722.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-31/HIST-mineirazo-2014-2026-12-31/2-1798725724.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-31/HIST-mineirazo-2014-2026-12-31/3-1798725725.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-31/HIST-mineirazo-2014-2026-12-31/4-1798725727.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-31/HIST-mineirazo-2014-2026-12-31/5-1798725728.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "ef9db2a103f3",
+   "approval_msg_id": 2183,
+   "approval_sent_at": "2026-12-31T14:02:13Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -5507,19 +5645,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2757f-VkOiasZBgmbPzu/7aWGJSY/lW8s\"",
-   "modified": "Thu, 31 Dec 2026 13:47:38 GMT",
+   "etag": "W/\"2757f-md+LSKdsBkcNnrOY8VN2wHIgmYA\"",
+   "modified": "Thu, 31 Dec 2026 13:59:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2493-6pLNKs4p7LetT8OH/gOASaOecGk\"",
+   "etag": "W/\"2585-dF3J7Zw51dTcFAAPDrZsAXYGPFg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "marca": {
@@ -5527,15 +5665,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d938-sTj16NQTIUtis3Sw9n8EZSc0EXo\"",
+   "etag": "W/\"d938-V5OgUVuzHH9tJt9hab3phe2Zfx0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "espn": {
@@ -5551,23 +5689,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"406c-zwCbotbWxihdZknBlcfGcoYW1Tc\"",
+   "etag": "W/\"408a-M5AbWTXc4SqPit8OLagLwMF9F4I\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"f77b0007a7e2542d4f6e1acdfdd5244c\"",
-   "modified": "Thu, 31 Dec 2026 13:30:26 GMT",
+   "etag": "W/\"a3dce63bd5c1e7db7584409ad2712c18\"",
+   "modified": "Thu, 31 Dec 2026 14:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "bbc": {
@@ -5575,23 +5713,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10e49-P0laJ+Xhq+TREwQAZNeSVSWJuV0\"",
-   "modified": "Thu, 31 Dec 2026 13:49:43 GMT",
+   "etag": "W/\"10e49-HcBrHgqNC0G7tgPIwQlUEuzdN2k\"",
+   "modified": "Thu, 31 Dec 2026 14:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f354-pMuSGnbkBvbFiD+s536OcILSoNs\"",
-   "modified": "Thu, 31 Dec 2026 13:48:20 GMT",
+   "etag": "W/\"930fc-VyvlbN3DA+vaiA4RmFjupxs30QI\"",
+   "modified": "Thu, 31 Dec 2026 14:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T13:50:36Z",
+   "last_try_at": "2026-12-31T14:00:47Z",
    "alerted": false
   },
   "apf_news": {
@@ -6035,11 +6173,11 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 19,
-    "redaccion": 3
+    "clasificacion": 20,
+    "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 2
+    "redaccion": 5
    }
   },
   "agotado": {},
@@ -6339,47 +6477,6 @@
   }
  ],
  "ai_cache": {
-  "7913f591bb51b86b851f33a8caee419908419292": {
-   "at": "2026-12-25T17:02:57.625271+00:00",
-   "pieza": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "De pelear abajo a la gloria",
-      "cuerpo": "La temporada anterior a la hazaña, el club había peleado por no descender en la Premier League.",
-      "dato_destacado": "Premier League"
-     },
-     {
-      "titulo": "El milagro del Leicester City",
-      "cuerpo": "El equipo se consagró campeón de la temporada 2015-16 del fútbol inglés.",
-      "dato_destacado": "2015-16"
-     },
-     {
-      "titulo": "Primera vez en la historia",
-      "cuerpo": "Significó el primer título de liga de primera división para la institución.",
-      "dato_destacado": "Primer título"
-     },
-     {
-      "titulo": "Una campaña inolvidable",
-      "cuerpo": "Quedó grabado para siempre en la Premier League tras coronarse en la temporada 2015-16.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Leicester City ganó la Premier League 2015-16 y logró su primer título de liga de primera división en la historia del…\nclub tras haber peleado por no descender la temporada anterior.",
-    "hashtags": [
-     "LeicesterCity",
-     "PremierLeague",
-     "FútbolInglés",
-     "Inglaterra",
-     "Leicester"
-    ],
-    "datos_usados": [
-     "Leicester City ganó la Premier League 2015-16",
-     "Fue el primer título de liga de primera división en la historia del club",
-     "La temporada anterior había peleado por no descender"
-    ]
-   }
-  },
   "ad7bfaf8ea01a7bcde3175f2f7e81eff69066b26": {
    "at": "2026-12-26T00:02:08.870426+00:00",
    "pieza": {
@@ -7769,50 +7866,57 @@
      "49 votos para Gómez"
     ]
    }
+  },
+  "e64769e670fa3bb5301cb16a02af261e2ba1464c": {
+   "at": "2026-12-31T14:01:54.145160+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "Alemania 7, Brasil 1",
+      "cuerpo": "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Estadio Mineirão",
+      "cuerpo": "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "El gol 16 de Klose",
+      "cuerpo": "Miroslav Klose hizo el 2-0 y marcó su gol número 16 en Copas del Mundo.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Máximo goleador",
+      "cuerpo": "Con ese tanto, Klose superó a Ronaldo, que tenía 15, como máximo goleador histórico.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Semis inolvidables",
+      "cuerpo": "Alemania avanzó a la final del Mundial tras este histórico partido ante el local.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El encuentro se disputó el 8 de julio de 2014 en el estadio…\nMineirão de Belo Horizonte. Miroslav Klose anotó el 2-0 y llegó a los 16 goles en Copas del Mundo. Con esta cifra, Klose superó los 15 tantos de Ronaldo y se convirtió en el máximo goleador histórico de los mundiales.",
+    "hashtags": [
+     "Alemania",
+     "Brasil",
+     "Mundial2014",
+     "MiroslavKlose",
+     "FútbolInternacional"
+    ],
+    "datos_usados": [
+     "Alemania 7 Brasil 1 el 8 de julio de 2014",
+     "Semifinal del Mundial en el estadio Mineirão de Belo Horizonte",
+     "Miroslav Klose hizo el 2-0 y su gol 16 en Copas del Mundo",
+     "Klose superó a Ronaldo con 15 como máximo goleador de la historia de los Mundiales"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "Ya hay día y hora para el Málaga -Real Madrid",
-   "at": "2026-12-29T14:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La UD Las Palmas cede al extremo tinerfeño Adam Arvelo al Juventud de Torremolinos",
-   "at": "2026-12-29T14:00:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El dilema Merentiel: por qué Boca no aceptó venderlo y todavía no negocia su renovación",
-   "at": "2026-12-29T14:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Al-Thani, tras los pasos de una impugnación de la Junta del Málaga",
-   "at": "2026-12-29T14:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Musso vuelve, Julián afina y Baena está muy cerca",
-   "at": "2026-12-29T14:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oyarzabal enfría cualquier avance por su renovación: \"Pueden pasar mil cosas\"",
-   "at": "2026-12-29T14:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Sevilla se fija en el medio marroquí Targhalline",
-   "at": "2026-12-29T14:00:42Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oyarzabal “Que me veáis rayado es bueno, significa que creo que puedo hacerlo mejor”",
-   "at": "2026-12-29T14:00:39Z",
-   "status": "descartada"
-  },
   {
    "title": "Sorpasso en el fútbol argentino",
    "at": "2026-12-29T14:10:38Z",
@@ -11027,6 +11131,16 @@
    "title": "Premios El País: Arruabarrena y Scaloni en el podio de DT's, cinco argentinos en el 11 ideal y los top país por país",
    "at": "2026-12-31T13:50:39Z",
    "status": "descartada"
+  },
+  {
+   "title": "Nelson Pugliese, presidente de Vélez, apuntó contra la TV del fútbol argentino: \"Todos son millonarios menos los clubes\"",
+   "at": "2026-12-31T14:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"¡No lo vamos a vender!\"",
+   "at": "2026-12-31T14:00:47Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11415,12 +11529,6 @@
    ],
    "noticia": [
     {
-     "key": "NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3",
-     "r": "ok",
-     "motivo": "",
-     "at": "2026-12-17T14:20:40Z"
-    },
-    {
      "key": "NEWS:c78fa91a413f6413a8d57114b817935ed081b129",
      "r": "ok",
      "motivo": "",
@@ -11593,6 +11701,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2026-12-31T09:50:34Z"
+    },
+    {
+     "key": "NEWS:0929ea6b29e3dbdeb29ac807710bafb5af9bb2f5",
+     "r": "ok",
+     "motivo": "",
+     "at": "2026-12-31T11:10:47Z"
     }
    ],
    "previa": [
@@ -12326,7 +12440,12 @@
   "Liverpool F.C. 1964.jpg": "2026-12-30",
   "Avropa Liqası Muzeyi Bakıda 37.jpg": "2026-12-30",
   "A6-EES@PEK (20160426152317).jpg": "2026-12-31",
-  "A6-EES@PEK (20160426152314).jpg": "2026-12-31"
+  "A6-EES@PEK (20160426152314).jpg": "2026-12-31",
+  "web:https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Brazil_vs_Germany%2C_in_Belo_Horizonte_13.jpg/1280px-Brazil_vs_Germany%2C_in_Belo_Horizonte_13.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail": "2026-12-31",
+  "web:https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Stadion_Belo_Horizonte_Halbfinale_WM_2014_%2822117986076%29.jpg/1280px-Stadion_Belo_Horizonte_Halbfinale_WM_2014_%2822117986076%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail": "2026-12-31",
+  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (7).jpg": "2026-12-31",
+  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (1).jpg": "2026-12-31",
+  "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (11).jpg": "2026-12-31"
  },
  "visual_feedback": {
   "partido": {
