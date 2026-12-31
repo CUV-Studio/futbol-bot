@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T00:20:48Z",
+ "updated_at": "2026-12-31T00:30:39Z",
  "daily": {
   "date_py": "2026-12-30",
   "published_count": 8,
   "published_high_post": 2,
   "last_published_at": "2026-12-30T23:40:34Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.104209,
+  "ia_costo_lista_usd": 0.10497,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -41,7 +41,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 9,
-  "news_classified": 105
+  "news_classified": 106
  },
  "tasks": {
   "maintenance": {
@@ -447,134 +447,6 @@
   }
  },
  "jobs": {
-  "HIST:mundial-1930-primero:2026-12-28": {
-   "dedupe_key": "HIST:mundial-1930-primero:2026-12-28",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-29T00:00:49Z",
-   "updated_at": "2026-12-29T00:21:22Z",
-   "title": "El primer Mundial de la historia",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-29T06:20:39Z",
-   "topic_key": "mundial-1930-primero",
-   "entity": "seleccion-uruguay",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "El inicio de todo",
-      "cuerpo": "La primera Copa del Mundo se jugó en Uruguay en 1930.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Trece países en cancha",
-      "cuerpo": "Participaron 13 selecciones en aquel torneo histórico.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La gran final",
-      "cuerpo": "Uruguay le ganó 4-2 a Argentina en Montevideo y se quedó con el título.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Una sede gigante",
-      "cuerpo": "El Estadio Centenario se construyó especialmente para ese Mundial.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.",
-    "hashtags": [
-     "Mundial1930",
-     "Uruguay",
-     "Argentina",
-     "EstadioCentenario",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "La primera Copa del Mundo se jugó en Uruguay en 1930",
-     "Participaron 13 selecciones",
-     "Uruguay le ganó 4-2 a Argentina en Montevideo en la final",
-     "El Estadio Centenario se construyó para ese Mundial"
-    ]
-   },
-   "data": {
-    "tema": "El primer Mundial de la historia",
-    "facts": [
-     "La primera Copa del Mundo se jugó en Uruguay en 1930.",
-     "Participaron 13 selecciones.",
-     "En la final, Uruguay le ganó 4-2 a Argentina en Montevideo.",
-     "El Estadio Centenario se construyó para ese Mundial."
-    ],
-    "fuente": "Wikipedia: Copa Mundial de Fútbol de 1930",
-    "foto": null,
-    "equipo": null,
-    "equipos": [],
-    "entity": "seleccion-uruguay",
-    "formato": "dato",
-    "fondos": [
-     "1930 FIFA World Cup",
-     "Estadio Centenario 1930",
-     "1930 FIFA World Cup final"
-    ],
-    "topic_key": "mundial-1930-primero"
-   },
-   "caption_ig": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial1930 #Uruguay #Argentina #EstadioCentenario #Fútbol\n\n📷 Fotos (editadas): autor desconocido (Public domain, Wikimedia Commons); Ypsilon from Finland (CC0, Wikimedia Commons); Leandro Neumann Ciuffo from Rio de Janeiro; Brazil (CC BY 2.0, Wikimedia Commons)",
-   "caption_fb": "El primer Mundial de la historia se jugó en Uruguay en 1930 con 13 selecciones.\nEn la final, Uruguay le ganó 4-2 a Argentina en Montevideo y el Estadio Centenario se construyó para el torneo.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Mundial1930 #Uruguay #Argentina\n\n📷 Fotos (editadas): autor desconocido (Public domain, Wikimedia Commons); Ypsilon from Finland (CC0, Wikimedia Commons); Leandro Neumann Ciuffo from Rio de Janeiro; Brazil (CC BY 2.0, Wikimedia Commons)",
-   "ref": "31D0",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mundial-1930-primero_2026-12-28/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/1-1798502457.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/2-1798502458.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/3-1798502460.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-mundial-1930-primero-2026-12-28/4-1798502461.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18140932084651712",
-    "18140932108651712",
-    "18140932147651712",
-    "18140932165651712"
-   ],
-   "ig_container": "18140932186651712",
-   "ig_media_id": "17963519058277676",
-   "ig_permalink": "https://www.instagram.com/p/Dhgxu0lgEyx/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-29T00:21:05Z",
-   "ig_attempts_date_py": "2026-12-28",
-   "fb_post_id": "1435915626279603_122109678975581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-29T00:21:15Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18021442193972910",
-   "story_at": "2026-12-29T00:21:46Z",
-   "approval": "APPROVED",
-   "approval_token": "31d0774d0955",
-   "approval_msg_id": 2006,
-   "approval_sent_at": "2026-12-29T00:01:05Z",
-   "approval_decided_at": "2026-12-29T00:20:39Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "MONITOR:guarani:fichajes:20261229": {
    "dedupe_key": "MONITOR:guarani:fichajes:20261229",
    "pillar": "HISTORIA_DATO",
@@ -5398,19 +5270,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27b26-YeVTJVV2zuPa9373w1IBg4VN0KY\"",
-   "modified": "Thu, 31 Dec 2026 00:15:55 GMT",
+   "etag": "W/\"27b26-o7x6aK/LjVNaoRelmhSzUe64v9k\"",
+   "modified": "Thu, 31 Dec 2026 00:29:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2378-NzBf/50BY18b5vRv1s+E6oFORhU\"",
+   "etag": "W/\"2317-O3qXC8FNLUCDZntcN77QNnjeaGU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "marca": {
@@ -5418,15 +5290,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d8cf-XnQFepzqqOaJXbxtuEJJkSJPMHM\"",
+   "etag": "W/\"d44a-JXxYXCmacZpC7XpXQRN2YfzBHt0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "espn": {
@@ -5442,15 +5314,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"41af-byCZmANWCFMKyUhMC1cKLa4QQT8\"",
+   "etag": "W/\"41e2-WF29WGL29x4CqnThLuYBm3hA+Ds\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5458,7 +5330,7 @@
    "modified": "Thu, 31 Dec 2026 00:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "bbc": {
@@ -5466,23 +5338,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-/ZXEGEy2974NHG7PxmgceiUFCtQ\"",
-   "modified": "Thu, 31 Dec 2026 00:19:22 GMT",
+   "etag": "W/\"1046f-xwIeWv1N72nvDV96Hgylr4OoqGo\"",
+   "modified": "Thu, 31 Dec 2026 00:28:30 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"94cdb-MLHyGIbXr938NGocUzVZLcmUB4E\"",
-   "modified": "Thu, 31 Dec 2026 00:12:29 GMT",
+   "etag": "W/\"950c2-25kACCEkWNqDOj+vOBBgTKe7c7s\"",
+   "modified": "Thu, 31 Dec 2026 00:28:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T00:20:45Z",
+   "last_try_at": "2026-12-31T00:30:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5926,7 +5798,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 67,
+    "clasificacion": 68,
     "redaccion": 29,
     "audio": 2
    },
@@ -7657,21 +7529,6 @@
  },
  "publish_blocked_until": "2026-12-30T23:31:11Z",
  "recent_titles": [
-  {
-   "title": "Orsi y Gómez, en Platense: \"Nos pusimos un saco que no es fácil de llevar\"",
-   "at": "2026-12-29T00:21:28Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Legión guaraní se apresta para el Abierto Sudamericano Amateur de Golf en Brasil",
-   "at": "2026-12-29T00:21:25Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Santos piensa en la Libertadores y no se desarma: Gabigol sigue por un año más",
-   "at": "2026-12-29T00:21:25Z",
-   "status": "descartada"
-  },
   {
    "title": "Milton Casco vuelve a Gimnasia luego de 15 años: acuerdo de palabra y el sueño de jugar con su hijo",
    "at": "2026-12-29T00:30:39Z",
@@ -10960,6 +10817,16 @@
   {
    "title": "Messi y el pádel en sus vacaciones: \"Es muy bueno\" y \"juega con la derecha\"",
    "at": "2026-12-31T00:20:45Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ambiente festivo en Mareo para cerrar el año con la afición",
+   "at": "2026-12-31T00:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sigue el goleador: Suárez renovaría su vínculo con el Inter Miami",
+   "at": "2026-12-31T00:30:33Z",
    "status": "descartada"
   }
  ],
