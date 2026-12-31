@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T06:30:40Z",
+ "updated_at": "2026-12-31T06:40:36Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003614,
+  "ia_costo_lista_usd": 0.006247,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 7
+  "news_classified": 13
  },
  "tasks": {
   "maintenance": {
@@ -5241,19 +5241,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27897-js17j6tCtaqYoIaJxxgCaolK/R0\"",
-   "modified": "Thu, 31 Dec 2026 06:30:07 GMT",
+   "etag": "W/\"27897-iKu2IyMWR5GxDpa3zIM4NkKby1E\"",
+   "modified": "Thu, 31 Dec 2026 06:39:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ad-ehD4T5DW0HvzdVFezrshGvvmc7s\"",
+   "etag": "W/\"21ad-RQA90kSSH/YsQ7kagUAsrni0x2s\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "marca": {
@@ -5261,15 +5261,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d49d-ek6kpixJJS0UUcFmu/Ag1SLfT1A\"",
+   "etag": "W/\"d4a8-z+SdkNLxLr4b2yB/X9hCru5M/UY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "espn": {
@@ -5285,7 +5285,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "as_int": {
@@ -5293,15 +5293,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"e5a8ac8cd7808cd886a99476ee434374\"",
-   "modified": "Thu, 31 Dec 2026 06:00:08 GMT",
+   "etag": "W/\"64f215adfc0512dc3a289f0852e86924\"",
+   "modified": "Thu, 31 Dec 2026 06:31:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "bbc": {
@@ -5309,23 +5309,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-O9Rlyj8eb0BzUnToAYR2LezeMIs\"",
-   "modified": "Thu, 31 Dec 2026 06:27:07 GMT",
+   "etag": "W/\"1046f-ojSpbOcrtGwAZ8hfsGLQAjoOFRw\"",
+   "modified": "Thu, 31 Dec 2026 06:33:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ba03-salYaR7Xl8fmmN3h2lRcVKfffFY\"",
-   "modified": "Thu, 31 Dec 2026 06:30:31 GMT",
+   "etag": "W/\"8ba03-PyRLdqiL3YKMYj9jszDCjNHtwm8\"",
+   "modified": "Thu, 31 Dec 2026 06:38:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T06:30:38Z",
+   "last_try_at": "2026-12-31T06:40:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -5769,7 +5769,7 @@
   "dia": "2026-12-30",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 74,
+    "clasificacion": 75,
     "redaccion": 29,
     "audio": 2
    },
@@ -7500,16 +7500,6 @@
  },
  "publish_blocked_until": "2026-12-30T23:31:11Z",
  "recent_titles": [
-  {
-   "title": "El Barça, con Lamine y Cubarsí en Dubai, y el Madrid envía a Pitarch a Santander",
-   "at": "2026-12-29T06:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Terzic pone en valor en Alemania el sentido de comunidad del Athletic",
-   "at": "2026-12-29T06:30:47Z",
-   "status": "descartada"
-  },
   {
    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
    "at": "2026-12-29T07:00:43Z",
@@ -10773,6 +10763,61 @@
   {
    "title": "Este parón nos priva de sorpresas, patriotas y glotones",
    "at": "2026-12-31T06:30:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Eder García se define como futbolista",
+   "at": "2026-12-31T06:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Unai Emery conquista su quinta Europa League y agranda su leyenda",
+   "at": "2026-12-31T06:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Rayo Vallecano firma un temporadón pese a quedarse sin la Conference",
+   "at": "2026-12-31T06:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Dos renovaciones para el inicio de año culé",
+   "at": "2026-12-31T06:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2012, 2026 y el 2027",
+   "at": "2026-12-31T06:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Marchesín deja tirado a Estudiantes",
+   "at": "2026-12-31T06:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los otros 'Negreiras'",
+   "at": "2026-12-31T06:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 2026 de la Real Sociedad: una noche mágica en La Cartuja y el summum de la felicidad",
+   "at": "2026-12-31T06:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Víctor Muñoz y Pichi Alonso analizan el derbi: \"El Barça está siendo ahora mismo imbatible\"",
+   "at": "2026-12-31T06:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Y al tercer año...",
+   "at": "2026-12-31T06:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Carles Martínez, entrenador del líder de la Bundesliga: \"Hubo contactos, no puedo engañar\"",
+   "at": "2026-12-31T06:40:32Z",
    "status": "descartada"
   }
  ],
