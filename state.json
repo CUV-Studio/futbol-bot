@@ -7,12 +7,12 @@
   "published_high_post": 0,
   "last_published_at": "2026-12-31T12:20:35Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.021061,
+  "ia_costo_lista_usd": 0.022126,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 31
+  "news_classified": 33
  },
  "tasks": {
   "maintenance": {
@@ -3634,7 +3634,7 @@
    "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": true,
-   "story_status": "",
+   "story_status": "PUBLISHING",
    "story_ig_id": null,
    "story_at": null,
    "approval": "APPROVED",
@@ -5507,19 +5507,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a260-xbDebMZ1bV9dA/tU7Ax1ANEZvhY\"",
-   "modified": "Thu, 31 Dec 2026 12:08:57 GMT",
+   "etag": "W/\"2af41-vhtXHrevvMhMsAZZOvKF/aNWMMA\"",
+   "modified": "Thu, 31 Dec 2026 12:16:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"230e-NLTRglNZ2zY144yAVAuwrRfySJk\"",
+   "etag": "W/\"230e-W71nUbZ9NrZn0kfV8aX6v5pjzKg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "marca": {
@@ -5527,7 +5527,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "as": {
@@ -5535,7 +5535,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "espn": {
@@ -5551,7 +5551,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "as_int": {
@@ -5559,7 +5559,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5567,7 +5567,7 @@
    "modified": "Thu, 31 Dec 2026 12:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "bbc": {
@@ -5575,23 +5575,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"105e2-vx7tYm+W8w3DYjA5H6CUDEUzYfM\"",
-   "modified": "Thu, 31 Dec 2026 12:10:43 GMT",
+   "etag": "W/\"112c3-kzdYJcFc2e5l2AxnBdMElad7BTs\"",
+   "modified": "Thu, 31 Dec 2026 12:16:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ae07-lTmu080z2VS7aC+MRanrzUjRAbA\"",
-   "modified": "Thu, 31 Dec 2026 12:10:00 GMT",
+   "etag": "W/\"8ae07-0mVOd6afuBW7sEg9ptCKk20CCDI\"",
+   "modified": "Thu, 31 Dec 2026 12:15:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:10:40Z",
+   "last_try_at": "2026-12-31T12:20:46Z",
    "alerted": false
   },
   "apf_news": {
@@ -6035,7 +6035,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 11,
+    "clasificacion": 12,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -11066,6 +11066,16 @@
   {
    "title": "Arsenal's Dowman signs first professional contract",
    "at": "2026-12-31T12:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Homenaje por el retorno a la élite del General Caballero JLM",
+   "at": "2026-12-31T12:20:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Man Utd have clicked under Pochettino - Mainoo",
+   "at": "2026-12-31T12:20:46Z",
    "status": "descartada"
   }
  ],
