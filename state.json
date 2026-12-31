@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T17:20:34Z",
+ "updated_at": "2026-12-31T17:30:38Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T14:11:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.048414,
+  "ia_costo_lista_usd": 0.049618,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 59
+  "news_classified": 61
  },
  "tasks": {
   "maintenance": {
@@ -427,255 +427,6 @@
   }
  },
  "jobs": {
-  "MONITOR:guarani:fichajes:20261229": {
-   "dedupe_key": "MONITOR:guarani:fichajes:20261229",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-29T17:00:58Z",
-   "updated_at": "2026-12-29T17:21:01Z",
-   "title": "Guaraní va presentando a sus refuerzos",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-30T07:00:58Z",
-   "topic_key": "py-guarani-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Guaraní va presentando a sus refuerzos",
-      "cuerpo": "Guaraní va presentando a sus refuerzos (D10)",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "🚨 GUARANÍ VA PRESENTANDO A SUS REFUERZOS\n⚠️ RUMOR, SIN CONFIRMAR\n\nGuaraní va presentando a sus refuerzos (D10)\nMatías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10",
-    "hashtags": [
-     "guarani",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Guaraní va presentando a sus refuerzos",
-    "facts": [
-     "Guaraní va presentando a sus refuerzos (D10)",
-     "Matías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "alerta",
-    "fuente": "ABC Color y D10",
-    "link": "",
-    "equipo": "Guaraní",
-    "carpeta_fotos": "",
-    "etiqueta": "Alerta de mercado",
-    "topic_key": "py-guarani-fichajes",
-    "alerta": {
-     "estado": "rumor",
-     "cifra": "",
-     "fuentes": [
-      "ABC Color",
-      "D10"
-     ],
-     "protagonista": "Matías Almeida",
-     "clave": ""
-    },
-    "rumor": true,
-    "protagonistas": [],
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kb0YyMUlJRnBfZzNoWDdHNXB2SmVWMHpuQTk5UFc1Szd5TnlzendLUC1RZFNXX2Z3SGJxLTVOTkUyYnRHNDlZRkVsMTVqMUNYZlRwb0g3UnE5cEdybWlvZWVpLW94NFhhNzlhNWFMTkhCTEnSAYABQVVfeXFMTzMyOU9uaUdQUWlQN29mclNBU1hoZjgzWTNWUWN1RVI0SnI5TlpnVW9PSlZLVldQSDZYWTRxUWdpNFhWYVNmYVk1ckU5LVNUeHpDcVFDa0JzR2s2aENKX18yWEZFNDduLVNYNFRjMU5fWjdpRlU3eHRkbVBkTlVUdFo?oc=5",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnRUc3ZZaHNFaTk2SkRLWlBVVEl2SGMyWV9fbm8yaklnRXhDeGhLTTVnd0otcktVd2l1TnNhMEROTXFfU2FlVFNmSktfeDBEU00wLWNadm8zZS0zZXdSblNBOENNSGlwanItR1VhWW0xLVZPMWV4bmdWYWhRVGlXU2NOVXNrZmNFYUxDbE43SlhZcTlDc1d1RF9wempXdjM0X3VQZFd6VHRiQTAtSU14QWo3bk1kY0syTTB0Wg?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "D10"
-    ]
-   },
-   "caption_ig": "🚨 GUARANÍ VA PRESENTANDO A SUS REFUERZOS\n⚠️ RUMOR, SIN CONFIRMAR\n\nGuaraní va presentando a sus refuerzos (D10)\nMatías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#guaraní #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Foto (editada): No machine-readable author provided. ChristianoMark25 assume (CC BY-SA 4.0) · Wikimedia Commons",
-   "caption_fb": "🚨 GUARANÍ VA PRESENTANDO A SUS REFUERZOS\n⚠️ RUMOR, SIN CONFIRMAR\n\nGuaraní va presentando a sus refuerzos (D10)\nMatías Almeida será presentado como nuevo refuerzo de Guaraní (ABC Color)\n\n¿Qué opinás? Contanos 👇\n\nVía: ABC Color y D10\n\n🔖 Guardalo para después.\n\n#guaraní #fútbol #futbolparaguayo\n\n📷 Foto (editada): No machine-readable author provided. ChristianoMark25 assume (CC BY-SA 4.0) · Wikimedia Commons",
-   "ref": "8ADF",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_guarani_fichajes_20261229/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/MONITOR-guarani-fichajes-20261229/1-1798563661.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18141159769651712",
-   "ig_media_id": "17993301426064935",
-   "ig_permalink": "https://www.instagram.com/p/Dhimbablz2O/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-29T17:20:49Z",
-   "ig_attempts_date_py": "2026-12-29",
-   "fb_post_id": "1435915626279603_122109897705581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-29T17:20:58Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18405398533165934",
-   "story_at": "2026-12-29T17:22:06Z",
-   "approval": "APPROVED",
-   "approval_token": "8adf1d6cd99c",
-   "approval_msg_id": 2015,
-   "approval_sent_at": "2026-12-29T17:01:05Z",
-   "approval_decided_at": "2026-12-29T17:20:36Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "HIST:maradona-gol-del-siglo:2026-12-29": {
-   "dedupe_key": "HIST:maradona-gol-del-siglo:2026-12-29",
-   "pillar": "HISTORIA_DATO",
-   "state": "DONE",
-   "created_at": "2026-12-29T17:10:43Z",
-   "updated_at": "2026-12-29T17:21:45Z",
-   "title": "El Gol del Siglo",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-29T23:20:36Z",
-   "topic_key": "maradona-gol-del-siglo",
-   "entity": "maradona",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
-      "cuerpo": "Comentá V o M y deslizá para ver la respuesta 👉",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "¡VERDAD!",
-      "cuerpo": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Mirá esto",
-      "cuerpo": "Diego Maradona hizo los dos goles de Argentina.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "La cifra",
-      "cuerpo": "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "🤔 ¿Verdad o mentira?\n\n«El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: FIFA - Copa Mundial 1986",
-    "hashtags": [
-     "verdadomentira",
-     "futbol",
-     "futbolparaguayo",
-     "paraguay",
-     "deportes",
-     "futbolpy"
-    ],
-    "datos_usados": [
-     "plantilla sin IA"
-    ]
-   },
-   "data": {
-    "tema": "El Gol del Siglo",
-    "facts": [
-     "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
-     "Diego Maradona hizo los dos goles de Argentina.",
-     "Su segundo gol, gambeteando rivales desde mitad de cancha, fue elegido en 2002 el 'Gol del Siglo' en una votación de la FIFA."
-    ],
-    "fuente": "FIFA - Copa Mundial 1986",
-    "foto": "Diego Maradona",
-    "equipo": null,
-    "equipos": [],
-    "entity": "maradona",
-    "formato": "dato",
-    "fondos": [
-     "Diego Maradona 1986",
-     "Estadio Azteca 1986",
-     "1986 FIFA World Cup Argentina England"
-    ],
-    "topic_key": "maradona-gol-del-siglo",
-    "serie": "verdad_o_mentira",
-    "etiqueta": "¿Verdad o mentira?",
-    "vom": {
-     "afirmacion": "El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.",
-     "es_verdad": true
-    }
-   },
-   "caption_ig": "🤔 ¿Verdad o mentira?\n\n«El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: FIFA - Copa Mundial 1986\n\n🔖 Guardalo para después.\n\n#verdadomentira #fútbol #futbolparaguayo #paraguay #deportes #futbolpy\n\n📷 Fotos (editadas): autor desconocido, Dani Yako (Public domain) · Wikimedia Commons",
-   "caption_fb": "🤔 ¿Verdad o mentira?\n\n«El 22 de junio de 1986 Argentina le ganó 2-1 a Inglaterra en los cuartos de final del Mundial.»\n\nComentá V o M antes de deslizar 👇 La respuesta está en el segundo slide.\nFuente: FIFA - Copa Mundial 1986\n\n🔖 Guardalo para después.\n\n#verdadomentira #fútbol #futbolparaguayo\n\n📷 Fotos (editadas): autor desconocido, Dani Yako (Public domain) · Wikimedia Commons",
-   "ref": "CD9C",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_maradona-gol-del-siglo_2026-12-29/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/1-1798564248.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/2-1798564250.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/3-1798564252.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/HIST-maradona-gol-del-siglo-2026-12-29/4-1798564253.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18141159841651712",
-    "18141159865651712",
-    "18141159883651712",
-    "18141159904651712"
-   ],
-   "ig_container": "18141159925651712",
-   "ig_media_id": "18016323222006539",
-   "ig_permalink": "https://www.instagram.com/p/DhimgkVDj_m/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-29T17:21:30Z",
-   "ig_attempts_date_py": "2026-12-29",
-   "fb_post_id": "1435915626279603_122109898167581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-29T17:21:39Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18095608613694386",
-   "story_at": "2026-12-29T17:22:20Z",
-   "approval": "APPROVED",
-   "approval_token": "cd9cdbf2e462",
-   "approval_msg_id": 2020,
-   "approval_sent_at": "2026-12-29T17:10:58Z",
-   "approval_decided_at": "2026-12-29T17:20:36Z",
-   "visual_source": "persona",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051": {
    "dedupe_key": "NEWS:ad5e0641b06f0cc340f06a970610afebc751f051",
    "pillar": "NOTICIA",
@@ -5793,19 +5544,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"24b8f-SizhC9RFP19VaDerzqTBjfSf/YY\"",
-   "modified": "Thu, 31 Dec 2026 17:14:11 GMT",
+   "etag": "W/\"23ca5-hNsUBekgGtLL70Fr/+0D1NY4vZE\"",
+   "modified": "Thu, 31 Dec 2026 17:28:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"25b6-jiavNuVqtFLxo+/dYPVHZvznq5U\"",
+   "etag": "W/\"2633-2CLDzQ03Ed0xcJTjMAT4ENKsGUo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "marca": {
@@ -5813,15 +5564,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d873-gnco11qrUA+JIHEfdTR6f2bKECI\"",
+   "etag": "W/\"d875-5bJeroZX2ZWi+AMwNka10FJ3ads\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "espn": {
@@ -5837,7 +5588,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "as_int": {
@@ -5845,15 +5596,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"6a5b44edc09142e98c78c204b1aa5df4\"",
-   "modified": "Thu, 31 Dec 2026 17:00:35 GMT",
+   "etag": "W/\"dd7423ab6fdc4991c18e244aabb02b07\"",
+   "modified": "Thu, 31 Dec 2026 17:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "bbc": {
@@ -5861,23 +5612,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1027e-xqfvOYMfW7D72Y4qp4SkvoUzLt4\"",
-   "modified": "Thu, 31 Dec 2026 17:20:17 GMT",
+   "etag": "W/\"1031d-gRC3FS13VwmhSAHFrBVpQLkTy8g\"",
+   "modified": "Thu, 31 Dec 2026 17:29:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8e3c1-bqdRSseFmkgkBEbrWN3SIRG89KY\"",
-   "modified": "Thu, 31 Dec 2026 17:18:10 GMT",
+   "etag": "W/\"8e3c1-DQZFT2EP27ERHXg22Gj4M4N7b7o\"",
+   "modified": "Thu, 31 Dec 2026 17:27:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:20:31Z",
+   "last_try_at": "2026-12-31T17:30:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -6321,7 +6072,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 36,
+    "clasificacion": 37,
     "redaccion": 5
    },
    "gemini-3.8-flash": {
@@ -8051,16 +7802,6 @@
  },
  "publish_blocked_until": "2026-12-31T12:11:12Z",
  "recent_titles": [
-  {
-   "title": "LeBron James: los 42 años del “Rey”",
-   "at": "2026-12-29T17:21:50Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Un gran 2026 para el Fútbol Amateur: el éxito del Sudamericano y del Mundial",
-   "at": "2026-12-29T17:21:47Z",
-   "status": "descartada"
-  },
   {
    "title": "El Athletic cuenta con 1.004 nuevos socios para el nuevo año",
    "at": "2026-12-29T17:30:47Z",
@@ -11290,6 +11031,26 @@
    "title": "El posteo de Retegui que ilusiona a River: \"Nos vemos pronto\" y deditos cruzados",
    "at": "2026-12-31T17:20:34Z",
    "status": "descartada"
+  },
+  {
+   "title": "Con el 43 de Colapinto y una llamativa ausencia tras seis años: los números de la F1 2027",
+   "at": "2026-12-31T17:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Volver a empezar: las segundas oportunidades que dejó el fútbol argentino en 2026",
+   "at": "2026-12-31T17:30:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fichaje de fin de año en el Madrid",
+   "at": "2026-12-31T17:30:35Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "Se calienta la Recopa: el arquero de Palmeiras se quejó de que Paredes haya ganado el premio Rey de América",
+   "at": "2026-12-31T17:30:35Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -12096,6 +11857,30 @@
     "canonical": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268707/courtois-rebaja-alarma-susto-serio.html",
     "summary": "El Real Madrid cierra el año 2026 con la mala noticia de la leve lesión de Thibaut Courtois . El portero belga ha sufrido un esquince en el tobillo derecho durante el entrenamiento de puertas abiertas que ha celebrado el equipo de José Mourinho en el Alfredo Di Stéfano y estará aproximadamente tres semanas fuera de los terrenos de juego.",
     "published": "2026-12-31T14:51:33Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  },
+  {
+   "title": "Fichaje de fin de año en el Madrid",
+   "at": "2026-12-31T17:30:35Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 85,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "Real Madrid",
+    "Manchester United",
+    "JJ Gabriel"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Fichaje de fin de año en el Madrid",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268749/fichaje-ano-madrid.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268749/fichaje-ano-madrid.html",
+    "summary": "Era un secreto hace voces desde hace meses y este 31 de diciembre se ha hecho oficial. El Real Madrid ha anunciado el último día de 2026 la incorporación de JJ Gabriel (16) para las categorías inferiores del club. \"El Real Madrid C. F. comunica que, en el marco de las excelentes relaciones institucionales que mantiene con el Manchester United, ambos clubes han alcanzado un acuerdo que permitirá la incorporación del jugador JJ Gabriel a la cantera del Real Madrid\", ha informado la entidad de Chamartín en un comunicado.&nbsp;El Manchester United, por su parte, también ha hecho oficial el acuerdo.&nbsp;",
+    "published": "2026-12-31T17:10:08Z",
     "trusted": false,
     "weight": 0.9
    }
