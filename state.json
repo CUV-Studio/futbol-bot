@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T17:42:01Z",
+ "updated_at": "2026-12-31T17:50:55Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 3,
@@ -3750,7 +3750,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -3766,7 +3766,7 @@
    "reject_note": "",
    "sin_foto": [],
    "fotos_preguntadas": [],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -5661,19 +5661,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"23594-L2phSIhmcYOtGQoyHh3qjmjD4DA\"",
-   "modified": "Thu, 31 Dec 2026 17:39:19 GMT",
+   "etag": "W/\"23594-aFnVn9apOZcDxCki3lMVxVfV3WA\"",
+   "modified": "Thu, 31 Dec 2026 17:45:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"27d7-ANH+NLTSL/L9XwbITUF1LDpWyfo\"",
+   "etag": "W/\"2793-W9csDGrmcG2Q7ipcSUnSKieYQIU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "marca": {
@@ -5681,7 +5681,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "as": {
@@ -5689,7 +5689,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "espn": {
@@ -5705,7 +5705,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "as_int": {
@@ -5713,7 +5713,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5721,7 +5721,7 @@
    "modified": "Thu, 31 Dec 2026 17:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "bbc": {
@@ -5729,23 +5729,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1031d-x8a1BcMpH4Lm24EsWx/EE83Inds\"",
-   "modified": "Thu, 31 Dec 2026 17:39:36 GMT",
+   "etag": "W/\"1031d-MKovqS/fRtck5/nz2FFc6zpkJXA\"",
+   "modified": "Thu, 31 Dec 2026 17:50:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8f08d-+0X18Pn0qwxFjx76gSml0s4uJ5g\"",
-   "modified": "Thu, 31 Dec 2026 17:36:57 GMT",
+   "etag": "W/\"8f08d-RCFOYgm7cemlb4t8vCv85OIwSKI\"",
+   "modified": "Thu, 31 Dec 2026 17:48:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T17:40:50Z",
+   "last_try_at": "2026-12-31T17:50:52Z",
    "alerted": false
   },
   "apf_news": {
@@ -5765,7 +5765,7 @@
   "breaker:NOTICIA": "2026-12-30T12:34:30Z",
   "token_invalid": "2026-12-15T21:30:43Z",
   "token_check": "2026-12-16T04:55:13Z",
-  "meta_rate_limit": "2026-12-31T09:51:04Z",
+  "meta_rate_limit": "2026-12-31T17:50:52Z",
   "fail:NEWS:e3cf6fd3d95bf20550689361e445806d697f36c0": "2026-12-16T22:40:38Z",
   "fail:NEWS:02cffaa8db947b50075ca19e41e44afeacc14586": "2026-12-17T01:18:00Z",
   "fail:NEWS:4f0ab3de8d0fd1f07dbf8876509c98c90c0d33e3": "2026-12-17T15:41:01Z",
@@ -7916,13 +7916,8 @@
    }
   }
  },
- "publish_blocked_until": "2026-12-31T12:11:12Z",
+ "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "Brasil y Ancelotti, de gira europea",
-   "at": "2026-12-29T17:50:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Valencia y Roma negocian por Dovbyk",
    "at": "2026-12-29T18:01:29Z",
@@ -11127,6 +11122,11 @@
    "title": "El TC arranca el 2027 con cambios en el reglamento para buscar mayor paridad y espectáculo",
    "at": "2026-12-31T17:40:52Z",
    "status": "descartada"
+  },
+  {
+   "title": "El regalo de Hernán López Muñoz a su abuelo que enterneció las redes",
+   "at": "2026-12-31T17:50:55Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11939,8 +11939,7 @@
   }
  ],
  "rate_limit_hits": [
-  "2026-12-31T09:51:04Z",
-  "2026-12-31T11:11:12Z"
+  "2026-12-31T17:50:52Z"
  ],
  "collab_pending": 9,
  "pedidos_voz": {},
