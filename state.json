@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T21:50:42Z",
+ "updated_at": "2026-12-31T22:00:42Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T20:11:09Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.065837,
+  "ia_costo_lista_usd": 0.066637,
   "apifootball_remaining": 99,
   "discarded": [
    {
@@ -21,7 +21,7 @@
   ],
   "breaker_opens": 0,
   "approvals_sent": 6,
-  "news_classified": 74
+  "news_classified": 75
  },
  "tasks": {
   "maintenance": {
@@ -427,224 +427,6 @@
   }
  },
  "jobs": {
-  "POST:10002494174": {
-   "dedupe_key": "POST:10002494174",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-29T21:52:17Z",
-   "updated_at": "2026-12-29T21:53:03Z",
-   "title": "Tottenham Hotspur 1-1 Brighton and Hove Albion",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-30T03:40:41Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Tottenham 1-1 Brighton",
-      "cuerpo": "Reparto de puntos en el Tottenham Hotspur Stadium por la fecha 18 de la Premier League.",
-      "dato_destacado": "1-1"
-     },
-     {
-      "titulo": "Goles en la primera mitad",
-      "cuerpo": "Omar Marmoush adelantó temprano al local y Charalampos Kostoulas marcó la igualdad definitiva.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Posiciones en la Premier League",
-      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 3 de la tabla con 33 puntos.",
-      "dato_destacado": "Puesto 3"
-     }
-    ],
-    "caption": "Tottenham Hotspur 1-1 Brighton and Hove Albion en Londres.\nOmar Marmoush abrió la cuenta a los 4' y Charalampos Kostoulas igualó a los 33'.\nBrighton and Hove Albion se ubica en el puesto 3 con 33 puntos.",
-    "hashtags": [
-     "PremierLeague",
-     "TottenhamHotspur",
-     "Brighton",
-     "FútbolInglés",
-     "Inglaterra"
-    ],
-    "datos_usados": [
-     "Tottenham Hotspur 1-1 Brighton and Hove Albion",
-     "Estadio Tottenham Hotspur Stadium",
-     "Fecha 18 Premier League",
-     "Gol de Omar Marmoush al minuto 4 asistido por Mathys Tel",
-     "Gol de Charalampos Kostoulas al minuto 33 asistido por Pascal Groß",
-     "Brighton en el puesto 3 con 33 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494174,
-    "status": "FT",
-    "kickoff_utc": "2026-12-29T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "martes 29/12",
-    "date_py": "2026-12-29",
-    "venue": "Tottenham Hotspur Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133616,
-     "name": "Tottenham Hotspur",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
-    },
-    "away": {
-     "id": 133619,
-     "name": "Brighton and Hove Albion",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-    },
-    "goals": {
-     "home": 1,
-     "away": 1
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "4",
-      "type": "goal",
-      "player": "Omar Marmoush",
-      "team": "home",
-      "assist": "Mathys Tel"
-     },
-     {
-      "minute": "33",
-      "type": "goal",
-      "player": "Charalampos Kostoulas",
-      "team": "away",
-      "assist": "Pascal Groß"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "21",
-      "player": "Conor Gallagher",
-      "team": "home"
-     },
-     {
-      "minute": "38",
-      "player": "Omar Marmoush",
-      "team": "home"
-     },
-     {
-      "minute": "38",
-      "player": "Ferdi Kadıoğlu",
-      "team": "away"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 38,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 34,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 33,
-      "played": 17,
-      "highlight": true
-     },
-     {
-      "rank": 4,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 30,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Aston Villa",
-      "team_id": 133601,
-      "points": 28,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Tottenham Hotspur 1-1 Brighton and Hove Albion en Londres.\nOmar Marmoush abrió la cuenta a los 4' y Charalampos Kostoulas igualó a los 33'.\nBrighton and Hove Albion se ubica en el puesto 3 con 33 puntos.\n\n🔖 Guardalo para la charla de la semana.\n\n#PremierLeague #TottenhamHotspur #Brighton #FútbolInglés #Inglaterra\n\n📷 Foto (editada): James Boyes from UK (CC BY 2.0) · Wikimedia Commons",
-   "caption_fb": "Tottenham Hotspur 1-1 Brighton and Hove Albion en Londres.\nOmar Marmoush abrió la cuenta a los 4' y Charalampos Kostoulas igualó a los 33'.\nBrighton and Hove Albion se ubica en el puesto 3 con 33 puntos.\n\n🔖 Guardalo para la charla de la semana.\n\n#PremierLeague #TottenhamHotspur #Brighton\n\n📷 Foto (editada): James Boyes from UK (CC BY 2.0) · Wikimedia Commons",
-   "ref": "6833",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494174/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494174/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494174/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494174/1-1798581141.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494174/2-1798581143.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-29/POST-10002494174/3-1798581145.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18141223387651712",
-    "18141223411651712",
-    "18141223429651712"
-   ],
-   "ig_container": "18141223447651712",
-   "ig_media_id": "17988408272908486",
-   "ig_permalink": "https://www.instagram.com/p/DhjFjlxlEGQ/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-29T21:52:48Z",
-   "ig_attempts_date_py": "2026-12-29",
-   "fb_post_id": "1435915626279603_122109955959581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-29T21:52:56Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18384384967212401",
-   "story_at": "2026-12-29T21:53:18Z",
-   "approval": "AUTO",
-   "approval_token": "683364a47d8c",
-   "approval_msg_id": 2045,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-29T21:52:26Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "POST:10002494177": {
    "dedupe_key": "POST:10002494177",
    "pillar": "POST_PARTIDO",
@@ -5599,19 +5381,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"231c6-ASZzqRJtgfrCXasvFfPO9wCEyJs\"",
-   "modified": "Thu, 31 Dec 2026 21:49:54 GMT",
+   "etag": "W/\"2258b-QrARA9FwQeS0nXXLQfJ2xtc0sfA\"",
+   "modified": "Thu, 31 Dec 2026 21:59:35 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"256e-0yCuBuFjATe+kuf2DvTVcK1KA+w\"",
+   "etag": "W/\"25de-eAxXnq2CquWQLh7ruS+5q6EBpMU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "marca": {
@@ -5619,7 +5401,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "as": {
@@ -5627,7 +5409,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "espn": {
@@ -5643,7 +5425,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "as_int": {
@@ -5651,7 +5433,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5659,7 +5441,7 @@
    "modified": "Thu, 31 Dec 2026 20:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "bbc": {
@@ -5667,23 +5449,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-TFF122oF6AHA6ui0t5LiKwgaIPI\"",
-   "modified": "Thu, 31 Dec 2026 21:48:38 GMT",
+   "etag": "W/\"eb1a-003JivY2xT60yFOsrm/kONdvqEs\"",
+   "modified": "Thu, 31 Dec 2026 22:00:23 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"89e22-nzwry7RcOMM7tXh18A/+cFHeeU8\"",
-   "modified": "Thu, 31 Dec 2026 21:50:01 GMT",
+   "etag": "W/\"89e22-A6/yEu3791CEyweoijCin8+hM5k\"",
+   "modified": "Thu, 31 Dec 2026 21:57:37 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T21:50:40Z",
+   "last_try_at": "2026-12-31T22:00:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -6127,7 +5909,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 48,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -7865,31 +7647,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "Resumen y goles del Tottenham vs Brighton, jornada 18 de Premier League",
-   "at": "2026-12-29T21:50:56Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Paradela contó por qué no pudo triunfar en River: \"Eso me jugó en contra\"",
-   "at": "2026-12-29T21:50:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Chitón a De Zerbi",
-   "at": "2026-12-29T21:50:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pesimismo con Aspas y Borja Iglesias",
-   "at": "2026-12-29T21:50:59Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Se cumplieron cuatro años de la muerte de Pelé: los homenajes de Santos y la selección brasileña",
-   "at": "2026-12-29T21:50:56Z",
-   "status": "descartada"
-  },
   {
    "title": "Las joyas que perdió el futbol argentino en 2026",
    "at": "2026-12-29T22:00:58Z",
@@ -10943,6 +10700,16 @@
   {
    "title": "Los saludos de los jugadores de River para despedir el 2026",
    "at": "2026-12-31T21:40:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El cierre de 2026 a puro golazo: las joyas que despidieron el año en el fútbol mundial",
+   "at": "2026-12-31T22:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: los 35 goles de River campeón del Clausura y el Trofeo de Campeones",
+   "at": "2026-12-31T22:00:37Z",
    "status": "descartada"
   }
  ],
