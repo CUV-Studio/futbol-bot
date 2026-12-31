@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T09:01:02Z",
+ "updated_at": "2026-12-31T09:11:01Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011065,
+  "ia_costo_lista_usd": 0.011761,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 17
+  "news_classified": 18
  },
  "tasks": {
   "maintenance": {
@@ -5353,19 +5353,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"27897-jYfX1ID4HMZVyqymZfuZMMb2f0g\"",
-   "modified": "Thu, 31 Dec 2026 09:00:36 GMT",
+   "etag": "W/\"27897-YRUWyRvhpen/7bUqM/kwsnv//uM\"",
+   "modified": "Thu, 31 Dec 2026 09:06:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21ad-TLP73Ss6Q3kY8LGpObfelQgH+3A\"",
+   "etag": "W/\"21ad-UHo4IaJvm51PLBI+bIDpBwYnwtU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "marca": {
@@ -5373,15 +5373,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d405-8NupZr7cgEB768lycPpjOXY+AiU\"",
+   "etag": "W/\"d40d-juOTSiLeMweMiYP0+xF2REafQAA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "espn": {
@@ -5397,7 +5397,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "as_int": {
@@ -5405,15 +5405,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4430d5a0586cfee68c3c4d7e7a477611\"",
-   "modified": "Thu, 31 Dec 2026 08:30:10 GMT",
+   "etag": "W/\"39da682e01c48aeae8ffbb7b2dd17d27\"",
+   "modified": "Thu, 31 Dec 2026 09:00:51 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "bbc": {
@@ -5421,23 +5421,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"1046f-gwCHu0KMyZVEw4XBnEUjEuZ7fxM\"",
-   "modified": "Thu, 31 Dec 2026 09:00:13 GMT",
+   "etag": "W/\"1046f-J9DOnanj89HhdfLx7f/L5IC64uk\"",
+   "modified": "Thu, 31 Dec 2026 09:10:59 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ba03-+P5MzEDu7wM0nJ/t4vdnx9ftoY0\"",
-   "modified": "Thu, 31 Dec 2026 08:57:25 GMT",
+   "etag": "W/\"8b96e-fRVWKAxqVT9+9y/RYCX7el8i7pg\"",
+   "modified": "Thu, 31 Dec 2026 09:08:47 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T09:00:59Z",
+   "last_try_at": "2026-12-31T09:10:56Z",
    "alerted": false
   },
   "apf_news": {
@@ -5881,7 +5881,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 2
+    "clasificacion": 3
    }
   },
   "agotado": {},
@@ -7617,21 +7617,6 @@
  },
  "publish_blocked_until": "2026-12-30T23:31:11Z",
  "recent_titles": [
-  {
-   "title": "Roberto Baggio, Trezeguet y Fernando Llorente presentan la Icons Football League",
-   "at": "2026-12-29T09:10:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El dato que más preocupa al Cholo: la única vez que repitió once acabó en desastre",
-   "at": "2026-12-29T09:10:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El árbitro catalán Víctor García Verdura no repetirá en el Espanyol-Barça",
-   "at": "2026-12-29T09:10:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Partidos de hoy, martes 29 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
    "at": "2026-12-29T09:21:02Z",
@@ -10936,6 +10921,11 @@
    "title": "Canós hace sitio a Dovbyk",
    "at": "2026-12-31T09:01:02Z",
    "status": "descartada"
+  },
+  {
+   "title": "Atentos al PSG y su posible nueva adquisición",
+   "at": "2026-12-31T09:10:56Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11669,30 +11659,7 @@
    "n": 3
   }
  },
- "news_pending": [
-  {
-   "title": "Ferreira se despide feliz y orgulloso",
-   "at": "2026-12-31T03:10:32Z",
-   "feeds": [
-    "lanacion"
-   ],
-   "score": 80,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Libertad"
-   ],
-   "item": {
-    "feed": "lanacion",
-    "title": "Ferreira se despide feliz y orgulloso",
-    "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/31/ferreira-se-despide-feliz-y-orgulloso/",
-    "canonical": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/31/ferreira-se-despide-feliz-y-orgulloso",
-    "summary": "El delantero pasa a Libertad para la temporada venidera.",
-    "published": "2026-12-31T03:02:00Z",
-    "trusted": false,
-    "weight": 1.1
-   }
-  }
- ],
+ "news_pending": [],
  "rate_limit_hits": [
   "2026-12-30T23:21:11Z"
  ],
