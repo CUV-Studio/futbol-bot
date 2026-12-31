@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T12:00:55Z",
+ "updated_at": "2026-12-31T12:10:44Z",
  "daily": {
   "date_py": "2026-12-31",
   "published_count": 1,
   "published_high_post": 0,
   "last_published_at": "2026-12-31T10:10:36Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.02041,
+  "ia_costo_lista_usd": 0.021061,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 2,
-  "news_classified": 30
+  "news_classified": 31
  },
  "tasks": {
   "maintenance": {
@@ -5507,19 +5507,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a260-ouy4bVGrTc0N5lobdk8nDztjN7Q\"",
-   "modified": "Thu, 31 Dec 2026 12:00:48 GMT",
+   "etag": "W/\"2a260-xbDebMZ1bV9dA/tU7Ax1ANEZvhY\"",
+   "modified": "Thu, 31 Dec 2026 12:08:57 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2294-s1A30YEmRD3oBcjhEZ+Nv2OVGd0\"",
+   "etag": "W/\"230e-NLTRglNZ2zY144yAVAuwrRfySJk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "marca": {
@@ -5527,15 +5527,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d7fd-v8PKa1QvbNnJimaKZmYqmC5aXjA\"",
+   "etag": "W/\"da00-frL+2XcLSlj1qku5TvEGoOeRxm8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "espn": {
@@ -5551,7 +5551,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "as_int": {
@@ -5559,7 +5559,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -5567,7 +5567,7 @@
    "modified": "Thu, 31 Dec 2026 12:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "bbc": {
@@ -5575,23 +5575,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"105e2-zmHtn505/CD7FTzFbtFEq68UCr4\"",
-   "modified": "Thu, 31 Dec 2026 11:58:41 GMT",
+   "etag": "W/\"105e2-vx7tYm+W8w3DYjA5H6CUDEUzYfM\"",
+   "modified": "Thu, 31 Dec 2026 12:10:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b2da-Exs7rRJzW4qBffu6gul/rMBTJaQ\"",
-   "modified": "Thu, 31 Dec 2026 11:58:33 GMT",
+   "etag": "W/\"8ae07-lTmu080z2VS7aC+MRanrzUjRAbA\"",
+   "modified": "Thu, 31 Dec 2026 12:10:00 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2026-12-31T12:00:52Z",
+   "last_try_at": "2026-12-31T12:10:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -6035,7 +6035,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10,
+    "clasificacion": 11,
     "redaccion": 3
    },
    "gemini-3.8-flash": {
@@ -11011,6 +11011,61 @@
   {
    "title": "Última sesión del año con visita de Koeman y tres del filial",
    "at": "2026-12-31T12:00:52Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+   "at": "2026-12-31T12:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El último entrenamiento del año del Real Madrid, a puerta abierta",
+   "at": "2026-12-31T12:10:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "38 fichajes para enero",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine ya tiene historia en Cornellà",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Las bombas de fin de año de Mauro Icardi: “Jamás me ofrecí a ningún club” y “no voy a jugar en Argentina”",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lukaku, llegada inminente",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pablo: “Si un club quiere a un jugador nuestro, sabe lo que tiene que hacer: pagar la cláusula”",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Fiesta en Valdebebas: “Cuando mis hijos ven esto por la tele se emocionan”",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A Bartra le trae buenos recuerdos un posible derbi copero",
+   "at": "2026-12-31T12:10:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arsenal's Dowman signs first professional contract",
+   "at": "2026-12-31T12:10:40Z",
    "status": "descartada"
   }
  ],
