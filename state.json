@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T14:21:20Z",
+ "updated_at": "2027-01-01T14:30:42Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
@@ -4553,24 +4553,75 @@
     "topic": "paraguay-copa-america-2011",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "NEWS:8fa24827dc71dbc7a9a4e8eb7af43ad8e340f144",
+    "pilar": "NOTICIA",
+    "titulo": "Oficial: Adrián Marín ficha por el Girona",
+    "r": "ok",
+    "at": "2027-01-01T14:20:56Z",
+    "ents": [
+     "adrian marin",
+     "girona",
+     "orlando city"
+    ],
+    "feeds": [
+     "as",
+     "mundo_deportivo"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "HIST:estambul-2005-liverpool-milan:2027-01-01",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "El milagro de Estambul",
+    "r": "ok",
+    "at": "2027-01-01T14:20:56Z",
+    "ents": [
+     "club-liverpool"
+    ],
+    "feeds": [],
+    "topic": "estambul-2005-liverpool-milan",
+    "motivo": "",
+    "nota": ""
+   },
+   {
+    "key": "NEWS:380f1a169a5f3bc5647871e4b97ca046e67eef99",
+    "pilar": "NOTICIA",
+    "titulo": "River agotó entradas para el partido contra Messi, el primero del 2027 en el Mon",
+    "r": "ok",
+    "at": "2027-01-01T14:20:57Z",
+    "ents": [
+     "river plate",
+     "inter miami",
+     "lionel messi"
+    ],
+    "feeds": [
+     "ole"
+    ],
+    "topic": "",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b7f0-Ix5Q/ugXgEFwFqGJ7ZcH5ZVYnYY\"",
-   "modified": "Fri, 01 Jan 2027 14:16:16 GMT",
+   "etag": "W/\"2b7f0-VpxpN/jzDVswu0+a9z7N7SNzBhU\"",
+   "modified": "Fri, 01 Jan 2027 14:27:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22b7-307jNACUDV/NPZzTn/kQiz08Y4k\"",
+   "etag": "W/\"2349-9KHxL4qQDMb7NXxqZGDxkhi3BaY\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "marca": {
@@ -4578,15 +4629,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3cf-exGAzQZ2B+Gpo6qcQ6/MzPj+3tQ\"",
+   "etag": "W/\"d3cf-GmvpdIlUVSdRYI6i6qeI4D0e+Ac\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "espn": {
@@ -4602,23 +4653,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44ac-VqCCHZ4b8Zja4wueeJiujvT/NLw\"",
+   "etag": "W/\"43b1-SlvnMs9dxccM0+ITwqmHfsePCoc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"ef867ecbbbe058c677c29d7a5c824432\"",
-   "modified": "Fri, 01 Jan 2027 14:00:16 GMT",
+   "etag": "W/\"9ecd0e40e09e0099dc32e0c74675347b\"",
+   "modified": "Fri, 01 Jan 2027 14:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "bbc": {
@@ -4626,31 +4677,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10b8e-9JVAgWECbdhwKRV/YBmCAPFI5tU\"",
-   "modified": "Fri, 01 Jan 2027 14:21:17 GMT",
+   "etag": "W/\"11454-KI+7bFcMDmrQgZ1VaU0k/NogXFs\"",
+   "modified": "Fri, 01 Jan 2027 14:29:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"928ca-ay+dze6PyTwtL/szRPiW7EqYWNc\"",
-   "modified": "Fri, 01 Jan 2027 14:20:06 GMT",
+   "etag": "W/\"928ca-/2gxhJ0L4j5LcgHFNd/fV0l1HaI\"",
+   "modified": "Fri, 01 Jan 2027 14:29:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:21:14Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 217,
+   "fail_count": 218,
    "status": "degraded",
-   "last_try_at": "2027-01-01T13:30:38Z",
+   "last_try_at": "2027-01-01T14:30:38Z",
    "alerted": false
   }
  },
@@ -9573,6 +9624,31 @@
   {
    "title": "Messi marca el camino",
    "at": "2027-01-01T14:21:14Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Trinidense: Víctor Samudio se despide de la Cruz amarilla",
+   "at": "2027-01-01T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El primer gol del 2027 fue en fútbol femenino: el Mynavi Sendai se consagró en la Copa de la Emperatriz y logró además el primer título del año",
+   "at": "2027-01-01T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La última hora del Barça antes del derbi : Flick despeja dudas",
+   "at": "2027-01-01T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Iñigo Pérez sigue sin poder contar con Diatta, Saliba y Buchanan",
+   "at": "2027-01-01T14:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arrasate: \"Fuera de casa tenemos que mejorar sí o sí\"",
+   "at": "2027-01-01T14:30:42Z",
    "status": "descartada"
   }
  ],
