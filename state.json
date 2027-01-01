@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T14:05:06Z",
+ "updated_at": "2027-01-01T14:13:37Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.025213,
+  "ia_costo_lista_usd": 0.029294,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 2,
-  "news_classified": 33
+  "approvals_sent": 3,
+  "news_classified": 34
  },
  "tasks": {
   "maintenance": {
@@ -320,239 +320,6 @@
   }
  },
  "jobs": {
-  "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc": {
-   "dedupe_key": "NEWS:6ffb81aeecdfd9e116b90b2288dc6d3a267283fc",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-30T11:02:37Z",
-   "updated_at": "2026-12-30T14:00:54Z",
-   "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
-   "priority_score": 75,
-   "high": false,
-   "expires_at": "2026-12-30T12:00:00Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Cristiano Ronaldo deja Portugal",
-      "cuerpo": "El delantero puso fin en 2026 a su etapa con la selección en medio de una gran polémica.",
-      "dato_destacado": "2026"
-     },
-     {
-      "titulo": "Polémica y adiós por video",
-      "cuerpo": "Tras un mundial gris y un enfrentamiento con el seleccionador Jorge Jesus, CR7 dejó la concentración y anunció su salida mediante un video.",
-      "dato_destacado": "Jorge Jesus"
-     },
-     {
-      "titulo": "Récords y su presente en Al Nassr",
-      "cuerpo": "Con 234 partidos y 146 goles, se despide a los 41 años para seguir su carrera en el Al Nassr.",
-      "dato_destacado": "41 años"
-     }
-    ],
-    "caption": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.",
-    "hashtags": [
-     "CristianoRonaldo",
-     "SelecciónDePortugal",
-     "FútbolInternacional",
-     "AlNassr",
-     "Mundial"
-    ],
-    "datos_usados": [
-     "Cristiano Ronaldo puso fin en 2026 a su etapa con Portugal",
-     "Adiós con polémica y abandono de la concentración",
-     "Enfrentamiento con el seleccionador Jorge Jesus",
-     "234 partidos disputados y 146 goles",
-     "A sus 41 años sigue en el Al Nassr"
-    ]
-   },
-   "data": {
-    "title": "Tras el gris Mundial, Cristiano pone fin a su etapa con Portugal con polémica",
-    "summary": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "mundo_deportivo"
-    ],
-    "categoria": "declaracion",
-    "entidades": [
-     "Cristiano Ronaldo",
-     "Selección de Portugal"
-    ],
-    "published": "2026-12-30T06:00:00Z",
-    "texto_fuente": "Tras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo, puso fin en este 2026 a su etapa con su\nTras el adiós de Leo Messi a la albiceleste, también otro de los grandes de la historia del fútbol, Cristiano Ronaldo , puso fin en este 2026 a su etapa con su selección. A diferencia del de Messi, el adiós de CR7 a Portugal, inesperado, llegó envuelto de polémica y con abandono de la concentración incluida.\nTras un gris papel en el Mundial , también su sexto, en el que marcó tres goles y en el que no pasó de los octavos de final, donde los lusos fueron apeados por España, el adiós del de Madeira a Portugal llegó meses después, en noviembre, tras su enfrentamiento con el seleccionador, Jorge Jesus , por el poco protagonismo que le dio en la Nations League.\nCon 234 partidos disputados y 146 goles con Portugal, récord ambos de un futbolista con su selección, y tres títulos , aunque sin el ansiado Mundial, Cristiano Ronaldo no pudo decir adiós a Portugal sobre el césped y lo hizo con un vídeo.\nA sus 41 años , CR7 sigue dando guerra y alargando su leyenda en el Al Nassr de Arabia Saudí, donde persigue y cada vez está más cerca de su gol número 1.000.",
-    "fuente": "Mundo Deportivo",
-    "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266530/gris-mundial-cristiano-pone-etapa-portugal-polemica.html",
-    "women": false
-   },
-   "caption_ig": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#CristianoRonaldo #SelecciónDePortugal #FútbolInternacional #AlNassr #Mundial",
-   "caption_fb": "A sus 41 años, Cristiano Ronaldo puso fin a su etapa con la selección de Portugal con polémica y abandono de…\nconcentración. El delantero dejó su etapa en el combinado nacional tras 234 partidos disputados y 146 goles convertidos.\n\n📲 Mandáselo a quien tiene que verlo.\n\n📰 Fuente: Mundo Deportivo\n\n#CristianoRonaldo #SelecciónDePortugal #FútbolInternacional",
-   "ref": "7287",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/1-1798628566.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/2-1798628568.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-6ffb81aeecdfd9e116b90b2288dc6d3a267283fc/3-1798628570.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "7287af714a1b",
-   "approval_msg_id": 2068,
-   "approval_sent_at": "2026-12-30T11:03:14Z",
-   "approval_decided_at": "2026-12-30T14:00:52Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [
-    "Cristiano Ronaldo"
-   ],
-   "fotos_preguntadas": [
-    "Cristiano Ronaldo"
-   ],
-   "errors": 0
-  },
-  "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47": {
-   "dedupe_key": "NEWS:78173eda2c830e4d926e13514b0481b91bf75c47",
-   "pillar": "NOTICIA",
-   "state": "FAILED",
-   "created_at": "2026-12-30T11:15:40Z",
-   "updated_at": "2026-12-30T14:00:56Z",
-   "title": "Adiós de Messi a la albiceleste con todos los honores",
-   "priority_score": 75,
-   "high": false,
-   "expires_at": "2026-12-30T12:00:00Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "noticia",
-   "piece": {
-    "pilar": "NOTICIA",
-    "slides": [
-     {
-      "titulo": "Adiós de Messi a la albiceleste",
-      "cuerpo": "Leo Messi jugó en 2026 su sexto y último Mundial con Argentina.",
-      "dato_destacado": "6 Mundiales"
-     },
-     {
-      "titulo": "Su camino hasta la final",
-      "cuerpo": "Lideró al equipo hasta la final con 8 goles y 4 asistencias. Solo la selección española impidió su coronación.",
-      "dato_destacado": "8 goles y 4 asistencias"
-     },
-     {
-      "titulo": "Los números de su despedida",
-      "cuerpo": "Se despidió en un amistoso contra Benín en el Monumental en octubre, dejando 208 partidos, 126 goles y 4 títulos.",
-      "dato_destacado": "208 partidos y 126 goles"
-     }
-    ],
-    "caption": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.",
-    "hashtags": [
-     "LeoMessi",
-     "Messi",
-     "Argentina",
-     "SelecciónArgentina",
-     "Mundial2026"
-    ],
-    "datos_usados": [
-     "Sexto y último Mundial disputado en 2026",
-     "Llegó a la final con 8 goles y 4 asistencias",
-     "Solo la selección española le impidió coronarse campeón",
-     "39 años cumplidos en plena Copa del Mundo",
-     "Despedida en un amistoso contra Benín en el Monumental en octubre",
-     "Total de 208 partidos, 126 goles y 4 títulos con Argentina"
-    ]
-   },
-   "data": {
-    "title": "Adiós de Messi a la albiceleste con todos los honores",
-    "summary": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.",
-    "source_label": "Último momento",
-    "fuentes": [
-     "mundo_deportivo"
-    ],
-    "categoria": "declaracion",
-    "entidades": [
-     "Lionel Messi",
-     "Selección de Argentina"
-    ],
-    "published": "2026-12-30T06:00:00Z",
-    "texto_fuente": "Leo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial. Solo la selección española le impidió volver a coronarse\nLeo Messi volvió a ser uno de los grandes nombres del 2026, en el que jugó su sexto y último Mundial . Solo la selección española le impidió volver a coronarse campeón del mundo con Argentina y alcanzar la gloria como por fin hizo hace cuatro años en Qatar, pero para el recuerdo quedará la exhibición partido tras partido del astro de Rosario, que lideró a los suyos hasta la final, con 8 goles y 4 asistencias incluidas.\nLos 39 años cumplidos en plena Copa del Mundo no fueron impedimento para que el ‘10’ demostrara que sigue siendo uno de los mejores futbolistas del planeta, batiendo además varios récords.\nEntre estos, el de jugador más veterano en jugar una final, el de más edad en marcar un ‘hat-trick’, el que más partidos (21) acumula en las Copas del Mundo o el que más asistencias ha repartido (12) en toda la historia del torneo.\nEn un año en el que dijo adiós a su padre, Jorge, fallecido en agosto, Messi puso fin a su etapa con Argentina, con una emotiva despedida en un amistoso contra Benín en el Monumental , el pasado octubre, y con un bagaje de 208 partidos , 126 goles y 4 títulos . El 2026 quedará como un año que marca un antes y un después para todos los argentinos y los amantes del fútbol.",
-    "fuente": "Mundo Deportivo",
-    "link": "https://www.mundodeportivo.com/futbol/internacional/20261230/1004266529/adios-messi-albiceleste-todos-honores.html",
-    "women": false
-   },
-   "caption_ig": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Mundo Deportivo\n\n#LeoMessi #Messi #Argentina #SelecciónArgentina #Mundial2026\n\n📷 Foto (editada): Mauro Alfieri - GCBA (CC BY 2.5 ar) · Wikimedia Commons",
-   "caption_fb": "Leo Messi disputó en 2026 su sexto y último Mundial con Argentina, guiando al equipo hasta la final con 8 goles y 4…\nasistencias.\nCon 39 años cumplidos en el torneo, batió récords y dijo adiós en octubre ante Benín en el Monumental.\nCerró su ciclo albiceleste con un total de 208 partidos, 126 goles y 4 títulos ganados.\n\n💬 ¿Vos qué decís? Te leemos.\n\n📰 Fuente: Mundo Deportivo\n\n#LeoMessi #Messi #Argentina\n\n📷 Foto (editada): Mauro Alfieri - GCBA (CC BY 2.5 ar) · Wikimedia Commons",
-   "ref": "A379",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_78173eda2c830e4d926e13514b0481b91bf75c47/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_78173eda2c830e4d926e13514b0481b91bf75c47/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_78173eda2c830e4d926e13514b0481b91bf75c47/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-78173eda2c830e4d926e13514b0481b91bf75c47/1-1798629346.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-78173eda2c830e4d926e13514b0481b91bf75c47/2-1798629348.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/NEWS-78173eda2c830e4d926e13514b0481b91bf75c47/3-1798629349.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "a379e9696f96",
-   "approval_msg_id": 2079,
-   "approval_sent_at": "2026-12-30T11:15:53Z",
-   "approval_decided_at": "2026-12-30T14:00:53Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [
-    "Lionel Messi"
-   ],
-   "fotos_preguntadas": [
-    "Lionel Messi"
-   ],
-   "errors": 0
-  },
   "MONITOR:cerro-porteno:fichajes:20261230": {
    "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261230",
    "pillar": "HISTORIA_DATO",
@@ -3002,6 +2769,122 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
+  },
+  "NEWS:380f1a169a5f3bc5647871e4b97ca046e67eef99": {
+   "dedupe_key": "NEWS:380f1a169a5f3bc5647871e4b97ca046e67eef99",
+   "pillar": "NOTICIA",
+   "state": "RENDERED",
+   "created_at": "2027-01-01T14:13:22Z",
+   "updated_at": "2027-01-01T14:13:29Z",
+   "title": "River agotó entradas para el partido contra Messi, el primero del 2027 en el Monumental",
+   "priority_score": 75,
+   "high": false,
+   "expires_at": "2027-01-01T19:47:34Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "noticia",
+   "piece": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "River agotó entradas para recibir a Messi",
+      "cuerpo": "El Monumental estará repleto para el amistoso internacional frente a Inter Miami.",
+      "dato_destacado": "Entradas agotadas"
+     },
+     {
+      "titulo": "Primer partido de 2027 en Núñez",
+      "cuerpo": "El cruce será el martes 19 de enero a las 20 en el estadio Monumental.",
+      "dato_destacado": "19 de enero"
+     },
+     {
+      "titulo": "La agenda previa y el debut oficial",
+      "cuerpo": "El 15 de enero visita a Peñarol en Montevideo. El debut oficial en el Apertura será ante Gimnasia.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Entradas agotadas para ver a River contra el Inter Miami de Lionel Messi.\nEl encuentro se disputará el martes 19 de enero a las 20 en el estadio Monumental. Antes de ese duelo, el equipo enfrentará a Peñarol el viernes 15 en Montevideo y luego iniciará el Torneo Apertura frente a Gimnasia de La Plata.",
+    "hashtags": [
+     "RiverPlate",
+     "InterMiami",
+     "LionelMessi",
+     "Monumental",
+     "FútbolArgentino"
+    ],
+    "datos_usados": [
+     "River agotó todas las entradas para el partido contra Inter Miami con Messi",
+     "El partido se juega el martes 19 de enero a las 20 en el estadio Monumental",
+     "River enfrenta a Peñarol el viernes 15 de enero a las 22 en el estadio Centenario de Montevideo",
+     "Estreno oficial en el Torneo Apertura 2027 recibiendo a Gimnasia de La Plata en el Monumental"
+    ]
+   },
+   "data": {
+    "title": "River agotó entradas para el partido contra Messi, el primero del 2027 en el Monumental",
+    "summary": "River recibirá a Inter Miami el martes 19 de enero, en el primer partido del año en el Monumental. La expectativa por la presencia de Messi se reflejó en la venta total de localidades.",
+    "source_label": "Último momento",
+    "fuentes": [
+     "ole"
+    ],
+    "categoria": "resultado",
+    "entidades": [
+     "River Plate",
+     "Inter Miami",
+     "Lionel Messi"
+    ],
+    "published": "2027-01-01T13:47:34Z",
+    "texto_fuente": "River recibirá a Inter Miami el martes 19 de enero, en el primer partido del año en el Monumental. La expectativa por la presencia de Messi se reflejó en la venta total de localidades.\nLa ansiedad por volver a ver al River campeón en el Monumental ya empezó a jugar su partido. A pocas semanas de comenzar una nueva temporada, los hinchas respondieron de manera contundente y agotaron todas las entradas disponibles para el amistoso internacional frente a Inter Miami , que tendrá como principal atractivo la presencia de Lionel Messi .\nEl encuentro se disputará el martes 19 de enero, desde las 20, en el estadio Monumental . Si bien se trata de un compromiso de preparación, la visita del conjunto estadounidense despertó un interés particular entre los simpatizantes del Millonario, que tendrán la oportunidad de ver en Núñez a uno de los futbolistas más importantes de la historia. La combinación entre River, su gente y Messi convirtió al amistoso en uno de los grandes atractivos del calendario futbolístico de enero.\nLa venta total de localidades representa, además, una nueva muestra de la convocatoria que mantiene el equipo de Núñez. Incluso en el marco de la pretemporada y antes del comienzo de las competencias oficiales, los hinchas agotaron los tickets disponibles y garantizaron que el Monumental luzca repleto para recibir al equipo de Ponzio. Un escenario que también servirá como primera gran prueba de conexión entre el plantel y su gente después del receso.\nDe todos modos, el amistoso frente a Inter Miami no marcará el estreno futbolístico de River en el año. Antes de regresar a Buenos Aires, el equipo tendrá una primera prueba internacional en Uruguay: enfrentará a Peñarol el viernes 15 de enero , desde las 22, en el estadio Centenario de Montevideo.\nEse compromiso será el punto de partida de una preparación que tendrá varios desafíos en pocos días. Cuatro jornadas después, el Millonario recibirá al equipo de Messi en Núñez , en un encuentro que le permitirá sumar rodaje y, al mismo tiempo, reencontrarse con sus hinchas en su casa.\nLuego llegará el momento de la competencia oficial. El estreno de River en el Torneo Apertura 2027 está previsto para el fin de semana del 24 de enero, cuando reciba a Gimnasia de La Plata en el Monumental , con día y horario todavía pendientes de confirmación. Una semana más tarde, el domingo 31, tendrá su primera salida por el campeonato: visitará a Belgrano en el estadio Julio César Villagra, en Córdoba, por la segunda fecha.\nA",
+    "fuente": "Olé",
+    "link": "https://www.ole.com.ar/river-plate/river-plate-inter-miami-entradas_0_G0lHRCrtgn.html",
+    "women": false
+   },
+   "caption_ig": "Entradas agotadas para ver a River contra el Inter Miami de Lionel Messi.\nEl encuentro se disputará el martes 19 de enero a las 20 en el estadio Monumental. Antes de ese duelo, el equipo enfrentará a Peñarol el viernes 15 en Montevideo y luego iniciará el Torneo Apertura frente a Gimnasia de La Plata.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Olé\n\n#RiverPlate #InterMiami #LionelMessi #Monumental #FútbolArgentino\n\n📷 Foto (editada): Roque curi1 (Public domain) · Wikimedia Commons",
+   "caption_fb": "Entradas agotadas para ver a River contra el Inter Miami de Lionel Messi.\nEl encuentro se disputará el martes 19 de enero a las 20 en el estadio Monumental. Antes de ese duelo, el equipo enfrentará a Peñarol el viernes 15 en Montevideo y luego iniciará el Torneo Apertura frente a Gimnasia de La Plata.\n\n🔖 Guardalo para después.\n\n📰 Fuente: Olé\n\n#RiverPlate #InterMiami #LionelMessi\n\n📷 Foto (editada): Roque curi1 (Public domain) · Wikimedia Commons",
+   "ref": "E861",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_380f1a169a5f3bc5647871e4b97ca046e67eef99/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_380f1a169a5f3bc5647871e4b97ca046e67eef99/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/NEWS_380f1a169a5f3bc5647871e4b97ca046e67eef99/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/NEWS-380f1a169a5f3bc5647871e4b97ca046e67eef99/1-1798812809.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/NEWS-380f1a169a5f3bc5647871e4b97ca046e67eef99/2-1798812811.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/NEWS-380f1a169a5f3bc5647871e4b97ca046e67eef99/3-1798812812.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e86128f0345d",
+   "approval_msg_id": 2229,
+   "approval_sent_at": "2027-01-01T14:13:37Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [
+    "Lionel Messi"
+   ],
+   "fotos_preguntadas": [
+    "Lionel Messi"
+   ],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4930,19 +4813,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b551-wrfI/kncujFI9Yh80LU2Hug0eVk\"",
-   "modified": "Fri, 01 Jan 2027 13:55:46 GMT",
+   "etag": "W/\"2ac75-mMMaGHdUVoz7CWBNiLuOFZ4ARdo\"",
+   "modified": "Fri, 01 Jan 2027 14:07:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"227f-Ed/k/ptFQyjAEeHhCwjebfk5Wm4\"",
+   "etag": "W/\"22af-hvqGcZzbhRX5KbpUTokLZUopljE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "marca": {
@@ -4950,15 +4833,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d434-xCRXFtqE6rQ66GM5GvXG2fKr0LQ\"",
+   "etag": "W/\"d435-4D9nmkdmvdUQrBJ5t9MB+6GQkuE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "espn": {
@@ -4974,7 +4857,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "as_int": {
@@ -4982,15 +4865,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8898fbbd74f26d1bcd71d3d3d0969c7d\"",
-   "modified": "Fri, 01 Jan 2027 13:30:36 GMT",
+   "etag": "W/\"ef867ecbbbe058c677c29d7a5c824432\"",
+   "modified": "Fri, 01 Jan 2027 14:00:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "bbc": {
@@ -4998,23 +4881,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10b8e-F8Hq3cjr6Y2+cYntwXQj3G63UTM\"",
-   "modified": "Fri, 01 Jan 2027 13:59:05 GMT",
+   "etag": "W/\"10b8e-/r/BJqysX5ZT+XYrXIeRQzahX9k\"",
+   "modified": "Fri, 01 Jan 2027 14:10:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"936ff-eqliepoP9l84GrzajlEq+JyfBnQ\"",
-   "modified": "Fri, 01 Jan 2027 13:57:34 GMT",
+   "etag": "W/\"9269e-2LpNyOn42gvaTCRAvApH2xhWHOY\"",
+   "modified": "Fri, 01 Jan 2027 14:08:50 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:00:40Z",
+   "last_try_at": "2027-01-01T14:10:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -5458,11 +5341,11 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 22,
+    "clasificacion": 24,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 7
+    "redaccion": 8
    }
   },
   "agotado": {},
@@ -5778,33 +5661,6 @@
   }
  ],
  "ai_cache": {
-  "655f2931cf6e752906969d8550b75c973f911c2c": {
-   "at": "2026-12-26T18:10:55.006437+00:00",
-   "pieza": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Newcastle United vs Manchester City",
-      "cuerpo": "Fecha 17 de la English Premier League. Sábado 26/12 a las 17:00 en St James Park.",
-      "dato_destacado": "Fecha 17"
-     }
-    ],
-    "caption": "Newcastle United y Manchester City se enfrentan por la English Premier League.\nEl encuentro se juega el sábado 26/12 a las 17:00 en St James Park por la Fecha 17.",
-    "hashtags": [
-     "PremierLeague",
-     "NewcastleUnited",
-     "ManchesterCity",
-     "FútbolInglés",
-     "Fecha17"
-    ],
-    "datos_usados": [
-     "Newcastle United vs Manchester City",
-     "English Premier League Fecha 17",
-     "St James Park",
-     "sábado 26/12 17:00"
-    ]
-   }
-  },
   "8212833df12f0f2c10aba31cd2ba4dfcefd0f6ea": {
    "at": "2026-12-26T19:30:56.229547+00:00",
    "pieza": {
@@ -7201,6 +7057,43 @@
      "Liverpool igualó 3-3 con goles de Gerrard, Šmicer y Xabi Alonso",
      "Hubo suplementario y penales",
      "Liverpool ganó 3-2 en los penales con atajada de Dudek a Shevchenko"
+    ]
+   }
+  },
+  "59ee76e701c3648144c117bfb3941a37696a32fd": {
+   "at": "2027-01-01T14:13:22.147178+00:00",
+   "pieza": {
+    "pilar": "NOTICIA",
+    "slides": [
+     {
+      "titulo": "River agotó entradas para recibir a Messi",
+      "cuerpo": "El Monumental estará repleto para el amistoso internacional frente a Inter Miami.",
+      "dato_destacado": "Entradas agotadas"
+     },
+     {
+      "titulo": "Primer partido de 2027 en Núñez",
+      "cuerpo": "El cruce será el martes 19 de enero a las 20 en el estadio Monumental.",
+      "dato_destacado": "19 de enero"
+     },
+     {
+      "titulo": "La agenda previa y el debut oficial",
+      "cuerpo": "El 15 de enero visita a Peñarol en Montevideo. El debut oficial en el Apertura será ante Gimnasia.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Entradas agotadas para ver a River contra el Inter Miami de Lionel Messi.\nEl encuentro se disputará el martes 19 de enero a las 20 en el estadio Monumental. Antes de ese duelo, el equipo enfrentará a Peñarol el viernes 15 en Montevideo y luego iniciará el Torneo Apertura frente a Gimnasia de La Plata.",
+    "hashtags": [
+     "RiverPlate",
+     "InterMiami",
+     "LionelMessi",
+     "Monumental",
+     "FútbolArgentino"
+    ],
+    "datos_usados": [
+     "River agotó todas las entradas para el partido contra Inter Miami con Messi",
+     "El partido se juega el martes 19 de enero a las 20 en el estadio Monumental",
+     "River enfrenta a Peñarol el viernes 15 de enero a las 22 en el estadio Centenario de Montevideo",
+     "Estreno oficial en el Torneo Apertura 2027 recibiendo a Gimnasia de La Plata en el Monumental"
     ]
    }
   }
@@ -9901,6 +9794,21 @@
    "title": "Olimpia: los tres partidos del campeón en el primer mes del año",
    "at": "2027-01-01T14:00:40Z",
    "status": "descartada"
+  },
+  {
+   "title": "Flick: \"Un derbi nunca es fácil, sabemos qué atmósfera habrá\"",
+   "at": "2027-01-01T14:10:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "River agotó entradas para el partido contra Messi, el primero del 2027 en el Monumental",
+   "at": "2027-01-01T14:10:46Z",
+   "status": "encolada"
+  },
+  {
+   "title": "River agotó entradas para el partido contra Messi, el primero del 2027 en el Monumental",
+   "at": "2027-01-01T14:10:31Z",
+   "status": "encolada"
   }
  ],
  "auto_aprob": {
@@ -10863,6 +10771,16 @@
    "job": "NEWS:8fa24827dc71dbc7a9a4e8eb7af43ad8e340f144",
    "persona": "Adrián Marín",
    "at": "2027-01-01T12:14:59Z"
+  },
+  "2230": {
+   "job": "NEWS:380f1a169a5f3bc5647871e4b97ca046e67eef99",
+   "persona": "Lionel Messi",
+   "at": "2027-01-01T14:13:37Z"
+  },
+  "2229": {
+   "job": "NEWS:380f1a169a5f3bc5647871e4b97ca046e67eef99",
+   "persona": "Lionel Messi",
+   "at": "2027-01-01T14:13:37Z"
   }
  },
  "fotos_orden": {},
@@ -10877,8 +10795,8 @@
  "fotos_faltantes": {
   "lionel-messi": {
    "name": "Lionel Messi",
-   "count": 3,
-   "last": "2026-12-30"
+   "count": 4,
+   "last": "2027-01-01"
   },
   "inter-de-miami": {
    "name": "Inter de Miami",
@@ -11191,7 +11109,8 @@
   "Istanbul Atatürk Olympic Stadium 1.jpg": "2027-01-01",
   "Istanbul Atatürk Olympic Stadium 2.jpg": "2027-01-01",
   "Liverpool 2005 ucl medal.jpg": "2027-01-01",
-  "Liverpool supporters 2006 FA Cup final.jpg": "2027-01-01"
+  "Liverpool supporters 2006 FA Cup final.jpg": "2027-01-01",
+  "Plae.JPG": "2027-01-01"
  },
  "visual_feedback": {
   "partido": {
