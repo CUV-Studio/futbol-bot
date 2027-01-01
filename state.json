@@ -1,27 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T02:50:36Z",
+ "updated_at": "2027-01-01T03:01:02Z",
  "daily": {
-  "date_py": "2026-12-31",
-  "published_count": 5,
+  "date_py": "2027-01-01",
+  "published_count": 0,
   "published_high_post": 0,
-  "last_published_at": "2026-12-31T20:11:09Z",
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.066637,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
-  "discarded": [
-   {
-    "key": "NEWS:14656dd39992639c46cffd72b12ec0350fe7c9e9",
-    "reason": "redacción: NEWS:14656dd39992639c46cffd72b12ec0350fe7c9e9: nombres que no están en la fuente: Libre"
-   },
-   {
-    "key": "NEWS:9bd988973144fdcd92a9e22eca4748c692eef695",
-    "reason": "rechazado por el usuario"
-   }
-  ],
+  "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 6,
-  "news_classified": 75
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -131,153 +122,6 @@
   }
  },
  "fixtures": {
-  "10002494173": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-29T22:50:52Z",
-   "kickoff_utc": "2026-12-29T20:15:00Z",
-   "status": "FT",
-   "home": "Everton",
-   "away": "Manchester City",
-   "finished_seen_at": "2026-12-29T22:40:39Z",
-   "previa": "PUBLISHED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-29",
-   "data": {
-    "fixture_id": 10002494173,
-    "status": "NS",
-    "kickoff_utc": "2026-12-29T20:15:00Z",
-    "hora_py": "17:15",
-    "fecha_py": "martes 29/12",
-    "date_py": "2026-12-29",
-    "venue": "Hill Dickinson Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133615,
-     "name": "Everton",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-    },
-    "away": {
-     "id": 133613,
-     "name": "Manchester City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
-  "10002494174": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "normal",
-   "paraguayo": true,
-   "last_poll_at": "2026-12-29T21:50:38Z",
-   "kickoff_utc": "2026-12-29T19:30:00Z",
-   "status": "FT",
-   "home": "Tottenham Hotspur",
-   "away": "Brighton and Hove Albion",
-   "finished_seen_at": "2026-12-29T21:40:41Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-29",
-   "data": {
-    "fixture_id": 10002494174,
-    "status": "NS",
-    "kickoff_utc": "2026-12-29T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "martes 29/12",
-    "date_py": "2026-12-29",
-    "venue": "Tottenham Hotspur Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133616,
-     "name": "Tottenham Hotspur",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
-    },
-    "away": {
-     "id": 133619,
-     "name": "Brighton and Hove Albion",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
-  "10002494177": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-29T21:50:38Z",
-   "kickoff_utc": "2026-12-29T19:30:00Z",
-   "status": "FT",
-   "home": "Hull City",
-   "away": "Leeds United",
-   "finished_seen_at": "2026-12-29T21:40:41Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-29",
-   "data": {
-    "fixture_id": 10002494177,
-    "status": "NS",
-    "kickoff_utc": "2026-12-29T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "martes 29/12",
-    "date_py": "2026-12-29",
-    "venue": "The MKM Stadium",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133617,
-     "name": "Hull City",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
-    },
-    "away": {
-     "id": 133635,
-     "name": "Leeds United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
   "10002494170": {
    "league_id": 39,
    "league_name": "English Premier League",
@@ -4798,19 +4642,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2386e-uu2gd2oLXEjlSjxLwEkWdx/iQno\"",
-   "modified": "Fri, 01 Jan 2027 02:48:44 GMT",
+   "etag": "W/\"2386e-9GbE0BuJ8defBKkKlf5GY3MszJk\"",
+   "modified": "Fri, 01 Jan 2027 02:59:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-PaSi57qB5QJXjwecczgBQGk6Vfo\"",
+   "etag": "W/\"24e7-yWPdWNUPv8acE5MDxRnHNEQxN1E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "marca": {
@@ -4818,7 +4662,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "as": {
@@ -4826,7 +4670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "espn": {
@@ -4842,7 +4686,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "as_int": {
@@ -4850,7 +4694,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4858,7 +4702,7 @@
    "modified": "Thu, 31 Dec 2026 20:30:44 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "bbc": {
@@ -4866,23 +4710,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-rAtKz35E4uGSq5m0akd6dkwkG6Y\"",
-   "modified": "Fri, 01 Jan 2027 02:49:44 GMT",
+   "etag": "W/\"eb1a-2mj6oxcqC6f54pcCW1atVZ/6NSo\"",
+   "modified": "Fri, 01 Jan 2027 03:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a9b1-qpjLHXVi7/73tzFGC37aZ6VIQas\"",
-   "modified": "Fri, 01 Jan 2027 02:47:11 GMT",
+   "etag": "W/\"8a9b1-68BxaBPFvAkrF+X6cvq5xdQr34E\"",
+   "modified": "Fri, 01 Jan 2027 03:00:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T02:50:33Z",
+   "last_try_at": "2027-01-01T03:00:59Z",
    "alerted": false
   },
   "apf_news": {
