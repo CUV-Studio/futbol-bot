@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T10:20:32Z",
+ "updated_at": "2027-01-01T10:31:43Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.00736,
+  "ia_costo_lista_usd": 0.008562,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 12
+  "news_classified": 14
  },
  "tasks": {
   "maintenance": {
@@ -21,9 +21,9 @@
    "last_attempt_at": null
   },
   "daily_fixtures": {
-   "last_done_date_py": "2026-12-31",
+   "last_done_date_py": "2027-01-01",
    "attempts": 0,
-   "last_attempt_at": "2026-12-31T10:30:34Z"
+   "last_attempt_at": "2027-01-01T10:30:44Z"
   },
   "historia_11": {
    "last_done_date_py": "2026-12-31",
@@ -260,6 +260,55 @@
      "id": 133604,
      "name": "Arsenal",
      "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "goals": {
+     "home": null,
+     "away": null
+    },
+    "penalties": null,
+    "women": false
+   }
+  },
+  "10002494187": {
+   "league_id": 39,
+   "league_name": "English Premier League",
+   "priority": "normal",
+   "paraguayo": false,
+   "last_poll_at": null,
+   "kickoff_utc": "2027-01-01T20:00:00Z",
+   "status": "NS",
+   "home": "Leeds United",
+   "away": "Everton",
+   "finished_seen_at": null,
+   "previa": "PENDING",
+   "post": "PENDING",
+   "date_py": "2027-01-01",
+   "data": {
+    "fixture_id": 10002494187,
+    "status": "NS",
+    "kickoff_utc": "2027-01-01T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "viernes 01/01",
+    "date_py": "2027-01-01",
+    "venue": "Elland Road",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 19",
+     "season": "2026-2027",
+     "country": "England"
+    },
+    "home": {
+     "id": 133635,
+     "name": "Leeds United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+    },
+    "away": {
+     "id": 133615,
+     "name": "Everton",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
     },
     "goals": {
      "home": null,
@@ -4642,19 +4691,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29b01-zdDP8Uy8x6khVsK5RXoy6BNyIUU\"",
-   "modified": "Fri, 01 Jan 2027 10:17:46 GMT",
+   "etag": "W/\"29b01-3i3N7D91Lng2Vi/EZFMgyXx2vM0\"",
+   "modified": "Fri, 01 Jan 2027 10:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24f7-rn6FMaqHNj5/LwJk6WTLHrLlTRs\"",
+   "etag": "W/\"24f7-5n07xkshNXmqRg3B6hUWXi/CJaA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "marca": {
@@ -4662,7 +4711,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "as": {
@@ -4670,7 +4719,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "espn": {
@@ -4686,7 +4735,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "as_int": {
@@ -4694,15 +4743,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"713623be29e9945a54e00289afa6369f\"",
-   "modified": "Fri, 01 Jan 2027 10:00:29 GMT",
+   "etag": "W/\"5c45510238f9a02ee99222aee5a5c385\"",
+   "modified": "Fri, 01 Jan 2027 10:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4710,23 +4759,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-MMD4MX1IKDWr8pqLM/RbJLbxgUg\"",
-   "modified": "Fri, 01 Jan 2027 10:18:58 GMT",
+   "etag": "W/\"eb1a-L6ympO6Jv2cXWJOrVyjy2P6VyYU\"",
+   "modified": "Fri, 01 Jan 2027 10:27:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8bdf7-ehPyiEssA7AaTC7RXAVWlvnbIiY\"",
-   "modified": "Fri, 01 Jan 2027 10:19:23 GMT",
+   "etag": "W/\"8c4f9-AEzz8QYKOi0OnfniBdCLBe817Fs\"",
+   "modified": "Fri, 01 Jan 2027 10:30:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:20:30Z",
+   "last_try_at": "2027-01-01T10:31:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5170,7 +5219,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 6
+    "clasificacion": 7
    }
   },
   "agotado": {},
@@ -9591,6 +9640,26 @@
   {
    "title": "Partidos de HOY, viernes 1 de enero: agenda, horario y por dónde ver fútbol EN VIVO",
    "at": "2027-01-01T10:18:56Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Camello, Oscar Valentín y Pathé Ciss, libres para negociar su futuro",
+   "at": "2027-01-01T10:31:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorprendente confesión del técnico del Hull: \"No sé dónde está Robinio Vaz, no lo veo desde el 19 de diciembre\"",
+   "at": "2027-01-01T10:31:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Barcelona repetirá de azulgrana en Cornellà-El Prat",
+   "at": "2027-01-01T10:31:40Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Olmo vuelve al feudo del Espanyol, donde inició con golazo un 2026 imborrable",
+   "at": "2027-01-01T10:31:40Z",
    "status": "descartada"
   }
  ],
