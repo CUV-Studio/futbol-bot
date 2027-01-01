@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T22:00:38Z",
+ "updated_at": "2027-01-01T22:10:29Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 4,
@@ -320,241 +320,6 @@
   }
  },
  "jobs": {
-  "POST:10002494170": {
-   "dedupe_key": "POST:10002494170",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-30T22:01:10Z",
-   "updated_at": "2026-12-30T22:02:00Z",
-   "title": "Manchester United 2-0 Sunderland",
-   "priority_score": 100,
-   "high": true,
-   "expires_at": "2026-12-31T03:50:31Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Manchester United 2 - Sunderland 0",
-      "cuerpo": "Victoria en Old Trafford por la Fecha 18.",
-      "dato_destacado": "2-0"
-     },
-     {
-      "titulo": "Goles tempraneros",
-      "cuerpo": "Marcus Rashford a los 2 minutos y Bruno Fernandes a los 25 sellaron el triunfo.",
-      "dato_destacado": "2' y 25'"
-     },
-     {
-      "titulo": "Dominio en los remates",
-      "cuerpo": "Manchester United controló los tiros al arco con 2 frente a 0 del rival.",
-      "dato_destacado": "2 a 0"
-     },
-     {
-      "titulo": "Asi sigue la Premier",
-      "cuerpo": "Arsenal lidera con 38 puntos y Manchester City escolta con 35.",
-      "dato_destacado": "Fecha 18"
-     }
-    ],
-    "caption": "Manchester United 2 - 0 Sunderland en Old Trafford.\nGoles de Marcus Rashford (2') y Bruno Fernandes (25').\nArsenal lidera con 38 puntos y Manchester City suma 35.",
-    "hashtags": [
-     "ManchesterUnited",
-     "Sunderland",
-     "PremierLeague",
-     "FútbolInglés",
-     "OldTrafford",
-     "MarcusRashford",
-     "BrunoFernandes",
-     "Inglaterra"
-    ],
-    "datos_usados": [
-     "Manchester United 2 - 0 Sunderland",
-     "Goles de Marcus Rashford al 2 y Bruno Fernandes al 25",
-     "Tiros al arco 2 a 0",
-     "Posiciones de Arsenal y Manchester City"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494170,
-    "status": "FT",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "Old Trafford",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133612,
-     "name": "Manchester United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-    },
-    "away": {
-     "id": 133603,
-     "name": "Sunderland",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 0
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "2",
-      "type": "goal",
-      "player": "Marcus Rashford",
-      "team": "home",
-      "assist": "Bryan Mbeumo"
-     },
-     {
-      "minute": "25",
-      "type": "goal",
-      "player": "Bruno Fernandes",
-      "team": "home"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "26",
-      "player": "Bryan Mbeumo",
-      "team": "home"
-     },
-     {
-      "minute": "34",
-      "player": "Luke Shaw",
-      "team": "home"
-     },
-     {
-      "minute": "58",
-      "player": "Andrey Santos",
-      "team": "home"
-     }
-    ],
-    "stats": [
-     {
-      "label": "Tiros al arco",
-      "home": "2",
-      "away": "0",
-      "home_num": 2.0,
-      "away_num": 0.0
-     }
-    ],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 38,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 35,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 34,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Leeds United",
-      "team_id": 133635,
-      "points": 30,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 30,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "stats",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Manchester United 2 - 0 Sunderland en Old Trafford.\nGoles de Marcus Rashford (2') y Bruno Fernandes (25').\nArsenal lidera con 38 puntos y Manchester City suma 35.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#ManchesterUnited #Sunderland #PremierLeague #FútbolInglés #OldTrafford #MarcusRashford #BrunoFernandes #Inglaterra\n\n📷 Foto (editada): Richard Cooke (CC BY-SA 2.0) · Wikimedia Commons",
-   "caption_fb": "Manchester United 2 - 0 Sunderland en Old Trafford.\nGoles de Marcus Rashford (2') y Bruno Fernandes (25').\nArsenal lidera con 38 puntos y Manchester City suma 35.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#ManchesterUnited #Sunderland #PremierLeague\n\n📷 Foto (editada): Richard Cooke (CC BY-SA 2.0) · Wikimedia Commons",
-   "ref": "3089",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494170/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494170/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494170/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494170/slide_4.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494170/1-1798668075.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494170/2-1798668077.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494170/3-1798668079.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494170/4-1798668080.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18141551269651712",
-    "18141551317651712",
-    "18141551365651712",
-    "18141551404651712"
-   ],
-   "ig_container": "18141551449651712",
-   "ig_media_id": "18150372418606519",
-   "ig_permalink": "https://www.instagram.com/p/DhlrYB8jShz/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-30T22:01:45Z",
-   "ig_attempts_date_py": "2026-12-30",
-   "fb_post_id": "1435915626279603_122110309941581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-30T22:01:53Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18108384833549056",
-   "story_at": "2026-12-31T03:01:10Z",
-   "approval": "AUTO",
-   "approval_token": "3089ab91bd31",
-   "approval_msg_id": 2143,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-30T22:01:22Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:92e41f9cc943617ad6e7dfd5cdf7db901524694d": {
    "dedupe_key": "NEWS:92e41f9cc943617ad6e7dfd5cdf7db901524694d",
    "pillar": "NOTICIA",
@@ -4135,19 +3900,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2ecd6-ew6GLk1s1T5elOCGk0nwMfrRzFs\"",
-   "modified": "Fri, 01 Jan 2027 21:58:16 GMT",
+   "etag": "W/\"2ecd6-BVqr5El24EGro7dKhTRp8fXE4W8\"",
+   "modified": "Fri, 01 Jan 2027 22:10:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"217a-3k/EM8s5lU+ZmLoanzUTcJtZ9nc\"",
+   "etag": "W/\"2202-qFyM+6OrxpmU4VcYPb2VyFomR4w\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "marca": {
@@ -4155,7 +3920,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "as": {
@@ -4163,7 +3928,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "espn": {
@@ -4179,7 +3944,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "as_int": {
@@ -4187,7 +3952,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4195,7 +3960,7 @@
    "modified": "Fri, 01 Jan 2027 22:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "bbc": {
@@ -4203,23 +3968,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10f11-KEn1RtHZhgUOqQfyi44+dbsOh7k\"",
-   "modified": "Fri, 01 Jan 2027 22:00:13 GMT",
+   "etag": "W/\"105bc-lA+tgn3VmWOYsr+UZVPCPtL/sko\"",
+   "modified": "Fri, 01 Jan 2027 22:10:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"96945-6BrddeJgU+q19/K5eFuiTmfySGA\"",
-   "modified": "Fri, 01 Jan 2027 21:57:43 GMT",
+   "etag": "W/\"96945-4l88HwA8wdVWk9ZewIO/opSop6A\"",
+   "modified": "Fri, 01 Jan 2027 22:03:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:00:35Z",
+   "last_try_at": "2027-01-01T22:10:26Z",
    "alerted": false
   },
   "apf_news": {
@@ -6439,16 +6204,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "El Brentford se acerca a Europa a costa del Coventry",
-   "at": "2026-12-30T22:00:58Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con un golazo de contra iniciado por su arquero, Arsenal ganó y es más líder que nunca en la Premier League",
-   "at": "2026-12-30T22:00:56Z",
-   "status": "descartada"
-  },
   {
    "title": "Las peores patadas del 2026 en la Primera del fútbol argentino",
    "at": "2026-12-30T22:10:38Z",
