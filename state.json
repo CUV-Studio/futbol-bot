@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T11:40:32Z",
+ "updated_at": "2027-01-01T11:50:30Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011292,
+  "ia_costo_lista_usd": 0.01202,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 18
+  "news_classified": 19
  },
  "tasks": {
   "maintenance": {
@@ -4690,19 +4690,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a57c-9X47m40M8ZN8S7fkgRQdVXmbx5k\"",
-   "modified": "Fri, 01 Jan 2027 11:36:16 GMT",
+   "etag": "W/\"2a57c-yagrOlnJ0Yg3yADB8nUeIokG7yA\"",
+   "modified": "Fri, 01 Jan 2027 11:49:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2473-hChpBgp1gB2DX3VR5VBRK//DYk0\"",
+   "etag": "W/\"2473-sMAYKxy7VhEbNpXH+z9UIju5Wqw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "marca": {
@@ -4710,15 +4710,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d7cc-2ObQcrFnbhWfgO1curTiXMVK508\"",
+   "etag": "W/\"d980-pBIi+HK3mDcSqmOS+ks3UOvffm4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "espn": {
@@ -4734,7 +4734,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "as_int": {
@@ -4742,7 +4742,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4750,7 +4750,7 @@
    "modified": "Fri, 01 Jan 2027 11:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "bbc": {
@@ -4758,23 +4758,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"108f2-Q0gf8qTkM4pqUx8zPLo8SEgwMms\"",
-   "modified": "Fri, 01 Jan 2027 11:40:26 GMT",
+   "etag": "W/\"108f2-vzFRaaTssM/9qqAx9QDyPhZxdlQ\"",
+   "modified": "Fri, 01 Jan 2027 11:49:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ae45-9NmCdEPfuMut2Zj+v56OPolgRTg\"",
-   "modified": "Fri, 01 Jan 2027 11:39:24 GMT",
+   "etag": "W/\"8ae45-VKZ9jy/blNuVRVNoGCzHqp7BSmc\"",
+   "modified": "Fri, 01 Jan 2027 11:49:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:40:29Z",
+   "last_try_at": "2027-01-01T11:50:28Z",
    "alerted": false
   },
   "apf_news": {
@@ -5218,7 +5218,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 10
+    "clasificacion": 11
    }
   },
   "agotado": {},
@@ -6966,41 +6966,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "Simeone recibe una noticia esperanzadora en el entrenamiento del Atlético",
-   "at": "2026-12-30T11:40:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Controles y sanciones adaptadas: los cambios en materia de dopaje en el tenis",
-   "at": "2026-12-30T11:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Hasta diez jugadores del Elche podrán negociar su futuro con otros clubs a partir de enero",
-   "at": "2026-12-30T11:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Antequera cuelga el cartel de 'no hay billetes' para recibir a la Real en los octavos de Copa",
-   "at": "2026-12-30T11:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Aznou se une a la lista de descartes del Málaga",
-   "at": "2026-12-30T11:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El salto de gigante del Bayern en el fútbol femenino: 80 millones de inversión",
-   "at": "2026-12-30T11:40:30Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Mi gol será recordado como el de Maradona en 1986\"",
-   "at": "2026-12-30T11:40:30Z",
-   "status": "descartada"
-  },
   {
    "title": "Luqueño: Sebastián Olmedo tendrá su segundo ciclo en el club",
    "at": "2026-12-30T12:00:47Z",
@@ -9659,6 +9624,21 @@
   {
    "title": "Hoeness, sobre Musiala: \"Estoy más preocupado por él de lo que la gente piensa\"",
    "at": "2027-01-01T11:40:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El guiño de Dovbyk al Valencia: “Ciao 2026, Hola 2027″",
+   "at": "2027-01-01T11:50:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Así celebraron los deportistas la Nochevieja",
+   "at": "2027-01-01T11:50:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "España VS Marruecos: momento clave",
+   "at": "2027-01-01T11:50:28Z",
    "status": "descartada"
   }
  ],
