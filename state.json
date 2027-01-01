@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T20:40:36Z",
+ "updated_at": "2027-01-01T20:50:31Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 3,
@@ -320,119 +320,6 @@
   }
  },
  "jobs": {
-  "PREVIA:10002494170": {
-   "dedupe_key": "PREVIA:10002494170",
-   "pillar": "PREVIA",
-   "state": "DONE",
-   "created_at": "2026-12-30T19:01:03Z",
-   "updated_at": "2026-12-30T20:40:38Z",
-   "title": "Manchester United vs Sunderland",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-31T01:10:32Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Manchester United vs Sunderland",
-      "cuerpo": "English Premier League, Fecha 18. Estadio Old Trafford. Miércoles 30/12 a las 16:30 horas.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.",
-    "hashtags": [
-     "ManchesterUnited",
-     "Sunderland",
-     "PremierLeague",
-     "FútbolInglés",
-     "OldTrafford"
-    ],
-    "datos_usados": [
-     "Manchester United vs Sunderland",
-     "English Premier League Fecha 18",
-     "Estadio Old Trafford",
-     "Miércoles 30/12 a las 16:30"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494170,
-    "status": "NS",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "Old Trafford",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133612,
-     "name": "Manchester United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-    },
-    "away": {
-     "id": 133603,
-     "name": "Sunderland",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#ManchesterUnited #Sunderland #PremierLeague #FútbolInglés #OldTrafford\n\n📷 Foto (editada): Richard Cooke (CC BY-SA 2.0) · Wikimedia Commons",
-   "caption_fb": "Manchester United recibe a Sunderland en Old Trafford por la Fecha 18 de la English Premier League.\nEl encuentro se juega el miércoles 30/12 a las 16:30.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#ManchesterUnited #Sunderland #PremierLeague\n\n📷 Foto (editada): Richard Cooke (CC BY-SA 2.0) · Wikimedia Commons",
-   "ref": "5677",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494170/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/PREVIA-10002494170/1-1798657265.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18141520441651712",
-   "ig_media_id": "18005377098019419",
-   "ig_permalink": "https://www.instagram.com/p/DhlaJjkDYhV/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-30T19:31:15Z",
-   "ig_attempts_date_py": "2026-12-30",
-   "fb_post_id": "1435915626279603_122110290873581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-30T20:40:33Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18205927573384672",
-   "story_at": "2026-12-30T20:41:16Z",
-   "approval": "APPROVED",
-   "approval_token": "5677d63dafc1",
-   "approval_msg_id": 2132,
-   "approval_sent_at": "2026-12-30T19:01:09Z",
-   "approval_decided_at": "2026-12-30T19:10:32Z",
-   "visual_source": "partido",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 1
-  },
   "POST:10002494172": {
    "dedupe_key": "POST:10002494172",
    "pillar": "POST_PARTIDO",
@@ -4431,19 +4318,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b193-bdlrkWXGhgaY+PewM/r8cEUer4I\"",
-   "modified": "Fri, 01 Jan 2027 20:38:36 GMT",
+   "etag": "W/\"2ecd6-Xjh9LNGHHFRdV3Ekl08PQCATLCE\"",
+   "modified": "Fri, 01 Jan 2027 20:49:56 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2592-kJVahSqX9Lo3hkigc2DIU/8BRyI\"",
+   "etag": "W/\"2582-K+yUIkyzrosTxMfdOYrtubq3dME\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "marca": {
@@ -4451,15 +4338,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d16b-xvDQ8LL8YZuRocxxfbvFmFLYeMg\"",
+   "etag": "W/\"d169-d9TVE8JnzFxfCIaoDynhaLgC4Qw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "espn": {
@@ -4475,15 +4362,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"418a-3g/9215K8LXb66+WztN49C+RYLI\"",
+   "etag": "W/\"418b-KqfGbivwyK6EizMTMzHGWyxXTqI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4491,7 +4378,7 @@
    "modified": "Fri, 01 Jan 2027 20:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "bbc": {
@@ -4499,23 +4386,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10f11-1jCxqfRnXl7+mMFoMR5KuMU3S8I\"",
-   "modified": "Fri, 01 Jan 2027 20:39:38 GMT",
+   "etag": "W/\"10f11-m2phnE0cK/mHgKWIitKov+9fDfs\"",
+   "modified": "Fri, 01 Jan 2027 20:45:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"97e4b-ntv95oiLaJjbhLyBP6Nu6huOeBw\"",
-   "modified": "Fri, 01 Jan 2027 20:38:43 GMT",
+   "etag": "W/\"9680e-ydnKaVtT20yI5A4X508OABVjIPQ\"",
+   "modified": "Fri, 01 Jan 2027 20:46:01 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:40:32Z",
+   "last_try_at": "2027-01-01T20:50:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -6735,26 +6622,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Siempre campeones: los pibes de Boca Predio que terminaron el año festejando como en 2025",
-   "at": "2026-12-30T20:40:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El emotivo mensaje de Marcelo Barovero para despedir el año en River: \"Llega un 2027 lleno de ilusión\"",
-   "at": "2026-12-30T20:40:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Nápoles inicia la operación salida en el mercado invernal",
-   "at": "2026-12-30T20:40:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Raya fabrica este gol del Arsenal con un impresionante saque de puerta",
-   "at": "2026-12-30T20:40:41Z",
-   "status": "descartada"
-  },
   {
    "title": "Buffon, sincero y buen ejemplo: de comprar el título a estar loco por terminar el secundario",
    "at": "2026-12-30T20:50:54Z",
@@ -9289,6 +9156,16 @@
    "title": "Después de tres partidos afuera, Julián Alvarez volvió a la convocatoria del Atlético de Madrid para el inicio del año",
    "at": "2027-01-01T20:40:32Z",
    "status": "descartada"
+  },
+  {
+   "title": "Los partidos que puede jugar San Lorenzo en 2027: 31 si pierde siempre, 45 como máximo",
+   "at": "2027-01-01T20:50:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El WRC inicia una nueva era en la presente temporada 2027",
+   "at": "2027-01-01T20:50:31Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10041,29 +9918,6 @@
   }
  },
  "news_pending": [
-  {
-   "title": "Umbro se convierte en la marca deportiva oficial del Club Olimpia para la temporada 2027",
-   "at": "2027-01-01T14:50:29Z",
-   "feeds": [
-    "abc_deportes"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Club Olimpia",
-    "Umbro"
-   ],
-   "item": {
-    "feed": "abc_deportes",
-    "title": "Umbro se convierte en la marca deportiva oficial del Club Olimpia para la temporada 2027",
-    "link": "https://www.abc.com.py/deportes/2027/01/01/umbro-se-convierte-en-la-marca-deportiva-oficial-del-club-olimpia-para-la-temporada-2027/",
-    "canonical": "https://www.abc.com.py/deportes/2027/01/01/umbro-se-convierte-en-la-marca-deportiva-oficial-del-club-olimpia-para-la-temporada-2027",
-    "summary": "",
-    "published": "2027-01-01T14:40:47Z",
-    "trusted": false,
-    "weight": 1.2
-   }
-  },
   {
    "title": "Diadora vuelve a Cerro Porteño y vestirá al Ciclón durante la temporada 2027",
    "at": "2027-01-01T15:10:27Z",
