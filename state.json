@@ -320,261 +320,6 @@
   }
  },
  "jobs": {
-  "MONITOR:cerro-porteno:fichajes:20261230": {
-   "dedupe_key": "MONITOR:cerro-porteno:fichajes:20261230",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-30T14:07:08Z",
-   "updated_at": "2026-12-30T14:10:41Z",
-   "title": "Cerro Porteño: mercado de pases en los medios",
-   "priority_score": 62,
-   "high": false,
-   "expires_at": "2026-12-31T04:01:06Z",
-   "topic_key": "py-cerro-porteno-fichajes",
-   "entity": null,
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Cerro Porteño en el mercado",
-      "cuerpo": "El Ciclón se mueve en el mercado de pases según los medios locales.",
-      "dato_destacado": "Cerro Porteño"
-     },
-     {
-      "titulo": "Defensor argentino",
-      "cuerpo": "El defensor argentino que llega al Ciclón por recomendación de Costas.",
-      "dato_destacado": "Costas"
-     },
-     {
-      "titulo": "Nueva búsqueda",
-      "cuerpo": "Cerro Porteño vuelve a la carga por una vieja obsesión.",
-      "dato_destacado": "VS Sports"
-     }
-    ],
-    "caption": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.",
-    "hashtags": [
-     "CerroPorteño",
-     "MercadoDePases",
-     "FútbolParaguayo",
-     "ABCColor",
-     "VSSports",
-     "Fútbol"
-    ],
-    "datos_usados": [
-     "El defensor argentino que llega al Ciclón por recomendación de Costas",
-     "Cerro Porteño vuelve a la carga por una vieja obsesión"
-    ]
-   },
-   "data": {
-    "pedido": true,
-    "origen": "monitor",
-    "tema": "Cerro Porteño: mercado de pases en los medios",
-    "facts": [
-     "El defensor argentino que llega al Ciclón por recomendación de Costas - Cerro Porteño (ABC Color)",
-     "Cerro Porteño vuelve a la carga por una vieja obsesión (VS Sports)"
-    ],
-    "formato": "pedido",
-    "formato_pedido": "carrusel",
-    "fuente": "ABC Color, VS Sports",
-    "link": "",
-    "equipo": "Cerro Porteño",
-    "carpeta_fotos": "cerro-porteno",
-    "etiqueta": "Mercado de pases",
-    "topic_key": "py-cerro-porteno-fichajes",
-    "monitor": true,
-    "monitor_tema": "fichajes",
-    "links": [
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOTVNcUhtMFFnV2NOQkpqNmdLbXpJVHEzVU40WG5pamlpdFdtODBtRDlHRFZYMV8tcFgyakFQWEhtem1qNzRMNGhUVnBOUXJyLUJKVnJxUWhsR0ZKaTFsZmJkcDFodkZTdDlzdEhzejAzMnVuZEFjTnc4WXA0YWZDTWMzOG92UmpncHFPUUsxOUVzeE5TVGRPX1UyZjJRbENNU2lDLURibUtUdUZ6aU1SekxtTFE3eFBxbUJGM21oa2VzRG00NTlhS2NXVmkwQ2s?oc=5",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmpBYzZFeHJMd2FQNm96VVFlZ1pHNTVWSlhfLU5HNC02bjVrenVJejJSRGtuWW1hYzItWjdzQXNmRklwTERYWlhGY1c1bGZlUzVHQ0Z4LVFVVm8xNzVLZXNEamRrUFVocjFZZFZEbjhRNFc3ME0zcHhiSUZibHNlYVFnS2l2Tzl5Q3YwZFBybURCSDNQTzZ4M1M4QUR3cHhTZFE?oc=5"
-    ],
-    "fuentes": [
-     "ABC Color",
-     "VS Sports"
-    ],
-    "rumor": false
-   },
-   "caption_ig": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color, VS Sports\n\n#CerroPorteño #MercadoDePases #FútbolParaguayo #ABCColor #VSSports #Fútbol\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
-   "caption_fb": "Cerro Porteño y los movimientos en el mercado de pases según ABC Color y VS Sports.\nEl defensor argentino que llega al Ciclón por recomendación de Costas. El club vuelve a la carga por una vieja obsesión.\n\n🔖 Guardalo para después.\n\n📰 Fuente: ABC Color, VS Sports\n\n#CerroPorteño #MercadoDePases #FútbolParaguayo\n\n📷 Foto (editada): cuenta oficial de Instagram del club Cerro Porteño",
-   "ref": "2549",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261230/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261230/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/MONITOR_cerro-porteno_fichajes_20261230/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/MONITOR-cerro-porteno-fichajes-20261230/1-1798639631.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/MONITOR-cerro-porteno-fichajes-20261230/2-1798639634.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/MONITOR-cerro-porteno-fichajes-20261230/3-1798639635.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "2549b3fcb8fa",
-   "approval_msg_id": 2098,
-   "approval_sent_at": "2026-12-30T14:07:20Z",
-   "approval_decided_at": "2026-12-30T14:10:41Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
-  "HIST:mineirazo-2014:2026-12-30": {
-   "dedupe_key": "HIST:mineirazo-2014:2026-12-30",
-   "pillar": "HISTORIA_DATO",
-   "state": "FAILED",
-   "created_at": "2026-12-30T14:12:58Z",
-   "updated_at": "2026-12-30T14:20:36Z",
-   "title": "El Mineirazo: Alemania 7, Brasil 1",
-   "priority_score": 40,
-   "high": false,
-   "expires_at": "2026-12-30T15:30:00Z",
-   "topic_key": "mineirazo-2014",
-   "entity": "seleccion-brasil",
-   "template": "historia",
-   "piece": {
-    "pilar": "HISTORIA_DATO",
-    "slides": [
-     {
-      "titulo": "Siete a uno en Belo Horizonte",
-      "cuerpo": "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Estadio Mineirão",
-      "cuerpo": "El partido se jugó en el estadio Mineirão, con Brasil de local en la semifinal.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "El gol dieciséis de Klose",
-      "cuerpo": "Miroslav Klose hizo el 2-0 y marcó su gol número 16 en Copas del Mundo.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Nuevo récord mundial",
-      "cuerpo": "Con ese tanto, Klose superó a Ronaldo, que tenía 15 goles, y quedó como máximo goleador histórico.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Una goleada histórica",
-      "cuerpo": "Alemania se metió en la final del Mundial tras este resultado ante Brasil.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.",
-    "hashtags": [
-     "Alemania",
-     "Brasil",
-     "Mundial2014",
-     "MiroslavKlose",
-     "Ronaldo"
-    ],
-    "datos_usados": [
-     "Alemania le ganó 7-1 a Brasil el 8 de julio de 2014 en la semifinal",
-     "El partido fue en el estadio Mineirão de Belo Horizonte",
-     "Miroslav Klose hizo el 2-0 y llegó a 16 goles",
-     "Superó a Ronaldo que tenía 15 como máximo goleador de los Mundiales"
-    ]
-   },
-   "data": {
-    "tema": "El Mineirazo: Alemania 7, Brasil 1",
-    "facts": [
-     "El 8 de julio de 2014, Alemania le ganó 7-1 a Brasil en la semifinal del Mundial.",
-     "El partido se jugó en el estadio Mineirão, de Belo Horizonte, con Brasil de local.",
-     "Miroslav Klose hizo el 2-0: su gol 16 en Copas del Mundo.",
-     "Con ese gol, Klose superó a Ronaldo (15) como máximo goleador de la historia de los Mundiales."
-    ],
-    "fuente": "FIFA: semifinal del Mundial 2014 (8-jul-2014)",
-    "foto": null,
-    "equipo": "Brasil",
-    "equipos": [
-     "Alemania",
-     "Brasil"
-    ],
-    "entity": "seleccion-brasil",
-    "formato": "historia",
-    "fondos": [
-     "Mineirão",
-     "2014 FIFA World Cup semi-final Brazil Germany",
-     "Germany national football team 2014"
-    ],
-    "topic_key": "mineirazo-2014"
-   },
-   "caption_ig": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Alemania #Brasil #Mundial2014 #MiroslavKlose #Ronaldo\n\n📷 Fotos (editadas): AleXXw (CC BY-SA 3.0 at); Simon_sees (CC BY 2.0); Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri (CC BY 3.0) · Wikimedia Commons",
-   "caption_fb": "7-1 de Alemania a Brasil en la semifinal del Mundial 2014. El partido se jugó el 8 de julio de 2014 en el estadio…\nMineirão. Miroslav Klose hizo el 2-0 y llegó a 16 goles en Copas del Mundo. Con esa marca superó a Ronaldo.\n\n💬 ¿Vos qué decís? Te leemos.\n\n#Alemania #Brasil #Mundial2014\n\n📷 Fotos (editadas): AleXXw (CC BY-SA 3.0 at); Simon_sees (CC BY 2.0); Danilo Borges/ copa2014.gov.br Licença Creative Commons Atri (CC BY 3.0) · Wikimedia Commons",
-   "ref": "5154",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_3.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_4.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_mineirazo-2014_2026-12-30/slide_5.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/1-1798639994.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/2-1798639996.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/3-1798639998.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/4-1798639999.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/HIST-mineirazo-2014-2026-12-30/5-1798640001.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": null,
-   "ig_media_id": null,
-   "ig_permalink": null,
-   "ig_container_attempts": 0,
-   "ig_publish_attempts": 0,
-   "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
-   "fb_post_id": null,
-   "fb_attempts": 0,
-   "fb_first_attempt_at": null,
-   "fb_status": "PENDING",
-   "ig_status": "PENDING",
-   "last_error": "rechazado por el usuario",
-   "render_attempts": 0,
-   "counted": false,
-   "story_status": "",
-   "story_ig_id": null,
-   "story_at": null,
-   "approval": "REJECTED",
-   "approval_token": "51542ae8a8e4",
-   "approval_msg_id": 2106,
-   "approval_sent_at": "2026-12-30T14:13:25Z",
-   "approval_decided_at": "2026-12-30T14:20:35Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
-  },
   "NEWS:819d0ada0a618ca9af3ca366d61e736cc1df8a23": {
    "dedupe_key": "NEWS:819d0ada0a618ca9af3ca366d61e736cc1df8a23",
    "pillar": "NOTICIA",
@@ -2533,13 +2278,13 @@
   "NEWS:8fa24827dc71dbc7a9a4e8eb7af43ad8e340f144": {
    "dedupe_key": "NEWS:8fa24827dc71dbc7a9a4e8eb7af43ad8e340f144",
    "pillar": "NOTICIA",
-   "state": "RENDERED",
+   "state": "CHILDREN_CREATED",
    "created_at": "2027-01-01T12:14:49Z",
-   "updated_at": "2027-01-01T12:14:55Z",
+   "updated_at": "2027-01-01T14:20:59Z",
    "title": "Oficial: Adrián Marín ficha por el Girona",
    "priority_score": 85,
    "high": false,
-   "expires_at": "2027-01-01T14:45:24Z",
+   "expires_at": "2027-01-01T20:20:56Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -2603,10 +2348,10 @@
    "ig_container": null,
    "ig_media_id": null,
    "ig_permalink": null,
-   "ig_container_attempts": 0,
+   "ig_container_attempts": 1,
    "ig_publish_attempts": 0,
    "ig_publish_last_at": null,
-   "ig_attempts_date_py": null,
+   "ig_attempts_date_py": "2027-01-01",
    "fb_post_id": null,
    "fb_attempts": 0,
    "fb_first_attempt_at": null,
@@ -2618,11 +2363,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "92efb36a1c17",
    "approval_msg_id": 2217,
    "approval_sent_at": "2027-01-01T12:14:59Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2027-01-01T14:20:56Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -2643,7 +2388,7 @@
    "title": "El milagro de Estambul",
    "priority_score": 40,
    "high": false,
-   "expires_at": "2027-01-01T15:30:00Z",
+   "expires_at": "2027-01-01T20:20:56Z",
    "topic_key": "estambul-2005-liverpool-milan",
    "entity": "club-liverpool",
    "template": "historia",
@@ -2758,11 +2503,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "68b8f4fdec29",
    "approval_msg_id": 2225,
    "approval_sent_at": "2027-01-01T14:05:06Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2027-01-01T14:20:56Z",
    "visual_source": "club",
    "reject_reason": "",
    "reject_note": "",
@@ -2779,7 +2524,7 @@
    "title": "River agotó entradas para el partido contra Messi, el primero del 2027 en el Monumental",
    "priority_score": 75,
    "high": false,
-   "expires_at": "2027-01-01T19:47:34Z",
+   "expires_at": "2027-01-01T20:20:57Z",
    "topic_key": null,
    "entity": null,
    "template": "noticia",
@@ -2870,11 +2615,11 @@
    "story_status": "",
    "story_ig_id": null,
    "story_at": null,
-   "approval": "PENDING",
+   "approval": "APPROVED",
    "approval_token": "e86128f0345d",
    "approval_msg_id": 2229,
    "approval_sent_at": "2027-01-01T14:13:37Z",
-   "approval_decided_at": null,
+   "approval_decided_at": "2027-01-01T14:20:57Z",
    "visual_source": "bosquejo",
    "reject_reason": "",
    "reject_note": "",
@@ -10869,7 +10614,7 @@
    "last": "2027-01-01"
   }
  },
- "tg_update_offset": 960378696,
+ "tg_update_offset": 960378699,
  "media_used": {
   "Paraguay vs. Italy - FIFA World Cup 2010.jpg": "2026-12-13",
   "Sign to Ellis Park Stadium during 2010 World Cup 2.jpg": "2026-12-13",
@@ -11119,12 +10864,12 @@
    "otro": 0
   },
   "club": {
-   "ok": 17,
+   "ok": 19,
    "foto": 0,
    "otro": 13
   },
   "bosquejo": {
-   "ok": 40,
+   "ok": 41,
    "foto": 2,
    "otro": 16
   },
