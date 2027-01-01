@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T07:20:33Z",
+ "updated_at": "2027-01-01T07:30:37Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.000831,
+  "ia_costo_lista_usd": 0.002077,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 1
+  "news_classified": 3
  },
  "tasks": {
   "maintenance": {
@@ -4642,19 +4642,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29b01-liiKlUOc43DJ8NEtHvto8a3QspA\"",
-   "modified": "Fri, 01 Jan 2027 07:15:56 GMT",
+   "etag": "W/\"29b01-Rsg8fZpLd29mNzpM+yDxq/IAWGk\"",
+   "modified": "Fri, 01 Jan 2027 07:30:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-s9aLUJbwClR5m9oOE1repS26QIo\"",
+   "etag": "W/\"24e7-BudY6l98haaSDX8W3iMRAsEPseI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "marca": {
@@ -4662,7 +4662,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "as": {
@@ -4670,7 +4670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "espn": {
@@ -4686,7 +4686,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "as_int": {
@@ -4694,15 +4694,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"8f75e53647196206461c2444e981a1a8\"",
-   "modified": "Fri, 01 Jan 2027 06:30:13 GMT",
+   "etag": "W/\"63aa42937f6ad747346dccac88f54b92\"",
+   "modified": "Fri, 01 Jan 2027 07:30:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4710,23 +4710,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-fmu5ROcR9JUgGIuzaqRo6toAP0M\"",
-   "modified": "Fri, 01 Jan 2027 07:16:17 GMT",
+   "etag": "W/\"eb1a-qjK2IsLWTvHiJYTbKq09w5474sU\"",
+   "modified": "Fri, 01 Jan 2027 07:28:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a9b1-+iDOc6BwLQypLPiFTlNd3Z8Zvms\"",
-   "modified": "Fri, 01 Jan 2027 07:15:22 GMT",
+   "etag": "W/\"8a9b1-t9NEHzaijU6wVjfQuSf22YheoJE\"",
+   "modified": "Fri, 01 Jan 2027 07:29:04 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T07:20:31Z",
+   "last_try_at": "2027-01-01T07:30:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5170,7 +5170,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 49,
+    "clasificacion": 50,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -9647,6 +9647,16 @@
    "title": "Raphinha ya sabe cómo empezar el año marcando",
    "at": "2027-01-01T06:00:44Z",
    "status": "descartada"
+  },
+  {
+   "title": "Rodrygo termina su calvario con una promesa",
+   "at": "2027-01-01T07:30:33Z",
+   "status": "pendiente"
+  },
+  {
+   "title": "Clara Serrajordi y un 2027 para dar el salto definitivo",
+   "at": "2027-01-01T07:30:33Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10392,7 +10402,32 @@
    "n": 3
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Rodrygo termina su calvario con una promesa",
+   "at": "2027-01-01T07:30:33Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 75,
+   "categoria": "lesion",
+   "entidades": [
+    "Rodrygo",
+    "Real Madrid",
+    "Getafe"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Rodrygo termina su calvario con una promesa",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20270101/1004268709/rodrygo-termina-calvario-promesa.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/real-madrid/20270101/1004268709/rodrygo-termina-calvario-promesa.html",
+    "summary": "El regreso a los terrenos de juego de Rodrygo Goes está más cerca que nunca. De hecho, este sábado puede entrar en la convocatoria de cara al duelo ante el Getafe nueve meses después de su último partido como jugador del Real Madrid que, precisamente, también fue frante al conjunto azulón en el Bernabéu.",
+    "published": "2027-01-01T07:00:00Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2026-12-31T17:50:52Z"
  ],
