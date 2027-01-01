@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T10:10:39Z",
+ "updated_at": "2027-01-01T10:19:01Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.006586,
+  "ia_costo_lista_usd": 0.00736,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 11
+  "news_classified": 12
  },
  "tasks": {
   "maintenance": {
@@ -4642,19 +4642,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29b01-jKyUM++pO3BhwZsikFfI+/UIBGU\"",
-   "modified": "Fri, 01 Jan 2027 10:09:36 GMT",
+   "etag": "W/\"29b01-zdDP8Uy8x6khVsK5RXoy6BNyIUU\"",
+   "modified": "Fri, 01 Jan 2027 10:17:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-fKUGYXtQvY8nSUAtFDiQsxWVpEQ\"",
+   "etag": "W/\"24f7-rn6FMaqHNj5/LwJk6WTLHrLlTRs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "marca": {
@@ -4662,7 +4662,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "as": {
@@ -4670,7 +4670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "espn": {
@@ -4686,7 +4686,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "as_int": {
@@ -4694,7 +4694,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4702,7 +4702,7 @@
    "modified": "Fri, 01 Jan 2027 10:00:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "bbc": {
@@ -4710,31 +4710,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-MjGabS8gP3cGR6/mNj2fMs3Oiv8\"",
-   "modified": "Fri, 01 Jan 2027 10:09:22 GMT",
+   "etag": "W/\"eb1a-FJgSJey0tTAhHtGtr2h+Ebs26F0\"",
+   "modified": "Fri, 01 Jan 2027 10:14:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a9b1-2TsXqrAIJpl1amWImtZpquW3veo\"",
-   "modified": "Fri, 01 Jan 2027 10:06:29 GMT",
+   "etag": "W/\"8a9b1-wT4wSYqs4vEKnJJCHq0fRz1+N6k\"",
+   "modified": "Fri, 01 Jan 2027 10:17:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T10:10:36Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 213,
+   "fail_count": 214,
    "status": "degraded",
-   "last_try_at": "2027-01-01T09:10:49Z",
+   "last_try_at": "2027-01-01T10:18:56Z",
    "alerted": false
   }
  },
@@ -5170,7 +5170,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 5
+    "clasificacion": 6
    }
   },
   "agotado": {},
@@ -9586,6 +9586,11 @@
   {
    "title": "El agente de Lukaku desmiente un acuerdo con el Celta",
    "at": "2027-01-01T10:10:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Partidos de HOY, viernes 1 de enero: agenda, horario y por dónde ver fútbol EN VIVO",
+   "at": "2027-01-01T10:18:56Z",
    "status": "descartada"
   }
  ],
