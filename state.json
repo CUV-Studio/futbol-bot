@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T19:30:47Z",
+ "updated_at": "2027-01-01T19:40:35Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T15:50:53Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.047794,
+  "ia_costo_lista_usd": 0.048603,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 64
+  "news_classified": 65
  },
  "tasks": {
   "maintenance": {
@@ -320,120 +320,6 @@
   }
  },
  "jobs": {
-  "PREVIA:10002494172": {
-   "dedupe_key": "PREVIA:10002494172",
-   "pillar": "PREVIA",
-   "state": "DONE",
-   "created_at": "2026-12-30T18:50:55Z",
-   "updated_at": "2026-12-30T19:30:59Z",
-   "title": "Fulham vs Arsenal",
-   "priority_score": 70,
-   "high": true,
-   "expires_at": "2026-12-31T01:10:31Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "previa",
-   "piece": {
-    "pilar": "PREVIA",
-    "slides": [
-     {
-      "titulo": "Fulham vs Arsenal",
-      "cuerpo": "Fecha 18 de la English Premier League. Miércoles 30/12 a las 16:30 en el estadio Craven Cottage.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.",
-    "hashtags": [
-     "Fulham",
-     "Arsenal",
-     "PremierLeague",
-     "FútbolInglés",
-     "Inglaterra",
-     "Fecha18"
-    ],
-    "datos_usados": [
-     "Fulham vs Arsenal",
-     "Fecha 18 de English Premier League",
-     "Miércoles 30/12 a las 16:30",
-     "Estadio Craven Cottage"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494172,
-    "status": "NS",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "Craven Cottage",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133600,
-     "name": "Fulham",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
-    },
-    "away": {
-     "id": 133604,
-     "name": "Arsenal",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   },
-   "caption_ig": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Fulham #Arsenal #PremierLeague #FútbolInglés #Inglaterra #Fecha18\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
-   "caption_fb": "Fulham y Arsenal se enfrentan este miércoles 30/12 por la Fecha 18 de la Premier League.\nEl partido se jugará en el estadio Craven Cottage desde las 16:30 horas.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Fulham #Arsenal #PremierLeague\n\n📷 Foto (editada): Sammy222fulham at English Wikipedia (Public domain) · Wikimedia Commons",
-   "ref": "3920",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/PREVIA_10002494172/slide_1.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/PREVIA-10002494172/1-1798656657.jpg"
-   ],
-   "collaborators": [],
-   "collab_dropped": false,
-   "ig_children": [],
-   "ig_container": "18141515452651712",
-   "ig_media_id": "17918799357393075",
-   "ig_permalink": "https://www.instagram.com/p/DhlXzntDM8r/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-30T19:10:47Z",
-   "ig_attempts_date_py": "2026-12-30",
-   "fb_post_id": "1435915626279603_122110277559581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-30T19:30:54Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "17922552612517258",
-   "story_at": "2026-12-30T20:40:59Z",
-   "approval": "APPROVED",
-   "approval_token": "39205a4b3a60",
-   "approval_msg_id": 2129,
-   "approval_sent_at": "2026-12-30T18:51:01Z",
-   "approval_decided_at": "2026-12-30T19:10:31Z",
-   "visual_source": "club",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 1
-  },
   "PREVIA:10002494170": {
    "dedupe_key": "PREVIA:10002494170",
    "pillar": "PREVIA",
@@ -4400,19 +4286,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"28fe3-nkvVh/2dqwB99BLdtGVlyuubR7g\"",
-   "modified": "Fri, 01 Jan 2027 19:29:52 GMT",
+   "etag": "W/\"28fe3-b4iWdp9v+4B7sCJ6vNe+QDDN5zk\"",
+   "modified": "Fri, 01 Jan 2027 19:40:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"213b-0JnuvAqQfpJQWgQh4SFkd+ILp7w\"",
+   "etag": "W/\"21b5-3NbJqWTZy9n+iUjTIaunRKyFRCA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "marca": {
@@ -4420,15 +4306,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d14c-OWZJ4FmoxS3KqvCoislBr63EmqE\"",
+   "etag": "W/\"d14e-DKvrf8PRpWdjXHTEM02JwnGvHXM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "espn": {
@@ -4444,7 +4330,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "as_int": {
@@ -4452,15 +4338,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"b57b5edf1f74b82b9e81fa36a806c585\"",
-   "modified": "Fri, 01 Jan 2027 19:00:27 GMT",
+   "etag": "W/\"d71fce398f31547674331c5a61dd6814\"",
+   "modified": "Fri, 01 Jan 2027 19:30:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "bbc": {
@@ -4468,23 +4354,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10f11-uKGCC0Yr1jNhvgQ/pezTR+CG+nE\"",
-   "modified": "Fri, 01 Jan 2027 19:29:54 GMT",
+   "etag": "W/\"10f11-kbqPDvZFfsPn3GArIiPGVMgd4dU\"",
+   "modified": "Fri, 01 Jan 2027 19:35:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9889b-HkxRk7C2xCkctd7CZeMl4/SkFoI\"",
-   "modified": "Fri, 01 Jan 2027 19:29:26 GMT",
+   "etag": "W/\"9881c-BUC5kuVXNZBXK4JKmGYH3H6v7Yg\"",
+   "modified": "Fri, 01 Jan 2027 19:37:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T19:30:42Z",
+   "last_try_at": "2027-01-01T19:40:31Z",
    "alerted": false
   },
   "apf_news": {
@@ -4928,7 +4814,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 44,
+    "clasificacion": 45,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -6687,31 +6573,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Aston Villa - Liverpool, en directo | Premier League",
-   "at": "2026-12-30T19:31:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ipswich Town - Chelsea, en directo | Premier League",
-   "at": "2026-12-30T19:31:20Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Catgas Energia - Barça, en directo | Liga Prime Futsal: Torneo Apertura de fútbol sala",
-   "at": "2026-12-30T19:31:23Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Mario Hermoso acaba el año firmando un nuevo contrato",
-   "at": "2026-12-30T19:31:23Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diógenes, de defensa a héroe en Morumbí",
-   "at": "2026-12-30T19:31:20Z",
-   "status": "descartada"
-  },
   {
    "title": "Matías Pellegrini se despidió de Vélez: ¿se va al Atlas junto a Franco Ibarra?",
    "at": "2026-12-30T19:40:40Z",
@@ -9245,6 +9106,21 @@
   {
    "title": "Locura en la Vila de Gràcia",
    "at": "2027-01-01T19:30:42Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Leeds United - Everton, en directo | Premier League",
+   "at": "2027-01-01T19:40:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arranca la temporada ATP 2027: se sorteó el cuadro de Brisbane con gran presencia argentina",
+   "at": "2027-01-01T19:40:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Julián Alvarez vuelve a la convocatoria del Atlético para iniciar 2027",
+   "at": "2027-01-01T19:40:31Z",
    "status": "descartada"
   }
  ],
