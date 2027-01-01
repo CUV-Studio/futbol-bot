@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T08:50:36Z",
+ "updated_at": "2027-01-01T09:00:44Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.002077,
+  "ia_costo_lista_usd": 0.002926,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 3
+  "news_classified": 4
  },
  "tasks": {
   "maintenance": {
@@ -4642,19 +4642,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29b01-1+FQw+g7JPhZn8NoiZU3+gShyJE\"",
-   "modified": "Fri, 01 Jan 2027 08:48:06 GMT",
+   "etag": "W/\"29b01-7nzjN1f1dFmONkEYJZnx0MbiqsI\"",
+   "modified": "Fri, 01 Jan 2027 08:53:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-RgrxPAJE32+bj1BhA2WXHimD7xY\"",
+   "etag": "W/\"24e7-JdVQ2tGPBAkQkWMIPhbniF9NfWw\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "marca": {
@@ -4662,7 +4662,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "as": {
@@ -4670,7 +4670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "espn": {
@@ -4686,7 +4686,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "as_int": {
@@ -4694,15 +4694,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"4f879f845bdc80ffc6af0ec60c920aa7\"",
-   "modified": "Fri, 01 Jan 2027 08:30:19 GMT",
+   "etag": "W/\"28576ea7b9e093e93f9d7b0d9b6f0153\"",
+   "modified": "Fri, 01 Jan 2027 09:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "bbc": {
@@ -4710,23 +4710,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-ON/S6c0MCnlxpOYbKZyMqpCuZ9Y\"",
-   "modified": "Fri, 01 Jan 2027 08:47:27 GMT",
+   "etag": "W/\"eb1a-LCUWpzOu9l0A0ugHyIT8aEGSpLs\"",
+   "modified": "Fri, 01 Jan 2027 08:59:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a9b1-jjX6anMBvXRi22FhqRWrHNDJknM\"",
-   "modified": "Fri, 01 Jan 2027 08:46:47 GMT",
+   "etag": "W/\"8a9b1-jciLHkHI8JkbLfoYbVyYRGZklSM\"",
+   "modified": "Fri, 01 Jan 2027 08:57:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T08:50:33Z",
+   "last_try_at": "2027-01-01T09:00:37Z",
    "alerted": false
   },
   "apf_news": {
@@ -5168,7 +5168,11 @@
  },
  "ai_quota": {
   "dia": "2027-01-01",
-  "usado": {},
+  "usado": {
+   "gemini-3.5-flash-lite": {
+    "clasificacion": 1
+   }
+  },
   "agotado": {},
   "eventos": {}
  },
@@ -6914,11 +6918,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "El secreto mejor guardado de Neymar sale a la luz y ha revolucionado Brasil, las redes y a medio mundo: impensable",
-   "at": "2026-12-30T08:50:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Precios desorbitados para la Supercopa: ¡hasta 549 euros por una entrada!",
    "at": "2026-12-30T09:00:59Z",
@@ -9637,6 +9636,21 @@
   {
    "title": "Así pasaron el Fin de Año los jugadores del Barça con fiesta de Szczesny y Lewandowski",
    "at": "2027-01-01T08:40:38Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+   "at": "2027-01-01T09:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Luis Enrique sonríe: el PSG, cerca de renovar a dos 'cracks'",
+   "at": "2027-01-01T09:00:39Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sigue la rueda de prensa de Hansi Flick, previa al Espanyol, en streaming",
+   "at": "2027-01-01T09:00:37Z",
    "status": "descartada"
   }
  ],
