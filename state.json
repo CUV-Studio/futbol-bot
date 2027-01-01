@@ -7,7 +7,7 @@
   "published_high_post": 0,
   "last_published_at": "2027-01-01T21:51:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.060719,
+  "ia_costo_lista_usd": 0.064124,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
@@ -1903,139 +1903,216 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "POST:10002494187": {
    "dedupe_key": "POST:10002494187",
    "pillar": "POST_PARTIDO",
+   "state": "CHILDREN_CREATED",
+   "created_at": "2027-01-01T22:40:42Z",
+   "updated_at": "2027-01-01T22:41:01Z",
+   "title": "Leeds United 3-1 Everton",
    "priority_score": 60,
-   "expires_at": "2027-01-02T04:20:27Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "POST:10002494187",
-    "pillar": "POST_PARTIDO",
-    "priority_score": 60,
-    "expires_at": "2027-01-02T04:20:27Z",
-    "title": "Leeds United 3-1 Everton",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "post_partido",
-    "data": {
-     "fixture_id": 10002494187,
-     "status": "FT",
-     "kickoff_utc": "2027-01-01T20:00:00Z",
-     "hora_py": "17:00",
-     "fecha_py": "viernes 01/01",
-     "date_py": "2027-01-01",
-     "venue": "Elland Road",
-     "city": null,
-     "league": {
-      "id": 39,
-      "name": "English Premier League",
-      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-      "round": "Fecha 19",
-      "season": "2026-2027",
-      "country": "England"
+   "expires_at": "2027-01-02T04:20:27Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "post_partido",
+   "piece": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Leeds United 3-1 Everton",
+      "cuerpo": "Victoria contundente en Elland Road por la fecha 19 de la Premier League.",
+      "dato_destacado": "3-1"
      },
-     "home": {
-      "id": 133635,
-      "name": "Leeds United",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+     {
+      "titulo": "Goles en el primer tiempo",
+      "cuerpo": "Okafor, Longstaff y Calvert-Lewin marcaron la diferencia antes del descanso para el local.",
+      "dato_destacado": null
      },
-     "away": {
-      "id": 133615,
-      "name": "Everton",
-      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
-     },
-     "goals": {
-      "home": 3,
-      "away": 1
-     },
-     "penalties": null,
-     "women": false,
-     "events": [
-      {
-       "minute": "9",
-       "type": "goal",
-       "player": "Noah Okafor",
-       "team": "home",
-       "assist": "Dominic Calvert-Lewin"
-      },
-      {
-       "minute": "24",
-       "type": "goal",
-       "player": "Sean Longstaff",
-       "team": "home",
-       "assist": "Ao Tanaka"
-      },
-      {
-       "minute": "45",
-       "type": "goal",
-       "player": "Dominic Calvert-Lewin",
-       "team": "home"
-      }
-     ],
-     "yellows": [],
-     "stats": [],
-     "standings": [
-      {
-       "rank": 1,
-       "team": "Arsenal",
-       "team_id": 133604,
-       "points": 41,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 2,
-       "team": "Manchester City",
-       "team_id": 133613,
-       "points": 35,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 3,
-       "team": "Brighton and Hove Albion",
-       "team_id": 133619,
-       "points": 34,
-       "played": 18,
-       "highlight": false
-      },
-      {
-       "rank": 4,
-       "team": "Leeds United",
-       "team_id": 133635,
-       "points": 33,
-       "played": 19,
-       "highlight": true
-      },
-      {
-       "rank": 5,
-       "team": "Liverpool",
-       "team_id": 133602,
-       "points": 33,
-       "played": 18,
-       "highlight": false
-      }
-     ],
-     "next": null,
-     "paraguayos": [],
-     "plan": [
-      "marcador",
-      "goles",
-      "tabla"
-     ]
+     {
+      "titulo": "Así queda la tabla",
+      "cuerpo": "Leeds United llega a 33 puntos en 19 partidos y se ubica en el cuarto puesto.",
+      "dato_destacado": "4° puesto"
+     }
+    ],
+    "caption": "Leeds United 3-1 Everton en Elland Road.\nNoah Okafor 9', Sean Longstaff 24' y Dominic Calvert-Lewin 45' convirtieron para los locales.\nLeeds United queda 4° con 33 puntos en la tabla de posiciones.",
+    "hashtags": [
+     "PremierLeague",
+     "LeedsUnited",
+     "Everton",
+     "FútbolInglés",
+     "EllandRoad"
+    ],
+    "datos_usados": [
+     "Marcador Leeds United 3 - 1 Everton",
+     "Estadio Elland Road",
+     "Fecha 19 de la Premier League",
+     "Goles de Noah Okafor al 9, Sean Longstaff al 24 y Dominic Calvert-Lewin al 45",
+     "Leeds United quedó 4° con 33 puntos en 19 partidos"
+    ]
+   },
+   "data": {
+    "fixture_id": 10002494187,
+    "status": "FT",
+    "kickoff_utc": "2027-01-01T20:00:00Z",
+    "hora_py": "17:00",
+    "fecha_py": "viernes 01/01",
+    "date_py": "2027-01-01",
+    "venue": "Elland Road",
+    "city": null,
+    "league": {
+     "id": 39,
+     "name": "English Premier League",
+     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+     "round": "Fecha 19",
+     "season": "2026-2027",
+     "country": "England"
     },
-    "n_slides": 3,
-    "meta": {
-     "fixture_id": 10002494187
-    }
-   }
+    "home": {
+     "id": 133635,
+     "name": "Leeds United",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+    },
+    "away": {
+     "id": 133615,
+     "name": "Everton",
+     "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+    },
+    "goals": {
+     "home": 3,
+     "away": 1
+    },
+    "penalties": null,
+    "women": false,
+    "events": [
+     {
+      "minute": "9",
+      "type": "goal",
+      "player": "Noah Okafor",
+      "team": "home",
+      "assist": "Dominic Calvert-Lewin"
+     },
+     {
+      "minute": "24",
+      "type": "goal",
+      "player": "Sean Longstaff",
+      "team": "home",
+      "assist": "Ao Tanaka"
+     },
+     {
+      "minute": "45",
+      "type": "goal",
+      "player": "Dominic Calvert-Lewin",
+      "team": "home"
+     }
+    ],
+    "yellows": [],
+    "stats": [],
+    "standings": [
+     {
+      "rank": 1,
+      "team": "Arsenal",
+      "team_id": 133604,
+      "points": 41,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 2,
+      "team": "Manchester City",
+      "team_id": 133613,
+      "points": 35,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 3,
+      "team": "Brighton and Hove Albion",
+      "team_id": 133619,
+      "points": 34,
+      "played": 18,
+      "highlight": false
+     },
+     {
+      "rank": 4,
+      "team": "Leeds United",
+      "team_id": 133635,
+      "points": 33,
+      "played": 19,
+      "highlight": true
+     },
+     {
+      "rank": 5,
+      "team": "Liverpool",
+      "team_id": 133602,
+      "points": 33,
+      "played": 18,
+      "highlight": false
+     }
+    ],
+    "next": null,
+    "paraguayos": [],
+    "plan": [
+     "marcador",
+     "goles",
+     "tabla"
+    ]
+   },
+   "caption_ig": "Leeds United 3-1 Everton en Elland Road.\nNoah Okafor 9', Sean Longstaff 24' y Dominic Calvert-Lewin 45' convirtieron para los locales.\nLeeds United queda 4° con 33 puntos en la tabla de posiciones.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PremierLeague #LeedsUnited #Everton #FútbolInglés #EllandRoad",
+   "caption_fb": "Leeds United 3-1 Everton en Elland Road.\nNoah Okafor 9', Sean Longstaff 24' y Dominic Calvert-Lewin 45' convirtieron para los locales.\nLeeds United queda 4° con 33 puntos en la tabla de posiciones.\n\n💬 ¿Quién fue la figura del partido? Te leemos.\n\n#PremierLeague #LeedsUnited #Everton",
+   "ref": "A2B1",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494187/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494187/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494187/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/POST-10002494187/1-1798843246.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/POST-10002494187/2-1798843247.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/POST-10002494187/3-1798843249.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [
+    "18142317322651712",
+    "18142317364651712",
+    "18142317409651712"
+   ],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 1,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": "2027-01-01",
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "AUTO",
+   "approval_token": "a2b179c78085",
+   "approval_msg_id": null,
+   "approval_sent_at": null,
+   "approval_decided_at": "2027-01-01T22:40:50Z",
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -4030,19 +4107,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2dea1-Fo7iBzP53EtrklD5V7xe3iVvzQg\"",
-   "modified": "Fri, 01 Jan 2027 22:31:05 GMT",
+   "etag": "W/\"2dea1-EzP8l+74pd2l0w2OrcpLuP+kzPU\"",
+   "modified": "Fri, 01 Jan 2027 22:36:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2265-e74jmuRznyieD7sM5+cXJ62anNQ\"",
+   "etag": "W/\"2265-taE6FfZORly2RAtPWc7+MRQpbIU\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "marca": {
@@ -4050,15 +4127,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d2ea-HnuMwbiJALmhNcTZ765TQTkt1FM\"",
+   "etag": "W/\"d626-/ZSmL1DXQ30N3PKYoen9bhC0eaA\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "espn": {
@@ -4074,7 +4151,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "as_int": {
@@ -4082,7 +4159,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4090,7 +4167,7 @@
    "modified": "Fri, 01 Jan 2027 22:30:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "bbc": {
@@ -4098,23 +4175,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"105bc-dCc+yyLTCCEuCr1iQdnphz3CQAg\"",
-   "modified": "Fri, 01 Jan 2027 22:31:11 GMT",
+   "etag": "W/\"105bc-5Zn2uFRBWaytIcsPhygA71nMrHA\"",
+   "modified": "Fri, 01 Jan 2027 22:36:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"96945-v1f4Mar8ToHcNqyq5IM1ilRhLqk\"",
-   "modified": "Fri, 01 Jan 2027 22:29:20 GMT",
+   "etag": "W/\"968b8-CD8OLGpMYLGwXdNi6reG3XneDvk\"",
+   "modified": "Fri, 01 Jan 2027 22:37:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:31:09Z",
+   "last_try_at": "2027-01-01T22:40:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4562,7 +4639,7 @@
     "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 9
+    "redaccion": 10
    }
   },
   "agotado": {},
@@ -4878,42 +4955,6 @@
   }
  ],
  "ai_cache": {
-  "ce366c6be5ea41fa0114af7e34458d05c17e85f8": {
-   "at": "2026-12-26T21:00:55.034487+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Everton 0-2 Sunderland",
-      "cuerpo": "Triunfo visitante en la fecha 17 de la English Premier League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Gol y ventaja",
-      "cuerpo": "Nilson Angulo abrió el marcador a los 41 minutos con asistencia de Luke O'Nien.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así sigue la tabla",
-      "cuerpo": "Arsenal lidera con 37 puntos seguido por Brighton con 33.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Sunderland 2-0 Everton como visitante.\nGol de Nilson Angulo a los 41 minutos.\nArsenal lidera con 37 puntos y Brighton suma 33 en el segundo puesto.",
-    "hashtags": [
-     "Sunderland",
-     "Everton",
-     "EnglishPremierLeague",
-     "FútbolInglés",
-     "NilsonAngulo"
-    ],
-    "datos_usados": [
-     "Resultado Everton 0-2 Sunderland",
-     "Gol de Nilson Angulo en el minuto 41",
-     "Posiciones de Arsenal y Brighton en la tabla"
-    ]
-   }
-  },
   "94e9470f713e6362e131ae320184045ee2be544a": {
    "at": "2026-12-26T22:30:25.596733+00:00",
    "pieza": {
@@ -6330,6 +6371,44 @@
      "El técnico de Grecia era el alemán Otto Rehhagel"
     ]
    }
+  },
+  "d47e3c4d265de3c9d8f364dbef1ac5228a74b202": {
+   "at": "2027-01-01T22:40:42.493251+00:00",
+   "pieza": {
+    "pilar": "POST_PARTIDO",
+    "slides": [
+     {
+      "titulo": "Leeds United 3-1 Everton",
+      "cuerpo": "Victoria contundente en Elland Road por la fecha 19 de la Premier League.",
+      "dato_destacado": "3-1"
+     },
+     {
+      "titulo": "Goles en el primer tiempo",
+      "cuerpo": "Okafor, Longstaff y Calvert-Lewin marcaron la diferencia antes del descanso para el local.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Así queda la tabla",
+      "cuerpo": "Leeds United llega a 33 puntos en 19 partidos y se ubica en el cuarto puesto.",
+      "dato_destacado": "4° puesto"
+     }
+    ],
+    "caption": "Leeds United 3-1 Everton en Elland Road.\nNoah Okafor 9', Sean Longstaff 24' y Dominic Calvert-Lewin 45' convirtieron para los locales.\nLeeds United queda 4° con 33 puntos en la tabla de posiciones.",
+    "hashtags": [
+     "PremierLeague",
+     "LeedsUnited",
+     "Everton",
+     "FútbolInglés",
+     "EllandRoad"
+    ],
+    "datos_usados": [
+     "Marcador Leeds United 3 - 1 Everton",
+     "Estadio Elland Road",
+     "Fecha 19 de la Premier League",
+     "Goles de Noah Okafor al 9, Sean Longstaff al 24 y Dominic Calvert-Lewin al 45",
+     "Leeds United quedó 4° con 33 puntos en 19 partidos"
+    ]
+   }
   }
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
@@ -6345,18 +6424,8 @@
    "status": "encolada"
   },
   {
-   "title": "2-5: Espectacular remontada del Liverpool de Iraola contra un Aston Villa con diez",
-   "at": "2026-12-30T22:40:32Z",
-   "status": "encolada"
-  },
-  {
    "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
    "at": "2026-12-30T22:40:43Z",
-   "status": "encolada"
-  },
-  {
-   "title": "0-4: Xabi Alonso le muestra a Corberán que tiene trabajo en el Ipswich Town",
-   "at": "2026-12-30T22:40:32Z",
    "status": "encolada"
   },
   {
@@ -8813,6 +8882,21 @@
    "title": "3-1: El Leeds duerme en puestos Champions tras pasar por encima del Everton",
    "at": "2027-01-01T22:31:09Z",
    "status": "descartada"
+  },
+  {
+   "title": "Quique Álvarez: roscón de nata o carbón",
+   "at": "2027-01-01T22:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Se busca ‘9’ hasta debajo de las piedras",
+   "at": "2027-01-01T22:40:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Pacheta y Pimienta: duelo de estrategas por la Toma de Los Cármenes",
+   "at": "2027-01-01T22:40:37Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -8895,6 +8979,12 @@
      "r": "ok",
      "motivo": "",
      "at": "2027-01-01T14:20:56Z"
+    },
+    {
+     "key": "HIST:grecia-euro-2004:2027-01-01",
+     "r": "ok",
+     "motivo": "",
+     "at": "2027-01-01T21:50:29Z"
     }
    ],
    "dato_curioso": [
@@ -9560,8 +9650,8 @@
   },
   "pausado": "",
   "hoy": {
-   "dia": "2026-12-30",
-   "n": 3
+   "dia": "2027-01-01",
+   "n": 1
   }
  },
  "news_pending": [
