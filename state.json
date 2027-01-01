@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T05:51:07Z",
+ "updated_at": "2027-01-01T06:00:50Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.000831,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 1
  },
  "tasks": {
   "maintenance": {
@@ -4642,11 +4642,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"29b01-njARkRyzl5Szj3cnEC7e89kqGdg\"",
-   "modified": "Fri, 01 Jan 2027 05:47:55 GMT",
+   "etag": "W/\"29b01-RNxIyXOccRSlGz/q7ewkAT/rC+8\"",
+   "modified": "Fri, 01 Jan 2027 05:55:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "ole": {
@@ -4654,7 +4654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "marca": {
@@ -4662,7 +4662,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "as": {
@@ -4670,7 +4670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "espn": {
@@ -4686,7 +4686,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "as_int": {
@@ -4694,15 +4694,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"cd523f75dbffdea68f7505be33692850\"",
-   "modified": "Fri, 01 Jan 2027 05:00:28 GMT",
+   "etag": "W/\"51e417c8981da1a36eb61519b2f5180c\"",
+   "modified": "Fri, 01 Jan 2027 06:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "bbc": {
@@ -4710,23 +4710,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"eb1a-FdonFQjTt6KWVr6P0QS+r4pfeJ8\"",
-   "modified": "Fri, 01 Jan 2027 05:46:26 GMT",
+   "etag": "W/\"eb1a-XkOh2oOHjkqfv+HMPsCQ0g9SKMI\"",
+   "modified": "Fri, 01 Jan 2027 06:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8a9b1-NytTeg6xvOGTfVfhC8/JwOeOSKw\"",
-   "modified": "Fri, 01 Jan 2027 05:48:56 GMT",
+   "etag": "W/\"8a9b1-WIFgupwWyqo2UKg8sEGIaP0sad8\"",
+   "modified": "Fri, 01 Jan 2027 06:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T05:51:04Z",
+   "last_try_at": "2027-01-01T06:00:44Z",
    "alerted": false
   },
   "apf_news": {
@@ -5170,7 +5170,7 @@
   "dia": "2026-12-31",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 48,
+    "clasificacion": 49,
     "redaccion": 9
    },
    "gemini-3.8-flash": {
@@ -9701,6 +9701,31 @@
   {
    "title": "Lluís Pujol cerró su cuenta un 31 de diciembre",
    "at": "2027-01-01T04:30:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Derbi de Año Nuevo",
+   "at": "2027-01-01T06:00:44Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Duelo de rachas Espanyol-Barça (parte 2)",
+   "at": "2027-01-01T06:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La Real lleva 6 años sin perder en el primer partido del año, pero 7 sin arrancarlo ganando en Liga",
+   "at": "2027-01-01T06:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los 10 mejores futbolistas que acaban contrato en junio de 2027",
+   "at": "2027-01-01T06:00:47Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Raphinha ya sabe cómo empezar el año marcando",
+   "at": "2027-01-01T06:00:44Z",
    "status": "descartada"
   }
  ],
