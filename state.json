@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T20:30:57Z",
+ "updated_at": "2027-01-01T20:40:36Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T15:50:53Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.054533,
+  "ia_costo_lista_usd": 0.055669,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 68
+  "news_classified": 70
  },
  "tasks": {
   "maintenance": {
@@ -4431,19 +4431,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b193-fO3TaPP1USnMY/s2kRVjmq1ObfI\"",
-   "modified": "Fri, 01 Jan 2027 20:24:56 GMT",
+   "etag": "W/\"2b193-bdlrkWXGhgaY+PewM/r8cEUer4I\"",
+   "modified": "Fri, 01 Jan 2027 20:38:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"24e7-bUXTBpcb5kEd7ybHRvbzUizmvvQ\"",
+   "etag": "W/\"2592-kJVahSqX9Lo3hkigc2DIU/8BRyI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "marca": {
@@ -4451,15 +4451,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d170-fHCvLaSD4Y/b5/T7XHO1Kq8CA50\"",
+   "etag": "W/\"d16b-xvDQ8LL8YZuRocxxfbvFmFLYeMg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "espn": {
@@ -4475,7 +4475,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "as_int": {
@@ -4483,7 +4483,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4491,7 +4491,7 @@
    "modified": "Fri, 01 Jan 2027 20:30:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "bbc": {
@@ -4499,23 +4499,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10f11-12cuttFDeJ5GcsPi0P+lV7q38Hw\"",
-   "modified": "Fri, 01 Jan 2027 20:27:27 GMT",
+   "etag": "W/\"10f11-1jCxqfRnXl7+mMFoMR5KuMU3S8I\"",
+   "modified": "Fri, 01 Jan 2027 20:39:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"97e4b-h7SrWzpZPRtXlnA28hlHtkaaJYU\"",
-   "modified": "Fri, 01 Jan 2027 20:28:46 GMT",
+   "etag": "W/\"97e4b-ntv95oiLaJjbhLyBP6Nu6huOeBw\"",
+   "modified": "Fri, 01 Jan 2027 20:38:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T20:30:53Z",
+   "last_try_at": "2027-01-01T20:40:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -4959,7 +4959,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 47,
+    "clasificacion": 48,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -9263,6 +9263,31 @@
   {
    "title": "El Barça, con un ojo puesto en los agentes libres de 2027",
    "at": "2027-01-01T20:30:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los partidos que puede jugar Independiente en 2027: 31 si pierde siempre, 45 como máximo",
+   "at": "2027-01-01T20:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La aplaudida reacción de Cristiano tras ser sustituido con su equipo perdiendo",
+   "at": "2027-01-01T20:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "La camiseta de River por los 125 años, la mejor del mundo en 2026",
+   "at": "2027-01-01T20:40:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Los partidos que puede jugar Racing en 2027: 31 si pierde siempre, 45 como máximo",
+   "at": "2027-01-01T20:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Después de tres partidos afuera, Julián Alvarez volvió a la convocatoria del Atlético de Madrid para el inicio del año",
+   "at": "2027-01-01T20:40:32Z",
    "status": "descartada"
   }
  ],
