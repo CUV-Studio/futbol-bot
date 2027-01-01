@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T11:30:36Z",
+ "updated_at": "2027-01-01T11:40:32Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.010487,
+  "ia_costo_lista_usd": 0.011292,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 17
+  "news_classified": 18
  },
  "tasks": {
   "maintenance": {
@@ -4690,19 +4690,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b8d9-Te97l1c+uOmRnCXQW8+UmffVlY8\"",
-   "modified": "Fri, 01 Jan 2027 11:28:16 GMT",
+   "etag": "W/\"2a57c-9X47m40M8ZN8S7fkgRQdVXmbx5k\"",
+   "modified": "Fri, 01 Jan 2027 11:36:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2473-5vdPw6Ig7EBMEGWUiftpMnA+c2E\"",
+   "etag": "W/\"2473-hChpBgp1gB2DX3VR5VBRK//DYk0\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "marca": {
@@ -4710,7 +4710,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "as": {
@@ -4718,7 +4718,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "espn": {
@@ -4734,7 +4734,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "as_int": {
@@ -4742,15 +4742,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"bcd41795454feac91ecb6b2f7e96f928\"",
-   "modified": "Fri, 01 Jan 2027 11:00:13 GMT",
+   "etag": "W/\"e849e1430634f48646de1afb73b35071\"",
+   "modified": "Fri, 01 Jan 2027 11:30:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "bbc": {
@@ -4758,23 +4758,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"108f2-avmHyAmTPZN5JkDUwI/oj2LVsRg\"",
-   "modified": "Fri, 01 Jan 2027 11:30:35 GMT",
+   "etag": "W/\"108f2-Q0gf8qTkM4pqUx8zPLo8SEgwMms\"",
+   "modified": "Fri, 01 Jan 2027 11:40:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8b9c6-EenC27SqTIiMfZoc/3VICmJOSqg\"",
-   "modified": "Fri, 01 Jan 2027 11:25:48 GMT",
+   "etag": "W/\"8ae45-9NmCdEPfuMut2Zj+v56OPolgRTg\"",
+   "modified": "Fri, 01 Jan 2027 11:39:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T11:30:33Z",
+   "last_try_at": "2027-01-01T11:40:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -5218,7 +5218,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 9
+    "clasificacion": 10
    }
   },
   "agotado": {},
@@ -6966,11 +6966,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "Mackay leaves Hibs amid recruitment restructure",
-   "at": "2026-12-30T11:30:35Z",
-   "status": "descartada"
-  },
   {
    "title": "Simeone recibe una noticia esperanzadora en el entrenamiento del Atlético",
    "at": "2026-12-30T11:40:30Z",
@@ -9649,6 +9644,21 @@
   {
    "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
    "at": "2027-01-01T11:10:28Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nico Williams no se entrena con sus compañeros a dos días de visitar al Racing",
+   "at": "2027-01-01T11:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Ceuta pretende cuatro refuerzos en el mercado invernal",
+   "at": "2027-01-01T11:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Hoeness, sobre Musiala: \"Estoy más preocupado por él de lo que la gente piensa\"",
+   "at": "2027-01-01T11:40:29Z",
    "status": "descartada"
   }
  ],
