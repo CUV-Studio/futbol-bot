@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T23:10:37Z",
+ "updated_at": "2027-01-01T23:20:32Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 5,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T22:41:16Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.065704,
+  "ia_costo_lista_usd": 0.066466,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 80
+  "news_classified": 81
  },
  "tasks": {
   "maintenance": {
@@ -442,217 +442,6 @@
     "Aston Villa"
    ],
    "errors": 1
-  },
-  "POST:10002494171": {
-   "dedupe_key": "POST:10002494171",
-   "pillar": "POST_PARTIDO",
-   "state": "DONE",
-   "created_at": "2026-12-30T23:10:44Z",
-   "updated_at": "2026-12-30T23:11:28Z",
-   "title": "Newcastle United 2-2 Nottingham Forest",
-   "priority_score": 60,
-   "high": false,
-   "expires_at": "2026-12-31T03:50:31Z",
-   "topic_key": null,
-   "entity": null,
-   "template": "post_partido",
-   "piece": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Newcastle 2-2 Nottingham Forest",
-      "cuerpo": "Empate en St James Park por la fecha 18 de la Premier League.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Doblete de Barnes",
-      "cuerpo": "Harvey Barnes anotó a los 10 y 20 minutos para el local.",
-      "dato_destacado": null
-     },
-     {
-      "titulo": "Así sigue arriba",
-      "cuerpo": "Arsenal lidera con 38 puntos, seguido por Manchester City con 35.",
-      "dato_destacado": null
-     }
-    ],
-    "caption": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.",
-    "hashtags": [
-     "PremierLeague",
-     "NewcastleUnited",
-     "NottinghamForest",
-     "FútbolInglés",
-     "Arsenal",
-     "ManchesterCity"
-    ],
-    "datos_usados": [
-     "Newcastle United 2 Nottingham Forest 2",
-     "Harvey Barnes goles en minutos 10 y 20",
-     "Arsenal puesto 1 con 38 puntos",
-     "Manchester City puesto 2 con 35 puntos"
-    ]
-   },
-   "data": {
-    "fixture_id": 10002494171,
-    "status": "FT",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "St James Park",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 134777,
-     "name": "Newcastle United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
-    },
-    "away": {
-     "id": 133720,
-     "name": "Nottingham Forest",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
-    },
-    "goals": {
-     "home": 2,
-     "away": 2
-    },
-    "penalties": null,
-    "women": false,
-    "events": [
-     {
-      "minute": "10",
-      "type": "goal",
-      "player": "Harvey Barnes",
-      "team": "home"
-     },
-     {
-      "minute": "20",
-      "type": "goal",
-      "player": "Harvey Barnes",
-      "team": "home",
-      "assist": "Malick Thiaw"
-     }
-    ],
-    "yellows": [
-     {
-      "minute": "23",
-      "player": "Liam Delap",
-      "team": "away"
-     },
-     {
-      "minute": "39",
-      "player": "Malick Thiaw",
-      "team": "home"
-     }
-    ],
-    "stats": [],
-    "standings": [
-     {
-      "rank": 1,
-      "team": "Arsenal",
-      "team_id": 133604,
-      "points": 38,
-      "played": 17,
-      "highlight": false
-     },
-     {
-      "rank": 2,
-      "team": "Manchester City",
-      "team_id": 133613,
-      "points": 35,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 3,
-      "team": "Brighton and Hove Albion",
-      "team_id": 133619,
-      "points": 34,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 4,
-      "team": "Leeds United",
-      "team_id": 133635,
-      "points": 30,
-      "played": 18,
-      "highlight": false
-     },
-     {
-      "rank": 5,
-      "team": "Liverpool",
-      "team_id": 133602,
-      "points": 30,
-      "played": 17,
-      "highlight": false
-     }
-    ],
-    "next": null,
-    "paraguayos": [],
-    "plan": [
-     "marcador",
-     "goles",
-     "tabla"
-    ]
-   },
-   "caption_ig": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #NewcastleUnited #NottinghamForest #FútbolInglés #Arsenal #ManchesterCity",
-   "caption_fb": "Newcastle United 2-2 Nottingham Forest en la Premier League. Goles de Harvey Barnes a los 10 y 20 minutos.\nArsenal lidera con 38 puntos y Manchester City marcha segundo con 35.\n\n💬 ¿Lo viste? Contanos qué te pareció.\n\n#PremierLeague #NewcastleUnited #NottinghamForest",
-   "ref": "3C42",
-   "local_files": [
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494171/slide_1.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494171/slide_2.jpg",
-    "/home/runner/work/futbol-bot/futbol-bot/out/render/POST_10002494171/slide_3.jpg"
-   ],
-   "media_urls": [
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494171/1-1798672247.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494171/2-1798672249.jpg",
-    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2026-12-30/POST-10002494171/3-1798672250.jpg"
-   ],
-   "collaborators": [
-    "lacuadrapy"
-   ],
-   "collab_dropped": false,
-   "ig_children": [
-    "18141562771651712",
-    "18141562795651712",
-    "18141562828651712"
-   ],
-   "ig_container": "18141562885651712",
-   "ig_media_id": "17920648587575012",
-   "ig_permalink": "https://www.instagram.com/p/DhlzU8Nj-Zm/",
-   "ig_container_attempts": 1,
-   "ig_publish_attempts": 1,
-   "ig_publish_last_at": "2026-12-30T23:11:14Z",
-   "ig_attempts_date_py": "2026-12-30",
-   "fb_post_id": "1435915626279603_122110323609581349",
-   "fb_attempts": 1,
-   "fb_first_attempt_at": "2026-12-30T23:11:23Z",
-   "fb_status": "DONE",
-   "ig_status": "DONE",
-   "last_error": null,
-   "render_attempts": 0,
-   "counted": true,
-   "story_status": "DONE",
-   "story_ig_id": "18104800112431577",
-   "story_at": "2026-12-31T03:01:23Z",
-   "approval": "AUTO",
-   "approval_token": "3c423193d681",
-   "approval_msg_id": 2150,
-   "approval_sent_at": null,
-   "approval_decided_at": "2026-12-30T23:10:52Z",
-   "visual_source": "bosquejo",
-   "reject_reason": "",
-   "reject_note": "",
-   "sin_foto": [],
-   "fotos_preguntadas": [],
-   "errors": 0
   },
   "NEWS:1f0fc5891578dc4a92a13772e597f890637ec714": {
    "dedupe_key": "NEWS:1f0fc5891578dc4a92a13772e597f890637ec714",
@@ -4107,19 +3896,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2cfb6-rNYBB2qVWISpeDgI9CK9nFpeFzs\"",
-   "modified": "Fri, 01 Jan 2027 23:08:16 GMT",
+   "etag": "W/\"2dacd-8KVnPBFEWTC4IJPOmwz1qaJsEpg\"",
+   "modified": "Fri, 01 Jan 2027 23:18:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2256-kKlI35NAsSSETeYaUf5FDdjcT5k\"",
+   "etag": "W/\"23a2-hdPAbUtRIL6UsRnzGH8pFNXq0Gk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "marca": {
@@ -4127,7 +3916,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "as": {
@@ -4135,7 +3924,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "espn": {
@@ -4151,7 +3940,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "as_int": {
@@ -4159,7 +3948,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4167,7 +3956,7 @@
    "modified": "Fri, 01 Jan 2027 23:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "bbc": {
@@ -4175,23 +3964,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-AvsIvrQ0PyVLMZw+ebE6bZfQ7Es\"",
-   "modified": "Fri, 01 Jan 2027 23:08:22 GMT",
+   "etag": "W/\"f6d1-EUnDJv8oZ4IrLITBbGadvDI+EHA\"",
+   "modified": "Fri, 01 Jan 2027 23:20:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"968b8-NifGcSbZYZcX7dJ+bneQVBYghPs\"",
-   "modified": "Fri, 01 Jan 2027 23:07:51 GMT",
+   "etag": "W/\"968b8-B17elserHOXpq4LW5p5Lol49Kw4\"",
+   "modified": "Fri, 01 Jan 2027 23:19:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T23:10:32Z",
+   "last_try_at": "2027-01-01T23:20:25Z",
    "alerted": false
   },
   "apf_news": {
@@ -4635,7 +4424,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 55,
+    "clasificacion": 56,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -6413,16 +6202,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "VAR is being ruined by the 'human' element - Lampard",
-   "at": "2026-12-30T23:10:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-   "at": "2026-12-30T23:10:34Z",
-   "status": "descartada"
-  },
   {
    "title": "Resumen y goles del Newcastle vs Nottingham Forest de Premier League",
    "at": "2026-12-30T23:21:11Z",
@@ -8861,6 +8640,31 @@
   {
    "title": "Alexis García se marcha del Sant Andreu en este mercado invernal",
    "at": "2027-01-01T23:10:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Video: el primer blooper de 2027 ocurrió en la Championship",
+   "at": "2027-01-01T23:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna",
+   "at": "2027-01-01T23:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Detalles exclusivos: así será la vuelta de Boca al trabajo para buscar seguir ganando en el 2027",
+   "at": "2027-01-01T23:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El equipazo que sueña River para 2027 con la Libertadores como meta",
+   "at": "2027-01-01T23:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Leeds vuela en zona Champions y el Everton agrava su crisis",
+   "at": "2027-01-01T23:20:25Z",
    "status": "descartada"
   }
  ],
