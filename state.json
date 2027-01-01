@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T21:51:38Z",
+ "updated_at": "2027-01-01T22:00:38Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 4,
@@ -4116,24 +4116,38 @@
     "topic": "",
     "motivo": "",
     "nota": ""
+   },
+   {
+    "key": "HIST:grecia-euro-2004:2027-01-01",
+    "pilar": "HISTORIA_DATO",
+    "titulo": "Grecia, la campeona más inesperada de Europa",
+    "r": "ok",
+    "at": "2027-01-01T21:50:29Z",
+    "ents": [
+     "seleccion-grecia"
+    ],
+    "feeds": [],
+    "topic": "grecia-euro-2004",
+    "motivo": "",
+    "nota": ""
    }
   ]
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2ecd6-VCSsSusdk34JKDoNT0aVjVeoPro\"",
-   "modified": "Fri, 01 Jan 2027 21:48:16 GMT",
+   "etag": "W/\"2ecd6-ew6GLk1s1T5elOCGk0nwMfrRzFs\"",
+   "modified": "Fri, 01 Jan 2027 21:58:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"21af-eMYGI9VT+IoaUwQjfgeX6FjwOho\"",
+   "etag": "W/\"217a-3k/EM8s5lU+ZmLoanzUTcJtZ9nc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "marca": {
@@ -4141,7 +4155,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "as": {
@@ -4149,7 +4163,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "espn": {
@@ -4165,7 +4179,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "as_int": {
@@ -4173,15 +4187,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a69d10f9a1947e3a308a8f907961237f\"",
-   "modified": "Fri, 01 Jan 2027 21:30:27 GMT",
+   "etag": "W/\"38b3b8d888e40ed21cfa89af55205e05\"",
+   "modified": "Fri, 01 Jan 2027 22:00:09 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "bbc": {
@@ -4189,23 +4203,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10f11-uClWnFXsXUltrS4tvwduASfIMf0\"",
-   "modified": "Fri, 01 Jan 2027 21:49:28 GMT",
+   "etag": "W/\"10f11-KEn1RtHZhgUOqQfyi44+dbsOh7k\"",
+   "modified": "Fri, 01 Jan 2027 22:00:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"96945-ZaNZNllqr0fuo1DXhGELkRJks9k\"",
-   "modified": "Fri, 01 Jan 2027 21:46:17 GMT",
+   "etag": "W/\"96945-6BrddeJgU+q19/K5eFuiTmfySGA\"",
+   "modified": "Fri, 01 Jan 2027 21:57:43 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:51:22Z",
+   "last_try_at": "2027-01-01T22:00:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -8949,6 +8963,16 @@
    "title": "Los partidos que puede jugar River en 2027: 39 si pierde siempre, 63 como máximo",
    "at": "2027-01-01T21:51:22Z",
    "status": "descartada"
+  },
+  {
+   "title": "Los partidos que puede jugar Boca en 2027: 45 si pierde siempre, 69 como máximo",
+   "at": "2027-01-01T22:00:35Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Van de Ven, en el radar del Barça",
+   "at": "2027-01-01T22:00:38Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -9701,29 +9725,6 @@
   }
  },
  "news_pending": [
-  {
-   "title": "General Caballero JLM concreta el fichaje de Kevin Parzajuk",
-   "at": "2027-01-01T16:00:33Z",
-   "feeds": [
-    "abc_deportes"
-   ],
-   "score": 75,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "General Caballero JLM",
-    "Kevin Parzajuk"
-   ],
-   "item": {
-    "feed": "abc_deportes",
-    "title": "General Caballero JLM concreta el fichaje de Kevin Parzajuk",
-    "link": "https://www.abc.com.py/deportes/futbol/general-caballero-jlm/2027/01/01/general-caballero-jlm-concreta-el-fichaje-de-kevin-parzajuk/",
-    "canonical": "https://www.abc.com.py/deportes/futbol/general-caballero-jlm/2027/01/01/general-caballero-jlm-concreta-el-fichaje-de-kevin-parzajuk",
-    "summary": "",
-    "published": "2027-01-01T15:48:46Z",
-    "trusted": false,
-    "weight": 1.2
-   }
-  },
   {
    "title": "El ídolo que regresó a Palmeiras antes de enfrentar a Boca en la Recopa Sudamericana",
    "at": "2027-01-01T21:00:41Z",
