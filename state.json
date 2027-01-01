@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T22:20:30Z",
+ "updated_at": "2027-01-01T22:31:13Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 4,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T21:51:07Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.059934,
+  "ia_costo_lista_usd": 0.060719,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 77
+  "news_classified": 78
  },
  "tasks": {
   "maintenance": {
@@ -274,14 +274,14 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": "2027-01-01T22:20:27Z",
+   "last_poll_at": "2027-01-01T22:31:00Z",
    "kickoff_utc": "2027-01-01T20:00:00Z",
    "status": "FT",
    "home": "Leeds United",
    "away": "Everton",
    "finished_seen_at": "2027-01-01T22:20:27Z",
    "previa": "PENDING",
-   "post": "PENDING",
+   "post": "QUEUED",
    "date_py": "2027-01-01",
    "data": {
     "fixture_id": 10002494187,
@@ -1905,7 +1905,137 @@
    "errors": 0
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "dedupe_key": "POST:10002494187",
+   "pillar": "POST_PARTIDO",
+   "priority_score": 60,
+   "expires_at": "2027-01-02T04:20:27Z",
+   "high": false,
+   "candidate": {
+    "dedupe_key": "POST:10002494187",
+    "pillar": "POST_PARTIDO",
+    "priority_score": 60,
+    "expires_at": "2027-01-02T04:20:27Z",
+    "title": "Leeds United 3-1 Everton",
+    "high": false,
+    "topic_key": null,
+    "entity": null,
+    "template": "post_partido",
+    "data": {
+     "fixture_id": 10002494187,
+     "status": "FT",
+     "kickoff_utc": "2027-01-01T20:00:00Z",
+     "hora_py": "17:00",
+     "fecha_py": "viernes 01/01",
+     "date_py": "2027-01-01",
+     "venue": "Elland Road",
+     "city": null,
+     "league": {
+      "id": 39,
+      "name": "English Premier League",
+      "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+      "round": "Fecha 19",
+      "season": "2026-2027",
+      "country": "England"
+     },
+     "home": {
+      "id": 133635,
+      "name": "Leeds United",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png"
+     },
+     "away": {
+      "id": 133615,
+      "name": "Everton",
+      "logo": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+     },
+     "goals": {
+      "home": 3,
+      "away": 1
+     },
+     "penalties": null,
+     "women": false,
+     "events": [
+      {
+       "minute": "9",
+       "type": "goal",
+       "player": "Noah Okafor",
+       "team": "home",
+       "assist": "Dominic Calvert-Lewin"
+      },
+      {
+       "minute": "24",
+       "type": "goal",
+       "player": "Sean Longstaff",
+       "team": "home",
+       "assist": "Ao Tanaka"
+      },
+      {
+       "minute": "45",
+       "type": "goal",
+       "player": "Dominic Calvert-Lewin",
+       "team": "home"
+      }
+     ],
+     "yellows": [],
+     "stats": [],
+     "standings": [
+      {
+       "rank": 1,
+       "team": "Arsenal",
+       "team_id": 133604,
+       "points": 41,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 2,
+       "team": "Manchester City",
+       "team_id": 133613,
+       "points": 35,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 3,
+       "team": "Brighton and Hove Albion",
+       "team_id": 133619,
+       "points": 34,
+       "played": 18,
+       "highlight": false
+      },
+      {
+       "rank": 4,
+       "team": "Leeds United",
+       "team_id": 133635,
+       "points": 33,
+       "played": 19,
+       "highlight": true
+      },
+      {
+       "rank": 5,
+       "team": "Liverpool",
+       "team_id": 133602,
+       "points": 33,
+       "played": 18,
+       "highlight": false
+      }
+     ],
+     "next": null,
+     "paraguayos": [],
+     "plan": [
+      "marcador",
+      "goles",
+      "tabla"
+     ]
+    },
+    "n_slides": 3,
+    "meta": {
+     "fixture_id": 10002494187
+    }
+   }
+  }
+ ],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -3900,19 +4030,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f2ad-hhO77roRwP3QphSHRPcahWY4ADI\"",
-   "modified": "Fri, 01 Jan 2027 22:19:15 GMT",
+   "etag": "W/\"2dea1-Fo7iBzP53EtrklD5V7xe3iVvzQg\"",
+   "modified": "Fri, 01 Jan 2027 22:31:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2265-yQAr7nzO4PBmOt02gDLTcL5raOM\"",
+   "etag": "W/\"2265-e74jmuRznyieD7sM5+cXJ62anNQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "marca": {
@@ -3920,7 +4050,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "as": {
@@ -3928,7 +4058,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "espn": {
@@ -3944,7 +4074,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "as_int": {
@@ -3952,15 +4082,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"38b3b8d888e40ed21cfa89af55205e05\"",
-   "modified": "Fri, 01 Jan 2027 22:00:09 GMT",
+   "etag": "W/\"9e01f7d2e2a3d38b11575e8b2ed4d0eb\"",
+   "modified": "Fri, 01 Jan 2027 22:30:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "bbc": {
@@ -3968,31 +4098,31 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"105bc-bUJ8EuuqDN3h9WexVFrRV1IaTvA\"",
-   "modified": "Fri, 01 Jan 2027 22:19:51 GMT",
+   "etag": "W/\"105bc-dCc+yyLTCCEuCr1iQdnphz3CQAg\"",
+   "modified": "Fri, 01 Jan 2027 22:31:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"96945-Y0sSJKogtLKW7sfBx358G8syHMs\"",
-   "modified": "Fri, 01 Jan 2027 22:18:01 GMT",
+   "etag": "W/\"96945-v1f4Mar8ToHcNqyq5IM1ilRhLqk\"",
+   "modified": "Fri, 01 Jan 2027 22:29:20 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T22:20:27Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   },
   "apf_news": {
    "etag": "W/\"1d745-eqguXh1wtejCthUQunGU5YOHctk\"",
    "modified": null,
-   "fail_count": 224,
+   "fail_count": 225,
    "status": "degraded",
-   "last_try_at": "2027-01-01T21:20:41Z",
+   "last_try_at": "2027-01-01T22:31:09Z",
    "alerted": false
   }
  },
@@ -4148,7 +4278,7 @@
    ]
   },
   "39": {
-   "date_py": "2026-12-30",
+   "date_py": "2027-01-01",
    "raw": [
     {
      "league": {
@@ -4161,9 +4291,9 @@
           "id": 133604,
           "name": "Arsenal"
          },
-         "points": 38,
+         "points": 41,
          "all": {
-          "played": 17
+          "played": 18
          }
         },
         {
@@ -4194,9 +4324,9 @@
           "id": 133635,
           "name": "Leeds United"
          },
-         "points": 30,
+         "points": 33,
          "all": {
-          "played": 18
+          "played": 19
          }
         },
         {
@@ -4205,9 +4335,9 @@
           "id": 133602,
           "name": "Liverpool"
          },
-         "points": 30,
+         "points": 33,
          "all": {
-          "played": 17
+          "played": 18
          }
         }
        ]
@@ -4428,7 +4558,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 52,
+    "clasificacion": 53,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -6204,26 +6334,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Giovanna Santi, consustanciada con la equitación, habla de experiencia europea",
-   "at": "2026-12-30T22:20:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "De la histórica dinastía deportiva al barro del Ascenso: la historia de Bautista Hernández",
-   "at": "2026-12-30T22:20:35Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Iraola aplasta a Emery",
-   "at": "2026-12-30T22:30:40Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Camilo Durán vuela y despide el año con doblete en Celtic",
-   "at": "2026-12-30T22:30:44Z",
-   "status": "descartada"
-  },
   {
    "title": "El Crystal Palace vuelve a las andadas",
    "at": "2026-12-30T22:40:36Z",
@@ -8697,6 +8807,11 @@
   {
    "title": "No alcanzó con el gol de Alcaraz: Everton perdió el primer partido de 2027 en la Premier",
    "at": "2027-01-01T22:20:27Z",
+   "status": "descartada"
+  },
+  {
+   "title": "3-1: El Leeds duerme en puestos Champions tras pasar por encima del Everton",
+   "at": "2027-01-01T22:31:09Z",
    "status": "descartada"
   }
  ],
