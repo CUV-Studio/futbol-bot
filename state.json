@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T15:51:53Z",
+ "updated_at": "2027-01-01T16:00:38Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T15:50:53Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.033823,
+  "ia_costo_lista_usd": 0.035021,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 41
+  "news_classified": 43
  },
  "tasks": {
   "maintenance": {
@@ -4507,19 +4507,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2f319-y59DWAo0KCs1BPMwqzUGtomDiUE\"",
-   "modified": "Fri, 01 Jan 2027 15:43:34 GMT",
+   "etag": "W/\"2efe4-o0nzPItVjiSzJozoeuTRZYjivwk\"",
+   "modified": "Fri, 01 Jan 2027 15:58:41 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23d3-aBQP9710WDTiPkvkKJk+oLIVFoM\"",
+   "etag": "W/\"240c-HUd94ABHo7IGaL1RtrcPDbnPqxk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "marca": {
@@ -4527,15 +4527,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3d7-TErcpfBnNSw6a9qq8JBoVN9sQmA\"",
+   "etag": "W/\"d4c8-3xp7A6+/ZgrBo8VSo8+HazUiO1U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "espn": {
@@ -4551,15 +4551,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"43b3-N2cd3Q3KtXZMj0krkVgkblcz6pY\"",
+   "etag": "W/\"4350-tz/xOeKKwv/6QP9iB6nSFPL6igo\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4567,7 +4567,7 @@
    "modified": "Fri, 01 Jan 2027 15:30:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "bbc": {
@@ -4575,23 +4575,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"146b7-jOf8SfHOqzm4KxaGuBIrDho2UKs\"",
-   "modified": "Fri, 01 Jan 2027 15:48:23 GMT",
+   "etag": "W/\"14382-KzDOQFeIfnzC0k994UKVd4EznFE\"",
+   "modified": "Fri, 01 Jan 2027 16:00:11 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"9650e-xpuLMiz/9FkGbHlHMVDLZQKrtLw\"",
-   "modified": "Fri, 01 Jan 2027 15:50:37 GMT",
+   "etag": "W/\"9650e-8q34P5LqMtLahN82+Jikv0uji88\"",
+   "modified": "Fri, 01 Jan 2027 15:58:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T15:51:05Z",
+   "last_try_at": "2027-01-01T16:00:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -5035,7 +5035,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 29,
+    "clasificacion": 30,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -9398,6 +9398,26 @@
    "title": "Cerro Porteño: la casa para mamá, prioridad para Brahian Vidal",
    "at": "2027-01-01T15:40:35Z",
    "status": "descartada"
+  },
+  {
+   "title": "Al Nassr - Al Hilal, en directo: Liga de Arabia Saudí, hoy en vivo",
+   "at": "2027-01-01T16:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Lamine Yamal está recuperado y podría volver de titular en el clásico ante el Espanyol",
+   "at": "2027-01-01T16:00:37Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Jugó en Estudiantes, Talleres y Patronato, fue condenado por acoso sexual y le anularon la pena",
+   "at": "2027-01-01T16:00:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "General Caballero JLM concreta el fichaje de Kevin Parzajuk",
+   "at": "2027-01-01T16:00:33Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -10210,6 +10230,29 @@
     "canonical": "https://www.abc.com.py/deportes/2027/01/01/diadora-vuelve-a-cerro-porteno-y-vestira-al-ciclon-durante-la-temporada-2027",
     "summary": "",
     "published": "2027-01-01T15:03:57Z",
+    "trusted": false,
+    "weight": 1.2
+   }
+  },
+  {
+   "title": "General Caballero JLM concreta el fichaje de Kevin Parzajuk",
+   "at": "2027-01-01T16:00:33Z",
+   "feeds": [
+    "abc_deportes"
+   ],
+   "score": 75,
+   "categoria": "fichaje_oficial",
+   "entidades": [
+    "General Caballero JLM",
+    "Kevin Parzajuk"
+   ],
+   "item": {
+    "feed": "abc_deportes",
+    "title": "General Caballero JLM concreta el fichaje de Kevin Parzajuk",
+    "link": "https://www.abc.com.py/deportes/futbol/general-caballero-jlm/2027/01/01/general-caballero-jlm-concreta-el-fichaje-de-kevin-parzajuk/",
+    "canonical": "https://www.abc.com.py/deportes/futbol/general-caballero-jlm/2027/01/01/general-caballero-jlm-concreta-el-fichaje-de-kevin-parzajuk",
+    "summary": "",
+    "published": "2027-01-01T15:48:46Z",
     "trusted": false,
     "weight": 1.2
    }
