@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T12:14:59Z",
+ "updated_at": "2027-01-01T12:20:30Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.014418,
+  "ia_costo_lista_usd": 0.0152,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 1,
-  "news_classified": 21
+  "news_classified": 22
  },
  "tasks": {
   "maintenance": {
@@ -4794,19 +4794,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"291b4-V2gZULnn7hS4YdIWv+IQBMlwOa8\"",
-   "modified": "Fri, 01 Jan 2027 12:08:16 GMT",
+   "etag": "W/\"27c92-mR6sKiRHiYny3tAj3Tsb7f+vXLc\"",
+   "modified": "Fri, 01 Jan 2027 12:16:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2473-YVUM7b3fgKnMsNmWMPLX3D1FxQ4\"",
+   "etag": "W/\"22c2-2bu5gA6pH/QyrGVAseErE2xxv2c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "marca": {
@@ -4814,15 +4814,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"cfdd-DRnULX3PQpYwCf3jQWpxDXFH81s\"",
+   "etag": "W/\"d215-vGRfi4Wik8uJzO2qlGVNlwk31Ts\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "espn": {
@@ -4838,7 +4838,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "as_int": {
@@ -4846,7 +4846,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4854,7 +4854,7 @@
    "modified": "Fri, 01 Jan 2027 12:00:40 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "bbc": {
@@ -4862,23 +4862,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"fe45-jGsCn/Joo0GFW+TJ+Lz9lYyXko0\"",
-   "modified": "Fri, 01 Jan 2027 12:10:32 GMT",
+   "etag": "W/\"fe45-RSVEQ3najha4XfHnozhXu9IDnUA\"",
+   "modified": "Fri, 01 Jan 2027 12:19:52 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8ae8c-jyGuBdvoyBJ6gcgEPSdzsWGDgqY\"",
-   "modified": "Fri, 01 Jan 2027 12:03:52 GMT",
+   "etag": "W/\"8b265-7UPcjr9YPwgLtQVLPghqX21O92o\"",
+   "modified": "Fri, 01 Jan 2027 12:17:28 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T12:10:31Z",
+   "last_try_at": "2027-01-01T12:20:27Z",
    "alerted": false
   },
   "apf_news": {
@@ -5322,7 +5322,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 12,
+    "clasificacion": 13,
     "redaccion": 1
    },
    "gemini-3.8-flash": {
@@ -7060,41 +7060,6 @@
  },
  "publish_blocked_until": "2026-12-31T18:00:52Z",
  "recent_titles": [
-  {
-   "title": "El brasileño Rafael Camara cierra su etapa en la Academia Ferrari",
-   "at": "2026-12-30T12:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Malcorra apuntó contra Spahn tras su salida de Unión: \"Qué al pedo volví...\"",
-   "at": "2026-12-30T12:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Alrededor de 20.000 aficionados arropan al Athletic en San Mamés",
-   "at": "2026-12-30T12:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Gerard Moreno y Cardona, pendientes de resolver su futuro",
-   "at": "2026-12-30T12:10:37Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético ficha a una promesa uruguaya, pero no es para Simeone",
-   "at": "2026-12-30T12:10:34Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Nueva demanda contra el Ayuntamiento de los vecinos del Bernabéu",
-   "at": "2026-12-30T12:10:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Cámara de Casación confirmó los procesamientos de Tapia y Toviggino por la causa de evasión de impuestos en la AFA",
-   "at": "2026-12-30T12:10:34Z",
-   "status": "descartada"
-  },
   {
    "title": "El Betis vuelve al trabajo sin Antony ni Ceballos",
    "at": "2026-12-30T12:20:34Z",
@@ -9733,6 +9698,11 @@
   {
    "title": "El Barça abre el año 2027 con la incógnita de Joan Garcia y sin Eric Garcia",
    "at": "2027-01-01T12:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Ángel Correa, su \"año de sueños cumplidos\" y el objetivo Libertadores",
+   "at": "2027-01-01T12:20:27Z",
    "status": "descartada"
   }
  ],
