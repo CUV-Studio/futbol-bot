@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T13:50:53Z",
+ "updated_at": "2027-01-01T14:05:06Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.020853,
+  "ia_costo_lista_usd": 0.025213,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 1,
-  "news_classified": 32
+  "approvals_sent": 2,
+  "news_classified": 33
  },
  "tasks": {
   "maintenance": {
@@ -26,7 +26,7 @@
    "last_attempt_at": "2027-01-01T10:30:44Z"
   },
   "historia_11": {
-   "last_done_date_py": "2026-12-31",
+   "last_done_date_py": "2027-01-01",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -101,7 +101,7 @@
    "last_attempt_at": null
   },
   "monitor_11": {
-   "last_done_date_py": "2026-12-31",
+   "last_done_date_py": "2027-01-01",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -2866,6 +2866,142 @@
     "Adrián Marín"
    ],
    "errors": 0
+  },
+  "HIST:estambul-2005-liverpool-milan:2027-01-01": {
+   "dedupe_key": "HIST:estambul-2005-liverpool-milan:2027-01-01",
+   "pillar": "HISTORIA_DATO",
+   "state": "RENDERED",
+   "created_at": "2027-01-01T14:04:46Z",
+   "updated_at": "2027-01-01T14:04:55Z",
+   "title": "El milagro de Estambul",
+   "priority_score": 40,
+   "high": false,
+   "expires_at": "2027-01-01T15:30:00Z",
+   "topic_key": "estambul-2005-liverpool-milan",
+   "entity": "club-liverpool",
+   "template": "historia",
+   "piece": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El 3-0 en el primer tiempo",
+      "cuerpo": "El 25 de mayo de 2005, en Estambul, Milan le ganaba tres a cero a Liverpool al cabo de la primera mitad.",
+      "dato_destacado": "3-0"
+     },
+     {
+      "titulo": "La reacción en el complemento",
+      "cuerpo": "Liverpool igualó tres a tres en el segundo tiempo con goles de Gerrard, Šmicer y Xabi Alonso.",
+      "dato_destacado": "3-3"
+     },
+     {
+      "titulo": "Alargue sin diferencias",
+      "cuerpo": "Tras la igualdad en el tiempo regular, hubo suplementario en el estadio de Estambul.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Definición desde los doce pasos",
+      "cuerpo": "El partido se definió por penales y Liverpool se impuso por tres a dos.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "La atajada final de Dudek",
+      "cuerpo": "El arquero Dudek le atajó el último penal a Shevchenko para consagrar al conjunto inglés.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Tres a cero abajo al descanso y remontada histórica en la final de la UEFA Champions League del 25 de mayo de 2005.\nLiverpool emparejó las acciones en el complemento y se impuso por penales tras el suplementario.",
+    "hashtags": [
+     "Liverpool",
+     "Milan",
+     "ChampionsLeague",
+     "Estambul2005",
+     "FútbolEuropeo"
+    ],
+    "datos_usados": [
+     "25 de mayo de 2005 en Estambul",
+     "Milan ganaba 3-0 en el primer tiempo",
+     "Liverpool igualó 3-3 con goles de Gerrard, Šmicer y Xabi Alonso",
+     "Hubo suplementario y penales",
+     "Liverpool ganó 3-2 en los penales con atajada de Dudek a Shevchenko"
+    ]
+   },
+   "data": {
+    "tema": "El milagro de Estambul",
+    "facts": [
+     "El 25 de mayo de 2005, en Estambul, Milan le ganaba 3-0 a Liverpool en el primer tiempo.",
+     "Liverpool igualó 3-3 en el segundo tiempo, con goles de Gerrard, Šmicer y Xabi Alonso.",
+     "Hubo suplementario y el partido se definió por penales.",
+     "Liverpool ganó 3-2 en los penales: el arquero Dudek le atajó el último a Shevchenko."
+    ],
+    "fuente": "UEFA: final de la Champions League 2004-05 (25-may-2005)",
+    "foto": null,
+    "equipo": "Liverpool",
+    "equipos": [
+     "Liverpool",
+     "Milan"
+    ],
+    "entity": "club-liverpool",
+    "formato": "historia",
+    "fondos": [
+     "Atatürk Olympic Stadium",
+     "Liverpool FC 2005",
+     "AC Milan 2005"
+    ],
+    "fotos_commons": [],
+    "paginas_web": [],
+    "topic_key": "estambul-2005-liverpool-milan"
+   },
+   "caption_ig": "Tres a cero abajo al descanso y remontada histórica en la final de la UEFA Champions League del 25 de mayo de 2005.\nLiverpool emparejó las acciones en el complemento y se impuso por penales tras el suplementario.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Liverpool #Milan #ChampionsLeague #Estambul2005 #FútbolEuropeo\n\n📷 Fotos (editadas): Damine178, Egghead06 (CC BY-SA 4.0); Валерий Дед (CC BY 3.0) · Wikimedia Commons",
+   "caption_fb": "Tres a cero abajo al descanso y remontada histórica en la final de la UEFA Champions League del 25 de mayo de 2005.\nLiverpool emparejó las acciones en el complemento y se impuso por penales tras el suplementario.\n\n📲 Mandáselo a quien tiene que verlo.\n\n#Liverpool #Milan #ChampionsLeague\n\n📷 Fotos (editadas): Damine178, Egghead06 (CC BY-SA 4.0); Валерий Дед (CC BY 3.0) · Wikimedia Commons",
+   "ref": "68B8",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_estambul-2005-liverpool-milan_2027-01-01/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_estambul-2005-liverpool-milan_2027-01-01/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_estambul-2005-liverpool-milan_2027-01-01/slide_3.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_estambul-2005-liverpool-milan_2027-01-01/slide_4.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/HIST_estambul-2005-liverpool-milan_2027-01-01/slide_5.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/HIST-estambul-2005-liverpool-milan-2027-01-01/1-1798812295.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/HIST-estambul-2005-liverpool-milan-2027-01-01/2-1798812297.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/HIST-estambul-2005-liverpool-milan-2027-01-01/3-1798812298.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/HIST-estambul-2005-liverpool-milan-2027-01-01/4-1798812300.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-01/HIST-estambul-2005-liverpool-milan-2027-01-01/5-1798812301.jpg"
+   ],
+   "collaborators": [
+    "lacuadrapy"
+   ],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "68b8f4fdec29",
+   "approval_msg_id": 2225,
+   "approval_sent_at": "2027-01-01T14:05:06Z",
+   "approval_decided_at": null,
+   "visual_source": "club",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
  },
  "queue": [],
@@ -4794,19 +4930,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a97a-IaWyUBaZRMWN/V2IpGZMeIKfjeE\"",
-   "modified": "Fri, 01 Jan 2027 13:50:06 GMT",
+   "etag": "W/\"2b551-wrfI/kncujFI9Yh80LU2Hug0eVk\"",
+   "modified": "Fri, 01 Jan 2027 13:55:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"227f-WWbKQONz1edaAcSWVZLU3dvjXKA\"",
+   "etag": "W/\"227f-Ed/k/ptFQyjAEeHhCwjebfk5Wm4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "marca": {
@@ -4814,15 +4950,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d339-JnNiAog8GJP+UG97Rfha2bX9Shs\"",
+   "etag": "W/\"d434-xCRXFtqE6rQ66GM5GvXG2fKr0LQ\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "espn": {
@@ -4838,15 +4974,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "as_int": {
-   "etag": "W/\"44ae-TDkor+k2kAZI0ROQw0lpsl3XGf8\"",
+   "etag": "W/\"44ad-1ldNVAYvg3zhuUgJiKmJl39wVeI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4854,7 +4990,7 @@
    "modified": "Fri, 01 Jan 2027 13:30:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "bbc": {
@@ -4862,23 +4998,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"ffb7-VbDT8F33xfm15zVSw3wq5o6RTro\"",
-   "modified": "Fri, 01 Jan 2027 13:46:17 GMT",
+   "etag": "W/\"10b8e-F8Hq3cjr6Y2+cYntwXQj3G63UTM\"",
+   "modified": "Fri, 01 Jan 2027 13:59:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"8da9f-rW7j5sFzJPa/S3H0cAUKhJ7g1fI\"",
-   "modified": "Fri, 01 Jan 2027 13:50:20 GMT",
+   "etag": "W/\"936ff-eqliepoP9l84GrzajlEq+JyfBnQ\"",
+   "modified": "Fri, 01 Jan 2027 13:57:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T13:50:48Z",
+   "last_try_at": "2027-01-01T14:00:40Z",
    "alerted": false
   },
   "apf_news": {
@@ -5322,11 +5458,11 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 21,
-    "redaccion": 1
+    "clasificacion": 22,
+    "redaccion": 4
    },
    "gemini-3.8-flash": {
-    "redaccion": 1
+    "redaccion": 7
    }
   },
   "agotado": {},
@@ -5642,43 +5778,6 @@
   }
  ],
  "ai_cache": {
-  "964bc8b847b342501a8a85f27e21637e5d07eea4": {
-   "at": "2026-12-26T17:16:50.486614+00:00",
-   "pieza": {
-    "pilar": "POST_PARTIDO",
-    "slides": [
-     {
-      "titulo": "Fulham 0-4 Brighton",
-      "cuerpo": "Goleada visitante en el Craven Cottage por la fecha 17 de la Premier League.",
-      "dato_destacado": "0-4"
-     },
-     {
-      "titulo": "Goles y acciones",
-      "cuerpo": "Jack Hinshelwood abrió el marcador a los 6 minutos para la visita.",
-      "dato_destacado": "6'"
-     },
-     {
-      "titulo": "Así quedó la tabla",
-      "cuerpo": "Brighton and Hove Albion se ubica en el puesto 2 con 33 puntos.",
-      "dato_destacado": "Puesto 2"
-     }
-    ],
-    "caption": "Brighton and Hove Albion goleó 0-4 al Fulham con valla invicta como visitante. Gol de Jack Hinshelwood a los 6 minutos.\nEn la tabla, Brighton and Hove Albion quedó en el puesto 2 con 33 puntos. Diego Gómez fue amonestado a los 33 minutos. ⚽📈",
-    "hashtags": [
-     "PremierLeague",
-     "Brighton",
-     "Fulham",
-     "DiegoGómez",
-     "FútbolInglés"
-    ],
-    "datos_usados": [
-     "Fulham 0 Brighton and Hove Albion 4",
-     "Gol de Jack Hinshelwood al minuto 6",
-     "Brighton en el puesto 2 con 33 puntos",
-     "Diego Gómez amonestado al minuto 33"
-    ]
-   }
-  },
   "655f2931cf6e752906969d8550b75c973f911c2c": {
    "at": "2026-12-26T18:10:55.006437+00:00",
    "pieza": {
@@ -7054,6 +7153,54 @@
      "Primer fichaje en este mercado de invierno",
      "Llega libre tras finalizar contrato con el Orlando City de la MLS",
      "Firma hasta final de temporada con opción a más"
+    ]
+   }
+  },
+  "65a2d834feb6128dc82a40e66773e609b6a5dae7": {
+   "at": "2027-01-01T14:04:46.807894+00:00",
+   "pieza": {
+    "pilar": "HISTORIA_DATO",
+    "slides": [
+     {
+      "titulo": "El 3-0 en el primer tiempo",
+      "cuerpo": "El 25 de mayo de 2005, en Estambul, Milan le ganaba tres a cero a Liverpool al cabo de la primera mitad.",
+      "dato_destacado": "3-0"
+     },
+     {
+      "titulo": "La reacción en el complemento",
+      "cuerpo": "Liverpool igualó tres a tres en el segundo tiempo con goles de Gerrard, Šmicer y Xabi Alonso.",
+      "dato_destacado": "3-3"
+     },
+     {
+      "titulo": "Alargue sin diferencias",
+      "cuerpo": "Tras la igualdad en el tiempo regular, hubo suplementario en el estadio de Estambul.",
+      "dato_destacado": null
+     },
+     {
+      "titulo": "Definición desde los doce pasos",
+      "cuerpo": "El partido se definió por penales y Liverpool se impuso por tres a dos.",
+      "dato_destacado": "3-2"
+     },
+     {
+      "titulo": "La atajada final de Dudek",
+      "cuerpo": "El arquero Dudek le atajó el último penal a Shevchenko para consagrar al conjunto inglés.",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "Tres a cero abajo al descanso y remontada histórica en la final de la UEFA Champions League del 25 de mayo de 2005.\nLiverpool emparejó las acciones en el complemento y se impuso por penales tras el suplementario.",
+    "hashtags": [
+     "Liverpool",
+     "Milan",
+     "ChampionsLeague",
+     "Estambul2005",
+     "FútbolEuropeo"
+    ],
+    "datos_usados": [
+     "25 de mayo de 2005 en Estambul",
+     "Milan ganaba 3-0 en el primer tiempo",
+     "Liverpool igualó 3-3 con goles de Gerrard, Šmicer y Xabi Alonso",
+     "Hubo suplementario y penales",
+     "Liverpool ganó 3-2 en los penales con atajada de Dudek a Shevchenko"
     ]
    }
   }
@@ -9749,6 +9896,11 @@
    "title": "Daniel Garnero asumió por tercera vez como DT de Libertad de Paraguay",
    "at": "2027-01-01T13:50:48Z",
    "status": "pendiente"
+  },
+  {
+   "title": "Olimpia: los tres partidos del campeón en el primer mes del año",
+   "at": "2027-01-01T14:00:40Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -11035,7 +11187,11 @@
   "Estadio Monumental (River Plate), Buenos Aires ARG.jpg": "2026-12-31",
   "Paraguay en el Sudamericano 1956, Estadio, 1956-03-23 (671).jpg": "2026-12-31",
   "Estadio Monumental (River Plate), Buenos Aires ARG(2).jpg": "2026-12-31",
-  "Estadio Monumental (River Plate), Buenos Aires ARG(1).jpg": "2026-12-31"
+  "Estadio Monumental (River Plate), Buenos Aires ARG(1).jpg": "2026-12-31",
+  "Istanbul Atatürk Olympic Stadium 1.jpg": "2027-01-01",
+  "Istanbul Atatürk Olympic Stadium 2.jpg": "2027-01-01",
+  "Liverpool 2005 ucl medal.jpg": "2027-01-01",
+  "Liverpool supporters 2006 FA Cup final.jpg": "2027-01-01"
  },
  "visual_feedback": {
   "partido": {
