@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T14:30:42Z",
+ "updated_at": "2027-01-01T14:42:13Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 2,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T14:41:27Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.030432,
+  "ia_costo_lista_usd": 0.031174,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 3,
-  "news_classified": 36
+  "news_classified": 37
  },
  "tasks": {
   "maintenance": {
@@ -2619,7 +2619,7 @@
    "fb_first_attempt_at": null,
    "fb_status": "PENDING",
    "ig_status": "PENDING",
-   "last_error": null,
+   "last_error": "[ig.publish] HTTP 403 code=4 subcode=2207051 kind=rate_limit: Application request limit reached",
    "render_attempts": 0,
    "counted": false,
    "story_status": "",
@@ -2639,7 +2639,7 @@
    "fotos_preguntadas": [
     "Lionel Messi"
    ],
-   "errors": 0
+   "errors": 1
   }
  },
  "queue": [],
@@ -4621,19 +4621,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b7f0-VpxpN/jzDVswu0+a9z7N7SNzBhU\"",
-   "modified": "Fri, 01 Jan 2027 14:27:56 GMT",
+   "etag": "W/\"2b6c0-1PTC3QmuOdUhm9I7ea83+t4Fel0\"",
+   "modified": "Fri, 01 Jan 2027 14:40:36 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2349-9KHxL4qQDMb7NXxqZGDxkhi3BaY\"",
+   "etag": "W/\"22c7-VmgGSfo9pHr9EWh0BIaDkWiM0rc\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "marca": {
@@ -4641,15 +4641,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d3cf-GmvpdIlUVSdRYI6i6qeI4D0e+Ac\"",
+   "etag": "W/\"d3cd-8vw14I1samLKhVPhvetXgvSLJ6Q\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "espn": {
@@ -4665,7 +4665,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "as_int": {
@@ -4673,7 +4673,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -4681,7 +4681,7 @@
    "modified": "Fri, 01 Jan 2027 14:30:18 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "bbc": {
@@ -4689,23 +4689,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"11454-KI+7bFcMDmrQgZ1VaU0k/NogXFs\"",
-   "modified": "Fri, 01 Jan 2027 14:29:27 GMT",
+   "etag": "W/\"10a5e-7x5AZ26pttpfft2GA4nu2JrL0MM\"",
+   "modified": "Fri, 01 Jan 2027 14:38:34 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"928ca-/2gxhJ0L4j5LcgHFNd/fV0l1HaI\"",
-   "modified": "Fri, 01 Jan 2027 14:29:48 GMT",
+   "etag": "W/\"955fd-do7eF658vNt6hD06zIcumOqQeU4\"",
+   "modified": "Fri, 01 Jan 2027 14:37:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T14:30:38Z",
+   "last_try_at": "2027-01-01T14:42:09Z",
    "alerted": false
   },
   "apf_news": {
@@ -5149,7 +5149,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 25,
+    "clasificacion": 26,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -6906,73 +6906,8 @@
    }
   }
  },
- "publish_blocked_until": "2027-01-01T14:31:14Z",
+ "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "El mate de la suerte: Prestianni predijo el pase de Echeverri y festejó ante Sporting de Lisboa",
-   "at": "2026-12-30T14:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Semifinales de ida del Interligas, en Coronel Oviedo y Liberación",
-   "at": "2026-12-30T14:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El posteo de Gerónimo Rulli tras ser figura en su debut en la Premier League con el City",
-   "at": "2026-12-30T14:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La advertencia del técnico de Sol de América antes del cruce histórico con River",
-   "at": "2026-12-30T14:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El uno por uno de los 30 jugadores de Boca que estuvieron a préstamo y deben volver: cómo les fue y qué será de su futuro",
-   "at": "2026-12-30T14:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El sentido comunicado de Santos tras el fallecimiento de su arquero Diógenes",
-   "at": "2026-12-30T14:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La impresionante vitrina de Lautaro Martínez, con los títulos de la Selección en primera plana",
-   "at": "2026-12-30T14:40:39Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Real Madrid expresa su pesar por el fallecimiento de Diógenes Vinícius",
-   "at": "2026-12-30T14:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Diógenes Vinícius, futbolista del Santos, fallece en accidente de embarcación",
-   "at": "2026-12-30T14:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Muere Diógenes Vinicius, portero de Santos en un accidente náutico: reacciones al fallecimiento del jugador brasileño, en directo",
-   "at": "2026-12-30T14:40:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Pogba, de \"lo que más quiero es volver al campo de juego\" a denunciar que sufrió racismo en Italia",
-   "at": "2026-12-30T14:40:46Z",
-   "status": "encolada"
-  },
-  {
-   "title": "Pogba, de \"lo que más quiero es volver al campo de juego\" a denunciar que sufrió racismo en Italia",
-   "at": "2026-12-30T14:40:36Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El fútbol de luto: los mensajes de despedida a Diógenes Vinícius, el arquero del Santos",
-   "at": "2026-12-30T14:40:36Z",
-   "status": "descartada"
-  },
   {
    "title": "Nacho Fernández renueva con Gimnasia: hasta cuándo seguirá y qué refuerzos se vienen",
    "at": "2026-12-30T14:50:38Z",
@@ -9662,6 +9597,11 @@
    "title": "Arrasate: \"Fuera de casa tenemos que mejorar sí o sí\"",
    "at": "2027-01-01T14:30:42Z",
    "status": "descartada"
+  },
+  {
+   "title": "El jugador de River que cumple años el 1 de enero: su particular festejo",
+   "at": "2027-01-01T14:42:09Z",
+   "status": "descartada"
   }
  ],
  "auto_aprob": {
@@ -10434,7 +10374,8 @@
   }
  ],
  "rate_limit_hits": [
-  "2027-01-01T14:21:14Z"
+  "2027-01-01T14:21:14Z",
+  "2027-01-01T14:42:09Z"
  ],
  "collab_pending": 10,
  "pedidos_voz": {},
