@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T21:30:34Z",
+ "updated_at": "2027-01-01T21:40:58Z",
  "daily": {
   "date_py": "2027-01-01",
   "published_count": 3,
   "published_high_post": 0,
   "last_published_at": "2027-01-01T15:50:53Z",
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.057302,
+  "ia_costo_lista_usd": 0.05883,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 4,
-  "news_classified": 72
+  "news_classified": 75
  },
  "tasks": {
   "maintenance": {
@@ -274,9 +274,9 @@
    "league_name": "English Premier League",
    "priority": "normal",
    "paraguayo": false,
-   "last_poll_at": null,
+   "last_poll_at": "2027-01-01T21:40:54Z",
    "kickoff_utc": "2027-01-01T20:00:00Z",
-   "status": "NS",
+   "status": "2H",
    "home": "Leeds United",
    "away": "Everton",
    "finished_seen_at": null,
@@ -4318,19 +4318,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2ecd6-s6WeaTbCqZ7Fg0OUfupNMw1ah5A\"",
-   "modified": "Fri, 01 Jan 2027 21:28:35 GMT",
+   "etag": "W/\"2ecd6-eYDddnO/aCJQDcE0Wwt+zCT8MXY\"",
+   "modified": "Fri, 01 Jan 2027 21:40:08 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"22da-3TI/jUE/NoWX5CtJfyLaob4BbV8\"",
+   "etag": "W/\"22da-drBikfDjeS0SOUF834QST0Mg5ac\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "marca": {
@@ -4338,15 +4338,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d0e3-4dIGUazmjMOGvL+JBvWEp4jmk0A\"",
+   "etag": "W/\"d2ea-HnuMwbiJALmhNcTZ765TQTkt1FM\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "espn": {
@@ -4362,7 +4362,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "as_int": {
@@ -4370,15 +4370,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"3d06cc0d9e41281c971048e2cb953825\"",
-   "modified": "Fri, 01 Jan 2027 21:00:15 GMT",
+   "etag": "W/\"a69d10f9a1947e3a308a8f907961237f\"",
+   "modified": "Fri, 01 Jan 2027 21:30:27 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "bbc": {
@@ -4386,23 +4386,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"10f11-o2fkmlHjd9O+Dws+laLtlHsGNlA\"",
-   "modified": "Fri, 01 Jan 2027 21:30:34 GMT",
+   "etag": "W/\"10f11-nlM9KJBp6siis3xrAA+tksxnvb8\"",
+   "modified": "Fri, 01 Jan 2027 21:40:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"96945-2qA4K5CEjhX/LvS9gLxrazlZTgg\"",
-   "modified": "Fri, 01 Jan 2027 21:27:04 GMT",
+   "etag": "W/\"96945-z3OaBsZH4tsX6rGQI9b4s1JTL70\"",
+   "modified": "Fri, 01 Jan 2027 21:40:39 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-01T21:30:31Z",
+   "last_try_at": "2027-01-01T21:40:54Z",
    "alerted": false
   },
   "apf_news": {
@@ -4846,7 +4846,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 50,
+    "clasificacion": 51,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -6622,46 +6622,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Video: Mac Allister pasó de cometer un penal a provocar la roja para el Aston Villa",
-   "at": "2026-12-30T21:30:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Con Dibu Martínez, el Chelsea le gana al último de la Premier: el insólito gol de Caicedo",
-   "at": "2026-12-30T21:30:44Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Oficial: Hermoso firma la renovación con la Roma",
-   "at": "2026-12-30T21:30:44Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "2-0: Rashford pone la directa en el Manchester United",
-   "at": "2026-12-30T21:40:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Brentford score three in win over 10-man Coventry",
-   "at": "2026-12-30T21:40:47Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Arteta, más líder y Arbeloa, más hundido",
-   "at": "2026-12-30T21:40:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Tres años después, este es el gol de Pau Torres ante el Liverpool",
-   "at": "2026-12-30T21:40:45Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Musetti le ganó una final electrizante a Djokovic y embolsó seis palos verdes en el Six Kings Slam",
-   "at": "2026-12-30T21:40:45Z",
-   "status": "descartada"
-  },
   {
    "title": "Otro Rashford, otro United",
    "at": "2026-12-30T21:50:33Z",
@@ -9170,6 +9130,31 @@
   {
    "title": "La dura situación de San Lorenzo en su vuelta: sin refuerzos, inhibido y con muchas bajas",
    "at": "2027-01-01T21:30:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "En 2027, Julián vuelve a la convocatoria del Atlético",
+   "at": "2027-01-01T21:40:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El bicentenario Raphinha quiere estrenarse en Cornellà-El Prat",
+   "at": "2027-01-01T21:40:57Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un enero de locura",
+   "at": "2027-01-01T21:40:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mejor momento del 2026 para los jugadores del Barça",
+   "at": "2027-01-01T21:40:54Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Sorloth y Lookman acarician el regreso; Baena acelera para lograrlo",
+   "at": "2027-01-01T21:40:54Z",
    "status": "descartada"
   }
  ],
