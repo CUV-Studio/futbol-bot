@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T10:54:30Z",
+ "updated_at": "2027-01-02T11:01:08Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.013906,
+  "ia_costo_lista_usd": 0.014608,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 0,
-  "news_classified": 24
+  "approvals_sent": 1,
+  "news_classified": 25
  },
  "tasks": {
   "maintenance": {
@@ -56,7 +56,7 @@
    "last_attempt_at": null
   },
   "monitor_08": {
-   "last_done_date_py": "2027-01-01",
+   "last_done_date_py": "2027-01-02",
    "attempts": 0,
    "last_attempt_at": null
   },
@@ -1807,249 +1807,299 @@
    "sin_foto": [],
    "fotos_preguntadas": [],
    "errors": 0
-  }
- },
- "queue": [
-  {
+  },
+  "AGENDA:2027-01-02": {
    "dedupe_key": "AGENDA:2027-01-02",
    "pillar": "AGENDA",
+   "state": "RENDERED",
+   "created_at": "2027-01-02T11:00:57Z",
+   "updated_at": "2027-01-02T11:01:00Z",
+   "title": "Agenda del día",
    "priority_score": 72,
-   "expires_at": "2027-01-02T14:45:00Z",
    "high": false,
-   "candidate": {
-    "dedupe_key": "AGENDA:2027-01-02",
-    "pillar": "AGENDA",
-    "priority_score": 72,
-    "expires_at": "2027-01-02T14:45:00Z",
-    "title": "Agenda del día",
-    "high": false,
-    "topic_key": null,
-    "entity": null,
-    "template": "agenda",
-    "data": {
-     "fecha_py": "sábado 02/01",
-     "fixtures": [
-      {
-       "fixture_id": 10002494181,
-       "status": "NS",
-       "kickoff_utc": "2027-01-02T15:00:00Z",
-       "hora_py": "12:00",
-       "fecha_py": "sábado 02/01",
-       "date_py": "2027-01-02",
-       "venue": "Anfield",
-       "city": null,
-       "league": {
-        "id": 39,
-        "name": "English Premier League",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-        "round": "Fecha 19",
-        "season": "2026-2027",
-        "country": "England"
-       },
-       "home": {
-        "id": 133602,
-        "name": "Liverpool",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
-       },
-       "away": {
-        "id": 133625,
-        "name": "Coventry City",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
+   "expires_at": "2027-01-02T14:45:00Z",
+   "topic_key": null,
+   "entity": null,
+   "template": "agenda",
+   "piece": {
+    "pilar": "AGENDA",
+    "slides": [
+     {
+      "titulo": "Agenda del día",
+      "cuerpo": "6 partidos para seguir hoy",
+      "dato_destacado": null
+     }
+    ],
+    "caption": "📅 Agenda del día\n\n• Liverpool 12:00 hs Coventry City\n• Arsenal 12:00 hs Ipswich Town\n• Levante 12:15 hs Valencia\n• Bournemouth 14:30 hs Aston Villa\n• Real Sociedad 14:30 hs Osasuna\n• Espanyol 17:00 hs Barcelona\n\n¿Cuál no te perdés? 👇",
+    "hashtags": [
+     "futbol",
+     "futbolparaguayo",
+     "paraguay",
+     "deportes",
+     "futbolpy"
+    ],
+    "datos_usados": [
+     "plantilla sin IA"
+    ]
+   },
+   "data": {
+    "fecha_py": "sábado 02/01",
+    "fixtures": [
+     {
+      "fixture_id": 10002494181,
+      "status": "NS",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "hora_py": "12:00",
+      "fecha_py": "sábado 02/01",
+      "date_py": "2027-01-02",
+      "venue": "Anfield",
+      "city": null,
+      "league": {
+       "id": 39,
+       "name": "English Premier League",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+       "round": "Fecha 19",
+       "season": "2026-2027",
+       "country": "England"
       },
-      {
-       "fixture_id": 10002494182,
-       "status": "NS",
-       "kickoff_utc": "2027-01-02T15:00:00Z",
-       "hora_py": "12:00",
-       "fecha_py": "sábado 02/01",
-       "date_py": "2027-01-02",
-       "venue": "Emirates Stadium",
-       "city": null,
-       "league": {
-        "id": 39,
-        "name": "English Premier League",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-        "round": "Fecha 19",
-        "season": "2026-2027",
-        "country": "England"
-       },
-       "home": {
-        "id": 133604,
-        "name": "Arsenal",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-       },
-       "away": {
-        "id": 133622,
-        "name": "Ipswich Town",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
+      "home": {
+       "id": 133602,
+       "name": "Liverpool",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
       },
-      {
-       "fixture_id": 10002506342,
-       "status": "NS",
-       "kickoff_utc": "2027-01-02T15:15:00Z",
-       "hora_py": "12:15",
-       "fecha_py": "sábado 02/01",
-       "date_py": "2027-01-02",
-       "venue": "Estadio Ciudad de Valencia",
-       "city": null,
-       "league": {
-        "id": 140,
-        "name": "Spanish La Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-        "round": "Fecha 18",
-        "season": "2026-2027",
-        "country": "Spain"
-       },
-       "home": {
-        "id": 133732,
-        "name": "Levante",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png"
-       },
-       "away": {
-        "id": 133725,
-        "name": "Valencia",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
+      "away": {
+       "id": 133625,
+       "name": "Coventry City",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/uxyqys1424033798.png"
       },
-      {
-       "fixture_id": 10002494180,
-       "status": "NS",
-       "kickoff_utc": "2027-01-02T17:30:00Z",
-       "hora_py": "14:30",
-       "fecha_py": "sábado 02/01",
-       "date_py": "2027-01-02",
-       "venue": "Vitality Stadium",
-       "city": null,
-       "league": {
-        "id": 39,
-        "name": "English Premier League",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-        "round": "Fecha 19",
-        "season": "2026-2027",
-        "country": "England"
-       },
-       "home": {
-        "id": 134301,
-        "name": "Bournemouth",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
-       },
-       "away": {
-        "id": 133601,
-        "name": "Aston Villa",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
+      "goals": {
+       "home": null,
+       "away": null
       },
-      {
-       "fixture_id": 10002506346,
-       "status": "NS",
-       "kickoff_utc": "2027-01-02T17:30:00Z",
-       "hora_py": "14:30",
-       "fecha_py": "sábado 02/01",
-       "date_py": "2027-01-02",
-       "venue": "Reale Arena",
-       "city": null,
-       "league": {
-        "id": 140,
-        "name": "Spanish La Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-        "round": "Fecha 18",
-        "season": "2026-2027",
-        "country": "Spain"
-       },
-       "home": {
-        "id": 133724,
-        "name": "Real Sociedad",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
-       },
-       "away": {
-        "id": 133730,
-        "name": "Osasuna",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002494182,
+      "status": "NS",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "hora_py": "12:00",
+      "fecha_py": "sábado 02/01",
+      "date_py": "2027-01-02",
+      "venue": "Emirates Stadium",
+      "city": null,
+      "league": {
+       "id": 39,
+       "name": "English Premier League",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+       "round": "Fecha 19",
+       "season": "2026-2027",
+       "country": "England"
       },
-      {
-       "fixture_id": 10002506343,
-       "status": "NS",
-       "kickoff_utc": "2027-01-02T20:00:00Z",
-       "hora_py": "17:00",
-       "fecha_py": "sábado 02/01",
-       "date_py": "2027-01-02",
-       "venue": "RCDE Stadium",
-       "city": null,
-       "league": {
-        "id": 140,
-        "name": "Spanish La Liga",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
-        "round": "Fecha 18",
-        "season": "2026-2027",
-        "country": "Spain"
-       },
-       "home": {
-        "id": 133734,
-        "name": "Espanyol",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
-       },
-       "away": {
-        "id": 133739,
-        "name": "Barcelona",
-        "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
-       },
-       "goals": {
-        "home": null,
-        "away": null
-       },
-       "penalties": null,
-       "women": false
-      }
-     ],
-     "bajada": "6 partidos para seguir hoy"
-    },
-    "n_slides": 1,
-    "meta": {
-     "fixture_ids": [
-      "10002494181",
-      "10002494182",
-      "10002506342",
-      "10002494180",
-      "10002506346",
-      "10002506343"
-     ]
-    }
-   }
+      "home": {
+       "id": 133604,
+       "name": "Arsenal",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+      },
+      "away": {
+       "id": 133622,
+       "name": "Ipswich Town",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdj1ey1634670785.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002506342,
+      "status": "NS",
+      "kickoff_utc": "2027-01-02T15:15:00Z",
+      "hora_py": "12:15",
+      "fecha_py": "sábado 02/01",
+      "date_py": "2027-01-02",
+      "venue": "Estadio Ciudad de Valencia",
+      "city": null,
+      "league": {
+       "id": 140,
+       "name": "Spanish La Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+       "round": "Fecha 18",
+       "season": "2026-2027",
+       "country": "Spain"
+      },
+      "home": {
+       "id": 133732,
+       "name": "Levante",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png"
+      },
+      "away": {
+       "id": 133725,
+       "name": "Valencia",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002494180,
+      "status": "NS",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "hora_py": "14:30",
+      "fecha_py": "sábado 02/01",
+      "date_py": "2027-01-02",
+      "venue": "Vitality Stadium",
+      "city": null,
+      "league": {
+       "id": 39,
+       "name": "English Premier League",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
+       "round": "Fecha 19",
+       "season": "2026-2027",
+       "country": "England"
+      },
+      "home": {
+       "id": 134301,
+       "name": "Bournemouth",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
+      },
+      "away": {
+       "id": 133601,
+       "name": "Aston Villa",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002506346,
+      "status": "NS",
+      "kickoff_utc": "2027-01-02T17:30:00Z",
+      "hora_py": "14:30",
+      "fecha_py": "sábado 02/01",
+      "date_py": "2027-01-02",
+      "venue": "Reale Arena",
+      "city": null,
+      "league": {
+       "id": 140,
+       "name": "Spanish La Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+       "round": "Fecha 18",
+       "season": "2026-2027",
+       "country": "Spain"
+      },
+      "home": {
+       "id": 133724,
+       "name": "Real Sociedad",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
+      },
+      "away": {
+       "id": 133730,
+       "name": "Osasuna",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/rvspvt1473502960.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     },
+     {
+      "fixture_id": 10002506343,
+      "status": "NS",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "hora_py": "17:00",
+      "fecha_py": "sábado 02/01",
+      "date_py": "2027-01-02",
+      "venue": "RCDE Stadium",
+      "city": null,
+      "league": {
+       "id": 140,
+       "name": "Spanish La Liga",
+       "logo": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png",
+       "round": "Fecha 18",
+       "season": "2026-2027",
+       "country": "Spain"
+      },
+      "home": {
+       "id": 133734,
+       "name": "Espanyol",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
+      },
+      "away": {
+       "id": 133739,
+       "name": "Barcelona",
+       "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
+      },
+      "goals": {
+       "home": null,
+       "away": null
+      },
+      "penalties": null,
+      "women": false
+     }
+    ],
+    "bajada": "6 partidos para seguir hoy"
+   },
+   "caption_ig": "📅 Agenda del día\n\n• Liverpool 12:00 hs Coventry City\n• Arsenal 12:00 hs Ipswich Town\n• Levante 12:15 hs Valencia\n• Bournemouth 14:30 hs Aston Villa\n• Real Sociedad 14:30 hs Osasuna\n• Espanyol 17:00 hs Barcelona\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay #deportes #futbolpy",
+   "caption_fb": "📅 Agenda del día\n\n• Liverpool 12:00 hs Coventry City\n• Arsenal 12:00 hs Ipswich Town\n• Levante 12:15 hs Valencia\n• Bournemouth 14:30 hs Aston Villa\n• Real Sociedad 14:30 hs Osasuna\n• Espanyol 17:00 hs Barcelona\n\n¿Cuál no te perdés? 👇\n\n#fútbol #futbolparaguayo #paraguay",
+   "ref": "E7A3",
+   "local_files": [
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2027-01-02/slide_1.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2027-01-02/slide_2.jpg",
+    "/home/runner/work/futbol-bot/futbol-bot/out/render/AGENDA_2027-01-02/slide_3.jpg"
+   ],
+   "media_urls": [
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-02/AGENDA-2027-01-02/1-1798887661.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-02/AGENDA-2027-01-02/2-1798887662.jpg",
+    "https://raw.githubusercontent.com/CUV-Studio/futbol-bot/bot-media/2027-01-02/AGENDA-2027-01-02/3-1798887664.jpg"
+   ],
+   "collaborators": [],
+   "collab_dropped": false,
+   "ig_children": [],
+   "ig_container": null,
+   "ig_media_id": null,
+   "ig_permalink": null,
+   "ig_container_attempts": 0,
+   "ig_publish_attempts": 0,
+   "ig_publish_last_at": null,
+   "ig_attempts_date_py": null,
+   "fb_post_id": null,
+   "fb_attempts": 0,
+   "fb_first_attempt_at": null,
+   "fb_status": "PENDING",
+   "ig_status": "PENDING",
+   "last_error": null,
+   "render_attempts": 0,
+   "counted": false,
+   "story_status": "",
+   "story_ig_id": null,
+   "story_at": null,
+   "approval": "PENDING",
+   "approval_token": "e7a38892c4e8",
+   "approval_msg_id": 2263,
+   "approval_sent_at": "2027-01-02T11:01:08Z",
+   "approval_decided_at": null,
+   "visual_source": "bosquejo",
+   "reject_reason": "",
+   "reject_note": "",
+   "sin_foto": [],
+   "fotos_preguntadas": [],
+   "errors": 0
   }
- ],
+ },
+ "queue": [],
  "topics": {
   "maracanazo-1950": "2026-12-13",
   "paraguay-mundial-2010": "2026-12-13",
@@ -2073,7 +2123,6 @@
   "mundial-1930-primero": "2026-12-28",
   "maradona-gol-del-siglo": "2026-12-29",
   "ronaldinho-casi-united-2003": "2026-12-29",
-  "py-cerro-porteno-fichajes": "2026-12-30",
   "mineirazo-2014": "2026-12-31",
   "paraguay-copa-america-2011": "2026-12-31",
   "estambul-2005-liverpool-milan": "2027-01-01",
@@ -4044,19 +4093,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2a24f-rsiHJn6G68nXfx7vWiQLeWKKreo\"",
-   "modified": "Sat, 02 Jan 2027 10:51:51 GMT",
+   "etag": "W/\"2a24f-ai6lqNyJIM4L16iBw015GZZKibU\"",
+   "modified": "Sat, 02 Jan 2027 10:59:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"2446-AS3exISe7UgP0Lf7FkPi0owAVgg\"",
+   "etag": "W/\"2400-N6AY2jPbrfwUbSldKu8TxZW4Irk\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "marca": {
@@ -4064,15 +4113,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d4d5-Okzpu1ry+nPrw9wWsOb7wuAnoik\"",
+   "etag": "W/\"d4d7-xyPq3M/vVEGQkpNkYgXaAgUstb4\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "espn": {
@@ -4088,7 +4137,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "as_int": {
@@ -4096,15 +4145,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"7de4fbe118926ed7b0d32d1af0709a7b\"",
-   "modified": "Sat, 02 Jan 2027 10:30:12 GMT",
+   "etag": "W/\"a67cbe0010f3e0763a4eb4a8ce1769f4\"",
+   "modified": "Sat, 02 Jan 2027 11:00:10 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "bbc": {
@@ -4112,23 +4161,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-p3PAns4CgVhPv5TE97iKdVwJ4rI\"",
-   "modified": "Sat, 02 Jan 2027 10:50:30 GMT",
+   "etag": "W/\"f6d1-FymaDJ0jpccf4xjhViaiOpquGIg\"",
+   "modified": "Sat, 02 Jan 2027 11:00:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"793eb-f5UxCbMZB+nGQxbPq5cLg3JxNks\"",
-   "modified": "Sat, 02 Jan 2027 10:52:16 GMT",
+   "etag": "W/\"7765f-xCv0Sn6VZCI3FrWmO/LifMjy1hI\"",
+   "modified": "Sat, 02 Jan 2027 10:57:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T10:54:27Z",
+   "last_try_at": "2027-01-02T11:00:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4572,7 +4621,7 @@
   "dia": "2027-01-02",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 8
+    "clasificacion": 9
    }
   },
   "agotado": {},
@@ -6360,26 +6409,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "El Girona despide el año junto a su gente",
-   "at": "2026-12-31T11:00:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Rubén Vargas no descarta quedarse en el Sevilla",
-   "at": "2026-12-31T11:00:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Abel Ferreira, elegido el mejor entrenador de América",
-   "at": "2026-12-31T11:00:38Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Otro contratiempo para Terzic: Berenguer cae lesionado",
-   "at": "2026-12-31T11:00:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Los Celtics encadenan 13 victorias y los Warriors sobreviven sin Curry",
    "at": "2026-12-31T11:11:14Z",
@@ -8659,6 +8688,16 @@
    "title": "Sin Trent, ‘boost’ para Cestero",
    "at": "2027-01-02T10:40:30Z",
    "status": "descartada"
+  },
+  {
+   "title": "Desgarrador mensaje de la esposa de Arthur Sales",
+   "at": "2027-01-02T11:00:46Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho desvela la intrahistoria de la lesión de Endrick",
+   "at": "2027-01-02T11:00:43Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -9416,7 +9455,32 @@
    "n": 1
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Mourinho desvela la intrahistoria de la lesión de Endrick",
+   "at": "2027-01-02T11:00:43Z",
+   "feeds": [
+    "mundo_deportivo"
+   ],
+   "score": 85,
+   "categoria": "lesion",
+   "entidades": [
+    "Endrick",
+    "Real Madrid",
+    "Jose Mourinho"
+   ],
+   "item": {
+    "feed": "mundo_deportivo",
+    "title": "Mourinho desvela la intrahistoria de la lesión de Endrick",
+    "link": "https://www.mundodeportivo.com/futbol/real-madrid/20270102/1004269089/mourinho-desvela-intrahistoria-lesion-endrick.html",
+    "canonical": "https://www.mundodeportivo.com/futbol/real-madrid/20270102/1004269089/mourinho-desvela-intrahistoria-lesion-endrick.html",
+    "summary": "El delantero brasileño Endrick no volverá a jugar esta temporada en el Real Madrid , debido a la lesión en el pie por la que tendrá que ser intervenido, según confirmó este sábado su entrenador, Jose Mourinho.",
+    "published": "2027-01-02T10:33:34Z",
+    "trusted": false,
+    "weight": 0.9
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2027-01-01T14:21:14Z",
   "2027-01-01T14:42:09Z"
