@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T09:30:32Z",
+ "updated_at": "2027-01-02T09:40:38Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.011058,
+  "ia_costo_lista_usd": 0.011756,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 19
+  "news_classified": 20
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-lfIvwxQfuYsszS2nPDLHLam4+3o\"",
-   "modified": "Sat, 02 Jan 2027 09:28:32 GMT",
+   "etag": "W/\"2b489-UVDhe7hBWkr0AJjOM3U9tx4CDjo\"",
+   "modified": "Sat, 02 Jan 2027 09:34:12 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-iHePcm7ZrMeCRV9ZOo4FVjGbIG8\"",
+   "etag": "W/\"23bb-Bdrm0TcruGr47XJxQF96AiG1yQg\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "marca": {
@@ -3646,15 +3646,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d85c-m4/VOt8sdzMHA161qE+1VxHYZL0\"",
+   "etag": "W/\"d820-OYBVpsD7phR++lbIkHSAMgH0/14\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,15 +3678,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"c811a2e53a6cb72541cad05aa2908e26\"",
-   "modified": "Sat, 02 Jan 2027 09:00:43 GMT",
+   "etag": "W/\"aa7ca1c8481580ea96ff9460d5787f08\"",
+   "modified": "Sat, 02 Jan 2027 09:30:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-K4TZV8mVXUDWFG2cKXYjNdNv3vM\"",
-   "modified": "Sat, 02 Jan 2027 09:28:52 GMT",
+   "etag": "W/\"f6d1-vobDTaJEvW8kIgswW8RQmzs/+zg\"",
+   "modified": "Sat, 02 Jan 2027 09:40:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79155-WAQ6+r901SQW7lHXZrhfqxcWDFI\"",
-   "modified": "Sat, 02 Jan 2027 09:27:49 GMT",
+   "etag": "W/\"79155-aDEnL3tTyMSVZw7Y5JVRtHsFfvs\"",
+   "modified": "Sat, 02 Jan 2027 09:39:02 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T09:30:29Z",
+   "last_try_at": "2027-01-02T09:40:33Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-02",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 4
+    "clasificacion": 5
    }
   },
   "agotado": {},
@@ -5942,36 +5942,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Los propósitos del Getafe en 2027",
-   "at": "2026-12-31T09:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Fofana, loco por el Sevilla",
-   "at": "2026-12-31T09:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los ‘mirlos blancos’ del mercado",
-   "at": "2026-12-31T09:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "La Real arranca el año con un cuarteto de apercibidos de sanción ante Osasuna",
-   "at": "2026-12-31T09:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las sanciones por impago entre clubes y a los jugadores serán más caras en 2027",
-   "at": "2026-12-31T09:30:41Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Atlético tiene clara la hoja de ruta con Le Normand y Sorloth",
-   "at": "2026-12-31T09:30:37Z",
-   "status": "descartada"
-  },
   {
    "title": "En directo: entrenamiento del Real Madrid a puertas abiertas en Valdebebas",
    "at": "2026-12-31T09:40:35Z",
@@ -8280,6 +8250,11 @@
   {
    "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
    "at": "2027-01-02T09:30:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Mourinho: \"No me gustó mi expresión de la mano negra, fueron errores decisivos del árbitro\"",
+   "at": "2027-01-02T09:40:33Z",
    "status": "descartada"
   }
  ],
