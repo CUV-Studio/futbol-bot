@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T08:30:32Z",
+ "updated_at": "2027-01-02T08:40:35Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.008277,
+  "ia_costo_lista_usd": 0.009095,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 15
+  "news_classified": 16
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-a9VGp50LW7UVyYeOZ9fU4nVmPNc\"",
-   "modified": "Sat, 02 Jan 2027 08:27:05 GMT",
+   "etag": "W/\"2b489-P6U9BC1ikNZCU8I35JYkS77W3qU\"",
+   "modified": "Sat, 02 Jan 2027 08:37:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-AFcYQ7ybG4aN4ProdTSh2CwbHVw\"",
+   "etag": "W/\"23bb-mb/A8oKGGpChCm+9SewTfNCc92Y\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "marca": {
@@ -3646,15 +3646,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d716-Go6Dtle5QwNFx6o4oRi8JZ2tC3U\"",
+   "etag": "W/\"d6d4-Rg/NRHYmt1hnVu8hi/5HezspKFs\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,15 +3678,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"997bc8aae8177fd12fbba4c8d3d98348\"",
-   "modified": "Sat, 02 Jan 2027 08:00:15 GMT",
+   "etag": "W/\"f835935204b9dddcee22025d7669da33\"",
+   "modified": "Sat, 02 Jan 2027 08:30:17 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-HhX96ykOHAxUAtZM8TlZx+6cu90\"",
-   "modified": "Sat, 02 Jan 2027 08:26:19 GMT",
+   "etag": "W/\"f6d1-HMtLGS8kH6X50cxFnoPatkJSOfA\"",
+   "modified": "Sat, 02 Jan 2027 08:40:06 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79155-+KhlfqD06uOFkeQJDOTIbYCi0dg\"",
-   "modified": "Sat, 02 Jan 2027 08:25:50 GMT",
+   "etag": "W/\"79155-PAR0/DcT16SSiIL9I82WAzforpQ\"",
+   "modified": "Sat, 02 Jan 2027 08:37:05 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T08:30:30Z",
+   "last_try_at": "2027-01-02T08:40:32Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-02",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 1
+    "clasificacion": 2
    }
   },
   "agotado": {},
@@ -5942,16 +5942,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "FUTPRO presenta un protocolo de acoso en el fútbol femenino",
-   "at": "2026-12-31T08:30:43Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Barça, el equipo más perjudicado por el VAR en 2026",
-   "at": "2026-12-31T08:30:38Z",
-   "status": "descartada"
-  },
   {
    "title": "Pesquer y el tapón del lateral izquierdo",
    "at": "2026-12-31T09:01:02Z",
@@ -8245,6 +8235,16 @@
   {
    "title": "El ataque del Athletic se resiente para Santander",
    "at": "2027-01-02T08:00:41Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rueda de prensa de Mourinho previa al Real Madrid-Getafe, en directo",
+   "at": "2027-01-02T08:40:32Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Seis meses capitales para el Mundial 2030",
+   "at": "2027-01-02T08:40:32Z",
    "status": "descartada"
   }
  ],
