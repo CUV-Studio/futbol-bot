@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T06:30:54Z",
+ "updated_at": "2027-01-02T06:40:48Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003892,
+  "ia_costo_lista_usd": 0.004619,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 6
+  "news_classified": 7
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-q1BDeZegmv8xD7hxaKDfLI6YrJI\"",
-   "modified": "Sat, 02 Jan 2027 06:30:26 GMT",
+   "etag": "W/\"2b489-NvTOOWPtCp0Rr3Dron1okIHU6pY\"",
+   "modified": "Sat, 02 Jan 2027 06:37:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-VFn8lGXuLWMqw+FSwa7pABfCtxE\"",
+   "etag": "W/\"23bb-OR7chCxS4y7/N7zC3NCVwhSde8U\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "marca": {
@@ -3646,7 +3646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "as": {
@@ -3654,7 +3654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,7 +3678,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3686,7 +3686,7 @@
    "modified": "Sat, 02 Jan 2027 06:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-Vw0N/m8GUpszvOY4jIrHWRUur7s\"",
-   "modified": "Sat, 02 Jan 2027 06:29:13 GMT",
+   "etag": "W/\"f6d1-div9K3fF3e82WDlj5X19ZTp15wU\"",
+   "modified": "Sat, 02 Jan 2027 06:40:46 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79155-3KjP1jGLBN2IVJ/FDA3vuZG7e74\"",
-   "modified": "Sat, 02 Jan 2027 06:27:32 GMT",
+   "etag": "W/\"79155-aFYtJJ943rGlkuwc3whL/nWuQLc\"",
+   "modified": "Sat, 02 Jan 2027 06:38:48 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:30:51Z",
+   "last_try_at": "2027-01-02T06:40:43Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 62,
+    "clasificacion": 63,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -5932,61 +5932,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Eder García se define como futbolista",
-   "at": "2026-12-31T06:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Unai Emery conquista su quinta Europa League y agranda su leyenda",
-   "at": "2026-12-31T06:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Rayo Vallecano firma un temporadón pese a quedarse sin la Conference",
-   "at": "2026-12-31T06:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Dos renovaciones para el inicio de año culé",
-   "at": "2026-12-31T06:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "2012, 2026 y el 2027",
-   "at": "2026-12-31T06:40:34Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Marchesín deja tirado a Estudiantes",
-   "at": "2026-12-31T06:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Los otros 'Negreiras'",
-   "at": "2026-12-31T06:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El 2026 de la Real Sociedad: una noche mágica en La Cartuja y el summum de la felicidad",
-   "at": "2026-12-31T06:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Víctor Muñoz y Pichi Alonso analizan el derbi: \"El Barça está siendo ahora mismo imbatible\"",
-   "at": "2026-12-31T06:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Y al tercer año...",
-   "at": "2026-12-31T06:40:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Carles Martínez, entrenador del líder de la Bundesliga: \"Hubo contactos, no puedo engañar\"",
-   "at": "2026-12-31T06:40:32Z",
-   "status": "descartada"
-  },
   {
    "title": "Duro testimonio de la mujer de Diógenes: “No pude agarrar a mi hijo, yo fallé...”",
    "at": "2026-12-31T06:50:37Z",
@@ -8295,6 +8240,11 @@
   {
    "title": "El diciembre con dos 'hat-tricks' de Arda Turan",
    "at": "2027-01-02T06:30:51Z",
+   "status": "descartada"
+  },
+  {
+   "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+   "at": "2027-01-02T06:40:43Z",
    "status": "descartada"
   }
  ],
