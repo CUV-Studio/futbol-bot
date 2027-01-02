@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T05:50:30Z",
+ "updated_at": "2027-01-02T06:00:40Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.001583,
+  "ia_costo_lista_usd": 0.003095,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 2
+  "news_classified": 5
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-89kCUXG3t1LvwoRh7hHnj39442s\"",
-   "modified": "Sat, 02 Jan 2027 05:50:15 GMT",
+   "etag": "W/\"2b489-z88D0NVfYoOyXYhvFewZ+R7gy+I\"",
+   "modified": "Sat, 02 Jan 2027 05:59:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-bT0FDGxciwcbMRGy9j1C1zKwnXI\"",
+   "etag": "W/\"23bb-mGTlcSumAyHDcvX+PHL8RDu+t/E\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "marca": {
@@ -3646,7 +3646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "as": {
@@ -3654,7 +3654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,15 +3678,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"a0d6e1042b4c34ba13c47a4d9edb0015\"",
-   "modified": "Sat, 02 Jan 2027 05:30:15 GMT",
+   "etag": "W/\"69322cb163f29010b6befea67a07f8b7\"",
+   "modified": "Sat, 02 Jan 2027 06:00:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-ghvAyvtppdXoHYHpXDOimsr9naM\"",
-   "modified": "Sat, 02 Jan 2027 05:46:16 GMT",
+   "etag": "W/\"f6d1-KkCyroIvif2pQDsDkhkebpznZ9k\"",
+   "modified": "Sat, 02 Jan 2027 05:58:54 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79155-AImp41158c8p1RUEHzdpr7/O3Kw\"",
-   "modified": "Sat, 02 Jan 2027 05:48:06 GMT",
+   "etag": "W/\"79155-bJDcuBNM5TSNUfCs3xGtW2x5now\"",
+   "modified": "Sat, 02 Jan 2027 05:59:22 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T05:50:27Z",
+   "last_try_at": "2027-01-02T06:00:34Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 60,
+    "clasificacion": 61,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8265,6 +8265,61 @@
   {
    "title": "Flick respeta a los rebeldes de Eder",
    "at": "2027-01-02T05:40:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El probable once del Espanyol ante el Barça: 6 canteranos y la duda del anti-Lamine",
+   "at": "2027-01-02T06:00:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Un derbi valenciano de máxima necesidad",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "\"Creemos que podemos ganar al Barça\"",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Nuevos retos con el cambio de año",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Athletic se prepara para una exigente entrada de 2027",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Girona se juega mucho más que tres puntos ante el Sabadell",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "2027 empieza para la Real con un bonito y duro derbi ante Osasuna en Anoeta",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Portada MD Gipuzkoa 1 y 2 de enero",
+   "at": "2027-01-02T06:00:36Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Rayo y Atlético abren LaLiga en 2027",
+   "at": "2027-01-02T06:00:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El 2027 del Barça empieza con plato fuerte ante el Espanyol",
+   "at": "2027-01-02T06:00:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El Castilla se mide al Europa en un 'ensayo' de la Copa del Rey",
+   "at": "2027-01-02T06:00:34Z",
    "status": "descartada"
   }
  ],
