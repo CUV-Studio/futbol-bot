@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T06:20:39Z",
+ "updated_at": "2027-01-02T06:30:54Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.003095,
+  "ia_costo_lista_usd": 0.003892,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 5
+  "news_classified": 6
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-xIb8CGkp4CYsSt5Ly3xfyFkFyQw\"",
-   "modified": "Sat, 02 Jan 2027 06:16:45 GMT",
+   "etag": "W/\"2b489-q1BDeZegmv8xD7hxaKDfLI6YrJI\"",
+   "modified": "Sat, 02 Jan 2027 06:30:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-WgHZlo1DAUim/zAg4cax4CjwGYk\"",
+   "etag": "W/\"23bb-VFn8lGXuLWMqw+FSwa7pABfCtxE\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "marca": {
@@ -3646,7 +3646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "as": {
@@ -3654,7 +3654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,15 +3678,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"69322cb163f29010b6befea67a07f8b7\"",
-   "modified": "Sat, 02 Jan 2027 06:00:15 GMT",
+   "etag": "W/\"cb105e1b52ea5a20dd557f78cf9d6d59\"",
+   "modified": "Sat, 02 Jan 2027 06:30:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-eugMqnnkDxLHM5gaDf/MuvJcaXE\"",
-   "modified": "Sat, 02 Jan 2027 06:20:29 GMT",
+   "etag": "W/\"f6d1-Vw0N/m8GUpszvOY4jIrHWRUur7s\"",
+   "modified": "Sat, 02 Jan 2027 06:29:13 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79155-z+opX+5uZ42JyeyeeTuetOFGBCA\"",
-   "modified": "Sat, 02 Jan 2027 06:20:16 GMT",
+   "etag": "W/\"79155-3KjP1jGLBN2IVJ/FDA3vuZG7e74\"",
+   "modified": "Sat, 02 Jan 2027 06:27:32 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T06:20:35Z",
+   "last_try_at": "2027-01-02T06:30:51Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 61,
+    "clasificacion": 62,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -5932,11 +5932,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "Este parón nos priva de sorpresas, patriotas y glotones",
-   "at": "2026-12-31T06:30:40Z",
-   "status": "descartada"
-  },
   {
    "title": "Eder García se define como futbolista",
    "at": "2026-12-31T06:40:34Z",
@@ -8295,6 +8290,11 @@
   {
    "title": "El Castilla se mide al Europa en un 'ensayo' de la Copa del Rey",
    "at": "2027-01-02T06:00:34Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El diciembre con dos 'hat-tricks' de Arda Turan",
+   "at": "2027-01-02T06:30:51Z",
    "status": "descartada"
   }
  ],
