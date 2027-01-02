@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T04:30:37Z",
+ "updated_at": "2027-01-02T04:40:33Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.000749,
+  "ia_costo_lista_usd": 0.001583,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 1
+  "news_classified": 2
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-IHFzN3zT5SjIpIGKLiYrQMoB1w0\"",
-   "modified": "Sat, 02 Jan 2027 04:29:45 GMT",
+   "etag": "W/\"2b489-dK9vcO5L335iYwUR/23fB9k/6LQ\"",
+   "modified": "Sat, 02 Jan 2027 04:39:15 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-6BgkYMNFuGWev9Jjoy8Fi3syBv0\"",
+   "etag": "W/\"23bb-15Lzh/yMEif68SWM7REE4B4m2ro\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "marca": {
@@ -3646,7 +3646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "as": {
@@ -3654,7 +3654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,15 +3678,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"016127fa3c9edbf684007d7258fbe56a\"",
-   "modified": "Sat, 02 Jan 2027 04:00:13 GMT",
+   "etag": "W/\"07babc96ac9840bcf4e7d5e7b2ad118b\"",
+   "modified": "Sat, 02 Jan 2027 04:30:29 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-curYdlk/iMQ5DX+y0eGHPqLtY4U\"",
-   "modified": "Sat, 02 Jan 2027 04:30:36 GMT",
+   "etag": "W/\"f6d1-EkyfCwReFoga1dqjg7cgJWIL85w\"",
+   "modified": "Sat, 02 Jan 2027 04:36:16 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"77699-HNGJdKHdNZ5OMXtLgXzlvgMR2wM\"",
-   "modified": "Sat, 02 Jan 2027 04:29:11 GMT",
+   "etag": "W/\"77699-aIbQz1MEj534uoP2peQCpvmE/ac\"",
+   "modified": "Sat, 02 Jan 2027 04:40:25 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T04:30:33Z",
+   "last_try_at": "2027-01-02T04:40:30Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 59,
+    "clasificacion": 60,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -8260,6 +8260,16 @@
   {
    "title": "Las claves del Espanyol-Barça, por Lobo Carrasco",
    "at": "2027-01-02T04:10:33Z",
+   "status": "descartada"
+  },
+  {
+   "title": "A por la Champions",
+   "at": "2027-01-02T04:40:30Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El probable once del Barça ante el Espanyol con la vuelta de Lamine un mes después",
+   "at": "2027-01-02T04:40:30Z",
    "status": "descartada"
   }
  ],
