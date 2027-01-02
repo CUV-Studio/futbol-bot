@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T07:10:31Z",
+ "updated_at": "2027-01-02T07:20:32Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.004619,
+  "ia_costo_lista_usd": 0.006024,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 7
+  "news_classified": 10
  },
  "tasks": {
   "maintenance": {
@@ -3626,11 +3626,11 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-6Xio7A+vo8IlGwYaVrutTtebWwA\"",
-   "modified": "Sat, 02 Jan 2027 07:08:25 GMT",
+   "etag": "W/\"2b489-eRurin0+WjDBkUoxUHSAZwpnqS4\"",
+   "modified": "Sat, 02 Jan 2027 07:19:55 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "ole": {
@@ -3638,7 +3638,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "marca": {
@@ -3646,15 +3646,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "as": {
-   "etag": "W/\"d627-j/8r6TKSdMURmHeTzlGHTg2VC+Y\"",
+   "etag": "W/\"d53c-4T2citWLFID03oeY8+53fRLNIR8\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,7 +3678,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3686,7 +3686,7 @@
    "modified": "Sat, 02 Jan 2027 07:00:33 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-IToAA/86c6VAcG0uGhJT+JRgFk0\"",
-   "modified": "Sat, 02 Jan 2027 07:08:50 GMT",
+   "etag": "W/\"f6d1-qWxV17xThPYFguskE5EwiYZ8W9o\"",
+   "modified": "Sat, 02 Jan 2027 07:20:31 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"79155-ASsI2861PkiwTqdXqrLvL5VZIRs\"",
-   "modified": "Sat, 02 Jan 2027 07:06:58 GMT",
+   "etag": "W/\"79155-jzVl6WY99CNC9NSBY80HmBhe5qs\"",
+   "modified": "Sat, 02 Jan 2027 07:18:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T07:10:29Z",
+   "last_try_at": "2027-01-02T07:20:29Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 63,
+    "clasificacion": 64,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -5932,31 +5932,6 @@
  },
  "publish_blocked_until": "2027-01-01T15:42:09Z",
  "recent_titles": [
-  {
-   "title": "El gran reto del Real Madrid para 2027",
-   "at": "2026-12-31T07:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "\"Arbeloa no es un entrenador que te sorprenda que le vaya mal\"",
-   "at": "2026-12-31T07:10:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Las cuentas del Girona para poder ascender",
-   "at": "2026-12-31T07:10:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "El Arsenal pone fin a 22 años de sequía en la Premier",
-   "at": "2026-12-31T07:10:39Z",
-   "status": "encolada"
-  },
-  {
-   "title": "El Arsenal pone fin a 22 años de sequía en la Premier",
-   "at": "2026-12-31T07:10:32Z",
-   "status": "encolada"
-  },
   {
    "title": "Muniain hace un repaso de los entrenadores que tuvo en el Athletic",
    "at": "2026-12-31T07:40:55Z",
@@ -8250,6 +8225,26 @@
   {
    "title": "\"No sabía si sería capaz de hacerlo\"",
    "at": "2027-01-02T07:10:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "El mejor rival para Julián Alvarez",
+   "at": "2027-01-02T07:20:31Z",
+   "status": "descartada"
+  },
+  {
+   "title": "‘Cucu’ es un ‘coco’",
+   "at": "2027-01-02T07:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "“Roberto me recuerda a Santillana”",
+   "at": "2027-01-02T07:20:29Z",
+   "status": "descartada"
+  },
+  {
+   "title": "Torres tiene a su niño de vuelta",
+   "at": "2027-01-02T07:20:29Z",
    "status": "descartada"
   }
  ],
