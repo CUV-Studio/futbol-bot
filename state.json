@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:00:45Z",
+ "updated_at": "2027-01-02T03:10:39Z",
  "daily": {
   "date_py": "2027-01-02",
   "published_count": 0,
   "published_high_post": 0,
   "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.0,
+  "ia_costo_lista_usd": 0.000749,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
   "approvals_sent": 0,
-  "news_classified": 0
+  "news_classified": 1
  },
  "tasks": {
   "maintenance": {
@@ -3626,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-QH5jgrq75N9vDXQUhQmvI8BLmKQ\"",
-   "modified": "Sat, 02 Jan 2027 02:58:45 GMT",
+   "etag": "W/\"2b489-EndAy2p3GeA1XH8XYbNr3OopIDw\"",
+   "modified": "Sat, 02 Jan 2027 03:04:26 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-pkJxgY2pWhxifAfOThGzZUZr99c\"",
+   "etag": "W/\"23bb-Xmn+oa+aY/sMn7QJP3PV437VQPI\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "marca": {
@@ -3646,7 +3646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "as": {
@@ -3654,7 +3654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "espn": {
@@ -3670,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "as_int": {
@@ -3678,7 +3678,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "mundo_deportivo": {
@@ -3686,7 +3686,7 @@
    "modified": "Sat, 02 Jan 2027 03:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "bbc": {
@@ -3694,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-+LkzBkHwnq9kGfbuNzlZV2Oil5Q\"",
-   "modified": "Sat, 02 Jan 2027 02:59:24 GMT",
+   "etag": "W/\"f6d1-2ws/dMgX8k76T83iyYXdrVRlLr8\"",
+   "modified": "Sat, 02 Jan 2027 03:10:38 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"948ae-EyZzLJfzDWp6/ChoViYHRTf4OgI\"",
-   "modified": "Sat, 02 Jan 2027 02:57:58 GMT",
+   "etag": "W/\"7be30-QUWU3QRrUuYP4itNQWVIv3PD/XU\"",
+   "modified": "Sat, 02 Jan 2027 03:09:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T03:00:42Z",
+   "last_try_at": "2027-01-02T03:10:35Z",
    "alerted": false
   },
   "apf_news": {
@@ -4154,7 +4154,7 @@
   "dia": "2027-01-01",
   "usado": {
    "gemini-3.5-flash-lite": {
-    "clasificacion": 58,
+    "clasificacion": 59,
     "redaccion": 4
    },
    "gemini-3.8-flash": {
@@ -5935,26 +5935,6 @@
   {
    "title": "El objetivo es cumplir los pedidos de Costas",
    "at": "2026-12-31T03:10:36Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Lo negativo fue la violencia en clásicos",
-   "at": "2026-12-31T03:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Ferreira se despide feliz y orgulloso",
-   "at": "2026-12-31T03:10:32Z",
-   "status": "pendiente"
-  },
-  {
-   "title": "Goleador de la Libertadores y paraguayo",
-   "at": "2026-12-31T03:10:32Z",
-   "status": "descartada"
-  },
-  {
-   "title": "Habrá corona inédita este año",
-   "at": "2026-12-31T03:10:32Z",
    "status": "descartada"
   },
   {
@@ -8261,6 +8241,11 @@
    "title": "Vélez cumplió 117 años: los cinco hitos de su historia, sus ídolos y desafíos para el 2027",
    "at": "2027-01-02T00:30:39Z",
    "status": "descartada"
+  },
+  {
+   "title": "Fallece a los 24 años el brasileño Sales",
+   "at": "2027-01-02T03:10:35Z",
+   "status": "pendiente"
   }
  ],
  "auto_aprob": {
@@ -9018,7 +9003,31 @@
    "n": 1
   }
  },
- "news_pending": [],
+ "news_pending": [
+  {
+   "title": "Fallece a los 24 años el brasileño Sales",
+   "at": "2027-01-02T03:10:35Z",
+   "feeds": [
+    "lanacion"
+   ],
+   "score": 85,
+   "categoria": "lesion",
+   "entidades": [
+    "Sales",
+    "Mamelodi Sundowns"
+   ],
+   "item": {
+    "feed": "lanacion",
+    "title": "Fallece a los 24 años el brasileño Sales",
+    "link": "http://www.lanacion.com.py/futboledicion-impresa/2027/01/02/fallece-a-los-24-anos-el-brasileno-sales/",
+    "canonical": "http://www.lanacion.com.py/futboledicion-impresa/2027/01/02/fallece-a-los-24-anos-el-brasileno-sales",
+    "summary": "Jugador del Mamelodi Sundowns sufrió una grave lesión.",
+    "published": "2027-01-02T03:07:08Z",
+    "trusted": false,
+    "weight": 1.1
+   }
+  }
+ ],
  "rate_limit_hits": [
   "2027-01-01T14:21:14Z",
   "2027-01-01T14:42:09Z"
