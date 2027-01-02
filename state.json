@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T02:50:31Z",
+ "updated_at": "2027-01-02T03:00:45Z",
  "daily": {
-  "date_py": "2027-01-01",
-  "published_count": 5,
+  "date_py": "2027-01-02",
+  "published_count": 0,
   "published_high_post": 0,
-  "last_published_at": "2027-01-01T22:41:16Z",
+  "last_published_at": null,
   "anthropic_cost_usd": 0.0,
-  "ia_costo_lista_usd": 0.068,
+  "ia_costo_lista_usd": 0.0,
   "apifootball_remaining": 99,
   "discarded": [],
   "breaker_opens": 0,
-  "approvals_sent": 4,
-  "news_classified": 83
+  "approvals_sent": 0,
+  "news_classified": 0
  },
  "tasks": {
   "maintenance": {
@@ -122,153 +122,6 @@
   }
  },
  "fixtures": {
-  "10002494170": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "high",
-   "paraguayo": true,
-   "last_poll_at": "2026-12-30T22:00:40Z",
-   "kickoff_utc": "2026-12-30T19:30:00Z",
-   "status": "FT",
-   "home": "Manchester United",
-   "away": "Sunderland",
-   "finished_seen_at": "2026-12-30T21:50:31Z",
-   "previa": "PUBLISHED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-30",
-   "data": {
-    "fixture_id": 10002494170,
-    "status": "NS",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "Old Trafford",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133612,
-     "name": "Manchester United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
-    },
-    "away": {
-     "id": 133603,
-     "name": "Sunderland",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
-  "10002494171": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "normal",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-30T22:00:40Z",
-   "kickoff_utc": "2026-12-30T19:30:00Z",
-   "status": "FT",
-   "home": "Newcastle United",
-   "away": "Nottingham Forest",
-   "finished_seen_at": "2026-12-30T21:50:31Z",
-   "previa": "PENDING",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-30",
-   "data": {
-    "fixture_id": 10002494171,
-    "status": "NS",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "St James Park",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 134777,
-     "name": "Newcastle United",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
-    },
-    "away": {
-     "id": 133720,
-     "name": "Nottingham Forest",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
-  "10002494172": {
-   "league_id": 39,
-   "league_name": "English Premier League",
-   "priority": "high",
-   "paraguayo": false,
-   "last_poll_at": "2026-12-30T21:40:36Z",
-   "kickoff_utc": "2026-12-30T19:30:00Z",
-   "status": "FT",
-   "home": "Fulham",
-   "away": "Arsenal",
-   "finished_seen_at": "2026-12-30T21:30:40Z",
-   "previa": "PUBLISHED",
-   "post": "PUBLISHED",
-   "date_py": "2026-12-30",
-   "data": {
-    "fixture_id": 10002494172,
-    "status": "NS",
-    "kickoff_utc": "2026-12-30T19:30:00Z",
-    "hora_py": "16:30",
-    "fecha_py": "miércoles 30/12",
-    "date_py": "2026-12-30",
-    "venue": "Craven Cottage",
-    "city": null,
-    "league": {
-     "id": 39,
-     "name": "English Premier League",
-     "logo": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png",
-     "round": "Fecha 18",
-     "season": "2026-2027",
-     "country": "England"
-    },
-    "home": {
-     "id": 133600,
-     "name": "Fulham",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
-    },
-    "away": {
-     "id": 133604,
-     "name": "Arsenal",
-     "logo": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
-    },
-    "goals": {
-     "home": null,
-     "away": null
-    },
-    "penalties": null,
-    "women": false
-   }
-  },
   "10002494187": {
    "league_id": 39,
    "league_name": "English Premier League",
@@ -3773,19 +3626,19 @@
  },
  "feeds": {
   "abc_deportes": {
-   "etag": "W/\"2b489-shQOcB/ihPCxnlmVXuIpcFj+sM0\"",
-   "modified": "Sat, 02 Jan 2027 02:49:45 GMT",
+   "etag": "W/\"2b489-QH5jgrq75N9vDXQUhQmvI8BLmKQ\"",
+   "modified": "Sat, 02 Jan 2027 02:58:45 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "ole": {
-   "etag": "W/\"23bb-W1EOn7awAWEEw0BTbd/bU10d/BI\"",
+   "etag": "W/\"23bb-pkJxgY2pWhxifAfOThGzZUZr99c\"",
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "marca": {
@@ -3793,7 +3646,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "as": {
@@ -3801,7 +3654,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "espn": {
@@ -3817,7 +3670,7 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "as_int": {
@@ -3825,15 +3678,15 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "mundo_deportivo": {
-   "etag": "W/\"5578a83321364a6afc5f7e6392dcead9\"",
-   "modified": "Sat, 02 Jan 2027 02:30:14 GMT",
+   "etag": "W/\"59ba0710e97f1e032e60e3f55d837624\"",
+   "modified": "Sat, 02 Jan 2027 03:00:14 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "bbc": {
@@ -3841,23 +3694,23 @@
    "modified": null,
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "abc_futbol": {
-   "etag": "W/\"f6d1-P4jp9x/RkHGHX/IVVAS3dExvZm0\"",
-   "modified": "Sat, 02 Jan 2027 02:46:13 GMT",
+   "etag": "W/\"f6d1-+LkzBkHwnq9kGfbuNzlZV2Oil5Q\"",
+   "modified": "Sat, 02 Jan 2027 02:59:24 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "lanacion": {
-   "etag": "W/\"948ae-y2p1MJbfFxpcZFDkAa4AazSkR8U\"",
-   "modified": "Sat, 02 Jan 2027 02:42:02 GMT",
+   "etag": "W/\"948ae-EyZzLJfzDWp6/ChoViYHRTf4OgI\"",
+   "modified": "Sat, 02 Jan 2027 02:57:58 GMT",
    "fail_count": 0,
    "status": "ok",
-   "last_try_at": "2027-01-02T02:50:28Z",
+   "last_try_at": "2027-01-02T03:00:42Z",
    "alerted": false
   },
   "apf_news": {
@@ -9165,31 +9018,7 @@
    "n": 1
   }
  },
- "news_pending": [
-  {
-   "title": "El ídolo que regresó a Palmeiras antes de enfrentar a Boca en la Recopa Sudamericana",
-   "at": "2027-01-01T21:00:41Z",
-   "feeds": [
-    "ole"
-   ],
-   "score": 85,
-   "categoria": "fichaje_oficial",
-   "entidades": [
-    "Palmeiras",
-    "Boca Juniors"
-   ],
-   "item": {
-    "feed": "ole",
-    "title": "El ídolo que regresó a Palmeiras antes de enfrentar a Boca en la Recopa Sudamericana",
-    "link": "https://www.ole.com.ar/futbol-internacional/america/palmeiras-boca-veiga-regreso-recopa-sudamericana_0_6kqgds2oL0.html",
-    "canonical": "https://www.ole.com.ar/futbol-internacional/america/palmeiras-boca-veiga-regreso-recopa-sudamericana_0_6kqgds2oL0.html",
-    "summary": "Tal como anunció el Verdao en redes sociales, su máximo goleador en el vigente siglo volvió a las filas del equipo y estará presente para el duelo continental ante el Xeneize.",
-    "published": "2027-01-01T20:48:54Z",
-    "trusted": false,
-    "weight": 1.0
-   }
-  }
- ],
+ "news_pending": [],
  "rate_limit_hits": [
   "2027-01-01T14:21:14Z",
   "2027-01-01T14:42:09Z"
